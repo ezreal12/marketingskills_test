@@ -19,15 +19,21 @@ Base URL: `https://ko.semrush.com/app/exploding-topics/pro/`
 
 ## Global Header (Semrush wrapper)
 
-| Element | Action |
+| Element | Destination / Action |
 |---|---|
-| Go to Semrush home | semrush.com |
-| My apps | Semrush App Center |
-| Store | App store |
-| Exploding Topics | ET landing page |
-| User manual | Help docs |
-| Send feedback | Feedback form |
-| Open the app settings menu | Settings (gear icon) |
+| Semrush home logo | `/` |
+| My apps | `/apps/my-apps/` |
+| Store | `/apps/` |
+| Exploding Topics branding | `/apps/exploding-topics/` |
+| User manual | `https://www.semrush.com/kb/1490-exploding-topics` |
+| Send feedback | Opens feedback submission popup |
+| Settings (gear icon) | Opens the App settings menu |
+
+### App settings menu (gear icon → dialog)
+| Item | Control |
+|---|---|
+| Allow email notifications | Toggle switch |
+| Manage application on My Apps page | Link to My Apps |
 
 ## Full Route Map
 

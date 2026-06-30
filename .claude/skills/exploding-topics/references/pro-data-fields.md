@@ -15,6 +15,17 @@ Example values are real data from the Pro app — not invented.
 | Growth | percentage | +3900% |
 | Action | "+ Track Topic" button | — |
 
+Controls: "Categories" dropdown (88 options — see `pro-buttons-and-filters.md`), "Browse Trends Database" link, Previous/Next pagination.
+
+### Topics You're Currently Tracking (section 2)
+| Element | Detail |
+|---|---|
+| "All projects" dropdown | Switch which tracked project is displayed |
+| "View All Projects" link | → `/pro/tracking` |
+| Empty state title | "Add Topics To Your Project" |
+| Empty state description | "Use our growing Trends Database of 1.1M+ topics to easily find emerging trends in dozens of different industries." |
+| Empty state button | "Find Trends To Track" |
+
 ### Trending Products (section 3)
 | Field | Format | Example |
 |---|---|---|
@@ -46,6 +57,14 @@ Example values are real data from the Pro app — not invented.
 | Date | "DD Mon YYYY" | "23 Jun 2026" |
 | Topic previews | 4 topic names + images | Path Robotics, Joyburst, … |
 | Action | "Read Report" link → `/pro/reports/{date-id}` | — |
+
+### Popular Meta Trends (section 7)
+| Field | Format | Example |
+|---|---|---|
+| Meta trend name | text link → `/pro/meta-trends/{slug}` | "Holiday Tech Gifts" |
+| Action | "View All Meta Trends" link → `/pro/meta-trends/library` | — |
+
+Note: the Dashboard widgets §3 (Trending Products), §4 (TikTok Insights), §5 (Trending Startups) each also carry a "View All …" link to their full section.
 
 ---
 
@@ -136,8 +155,12 @@ Worldwide · United States · Argentina · Australia · Austria · Brazil · Can
 ### Related Trends table
 | Column | Format | Example |
 |---|---|---|
-| Related topic | text link | "claude ai login" |
+| Related topic | text link → `/pro/search?query={term}&geo=ALL` | "claude ai login" |
 | Growth | percentage | +1011% |
+
+Pagination: "Page X of Y" + "Next" (e.g. Claude ai = Page 1 of 21, 14 cards per page).
+
+Note: the topic detail also has an "About The Topic" description paragraph above the Channel Breakdown.
 
 ---
 
@@ -193,7 +216,7 @@ Note: No tracked topics in this account — column headers confirmed from loadin
 | Key Indicators | 6 indicators (same as Topic Detail) | — |
 | Categories | category links | Health & Wellness · Fitness & Exercise · Mental Health |
 | Related Startups | 4 cards: name + description + Growth% | Evernow +200% · Elektra Health +422% |
-| Related Trends | topic links + Growth% | berry reviews +136% |
+| Related Trends | topic links + Growth% (paginated: "Page X of Y") | berry reviews +136% (e.g. Page 1 of 1) |
 
 ---
 
@@ -233,6 +256,9 @@ Note: No tracked topics in this account — column headers confirmed from loadin
 | Timeframe | button | 5 years |
 | Forecast | checkbox | ON |
 
+**TikTok Insights ADD-ON tab — BETA banner:**
+"TikTok Insights is currently in beta — features may evolve as we improve the experience."
+
 **TikTok Insights ADD-ON tab — Overview:**
 | Metric | Format | Example (Past Month, Wolverine peptide) |
 |---|---|---|
@@ -242,7 +268,7 @@ Note: No tracked topics in this account — column headers confirmed from loadin
 | Top Views | number + averages | 200.4k / 2.7m / 2m |
 | Top Likes | number + averages | 4.1k / 156.2k / 111k |
 
-**TikTok Insights ADD-ON tab — Top Recent Posts:**
+**TikTok Insights ADD-ON tab — Top Recent Posts** (video thumbnail grid with Previous/Next pagination):
 | Field | Format | Example |
 |---|---|---|
 | Creator name | text | "Kelly Murphy" |
@@ -327,5 +353,7 @@ Note: No tracked topics in this account — column headers confirmed from loadin
 | 5K REQUESTS | $2000/mo | Internal Use Only | 5,000 API requests per month · All API endpoints |
 | 25K REQUESTS | $4000/mo | Internal Use Only | 25,000 API requests per month · All API endpoints |
 | CUSTOM | Contact Us | Commercial Use | Custom package |
+
+**Upgrade contact:** app-center@semrush.com (email link on the page). Upgrade message: "Access our growing index of exclusive trends, proprietary metrics, and more."
 
 Note: API endpoint documentation is not accessible without a subscription (not captured).

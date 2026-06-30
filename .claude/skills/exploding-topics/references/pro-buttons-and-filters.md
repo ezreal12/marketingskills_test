@@ -4,6 +4,37 @@ All data captured from live Pro app via Playwright MCP on 2026-06-30.
 
 ---
 
+## Dashboard (/pro/dashboard)
+
+The Dashboard is the overview hub with 7 widgets. Each widget has a "View All …" link to its full section; three card widgets have Previous/Next pagination.
+
+### Navigation Links (one per widget)
+| Link | Destination |
+|---|---|
+| Browse Trends Database | `/pro/database` |
+| Find Trends To Track (empty-state of Tracking widget) | Trends Database to add topics |
+| View All Projects | `/pro/tracking` |
+| View All Products | `/pro/trending-products` |
+| View All TikTok Insights | `/pro/tiktok-insights` |
+| View All Startups | `/pro/trending-startups` |
+| View All Reports | `/pro/reports` |
+| View All Meta Trends | `/pro/meta-trends/library` |
+
+### Widget Controls
+| Control | Function |
+|---|---|
+| "Categories" dropdown (Recommended Trends widget) | Filter recommended trends by category — 88 options (full list below) |
+| "All projects" dropdown (Topics You're Tracking widget) | Switch which tracked project is shown |
+| Previous / Next | Paginate the Recommended Trends, Trending Products, and Trending Startups card widgets |
+| "+ Track Topic" (on every card) | Add that card's topic/product/startup to tracking |
+
+### Recommended Trends — "Categories" dropdown, all 88 options
+AI · alcohol · art · automation · automotive · baby · banking · beauty · beverages · blockchain · business · clothing · company · concept · construction · cooking · cpg · crypto · cybersecurity · dating-relationships · design · diets · eco · ecommerce · education · energy · entertainment · fashion · finance · fitness · food · food-beverage · fragrances · furniture · gaming · gardening-agriculture · grocery · haircare · health · healthcare · home · home-decor · hr · industry · insurance · investing · jewelry · kitchen · legal · lifestyle · luxury · makeup-cosmetics · manufacturing · marketing · media · mental-health · nutrition · personal-care · personal-finance · pets · pharma · product · productivity · programming · real-estate · retail · robotics · sales · science · shoes · skincare · sleep · social · social-media · software · sports · sports-outdoors · startup · streaming · supplements · supply-chain · technology · telecommunication · toys · travel · vr-ar · wealth-management · workplace
+
+Note: this 88-category dropdown (Dashboard Recommended Trends) is a *different, broader* taxonomy than the 20 top-level categories on the Trends Database landing page.
+
+---
+
 ## Trends Database (/pro/database)
 
 ### Landing Page Elements
@@ -13,6 +44,8 @@ All data captured from live Pro app via Playwright MCP on 2026-06-30.
 | Category cards (20 categories) | Click to enter category sub-view |
 
 ### Category Sub-View (URL pattern: /app/exploding-topics/{category}-topics — e.g. /app/exploding-topics/business-topics)
+
+Breadcrumb: Database / {Category} (e.g. "Database / Business"). Page title: "{Category} Topics".
 
 #### Action Buttons
 | Button | Function |
@@ -78,12 +111,29 @@ Note: the `/pro/search` result has no standalone "Export To CSV" on the main car
 
 ## Trend Tracking (/pro/tracking)
 
-### Action Buttons
+### Landing — Action Buttons
 | Button | Function |
 |---|---|
-| Create New Project | Open "Create New Project" modal (enter name → "Create" button) |
+| Create New Project | Open the "Create New Project" modal |
 | Export Projects To CSV | Download all projects |
-| (Project cards) | Click to open project dashboard |
+| (Project cards, e.g. "Initial Project") | Click to open the project detail page |
+
+### "Create New Project" modal
+| Element | Function |
+|---|---|
+| "Enter Project Name" text input | Type the new project's name |
+| Create | Confirm and create the project |
+| Cancel | Dismiss the modal |
+
+### Project Detail (/pro/tracking/{project-slug})
+Breadcrumb: Trend Tracking / {Project Name}
+
+| Button | Function |
+|---|---|
+| Edit Name (pencil icon) | Rename the project inline |
+| + Add Topics | Go to Trends Database to add topics |
+| Delete Project (red button) | Delete the project |
+| Find Trends To Track (empty-state) | Shown under "Add Topics To Your Project" when the project has no topics |
 
 ---
 
@@ -242,6 +292,10 @@ Each card shows: Date · 4 topic preview thumbnails · "Read Report" link → `/
 ---
 
 ## API Access (/pro/api)
+
+API is not included in the base Pro plan. Upgrade message: "Access our growing index of exclusive trends, proprietary metrics, and more." / "Upgrade today to access our robust API."
+
+**Upgrade contact:** app-center@semrush.com (email link on the page)
 
 ### Pricing Buttons
 | Button | Tier |

@@ -151,3 +151,24 @@
 - 잔여 미확인(추적 한도·멀티프로젝트 옵션·실추적 데이터행·API 엔드포인트)은 빈 계정으로 데스크 불가 → ⚠️/체크리스트로 정직 표기, §4-3상 비차단
 
 **P6 재검토 누계: 자가 4 + R4(7) + R5(3) + R6(6) + R7(3) + 선제 2 = 25개 항목 정정 후 R8 클린 PASS**
+
+---
+
+## P7 커버리지 감사 (로그→스킬 누락 방향) — 신규 축
+
+이전 8라운드는 전부 "스킬에 적힌 게 거짓이 아닌가"(무창작)만 검증. 사용자 요청에 따라 **반대 방향**("조사 결과가 빠짐없이 들어갔나")을 신규 감사.
+
+### 커버리지 감사 1 — INCOMPLETE (~85%)
+- 14개 갭(주로 P1 글로벌 크롬·Dashboard 위젯·Tracking 컨트롤): Dashboard 88-카테고리 드롭다운 전체 / 설정메뉴 내용물 / Tracking Edit Name·Delete Project / Dashboard §2·§7 위젯 / Browse·View All ×7 링크 / Prev-Next / API 이메일 / User manual KB URL·헤더 URL / 모달 Cancel·placeholder / Related Trends 페이지네이션 / 제품 TikTok BETA 배너
+
+### 개편 (reference 3파일에 14갭 추가, SKILL.md 미변경→해시 불변)
+- pro-buttons-and-filters.md: Dashboard 섹션 신설(88카테고리+네비), Trend Tracking 보강, API 이메일, DB 브레드크럼
+- pro-data-fields.md: Dashboard §2·§7, Related Trends 페이지네이션, About The Topic, TikTok BETA 배너, API 이메일, Top Recent Posts 페이지네이션
+- pro-site-map.md: 헤더 구체 URL + 설정 메뉴 내용물
+
+### 양방향 재검증
+- **방향 B (무창작) — PASS**: 88개 목록 로그 line 62와 정확 일치(개수·철자·순서), 신규 전 항목 로그 추적, 모순/창작 0
+- **방향 A (커버리지) 2차 — INCOMPLETE (~97%)**: 잔여 3건(스타트업 Related Trends 페이지네이션·DB 브레드크럼·Top Recent Posts 페이지네이션) → 추가
+- **방향 A 3차(최종) — COMPLETE (~99%)**: 3건 폐쇄 확인 + 전 로그 재훑기 결과 잔여 구조/컨트롤/필드 갭 0. 남은 것은 OK-SAMPLED(예시값)·OK-EPHEMERAL(로딩 등)·1차 조사로만 가능한 미확인(추적 한도·멀티프로젝트 옵션·실데이터행·API 엔드포인트, 전부 ⚠️/체크리스트 표기)뿐
+
+**최종 상태: 무창작 PASS + 커버리지 COMPLETE. SKILL.md 해시 불변(2ac46006…), 락 유효.**
