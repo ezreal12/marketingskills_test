@@ -270,6 +270,12 @@
       "sourceType": "github",
       "skillPath": "skills/video/SKILL.md",
       "computedHash": "8286d39be8d86f9fc1c39b3c340cdebcf9a490f7606ffde566572baa163b1fe7"
+    },
+    "exploding-topics": {
+      "source": "local",
+      "sourceType": "local",
+      "skillPath": "skills/exploding-topics/SKILL.md",
+      "computedHash": "c836966c5ab5cf60f8fd1ae694c5a3cad653dfa260955e4521a089f592ac42db"
     }
   }
 }
