@@ -6,7 +6,6 @@ Base URL: `https://ko.semrush.com/app/exploding-topics/pro/`
 
 | Sidebar Label | URL | Notes |
 |---|---|---|
-| (ET logo) | `/pro/dashboard` | Home link |
 | Dashboard | `/pro/dashboard` | |
 | Trend Tracking | `/pro/tracking` | |
 | Trends Database | `/pro/database` | |
@@ -28,7 +27,7 @@ Base URL: `https://ko.semrush.com/app/exploding-topics/pro/`
 | Exploding Topics | ET landing page |
 | User manual | Help docs |
 | Send feedback | Feedback form |
-| Open the app settings menu | Settings (avatar icon) |
+| Open the app settings menu | Settings (gear icon) |
 
 ## Full Route Map
 
@@ -50,15 +49,11 @@ Base URL: `https://ko.semrush.com/app/exploding-topics/pro/`
 /app/exploding-topics/product/{slug}    ← product detail (from Trending Products / TikTok Insights)
 ```
 
-## Sidebar Footer
-
-- ⚠️ "Made with ❤️ by data nerds" (footer text — visual observation; not confirmed in DOM accessibility tree snapshot)
-
 ## Meta Trends Library — 9 Category Sections
 
 | Category | Description |
 |---|---|
-| Trending | Editorially curated featured meta trends |
+| Trending | Featured meta trends |
 | Technology | DevOps, fintech, SaaS tools, solar |
 | Wellness | Supplements, sleep tech, cold exposure |
 | AI | AI tools, coding, content, video |

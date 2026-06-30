@@ -81,7 +81,7 @@ Sort By options: Growth · Trend Line · Discovered Date · Highest Volume · Lo
 | Field | Type | Notes |
 |---|---|---|
 | Topic | text input | "Search for any topic" |
-| Geo | dropdown | 44 countries + Worldwide |
+| Geo | dropdown | 44 options total (Worldwide + 43 countries) |
 | Usage counter | read-only | "499/500 Analyses remaining | Refreshes in 1 day" |
 
 ### Geo filter options (44)
@@ -93,7 +93,7 @@ Worldwide · United States · Argentina · Australia · Austria · Brazil · Can
 | Topic name | text | "Matcha" |
 | Volume | number with K/M suffix | 4.09M |
 | Growth | percentage | +324% |
-| Status badge | Trending / Exploding / Peaked | "exploding" |
+| Status badge | growth-status badge (⚠️ only "exploding" observed; full value set not confirmed) | "exploding" |
 | Timeframe | dropdown button | "5 years" |
 | Channel Breakdown | 8-channel bar chart (⚠️ visual only) | — |
 | Action | "Track Topic" button | — |
@@ -289,7 +289,7 @@ Note: No tracked topics in this account — column headers confirmed from loadin
 | Volume | number with K suffix | 4.4K |
 | Growth | percentage | +99X+ |
 | Description | paragraph | — |
-| Status badge | Trending / Exploding / Peaked | "exploding" |
+| Status badge | growth-status badge (⚠️ only "exploding" observed; full value set not confirmed) | "exploding" |
 | Action | "Track Topic" button | — |
 
 ---

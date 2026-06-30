@@ -58,7 +58,7 @@ Base URL: `https://ko.semrush.com/app/exploding-topics/pro/`
    browser_click(target=<country ref>)
 ```
 
-**Usage note:** Each search costs 1 of 500 monthly analyses. Counter shown as "N/500 Analyses remaining".
+**Usage note:** Each search costs 1 of 500 Analyses. Counter reads "N/500 Analyses remaining | Refreshes in 1 day" (reset period as displayed on the page).
 
 ---
 

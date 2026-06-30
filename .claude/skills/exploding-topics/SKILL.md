@@ -1,6 +1,6 @@
 ---
 name: exploding-topics
-description: When the user wants to research exploding trends, discover trending startups or products, analyze TikTok-driven categories, explore meta trend narratives, or read curated trend reports using the Exploding Topics Pro app. Use when the user mentions "exploding topics," "trending topics," "ET Pro," "trend database," "trending startups," "trending products," "TikTok insights," "meta trends," "trend reports," or wants to explore what's growing in search volume. All interactions use the authenticated Pro app at https://ko.semrush.com/app/exploding-topics/pro/ via Playwright MCP. Never use the public marketing site explodingtopics.com.
+description: When the user wants to research exploding trends, discover trending startups or products, analyze TikTok-driven categories, explore meta trend narratives, or read weekly trend reports using the Exploding Topics Pro app. Use when the user mentions "exploding topics," "trending topics," "ET Pro," "trend database," "trending startups," "trending products," "TikTok insights," "meta trends," "trend reports," or wants to explore what's growing in search volume. All interactions use the authenticated Pro app at https://ko.semrush.com/app/exploding-topics/pro/ via Playwright MCP. Never use the public marketing site explodingtopics.com.
 metadata:
   version: 1.0.0
 ---
@@ -21,17 +21,19 @@ You are operating the authenticated **Exploding Topics Pro** app inside Semrush 
 
 See `references/pro-site-map.md` for the full URL map.
 
+Order matches the live sidebar (top to bottom):
+
 | Section | URL | Primary Use |
 |---|---|---|
 | Dashboard | `/pro/dashboard` | Overview: tracked topics, popular meta trends, latest reports |
-| Trend Tracking | `/pro/tracking` | Manage tracked topics in folders |
+| Trend Tracking | `/pro/tracking` | Manage tracked topics in projects |
 | Trends Database | `/pro/database` | Browse 1.1M+ trends across 20 categories; filter by growth/type/volatility within each category |
+| TikTok Insights `BETA` | `/pro/tiktok-insights` | Top hashtags by TikTok views and posts |
 | Trend Analysis | `/pro/search` | Deep-dive a specific keyword or topic |
 | Trending Startups | `/pro/trending-startups` | Filter funded startups by category/funding/headcount/location |
 | Trending Products | `/pro/trending-products` | Filter Amazon products with TikTok activity by revenue/BSR/price |
-| TikTok Insights | `/pro/tiktok-insights` | Top hashtags by TikTok views and posts |
 | Meta Trends | `/pro/meta-trends/library` | Macro trend narratives with sub-trend topic lists |
-| Reports Library | `/pro/reports` | Weekly curated newsletters: early-bird companies + tomorrow's products |
+| Reports Library | `/pro/reports` | Weekly newsletters: early-bird companies + tomorrow's products |
 | API Access | `/pro/api` | API pricing and upgrade contact |
 
 ## Navigation Pattern
@@ -65,12 +67,12 @@ Clicking a row navigates to the product detail page.
 
 ### Mode 5: Macro Narrative Research (Meta Trends)
 Use `/pro/meta-trends/library` to browse 9 category sections.
-Click a card → detail page at `/meta-trends/{slug}` with Background & Analysis text, Related Meta Trends (4 cards), sub-trend topic chips.
+Click a card → detail page at `/pro/meta-trends/{slug}` with Background & Analysis text, Related Meta Trends (4 cards), sub-trend topic chips.
 Click a sub-trend chip → inline panel with Volume, Growth, description, status badge, Track Topic button.
 
 ### Mode 6: Weekly Intelligence (Reports Library)
-Use `/pro/reports` to browse weekly reports (published every Monday).
-Each report: 4 topic previews. Click → `/reports/{date-id}` for full newsletter.
+Use `/pro/reports` to browse weekly reports (one new report per week; observed dates are 7 days apart).
+Each report: 4 topic previews. Click → `/pro/reports/{date-id}` for full newsletter.
 Two sections per report: "Early Bird Companies" (startups) + "Tomorrow's Products Today" (trending searches).
 
 ## Data Fields and Outputs
@@ -94,13 +96,13 @@ See `references/playwright-recipes.md` for step-by-step recipes for common tasks
 These elements are not accessible in the DOM tree — use `browser_take_screenshot` for visual confirmation:
 - Channel Breakdown bar charts (all sections with topic detail)
 - Sparkline charts (TikTok Views/Posts columns in TikTok Insights)
-- Key Indicators selected values (displayed as colored dot icons, not text)
+- Key Indicators selected values (shown visually highlighted; the selected state is not present in the DOM text)
 - Star rating icons (Avg. Reviews in Trending Products)
 - Meta Trend ring visualization (sub-trend position/size in the ring diagram)
 
 ## Export Options
 
-- **Trends Database**: "Export Topics to CSV" button
+- **Trends Database**: "Export Trend Data to CSV" button (within a category sub-view)
 - **Trending Startups**: "Export Startups to CSV" button
 - **Trending Products**: "Export Products to CSV" button
 - **TikTok Insights**: "Export TikTok Insights to CSV" button
@@ -109,8 +111,8 @@ These elements are not accessible in the DOM tree — use `browser_take_screensh
 
 ## Plan Limits
 
-- Trend Analysis (search): 500 searches/month (shown as counter on page)
-- Trend Tracking: limited by plan tier
+- Trend Analysis (search): 500 Analyses; on-page counter reads "N/500 Analyses remaining | Refreshes in 1 day"
+- Trend Tracking: tracking limit is not shown in the UI (limit value unconfirmed)
 - API: not included in base Pro plan — requires add-on package
 
 ## Related Skills

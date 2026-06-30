@@ -12,7 +12,7 @@ All data captured from live Pro app via Playwright MCP on 2026-06-30.
 | "Search Trends Database" textbox | Search across all categories |
 | Category cards (20 categories) | Click to enter category sub-view |
 
-### Category Sub-View (e.g. /database/business-topics)
+### Category Sub-View (URL pattern: /app/exploding-topics/{category}-topics — e.g. /app/exploding-topics/business-topics)
 
 #### Action Buttons
 | Button | Function |
@@ -42,24 +42,27 @@ All data captured from live Pro app via Playwright MCP on 2026-06-30.
 ### Action Buttons
 | Button | Function |
 |---|---|
-| Track Topic | Add to Trend Tracking |
-| Export To CSV | Export topic data |
+| Track Topic | Add the main result topic to Trend Tracking |
+| Export Related Trends Data | Export the Related Trends table (in the Related Trends section) |
+
+Note: the `/pro/search` result has no standalone "Export To CSV" on the main card — only "Track Topic". The only export here is "Export Related Trends Data".
 
 ---
 
 ## Topic Detail (/topic/{slug})
 
 ### Header Buttons
-| Button | ref (example) | Function |
-|---|---|---|
-| Export To CSV | f86e1539 | Download topic data |
-| Track Topic | f86e1541 | Add to tracking |
+| Button | Function |
+|---|---|
+| Export To CSV | Download topic data |
+| Startup Details | Link → `/app/exploding-topics/startup/{slug}` (⚠️ observed on one topic; not confirmed whether it appears on all topics) |
+| Track Topic | Add to tracking |
 
 ### Chart Controls
 | Control | Options |
 |---|---|
-| Timeframe buttons | 3mo · 6mo · 1yr · 2yr · 5yr · 10yr · 15yr |
-| Forecast toggle | ON/OFF checkbox |
+| Timeframe dropdown | "5 years" (default) — ⚠️ full option list not captured for this page |
+| Forecast toggle | ON/OFF checkbox (default ON) |
 
 ### Key Indicators (read-only labels, values are visual — ⚠️)
 | Indicator | Possible Values |
@@ -105,7 +108,7 @@ All data captured from live Pro app via Playwright MCP on 2026-06-30.
 | Growth | all | all · Peaked · Regular · Exploding |
 | Volume | all | all · Low (10–1,000) · Medium (1,001–10,000) · High (10,001–100,000) · Very High (101,000+) |
 | TOTAL FUNDING | all | All · Below $100K · $100K–$1M · $1M–$10M · $10M–$100M · Over $100M |
-| LATEST ROUND | all | All + 24 types: Angel · Bootstrapped · Pre Seed · Seed · Series A–H · Convertible Note · Corporate Round · Crowdfunding · Debt Financing · Grant · Initial Coin Offering · Non Equity Assistance · Post IPO Debt · Private Equity · Public · Venture Round · Acquired |
+| LATEST ROUND | all | All + 24 types: Angel · Bootstrapped · Pre Seed · Seed · Series A–H · Convertable Note (app's spelling) · Corporate Round · Crowdfunding · Debt Financing · Grant · Initial Coin Offering · Non Equity Assistance · Post IPO Debt · Private Equity · Public · Venture Round · Acquired |
 | NO. EMPLOYEES | all | All · 1–10 · 11–50 · 51–100 · 101–250 · 251–500 · 501–1,000 · 1,001–5,000 · 5,001–10,000 · 10,000+ |
 | LOCATION | all | All · Africa · Asia · Europe · North America · Oceania · South America |
 
@@ -209,7 +212,7 @@ Note: Star rating icons are img elements — star count identified via URL slug 
 ### Navigation Controls
 | Element | Function |
 |---|---|
-| All Meta Trends link | Navigate to `/pro/meta-trends/library` |
+| All Meta Trends link (on library page) | Navigate to `/pro/meta-trends` (bare path) |
 | Category section cards | Browse by Trending/Technology/Wellness/AI/Beauty/B2B/Food and Beverage/DTC/All Meta Trends |
 | "View Analysis" on each card | Navigate to `/pro/meta-trends/{slug}` |
 

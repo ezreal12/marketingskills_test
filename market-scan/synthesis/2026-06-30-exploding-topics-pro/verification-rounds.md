@@ -121,6 +121,33 @@
 ### 라운드 3 — PASS (꼬리표 0개)
 - SKILL.md line 10 정정: `/pro/` → `https://ko.semrush.com/app/exploding-topics/` (detail 경로 명시)
 - SHA256 재계산: `fcabe67a8820c64b7ad006850ea52751d4c49c7732e9a75d9758c92c27b16f73`
-- 양쪽 skills-lock.json 동기화 확인
-- 신규 모순 없음 확인
-- 메울 수 있는 결함 0개
+- 양쪽 skills-lock.json 동기화 확인 / 신규 모순 없음 / 메울 수 있는 결함 0개
+- ⚠️ 주의: 이 PASS는 이후 Opus 재검토(R4~)에서 **추가 결함 20건**이 발견되어, "PASS 1회 ≠ 무결함"의 사례가 됨. 검증 해상도가 라운드마다 상승.
+
+---
+
+## P6 재검토 (Opus 4.8, 커밋 9cfffa3 이후 신선한 눈 재감사)
+
+직전 R3 PASS·커밋 후 모델 전환(Opus). 사용자 "결과물 문제 검토" 요청에 따라 전 파일을 글자 단위로 재대조. 검증 해상도를 "잔 글자(ref·라벨·개수·형용사 1단어)"까지 끌어올림.
+
+### 라운드 4 — FAIL (자가 재검토 4건 + 전수 훑기 7건)
+- 자가 재검토 4건: `/database/business-topics` URL 창작 / "Export Topics to CSV" 버튼명 창작 / Mode 5·6 `/pro/` 누락 / "매주 월요일" 미출처 단정 → 수정
+- 전수 훑기 7건: Topic Detail 버튼 ref 2개 오기재(f86e1539/f86e1541) → ref 열 전량 제거(세션 휘발성) / Trend Analysis "Export To CSV" 창작 → "Export Related Trends Data" / Geo "44 countries+Worldwide" 과다집계 → "44 total(Worldwide+43국)" / 상태배지 "Trending/Exploding/Peaked" 추론 → ⚠️ "exploding만 관측" / SKILL 섹션 표 순서(TikTok 4번째) / "Convertible"→"Convertable Note"(앱 철자)
+
+### 라운드 5 — FAIL (3건)
+- "500 searches/month" 미출처(로그=" Refreshes in 1 day") → 정정 / "colored dot icons" 시각형태 창작 → "highlighted, DOM 미반영" / "limited by plan tier" 단정 → "UI 미표시(미확인)"
+
+### 라운드 6 — FAIL (6건)
+- R5 "monthly" 수정 불완전(방어절에 "monthly" 재유입) → 완전 제거 / 설정버튼 "avatar icon" → "gear icon"(로그 기어) / 사이드바 "(ET logo)→/pro/dashboard" 행 미검증 → 삭제 / Meta Trends Library "All Meta Trends" 링크 `/library` → bare `/pro/meta-trends`(로그 642) / Topic Detail Timeframe 7옵션 열거(미확인) → "5 years"+⚠️ / 푸터 "data nerds" 로그 미추적 → 삭제
+
+### 라운드 7 — FAIL (3건)
+- SKILL "folders" → 앱 용어 "projects"(reference와도 불일치) / site-map "Editorially curated" 미출처 → "Featured" / Startup Details "(maps to a startup)" 미검증 가정 → ⚠️ 태그
+- (후속 자가 보강: description·Reports 행의 "curated" 2곳도 선제 제거)
+
+### 라운드 8 — PASS (꼬리표 0개)
+- 위 모든 수정 확인 + 전 파일 전수 훑기(ref 0개, 모든 개수·가격·URL·필터옵션 로그 일치, 모든 ⚠️ 적정)
+- SHA256: `2ac46006d51337c38e34b7db2c670d0602c6678a9d6debb6301a9ecf25fa55b2`
+- 양쪽 lock 바이트 동일 / SKILL↔reference 모순 0 / **메울 수 있는 결함 0개**
+- 잔여 미확인(추적 한도·멀티프로젝트 옵션·실추적 데이터행·API 엔드포인트)은 빈 계정으로 데스크 불가 → ⚠️/체크리스트로 정직 표기, §4-3상 비차단
+
+**P6 재검토 누계: 자가 4 + R4(7) + R5(3) + R6(6) + R7(3) + 선제 2 = 25개 항목 정정 후 R8 클린 PASS**

@@ -119,7 +119,7 @@
       "source": "local",
       "sourceType": "local",
       "skillPath": ".claude/skills/exploding-topics/SKILL.md",
-      "computedHash": "fcabe67a8820c64b7ad006850ea52751d4c49c7732e9a75d9758c92c27b16f73"
+      "computedHash": "2ac46006d51337c38e34b7db2c670d0602c6678a9d6debb6301a9ecf25fa55b2"
     },
     "free-tools": {
       "source": "coreyhaines31/marketingskills",
