@@ -1,0 +1,69 @@
+# Exploding Topics Pro — Site Map
+
+Base URL: `https://ko.semrush.com/app/exploding-topics/pro/`
+
+## Sidebar Navigation (all sections)
+
+| Sidebar Label | URL | Notes |
+|---|---|---|
+| (ET logo) | `/pro/dashboard` | Home link |
+| Dashboard | `/pro/dashboard` | |
+| Trend Tracking | `/pro/tracking` | |
+| Trends Database | `/pro/database` | |
+| TikTok Insights BETA | `/pro/tiktok-insights` | BETA badge |
+| Trend Analysis | `/pro/search` | |
+| Trending Startups | `/pro/trending-startups` | |
+| Trending Products | `/pro/trending-products` | |
+| Meta Trends | `/pro/meta-trends/library` | |
+| Reports Library | `/pro/reports` | |
+| API Access | `/pro/api` | |
+
+## Global Header (Semrush wrapper)
+
+| Element | Action |
+|---|---|
+| Go to Semrush home | semrush.com |
+| My apps | Semrush App Center |
+| Store | App store |
+| Exploding Topics | ET landing page |
+| User manual | Help docs |
+| Send feedback | Feedback form |
+| Open the app settings menu | Settings (avatar icon) |
+
+## Full Route Map
+
+```
+/pro/dashboard
+/pro/tracking
+/pro/database
+/pro/search
+/pro/tiktok-insights
+/pro/trending-startups
+/pro/trending-products
+/pro/meta-trends/library
+/pro/meta-trends/{slug}          ← individual meta trend detail
+/pro/reports
+/pro/reports/{date-id}           ← individual report (e.g. /pro/reports/23-jun-2026-MJWF6D)
+/pro/api
+/app/exploding-topics/topic/{slug}      ← topic detail (from Database/Search)
+/app/exploding-topics/startup/{slug}    ← startup detail (from Trending Startups)
+/app/exploding-topics/product/{slug}    ← product detail (from Trending Products / TikTok Insights)
+```
+
+## Sidebar Footer
+
+- ⚠️ "Made with ❤️ by data nerds" (footer text — visual observation; not confirmed in DOM accessibility tree snapshot)
+
+## Meta Trends Library — 9 Category Sections
+
+| Category | Description |
+|---|---|
+| Trending | Editorially curated featured meta trends |
+| Technology | DevOps, fintech, SaaS tools, solar |
+| Wellness | Supplements, sleep tech, cold exposure |
+| AI | AI tools, coding, content, video |
+| Beauty | Skincare, hair care, nails |
+| B2B | Construction, SaaS management, cybersecurity |
+| Food and Beverage | Functional beverages, snacks, coffee alternatives |
+| DTC | Social-media-first brands, secondhand, DTC products |
+| All Meta Trends | Cross-category mix of additional meta trends |
