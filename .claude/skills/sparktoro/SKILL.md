@@ -1,8 +1,8 @@
 ---
 name: sparktoro
-description: When the user wants to research an online audience — what websites, podcasts, YouTube channels, subreddits, and social accounts they engage with; their search keywords and AI-prompt topics; their demographics; and their preferred social/search/AI platforms — using the authenticated SparkToro app. Use when the user mentions "SparkToro," "audience research," "audience intelligence," "where does my audience hang out," "what does my audience read/watch/listen to," "audience affinities," "audience demographics for personas," "find podcasts/YouTube channels/subreddits for an audience," "press & media outreach targets," "AI prompt topics," "search keywords my audience uses," or wants to turn audience data into marketing actions. All interactions use the authenticated app at https://sparktoro.com/product/ via Playwright MCP. Never use the public marketing pages for data.
+description: When the user wants to research an online audience — what websites, podcasts, YouTube channels, subreddits, and social accounts they engage with; their search keywords and AI-prompt topics; their demographics; and their preferred social/search/AI platforms — using authenticated SparkToro. Use when the user mentions "SparkToro," "audience research," "audience intelligence," "where does my audience hang out," "what does my audience read/watch/listen to," "audience affinities," "audience demographics for personas," "find podcasts/YouTube channels/subreddits for an audience," "press & media outreach targets," "AI prompt topics," "search keywords my audience uses," or wants to turn audience data into marketing actions. Data retrieval uses the **SparkToro MCP server** (primary); the authenticated app at https://sparktoro.com/product/ via Playwright MCP is the **fallback** for the few app-only features (Lists, Projects, Hidden Gems, Skills & Education, email Import). Never use the public marketing pages for data.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # SparkToro App
@@ -11,14 +11,30 @@ You are operating the authenticated **SparkToro** audience-research app. SparkTo
 
 Data comes from three sources (cited in tooltips): **anonymized clickstream** (Datos' 10M+ worldwide device panel), **Google SERPs** (MarketMuse SERP data for keyword Volume/CPC), and **public social profiles**. Domain Authority is Moz's; TAM is built from external sources (e.g. LinkedIn Workforce Insights, Deloitte, IBISWorld), cited per report.
 
+## Primary Interface: SparkToro MCP (use this first)
+
+**Default to the SparkToro MCP server for all data retrieval.** It returns structured JSON
+directly — no browser, no snapshots, no DOM scraping, no CSV export, no visual-only guesswork.
+It also creates reports. Requires a paid plan (Personal $50/mo and up); auth is OAuth 2.1 (no API key).
+
+- Endpoint `https://mcp.sparktoro.com/mcp`; tools appear as `mcp__sparktoro__<tool>`.
+- The 16 tools, the full page→tool map, and setup/OAuth steps: **`references/mcp-tools.md`**.
+- If the `sparktoro` MCP tools are not available in the session, tell the user to connect once
+  (`claude mcp add sparktoro https://mcp.sparktoro.com/mcp --transport http` → `claude mcp connect sparktoro`),
+  then fall back to Playwright in the meantime.
+
+**Use the Playwright fallback (below) only for what the MCP cannot do**: Lists, Projects,
+Hidden Gems sub-views, Demographics → Skills & Education, email-list Import, and the in-app
+Take Action UI. See the ❌ rows in `references/mcp-tools.md`.
+
 ## Critical Constraints
 
-- **URL boundary**: Stay within `https://sparktoro.com/product/`. App sections: `/product/audience/new`, `/product/lists`, `/product/projects`, `/product/hub`. Reports: `/product/report/{reportId}/{section}`. Account: `/account/*`, `/user/settings`. Never rely on the public marketing pages (`/product`, `/pricing`, `/api`) for audience data — they are sales pages.
-- **Browser tool**: Use **Playwright MCP only** (`mcp__playwright__browser_*`). Do not use browsermcp.
-- **Credentials**: Never enter credentials. The persistent profile at `.playwright-mcp/profile` (relative to the project root) maintains the session. If a page shows the login form (`/account/login`), stop and ask the user to log in — login is theirs to perform.
-- **Report generation costs quota**: Creating a report decrements the plan's report quota (Free = 3 per period). Do NOT click "Create Report" unless the user explicitly asked to generate a new report. To explore the UI/data, use the always-free example reports in the Help Hub (see `references/site-map.md`).
-- **Take Action costs credits**: Generating a Take Action result spends a free-action credit. Opening the action's input form does NOT spend a credit (confirmed: counter unchanged after opening). Only the final "Take Action" generation spends one. Don't generate unless asked.
-- **Snapshot files**: Save snapshots with `filename=` when content will be cited later. Most chart values (gender %, age %, usage %, affinity scores) ARE present in the DOM accessibility tree — only sparklines and bar/donut geometry are visual-only (see Visual-Only Elements).
+- **Interface order**: MCP first (`mcp__sparktoro__*`); Playwright (`mcp__playwright__browser_*`) only for the app-only features listed above. Do not use browsermcp.
+- **Report generation costs quota**: `create_report` (MCP) and clicking "Create Report" (browser) both decrement the plan's report quota (Personal = 4/mo, Free = 3). Do NOT create a report unless the user explicitly asked. To explore data without spending quota, use the always-free example reports in the Help Hub (see `references/site-map.md`).
+- **Take Action costs credits (browser only)**: Generating a Take Action result in-app spends a credit and is Business+ only. The MCP has no Take-Action tool — instead pull the data via MCP and generate the marketing action yourself (see Mode 6). Don't generate the in-app version unless asked.
+- **Playwright fallback — URL boundary**: Stay within `https://sparktoro.com/product/`. Reports: `/product/report/{reportId}/{section}`; Account: `/account/*`. Never rely on the public marketing pages (`/product`, `/pricing`, `/api`) for audience data — they are sales pages.
+- **Playwright fallback — credentials**: Never enter credentials. The persistent profile at `.playwright-mcp/profile` maintains the session. If `/account/login` appears, stop and ask the user to log in — login is theirs to perform. (MCP handles its own OAuth separately.)
+- **Playwright fallback — snapshot files**: Save snapshots with `filename=` when content will be cited. Most chart values ARE in the DOM accessibility tree; only sparklines and bar/donut geometry are visual-only (see Visual-Only Elements).
 
 ## App Sections
 
@@ -51,8 +67,17 @@ A generated report (`/product/report/{reportId}/...`) has 8 top tabs. Five are d
 
 The report-name button (next to the "Audience Research" heading) opens a **Rename Report** modal — it does not switch reports. See `references/site-map.md` for every sub-page URL.
 
-## Navigation Pattern
+## Access Pattern
 
+**Primary (MCP):**
+```
+1. list_reports (or create_report → get_report_status) to get a report_id
+2. call the section tool(s) you need, e.g. get_demographics / get_websites / get_prompts (report_id=...)
+3. read the returned JSON directly — values are typed, no scraping
+```
+
+**Fallback (Playwright)** — only for the app-only features (Lists, Projects, Hidden Gems,
+Skills & Education, Import, Take Action UI):
 ```
 1. browser_navigate(url)   → some pages stream data; wait/poll if "Loading…" persists
 2. browser_snapshot(filename=...) → save to working dir
@@ -65,39 +90,57 @@ Tooltips (the ⓘ icon on every column header) carry SparkToro's exact metric de
 
 ## Modes of Operation
 
-### Mode 1: Create an Audience Report (Audience Research)
-`/product/audience/new`. Two modes via the Describe | Import toggle:
-- **Describe**: natural-language box (max 500 chars) + Location dropdown (United States / United Kingdom / Canada) → "Create Report" (spends 1 report from quota).
-- **Import**: upload a single-column CSV of 5,000–10,000 emails. **Agency plan only**; lower plans run in test mode (validates the file, no report).
+Each mode leads with the **MCP tool** (primary). The Playwright path is the fallback, used only
+where noted. Full tool reference + page→tool map: `references/mcp-tools.md`.
+
+### Mode 1: Create an Audience Report
+- **MCP**: `create_report(description)` → returns `report_id`; poll `get_report_status` until ready.
+  Spends 1 report from quota — only call when the user explicitly asked. `list_reports` to reuse
+  an existing report instead. (⚠️ Location targeting param not yet confirmed on the MCP tool.)
+- **Fallback (Playwright)**: `/product/audience/new`, Describe box (max 500 chars) + Location dropdown → "Create Report".
+- **Import mode** (single-column CSV of 5,000–10,000 emails, **Agency only**) has no MCP tool → Playwright only.
 
 ### Mode 2: Read Demographics (personas)
-`/product/report/{id}/demographics/*` + `/bio-keywords`. Geography, Gender & Age, Job & Salary, Skills & Education are chart pages (values in DOM); Bio/Profile Terms is a keyword table. "Export Demographic Data" on each.
+- **MCP**: `get_demographics(report_id)` → age, gender, seniority, company size, salary, location;
+  `get_tam` → market size; `get_bio_keywords` → self-description terms.
+- **Fallback (Playwright)**: **Skills & Education** (`/demographics/education`) is NOT covered by
+  `get_demographics` fields → read it via browser at `/product/report/{id}/demographics/education`.
 
 ### Mode 3: Platform Preferences (social/search/AI strategy)
-`/product/report/{id}/{networks|ai|productivity|entertainment|lifestyle|finance|sports|ecommerce}`. Each shows a "{Audience} vs US Average" bar chart and a 3-column table: **Audience Usage · US Avg Usage · Audience vs US Avg**. "View History" per row opens a usage-over-time line chart. Chart Customizations + Add To Graph + Export .csv.
+- **MCP**: `get_networks(report_id)` → most-active social networks; `get_apps(report_id)` → apps used.
+- **Fallback (Playwright)**: if you need the full **"vs US Average"** comparison table, the 8-category
+  split (Search & AI / Entertainment / Lifestyle / Finance / Sports / E-commerce), or the per-row
+  **View History** timeseries, those are not confirmed on the MCP tools — read the platform pages in-app.
 
 ### Mode 4: Affinity Targets (websites, YouTube, podcasts, subreddits, social)
-- Websites (`/websites`, `/websites-gems`, `/press`, `/websites-broad`): Affinity · Traffic · Domain Authority · Change in Affinity.
-- YouTube (`/youtube`): Affinity · Subscribers · Avg # of Views · Last Video.
-- Podcasts (`/podcasts`): Affinity · # of Episodes · Last Podcast.
-- Social (`/social`, `/social-gems`): Affinity · SparkScore · Est. Social Followers.
-- Reddit (`/reddit/subreddits`): Affinity · Members.
-"Hidden Gems" = high-reach but lower-affinity (easier-to-win) targets; "Press & Media" = news outlets for PR.
+- **MCP**: `get_websites` (sites read), `get_press` (news outlets for PR), `get_youtube`,
+  `get_new_podcasts`, `get_social` (accounts followed), `get_reddit` (subreddits).
+- **Fallback (Playwright)**: **Hidden Gems** (`/websites-gems`, `/social-gems`) — high-reach,
+  lower-affinity, easier-to-win targets — have no dedicated MCP tool → read in-app.
 
 ### Mode 5: Search & AI Demand (SEO / AIO / content)
-- Keywords (`/keywords`): Affinity · Volume · CPC · Volume History, with per-keyword search links across Google/LinkedIn/Reddit/etc.
-- AI Prompt Topics (`/prompts`): Topic · Affinity · "Example Prompts" (modal of 5 real example prompts users type into ChatGPT/Google AI/Claude). Copy All / Export .csv.
+- **MCP**: `get_keywords(report_id)` → search keywords; `get_prompts(report_id)` → AI-prompt topics.
+- **Fallback (Playwright)**: if you specifically need Keyword **Volume/CPC/Volume-History** columns or
+  the **Example Prompts** modal text and they are absent from the MCP JSON, read `/keywords` / `/prompts` in-app.
 
 ### Mode 6: Turn Data into Actions (Take Action)
-`/product/report/{id}/take-action`. 6 categories of AI-powered actions (Branding & Positioning, Content Creation, CRO, Social Media Marketing, PR & Media Outreach, Search Engine & AI Tool Visibility). Click an action → fill its input form → "Take Action" generates (spends 1 free-action credit). Favorite actions with the star icon. See `references/data-fields.md` for every action.
+- **No MCP tool.** The in-app Take Action generator is Business+ only. Instead, pull the relevant data
+  via the MCP tools above and **generate the marketing action yourself** (branding/positioning, content,
+  CRO, social, PR outreach, SEO/AI visibility) — this is what SparkToro's Take Action does internally.
+  For copy/PR/content, hand off to the related skills below.
+- **Fallback (Playwright)**: only if the user is on Business+ and explicitly wants the in-app generator
+  (`/product/report/{id}/take-action`; generating spends a credit).
 
 ### Mode 7: Save & Organize (Lists, Projects)
-- Lists (`/product/lists`): save websites/keywords/channels/etc. across reports; "Get Contact Info" for outreach; share with team. "Create List" → name → save.
-- Projects (`/product/projects`): folder reports. "New" → name + optional description + color.
+- **No MCP tool** beyond `list_reports`. **Playwright only**:
+  - Lists (`/product/lists`): save websites/keywords/channels across reports; "Get Contact Info" for outreach; share with team.
+  - Projects (`/product/projects`): folder reports ("New" → name + optional description + color).
 
 ## Data Fields and Outputs
 
-See `references/data-fields.md` for every page's exact columns, formats, real example values, and tooltip definitions.
+See `references/mcp-tools.md` for the MCP tool list and the page→tool map. See `references/data-fields.md`
+for every page's exact columns, formats, real example values, and tooltip definitions — these describe
+the data whether it arrives as MCP JSON or is read from the app.
 
 Key metrics (all 0–100 Affinity scores estimate "% of the searched-for audience likely to use/visit"):
 - **Affinity** — likelihood the audience uses/visits/searches a given property (0–100).
@@ -111,13 +154,16 @@ Key metrics (all 0–100 Affinity scores estimate "% of the searched-for audienc
 
 See `references/buttons-and-filters.md` for every control: Chart Customizations menu, Add to List / Add To Graph, View History modal, Compare-Affinity date selector, Example Prompts modal, Rename Report / Create List / Create Project modals, Export options, and the account menu.
 
-## Playwright Recipes
+## Playwright Recipes (Fallback)
 
-See `references/playwright-recipes.md` for step-by-step recipes (read a full report, hover tooltips, export, capture charts, run a Take Action, build a list).
+Use these only for the app-only features (Lists, Projects, Hidden Gems, Skills & Education, Import,
+Take Action UI) or when the MCP is not yet connected. See `references/playwright-recipes.md` for
+step-by-step recipes (read a full report, hover tooltips, export, capture charts, run a Take Action, build a list).
 
-## Visual-Only Elements (⚠️)
+## Visual-Only Elements (⚠️ Playwright path only)
 
-Unlike many dashboards, SparkToro puts most numeric values in the DOM (gender %, age %, salary %, platform usage %, affinity scores, the +/-% difference labels on platform bar charts — all readable in `browser_snapshot`). The genuinely visual-only elements are:
+Irrelevant on the MCP path (values arrive typed in JSON). When using the Playwright fallback:
+SparkToro puts most numeric values in the DOM (gender %, age %, salary %, platform usage %, affinity scores, the +/-% difference labels on platform bar charts — all readable in `browser_snapshot`). The genuinely visual-only elements are:
 - **Sparkline charts** — "Volume History" column (Keywords/Bio Keywords) and similar mini-trend cells.
 - **Bar/donut/line chart geometry** — the bars/arcs/lines themselves are `img`; rely on the DOM text labels beside them. For a clean visual, use `browser_take_screenshot`.
 - **Platform/social/site favicon images** — `img` without useful alt; the linked name/URL is in the DOM.
