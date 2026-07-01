@@ -22,7 +22,7 @@ All navigation stays within `https://ko.semrush.com/app/exploding-topics/` (app 
 - **Browser tool**: Use **Playwright MCP only** (`mcp__playwright__browser_*`). Do not use browsermcp.
 - **Out of scope**: The ET **API** and **paid third-party tools** (Glimpse, TickerTrends, Jungle Scout, etc.) are NOT used — we drive the browser only. External demand checks (§7) use free web research via `WebSearch`/subagents, never a paid ET add-on.
 - **Read via snapshot, not CSV**: Primary reading is `browser_snapshot` of the on-screen table. Playwright file downloads are unreliable to re-read, so CSV export is a fallback only. Narrow rows with UI filters first, then read only the columns you need.
-- **Credentials**: Never enter credentials. The persistent profile at `/home/siusiu/.playwright-mcp/profile` maintains the session.
+- **Credentials**: Never enter credentials. The persistent profile at `.playwright-mcp/profile` (relative to the project root) maintains the session.
 - **Cross-origin iframe**: The Pro app content lives in a cross-origin iframe. `browser_snapshot` reads it transparently.
 - **Snapshot files**: Always save snapshots with `filename=` when content will be cited. Inline snapshots are not verifiable.
 - **Rule 5 (file backup + progress log)**: Every scan must (a) append each page's raw reading to a session `raw/` file as you go, and (b) update a session progress log at each step. Context is volatile — memory-only results are treated as untrustworthy.

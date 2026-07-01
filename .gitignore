@@ -1,7 +1,11 @@
 # 로컬 전용 권한 설정 (머신마다 다름, 버전 관리 제외)
 .claude/settings.local.json
 
+# Playwright MCP 영구 프로필 (로그인 쿠키/토큰 — 머신·계정별, 절대 커밋 금지)
+.playwright-mcp/
+
 # OS / 에디터 잡파일
 .DS_Store
 *.swp
 *~
+.tokensave

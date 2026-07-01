@@ -18,7 +18,7 @@
         "--browser",
         "chrome",
         "--user-data-dir",
-        "/home/siusiu/.playwright-mcp/profile",
+        ".playwright-mcp/profile",
         "--viewport-size",
         "1920x1080"
       ],

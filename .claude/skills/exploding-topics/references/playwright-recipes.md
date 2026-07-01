@@ -1,6 +1,6 @@
 # Exploding Topics Pro — Playwright MCP Recipes
 
-All recipes use `mcp__playwright__browser_*` tools with persistent profile at `/home/siusiu/.playwright-mcp/profile`.
+All recipes use `mcp__playwright__browser_*` tools with persistent profile at `.playwright-mcp/profile` (relative to the project root).
 Base URL: `https://ko.semrush.com/app/exploding-topics/pro/`
 
 ---

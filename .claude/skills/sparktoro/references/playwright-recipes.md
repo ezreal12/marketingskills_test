@@ -1,6 +1,6 @@
 # SparkToro — Playwright MCP Recipes
 
-All recipes use `mcp__playwright__browser_*` tools with the persistent profile at `/home/siusiu/.playwright-mcp/profile`.
+All recipes use `mcp__playwright__browser_*` tools with the persistent profile at `.playwright-mcp/profile` (relative to the project root).
 Base URL: `https://sparktoro.com/product/`. Report base: `https://sparktoro.com/product/report/{id}/`.
 
 ---
@@ -20,7 +20,7 @@ Base URL: `https://sparktoro.com/product/`. Report base: `https://sparktoro.com/
 If `browser_navigate` errors with "Browser is already in use … profile", a stale lock exists:
 ```
 1. Remove the singleton lock files in the profile dir:
-   rm -f /home/siusiu/.playwright-mcp/profile/SingletonCookie /home/siusiu/.playwright-mcp/profile/SingletonLock
+   rm -f .playwright-mcp/profile/SingletonCookie .playwright-mcp/profile/SingletonLock
 2. Retry browser_navigate.
 ```
 
