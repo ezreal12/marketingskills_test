@@ -256,6 +256,8 @@ Note: No tracked topics in this account — column headers confirmed from loadin
 | Timeframe | button | 5 years |
 | Forecast | checkbox | ON |
 
+> **⛔ OUT OF SCOPE — the three "TikTok Insights ADD-ON tab" blocks below.** This is a paid add-on ($59/mo) and is NOT used (see SKILL.md constraints). Recorded for reference completeness — do not click the tab or operate it. (The free standalone `/pro/tiktok-insights` section further below IS in scope.)
+
 **TikTok Insights ADD-ON tab — BETA banner:**
 "TikTok Insights is currently in beta — features may evolve as we improve the experience."
 
@@ -345,6 +347,8 @@ Note: No tracked topics in this account — column headers confirmed from loadin
 ---
 
 ## API Access (/pro/api)
+
+> **⛔ OUT OF SCOPE.** This skill uses Playwright MCP only and does not use the ET API. The pricing below is recorded for reference completeness — do not act on it or drive an upgrade flow.
 
 ### Pricing tiers
 | Tier | Price | Type | Includes |

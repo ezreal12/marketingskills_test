@@ -1,0 +1,846 @@
+- generic [ref=f108e1]:
+  - generic [ref=f108e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f108e4]
+    - generic [ref=f108e5]:
+      - main [ref=f108e6]:
+        - generic [ref=f108e8]:
+          - generic [ref=f108e10]:
+            - generic [ref=f108e11]:
+              - link "Go to Semrush home" [ref=f108e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f108e13]
+              - navigation [ref=f108e15]:
+                - link "My apps" [ref=f108e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f108e18]: My apps
+                - link "Store" [ref=f108e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f108e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f108e22]:
+              - link "Exploding Topics" [ref=f108e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f108e25]: Exploding Topics
+            - generic [ref=f108e26]:
+              - link "User manual" [ref=f108e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f108e28]:
+                  - img
+                  - generic [ref=f108e29]: User manual
+              - button "Send feedback" [ref=f108e30] [cursor=pointer]:
+                - generic [ref=f108e31]:
+                  - img
+                  - generic [ref=f108e32]: Send feedback
+              - button "Open the app settings menu" [ref=f108e33] [cursor=pointer]:
+                - img [ref=f108e35]
+          - iframe [active] [ref=f108e38]:
+            - generic [ref=f109e81]:
+              - generic [ref=f109e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f109e83]:
+                  - link [ref=f109e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f109e85]
+                  - link "Dashboard" [ref=f109e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f109e105]
+                    - generic [ref=f109e109]: Dashboard
+                  - link "Trend Tracking" [ref=f109e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f109e112]
+                    - generic [ref=f109e120]: Trend Tracking
+                  - link "Trends Database" [ref=f109e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f109e123]
+                    - generic [ref=f109e128]: Trends Database
+                    - img [ref=f109e129]
+                  - link "TikTok Insights BETA" [ref=f109e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f109e133]
+                    - generic [ref=f109e137]: TikTok Insights
+                    - generic [ref=f109e138]: BETA
+                  - link "Trend Analysis" [ref=f109e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f109e141]
+                    - generic [ref=f109e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f109e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f109e148]
+                    - generic [ref=f109e151]: Trending Startups
+                  - link "Trending Products" [ref=f109e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f109e154]
+                    - generic [ref=f109e161]: Trending Products
+                  - link "Meta Trends" [ref=f109e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f109e164]
+                    - generic [ref=f109e168]: Meta Trends
+                  - link "Reports Library" [ref=f109e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f109e171]
+                    - generic [ref=f109e178]: Reports Library
+                  - link "API Access" [ref=f109e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f109e181]
+                    - generic [ref=f109e185]: API Access
+              - generic [ref=f109e186]:
+                - generic [ref=f109e187]:
+                  - link "Database" [ref=f109e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f109e189]: /
+                  - generic [ref=f109e190]: Technology
+                - generic [ref=f109e191]:
+                  - generic [ref=f109e192]: Technology Topics
+                  - button "Export Trend Data to CSV" [ref=f109e194] [cursor=pointer]:
+                    - img [ref=f109e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f109e199]:
+                  - generic [ref=f109e200]:
+                    - generic [ref=f109e201]: Sort By
+                    - generic [ref=f109e206] [cursor=pointer]:
+                      - generic [ref=f109e207]: Growth
+                      - img [ref=f109e208]
+                  - generic [ref=f109e210]:
+                    - generic [ref=f109e211]: Timeframe
+                    - generic [ref=f109e216] [cursor=pointer]:
+                      - generic [ref=f109e217]: 5 years
+                      - img [ref=f109e218]
+                  - generic [ref=f109e220]:
+                    - generic [ref=f109e221]: Growth
+                    - generic [ref=f109e226] [cursor=pointer]:
+                      - generic [ref=f109e227]: all
+                      - img [ref=f109e228]
+                  - generic [ref=f109e230]:
+                    - generic [ref=f109e231]: Type
+                    - generic [ref=f109e236] [cursor=pointer]:
+                      - generic [ref=f109e237]: non-brands
+                      - img [ref=f109e238]
+                  - generic [ref=f109e240]:
+                    - generic [ref=f109e241]: Volatility
+                    - generic [ref=f109e246] [cursor=pointer]:
+                      - generic [ref=f109e247]: Volatile + Stable
+                      - img [ref=f109e248]
+                - generic [ref=f109e251]:
+                  - link "AI Biomedical Research 20 Volume +99X+ Growth AI biomedical research refers to the use of artificial intelligence to analyze complex biological and medical data to advance understanding of diseases, drug development, and human health. AI techniques such as machine learning and deep learning are employed to identify patterns, generate hypotheses, and accelerate discoveries in genomics, proteomics, pathology, and other biomedical fields. AI biomedical research is primarily targeted at academic institutions, pharmaceutical companies, and biotechnology firms seeking to enhance research efficiency and innovation in life sciences. Track Topic" [ref=f109e1019] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-biomedical-research
+                    - link "AI Biomedical Research 20 Volume +99X+ Growth AI biomedical research refers to the use of artificial intelligence to analyze complex biological and medical data to advance understanding of diseases, drug development, and human health. AI techniques such as machine learning and deep learning are employed to identify patterns, generate hypotheses, and accelerate discoveries in genomics, proteomics, pathology, and other biomedical fields. AI biomedical research is primarily targeted at academic institutions, pharmaceutical companies, and biotechnology firms seeking to enhance research efficiency and innovation in life sciences. Track Topic" [ref=f109e1020]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-biomedical-research
+                      - generic [ref=f109e1021]:
+                        - generic [ref=f109e1022]:
+                          - generic [ref=f109e1024]: AI Biomedical Research
+                          - generic [ref=f109e1027]:
+                            - generic [ref=f109e1028]:
+                              - generic [ref=f109e1029]: "20"
+                              - generic [ref=f109e1030]: Volume
+                            - generic [ref=f109e1031]:
+                              - generic [ref=f109e1032]: +99X+
+                              - generic [ref=f109e1033]: Growth
+                        - generic [ref=f109e1037]:
+                          - generic [ref=f109e1038]: AI biomedical research refers to the use of artificial intelligence to analyze complex biological and medical data to advance understanding of diseases, drug development, and human health. AI techniques such as machine learning and deep learning are employed to identify patterns, generate hypotheses, and accelerate discoveries in genomics, proteomics, pathology, and other biomedical fields. AI biomedical research is primarily targeted at academic institutions, pharmaceutical companies, and biotechnology firms seeking to enhance research efficiency and innovation in life sciences.
+                          - generic [ref=f109e1042]: Track Topic
+                  - link "AI administrative assistant 320 Volume +99X+ Growth An AI administrative assistant is a software solution powered by artificial intelligence designed to perform routine administrative tasks such as scheduling, email management, data entry, and customer communication. These tools often utilize natural language processing and machine learning to understand commands, automate workflows, and increase organizational efficiency. AI administrative assistants are primarily targeted at professionals, executives, and organizations aiming to reduce manual workload and enhance productivity in administrative functions. Track Topic" [ref=f109e1043] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-administrative-assistant
+                    - link "AI administrative assistant 320 Volume +99X+ Growth An AI administrative assistant is a software solution powered by artificial intelligence designed to perform routine administrative tasks such as scheduling, email management, data entry, and customer communication. These tools often utilize natural language processing and machine learning to understand commands, automate workflows, and increase organizational efficiency. AI administrative assistants are primarily targeted at professionals, executives, and organizations aiming to reduce manual workload and enhance productivity in administrative functions. Track Topic" [ref=f109e1044]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-administrative-assistant
+                      - generic [ref=f109e1045]:
+                        - generic [ref=f109e1046]:
+                          - generic [ref=f109e1048]: AI administrative assistant
+                          - generic [ref=f109e1051]:
+                            - generic [ref=f109e1052]:
+                              - generic [ref=f109e1053]: "320"
+                              - generic [ref=f109e1054]: Volume
+                            - generic [ref=f109e1055]:
+                              - generic [ref=f109e1056]: +99X+
+                              - generic [ref=f109e1057]: Growth
+                        - generic [ref=f109e1061]:
+                          - generic [ref=f109e1062]: An AI administrative assistant is a software solution powered by artificial intelligence designed to perform routine administrative tasks such as scheduling, email management, data entry, and customer communication. These tools often utilize natural language processing and machine learning to understand commands, automate workflows, and increase organizational efficiency. AI administrative assistants are primarily targeted at professionals, executives, and organizations aiming to reduce manual workload and enhance productivity in administrative functions.
+                          - generic [ref=f109e1066]: Track Topic
+                  - link "Ai customer service 12.1K Volume +99X+ Growth AI customer service involves the use of artificial intelligence technologies to automate and enhance customer interactions. It includes tools like chatbots and virtual assistants that provide support, handle inquiries, and improve customer experience by operating continuously and learning from interactions. This service is beneficial for businesses seeking to improve efficiency and customer satisfaction by providing round-the-clock support. Track Topic" [ref=f109e1067] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-customer-service-voamDNbP
+                    - link "Ai customer service 12.1K Volume +99X+ Growth AI customer service involves the use of artificial intelligence technologies to automate and enhance customer interactions. It includes tools like chatbots and virtual assistants that provide support, handle inquiries, and improve customer experience by operating continuously and learning from interactions. This service is beneficial for businesses seeking to improve efficiency and customer satisfaction by providing round-the-clock support. Track Topic" [ref=f109e1068]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-customer-service-voamDNbP
+                      - generic [ref=f109e1069]:
+                        - generic [ref=f109e1070]:
+                          - generic [ref=f109e1072]: Ai customer service
+                          - generic [ref=f109e1075]:
+                            - generic [ref=f109e1076]:
+                              - generic [ref=f109e1077]: 12.1K
+                              - generic [ref=f109e1078]: Volume
+                            - generic [ref=f109e1079]:
+                              - generic [ref=f109e1080]: +99X+
+                              - generic [ref=f109e1081]: Growth
+                        - generic [ref=f109e1085]:
+                          - generic [ref=f109e1086]: AI customer service involves the use of artificial intelligence technologies to automate and enhance customer interactions. It includes tools like chatbots and virtual assistants that provide support, handle inquiries, and improve customer experience by operating continuously and learning from interactions. This service is beneficial for businesses seeking to improve efficiency and customer satisfaction by providing round-the-clock support.
+                          - generic [ref=f109e1090]: Track Topic
+                  - link "Ai data privacy 480 Volume +99X+ Growth The protection of personal and sensitive information used in artificial intelligence systems is a key aspect of AI data privacy. It involves ensuring that data is collected, stored, and processed in a manner that respects individuals' privacy rights and complies with relevant laws and regulations. This is particularly important for organizations and developers working with AI technologies, as they must ensure compliance with privacy standards and protect user data from unauthorized access. Track Topic" [ref=f109e1091] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-data-privacy-2MJQMbhK
+                    - link "Ai data privacy 480 Volume +99X+ Growth The protection of personal and sensitive information used in artificial intelligence systems is a key aspect of AI data privacy. It involves ensuring that data is collected, stored, and processed in a manner that respects individuals' privacy rights and complies with relevant laws and regulations. This is particularly important for organizations and developers working with AI technologies, as they must ensure compliance with privacy standards and protect user data from unauthorized access. Track Topic" [ref=f109e1092]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-data-privacy-2MJQMbhK
+                      - generic [ref=f109e1093]:
+                        - generic [ref=f109e1094]:
+                          - generic [ref=f109e1096]: Ai data privacy
+                          - generic [ref=f109e1099]:
+                            - generic [ref=f109e1100]:
+                              - generic [ref=f109e1101]: "480"
+                              - generic [ref=f109e1102]: Volume
+                            - generic [ref=f109e1103]:
+                              - generic [ref=f109e1104]: +99X+
+                              - generic [ref=f109e1105]: Growth
+                        - generic [ref=f109e1109]:
+                          - generic [ref=f109e1110]: The protection of personal and sensitive information used in artificial intelligence systems is a key aspect of AI data privacy. It involves ensuring that data is collected, stored, and processed in a manner that respects individuals' privacy rights and complies with relevant laws and regulations. This is particularly important for organizations and developers working with AI technologies, as they must ensure compliance with privacy standards and protect user data from unauthorized access.
+                          - generic [ref=f109e1114]: Track Topic
+                  - link "Ai fraud detection 3.6K Volume +99X+ Growth AI fraud detection utilizes artificial intelligence to identify and prevent fraudulent activities by analyzing data for patterns and anomalies. It employs techniques such as anomaly detection, predictive modeling, network analysis, and natural language processing to safeguard against fraud across various industries. This technology primarily benefits financial institutions, e-commerce platforms, and businesses seeking to enhance their security measures against fraudulent activities. Track Topic" [ref=f109e1115] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-fraud-detection
+                    - link "Ai fraud detection 3.6K Volume +99X+ Growth AI fraud detection utilizes artificial intelligence to identify and prevent fraudulent activities by analyzing data for patterns and anomalies. It employs techniques such as anomaly detection, predictive modeling, network analysis, and natural language processing to safeguard against fraud across various industries. This technology primarily benefits financial institutions, e-commerce platforms, and businesses seeking to enhance their security measures against fraudulent activities. Track Topic" [ref=f109e1116]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-fraud-detection
+                      - generic [ref=f109e1117]:
+                        - generic [ref=f109e1118]:
+                          - generic [ref=f109e1120]: Ai fraud detection
+                          - generic [ref=f109e1123]:
+                            - generic [ref=f109e1124]:
+                              - generic [ref=f109e1125]: 3.6K
+                              - generic [ref=f109e1126]: Volume
+                            - generic [ref=f109e1127]:
+                              - generic [ref=f109e1128]: +99X+
+                              - generic [ref=f109e1129]: Growth
+                        - generic [ref=f109e1133]:
+                          - generic [ref=f109e1134]: AI fraud detection utilizes artificial intelligence to identify and prevent fraudulent activities by analyzing data for patterns and anomalies. It employs techniques such as anomaly detection, predictive modeling, network analysis, and natural language processing to safeguard against fraud across various industries. This technology primarily benefits financial institutions, e-commerce platforms, and businesses seeking to enhance their security measures against fraudulent activities.
+                          - generic [ref=f109e1138]: Track Topic
+                  - link "Data poisoning 4.4K Volume +99X+ Growth Data poisoning is a type of adversarial attack targeting machine learning models by altering the training data to negatively impact model performance or induce incorrect behavior. This manipulation can lead to models making inaccurate predictions or becoming less effective, posing significant risks in applications where reliability is crucial. The primary concern of data poisoning is for developers and organizations that rely on machine learning models for critical decision-making processes, as it can undermine the integrity and trustworthiness of these systems. Track Topic" [ref=f109e1139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-poisoning-F4hDEYBx
+                    - link "Data poisoning 4.4K Volume +99X+ Growth Data poisoning is a type of adversarial attack targeting machine learning models by altering the training data to negatively impact model performance or induce incorrect behavior. This manipulation can lead to models making inaccurate predictions or becoming less effective, posing significant risks in applications where reliability is crucial. The primary concern of data poisoning is for developers and organizations that rely on machine learning models for critical decision-making processes, as it can undermine the integrity and trustworthiness of these systems. Track Topic" [ref=f109e1140]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-poisoning-F4hDEYBx
+                      - generic [ref=f109e1141]:
+                        - generic [ref=f109e1142]:
+                          - generic [ref=f109e1144]: Data poisoning
+                          - generic [ref=f109e1147]:
+                            - generic [ref=f109e1148]:
+                              - generic [ref=f109e1149]: 4.4K
+                              - generic [ref=f109e1150]: Volume
+                            - generic [ref=f109e1151]:
+                              - generic [ref=f109e1152]: +99X+
+                              - generic [ref=f109e1153]: Growth
+                        - generic [ref=f109e1157]:
+                          - generic [ref=f109e1158]: Data poisoning is a type of adversarial attack targeting machine learning models by altering the training data to negatively impact model performance or induce incorrect behavior. This manipulation can lead to models making inaccurate predictions or becoming less effective, posing significant risks in applications where reliability is crucial. The primary concern of data poisoning is for developers and organizations that rely on machine learning models for critical decision-making processes, as it can undermine the integrity and trustworthiness of these systems.
+                          - generic [ref=f109e1162]: Track Topic
+                  - link "Fractional ceo 1.3K Volume +99X+ Growth An experienced executive who provides part-time leadership to companies, offering strategic guidance and management expertise without the need for a full-time commitment. This role allows businesses to benefit from high-level executive skills and insights while maintaining flexibility and cost-effectiveness. Fractional CEOs are particularly beneficial for startups, small to medium-sized enterprises, or companies undergoing transitions that require seasoned leadership without the expense of a full-time CEO. Track Topic" [ref=f109e1163] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-ceo-gtzQmHQA
+                    - link "Fractional ceo 1.3K Volume +99X+ Growth An experienced executive who provides part-time leadership to companies, offering strategic guidance and management expertise without the need for a full-time commitment. This role allows businesses to benefit from high-level executive skills and insights while maintaining flexibility and cost-effectiveness. Fractional CEOs are particularly beneficial for startups, small to medium-sized enterprises, or companies undergoing transitions that require seasoned leadership without the expense of a full-time CEO. Track Topic" [ref=f109e1164]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-ceo-gtzQmHQA
+                      - generic [ref=f109e1165]:
+                        - generic [ref=f109e1166]:
+                          - generic [ref=f109e1168]: Fractional ceo
+                          - generic [ref=f109e1171]:
+                            - generic [ref=f109e1172]:
+                              - generic [ref=f109e1173]: 1.3K
+                              - generic [ref=f109e1174]: Volume
+                            - generic [ref=f109e1175]:
+                              - generic [ref=f109e1176]: +99X+
+                              - generic [ref=f109e1177]: Growth
+                        - generic [ref=f109e1181]:
+                          - generic [ref=f109e1182]: An experienced executive who provides part-time leadership to companies, offering strategic guidance and management expertise without the need for a full-time commitment. This role allows businesses to benefit from high-level executive skills and insights while maintaining flexibility and cost-effectiveness. Fractional CEOs are particularly beneficial for startups, small to medium-sized enterprises, or companies undergoing transitions that require seasoned leadership without the expense of a full-time CEO.
+                          - generic [ref=f109e1186]: Track Topic
+                  - link "Interactive pet camera 1.9K Volume +99X+ Growth Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely. Track Topic" [ref=f109e1187] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/interactive-pet-camera
+                    - link "Interactive pet camera 1.9K Volume +99X+ Growth Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely. Track Topic" [ref=f109e1188]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/interactive-pet-camera
+                      - generic [ref=f109e1189]:
+                        - generic [ref=f109e1190]:
+                          - generic [ref=f109e1192]: Interactive pet camera
+                          - generic [ref=f109e1195]:
+                            - generic [ref=f109e1196]:
+                              - generic [ref=f109e1197]: 1.9K
+                              - generic [ref=f109e1198]: Volume
+                            - generic [ref=f109e1199]:
+                              - generic [ref=f109e1200]: +99X+
+                              - generic [ref=f109e1201]: Growth
+                        - generic [ref=f109e1205]:
+                          - generic [ref=f109e1206]: Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely.
+                          - generic [ref=f109e1210]: Track Topic
+                  - link "Low rank adaptation 3.6K Volume +99X+ Growth Technique used in machine learning, particularly in the context of fine-tuning large language models. It involves adapting a pre-trained model to a specific task by introducing low-rank matrices into the model's architecture, reducing the number of parameters that need to be updated during fine-tuning. This approach is beneficial for efficiently adapting very large models without retraining the entire model, making it suitable for resource-constrained environments. Track Topic" [ref=f109e1211] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/low-rank-adaptation-dktqSiBD
+                    - link "Low rank adaptation 3.6K Volume +99X+ Growth Technique used in machine learning, particularly in the context of fine-tuning large language models. It involves adapting a pre-trained model to a specific task by introducing low-rank matrices into the model's architecture, reducing the number of parameters that need to be updated during fine-tuning. This approach is beneficial for efficiently adapting very large models without retraining the entire model, making it suitable for resource-constrained environments. Track Topic" [ref=f109e1212]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/low-rank-adaptation-dktqSiBD
+                      - generic [ref=f109e1213]:
+                        - generic [ref=f109e1214]:
+                          - generic [ref=f109e1216]: Low rank adaptation
+                          - generic [ref=f109e1219]:
+                            - generic [ref=f109e1220]:
+                              - generic [ref=f109e1221]: 3.6K
+                              - generic [ref=f109e1222]: Volume
+                            - generic [ref=f109e1223]:
+                              - generic [ref=f109e1224]: +99X+
+                              - generic [ref=f109e1225]: Growth
+                        - generic [ref=f109e1229]:
+                          - generic [ref=f109e1230]: Technique used in machine learning, particularly in the context of fine-tuning large language models. It involves adapting a pre-trained model to a specific task by introducing low-rank matrices into the model's architecture, reducing the number of parameters that need to be updated during fine-tuning. This approach is beneficial for efficiently adapting very large models without retraining the entire model, making it suitable for resource-constrained environments.
+                          - generic [ref=f109e1234]: Track Topic
+                  - link "Memory bandwidth 1.6K Volume +99X+ Growth The rate at which data can be read from or written to a computer's memory, measured in bytes or bits per second, is known as memory bandwidth. It plays a critical role in determining the performance of data-intensive applications by affecting how quickly data can be processed. Memory bandwidth is particularly important for high-performance computing tasks, gaming, and applications requiring rapid data access and processing. Track Topic" [ref=f109e1235] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/memory-bandwidth-xY4rejDM
+                    - link "Memory bandwidth 1.6K Volume +99X+ Growth The rate at which data can be read from or written to a computer's memory, measured in bytes or bits per second, is known as memory bandwidth. It plays a critical role in determining the performance of data-intensive applications by affecting how quickly data can be processed. Memory bandwidth is particularly important for high-performance computing tasks, gaming, and applications requiring rapid data access and processing. Track Topic" [ref=f109e1236]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/memory-bandwidth-xY4rejDM
+                      - generic [ref=f109e1237]:
+                        - generic [ref=f109e1238]:
+                          - generic [ref=f109e1240]: Memory bandwidth
+                          - generic [ref=f109e1243]:
+                            - generic [ref=f109e1244]:
+                              - generic [ref=f109e1245]: 1.6K
+                              - generic [ref=f109e1246]: Volume
+                            - generic [ref=f109e1247]:
+                              - generic [ref=f109e1248]: +99X+
+                              - generic [ref=f109e1249]: Growth
+                        - generic [ref=f109e1253]:
+                          - generic [ref=f109e1254]: The rate at which data can be read from or written to a computer's memory, measured in bytes or bits per second, is known as memory bandwidth. It plays a critical role in determining the performance of data-intensive applications by affecting how quickly data can be processed. Memory bandwidth is particularly important for high-performance computing tasks, gaming, and applications requiring rapid data access and processing.
+                          - generic [ref=f109e1258]: Track Topic
+                  - link "Over-the-top media service 0-100 Volume +99X+ Growth Service that delivers film and TV content via the internet, bypassing traditional cable or satellite pay-TV services. These platforms, such as Netflix, Hulu, and Amazon Prime Video, offer a wide range of content accessible on various devices through subscription-based models, providing convenience and flexibility to users. Over-the-top media services primarily target consumers seeking on-demand entertainment options without the constraints of traditional TV service contracts. Track Topic" [ref=f109e1259] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/over-the-top-media-service
+                    - link "Over-the-top media service 0-100 Volume +99X+ Growth Service that delivers film and TV content via the internet, bypassing traditional cable or satellite pay-TV services. These platforms, such as Netflix, Hulu, and Amazon Prime Video, offer a wide range of content accessible on various devices through subscription-based models, providing convenience and flexibility to users. Over-the-top media services primarily target consumers seeking on-demand entertainment options without the constraints of traditional TV service contracts. Track Topic" [ref=f109e1260]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/over-the-top-media-service
+                      - generic [ref=f109e1261]:
+                        - generic [ref=f109e1262]:
+                          - generic [ref=f109e1264]: Over-the-top media service
+                          - generic [ref=f109e1267]:
+                            - generic [ref=f109e1268]:
+                              - generic [ref=f109e1269]: 0-100
+                              - generic [ref=f109e1270]: Volume
+                            - generic [ref=f109e1271]:
+                              - generic [ref=f109e1272]: +99X+
+                              - generic [ref=f109e1273]: Growth
+                        - generic [ref=f109e1277]:
+                          - generic [ref=f109e1278]: Service that delivers film and TV content via the internet, bypassing traditional cable or satellite pay-TV services. These platforms, such as Netflix, Hulu, and Amazon Prime Video, offer a wide range of content accessible on various devices through subscription-based models, providing convenience and flexibility to users. Over-the-top media services primarily target consumers seeking on-demand entertainment options without the constraints of traditional TV service contracts.
+                          - generic [ref=f109e1282]: Track Topic
+                  - link "Symfonium 14.8K Volume +99X+ Growth Modern music player app for Android that integrates with multiple media providers, offering features like offline mode and high-quality sound. Symfonium differentiates itself by providing seamless integration with various media sources, allowing users to enjoy a unified music experience with enhanced audio quality and offline accessibility. The app is targeted at Android users who seek a versatile and high-quality music player that supports multiple media sources and offline listening. Track Topic" [ref=f109e1283] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/symfonium-oGiY6RJA
+                    - link "Symfonium 14.8K Volume +99X+ Growth Modern music player app for Android that integrates with multiple media providers, offering features like offline mode and high-quality sound. Symfonium differentiates itself by providing seamless integration with various media sources, allowing users to enjoy a unified music experience with enhanced audio quality and offline accessibility. The app is targeted at Android users who seek a versatile and high-quality music player that supports multiple media sources and offline listening. Track Topic" [ref=f109e1284]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/symfonium-oGiY6RJA
+                      - generic [ref=f109e1285]:
+                        - generic [ref=f109e1286]:
+                          - generic [ref=f109e1288]: Symfonium
+                          - generic [ref=f109e1291]:
+                            - generic [ref=f109e1292]:
+                              - generic [ref=f109e1293]: 14.8K
+                              - generic [ref=f109e1294]: Volume
+                            - generic [ref=f109e1295]:
+                              - generic [ref=f109e1296]: +99X+
+                              - generic [ref=f109e1297]: Growth
+                        - generic [ref=f109e1301]:
+                          - generic [ref=f109e1302]: Modern music player app for Android that integrates with multiple media providers, offering features like offline mode and high-quality sound. Symfonium differentiates itself by providing seamless integration with various media sources, allowing users to enjoy a unified music experience with enhanced audio quality and offline accessibility. The app is targeted at Android users who seek a versatile and high-quality music player that supports multiple media sources and offline listening.
+                          - generic [ref=f109e1306]: Track Topic
+                  - link "Zero click searches 40 Volume +99X+ Growth Search queries that provide answers directly on the search results page, eliminating the need for users to click on additional links. These searches utilize features such as featured snippets and knowledge panels to deliver immediate information, enhancing user convenience and efficiency. Zero-click searches primarily benefit users seeking quick answers to straightforward questions without navigating through multiple web pages. Track Topic" [ref=f109e1307] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zero-click-searches-36frjzxT
+                    - link "Zero click searches 40 Volume +99X+ Growth Search queries that provide answers directly on the search results page, eliminating the need for users to click on additional links. These searches utilize features such as featured snippets and knowledge panels to deliver immediate information, enhancing user convenience and efficiency. Zero-click searches primarily benefit users seeking quick answers to straightforward questions without navigating through multiple web pages. Track Topic" [ref=f109e1308]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zero-click-searches-36frjzxT
+                      - generic [ref=f109e1309]:
+                        - generic [ref=f109e1310]:
+                          - generic [ref=f109e1312]: Zero click searches
+                          - generic [ref=f109e1315]:
+                            - generic [ref=f109e1316]:
+                              - generic [ref=f109e1317]: "40"
+                              - generic [ref=f109e1318]: Volume
+                            - generic [ref=f109e1319]:
+                              - generic [ref=f109e1320]: +99X+
+                              - generic [ref=f109e1321]: Growth
+                        - generic [ref=f109e1325]:
+                          - generic [ref=f109e1326]: Search queries that provide answers directly on the search results page, eliminating the need for users to click on additional links. These searches utilize features such as featured snippets and knowledge panels to deliver immediate information, enhancing user convenience and efficiency. Zero-click searches primarily benefit users seeking quick answers to straightforward questions without navigating through multiple web pages.
+                          - generic [ref=f109e1330]: Track Topic
+                  - link "Ai inference 6.6K Volume +9800% Growth The process involves utilizing a pre-trained machine learning model to generate predictions or decisions from new data inputs. AI inference is essential for applying AI models in practical scenarios, enabling real-time decision-making and automation across various industries. It primarily benefits businesses and developers seeking to implement AI solutions for enhanced operational efficiency and data-driven insights. Track Topic" [ref=f109e1331] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-inference
+                    - link "Ai inference 6.6K Volume +9800% Growth The process involves utilizing a pre-trained machine learning model to generate predictions or decisions from new data inputs. AI inference is essential for applying AI models in practical scenarios, enabling real-time decision-making and automation across various industries. It primarily benefits businesses and developers seeking to implement AI solutions for enhanced operational efficiency and data-driven insights. Track Topic" [ref=f109e1332]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-inference
+                      - generic [ref=f109e1333]:
+                        - generic [ref=f109e1334]:
+                          - generic [ref=f109e1336]: Ai inference
+                          - generic [ref=f109e1339]:
+                            - generic [ref=f109e1340]:
+                              - generic [ref=f109e1341]: 6.6K
+                              - generic [ref=f109e1342]: Volume
+                            - generic [ref=f109e1343]:
+                              - generic [ref=f109e1344]: +9800%
+                              - generic [ref=f109e1345]: Growth
+                        - generic [ref=f109e1349]:
+                          - generic [ref=f109e1350]: The process involves utilizing a pre-trained machine learning model to generate predictions or decisions from new data inputs. AI inference is essential for applying AI models in practical scenarios, enabling real-time decision-making and automation across various industries. It primarily benefits businesses and developers seeking to implement AI solutions for enhanced operational efficiency and data-driven insights.
+                          - generic [ref=f109e1354]: Track Topic
+                  - link "Fiber optic drones 22.2K Volume +9800% Growth Unmanned aerial vehicles that utilize optical fibers for communication, enhancing secure data transmission capabilities. These drones are particularly valued in first-person view (FPV) applications and loitering munitions due to their ability to provide reliable and interference-free communication. The primary users of fiber optic drones include military and surveillance operations that require secure and stable data links. Track Topic" [ref=f109e1355] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fiber-optic-drones-4ZRcnqy4
+                    - link "Fiber optic drones 22.2K Volume +9800% Growth Unmanned aerial vehicles that utilize optical fibers for communication, enhancing secure data transmission capabilities. These drones are particularly valued in first-person view (FPV) applications and loitering munitions due to their ability to provide reliable and interference-free communication. The primary users of fiber optic drones include military and surveillance operations that require secure and stable data links. Track Topic" [ref=f109e1356]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fiber-optic-drones-4ZRcnqy4
+                      - generic [ref=f109e1357]:
+                        - generic [ref=f109e1358]:
+                          - generic [ref=f109e1360]: Fiber optic drones
+                          - generic [ref=f109e1363]:
+                            - generic [ref=f109e1364]:
+                              - generic [ref=f109e1365]: 22.2K
+                              - generic [ref=f109e1366]: Volume
+                            - generic [ref=f109e1367]:
+                              - generic [ref=f109e1368]: +9800%
+                              - generic [ref=f109e1369]: Growth
+                        - generic [ref=f109e1373]:
+                          - generic [ref=f109e1374]: Unmanned aerial vehicles that utilize optical fibers for communication, enhancing secure data transmission capabilities. These drones are particularly valued in first-person view (FPV) applications and loitering munitions due to their ability to provide reliable and interference-free communication. The primary users of fiber optic drones include military and surveillance operations that require secure and stable data links.
+                          - generic [ref=f109e1378]: Track Topic
+                  - link "VR fitness app 880 Volume +9800% Growth A VR fitness app is a software application designed for virtual reality headsets that delivers immersive workout experiences through interactive environments and motion-based activities. These apps combine exercise routines with gamified elements, tracking user movement and performance to enhance motivation and engagement. VR fitness apps are primarily targeted at tech-savvy users, gamers, and individuals seeking engaging, home-based fitness alternatives that offer both entertainment and physical activity. Track Topic" [ref=f109e1379] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vr-fitness-app
+                    - link "VR fitness app 880 Volume +9800% Growth A VR fitness app is a software application designed for virtual reality headsets that delivers immersive workout experiences through interactive environments and motion-based activities. These apps combine exercise routines with gamified elements, tracking user movement and performance to enhance motivation and engagement. VR fitness apps are primarily targeted at tech-savvy users, gamers, and individuals seeking engaging, home-based fitness alternatives that offer both entertainment and physical activity. Track Topic" [ref=f109e1380]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vr-fitness-app
+                      - generic [ref=f109e1381]:
+                        - generic [ref=f109e1382]:
+                          - generic [ref=f109e1384]: VR fitness app
+                          - generic [ref=f109e1387]:
+                            - generic [ref=f109e1388]:
+                              - generic [ref=f109e1389]: "880"
+                              - generic [ref=f109e1390]: Volume
+                            - generic [ref=f109e1391]:
+                              - generic [ref=f109e1392]: +9800%
+                              - generic [ref=f109e1393]: Growth
+                        - generic [ref=f109e1397]:
+                          - generic [ref=f109e1398]: A VR fitness app is a software application designed for virtual reality headsets that delivers immersive workout experiences through interactive environments and motion-based activities. These apps combine exercise routines with gamified elements, tracking user movement and performance to enhance motivation and engagement. VR fitness apps are primarily targeted at tech-savvy users, gamers, and individuals seeking engaging, home-based fitness alternatives that offer both entertainment and physical activity.
+                          - generic [ref=f109e1402]: Track Topic
+                  - link "Zebra striping 9.9K Volume +9700% Growth Alternating row colors in tables or lists are used to enhance readability and visual distinction between rows, commonly referred to as zebra striping in web design and data presentation. This technique helps users easily track and differentiate data across rows, improving user experience and reducing errors in data interpretation. It is particularly beneficial for users who frequently work with large datasets or complex tables, such as data analysts and web developers. Track Topic" [ref=f109e1403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zebra-striping-NFhDRZDL
+                    - link "Zebra striping 9.9K Volume +9700% Growth Alternating row colors in tables or lists are used to enhance readability and visual distinction between rows, commonly referred to as zebra striping in web design and data presentation. This technique helps users easily track and differentiate data across rows, improving user experience and reducing errors in data interpretation. It is particularly beneficial for users who frequently work with large datasets or complex tables, such as data analysts and web developers. Track Topic" [ref=f109e1404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zebra-striping-NFhDRZDL
+                      - generic [ref=f109e1405]:
+                        - generic [ref=f109e1406]:
+                          - generic [ref=f109e1408]: Zebra striping
+                          - generic [ref=f109e1411]:
+                            - generic [ref=f109e1412]:
+                              - generic [ref=f109e1413]: 9.9K
+                              - generic [ref=f109e1414]: Volume
+                            - generic [ref=f109e1415]:
+                              - generic [ref=f109e1416]: +9700%
+                              - generic [ref=f109e1417]: Growth
+                        - generic [ref=f109e1421]:
+                          - generic [ref=f109e1422]: Alternating row colors in tables or lists are used to enhance readability and visual distinction between rows, commonly referred to as zebra striping in web design and data presentation. This technique helps users easily track and differentiate data across rows, improving user experience and reducing errors in data interpretation. It is particularly beneficial for users who frequently work with large datasets or complex tables, such as data analysts and web developers.
+                          - generic [ref=f109e1426]: Track Topic
+                  - link "Ai coffee maker 90 Volume +9500% Growth An AI coffee maker is a machine that utilizes artificial intelligence to tailor coffee beverages to individual user preferences. It differentiates itself by employing advanced technologies, such as Google Cloud, to learn and adapt to user habits, ensuring a personalized coffee experience. This product is particularly appealing to coffee enthusiasts who value convenience and customization in their daily coffee routines. Track Topic" [ref=f109e1427] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-coffee-maker-WHDtMcub
+                    - link "Ai coffee maker 90 Volume +9500% Growth An AI coffee maker is a machine that utilizes artificial intelligence to tailor coffee beverages to individual user preferences. It differentiates itself by employing advanced technologies, such as Google Cloud, to learn and adapt to user habits, ensuring a personalized coffee experience. This product is particularly appealing to coffee enthusiasts who value convenience and customization in their daily coffee routines. Track Topic" [ref=f109e1428]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-coffee-maker-WHDtMcub
+                      - generic [ref=f109e1429]:
+                        - generic [ref=f109e1430]:
+                          - generic [ref=f109e1432]: Ai coffee maker
+                          - generic [ref=f109e1435]:
+                            - generic [ref=f109e1436]:
+                              - generic [ref=f109e1437]: "90"
+                              - generic [ref=f109e1438]: Volume
+                            - generic [ref=f109e1439]:
+                              - generic [ref=f109e1440]: +9500%
+                              - generic [ref=f109e1441]: Growth
+                        - generic [ref=f109e1445]:
+                          - generic [ref=f109e1446]: An AI coffee maker is a machine that utilizes artificial intelligence to tailor coffee beverages to individual user preferences. It differentiates itself by employing advanced technologies, such as Google Cloud, to learn and adapt to user habits, ensuring a personalized coffee experience. This product is particularly appealing to coffee enthusiasts who value convenience and customization in their daily coffee routines.
+                          - generic [ref=f109e1450]: Track Topic
+                  - link "Udio ai 90.5K Volume +9400% Growth Platform that enables users to discover, create, and share music using artificial intelligence technology. Udio AI stands out by allowing the creation of AI-generated music in seconds, providing a unique tool for both amateur and professional musicians to explore new musical possibilities. The platform is targeted at music enthusiasts, creators, and professionals looking to experiment with AI-driven music production and expand their creative horizons. Track Topic" [ref=f109e1451] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/udio-ai-kShmtBYx
+                    - link "Udio ai 90.5K Volume +9400% Growth Platform that enables users to discover, create, and share music using artificial intelligence technology. Udio AI stands out by allowing the creation of AI-generated music in seconds, providing a unique tool for both amateur and professional musicians to explore new musical possibilities. The platform is targeted at music enthusiasts, creators, and professionals looking to experiment with AI-driven music production and expand their creative horizons. Track Topic" [ref=f109e1452]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/udio-ai-kShmtBYx
+                      - generic [ref=f109e1453]:
+                        - generic [ref=f109e1454]:
+                          - generic [ref=f109e1456]: Udio ai
+                          - generic [ref=f109e1459]:
+                            - generic [ref=f109e1460]:
+                              - generic [ref=f109e1461]: 90.5K
+                              - generic [ref=f109e1462]: Volume
+                            - generic [ref=f109e1463]:
+                              - generic [ref=f109e1464]: +9400%
+                              - generic [ref=f109e1465]: Growth
+                        - generic [ref=f109e1469]:
+                          - generic [ref=f109e1470]: Platform that enables users to discover, create, and share music using artificial intelligence technology. Udio AI stands out by allowing the creation of AI-generated music in seconds, providing a unique tool for both amateur and professional musicians to explore new musical possibilities. The platform is targeted at music enthusiasts, creators, and professionals looking to experiment with AI-driven music production and expand their creative horizons.
+                          - generic [ref=f109e1474]: Track Topic
+                  - link "llm agent 5.4K Volume +9400% Growth An LLM agent, or Large Language Model agent, is an AI-driven entity designed to autonomously perform tasks by leveraging the capabilities of large language models (LLMs). These agents can understand natural language, generate responses, and perform complex actions such as content generation, data analysis, and automation of workflows. LLM agents are often used in applications like virtual assistants, customer service bots, and automated content creation, where they interact with users or systems to execute tasks without direct human intervention. Track Topic" [ref=f109e1475] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/llm-agent
+                    - link "llm agent 5.4K Volume +9400% Growth An LLM agent, or Large Language Model agent, is an AI-driven entity designed to autonomously perform tasks by leveraging the capabilities of large language models (LLMs). These agents can understand natural language, generate responses, and perform complex actions such as content generation, data analysis, and automation of workflows. LLM agents are often used in applications like virtual assistants, customer service bots, and automated content creation, where they interact with users or systems to execute tasks without direct human intervention. Track Topic" [ref=f109e1476]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/llm-agent
+                      - generic [ref=f109e1477]:
+                        - generic [ref=f109e1478]:
+                          - generic [ref=f109e1480]: llm agent
+                          - generic [ref=f109e1483]:
+                            - generic [ref=f109e1484]:
+                              - generic [ref=f109e1485]: 5.4K
+                              - generic [ref=f109e1486]: Volume
+                            - generic [ref=f109e1487]:
+                              - generic [ref=f109e1488]: +9400%
+                              - generic [ref=f109e1489]: Growth
+                        - generic [ref=f109e1493]:
+                          - generic [ref=f109e1494]: An LLM agent, or Large Language Model agent, is an AI-driven entity designed to autonomously perform tasks by leveraging the capabilities of large language models (LLMs). These agents can understand natural language, generate responses, and perform complex actions such as content generation, data analysis, and automation of workflows. LLM agents are often used in applications like virtual assistants, customer service bots, and automated content creation, where they interact with users or systems to execute tasks without direct human intervention.
+                          - generic [ref=f109e1498]: Track Topic
+                  - link "Ai governance framework 4.4K Volume +9300% Growth A systematic approach designed to ensure the responsible development and deployment of AI technologies. It aims to minimize risks and maximize benefits by focusing on key aspects such as transparency, accountability, bias detection, safety, and oversight, often including regulations that require clear documentation of training data and algorithms. This framework is particularly beneficial for organizations and policymakers seeking to implement ethical and safe AI systems. Track Topic" [ref=f109e1499] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-governance-framework
+                    - link "Ai governance framework 4.4K Volume +9300% Growth A systematic approach designed to ensure the responsible development and deployment of AI technologies. It aims to minimize risks and maximize benefits by focusing on key aspects such as transparency, accountability, bias detection, safety, and oversight, often including regulations that require clear documentation of training data and algorithms. This framework is particularly beneficial for organizations and policymakers seeking to implement ethical and safe AI systems. Track Topic" [ref=f109e1500]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-governance-framework
+                      - generic [ref=f109e1501]:
+                        - generic [ref=f109e1502]:
+                          - generic [ref=f109e1504]: Ai governance framework
+                          - generic [ref=f109e1507]:
+                            - generic [ref=f109e1508]:
+                              - generic [ref=f109e1509]: 4.4K
+                              - generic [ref=f109e1510]: Volume
+                            - generic [ref=f109e1511]:
+                              - generic [ref=f109e1512]: +9300%
+                              - generic [ref=f109e1513]: Growth
+                        - generic [ref=f109e1517]:
+                          - generic [ref=f109e1518]: A systematic approach designed to ensure the responsible development and deployment of AI technologies. It aims to minimize risks and maximize benefits by focusing on key aspects such as transparency, accountability, bias detection, safety, and oversight, often including regulations that require clear documentation of training data and algorithms. This framework is particularly beneficial for organizations and policymakers seeking to implement ethical and safe AI systems.
+                          - generic [ref=f109e1522]: Track Topic
+                  - link "Ai observability 2.4K Volume +9300% Growth Monitoring and understanding the performance and behavior of AI systems, AI observability employs tools such as monitoring, logging, tracing, visualization, and alerting. These tools ensure the reliability and transparency of AI systems by providing insights into their operations and potential issues. AI observability is crucial for developers, data scientists, and organizations aiming to maintain and improve the performance of their AI models. Track Topic" [ref=f109e1523] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-observability-yN9sssti
+                    - link "Ai observability 2.4K Volume +9300% Growth Monitoring and understanding the performance and behavior of AI systems, AI observability employs tools such as monitoring, logging, tracing, visualization, and alerting. These tools ensure the reliability and transparency of AI systems by providing insights into their operations and potential issues. AI observability is crucial for developers, data scientists, and organizations aiming to maintain and improve the performance of their AI models. Track Topic" [ref=f109e1524]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-observability-yN9sssti
+                      - generic [ref=f109e1525]:
+                        - generic [ref=f109e1526]:
+                          - generic [ref=f109e1528]: Ai observability
+                          - generic [ref=f109e1531]:
+                            - generic [ref=f109e1532]:
+                              - generic [ref=f109e1533]: 2.4K
+                              - generic [ref=f109e1534]: Volume
+                            - generic [ref=f109e1535]:
+                              - generic [ref=f109e1536]: +9300%
+                              - generic [ref=f109e1537]: Growth
+                        - generic [ref=f109e1541]:
+                          - generic [ref=f109e1542]: Monitoring and understanding the performance and behavior of AI systems, AI observability employs tools such as monitoring, logging, tracing, visualization, and alerting. These tools ensure the reliability and transparency of AI systems by providing insights into their operations and potential issues. AI observability is crucial for developers, data scientists, and organizations aiming to maintain and improve the performance of their AI models.
+                          - generic [ref=f109e1546]: Track Topic
+                  - link "Ai therapy 33.1K Volume +9300% Growth AI therapy refers to the use of artificial intelligence technologies to provide mental health support through digital platforms, such as chatbots, apps, or virtual assistants. It distinguishes itself from traditional therapy by offering scalable, on-demand, and cost-effective support, often incorporating natural language processing and personalized responses to simulate aspects of human interaction. AI therapy is primarily targeted at individuals seeking accessible mental health resources, including those who may face barriers to traditional therapy such as cost, stigma, or availability of licensed professionals. Track Topic" [ref=f109e1547] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-therapy-3jJi4e64
+                    - link "Ai therapy 33.1K Volume +9300% Growth AI therapy refers to the use of artificial intelligence technologies to provide mental health support through digital platforms, such as chatbots, apps, or virtual assistants. It distinguishes itself from traditional therapy by offering scalable, on-demand, and cost-effective support, often incorporating natural language processing and personalized responses to simulate aspects of human interaction. AI therapy is primarily targeted at individuals seeking accessible mental health resources, including those who may face barriers to traditional therapy such as cost, stigma, or availability of licensed professionals. Track Topic" [ref=f109e1548]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-therapy-3jJi4e64
+                      - generic [ref=f109e1549]:
+                        - generic [ref=f109e1550]:
+                          - generic [ref=f109e1552]: Ai therapy
+                          - generic [ref=f109e1555]:
+                            - generic [ref=f109e1556]:
+                              - generic [ref=f109e1557]: 33.1K
+                              - generic [ref=f109e1558]: Volume
+                            - generic [ref=f109e1559]:
+                              - generic [ref=f109e1560]: +9300%
+                              - generic [ref=f109e1561]: Growth
+                        - generic [ref=f109e1565]:
+                          - generic [ref=f109e1566]: AI therapy refers to the use of artificial intelligence technologies to provide mental health support through digital platforms, such as chatbots, apps, or virtual assistants. It distinguishes itself from traditional therapy by offering scalable, on-demand, and cost-effective support, often incorporating natural language processing and personalized responses to simulate aspects of human interaction. AI therapy is primarily targeted at individuals seeking accessible mental health resources, including those who may face barriers to traditional therapy such as cost, stigma, or availability of licensed professionals.
+                          - generic [ref=f109e1570]: Track Topic
+                  - link "Silicon carbon batteries 18.1K Volume +9300% Growth Advanced energy storage devices that utilize silicon and carbon materials to enhance the performance of traditional lithium-ion batteries. These batteries offer higher energy density and faster charging capabilities, making them suitable for applications in electric vehicles and consumer electronics. Silicon carbon batteries are particularly beneficial for industries and consumers seeking improved battery efficiency and performance in high-demand applications. Track Topic" [ref=f109e1571] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/silicon-carbon-batteries-yLYrrS2q
+                    - link "Silicon carbon batteries 18.1K Volume +9300% Growth Advanced energy storage devices that utilize silicon and carbon materials to enhance the performance of traditional lithium-ion batteries. These batteries offer higher energy density and faster charging capabilities, making them suitable for applications in electric vehicles and consumer electronics. Silicon carbon batteries are particularly beneficial for industries and consumers seeking improved battery efficiency and performance in high-demand applications. Track Topic" [ref=f109e1572]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/silicon-carbon-batteries-yLYrrS2q
+                      - generic [ref=f109e1573]:
+                        - generic [ref=f109e1574]:
+                          - generic [ref=f109e1576]: Silicon carbon batteries
+                          - generic [ref=f109e1579]:
+                            - generic [ref=f109e1580]:
+                              - generic [ref=f109e1581]: 18.1K
+                              - generic [ref=f109e1582]: Volume
+                            - generic [ref=f109e1583]:
+                              - generic [ref=f109e1584]: +9300%
+                              - generic [ref=f109e1585]: Growth
+                        - generic [ref=f109e1589]:
+                          - generic [ref=f109e1590]: Advanced energy storage devices that utilize silicon and carbon materials to enhance the performance of traditional lithium-ion batteries. These batteries offer higher energy density and faster charging capabilities, making them suitable for applications in electric vehicles and consumer electronics. Silicon carbon batteries are particularly beneficial for industries and consumers seeking improved battery efficiency and performance in high-demand applications.
+                          - generic [ref=f109e1594]: Track Topic
+                  - link "Ai career coach 1.3K Volume +9200% Growth An AI career coach is a digital tool designed to provide personalized career guidance and support to individuals, leveraging artificial intelligence to offer insights and recommendations. It differentiates itself by using data-driven algorithms to identify skill gaps, suggest relevant career paths, and enhance employability through tailored advice. This tool primarily benefits students, job seekers, and professionals looking to improve their career prospects and make informed decisions about their professional development. Track Topic" [ref=f109e1595] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-career-coach-tL3wkngo
+                    - link "Ai career coach 1.3K Volume +9200% Growth An AI career coach is a digital tool designed to provide personalized career guidance and support to individuals, leveraging artificial intelligence to offer insights and recommendations. It differentiates itself by using data-driven algorithms to identify skill gaps, suggest relevant career paths, and enhance employability through tailored advice. This tool primarily benefits students, job seekers, and professionals looking to improve their career prospects and make informed decisions about their professional development. Track Topic" [ref=f109e1596]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-career-coach-tL3wkngo
+                      - generic [ref=f109e1597]:
+                        - generic [ref=f109e1598]:
+                          - generic [ref=f109e1600]: Ai career coach
+                          - generic [ref=f109e1603]:
+                            - generic [ref=f109e1604]:
+                              - generic [ref=f109e1605]: 1.3K
+                              - generic [ref=f109e1606]: Volume
+                            - generic [ref=f109e1607]:
+                              - generic [ref=f109e1608]: +9200%
+                              - generic [ref=f109e1609]: Growth
+                        - generic [ref=f109e1613]:
+                          - generic [ref=f109e1614]: An AI career coach is a digital tool designed to provide personalized career guidance and support to individuals, leveraging artificial intelligence to offer insights and recommendations. It differentiates itself by using data-driven algorithms to identify skill gaps, suggest relevant career paths, and enhance employability through tailored advice. This tool primarily benefits students, job seekers, and professionals looking to improve their career prospects and make informed decisions about their professional development.
+                          - generic [ref=f109e1618]: Track Topic
+                  - link "Agentic orchestration 1.6K Volume +9100% Growth Agentic orchestration refers to a system or framework that coordinates multiple autonomous AI agents to perform complex tasks collaboratively. It manages how agents communicate, delegate responsibilities, and sequence actions, enabling workflows where different specialized agents handle planning, reasoning, data retrieval, or execution steps. Agentic orchestration is primarily targeted at developers, AI engineers, and enterprises building advanced AI systems that require coordinated multi-agent automation across applications or business processes. Track Topic" [ref=f109e1619] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/agentic-orchestration
+                    - link "Agentic orchestration 1.6K Volume +9100% Growth Agentic orchestration refers to a system or framework that coordinates multiple autonomous AI agents to perform complex tasks collaboratively. It manages how agents communicate, delegate responsibilities, and sequence actions, enabling workflows where different specialized agents handle planning, reasoning, data retrieval, or execution steps. Agentic orchestration is primarily targeted at developers, AI engineers, and enterprises building advanced AI systems that require coordinated multi-agent automation across applications or business processes. Track Topic" [ref=f109e1620]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/agentic-orchestration
+                      - generic [ref=f109e1621]:
+                        - generic [ref=f109e1622]:
+                          - generic [ref=f109e1624]: Agentic orchestration
+                          - generic [ref=f109e1627]:
+                            - generic [ref=f109e1628]:
+                              - generic [ref=f109e1629]: 1.6K
+                              - generic [ref=f109e1630]: Volume
+                            - generic [ref=f109e1631]:
+                              - generic [ref=f109e1632]: +9100%
+                              - generic [ref=f109e1633]: Growth
+                        - generic [ref=f109e1637]:
+                          - generic [ref=f109e1638]: Agentic orchestration refers to a system or framework that coordinates multiple autonomous AI agents to perform complex tasks collaboratively. It manages how agents communicate, delegate responsibilities, and sequence actions, enabling workflows where different specialized agents handle planning, reasoning, data retrieval, or execution steps. Agentic orchestration is primarily targeted at developers, AI engineers, and enterprises building advanced AI systems that require coordinated multi-agent automation across applications or business processes.
+                          - generic [ref=f109e1642]: Track Topic
+                  - link "Ai slop 165K Volume +9100% Growth Digital content created using generative AI that is characterized by a lack of effort, quality, or meaningfulness, often produced in large quantities. This type of content is typically generated quickly and in bulk, leading to concerns about its impact on content quality and originality. The term is often used critically by those who value high-quality, thoughtfully produced digital content. Track Topic" [ref=f109e1643] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-slop
+                    - link "Ai slop 165K Volume +9100% Growth Digital content created using generative AI that is characterized by a lack of effort, quality, or meaningfulness, often produced in large quantities. This type of content is typically generated quickly and in bulk, leading to concerns about its impact on content quality and originality. The term is often used critically by those who value high-quality, thoughtfully produced digital content. Track Topic" [ref=f109e1644]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-slop
+                      - generic [ref=f109e1645]:
+                        - generic [ref=f109e1646]:
+                          - generic [ref=f109e1648]: Ai slop
+                          - generic [ref=f109e1651]:
+                            - generic [ref=f109e1652]:
+                              - generic [ref=f109e1653]: 165K
+                              - generic [ref=f109e1654]: Volume
+                            - generic [ref=f109e1655]:
+                              - generic [ref=f109e1656]: +9100%
+                              - generic [ref=f109e1657]: Growth
+                        - generic [ref=f109e1661]:
+                          - generic [ref=f109e1662]: Digital content created using generative AI that is characterized by a lack of effort, quality, or meaningfulness, often produced in large quantities. This type of content is typically generated quickly and in bulk, leading to concerns about its impact on content quality and originality. The term is often used critically by those who value high-quality, thoughtfully produced digital content.
+                          - generic [ref=f109e1666]: Track Topic
+                  - link "monorepos 27.1K Volume +9100% Growth A version control strategy where multiple projects are stored in a single repository. This approach simplifies dependency management, code sharing, and refactoring across projects, but can introduce challenges related to scalability, build times, and repository size. Monorepos are particularly beneficial for large organizations and development teams that need to manage interdependent projects efficiently. Track Topic" [ref=f109e1667] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/monorepos
+                    - link "monorepos 27.1K Volume +9100% Growth A version control strategy where multiple projects are stored in a single repository. This approach simplifies dependency management, code sharing, and refactoring across projects, but can introduce challenges related to scalability, build times, and repository size. Monorepos are particularly beneficial for large organizations and development teams that need to manage interdependent projects efficiently. Track Topic" [ref=f109e1668]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/monorepos
+                      - generic [ref=f109e1669]:
+                        - generic [ref=f109e1670]:
+                          - generic [ref=f109e1672]: monorepos
+                          - generic [ref=f109e1675]:
+                            - generic [ref=f109e1676]:
+                              - generic [ref=f109e1677]: 27.1K
+                              - generic [ref=f109e1678]: Volume
+                            - generic [ref=f109e1679]:
+                              - generic [ref=f109e1680]: +9100%
+                              - generic [ref=f109e1681]: Growth
+                        - generic [ref=f109e1685]:
+                          - generic [ref=f109e1686]: A version control strategy where multiple projects are stored in a single repository. This approach simplifies dependency management, code sharing, and refactoring across projects, but can introduce challenges related to scalability, build times, and repository size. Monorepos are particularly beneficial for large organizations and development teams that need to manage interdependent projects efficiently.
+                          - generic [ref=f109e1690]: Track Topic
+                  - link "AI Fitness coach 1.3K Volume +9000% Growth An AI fitness coach is a digital application or device that uses artificial intelligence to provide personalized workout plans, real-time feedback, and fitness tracking based on user data and goals. It typically leverages motion sensors, biometric data, and machine learning algorithms to adapt routines, correct form, and motivate users. AI fitness coaches are primarily targeted at health-conscious individuals, fitness enthusiasts, and those seeking convenient, tailored exercise guidance without the need for in-person trainers. Track Topic" [ref=f109e1691] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-fitness-coach
+                    - link "AI Fitness coach 1.3K Volume +9000% Growth An AI fitness coach is a digital application or device that uses artificial intelligence to provide personalized workout plans, real-time feedback, and fitness tracking based on user data and goals. It typically leverages motion sensors, biometric data, and machine learning algorithms to adapt routines, correct form, and motivate users. AI fitness coaches are primarily targeted at health-conscious individuals, fitness enthusiasts, and those seeking convenient, tailored exercise guidance without the need for in-person trainers. Track Topic" [ref=f109e1692]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-fitness-coach
+                      - generic [ref=f109e1693]:
+                        - generic [ref=f109e1694]:
+                          - generic [ref=f109e1696]: AI Fitness coach
+                          - generic [ref=f109e1699]:
+                            - generic [ref=f109e1700]:
+                              - generic [ref=f109e1701]: 1.3K
+                              - generic [ref=f109e1702]: Volume
+                            - generic [ref=f109e1703]:
+                              - generic [ref=f109e1704]: +9000%
+                              - generic [ref=f109e1705]: Growth
+                        - generic [ref=f109e1709]:
+                          - generic [ref=f109e1710]: An AI fitness coach is a digital application or device that uses artificial intelligence to provide personalized workout plans, real-time feedback, and fitness tracking based on user data and goals. It typically leverages motion sensors, biometric data, and machine learning algorithms to adapt routines, correct form, and motivate users. AI fitness coaches are primarily targeted at health-conscious individuals, fitness enthusiasts, and those seeking convenient, tailored exercise guidance without the need for in-person trainers.
+                          - generic [ref=f109e1714]: Track Topic
+                  - link "Enterprise ai agents 1.6K Volume +9000% Growth AI-powered tools designed for business applications, such as research and coding, are known as enterprise AI agents. These agents are distinguished by their ability to automate complex tasks, enhance productivity, and provide data-driven insights, with new companies like Sierra and Sakana entering the market to meet growing demand. They primarily benefit businesses seeking to leverage artificial intelligence for operational efficiency and innovation. Track Topic" [ref=f109e1715] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-ai-agents-cyaJ6AgC
+                    - link "Enterprise ai agents 1.6K Volume +9000% Growth AI-powered tools designed for business applications, such as research and coding, are known as enterprise AI agents. These agents are distinguished by their ability to automate complex tasks, enhance productivity, and provide data-driven insights, with new companies like Sierra and Sakana entering the market to meet growing demand. They primarily benefit businesses seeking to leverage artificial intelligence for operational efficiency and innovation. Track Topic" [ref=f109e1716]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-ai-agents-cyaJ6AgC
+                      - generic [ref=f109e1717]:
+                        - generic [ref=f109e1718]:
+                          - generic [ref=f109e1720]: Enterprise ai agents
+                          - generic [ref=f109e1723]:
+                            - generic [ref=f109e1724]:
+                              - generic [ref=f109e1725]: 1.6K
+                              - generic [ref=f109e1726]: Volume
+                            - generic [ref=f109e1727]:
+                              - generic [ref=f109e1728]: +9000%
+                              - generic [ref=f109e1729]: Growth
+                        - generic [ref=f109e1733]:
+                          - generic [ref=f109e1734]: AI-powered tools designed for business applications, such as research and coding, are known as enterprise AI agents. These agents are distinguished by their ability to automate complex tasks, enhance productivity, and provide data-driven insights, with new companies like Sierra and Sakana entering the market to meet growing demand. They primarily benefit businesses seeking to leverage artificial intelligence for operational efficiency and innovation.
+                          - generic [ref=f109e1738]: Track Topic
+                - generic [ref=f109e1003]:
+                  - generic [ref=f109e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f109e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-topics-by-growth?page=2&brands=false
+                  - link "3" [ref=f109e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-topics-by-growth?page=3&brands=false
+                  - link [ref=f109e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-topics-by-growth?page=2&brands=false
+                    - img [ref=f109e1008]
+              - contentinfo [ref=f109e1010]:
+                - paragraph [ref=f109e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f108e39]:
+          - list "유용한 링크" [ref=f108e41]:
+            - listitem [ref=f108e42]:
+              - link "쿠키 설정" [ref=f108e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f108e44]:
+              - link "법률 정보" [ref=f108e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f108e46]:
+              - link "문의하기" [ref=f108e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f108e48] [cursor=pointer]
+        - contentinfo [ref=f108e53]:
+          - generic [ref=f108e54]:
+            - generic [ref=f108e55]:
+              - generic [ref=f108e56]:
+                - link "문의하기" [ref=f108e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f108e58]
+                  - generic [ref=f108e60]: 문의하기
+                - generic [ref=f108e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f108e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f108e63]:
+                  - link "Semrush 시작하기!" [ref=f108e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f108e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f108e66]:
+              - generic [ref=f108e67]:
+                - generic [ref=f108e68]:
+                  - heading "Semrush" [level=3] [ref=f108e69]
+                  - list [ref=f108e70]:
+                    - listitem [ref=f108e71]:
+                      - link "기능" [ref=f108e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f108e73]:
+                      - link "가격" [ref=f108e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f108e75]:
+                      - link "Semrush 비교" [ref=f108e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f108e77]:
+                      - link "성공사례" [ref=f108e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f108e79]:
+                      - link "통계 자료 및 수치" [ref=f108e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f108e81]:
+                      - link "인사이트" [ref=f108e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f108e83]:
+                      - link "뉴스" [ref=f108e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f108e85]:
+                      - link "제휴 프로그램" [ref=f108e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f108e87]:
+                  - heading "지원" [level=3] [ref=f108e88]
+                  - list [ref=f108e89]:
+                    - listitem [ref=f108e90]:
+                      - link "지식 베이스" [ref=f108e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f108e92]:
+                      - link "아카데미" [ref=f108e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f108e94]:
+                      - link "Semrush API" [ref=f108e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f108e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f108e97]
+                  - list [ref=f108e98]:
+                    - listitem [ref=f108e99]:
+                      - link "Semrush 블로그" [ref=f108e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f108e101]:
+                      - link "웨비나" [ref=f108e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f108e103]:
+                      - link "앰배서더 프로그램" [ref=f108e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f108e105]:
+                  - heading "무료 도구" [level=3] [ref=f108e106]
+                  - list [ref=f108e107]:
+                    - listitem [ref=f108e108]:
+                      - link "상위 웹사이트" [ref=f108e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f108e110]:
+                      - link "SEO 도구" [ref=f108e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f108e112]:
+                      - link "SEOquake" [ref=f108e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f108e114]:
+                      - link "Sensor" [ref=f108e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f108e116]:
+                  - heading "추가 도구" [level=3] [ref=f108e117]
+                  - list [ref=f108e118]:
+                    - listitem [ref=f108e119]:
+                      - link "엔터프라이즈 SEO" [ref=f108e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f108e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f108e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f108e123]:
+                      - link "Insights24" [ref=f108e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f108e125]:
+                      - link "Mfour" [ref=f108e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f108e127]:
+                      - link "Prowly" [ref=f108e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f108e129]:
+                      - link "App Center" [ref=f108e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f108e131]:
+                      - link "에이전시 파트너" [ref=f108e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f108e133]:
+                      - link "SplitSignal" [ref=f108e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f108e135]:
+                  - heading "회사" [level=3] [ref=f108e136]
+                  - list [ref=f108e137]:
+                    - listitem [ref=f108e138]:
+                      - link "회사 정보" [ref=f108e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f108e140]:
+                      - link "뉴스룸" [ref=f108e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f108e142]:
+                      - link "지원 가능 직무" [ref=f108e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f108e144]:
+                      - link "파트너" [ref=f108e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f108e146]:
+                      - link "법률 정보" [ref=f108e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f108e148]:
+                      - link "개인정보처리방침" [ref=f108e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f108e150]:
+                      - link "쿠키 설정" [ref=f108e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f108e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f108e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f108e154]:
+                      - link "보안 정보" [ref=f108e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f108e156]:
+                      - link "Semrush Select" [ref=f108e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f108e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f108e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f108e160]:
+                      - link "문의하기" [ref=f108e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f108e163]:
+                - heading "소셜미디어" [level=3] [ref=f108e164]
+                - list [ref=f108e165]:
+                  - listitem [ref=f108e166]:
+                    - link "Semrush X (Twitter)" [ref=f108e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f108e168]:
+                    - link "Semrush Facebook" [ref=f108e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f108e170]:
+                    - link "Semrush LinkedIn" [ref=f108e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f108e172]:
+                    - link "Semrush Instagram" [ref=f108e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f108e174]:
+                    - link "Semrush YouTube" [ref=f108e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f108e176]:
+                    - link "Semrush Pinterest" [ref=f108e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f108e179]:
+                - heading "언어" [level=3] [ref=f108e180]
+                - combobox "언어 변경" [ref=f108e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f108e184]
+          - generic [ref=f108e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f108e191]:
+    
+  - button "Open Intercom Messenger" [ref=f108e192] [cursor=pointer]:
+    - img [ref=f108e194]
+    - generic:
+      - img

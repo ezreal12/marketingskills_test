@@ -1,0 +1,834 @@
+- generic [active] [ref=f171e1]:
+  - generic [ref=f171e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f171e4]
+    - generic [ref=f171e5]:
+      - main [ref=f171e6]:
+        - generic [ref=f171e8]:
+          - generic [ref=f171e10]:
+            - generic [ref=f171e11]:
+              - link "Go to Semrush home" [ref=f171e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f171e13]
+              - navigation [ref=f171e15]:
+                - link "My apps" [ref=f171e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f171e18]: My apps
+                - link "Store" [ref=f171e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f171e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f171e22]:
+              - link "Exploding Topics" [ref=f171e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f171e25]: Exploding Topics
+            - generic [ref=f171e26]:
+              - link "User manual" [ref=f171e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f171e28]:
+                  - img
+                  - generic [ref=f171e29]: User manual
+              - button "Send feedback" [ref=f171e30] [cursor=pointer]:
+                - generic [ref=f171e31]:
+                  - img
+                  - generic [ref=f171e32]: Send feedback
+              - button "Open the app settings menu" [ref=f171e33] [cursor=pointer]:
+                - img [ref=f171e35]
+          - iframe [ref=f171e38]:
+            - generic [ref=f172e81]:
+              - generic [ref=f172e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f172e83]:
+                  - link [ref=f172e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f172e85]
+                  - link "Dashboard" [ref=f172e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f172e105]
+                    - generic [ref=f172e109]: Dashboard
+                  - link "Trend Tracking" [ref=f172e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f172e112]
+                    - generic [ref=f172e120]: Trend Tracking
+                  - link "Trends Database" [ref=f172e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f172e123]
+                    - generic [ref=f172e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f172e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f172e131]
+                    - generic [ref=f172e135]: TikTok Insights
+                    - generic [ref=f172e136]: BETA
+                  - link "Trend Analysis" [ref=f172e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f172e139]
+                    - generic [ref=f172e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f172e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f172e146]
+                    - generic [ref=f172e149]: Trending Startups
+                  - link "Trending Products" [ref=f172e150] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f172e152]
+                    - generic [ref=f172e159]: Trending Products
+                  - link "Meta Trends" [ref=f172e160] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f172e162]
+                    - generic [ref=f172e166]: Meta Trends
+                  - link "Reports Library" [ref=f172e167] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f172e169]
+                    - generic [ref=f172e176]: Reports Library
+                    - img [ref=f172e177]
+                  - link "API Access" [ref=f172e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f172e181]
+                    - generic [ref=f172e185]: API Access
+              - generic [ref=f172e187]:
+                - generic [ref=f172e188]:
+                  - link "Reports Library" [ref=f172e189] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                  - generic [ref=f172e190]: /
+                  - generic [ref=f172e191]: 23 Jun 2026
+                - generic [ref=f172e192]: 23 Jun 2026
+                - generic [ref=f172e194]:
+                  - table [ref=f172e199]:
+                    - rowgroup [ref=f172e200]:
+                      - row [ref=f172e201]:
+                        - cell [ref=f172e202]:
+                          - table [ref=f172e203]:
+                            - rowgroup [ref=f172e204]:
+                              - row [ref=f172e205]:
+                                - cell [ref=f172e206]:
+                                  - table [ref=f172e207]:
+                                    - rowgroup [ref=f172e208]:
+                                      - row [ref=f172e209]:
+                                        - cell [ref=f172e210]:
+                                          - generic [ref=f172e212]:
+                                            - generic [ref=f172e216]:
+                                              - text: Hey ,
+                                              - paragraph
+                                              - paragraph [ref=f172e217]: Welcome to this week’s Exploding Topics report.
+                                              - paragraph [ref=f172e218]: In this report…
+                                              - paragraph [ref=f172e219]:
+                                                - text: "Early bird companies:"
+                                                - strong [ref=f172e220]: Path Robotics
+                                                - text: ","
+                                                - strong [ref=f172e221]: Joyburst,
+                                                - strong [ref=f172e222]: Firestorm Labs
+                                                - text: ","
+                                                - strong [ref=f172e223]: Hypershell
+                                                - text: .
+                                              - paragraph [ref=f172e224]:
+                                                - text: "Tomorrow’s products today:"
+                                                - strong [ref=f172e225]: Nitric Oxide Gummies, Synthetic Data, Burnout Recovery, Portable Sauna.
+                                              - paragraph [ref=f172e226]:
+                                                - emphasis [ref=f172e227]: Do you have any feedback? We’d love to hear what you think. Just respond to let us know.
+                                              - paragraph
+                                            - heading "Early Bird Companies" [level=1] [ref=f172e233]
+                                            - heading "Path Robotics (website, search trend)" [level=2] [ref=f172e237]:
+                                              - strong [ref=f172e238]:
+                                                - text: Path Robotics (
+                                                - link "website" [ref=f172e239] [cursor=pointer]:
+                                                  - /url: https://www.path-robotics.com?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ","
+                                                - link "search trend" [ref=f172e240] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/path-robotics?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: )
+                                            - generic [ref=f172e244]:
+                                              - paragraph
+                                              - img "Chart" [ref=f172e247]
+                                              - paragraph
+                                              - paragraph [ref=f172e248]: Path Robotics is using AI to automate welding.
+                                              - paragraph [ref=f172e249]: The startup’s physical AI model was trained across 10M+ inches of welding.
+                                              - paragraph [ref=f172e250]: It starts by scanning the welding seam and analyzing the geometry. Then, it starts welding and adjusts the parameters as it goes. It’s specially designed to handle non-standard welds on pieces with a high level of variation.
+                                              - paragraph [ref=f172e251]:
+                                                - text: "Path Robotics offers its AI in two forms:"
+                                                - link "stationary" [ref=f172e252] [cursor=pointer]:
+                                                  - /url: https://www.path-robotics.com/intelligent-welding-cells?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: and mobile.
+                                              - paragraph [ref=f172e253]: The stationary application features a base equipped with industrial robotic arms that weld. Company data shows it’s 17x faster than manual welding.
+                                              - paragraph [ref=f172e254]:
+                                                - text: For the mobile application, nicknamed
+                                                - link "Rove" [ref=f172e255] [cursor=pointer]:
+                                                  - /url: https://www.path-robotics.com/rove?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ", a Boston Dynamics quadruped robot is equipped with Path Robotics’ welding equipment. It’s designed to traverse through messy sites and maneuver safely around places that humans can’t reach."
+                                              - paragraph [ref=f172e256]:
+                                                - text: Path Robotics recently signed an
+                                                - link "agreement to provide several mobile welders" [ref=f172e257] [cursor=pointer]:
+                                                  - /url: https://www.path-robotics.com/news/saronic-path-robotics-physical-ai-shipbuilding?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: to Saronic Technologies, a startup building autonomous warships.
+                                              - paragraph [ref=f172e258]: While the startup’s robotic arms are already in place at several Midwest businesses, the mobile welders are expected to finish beta testing next year.
+                                              - paragraph [ref=f172e259]:
+                                                - strong [ref=f172e260]: "What’s next:"
+                                                - text: Path Robotics is part of the
+                                                - link "Physical AI" [ref=f172e261] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/physical-ai?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: meta trend.
+                                              - paragraph [ref=f172e262]:
+                                                - text: Physical AI, also known as
+                                                - link "embodied AI" [ref=f172e263] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/embodied-ai?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ", refers to AI that perceives the physical world and works in it."
+                                              - paragraph [ref=f172e264]:
+                                                - text: While this field is still in the early stages, PwC predicts the market for physical AI will be valued at
+                                                - link "nearly $500B" [ref=f172e265] [cursor=pointer]:
+                                                  - /url: https://www.strategyand.pwc.com/de/en/industries/telecommunication-media-and-technology/physical-ai.html?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: by 2030.
+                                              - paragraph [ref=f172e266]: Autonomous cars are the most obvious example of physical AI, but the applications for industry and consumers are growing.
+                                              - paragraph [ref=f172e267]: This is especially true in the construction industry.
+                                              - paragraph [ref=f172e268]:
+                                                - text: Startups like
+                                                - link "Bedrock Robotics" [ref=f172e269] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/bedrock-robotics?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: and
+                                                - link "Applied Intuition" [ref=f172e270] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/applied-intuition-mXGz9rsz?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: are creating physical AI systems to enable autonomous operation of construction vehicles like excavators and dump trucks.
+                                              - paragraph [ref=f172e271]: Humanoids that can adapt and learn how to handle new tasks in the home are another type of physical AI.
+                                              - paragraph [ref=f172e272]: Today’s humanoids have not achieved that level of autonomy, though.
+                                              - paragraph [ref=f172e273]:
+                                                - text: Most iterations, like those from
+                                                - link "1X Technologies" [ref=f172e274] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/1x-technologies?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: and
+                                                - link "Figure AI" [ref=f172e275] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/figure-ai?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ", can complete limited tasks on their own but still rely on a human-in-the-loop for much of their operation."
+                                            - heading "Joyburst (website, search trend)" [level=2] [ref=f172e281]:
+                                              - strong [ref=f172e282]:
+                                                - text: Joyburst (
+                                                - link "website" [ref=f172e283] [cursor=pointer]:
+                                                  - /url: https://joyburst.com?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ","
+                                                - link "search trend" [ref=f172e284] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/joyburst-d424fLCL?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: )
+                                            - generic [ref=f172e288]:
+                                              - paragraph
+                                              - img "Chart" [ref=f172e291]
+                                              - paragraph
+                                              - paragraph [ref=f172e292]: Joyburst is a Canadian startup offering sugar-free wellness drinks.
+                                              - paragraph [ref=f172e293]: Founded in 2021, Joyburst’s first release was a lineup of good-for-you energy drinks formulated with green tea extract.
+                                              - paragraph [ref=f172e294]: Since then, the company has launched four flavors of electrolyte drinks and three ready-to-drink coffee products.
+                                              - paragraph [ref=f172e295]: In addition, Joyburst released several flavors of protein soda in December 2025 and plans to launch creatine soda this summer.
+                                              - paragraph [ref=f172e296]:
+                                                - text: Joyburst drinks are on shelves in more than 25 countries, including in retail stores like Walmart and Costco. Company leaders say they’ll be in
+                                                - link "more than 200K" [ref=f172e297] [cursor=pointer]:
+                                                  - /url: https://ionanalytics.com/insights/mergermarket/joyburst-could-raise-funds-to-support-rapid-growth-founder/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: retail locations by 2031.
+                                              - paragraph [ref=f172e298]:
+                                                - text: Joyburst is predicted to generate
+                                                - link "more than $70M" [ref=f172e299] [cursor=pointer]:
+                                                  - /url: https://ionanalytics.com/insights/mergermarket/joyburst-could-raise-funds-to-support-rapid-growth-founder/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: in sales this year.
+                                              - paragraph [ref=f172e300]:
+                                                - strong [ref=f172e301]: "What’s next:"
+                                                - text: Joyburst is part of the
+                                                - link "Protein Soda" [ref=f172e302] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/protein-soda?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: meta trend.
+                                              - paragraph [ref=f172e303]:
+                                                - text: Protein soda represents a growing segment of the ready-to-drink protein market, valued at
+                                                - link "nearly $2B" [ref=f172e304] [cursor=pointer]:
+                                                  - /url: https://www.mordorintelligence.com/industry-reports/ready-to-drink-protein-beverages-market
+                                                - text: .
+                                              - paragraph [ref=f172e305]: Unlike chalky-tasting protein powders, protein soda is formulated with sparkling water, fruit flavors, and zero-calorie sweeteners.
+                                              - paragraph [ref=f172e306]: Brands that lead with flavor typically contain 5 grams of protein per can.
+                                              - paragraph [ref=f172e307]:
+                                                - text: On the other hand, brands that market specifically to fitness enthusiasts include up to 30 grams of protein per can in the form of
+                                                - link "whey protein isolate" [ref=f172e308] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/whey-isolate-protein-powder?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: .
+                                              - paragraph [ref=f172e309]:
+                                                - text: Right now,
+                                                - link "Bucked Up" [ref=f172e310] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/bucked-up?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: is the preferred brand of protein soda for gym goers, but
+                                                - link "Clean Simple Eats" [ref=f172e311] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/clean-simple-eats-Zv454Cmn?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: is the leading brand in the broader wellness and lifestyle market.
+                                              - paragraph [ref=f172e312]:
+                                                - text: There are also several other brands of protein soda that are using
+                                                - link "TikTok" [ref=f172e313] [cursor=pointer]:
+                                                  - /url: https://www.tiktok.com/search?q=protein%20soda&t=1779394232959&utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: influencer marketing to appeal to consumers.
+                                            - heading "Firestorm Labs (website, search trend)" [level=2] [ref=f172e319]:
+                                              - strong [ref=f172e320]:
+                                                - text: Firestorm Labs (
+                                                - link "website" [ref=f172e321] [cursor=pointer]:
+                                                  - /url: https://launchfirestorm.com/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ","
+                                                - link "search trend" [ref=f172e322] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/firestorm-labs-9xBJj6sm?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: )
+                                            - generic [ref=f172e326]:
+                                              - paragraph
+                                              - img "Chart" [ref=f172e329]
+                                              - paragraph
+                                              - paragraph [ref=f172e330]: Firestorm Labs is building mobile factories for 3D-printed military drones.
+                                              - paragraph [ref=f172e331]: The startup began as a drone maker but shifted to mobile 3D printing when the opportunity arose.
+                                              - paragraph [ref=f172e332]: Firestorm’s xCell drone factory is about the size of a shipping container and can be airlifted in and out of battle zones.
+                                              - paragraph [ref=f172e333]: Inside, industrial-grade 3D printers produce bodies and shells for drones. The pieces are snapped together by hand and loaded with weapons or surveillance equipment.
+                                              - paragraph [ref=f172e334]:
+                                                - text: It takes two people and a few hours to set up the drone factory. Once it’s operational, each printer can produce
+                                                - link "1K drones per month" [ref=f172e335] [cursor=pointer]:
+                                                  - /url: https://insideunmannedsystems.com/five-good-questions-dan-magy-firestorm-labs/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: .
+                                              - paragraph [ref=f172e336]:
+                                                - text: So far, Firestorm has deployed two xCell units in the US. The company has also been
+                                                - link "working with the Ukrainian military" [ref=f172e337] [cursor=pointer]:
+                                                  - /url: https://www.axios.com/2025/02/12/firestorm-3d-printing-drones-california?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: .
+                                              - paragraph [ref=f172e338]:
+                                                - text: Firestorm closed an
+                                                - link "$82M Series B" [ref=f172e339] [cursor=pointer]:
+                                                  - /url: https://techcrunch.com/2026/04/29/firestorm-labs-raises-82m-to-take-drone-factories-into-the-field/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: funding round in April.
+                                              - paragraph [ref=f172e340]:
+                                                - strong [ref=f172e341]: "What’s next:"
+                                                - text: Firestorm Labs is part of the Military Drones meta trend.
+                                              - paragraph [ref=f172e342]:
+                                                - text: Late last year, the US Department of Defense announced a $1B plan to
+                                                - link "acquire 300,000 small attack drones" [ref=f172e343] [cursor=pointer]:
+                                                  - /url: https://www.defensenews.com/unmanned/2025/12/03/pentagon-seeks-to-acquire-rapidly-field-over-300000-small-drones/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: by 2028.
+                                              - paragraph [ref=f172e344]:
+                                                - text: Overseas, Ukraine is deploying an estimated
+                                                - link "10K drones per day" [ref=f172e345] [cursor=pointer]:
+                                                  - /url: https://www.hudson.org/missile-defense/impact-drones-battlefield-lessons-russian-ukraine-war-french-perspective-tsiporah-fried?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: in the war with Russia.
+                                              - paragraph [ref=f172e346]:
+                                                - link "Surveillance drones" [ref=f172e347] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/surveillance-drones?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: are the most basic category of military drones.
+                                              - paragraph [ref=f172e348]: Their main objective is gathering intelligence. This can include tracking troop movements, uncovering hidden equipment, searching for targets, and acquiring general awareness on the battlefield.
+                                              - paragraph [ref=f172e349]:
+                                                - text: The other major category is
+                                                - link "attack drones" [ref=f172e350] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/attack-drones?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: .
+                                              - paragraph [ref=f172e351]: These aircraft can fire missiles and drop bombs, or carry munitions that destroy the drone on impact.
+                                              - paragraph [ref=f172e352]:
+                                                - text: Militaries are also working on developing
+                                                - link "drone swarms" [ref=f172e353] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/drone-swarms?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ", hundreds of autonomous drones working together to gauge battlefield conditions and launch attacks."
+                                              - paragraph [ref=f172e354]:
+                                                - link "Fiber optic drones" [ref=f172e355] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/fiber-optic-drones-4ZRcnqy4?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: are also emerging as a critical technology.
+                                              - paragraph [ref=f172e356]: These drones operate via a thin wired cable connected to a controller on the ground. This means they send information faster while remaining immune to electronic jamming.
+                                            - heading "Hypershell (website, search trend)" [level=2] [ref=f172e362]:
+                                              - strong [ref=f172e363]:
+                                                - text: Hypershell (
+                                                - link "website" [ref=f172e364] [cursor=pointer]:
+                                                  - /url: https://hypershell.tech/en-us?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ","
+                                                - link "search trend" [ref=f172e365] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/hypershell-mYWzwZwv?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: )
+                                            - generic [ref=f172e369]:
+                                              - paragraph
+                                              - img "Chart" [ref=f172e372]
+                                              - paragraph
+                                              - paragraph [ref=f172e373]: Hypershell is a Chinese startup that developed an exoskeleton for humans.
+                                              - paragraph [ref=f172e374]:
+                                                - text: The five-pound robotic device and battery strap around the waist, while carbon-fiber arms run along the
+                                                - link "outside of each leg" [ref=f172e375] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/exoskeleton-legs?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: and anchor themselves at the knees.
+                                              - paragraph [ref=f172e376]: Hip motors on each side of the exoskeleton provide between 400 and 1,000 watts of power assistance.
+                                              - paragraph [ref=f172e377]: "As the user goes, the exoskeleton's AI software automatically adjusts the mode and power level. There are 12 modes in total: upstairs, downstairs, running, cycling, and gravel, for example."
+                                              - paragraph [ref=f172e378]: Company data shows the exoskeleton reduces exertion by nearly 40%.
+                                              - paragraph [ref=f172e379]: Right now, it’s most popular among cyclists and runners, but older people with mobility issues are also early adopters.
+                                              - paragraph [ref=f172e380]:
+                                                - text: Hypershell has
+                                                - link "seven models" [ref=f172e381] [cursor=pointer]:
+                                                  - /url: https://hypershell.tech/en-us/collections/exoskeleton?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: with pricing starting at $699.
+                                              - paragraph [ref=f172e382]:
+                                                - text: The company has sold
+                                                - link "20K exoskeletons" [ref=f172e383] [cursor=pointer]:
+                                                  - /url: https://www.prnewswire.com/news-releases/hypershell-redefines-human-endurance-at-ces-2026-secures-sgs-premium-performance-mark-and-powers-global-vertical-marathon-teams-302664711.html?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: since being founded in 2022.
+                                              - paragraph [ref=f172e384]:
+                                                - strong [ref=f172e385]: "What’s next:"
+                                                - text: Hypershell is part of the Next-Gen Wearables meta trend.
+                                              - paragraph [ref=f172e386]:
+                                                - text: Today, the
+                                                - link "$119B wearable market" [ref=f172e387] [cursor=pointer]:
+                                                  - /url: https://www.mordorintelligence.com/industry-reports/smart-wearables-market?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: is dominated by products like smartwatches and smart rings.
+                                              - paragraph [ref=f172e388]: But that market is predicted to grow at a CAGR of 16% through 2031. At that time, it could be worth as much as $254B.
+                                              - paragraph [ref=f172e389]: A large portion of that growth could come from innovative wearables with new form factors and next-gen data tracking.
+                                              - paragraph [ref=f172e390]: Here are three startups working on next-gen wearables.
+                                              - paragraph [ref=f172e391]:
+                                                - link "Neurable" [ref=f172e392] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/neurable?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: originally invested in building a headset that would enable gamers to control video games with their brain waves. But, company leaders pivoted and have now designed a pair of headphones that tracks brain health.
+                                              - paragraph [ref=f172e393]:
+                                                - link "Lumia" [ref=f172e394] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/lumia-health?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: created a wearable specifically for people with medical conditions related to decreased blood flow to the head. The startup’s earpiece tracks blood flow and helps users figure out what helps their condition or makes it worse.
+                                              - paragraph [ref=f172e395]:
+                                                - link "Pulsetto" [ref=f172e396] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/pulsetto-cnpxrACe?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: created a small wearable device called a vagus nerve stimulator. It’s worn around the neck and provides gentle electrical stimulation to the vagus nerve. Users say it calms their stress and anxiety.
+                                            - heading "Tomorrow's Products Today" [level=1] [ref=f172e402]
+                                            - heading "Nitric Oxide Gummies (search trend)" [level=2] [ref=f172e406]:
+                                              - strong [ref=f172e407]:
+                                                - text: Nitric Oxide Gummies (
+                                                - link "search trend" [ref=f172e408] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/nitric-oxide-gummies-BdPddLks?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: )
+                                            - generic [ref=f172e412]:
+                                              - paragraph
+                                              - img "Chart" [ref=f172e415]
+                                              - paragraph
+                                              - paragraph [ref=f172e416]: Nitric Oxide Gummies are fruit-flavored chewable supplements designed to relax blood vessels.
+                                              - paragraph [ref=f172e417]: Interestingly, these gummies don’t actually contain any nitric oxide.
+                                              - paragraph [ref=f172e418]: Instead, they contain beet root extract, which is rich in nitrates. The body can convert these nitrates into nitric oxide, which tells the blood vessels to relax.
+                                              - paragraph [ref=f172e419]: These supplements often contain L-arginine and L-citrulline, too. The body can also convert these amino acids into nitric oxide.
+                                              - paragraph [ref=f172e420]:
+                                                - text: Research shows that these supplements
+                                                - link "decrease blood pressure" [ref=f172e421] [cursor=pointer]:
+                                                  - /url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8031495/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: and help men who
+                                                - link "suffer from ED" [ref=f172e422] [cursor=pointer]:
+                                                  - /url: https://academic.oup.com/jsm/article-abstract/16/2/223/6980599?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: .
+                                              - paragraph [ref=f172e423]: Force Factor is one of the top brands pushing nitric oxide gummies into the mainstream supplement market.
+                                              - paragraph [ref=f172e424]:
+                                                - link "Search volume" [ref=f172e425] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/force-factor-total-beets-i8EsgMDB?period=12&utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: for the brand has grown by more than 1,000% in the past year.
+                                              - paragraph [ref=f172e426]:
+                                                - link "The brand’s gummies" [ref=f172e427] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/dp/B0FJYL9NT9?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: bring in $510K in monthly Amazon revenue.
+                                              - paragraph [ref=f172e428]:
+                                                - strong [ref=f172e429]: "What’s next:"
+                                                - text: Nitric Oxide Gummies are part of the Men’s TikTok Supplements meta trend.
+                                              - paragraph [ref=f172e430]:
+                                                - text: Men are increasingly turning to social media, especially
+                                                - link "TikTok" [ref=f172e431] [cursor=pointer]:
+                                                  - /url: https://www.tiktok.com/search?q=men%27s%20supplements&t=1779825178844&utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ", to build their supplement routines."
+                                              - paragraph [ref=f172e432]: The platform is filled with influencers promoting specific supplements for benefits related to gym performance, ADHD symptoms, prostate health, and more.
+                                              - paragraph [ref=f172e433]: Here are four men’s TikTok supplements that are trending right now.
+                                              - paragraph [ref=f172e434]:
+                                                - text: The
+                                                - link "Wolverine peptide" [ref=f172e435] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/wolverine-peptide-hWS3jsMm?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ", also known as BPC-157, is promoted for its ability to heal joints and tissues while powering bigger gains at the gym."
+                                              - paragraph
+                                              - paragraph [ref=f172e436]:
+                                                - link "Tongkat ali supplements" [ref=f172e437] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/tongkat-ali?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: are promoted as a natural testosterone booster.
+                                                - link "Limited research" [ref=f172e438] [cursor=pointer]:
+                                                  - /url: https://www.health.com/tongkat-ali-7552966?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: has shown this supplement to be effective in improving male fertility, increasing libido, and boosting muscle strength.
+                                              - paragraph [ref=f172e439]:
+                                                - link "Maca root supplements" [ref=f172e440] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/maca-supplement?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: are another product that’s believed to improve men’s fertility and energy levels. It’s often combined with ashwagandha to promote stress relief.
+                                              - paragraph [ref=f172e441]:
+                                                - link "Zinc supplements" [ref=f172e442] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/zinc-supplement?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: are promoted as a way to boost testosterone levels and improve immune function in men.
+                                            - heading "Synthetic Data (search trend)" [level=2] [ref=f172e448]:
+                                              - strong [ref=f172e449]:
+                                                - text: Synthetic Data (
+                                                - link "search trend" [ref=f172e450] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/synthetic-data?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: )
+                                            - generic [ref=f172e454]:
+                                              - paragraph
+                                              - img "Chart" [ref=f172e457]
+                                              - paragraph
+                                              - paragraph [ref=f172e458]: Synthetic Data is artificially generated information that mirrors real-world data.
+                                              - paragraph [ref=f172e459]: It’s used in AI applications where real-world data cannot be used to train AI because of privacy concerns, data scarcity, or legal restrictions.
+                                              - paragraph [ref=f172e460]:
+                                                - text: For instance, when an AI model needs to be
+                                                - link "trained on healthcare patient records" [ref=f172e461] [cursor=pointer]:
+                                                  - /url: https://www.cedars-sinai.org/newsroom/cedars-sinai-embraces-synthetic-data-for-research-clinical-initiatives/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ", it’s not possible to use real-world data. As an alternative, developers create statistically equivalent synthetic data that can train the AI system without the privacy risks."
+                                              - paragraph [ref=f172e462]: It’s also useful for training AI models in rare or dangerous use cases, like self-driving cars avoiding pedestrians or cities responding to catastrophic natural disasters.
+                                              - paragraph [ref=f172e463]:
+                                                - text: The market for synthetic data is predicted to grow at a
+                                                - link "CAGR of nearly 34%" [ref=f172e464] [cursor=pointer]:
+                                                  - /url: https://www.precedenceresearch.com/synthetic-data-generation-market?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: through 2035. It could surpass $10B in value by that time.
+                                              - paragraph [ref=f172e465]:
+                                                - strong [ref=f172e466]: "What’s next:"
+                                                - text: Synthetic Data is part of the
+                                                - link "AI Guardrails" [ref=f172e467] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/ai-guardrails-WaFWCHmh?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: meta trend.
+                                              - paragraph [ref=f172e468]: As the use of AI expands across sectors, there are growing demands to implement guardrails to ensure AI performs safely and fairly.
+                                              - paragraph [ref=f172e469]: This is especially true for organizations in the financial, healthcare, and government sectors.
+                                              - paragraph [ref=f172e470]:
+                                                - text: There have been
+                                                - link "numerous calls" [ref=f172e471] [cursor=pointer]:
+                                                  - /url: https://www.axios.com/2026/03/11/ai-autonomous-weapons-domestic-spying-protections-democrats?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: to implement guardrails for
+                                                - link "autonomous weapons systems" [ref=f172e472] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/autonomous-weapons-systems?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ", military platforms that can search for targets and eliminate them without any human involvement."
+                                              - paragraph [ref=f172e473]:
+                                                - text: In the healthcare sector, the American Nurses Association recently released a
+                                                - link "six-part report" [ref=f172e474] [cursor=pointer]:
+                                                  - /url: https://nurse.org/news/ana-ai-nursing-guardrails/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: calling for enhanced guardrails that would prevent AI from replacing human judgment and counteract the bias associated with AI systems.
+                                              - paragraph [ref=f172e475]:
+                                                - text: In addition, many
+                                                - link "AI systems used by financial institutions" [ref=f172e476] [cursor=pointer]:
+                                                  - /url: https://theconversation.com/overcoming-the-algorithmic-gender-bias-in-ai-driven-personal-finance-281250?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: have been accused of introducing
+                                                - link "algorithmic bias" [ref=f172e477] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/algorithmic-bias?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: by unfairly evaluating the finances of women, non-white ethnicities, and low-income individuals.
+                                              - paragraph [ref=f172e478]:
+                                                - text: In Colorado,
+                                                - link "a new law" [ref=f172e479] [cursor=pointer]:
+                                                  - /url: https://leg.colorado.gov/bills/sb24-205?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: requires financial institutions to publish impact assessments regarding their AI systems and make notices of potential bias available to the public.
+                                            - heading "Burnout Recovery (search trend)" [level=2] [ref=f172e485]:
+                                              - strong [ref=f172e486]:
+                                                - text: Burnout Recovery (
+                                                - link "search trend" [ref=f172e487] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/burnout-recovery?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: )
+                                            - generic [ref=f172e491]:
+                                              - paragraph
+                                              - img "Chart" [ref=f172e494]
+                                              - paragraph
+                                              - paragraph [ref=f172e495]: Burnout Recovery is the process of healing from mental and physical exhaustion caused by chronic stress.
+                                              - paragraph [ref=f172e496]: Burnout is most often caused by work-related stress.
+                                              - paragraph [ref=f172e497]:
+                                                - text: A global survey from Gallup found that employee engagement rates
+                                                - link "fell to just 20%" [ref=f172e498] [cursor=pointer]:
+                                                  - /url: https://www.gallup.com/workplace/349484/state-of-the-global-workplace.aspx?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: in 2025, the lowest level since 2020.
+                                              - paragraph [ref=f172e499]:
+                                                - text: Another survey showed levels of employee mental health decline
+                                                - link "rose 50%" [ref=f172e500] [cursor=pointer]:
+                                                  - /url: https://www.lyrahealth.com/blog/workforce-mental-health-trends-2026/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: YoY in 2025.
+                                              - paragraph [ref=f172e501]: Burnout recovery is most needed in high-stress occupations.
+                                              - paragraph [ref=f172e502]:
+                                                - text: For example,
+                                                - link "more than 60% of ER doctors" [ref=f172e503] [cursor=pointer]:
+                                                  - /url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9241557/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: and 75% of paramedics experience burnout.
+                                              - paragraph [ref=f172e504]:
+                                                - link "Creators across social media" [ref=f172e505] [cursor=pointer]:
+                                                  - /url: https://www.tiktok.com/search?lang=en&q=burnout%20recovery&t=1779891653333&utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: are sharing their strategies for burnout recovery. Prioritizing sleep, spending time outside, and setting firm boundaries are a few of the recommended steps.
+                                              - paragraph [ref=f172e506]:
+                                                - text: Others recommend a full reset. Those who can afford it are taking an
+                                                - link "adult gap year" [ref=f172e507] [cursor=pointer]:
+                                                  - /url: https://apnews.com/article/gap-year-sabbatical-work-leave-98b462aebde4587be9b08747340a8181?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: that’s focused on resting, traveling, and pursuing passion projects.
+                                              - paragraph [ref=f172e508]:
+                                                - strong [ref=f172e509]: "What’s next:"
+                                                - text: Burnout Recovery is part of the
+                                                - link "Slow Living" [ref=f172e510] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/slow-living?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: meta trend.
+                                              - paragraph [ref=f172e511]:
+                                                - text: In opposition to the “
+                                                - link "hustle culture" [ref=f172e512] [cursor=pointer]:
+                                                  - /url: https://www.bbc.com/worklife/article/20230417-hustle-culture-is-this-the-end-of-rise-and-grind?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ” of previous years, slow living focuses on mindful hobbies, intentional priorities, and digital minimalism. It often overlaps with sustainability and anti-consumerism values, as well.
+                                              - paragraph [ref=f172e513]:
+                                                - link "Two-thirds of individuals" [ref=f172e514] [cursor=pointer]:
+                                                  - /url: https://talkerresearch.com/survey-reveals-intentional-digital-disconnection-growing-among-americans/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: say they want to incorporate more slow-living habits into their lives. When looking at just Gen Z and Millennials, that number grows to more than 70% of people.
+                                              - paragraph [ref=f172e515]:
+                                                - link "Digital minimalism" [ref=f172e516] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/digital-minimalism?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: is one of the main principles associated with this trend.
+                                              - paragraph [ref=f172e517]:
+                                                - text: The average American checks his or her phone
+                                                - link "more than 200 times per day" [ref=f172e518] [cursor=pointer]:
+                                                  - /url: https://www.consumeraffairs.com/cell_phones/cell-phone-statistics.html?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: ", which often leads to doomscrolling or anxiety."
+                                              - paragraph [ref=f172e519]:
+                                                - text: But search interest in
+                                                - link "minimalist phone apps" [ref=f172e520] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/minimalist-phone-app-WR3fPcdn?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: and
+                                                - link "dumb phones" [ref=f172e521] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/dumb-phone?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: is growing as people look for ways to slow down and disconnect a little.
+                                              - paragraph [ref=f172e522]: The slow living trend even extends to vacationing.
+                                              - paragraph [ref=f172e523]:
+                                                - text: Instead of rushed trips that are packed full of activities,
+                                                - link "slow tourism" [ref=f172e524] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/slow-tourism?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: is trending. It emphasizes cultural connections, natural settings, and a reduced carbon footprint.
+                                            - heading "Portable Sauna (search trend)" [level=2] [ref=f172e530]:
+                                              - strong [ref=f172e531]:
+                                                - text: Portable Sauna (
+                                                - link "search trend" [ref=f172e532] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/portable-sauna?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: )
+                                            - generic [ref=f172e536]:
+                                              - paragraph
+                                              - img "Chart" [ref=f172e539]
+                                              - paragraph
+                                              - paragraph [ref=f172e540]: Portable Saunas are small steam-heated units that can be easily set up and taken down.
+                                              - paragraph [ref=f172e541]: Instead of permanent wooden structures, portable saunas are pop-up tents that fit one or two people.
+                                              - paragraph [ref=f172e542]: A heating unit sits outside the tent and pumps in hot steam. Typically, these units reach about 130° F.
+                                              - paragraph [ref=f172e543]: The main draw of portable saunas is their small size. Most measure less than 3 feet by 6 feet.
+                                              - paragraph [ref=f172e544]: Most portable saunas cost under $200, making them much more affordable than wooden saunas.
+                                              - paragraph [ref=f172e545]:
+                                                - text: The
+                                                - link "top-selling portable sauna" [ref=f172e546] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/dp/B0FQ5BDRKH?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: on Amazon brings in about $160K in monthly revenue.
+                                              - paragraph [ref=f172e547]: In addition, there are a few brands offering luxury portable saunas.
+                                              - paragraph [ref=f172e548]:
+                                                - text: For instance,
+                                                - link "The Pod Company’s" [ref=f172e549] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/the-pod-company?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: portable sauna, which retails for $700, uses dry heat and reaches 185° F.
+                                              - paragraph [ref=f172e550]:
+                                                - strong [ref=f172e551]: "What’s next:"
+                                                - text: Portable Saunas are part of the Fitness with a Small Footprint meta trend.
+                                              - paragraph [ref=f172e552]:
+                                                - link "About 30% of Americans" [ref=f172e553] [cursor=pointer]:
+                                                  - /url: https://www.healthandfitness.org/one-in-four-americans-belonged-to-a-gym-in-2024/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: have a gym membership, but they average just 1.5 visits per week.
+                                              - paragraph [ref=f172e554]: Most people who exercise choose to do it at home because of privacy, convenience, and flexibility.
+                                              - paragraph [ref=f172e555]: There’s a growing emphasis on fitness equipment that can deliver gym-worthy results with a compact, at-home footprint.
+                                              - paragraph [ref=f172e556]:
+                                                - text: For instance,
+                                                - link "Speediance" [ref=f172e557] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/speediance?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: is a startup that created a smart magnetic-resistance cable machine called the
+                                                - link "Gym Monster" [ref=f172e558] [cursor=pointer]:
+                                                  - /url: https://www.speediance.com/pages/equipment?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: .
+                                              - paragraph [ref=f172e559]: In the space of 10 square feet, it provides up to 220 pounds of resistance and offers eight different configurations.
+                                              - paragraph [ref=f172e560]:
+                                                - text: Pilates is another exercise that can take up a considerable amount of space but, as the popularity of Pilates has exploded in recent months, so has interest in
+                                                - link "home Pilates reformers" [ref=f172e561] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/topic/home-pilates-reformer?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: .
+                                              - paragraph [ref=f172e562]: These foldable boards take up less than two feet of space when being stored.
+                                              - paragraph [ref=f172e563]:
+                                                - text: This
+                                                - link "top-selling home pilates board" [ref=f172e564] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/dp/B0DJZDMX3F?utm_source=aweber&utm_medium=email&utm_campaign=et-june-23rd-2026
+                                                - text: generates about $263K in monthly Amazon revenue.
+                                            - generic [ref=f172e570]: We hope you enjoyed this Exploding Topics report. If you have a minute, please respond and let us know what you think.
+                              - row [ref=f172e572]:
+                                - cell [ref=f172e573]
+                  - img [ref=f172e575]
+              - contentinfo [ref=f172e576]:
+                - paragraph [ref=f172e577]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f171e39]:
+          - list "유용한 링크" [ref=f171e41]:
+            - listitem [ref=f171e42]:
+              - link "쿠키 설정" [ref=f171e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f171e44]:
+              - link "법률 정보" [ref=f171e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f171e46]:
+              - link "문의하기" [ref=f171e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f171e48] [cursor=pointer]
+        - contentinfo [ref=f171e53]:
+          - generic [ref=f171e54]:
+            - generic [ref=f171e55]:
+              - generic [ref=f171e56]:
+                - link "문의하기" [ref=f171e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f171e58]
+                  - generic [ref=f171e60]: 문의하기
+                - generic [ref=f171e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f171e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f171e63]:
+                  - link "Semrush 시작하기!" [ref=f171e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f171e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f171e66]:
+              - generic [ref=f171e67]:
+                - generic [ref=f171e68]:
+                  - heading "Semrush" [level=3] [ref=f171e69]
+                  - list [ref=f171e70]:
+                    - listitem [ref=f171e71]:
+                      - link "기능" [ref=f171e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f171e73]:
+                      - link "가격" [ref=f171e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f171e75]:
+                      - link "Semrush 비교" [ref=f171e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f171e77]:
+                      - link "성공사례" [ref=f171e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f171e79]:
+                      - link "통계 자료 및 수치" [ref=f171e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f171e81]:
+                      - link "인사이트" [ref=f171e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f171e83]:
+                      - link "뉴스" [ref=f171e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f171e85]:
+                      - link "제휴 프로그램" [ref=f171e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f171e87]:
+                  - heading "지원" [level=3] [ref=f171e88]
+                  - list [ref=f171e89]:
+                    - listitem [ref=f171e90]:
+                      - link "지식 베이스" [ref=f171e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f171e92]:
+                      - link "아카데미" [ref=f171e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f171e94]:
+                      - link "Semrush API" [ref=f171e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f171e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f171e97]
+                  - list [ref=f171e98]:
+                    - listitem [ref=f171e99]:
+                      - link "Semrush 블로그" [ref=f171e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f171e101]:
+                      - link "웨비나" [ref=f171e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f171e103]:
+                      - link "앰배서더 프로그램" [ref=f171e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f171e105]:
+                  - heading "무료 도구" [level=3] [ref=f171e106]
+                  - list [ref=f171e107]:
+                    - listitem [ref=f171e108]:
+                      - link "상위 웹사이트" [ref=f171e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f171e110]:
+                      - link "SEO 도구" [ref=f171e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f171e112]:
+                      - link "SEOquake" [ref=f171e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f171e114]:
+                      - link "Sensor" [ref=f171e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f171e116]:
+                  - heading "추가 도구" [level=3] [ref=f171e117]
+                  - list [ref=f171e118]:
+                    - listitem [ref=f171e119]:
+                      - link "엔터프라이즈 SEO" [ref=f171e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f171e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f171e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f171e123]:
+                      - link "Insights24" [ref=f171e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f171e125]:
+                      - link "Mfour" [ref=f171e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f171e127]:
+                      - link "Prowly" [ref=f171e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f171e129]:
+                      - link "App Center" [ref=f171e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f171e131]:
+                      - link "에이전시 파트너" [ref=f171e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f171e133]:
+                      - link "SplitSignal" [ref=f171e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f171e135]:
+                  - heading "회사" [level=3] [ref=f171e136]
+                  - list [ref=f171e137]:
+                    - listitem [ref=f171e138]:
+                      - link "회사 정보" [ref=f171e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f171e140]:
+                      - link "뉴스룸" [ref=f171e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f171e142]:
+                      - link "지원 가능 직무" [ref=f171e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f171e144]:
+                      - link "파트너" [ref=f171e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f171e146]:
+                      - link "법률 정보" [ref=f171e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f171e148]:
+                      - link "개인정보처리방침" [ref=f171e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f171e150]:
+                      - link "쿠키 설정" [ref=f171e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f171e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f171e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f171e154]:
+                      - link "보안 정보" [ref=f171e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f171e156]:
+                      - link "Semrush Select" [ref=f171e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f171e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f171e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f171e160]:
+                      - link "문의하기" [ref=f171e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f171e163]:
+                - heading "소셜미디어" [level=3] [ref=f171e164]
+                - list [ref=f171e165]:
+                  - listitem [ref=f171e166]:
+                    - link "Semrush X (Twitter)" [ref=f171e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f171e168]:
+                    - link "Semrush Facebook" [ref=f171e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f171e170]:
+                    - link "Semrush LinkedIn" [ref=f171e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f171e172]:
+                    - link "Semrush Instagram" [ref=f171e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f171e174]:
+                    - link "Semrush YouTube" [ref=f171e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f171e176]:
+                    - link "Semrush Pinterest" [ref=f171e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f171e179]:
+                - heading "언어" [level=3] [ref=f171e180]
+                - combobox "언어 변경" [ref=f171e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f171e184]
+          - generic [ref=f171e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f171e191]:
+    
+  - button "Open Intercom Messenger" [ref=f171e192] [cursor=pointer]:
+    - img [ref=f171e194]
+    - generic:
+      - img

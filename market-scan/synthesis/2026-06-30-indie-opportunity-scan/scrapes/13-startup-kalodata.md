@@ -1,0 +1,589 @@
+- generic [active] [ref=f72e1]:
+  - generic [ref=f72e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f72e4]
+    - generic [ref=f72e5]:
+      - main [ref=f72e6]:
+        - generic [ref=f72e8]:
+          - generic [ref=f72e10]:
+            - generic [ref=f72e11]:
+              - link "Go to Semrush home" [ref=f72e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f72e13]
+              - navigation [ref=f72e15]:
+                - link "My apps" [ref=f72e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f72e18]: My apps
+                - link "Store" [ref=f72e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f72e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f72e22]:
+              - link "Exploding Topics" [ref=f72e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f72e25]: Exploding Topics
+            - generic [ref=f72e26]:
+              - link "User manual" [ref=f72e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f72e28]:
+                  - img
+                  - generic [ref=f72e29]: User manual
+              - button "Send feedback" [ref=f72e30] [cursor=pointer]:
+                - generic [ref=f72e31]:
+                  - img
+                  - generic [ref=f72e32]: Send feedback
+              - button "Open the app settings menu" [ref=f72e33] [cursor=pointer]:
+                - img [ref=f72e35]
+          - iframe [ref=f72e38]:
+            - generic [ref=f73e81]:
+              - generic [ref=f73e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f73e83]:
+                  - link [ref=f73e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f73e85]
+                  - link "Dashboard" [ref=f73e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f73e105]
+                    - generic [ref=f73e109]: Dashboard
+                  - link "Trend Tracking" [ref=f73e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f73e112]
+                    - generic [ref=f73e120]: Trend Tracking
+                  - link "Trends Database" [ref=f73e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f73e123]
+                    - generic [ref=f73e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f73e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f73e131]
+                    - generic [ref=f73e135]: TikTok Insights
+                    - generic [ref=f73e136]: BETA
+                  - link "Trend Analysis" [ref=f73e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f73e139]
+                    - generic [ref=f73e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f73e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f73e146]
+                    - generic [ref=f73e149]: Trending Startups
+                    - img [ref=f73e150]
+                  - link "Trending Products" [ref=f73e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f73e154]
+                    - generic [ref=f73e161]: Trending Products
+                  - link "Meta Trends" [ref=f73e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f73e164]
+                    - generic [ref=f73e168]: Meta Trends
+                  - link "Reports Library" [ref=f73e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f73e171]
+                    - generic [ref=f73e178]: Reports Library
+                  - link "API Access" [ref=f73e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f73e181]
+                    - generic [ref=f73e185]: API Access
+              - generic [ref=f73e186]:
+                - generic [ref=f73e187]:
+                  - generic [ref=f73e188]: Kalodata
+                  - generic [ref=f73e189]:
+                    - button "Export To CSV" [ref=f73e191] [cursor=pointer]:
+                      - img [ref=f73e192]
+                      - text: Export To CSV
+                    - generic [ref=f73e198] [cursor=pointer]: Track Topic
+                - generic [ref=f73e199]:
+                  - generic [ref=f73e201]:
+                    - img [ref=f73e204]
+                    - generic [ref=f73e205]: Data analysis platform specialized in TikTok ecommerce, designed to help users find creators and products that can assist in growing their business. Kalodata differentiates itself by providing targeted insights and analytics specifically for the TikTok platform, enabling users to optimize their marketing strategies and identify high-potential opportunities. The platform is primarily aimed at businesses and marketers looking to leverage TikTok for ecommerce growth and influencer partnerships.
+                    - generic [ref=f73e206]:
+                      - generic [ref=f73e207]:
+                        - heading "July 2022" [level=4] [ref=f73e208]
+                        - paragraph [ref=f73e209]: Founded Date
+                      - generic [ref=f73e210]:
+                        - heading "51-100" [level=4] [ref=f73e211]
+                        - paragraph [ref=f73e212]: No. Employees
+                      - generic [ref=f73e213]:
+                        - heading "Undisclosed" [level=4] [ref=f73e214]
+                        - paragraph [ref=f73e215]: total Funding
+                      - generic [ref=f73e216]:
+                        - heading "Bootstrapped" [level=4] [ref=f73e217]
+                        - paragraph [ref=f73e218]: Latest Round
+                      - generic [ref=f73e219]:
+                        - heading "Jakarta, Indonesia, Asia" [level=4] [ref=f73e220]
+                        - paragraph [ref=f73e221]: Location
+                      - generic [ref=f73e222]:
+                        - heading "kalodata.com" [level=4] [ref=f73e223]:
+                          - link "kalodata.com" [ref=f73e224] [cursor=pointer]:
+                            - /url: https://kalodata.com/
+                            - text: kalodata.com
+                            - img [ref=f73e225]
+                        - paragraph [ref=f73e228]: Website
+                      - generic [ref=f73e229]:
+                        - heading [level=4] [ref=f73e230]:
+                          - list [ref=f73e231]:
+                            - listitem [ref=f73e232]:
+                              - link [ref=f73e233] [cursor=pointer]:
+                                - /url: https://twitter.com/kalodataindo
+                                - img [ref=f73e234]
+                            - listitem [ref=f73e237]:
+                              - link [ref=f73e238] [cursor=pointer]:
+                                - /url: https://www.facebook.com/profile.php?id=100087600610224
+                                - img [ref=f73e239]
+                        - paragraph [ref=f73e241]: Social Platforms
+                  - generic [ref=f73e245]:
+                    - generic [ref=f73e246]:
+                      - button "5 years" [ref=f73e249] [cursor=pointer]:
+                        - generic [ref=f73e250]: 5 years
+                        - img [ref=f73e251]
+                      - generic [ref=f73e254]:
+                        - generic [ref=f73e255] [cursor=pointer]:
+                          - paragraph [ref=f73e256]:
+                            - img [ref=f73e257]
+                          - paragraph [ref=f73e259]: Forecast
+                          - generic [ref=f73e260]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f73e264]
+                    - generic [ref=f73e268]:
+                      - generic [ref=f73e269]:
+                        - generic [ref=f73e270]: 246K
+                        - generic [ref=f73e271]:
+                          - text: Volume
+                          - img [ref=f73e272]
+                      - generic [ref=f73e274]:
+                        - generic [ref=f73e275]: +99X+
+                        - generic [ref=f73e276]:
+                          - text: Growth
+                          - img [ref=f73e277]
+                - generic [ref=f73e283]:
+                  - generic [ref=f73e285]:
+                    - generic [ref=f73e286]:
+                      - text: Channel Breakdown
+                      - img [ref=f73e287]
+                    - generic [ref=f73e290]:
+                      - img [ref=f73e293]
+                      - img [ref=f73e301]
+                      - img [ref=f73e308]
+                      - img [ref=f73e315]
+                      - img [ref=f73e323]
+                      - img [ref=f73e331]
+                      - img [ref=f73e338]
+                      - img [ref=f73e346]
+                    - generic [ref=f73e351]:
+                      - button [ref=f73e352] [cursor=pointer]:
+                        - img [ref=f73e353]
+                      - generic [ref=f73e357]:
+                        - generic:
+                          - img [ref=f73e360]
+                          - img [ref=f73e364]
+                          - img [ref=f73e367]
+                          - img [ref=f73e370]
+                          - img [ref=f73e374]
+                          - img [ref=f73e378]
+                          - img [ref=f73e381]
+                          - img [ref=f73e385]
+                  - generic [ref=f73e388]:
+                    - generic [ref=f73e389]: Key Indicators
+                    - generic [ref=f73e391]:
+                      - generic [ref=f73e392]:
+                        - heading "Growth" [level=6] [ref=f73e393]:
+                          - text: Growth
+                          - img [ref=f73e396]
+                        - list [ref=f73e398]:
+                          - listitem [ref=f73e399]:
+                            - generic [ref=f73e400]: Exploding
+                          - listitem [ref=f73e401]:
+                            - generic [ref=f73e402]: Regular
+                          - listitem [ref=f73e403]:
+                            - generic [ref=f73e404]: Peaked
+                      - generic [ref=f73e405]:
+                        - heading "Speed" [level=6] [ref=f73e406]:
+                          - text: Speed
+                          - img [ref=f73e409]
+                        - list [ref=f73e411]:
+                          - listitem [ref=f73e412]:
+                            - generic [ref=f73e413]: Exponential
+                          - listitem [ref=f73e414]:
+                            - generic [ref=f73e415]: Constant
+                          - listitem [ref=f73e416]:
+                            - generic [ref=f73e417]: Stationary
+                      - generic [ref=f73e418]:
+                        - heading "Seasonality" [level=6] [ref=f73e419]:
+                          - text: Seasonality
+                          - img [ref=f73e422]
+                        - list [ref=f73e424]:
+                          - listitem [ref=f73e425]:
+                            - generic [ref=f73e426]: High
+                          - listitem [ref=f73e427]:
+                            - generic [ref=f73e428]: Medium
+                          - listitem [ref=f73e429]:
+                            - generic [ref=f73e430]: Low
+                      - generic [ref=f73e431]:
+                        - heading "Volatility" [level=6] [ref=f73e432]:
+                          - text: Volatility
+                          - img [ref=f73e435]
+                        - list [ref=f73e437]:
+                          - listitem [ref=f73e438]:
+                            - generic [ref=f73e439]: High
+                          - listitem [ref=f73e440]:
+                            - generic [ref=f73e441]: Average
+                          - listitem [ref=f73e442]:
+                            - generic [ref=f73e443]: Low
+                      - generic [ref=f73e444]:
+                        - heading "Sentiment" [level=6] [ref=f73e445]:
+                          - text: Sentiment
+                          - img [ref=f73e448]
+                        - list [ref=f73e450]:
+                          - listitem [ref=f73e451]:
+                            - generic [ref=f73e452]: Positive
+                          - listitem [ref=f73e453]:
+                            - generic [ref=f73e454]: Neutral
+                          - listitem [ref=f73e455]:
+                            - generic [ref=f73e456]: Negative
+                      - generic [ref=f73e457]:
+                        - heading "Forecast" [level=6] [ref=f73e458]:
+                          - text: Forecast
+                          - img [ref=f73e461]
+                        - list [ref=f73e463]:
+                          - listitem [ref=f73e464]:
+                            - generic [ref=f73e465]: Growing
+                          - listitem [ref=f73e466]:
+                            - generic [ref=f73e467]: Stationary
+                          - listitem [ref=f73e468]:
+                            - generic [ref=f73e469]: Declining
+                  - generic [ref=f73e471]:
+                    - generic [ref=f73e472]: Categories
+                    - generic [ref=f73e474]:
+                      - link "Business" [ref=f73e475] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/business-trending-startups
+                      - link "ecommerce" [ref=f73e476] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/ecommerce-trending-startups
+                      - link "Technology" [ref=f73e477] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "software" [ref=f73e478] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/software-trending-startups
+                - generic [ref=f73e480]:
+                  - generic [ref=f73e482]:
+                    - img [ref=f73e484]
+                    - generic [ref=f73e488]: Related Startups
+                  - generic [ref=f73e489]:
+                    - generic [ref=f73e490] [cursor=pointer]:
+                      - generic [ref=f73e491]:
+                        - figure [ref=f73e492]:
+                          - img [ref=f73e493]
+                        - generic [ref=f73e494]: Fastmoss
+                      - paragraph [ref=f73e496]: Company providing tools for TikTok Shop sellers to analyze sales data and discover trending products, creators, and shoppable videos on the platform. Fastmoss differentiates itself by offering specialized insights into TikTok's dynamic marketplace, enabling sellers to optimize their strategies and capitalize on emerging trends. The primary users of Fastmoss are TikTok Shop sellers looking to enhance their sales performance and market presence through data-driven decisions.
+                      - generic [ref=f73e500]: +9000%
+                      - link [ref=f73e501]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/fastmoss
+                    - generic [ref=f73e502] [cursor=pointer]:
+                      - generic [ref=f73e503]:
+                        - figure [ref=f73e504]:
+                          - img [ref=f73e505]
+                        - generic [ref=f73e506]: Chartmetric
+                      - paragraph [ref=f73e508]: Platform that offers a proprietary global digital artist ranking system, measuring artist performance across various streaming and social media platforms. Chartmetric distinguishes itself by aggregating data from 16 different platforms and metrics, providing comprehensive insights into an artist's digital presence and performance. It is primarily targeted at music industry professionals, including artists, managers, and record labels, who seek detailed analytics to inform their strategies and decisions.
+                      - generic [ref=f73e512]: +467%
+                      - link [ref=f73e513]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/chartmetric
+                    - generic [ref=f73e514] [cursor=pointer]:
+                      - generic [ref=f73e515]:
+                        - figure [ref=f73e516]:
+                          - img [ref=f73e517]
+                        - generic [ref=f73e518]: Fivetran
+                      - paragraph [ref=f73e520]: A cloud-based automated data movement platform designed to help organizations extract, load, and transform data from various sources into their data warehouses. It automates the ETL process, supports a wide range of data sources, and provides real-time data syncing, making it a versatile and scalable solution for data integration needs. Fivetran is particularly beneficial for organizations of all sizes looking to simplify their data integration processes and focus on data analysis.
+                      - generic [ref=f73e524]: +538%
+                      - link [ref=f73e525]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/fivetran
+                    - generic [ref=f73e526] [cursor=pointer]:
+                      - generic [ref=f73e527]:
+                        - figure [ref=f73e528]:
+                          - img [ref=f73e529]
+                        - generic [ref=f73e530]: Piano.io
+                      - paragraph [ref=f73e532]: End-to-end business platform designed for digital media companies, providing tools for intelligent segmentation, multi-touchpoint and cross-channel experience management, offer presentation, split testing, billing, and customer care. It helps content companies create customized digital experiences and build commercial relationships with their users, thereby enhancing subscription and conversion rates. Piano.io primarily targets digital media companies looking to optimize their user engagement and monetization strategies.
+                      - generic [ref=f73e536]: +108%
+                      - link [ref=f73e537]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/pianoio
+                - generic [ref=f73e539]:
+                  - generic [ref=f73e541]:
+                    - img [ref=f73e543]
+                    - generic [ref=f73e548]: Related Trends
+                  - generic [ref=f73e551]:
+                    - generic [ref=f73e552]:
+                      - link "kalodata affiliate tiktok +91%" [ref=f73e553] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20affiliate%20tiktok&geo=ALL
+                        - generic [ref=f73e554]:
+                          - generic [ref=f73e555]: kalodata affiliate tiktok
+                          - generic [ref=f73e563]: +91%
+                      - link "kalodata winning product +900%" [ref=f73e564] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20winning%20product&geo=ALL
+                        - generic [ref=f73e565]:
+                          - generic [ref=f73e566]: kalodata winning product
+                          - generic [ref=f73e574]: +900%
+                      - link "kalodata free +127%" [ref=f73e575] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20free&geo=ALL
+                        - generic [ref=f73e576]:
+                          - generic [ref=f73e577]: kalodata free
+                          - generic [ref=f73e585]: +127%
+                      - link "kalodata discount +150%" [ref=f73e586] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20discount&geo=ALL
+                        - generic [ref=f73e587]:
+                          - generic [ref=f73e588]: kalodata discount
+                          - generic [ref=f73e596]: +150%
+                      - link "kalodata how to use +900%" [ref=f73e597] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20how%20to%20use&geo=ALL
+                        - generic [ref=f73e598]:
+                          - generic [ref=f73e599]: kalodata how to use
+                          - generic [ref=f73e607]: +900%
+                      - link "kalodata login +125%" [ref=f73e608] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20login&geo=ALL
+                        - generic [ref=f73e609]:
+                          - generic [ref=f73e610]: kalodata login
+                          - generic [ref=f73e618]: +125%
+                      - link "kalodata ai +878%" [ref=f73e619] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20ai&geo=ALL
+                        - generic [ref=f73e620]:
+                          - generic [ref=f73e621]: kalodata ai
+                          - generic [ref=f73e629]: +878%
+                      - link "kalodata malaysia +91%" [ref=f73e630] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20malaysia&geo=ALL
+                        - generic [ref=f73e631]:
+                          - generic [ref=f73e632]: kalodata malaysia
+                          - generic [ref=f73e640]: +91%
+                      - link "kalodata affiliate program +52%" [ref=f73e641] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20affiliate%20program&geo=ALL
+                        - generic [ref=f73e642]:
+                          - generic [ref=f73e643]: kalodata affiliate program
+                          - generic [ref=f73e651]: +52%
+                      - link "kalodata api +321%" [ref=f73e652] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20api&geo=ALL
+                        - generic [ref=f73e653]:
+                          - generic [ref=f73e654]: kalodata api
+                          - generic [ref=f73e662]: +321%
+                      - link "kalodata logo +50%" [ref=f73e663] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20logo&geo=ALL
+                        - generic [ref=f73e664]:
+                          - generic [ref=f73e665]: kalodata logo
+                          - generic [ref=f73e673]: +50%
+                      - link "does kalodata have a free trial +1900%" [ref=f73e674] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=does%20kalodata%20have%20a%20free%20trial&geo=ALL
+                        - generic [ref=f73e675]:
+                          - generic [ref=f73e676]: does kalodata have a free trial
+                          - generic [ref=f73e684]: +1900%
+                      - link "kalodata brasil +52%" [ref=f73e685] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20brasil&geo=ALL
+                        - generic [ref=f73e686]:
+                          - generic [ref=f73e687]: kalodata brasil
+                          - generic [ref=f73e695]: +52%
+                      - link "kalodata como usar +900%" [ref=f73e696] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=kalodata%20como%20usar&geo=ALL
+                        - generic [ref=f73e697]:
+                          - generic [ref=f73e698]: kalodata como usar
+                          - generic [ref=f73e706]: +900%
+                    - generic [ref=f73e707]:
+                      - generic [ref=f73e708]: Page 1 of 4
+                      - generic [ref=f73e709] [cursor=pointer]:
+                        - generic [ref=f73e710]: Next
+                        - img [ref=f73e711]
+              - contentinfo [ref=f73e713]:
+                - paragraph [ref=f73e714]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f72e39]:
+          - list "유용한 링크" [ref=f72e41]:
+            - listitem [ref=f72e42]:
+              - link "쿠키 설정" [ref=f72e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f72e44]:
+              - link "법률 정보" [ref=f72e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f72e46]:
+              - link "문의하기" [ref=f72e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f72e48] [cursor=pointer]
+        - contentinfo [ref=f72e53]:
+          - generic [ref=f72e54]:
+            - generic [ref=f72e55]:
+              - generic [ref=f72e56]:
+                - link "문의하기" [ref=f72e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f72e58]
+                  - generic [ref=f72e60]: 문의하기
+                - generic [ref=f72e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f72e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f72e63]:
+                  - link "Semrush 시작하기!" [ref=f72e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f72e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f72e66]:
+              - generic [ref=f72e67]:
+                - generic [ref=f72e68]:
+                  - heading "Semrush" [level=3] [ref=f72e69]
+                  - list [ref=f72e70]:
+                    - listitem [ref=f72e71]:
+                      - link "기능" [ref=f72e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f72e73]:
+                      - link "가격" [ref=f72e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f72e75]:
+                      - link "Semrush 비교" [ref=f72e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f72e77]:
+                      - link "성공사례" [ref=f72e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f72e79]:
+                      - link "통계 자료 및 수치" [ref=f72e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f72e81]:
+                      - link "인사이트" [ref=f72e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f72e83]:
+                      - link "뉴스" [ref=f72e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f72e85]:
+                      - link "제휴 프로그램" [ref=f72e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f72e87]:
+                  - heading "지원" [level=3] [ref=f72e88]
+                  - list [ref=f72e89]:
+                    - listitem [ref=f72e90]:
+                      - link "지식 베이스" [ref=f72e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f72e92]:
+                      - link "아카데미" [ref=f72e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f72e94]:
+                      - link "Semrush API" [ref=f72e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f72e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f72e97]
+                  - list [ref=f72e98]:
+                    - listitem [ref=f72e99]:
+                      - link "Semrush 블로그" [ref=f72e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f72e101]:
+                      - link "웨비나" [ref=f72e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f72e103]:
+                      - link "앰배서더 프로그램" [ref=f72e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f72e105]:
+                  - heading "무료 도구" [level=3] [ref=f72e106]
+                  - list [ref=f72e107]:
+                    - listitem [ref=f72e108]:
+                      - link "상위 웹사이트" [ref=f72e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f72e110]:
+                      - link "SEO 도구" [ref=f72e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f72e112]:
+                      - link "SEOquake" [ref=f72e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f72e114]:
+                      - link "Sensor" [ref=f72e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f72e116]:
+                  - heading "추가 도구" [level=3] [ref=f72e117]
+                  - list [ref=f72e118]:
+                    - listitem [ref=f72e119]:
+                      - link "엔터프라이즈 SEO" [ref=f72e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f72e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f72e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f72e123]:
+                      - link "Insights24" [ref=f72e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f72e125]:
+                      - link "Mfour" [ref=f72e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f72e127]:
+                      - link "Prowly" [ref=f72e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f72e129]:
+                      - link "App Center" [ref=f72e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f72e131]:
+                      - link "에이전시 파트너" [ref=f72e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f72e133]:
+                      - link "SplitSignal" [ref=f72e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f72e135]:
+                  - heading "회사" [level=3] [ref=f72e136]
+                  - list [ref=f72e137]:
+                    - listitem [ref=f72e138]:
+                      - link "회사 정보" [ref=f72e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f72e140]:
+                      - link "뉴스룸" [ref=f72e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f72e142]:
+                      - link "지원 가능 직무" [ref=f72e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f72e144]:
+                      - link "파트너" [ref=f72e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f72e146]:
+                      - link "법률 정보" [ref=f72e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f72e148]:
+                      - link "개인정보처리방침" [ref=f72e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f72e150]:
+                      - link "쿠키 설정" [ref=f72e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f72e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f72e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f72e154]:
+                      - link "보안 정보" [ref=f72e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f72e156]:
+                      - link "Semrush Select" [ref=f72e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f72e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f72e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f72e160]:
+                      - link "문의하기" [ref=f72e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f72e163]:
+                - heading "소셜미디어" [level=3] [ref=f72e164]
+                - list [ref=f72e165]:
+                  - listitem [ref=f72e166]:
+                    - link "Semrush X (Twitter)" [ref=f72e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f72e168]:
+                    - link "Semrush Facebook" [ref=f72e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f72e170]:
+                    - link "Semrush LinkedIn" [ref=f72e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f72e172]:
+                    - link "Semrush Instagram" [ref=f72e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f72e174]:
+                    - link "Semrush YouTube" [ref=f72e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f72e176]:
+                    - link "Semrush Pinterest" [ref=f72e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f72e179]:
+                - heading "언어" [level=3] [ref=f72e180]
+                - combobox "언어 변경" [ref=f72e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f72e184]
+          - generic [ref=f72e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f72e191]:
+    
+  - button "Open Intercom Messenger" [ref=f72e192] [cursor=pointer]:
+    - img [ref=f72e194]
+    - generic:
+      - img

@@ -2,125 +2,189 @@
 name: exploding-topics
 description: When the user wants to research exploding trends, discover trending startups or products, analyze TikTok-driven categories, explore meta trend narratives, or read weekly trend reports using the Exploding Topics Pro app. Use when the user mentions "exploding topics," "trending topics," "ET Pro," "trend database," "trending startups," "trending products," "TikTok insights," "meta trends," "trend reports," or wants to explore what's growing in search volume. All interactions use the authenticated Pro app at https://ko.semrush.com/app/exploding-topics/pro/ via Playwright MCP. Never use the public marketing site explodingtopics.com.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # Exploding Topics Pro App
 
-You are operating the authenticated **Exploding Topics Pro** app inside Semrush App Center. All navigation must stay within `https://ko.semrush.com/app/exploding-topics/` (app sections use `/pro/*`; topic/startup/product detail pages use `/topic/*`, `/startup/*`, `/product/*`).
+You operate the authenticated **Exploding Topics Pro** app to hunt for market opportunities. This skill is a **work procedure, not just a map** — it exists to prevent the two failure modes that ruin an ET scan:
+
+1. **Camping one zone** — scanning only `exploding × high-volume × AI/Tech × VC-funded` and calling it "done." Blue-ocean opportunities live in the zone you never opened.
+2. **Reading two numbers** — glancing at Volume + Growth and moving on, ignoring the other four indicators and every demand/risk check.
+
+**What ET can and cannot tell you:** ET shows **attention, competition, and capital**. It **never** shows **willingness-to-pay**. Treat every ET reading as supply-side; demand is verified elsewhere (§7).
+
+All navigation stays within `https://ko.semrush.com/app/exploding-topics/` (app sections use `/pro/*`; detail pages use `/topic/*`, `/startup/*`, `/product/*`).
 
 ## Critical Constraints
 
-- **URL boundary**: Stay within `https://ko.semrush.com/app/exploding-topics/`. App sections use `/pro/*` paths; topic/startup/product detail pages use `/app/exploding-topics/topic/*`, `/app/exploding-topics/startup/*`, `/app/exploding-topics/product/*`. Never navigate to `explodingtopics.com` or any other domain.
+- **URL boundary**: Stay within `https://ko.semrush.com/app/exploding-topics/`. Never navigate to `explodingtopics.com` or any other domain.
 - **Browser tool**: Use **Playwright MCP only** (`mcp__playwright__browser_*`). Do not use browsermcp.
+- **Out of scope**: The ET **API** and **paid third-party tools** (Glimpse, TickerTrends, Jungle Scout, etc.) are NOT used — we drive the browser only. External demand checks (§7) use free web research via `WebSearch`/subagents, never a paid ET add-on.
+- **Read via snapshot, not CSV**: Primary reading is `browser_snapshot` of the on-screen table. Playwright file downloads are unreliable to re-read, so CSV export is a fallback only. Narrow rows with UI filters first, then read only the columns you need.
 - **Credentials**: Never enter credentials. The persistent profile at `/home/siusiu/.playwright-mcp/profile` maintains the session.
-- **Cross-origin iframe**: The Pro app content lives in a cross-origin iframe. `browser_snapshot` reads the full iframe DOM transparently — no special handling needed.
-- **Snapshot files**: Always save snapshots with `filename=` parameter when the content will be cited later. Inline snapshots are not verifiable.
+- **Cross-origin iframe**: The Pro app content lives in a cross-origin iframe. `browser_snapshot` reads it transparently.
+- **Snapshot files**: Always save snapshots with `filename=` when content will be cited. Inline snapshots are not verifiable.
+- **Rule 5 (file backup + progress log)**: Every scan must (a) append each page's raw reading to a session `raw/` file as you go, and (b) update a session progress log at each step. Context is volatile — memory-only results are treated as untrustworthy.
+
+---
+
+# METHODOLOGY
+
+## Section 1 — Discovery Doctrine (breadth): never conclude from one zone
+
+Build a **coverage matrix** over all 20 Trends Database categories. Do not conclude until every category is either ✅ scanned or logged with a skip reason (Rule 1 checklist).
+
+```
+| Category        | Pass A (avoid) | Pass B (hunt) | Status   |
+| AI              |      ✅        |      ❌       | partial  |
+| Finance         |      ❌        |      ❌       | untouched|
+| ... (all 20) ...                                          |
+```
+
+Run **both passes** on every category — one pass alone = incomplete:
+
+| Pass | Sort By | Growth | Volume | Type | What it reveals |
+|---|---|---|---|---|---|
+| **A — Avoidance recon** | Growth | exploding | High+ | brands | Winners already there → **where NOT to go** |
+| **B — Opportunity hunt** | Discovered Date / Lowest Volume | regular | Low | non-brands | Empty slots → **where TO go** |
+
+**✅ opportunities live in Pass B** — the zone the last scan never opened. Also sweep **Meta Trends** (all sections, not just AI) and feed each sub-trend chip into the candidate list.
+
+## Section 2 — Trap Alerts: do not be fooled
+
+| Trap | Meaning | Tell |
+|---|---|---|
+| **ET Paradox** | Exploding = already crowded. High growth is an ANTI-signal for blue ocean | 39 of 40 candidates eliminated last scan |
+| **Single-company illusion** | "+8500%" is ONE company's growth, not a category | Topic name reappears as a company in Trending Startups (Tripo, Composio) |
+| **Headline-number lure** | A big market size seduces; your reachable customers are what matter | TikTok $64B but only 1–5% pay |
+| **Supply-side blind spot** | ET shows interest only, never willingness-to-pay | Deepfake looked ✅ with zero demand data |
+| **GT normalization trap** | Google Trends is a 0–100 relative scale, not absolute volume; it resets when the timeframe/comparison changes | Same trend reads 80 in one window, 100 in another |
+| **AI-inflated volume** | 2024+ LLM keyword-stuffed PBN articles inflate search volume artificially | ET can't separate manipulation from real demand |
+| **Media-coverage illusion** | Heavy press → volume spike → ET flags it, but media created the interest, not real demand | Many AI-tool categories |
+| **Geo / vendor-curiosity spike** | US-only trend read as global; or vendors/investors/media searching a new category before any buyers exist | Volume spikes with no buyer behind it |
+
+## Section 3 — Signal Interpretation: read the whole screen, not one number
+
+**Read all 5 indicators as a combination**, not Growth alone:
+
+| Indicator | Plain meaning | Good |
+|---|---|---|
+| Growth | How fast it's rising | Exploding |
+| Speed | Is the curve steepening or flat | Exponential |
+| Seasonality | Only a seasonal blip? | Low (year-round demand) |
+| Volatility | Jumpy or steady graph | Low (real trend) |
+| Sentiment | Praised or cursed | Positive |
+
+The Key Indicators block shows a **6th** indicator, **Forecast** (Growing / Stationary / Declining) — a forward-looking direction, not part of the 5-indicator momentum combo above. Read it separately at Stage 1 triage (kill Declining); it may be hidden on lower plan tiers (if absent, log a Rule 1 gap).
+
+- **Strongest entry**: `Exploding + Exponential + Positive + Low Volatility + Low Seasonality`
+- **Avoid**: `Peaked + Negative + High Volatility`
+- **Speed → timing**: Exponential = enter fast; Constant = time to spare; Stationary = wait.
+- **Peaked ≠ discard**: mine the Peaked topic's Related Trends for the next derivative niche.
+- **Funding is two-sided**: VC in = a real problem is validated, but a funded $10M+ startup already there = avoid; only bootstrapped players present = open.
+- **Brand vs non-brand**: rising generic (non-brand) term + no dominant brand = an empty slot.
+- ET also scans **patents** (early tech signal) and **podcast mentions** (expert-adoption signal) — awareness cues, rarely per-topic in the UI.
+
+Key Indicator selected values are visual-only → screenshot (see recipes).
+
+## Section 4 — Depth Ladder: go deeper as the funnel narrows
+
+Breadth and depth compete for time; forcing a full scan multiplies candidates, so **ration depth by stage**. "Stage N requirements unmet → next stage forbidden."
+
+| Stage | Count | Depth | ET tools used | Per item |
+|---|---|---|---|---|
+| **0. Sweep** | hundreds | rows only (Volume · Growth · Type) | snapshot of filtered table | seconds |
+| **1. Triage** | hundreds→dozens | mechanical cut on the 5 indicators + search intent + T-Score | topic Key Indicators | 1–2 min |
+| **2. Mid-dive** | dozens→~10 | Channel Breakdown (screenshot) · Related Trends (snapshot) · 15-yr timeframe · Sentiment + quick price/competitor check | topic/startup detail | 10–20 min |
+| **3. Deep-dive** | ~10→3–5 | full scoring + risk gates + demand cross-check + bottom-up SOM + handoffs | ET + free web | hours |
+
+Log each stage's pass-through count (in → out) to the progress file.
+
+## Section 5 — Opportunity Scoring: rank, don't just label
+
+Replace binary ✅/⚠️/❌ with a **weighted score** so candidates are ranked. See `references/opportunity-evaluation.md` §1 for the full table. Summary:
+
+- **ADD**: WTP (25%, + ODI under-service) · Distribution (20%, + PLG self-spread) · Competitive gap (20%) · Solo-builder fit (15%) · Timing (10%, T-Score) · Pain frequency×intensity (10%).
+- **SUBTRACT** (the flaw most rubrics miss — "adding only is fatal"): support burden, infra complexity, niche-too-narrow → deduct.
+- Bands: **70+** deep-dive · **50–70** hold · **<50** reject.
+- Demand-quality tools (ODI formula, Frequency×Intensity matrix, Struggling-Moment 4 forces) and the T-Score + search-intent classifier live in `opportunity-evaluation.md` §2–3.
+
+## Section 6 — Risk Gates: kill one-shot-death candidates early
+
+Before deep-diving, run the **black-swan gate** — ANY hit = auto-reject (details in `opportunity-evaluation.md` §5):
+
+1. ≥70% revenue on one platform · 2. overlaps a Big-Tech roadmap (about to be bundled free) · 3. on the EU AI Act prohibited list · 4. margin ≤0 if the dependency API raises prices · 5. depends on an AI model at risk of deprecation.
+
+Then score **API-dependency**, **regulatory class** (most indie SaaS = minimal; hiring/credit/health/insurance = high), and **defensibility** (Motte-and-Bailey — "code is no longer a moat"; can a real moat be stacked after entry?).
+
+## Section 7 — Demand Cross-Check: verify real demand OUTSIDE ET
+
+ET is supply-side only. After it surfaces a candidate, verify demand with **free web research (`WebSearch`/subagents — not ET, not paid tools)**:
+
+- **G2 / Capterra** review count & growth = strongest short-term buying-intent signal.
+- **Job postings** trend = budget being allocated (catches B2B demand at zero search volume).
+- **Dark Funnel** — roughly 72% of B2B buyers start in Slack/Discord/peer networks (directional figure — see `opportunity-evaluation.md` §6), invisible to search; check for genuine unprompted discussion.
+- End the deep-dive with the **demand validation ladder** (fake-door 15% / concierge 3-of-10 / Mom Test — past behavior, not future intent). See `opportunity-evaluation.md` §6.
+
+## Section 8 — Handoff + Trusted Sources
+
+ET's boundary is attention/competition/capital. Hand off the rest:
+
+| For | Skill |
+|---|---|
+| Demand & WTP validation | `customer-research` |
+| Competitor real traction (pricing, funding, customers) | `competitor-profiling` |
+| Writing copy from insights | `copywriting` |
+| Content strategy from trends | `content-strategy` |
+| Full marketing plan | `marketing-plan` |
+
+**Market sizing**: build **bottom-up first** (price × ICP × frequency), cross-check top-down within 15%. Trust Statista/IBISWorld/Census/Crunchbase/Gartner/SEC 10-K; **reject report-mills** as a sole source (DataIntelo, Intel Market Research, Cognitive Market Research, Maximize, Data Bridge, Market Research Future, etc.). See `opportunity-evaluation.md` §7.
+
+---
+
+# REFERENCE MAP
 
 ## App Sections
 
-See `references/pro-site-map.md` for the full URL map.
-
-Order matches the live sidebar (top to bottom):
+See `references/pro-site-map.md` for the full URL map. Order matches the live sidebar:
 
 | Section | URL | Primary Use |
 |---|---|---|
 | Dashboard | `/pro/dashboard` | Overview: tracked topics, popular meta trends, latest reports |
 | Trend Tracking | `/pro/tracking` | Manage tracked topics in projects |
-| Trends Database | `/pro/database` | Browse 1.1M+ trends across 20 categories; filter by growth/type/volatility within each category |
+| Trends Database | `/pro/database` | Browse 1.1M+ trends across 20 categories; filter by growth/type/volatility |
 | TikTok Insights `BETA` | `/pro/tiktok-insights` | Top hashtags by TikTok views and posts |
-| Trend Analysis | `/pro/search` | Deep-dive a specific keyword or topic |
+| Trend Analysis | `/pro/search` | Deep-dive a specific keyword or topic (costs 1 of 500 Analyses) |
 | Trending Startups | `/pro/trending-startups` | Filter funded startups by category/funding/headcount/location |
 | Trending Products | `/pro/trending-products` | Filter Amazon products with TikTok activity by revenue/BSR/price |
 | Meta Trends | `/pro/meta-trends/library` | Macro trend narratives with sub-trend topic lists |
 | Reports Library | `/pro/reports` | Weekly newsletters: early-bird companies + tomorrow's products |
-| API Access | `/pro/api` | API pricing and upgrade contact |
+| API Access | `/pro/api` | Out of scope (API not used) |
+
+Filter taxonomy per section: `references/pro-buttons-and-filters.md`. Full field lists: `references/pro-data-fields.md`. Step-by-step click paths: `references/playwright-recipes.md`.
 
 ## Navigation Pattern
 
 ```
 1. browser_navigate(url) → wait 2-3s if needed
-2. browser_snapshot(filename=...) → save to worktree
+2. browser_snapshot(filename=...) → save to session raw/
 3. Grep/Read saved file to get refs
 4. browser_click(target=ref) or browser_select_option(target=ref) for filters
-5. browser_snapshot(filename=...) → save result
+5. browser_snapshot(filename=...) → save result → append to raw backup + update progress log
 ```
 
-## Modes of Operation
+## Visual-Only Elements (⚠️ screenshot these)
 
-### Mode 1: Trend Discovery (Trends Database)
-Use `/pro/database` to browse 20 top-level categories (Business, Technology, Beauty, Health & Wellness, etc.). Within a category sub-view, refine with 5 filters: Sort By (Growth/Trend Line/Discovered Date/Highest Volume/Lowest Volume), Timeframe, Growth (all/regular/peaked/exploding), Type (brands + non-brands / brands / non-brands), and Volatility (Volatile+Stable / Stable).
-See `references/pro-buttons-and-filters.md` for all filter options.
-
-### Mode 2: Startup Scouting (Trending Startups)
-Use `/pro/trending-startups` with filters for category, funding stage, headcount, location.
-Each startup links to a detail page at `/startup/{slug}` with Channel Breakdown, Key Indicators, Related Startups/Trends.
-
-### Mode 3: Product Research (Trending Products)
-Use `/pro/trending-products` with 9 filters including Amazon metrics (Revenue, BSR, Price, Sales, Reviews) and TikTok Activity column.
-Each product links to `/product/{slug}` with Key Metrics tab (Amazon data) and TikTok Insights ADD-ON tab (BETA).
-
-### Mode 4: TikTok Category Research (TikTok Insights)
-Use `/pro/tiktok-insights` filtered by Category and sorted by Views Growth / Total Views / Posts Growth / Total Posts.
-Each row shows Total Views + % change vs. prev 30 days, Total Posts, top 3 hashtags with post counts.
-Clicking a row navigates to the product detail page.
-
-### Mode 5: Macro Narrative Research (Meta Trends)
-Use `/pro/meta-trends/library` to browse 9 category sections.
-Click a card → detail page at `/pro/meta-trends/{slug}` with Background & Analysis text, Related Meta Trends (4 cards), sub-trend topic chips.
-Click a sub-trend chip → inline panel with Volume, Growth, description, status badge, Track Topic button.
-
-### Mode 6: Weekly Intelligence (Reports Library)
-Use `/pro/reports` to browse weekly reports (one new report per week; observed dates are 7 days apart).
-Each report: 4 topic previews. Click → `/pro/reports/{date-id}` for full newsletter.
-Two sections per report: "Early Bird Companies" (startups) + "Tomorrow's Products Today" (trending searches).
-
-## Data Fields and Outputs
-
-See `references/pro-data-fields.md` for full field lists per section.
-
-Key data available:
-- **Trends Database**: Volume, Growth %, Timeframe chart, Channel Breakdown, Key Indicators (Growth/Speed/Seasonality/Volatility/Sentiment/Forecast), Export CSV
-- **Trending Startups**: Volume, Growth, Total Funding, Latest Round, No. Employees, Location, Categories, Channel Breakdown, Key Indicators
-- **Trending Products**: Volume, Growth, TikTok Activity (top influencer + views), Avg. Revenue, Avg. BSR, Avg. Price, Avg. Monthly Sales, Avg. Reviews
-- **TikTok Insights**: TikTok Views (sparkline), Total Views (+% vs prev), TikTok Posts (sparkline), Total Posts (+% vs prev), Hashtags
-- **Meta Trends**: Background analysis text (3 paragraphs), Related Meta Trends (4), Sub-trends (topic chips)
-- **Reports**: Early Bird Companies analysis + Tomorrow's Products analysis
-
-## Playwright Recipes
-
-See `references/playwright-recipes.md` for step-by-step recipes for common tasks.
-
-## Visual-Only Elements (⚠️)
-
-These elements are not accessible in the DOM tree — use `browser_take_screenshot` for visual confirmation:
-- Channel Breakdown bar charts (all sections with topic detail)
-- Sparkline charts (TikTok Views/Posts columns in TikTok Insights)
-- Key Indicators selected values (shown visually highlighted; the selected state is not present in the DOM text)
+Not in the DOM tree — use `browser_take_screenshot`:
+- Channel Breakdown bar charts (all detail pages) — needed for §7 distribution reading
+- Sparkline charts (TikTok Views/Posts columns)
+- Key Indicators selected values (§3) — selected state is visual only
 - Star rating icons (Avg. Reviews in Trending Products)
-- Meta Trend ring visualization (sub-trend position/size in the ring diagram)
+- Meta Trend ring visualization
 
-## Export Options
+## Export & Plan Limits
 
-- **Trends Database**: "Export Trend Data to CSV" button (within a category sub-view)
-- **Trending Startups**: "Export Startups to CSV" button
-- **Trending Products**: "Export Products to CSV" button
-- **TikTok Insights**: "Export TikTok Insights to CSV" button
-- **Reports**: Not available (newsletter format only)
-- **API**: Requires separate API package ($1000–$4000/mo or Custom)
-
-## Plan Limits
-
-- Trend Analysis (search): 500 Analyses; on-page counter reads "N/500 Analyses remaining | Refreshes in 1 day"
-- Trend Tracking: tracking limit is not shown in the UI (limit value unconfirmed)
-- API: not included in base Pro plan — requires add-on package
-
-## Related Skills
-
-| When to hand off | Skill |
-|---|---|
-| Writing copy from trend insights | `copywriting` |
-| Researching competitors mentioned in trends | `competitor-profiling` |
-| Customer research using trend data | `customer-research` |
-| Building a content strategy from trends | `content-strategy` |
-| Full marketing plan incorporating trends | `marketing-plan` |
+- CSV export buttons exist per section but are a **fallback** (see Constraints — read via snapshot first).
+- Trend Analysis (search): 500 Analyses; counter reads "N/500 Analyses remaining | Refreshes in 1 day". Spend on Stage-2/3 candidates only.
+- API: out of scope.

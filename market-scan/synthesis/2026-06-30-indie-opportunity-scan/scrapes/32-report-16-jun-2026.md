@@ -1,0 +1,876 @@
+- generic [active] [ref=f180e1]:
+  - generic [ref=f180e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f180e4]
+    - generic [ref=f180e5]:
+      - main [ref=f180e6]:
+        - generic [ref=f180e8]:
+          - generic [ref=f180e10]:
+            - generic [ref=f180e11]:
+              - link "Go to Semrush home" [ref=f180e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f180e13]
+              - navigation [ref=f180e15]:
+                - link "My apps" [ref=f180e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f180e18]: My apps
+                - link "Store" [ref=f180e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f180e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f180e22]:
+              - link "Exploding Topics" [ref=f180e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f180e25]: Exploding Topics
+            - generic [ref=f180e26]:
+              - link "User manual" [ref=f180e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f180e28]:
+                  - img
+                  - generic [ref=f180e29]: User manual
+              - button "Send feedback" [ref=f180e30] [cursor=pointer]:
+                - generic [ref=f180e31]:
+                  - img
+                  - generic [ref=f180e32]: Send feedback
+              - button "Open the app settings menu" [ref=f180e33] [cursor=pointer]:
+                - img [ref=f180e35]
+          - iframe [ref=f180e38]:
+            - generic [ref=f181e81]:
+              - generic [ref=f181e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f181e83]:
+                  - link [ref=f181e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f181e85]
+                  - link "Dashboard" [ref=f181e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f181e105]
+                    - generic [ref=f181e109]: Dashboard
+                  - link "Trend Tracking" [ref=f181e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f181e112]
+                    - generic [ref=f181e120]: Trend Tracking
+                  - link "Trends Database" [ref=f181e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f181e123]
+                    - generic [ref=f181e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f181e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f181e131]
+                    - generic [ref=f181e135]: TikTok Insights
+                    - generic [ref=f181e136]: BETA
+                  - link "Trend Analysis" [ref=f181e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f181e139]
+                    - generic [ref=f181e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f181e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f181e146]
+                    - generic [ref=f181e149]: Trending Startups
+                  - link "Trending Products" [ref=f181e150] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f181e152]
+                    - generic [ref=f181e159]: Trending Products
+                  - link "Meta Trends" [ref=f181e160] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f181e162]
+                    - generic [ref=f181e166]: Meta Trends
+                  - link "Reports Library" [ref=f181e167] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f181e169]
+                    - generic [ref=f181e176]: Reports Library
+                    - img [ref=f181e177]
+                  - link "API Access" [ref=f181e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f181e181]
+                    - generic [ref=f181e185]: API Access
+              - generic [ref=f181e187]:
+                - generic [ref=f181e188]:
+                  - link "Reports Library" [ref=f181e189] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                  - generic [ref=f181e190]: /
+                  - generic [ref=f181e191]: 16 Jun 2026
+                - generic [ref=f181e192]: 16 Jun 2026
+                - generic [ref=f181e194]:
+                  - table [ref=f181e199]:
+                    - rowgroup [ref=f181e200]:
+                      - row [ref=f181e201]:
+                        - cell [ref=f181e202]:
+                          - table [ref=f181e203]:
+                            - rowgroup [ref=f181e204]:
+                              - row [ref=f181e205]:
+                                - cell [ref=f181e206]:
+                                  - table [ref=f181e207]:
+                                    - rowgroup [ref=f181e208]:
+                                      - row [ref=f181e209]:
+                                        - cell [ref=f181e210]:
+                                          - generic [ref=f181e212]:
+                                            - generic [ref=f181e216]:
+                                              - text: Hey ,
+                                              - paragraph
+                                              - paragraph [ref=f181e217]: Welcome to this week’s Exploding Topics report.
+                                              - paragraph [ref=f181e218]: In this report…
+                                              - paragraph [ref=f181e219]:
+                                                - text: "Early bird companies:"
+                                                - strong [ref=f181e220]: Zeffy
+                                                - text: ","
+                                                - strong [ref=f181e221]: InStride Health
+                                                - text: ","
+                                                - strong [ref=f181e222]: Cymbiotika
+                                                - text: ","
+                                                - strong [ref=f181e223]: Topmate
+                                                - text: .
+                                              - paragraph [ref=f181e224]:
+                                                - text: "Tomorrow’s products today:"
+                                                - strong [ref=f181e225]: Twister Arm Trainer, Bottle Sterilizer & Dryer, AI Diagnosis, Matcha Perfume.
+                                              - paragraph [ref=f181e226]:
+                                                - emphasis [ref=f181e227]: Do you have any feedback? We’d love to hear what you think. Just respond to let us know.
+                                              - paragraph
+                                            - heading "Early Bird Companies" [level=1] [ref=f181e233]
+                                            - heading "Zeffy (website, search trend)" [level=2] [ref=f181e237]:
+                                              - strong [ref=f181e238]:
+                                                - text: Zeffy (
+                                                - link "website" [ref=f181e239] [cursor=pointer]:
+                                                  - /url: https://www.zeffy.com/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ","
+                                                - link "search trend" [ref=f181e240] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=zeffy-JA4SbddA&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: )
+                                            - generic [ref=f181e244]:
+                                              - paragraph
+                                              - img "Chart" [ref=f181e247]
+                                              - paragraph
+                                              - paragraph [ref=f181e248]: Zeffy is a no-fees fundraising platform for nonprofit organizations.
+                                              - paragraph [ref=f181e249]:
+                                                - text: The startup enables donations, ticket sales, raffles, auctions and more, and bears all of the payment processing fees itself. As of last year, it estimated that it had saved nonprofits over
+                                                - link "$40M" [ref=f181e250] [cursor=pointer]:
+                                                  - /url: https://www.facebook.com/zeffyplatform/posts/zeffys-saved-nonprofits-over-40-million-in-transaction-fees-zeffy-understands-no/1118140720360107/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: in fees.
+                                              - paragraph [ref=f181e251]:
+                                                - text: Its own revenue comes solely from optional user donations to the platform. Around
+                                                - link "50%" [ref=f181e252] [cursor=pointer]:
+                                                  - /url: https://futureofgood.co/the-delicate-economics-of-a-no-fee-fundraising-platform-meet-zeffy/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of donors choose to make a contribution.
+                                              - paragraph [ref=f181e253]:
+                                                - text: In total, Zeffy has supported over
+                                                - link "$2B" [ref=f181e254] [cursor=pointer]:
+                                                  - /url: https://www.zeffy.com/home/free-online-fundraising-platform?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: in donations to 100K nonprofits. It has also recently expanded to the UK, where
+                                                - link "500+" [ref=f181e255] [cursor=pointer]:
+                                                  - /url: https://www.linkedin.com/posts/zeffy-is-now-live-in-the-uk-powering-share-7424017552953040896-d05q/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: charities and nonprofits are already signed up.
+                                              - paragraph [ref=f181e256]:
+                                                - text: Zeffy has raised
+                                                - link "$4.5M" [ref=f181e257] [cursor=pointer]:
+                                                  - /url: https://www.clay.com/dossier/zeffy-funding?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: across a pre-seed and seed round.
+                                              - paragraph [ref=f181e258]:
+                                                - strong [ref=f181e259]: "What’s next:"
+                                                - text: Zeffy is part of the Fundraising Software meta trend.
+                                              - paragraph [ref=f181e260]:
+                                                - text: Over
+                                                - link "$590B" [ref=f181e261] [cursor=pointer]:
+                                                  - /url: https://philanthropy.indianapolis.iu.edu/news-events/news/_news/2025/giving-usa-2025.html?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: is donated in the US each year. $392B of that comes from individuals (as opposed to foundations, corporations, or bequests).
+                                              - paragraph [ref=f181e262]:
+                                                - text: The
+                                                - link "1.9M" [ref=f181e263] [cursor=pointer]:
+                                                  - /url: https://learning.candid.org/number-of-nonprofits-in-us/272665?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: nonprofits need infrastructure to process these donations, as well as specialized software for outreach, data analytics, accounting and more.
+                                              - paragraph [ref=f181e264]:
+                                                - link "67%" [ref=f181e265] [cursor=pointer]:
+                                                  - /url: https://bloomerang.com/blog/nonprofit-software?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: "of nonprofits are adopting purpose-built tools. It is an active space for startups:"
+                                              - paragraph [ref=f181e266]:
+                                                - link "Givebutter" [ref=f181e267] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=givebutter&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: provides all-in-one fundraising software. Its forms convert at
+                                                - link "4X" [ref=f181e268] [cursor=pointer]:
+                                                  - /url: https://givebutter.com/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: the industry average, and its no-fees donation platform also offers a 2.5% APY on money kept in the wallet.
+                                              - paragraph [ref=f181e269]:
+                                                - link "Aplos" [ref=f181e270] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/aplos-erJKtcPe?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: focuses on charity accounting. It’s used by
+                                                - link "65K+" [ref=f181e271] [cursor=pointer]:
+                                                  - /url: https://www.aplos.com/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: charities and churches.
+                                            - heading "InStride Health (website, search trend)" [level=2] [ref=f181e277]:
+                                              - strong [ref=f181e278]:
+                                                - text: InStride Health (
+                                                - link "website" [ref=f181e279] [cursor=pointer]:
+                                                  - /url: https://www.instride.health/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ","
+                                                - link "search trend" [ref=f181e280] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=instride-health-HB5jt4TX&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: )
+                                            - generic [ref=f181e284]:
+                                              - paragraph
+                                              - img "Chart" [ref=f181e287]
+                                              - paragraph
+                                              - paragraph [ref=f181e288]: InStride Health is a provider of therapy for children and young adults.
+                                              - paragraph [ref=f181e289]:
+                                                - text: It offers a structured 4-8 month program that prioritizes real-world skills to deal with anxiety, OCD, and related disorders.
+                                                - link "97%" [ref=f181e290] [cursor=pointer]:
+                                                  - /url: https://www.instride.health/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of graduates experience overall clinical improvement.
+                                              - paragraph [ref=f181e291]:
+                                                - text: Less than
+                                                - link "1%" [ref=f181e292] [cursor=pointer]:
+                                                  - /url: https://www.instride.health/our-story?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of patients are hospitalized in the year after completing the program, offering a cost-effective intervention for insurers.
+                                                - link "66%" [ref=f181e293] [cursor=pointer]:
+                                                  - /url: https://www.instride.health/resources/third-annual-outcomes?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of InStride patients are referred by a healthcare provider or health plan, and 99% use health plan coverage to access the services.
+                                              - paragraph [ref=f181e294]:
+                                                - text: The number of enrolled patients almost doubled in 2025. The care team grew by
+                                                - link "90%" [ref=f181e295] [cursor=pointer]:
+                                                  - /url: https://www.instride.health/about-us/press/instride-health-sustains-outstanding-clinical-results-in-third-annual-outcomes-report-announces-state-expansion-across-east-coast?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: .
+                                              - paragraph [ref=f181e296]:
+                                                - text: The startup’s co-founders were recently named to the
+                                                - link "Inc 2026 Female Founders 500" [ref=f181e297] [cursor=pointer]:
+                                                  - /url: https://www.instride.health/about-us/press/inc-names-instride-co-founders-dr-mona-potter-and-dr-kathryn-boger-to-its-2026-female-founders-500-list?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: list. Its last raise was an oversubscribed
+                                                - link "$30M" [ref=f181e298] [cursor=pointer]:
+                                                  - /url: https://www.instride.health/about-us/press/instride-health-raises-30-million-series-b?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: Series B.
+                                              - paragraph [ref=f181e299]:
+                                                - strong [ref=f181e300]: "What’s next:"
+                                                - text: InStride Health is part of the Young People’s Mental Health meta trend.
+                                              - paragraph [ref=f181e301]:
+                                                - text: Visits to the doctor for children’s anxiety have risen by over
+                                                - link "250%" [ref=f181e302] [cursor=pointer]:
+                                                  - /url: https://www.nytimes.com/2026/05/18/science/anxiety-mental-health-children-increases-study.html?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: in the last 10 years. 1 in every 10 visits to primary care by a child is related to mental health.
+                                              - paragraph [ref=f181e303]:
+                                                - text: Mental health issues are also increasingly prevalent in young adults. More than
+                                                - link "60%" [ref=f181e304] [cursor=pointer]:
+                                                  - /url: https://www.unitedhealthgroup.com/newsroom/2026/2026-04-28-survey-finds-widespread-mental-behavioral-health-challenges-among-young-adults-college-students.html?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of Americans enrolled in college have experienced mental or behavioral struggles in the past year.
+                                              - paragraph [ref=f181e305]:
+                                                - text: And
+                                                - link "36%" [ref=f181e306] [cursor=pointer]:
+                                                  - /url: https://www.pewresearch.org/science/2026/04/07/roughly-a-third-of-young-adults-have-negative-views-of-their-mental-health/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: "of US adults under 30 rate their mental health as fair or poor, compared to just 9% of over-65s. Specialized youth mental health services are trying to meet the demand:"
+                                              - paragraph [ref=f181e307]:
+                                                - link "Somethings" [ref=f181e308] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/somethings-app-dqu6Ywf9?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: connects teens with Certified Peer Mentors, explicitly positioning itself as an alternative to talking to AI about mental health. It raised a
+                                                - link "$19.2M" [ref=f181e309] [cursor=pointer]:
+                                                  - /url: https://www.mobihealthnews.com/news/somethings-raises-192m-expand-teen-mental-health-platform?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: Series A round in February.
+                                              - paragraph [ref=f181e310]:
+                                                - link "Marble Health" [ref=f181e311] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/marble-health-zuZuT483?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: also completed a recent Series A raise, bringing in
+                                                - link "$15.5M" [ref=f181e312] [cursor=pointer]:
+                                                  - /url: https://www.forbes.com/sites/shimiteobialo/2025/10/14/meet-marble-the-startup-helping-kids-get-therapy-from-real-therapists-not-ai/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: . Available through Medicaid, it seeks to provide initial virtual appointments to children within 4 days.
+                                            - heading "Cymbiotika (website, search trend)" [level=2] [ref=f181e318]:
+                                              - strong [ref=f181e319]:
+                                                - text: Cymbiotika (
+                                                - link "website" [ref=f181e320] [cursor=pointer]:
+                                                  - /url: https://cymbiotika.com/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ","
+                                                - link "search trend" [ref=f181e321] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/cymbiotika?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: )
+                                            - generic [ref=f181e325]:
+                                              - paragraph
+                                              - img "Chart" [ref=f181e328]
+                                              - paragraph
+                                              - paragraph [ref=f181e329]: Cymbiotika is a natural supplements company.
+                                              - paragraph [ref=f181e330]:
+                                                - text: It specializes in “liposomal” supplements, which encapsulate the active ingredients inside protective spheres to improve digestion and uptake. The startup claims absorption is up to
+                                                - link "3X" [ref=f181e331] [cursor=pointer]:
+                                                  - /url: https://cymbiotika.com/pages/liposomal-delivery?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: better than traditional supplements.
+                                              - paragraph [ref=f181e332]:
+                                                - text: Founded in 2019 as a DTC brand, it entered
+                                                - link "1K+" [ref=f181e333] [cursor=pointer]:
+                                                  - /url: https://beautymatter.com/articles/cymbiotikas-next-chapter-from-dtc-disruptor-to-prestige-player?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: Ulta Beauty stores in March. It’s also stocked in Target.
+                                              - paragraph [ref=f181e334]:
+                                                - text: Cymbiotika was recognized as one of the Pacific region’s fastest-growing private companies last year, having posted two-year revenue growth of
+                                                - link "596%" [ref=f181e335] [cursor=pointer]:
+                                                  - /url: https://cymbiotika.com/blogs/articles/cymbiotika-ranks-no-10-on-inc-magazines-list-of-the-pacific-regions-fastest-growing-private-companies?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: . Yearly revenue has now climbed above
+                                                - link "$200M" [ref=f181e336] [cursor=pointer]:
+                                                  - /url: https://www.beautyindependent.com/supplement-brand-cymbiotika-launches-chainwide-at-target-as-it-hits-200m-in-sales/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ", with a repeat purchase rate of"
+                                                - link "65%" [ref=f181e337] [cursor=pointer]:
+                                                  - /url: https://www.forbes.com/sites/karineldor/2026/03/26/cymbiotikas-ulta-launch-points-to-a-new-era-of-beauty-from-within/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: among subscribers.
+                                              - paragraph [ref=f181e338]:
+                                                - text: And in January, celebrities including Kendall Jenner, Hailey Bieber, and Zac Efron took part in a
+                                                - link "$25M" [ref=f181e339] [cursor=pointer]:
+                                                  - /url: https://www.forbes.com/sites/gabbyshacknai/2026/01/26/cymbiotika-goes-mainstream-inside-the-wellness-brands-target-expansion-and-celebrity-backed-growth/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: funding round.
+                                              - paragraph [ref=f181e340]:
+                                                - strong [ref=f181e341]: "What’s next:"
+                                                - text: Cymbiotika is part of the Liposomal Supplements meta trend.
+                                              - paragraph [ref=f181e342]:
+                                                - link "85%" [ref=f181e343] [cursor=pointer]:
+                                                  - /url: https://www.alixpartners.com/insights/102lq3y/beauty-has-entered-an-era-of-brutal-honesty-welcome-to-the-age-of-admission-20/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of holistic beauty consumers want detailed ingredient information. This long-term trend of more informed consumers is now expanding beyond the contents of a product, extending to the delivery method.
+                                              - paragraph [ref=f181e344]:
+                                                - text: Searches for “liposomal supplement” are up by
+                                                - link "2,700%" [ref=f181e345] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=liposomal-supplement&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: in the last 5 years, driven by the appeal of a more efficient uptake of active ingredients. (Much the same phenomenon is driving massive growth in things like “
+                                                - link "microneedling" [ref=f181e346] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=microneedling-1&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ” and “
+                                                - link "ampoules" [ref=f181e347] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=ampoule&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ”).
+                                              - paragraph [ref=f181e348]:
+                                                - text: The global liposomal supplement market is now worth
+                                                - link "$377.39M" [ref=f181e349] [cursor=pointer]:
+                                                  - /url: https://www.nutraingredients.com/News/Promotional-features/clinically-proven-patented-liposome-technology-for-enhanced-bioavailability/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ", and is forecast to almost double in size by 2034. Lots of supplement startups are starting to emphasize their liposomal credentials:"
+                                              - paragraph [ref=f181e350]:
+                                                - link "Zooki" [ref=f181e351] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/zooki-XbwLzP5K?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: is a UK vitamin and collagen brand that places a focus on liposomal delivery. As of last year, revenue was
+                                                - link "$26.84M" [ref=f181e352] [cursor=pointer]:
+                                                  - /url: https://www.insidermedia.com/news/north-west/i-started-my-supplements-business-at-18-now-were-at-20m-turnover-and-stocked-in-the-royal-familys-pharmacy?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ", with online sales growing 100% YoY."
+                                              - paragraph [ref=f181e353]:
+                                                - link "Rho Nutrition" [ref=f181e354] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/rho-nutrition-H6mo5GWY?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: offers liposomal supplements for cellular health, healthy inflammatory response, cognitive performance, and more. Its liposomal glutathione sells over
+                                                - link "10K" [ref=f181e355] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/Rho-Nutrition-Glutathione-Antioxidant-Protection/dp/B0BQ3ZNK64?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: units per month on Amazon, generating over $465K.
+                                            - heading "Topmate (website, search trend)" [level=2] [ref=f181e361]:
+                                              - strong [ref=f181e362]:
+                                                - text: Topmate (
+                                                - link "website" [ref=f181e363] [cursor=pointer]:
+                                                  - /url: https://topmate.io/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ","
+                                                - link "search trend" [ref=f181e364] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/topmate?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: )
+                                            - generic [ref=f181e368]:
+                                              - paragraph
+                                              - img "Chart" [ref=f181e371]
+                                              - paragraph
+                                              - paragraph [ref=f181e372]: Topmate is an India-based creator storefront primarily positioned toward professionals selling educational courses and mentoring sessions.
+                                              - paragraph [ref=f181e373]:
+                                                - link "300K+" [ref=f181e374] [cursor=pointer]:
+                                                  - /url: https://topmate.io/use-cases?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: creators offer paid meetings, webinars and learning resources through the platform. There have been more than 1M total bookings.
+                                              - paragraph [ref=f181e375]:
+                                                - text: The startup takes a 10% cut of earnings. And creators have earned more than
+                                                - link "$10M" [ref=f181e376] [cursor=pointer]:
+                                                  - /url: https://topmate.io/features/meetings?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: in total.
+                                              - paragraph [ref=f181e377]:
+                                                - text: As of the start of 2026, Topmate had achieved profitability for
+                                                - link "3 straight months" [ref=f181e378] [cursor=pointer]:
+                                                  - /url: https://www.linkedin.com/posts/ankitagarwal6_profitability-creator-update-activity-7396889562582564864-anCo?utm_source=share&utm_medium=member_desktop&rcm=ACoAACjvRaMBDI9tdnpWTC8xLY-bYnon31YxCZ8
+                                                - text: ", with record GMV, net revenue, repeat bookings, creator earnings, and activation and retention."
+                                              - paragraph [ref=f181e379]:
+                                                - text: Last year, it raised a
+                                                - link "$1.13M" [ref=f181e380] [cursor=pointer]:
+                                                  - /url: https://www.trysignalbase.com/news/funding/topmateio-secures-113m-funding-to-transform-personalized-professional-interactions?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: funding round, at a valuation of $4M.
+                                              - paragraph [ref=f181e381]:
+                                                - strong [ref=f181e382]: "What’s next:"
+                                                - text: Topmate is part of the Creator Monetization Tools meta trend.
+                                              - paragraph [ref=f181e383]:
+                                                - text: The creator economy is worth an estimated
+                                                - link "$250B" [ref=f181e384] [cursor=pointer]:
+                                                  - /url: https://finance.yahoo.com/news/creator-economy-statistics-2026-120-150000105.html?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: worldwide. More than 2M creators earn six-figure annual incomes.
+                                              - paragraph [ref=f181e385]:
+                                                - text: And there’s a trend of diversification away from just brand deals. Product/merch sales and affiliate marketing now make up
+                                                - link "21.2%" [ref=f181e386] [cursor=pointer]:
+                                                  - /url: https://theinfluencermarketingfactory.com/wp-content/uploads/2026/02/Creator-Economy-Report-2026.pdf?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of creator income, and 1 in 4 creators get less than 10% of their income from brand partnerships.
+                                              - paragraph [ref=f181e387]: "Various tools help creators take more control of their own income streams:"
+                                              - paragraph [ref=f181e388]:
+                                                - link "Kajabi" [ref=f181e389] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=kajabi&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: allows creators to easily host courses, newsletters, and digital communities. More than
+                                                - link "75M" [ref=f181e390] [cursor=pointer]:
+                                                  - /url: https://www.kajabi.com/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: customers have accessed content through the platform.
+                                              - paragraph [ref=f181e391]:
+                                                - link "Stan Store" [ref=f181e392] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/stan-store-QGPp7NAu?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: offers “link-in-bio” services, along with features for managing email lists, communities, online courses and more. Annual revenue is above
+                                                - link "$35M" [ref=f181e393] [cursor=pointer]:
+                                                  - /url: https://www.linkedin.com/posts/vitddnv_stan-just-made-forbes-billion-dollar-startup-share-7361253944884400130-nG30/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: .
+                                            - heading "Tomorrow's Products Today" [level=1] [ref=f181e399]
+                                            - heading "Twister Arm Trainer (search trend)" [level=2] [ref=f181e403]:
+                                              - strong [ref=f181e404]:
+                                                - text: Twister Arm Trainer (
+                                                - link "search trend" [ref=f181e405] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=twister-arm-trainer&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: )
+                                            - generic [ref=f181e409]:
+                                              - paragraph
+                                              - img "Chart" [ref=f181e412]
+                                              - paragraph
+                                              - paragraph [ref=f181e413]: A Twister Arm Trainer is a compact piece of home gym equipment designed to support various arm and upper body workouts.
+                                              - paragraph [ref=f181e414]:
+                                                - text: Typically U-shaped, the basic functionality relies on two handles, which can be pulled and pushed to strengthen different muscles. Standard use of the contraption works approximately
+                                                - link "6" [ref=f181e415] [cursor=pointer]:
+                                                  - /url: https://www.fittux.com/blogs/journal/what-muscles-do-the-power-twister-work?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: main muscle groups, especially the chest and shoulders.
+                                              - paragraph [ref=f181e416]:
+                                                - text: Most twisters can be adjusted for different strengths. For instance, one model supports
+                                                - link "22-440lbs" [ref=f181e417] [cursor=pointer]:
+                                                  - /url: https://www.fittux.com/products/chest-trainer?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of resistance.
+                                              - paragraph [ref=f181e418]:
+                                                - text: The equipment has grown in popularity through TikTok Shop virality. One on-commission video has received over
+                                                - link "61K" [ref=f181e419] [cursor=pointer]:
+                                                  - /url: https://vm.tiktok.com/ZNRnJyS2D/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: likes and 14K bookmarks.
+                                              - paragraph [ref=f181e420]:
+                                                - text: Top sellers on Amazon are generating around
+                                                - link "$160K" [ref=f181e421] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/Hydraulic-Equipment-Adjustable-22-440lbs-Strength/dp/B0F8Q64PB7?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: per month.
+                                              - paragraph [ref=f181e422]:
+                                                - strong [ref=f181e423]: "What’s next:"
+                                                - text: The Twister Arm Trainer is part of the Novel Home Workouts meta trend.
+                                              - paragraph [ref=f181e424]:
+                                                - text: The home fitness equipment market is worth an estimated
+                                                - link "$13.57B" [ref=f181e425] [cursor=pointer]:
+                                                  - /url: https://www.fortunebusinessinsights.com/home-fitness-equipment-market-105118?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: . It’s projected to grow at a 6.81% CAGR through 2034.
+                                              - paragraph [ref=f181e426]:
+                                                - text: "Meanwhile the #homegym hashtag on TikTok features"
+                                                - link "1.3M" [ref=f181e427] [cursor=pointer]:
+                                                  - /url: https://www.tiktok.com/tag/homegym?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: videos. Popular videos can receive over
+                                                - link "1M" [ref=f181e428] [cursor=pointer]:
+                                                  - /url: https://vm.tiktok.com/ZNRneNbtR/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: likes.
+                                              - paragraph [ref=f181e429]: "There’s an increasing amount of novel equipment designed to support workouts without the need for a gym membership:"
+                                              - paragraph [ref=f181e430]:
+                                                - link "Rucking vests" [ref=f181e431] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/rucking-vest?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: are weighted vests designed to increase the intensity and caloric burn of walks, runs or other workouts. A simple concept, the top sellers on Amazon sell over
+                                                - link "20K" [ref=f181e432] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/ZELUS-Weighted-Reflective-Strength-Weightlifting/dp/B07518RBH2/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: units per month.
+                                              - paragraph [ref=f181e433]:
+                                                - link "Adjustable dumbbells" [ref=f181e434] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/adjustable-dumbbell-7fiZwZ4t?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: make it easier to cycle between different weights on one bar using a dial or pin system. High-end models make
+                                                - link "~$400K" [ref=f181e435] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/BowFlex-Results-SelectTech-Dumbbells-Pair/dp/B0FRNG2N5H?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: per month on Amazon.
+                                            - heading "Bottle Sterilizer & Dryer (search trend)" [level=2] [ref=f181e441]:
+                                              - strong [ref=f181e442]:
+                                                - text: Bottle Sterilizer & Dryer (
+                                                - link "search trend" [ref=f181e443] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=bottle-sterilizer-and-dryer&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: )
+                                            - generic [ref=f181e447]:
+                                              - paragraph
+                                              - img "Chart" [ref=f181e450]
+                                              - paragraph
+                                              - paragraph [ref=f181e451]: A bottle sterilizer & dryer is designed to be used between feeds to kill any germs from baby bottles and make them safe for use again.
+                                              - paragraph [ref=f181e452]:
+                                                - text: Most machines use a steam-based sterilization method. This is designed to kill
+                                                - link "99.9%" [ref=f181e453] [cursor=pointer]:
+                                                  - /url: https://momcozy.com/collections/baby-bottle-sterilizers/products/momcozy-4-in-1-compact-bottle-sterilizer-and-dryer?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of germs, and significantly reduces the risk of scalding compared to the traditional pot of boiling water approach.
+                                              - paragraph [ref=f181e454]:
+                                                - text: Some models then use filters to avoid reintroducing bacteria during the hot-air drying process. These can capture up to
+                                                - link "95%" [ref=f181e455] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/Dr-Browns-Clean-Bottle-Sterilizer/dp/B089QWNQXC?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of airborne particles.
+                                              - paragraph [ref=f181e456]:
+                                                - text: Top-of-the range sterilizer & dryers can retail for as much as
+                                                - link "$499" [ref=f181e457] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/FOHERE-Sterilizer-Machine-28000Pa-High-Pressure/dp/B0H129287D?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ", and often come with washing functionality too. Top Amazon sellers generate as much as"
+                                                - link "$300K" [ref=f181e458] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/Momcozy-KleanPal-Baby-Bottle-Washer/dp/B0CWLHKQNT?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: per month.
+                                              - paragraph [ref=f181e459]:
+                                                - text: All in all, the bottle warmer and sterilizer market is worth an estimated
+                                                - link "$196.7M" [ref=f181e460] [cursor=pointer]:
+                                                  - /url: https://www.grandviewresearch.com/industry-analysis/baby-bottle-warmers-sterilizers-market-report?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: per year. Revenue is forecast to grow to $270.5M by 2030.
+                                              - paragraph [ref=f181e461]:
+                                                - strong [ref=f181e462]: "What’s next:"
+                                                - text: Bottle Sterilizer & Dryers are part of the Baby Gadgets meta trend.
+                                              - paragraph [ref=f181e463]:
+                                                - text: Parents inevitably want what is best for their children, and now face an almost overwhelming array of choices. In a study of new UK parents,
+                                                - link "90%" [ref=f181e464] [cursor=pointer]:
+                                                  - /url: https://www.theguardian.com/lifeandstyle/2024/sep/16/best-baby-products-items-newborn?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: admit to having overspent on baby gear.
+                                              - paragraph [ref=f181e465]:
+                                                - text: Meanwhile, US research shows that only
+                                                - link "21%" [ref=f181e466] [cursor=pointer]:
+                                                  - /url: https://www.emarketer.com/content/baby-pet-care-beauty-categories-resistant-trade-down?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of consumers are willing to “trade down” in baby care, preferring to stick with more expensive, potentially more well-known brands.
+                                              - paragraph [ref=f181e467]: "That creates a highly lucrative market for premium baby tech. Things like safety, comfort, and enrichment are all powerful selling points:"
+                                              - paragraph [ref=f181e468]:
+                                                - link "Portable sound machines" [ref=f181e469] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/portable-sound-machine-6NtFib8k?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: generate white noise or calming sounds to help with a baby’s sleep when staying away from home. Hatch, which makes these machines for both adults and children, generates around
+                                                - link "$3M" [ref=f181e470] [cursor=pointer]:
+                                                  - /url: https://eu.36kr.com/en/p/3720045012400521?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: per month purely through its companion app.
+                                              - paragraph [ref=f181e471]:
+                                                - link "Smart bassinets" [ref=f181e472] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/smart-bassinet?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: come with in-built soothing and monitoring technology. Carrying a high price point and often app subscription revenue too, they are a
+                                                - link "$250M" [ref=f181e473] [cursor=pointer]:
+                                                  - /url: https://www.intelmarketresearch.com/smart-baby-bassinet-2025-2032-25-4925?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: global market.
+                                            - heading "AI Diagnosis (search trend)" [level=2] [ref=f181e479]:
+                                              - strong [ref=f181e480]:
+                                                - text: AI Diagnosis (
+                                                - link "search trend" [ref=f181e481] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=ai-diagnosis&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: )
+                                            - generic [ref=f181e485]:
+                                              - paragraph
+                                              - img "Chart" [ref=f181e488]
+                                              - paragraph
+                                              - paragraph [ref=f181e489]: AI Diagnosis refers to the use of AI to identify a medical condition based on reported and/or observed symptoms.
+                                              - paragraph [ref=f181e490]:
+                                                - text: 66.28% of people have tried using AI for a health query. Among those users,
+                                                - link "71.49%" [ref=f181e491] [cursor=pointer]:
+                                                  - /url: https://semrush.com/app/exploding-topics/blog/ai-health-survey?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: have used AI to check symptoms.
+                                              - paragraph [ref=f181e492]:
+                                                - text: That has led to a proliferation of online, consumer-facing AI diagnostic tools. One of these,
+                                                - link "Ubie" [ref=f181e493] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/ubie-Kg7gdDQR?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: ", has grown to over"
+                                                - link "13M" [ref=f181e494] [cursor=pointer]:
+                                                  - /url: https://www.prnewswire.com/news-releases/ubie-announces-collaboration-to-reinvent-the-healthcare-digital-front-door-302685711.html?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: monthly users.
+                                              - paragraph [ref=f181e495]:
+                                                - text: Meanwhile, AI diagnostic tools are starting to be rolled out in clinical settings.
+                                                - link "Aidoc" [ref=f181e496] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=aidoc&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: technology has rolled out to more than 1K medical facilities worldwide, analyzing
+                                                - link "60M" [ref=f181e497] [cursor=pointer]:
+                                                  - /url: https://www.aidoc.com?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: scans per year.
+                                              - paragraph [ref=f181e498]:
+                                                - text: The quality of AI diagnoses continues to improve. A Harvard study published in April found that AI provided the exact or very close diagnosis in
+                                                - link "67%" [ref=f181e499] [cursor=pointer]:
+                                                  - /url: https://www.science.org/doi/10.1126/science.adz4433?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of emergency triage scenarios, significantly outperforming a pair of human doctors (50-55%).
+                                              - paragraph [ref=f181e500]:
+                                                - strong [ref=f181e501]: "What’s next:"
+                                                - text: AI Diagnosis is part of the Medical AI meta trend.
+                                              - paragraph [ref=f181e502]:
+                                                - text: The AI healthcare market is worth an estimated $50B already. And that’s projected to rise to over
+                                                - link "$505B" [ref=f181e503] [cursor=pointer]:
+                                                  - /url: https://www.grandviewresearch.com/industry-analysis/artificial-intelligence-ai-healthcare-market?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: by 2033, at a striking CAGR of 38.9%.
+                                              - paragraph [ref=f181e504]:
+                                                - text: More than
+                                                - link "80%" [ref=f181e505] [cursor=pointer]:
+                                                  - /url: https://www.ama-assn.org/practice-management/digital-health/more-80-physicians-use-ai-professionally-ama-survey?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: of physicians in the US are now using AI in the course of their work. A little under 1 in 5 are using it for diagnostic assistance, while 39% are generating summaries of medical research and standards of care.
+                                              - paragraph [ref=f181e506]: "Medical professionals are finding uses for AI across all stages of care:"
+                                              - paragraph [ref=f181e507]:
+                                                - link "AI medical scribe" [ref=f181e508] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/ai-medical-scribe-7LkjEika?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: technology creates clinical notes from physician dictation or ambient listening. Tested at Mass General Brigham, it reduced burnout prevalence by
+                                                - link "21.2%" [ref=f181e509] [cursor=pointer]:
+                                                  - /url: https://news.harvard.edu/gazette/story/2025/08/physicians-embrace-ai-note-taking-technology/?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: after 84 days.
+                                              - paragraph [ref=f181e510]:
+                                                - link "AI radiology" [ref=f181e511] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/ai-radiology-Hyd6D7cu?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: uses artificial intelligence to assess medical images. As well as potential improvements in accuracy, AI tools allow doctors to scan their patients up to
+                                                - link "75%" [ref=f181e512] [cursor=pointer]:
+                                                  - /url: https://www.radiologyinfo.org/en/info/ai-transforming-medical-imaging?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: more quickly.
+                                            - heading "Matcha Perfume (search trend)" [level=2] [ref=f181e518]:
+                                              - strong [ref=f181e519]:
+                                                - text: Matcha Perfume (
+                                                - link "search trend" [ref=f181e520] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/matcha-perfume-JFTYho4D?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: )
+                                            - generic [ref=f181e524]:
+                                              - paragraph
+                                              - img "Chart" [ref=f181e527]
+                                              - paragraph
+                                              - paragraph [ref=f181e528]: Matcha Perfume is a fragrance engineered to smell like matcha, the hugely popular powdered green tea.
+                                              - paragraph [ref=f181e529]:
+                                                - text: There are
+                                                - link "4.6M" [ref=f181e530] [cursor=pointer]:
+                                                  - /url: https://www.tiktok.com/tag/matcha?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: "TikTok posts under the #matcha hashtag. Perfume is a tiny fraction of this virality, although the top videos still amass"
+                                                - link "35K+" [ref=f181e531] [cursor=pointer]:
+                                                  - /url: https://www.tiktok.com/@mildmatcha/video/7477316004087926062?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: likes.
+                                              - paragraph [ref=f181e532]:
+                                                - text: Major food trends transitioning into “gourmand” fragrance trends in this manner is increasingly common. For instance, pistachio perfume searches are up by
+                                                - link "5,500%" [ref=f181e533] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic/pistachio-perfume?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: in the last 5 years.
+                                              - paragraph [ref=f181e534]:
+                                                - text: And “mini perfumes” are forecasted to have the highest sales growth across the whole of the beauty sector in 2026, growing
+                                                - link "78.4%" [ref=f181e535] [cursor=pointer]:
+                                                  - /url: https://cosmeticsbusiness.com/cosmetics-business-reveals-the-top-5-fragrance-trends-1?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: YoY. This lower barrier to entry encourages experimental fragrances like matcha.
+                                              - paragraph [ref=f181e536]:
+                                                - text: One top-selling matcha perfume on Amazon sells
+                                                - link "500+" [ref=f181e537] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/PHLUR-Matcha-Milk-Body-Mist/dp/B0GFG72PWL?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: units per month, generating approximately $19.5K.
+                                              - paragraph [ref=f181e538]:
+                                                - strong [ref=f181e539]: "What’s next:"
+                                                - text: Matcha Perfume is part of the PerfumeTok meta trend.
+                                              - paragraph [ref=f181e540]:
+                                                - text: There are
+                                                - link "11.9M" [ref=f181e541] [cursor=pointer]:
+                                                  - /url: https://www.tiktok.com/tag/perfume?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: "perfume videos on TikTok. Collectively, #PerfumeTok videos have over 6B"
+                                                - link "views" [ref=f181e542] [cursor=pointer]:
+                                                  - /url: https://www.fragrenza.com/blogs/the-dry-down/perfumetok-has-6-billion-views-how-tiktok-transformed-the-way-we-buy-fragrance?srsltid=AfmBOoq8jkaInWi6S5_RIBd3ZuKTL4hqnE5czaOGkds7ETJinLg_Z4V5&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: .
+                                              - paragraph [ref=f181e543]:
+                                                - text: Partly as a result, teenagers are expanding their spending on fragrances more than any other beauty product. Spend is up by
+                                                - link "22%" [ref=f181e544] [cursor=pointer]:
+                                                  - /url: https://www.pipersandler.com/teens?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: YoY.
+                                              - paragraph [ref=f181e545]:
+                                                - text: The Gen Z (and Gen Alpha) boom has caused a major uplift in perfume sales overall. Fragrance E-commerce is a
+                                                - link "$3.12B" [ref=f181e546] [cursor=pointer]:
+                                                  - /url: https://www.statista.com/topics/10892/fragrance-e-commerce?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: "industry; TikTok accounts for almost half of all social media sales, and is driving some new trends:"
+                                              - paragraph [ref=f181e547]:
+                                                - link "Honey perfume" [ref=f181e548] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=honey-perfume-NvF6Dfx4&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: is another fast-growing gourmand fragrance. At time of writing, a honey perfume is the top seller of all women’s fragrances on Amazon, generating over
+                                                - link "$419K" [ref=f181e549] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/Bellavita-Luxury-Perfume-Fragrance-Patchouli/dp/B09X5BQ969?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: per month.
+                                              - paragraph [ref=f181e550]:
+                                                - link "Perfume mist" [ref=f181e551] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=perfume-mist&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: uses a lower fragrance concentration, growing in popularity both as a less intense option and as part of the
+                                                - link "perfume layering" [ref=f181e552] [cursor=pointer]:
+                                                  - /url: https://www.semrush.com/app/exploding-topics/topic?path=perfume-layering&period=60&utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: trend (multiple fragrances applied together). Popular scents can sell
+                                                - link "20K+" [ref=f181e553] [cursor=pointer]:
+                                                  - /url: https://www.amazon.com/eos-Cashmere-Moisturizing-Hyaluronic-Cruelty-free/dp/B0FM2CCBS1?utm_source=aweber&utm_medium=email&utm_campaign=et-june-16th-2026
+                                                - text: units per month on Amazon.
+                                            - generic [ref=f181e559]: We hope you enjoyed this Exploding Topics report. If you have a minute, please respond and let us know what you think.
+                              - row [ref=f181e561]:
+                                - cell [ref=f181e562]
+                  - img [ref=f181e564]
+              - contentinfo [ref=f181e565]:
+                - paragraph [ref=f181e566]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f180e39]:
+          - list "유용한 링크" [ref=f180e41]:
+            - listitem [ref=f180e42]:
+              - link "쿠키 설정" [ref=f180e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f180e44]:
+              - link "법률 정보" [ref=f180e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f180e46]:
+              - link "문의하기" [ref=f180e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f180e48] [cursor=pointer]
+        - contentinfo [ref=f180e53]:
+          - generic [ref=f180e54]:
+            - generic [ref=f180e55]:
+              - generic [ref=f180e56]:
+                - link "문의하기" [ref=f180e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f180e58]
+                  - generic [ref=f180e60]: 문의하기
+                - generic [ref=f180e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f180e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f180e63]:
+                  - link "Semrush 시작하기!" [ref=f180e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f180e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f180e66]:
+              - generic [ref=f180e67]:
+                - generic [ref=f180e68]:
+                  - heading "Semrush" [level=3] [ref=f180e69]
+                  - list [ref=f180e70]:
+                    - listitem [ref=f180e71]:
+                      - link "기능" [ref=f180e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f180e73]:
+                      - link "가격" [ref=f180e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f180e75]:
+                      - link "Semrush 비교" [ref=f180e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f180e77]:
+                      - link "성공사례" [ref=f180e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f180e79]:
+                      - link "통계 자료 및 수치" [ref=f180e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f180e81]:
+                      - link "인사이트" [ref=f180e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f180e83]:
+                      - link "뉴스" [ref=f180e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f180e85]:
+                      - link "제휴 프로그램" [ref=f180e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f180e87]:
+                  - heading "지원" [level=3] [ref=f180e88]
+                  - list [ref=f180e89]:
+                    - listitem [ref=f180e90]:
+                      - link "지식 베이스" [ref=f180e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f180e92]:
+                      - link "아카데미" [ref=f180e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f180e94]:
+                      - link "Semrush API" [ref=f180e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f180e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f180e97]
+                  - list [ref=f180e98]:
+                    - listitem [ref=f180e99]:
+                      - link "Semrush 블로그" [ref=f180e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f180e101]:
+                      - link "웨비나" [ref=f180e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f180e103]:
+                      - link "앰배서더 프로그램" [ref=f180e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f180e105]:
+                  - heading "무료 도구" [level=3] [ref=f180e106]
+                  - list [ref=f180e107]:
+                    - listitem [ref=f180e108]:
+                      - link "상위 웹사이트" [ref=f180e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f180e110]:
+                      - link "SEO 도구" [ref=f180e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f180e112]:
+                      - link "SEOquake" [ref=f180e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f180e114]:
+                      - link "Sensor" [ref=f180e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f180e116]:
+                  - heading "추가 도구" [level=3] [ref=f180e117]
+                  - list [ref=f180e118]:
+                    - listitem [ref=f180e119]:
+                      - link "엔터프라이즈 SEO" [ref=f180e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f180e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f180e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f180e123]:
+                      - link "Insights24" [ref=f180e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f180e125]:
+                      - link "Mfour" [ref=f180e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f180e127]:
+                      - link "Prowly" [ref=f180e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f180e129]:
+                      - link "App Center" [ref=f180e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f180e131]:
+                      - link "에이전시 파트너" [ref=f180e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f180e133]:
+                      - link "SplitSignal" [ref=f180e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f180e135]:
+                  - heading "회사" [level=3] [ref=f180e136]
+                  - list [ref=f180e137]:
+                    - listitem [ref=f180e138]:
+                      - link "회사 정보" [ref=f180e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f180e140]:
+                      - link "뉴스룸" [ref=f180e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f180e142]:
+                      - link "지원 가능 직무" [ref=f180e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f180e144]:
+                      - link "파트너" [ref=f180e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f180e146]:
+                      - link "법률 정보" [ref=f180e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f180e148]:
+                      - link "개인정보처리방침" [ref=f180e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f180e150]:
+                      - link "쿠키 설정" [ref=f180e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f180e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f180e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f180e154]:
+                      - link "보안 정보" [ref=f180e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f180e156]:
+                      - link "Semrush Select" [ref=f180e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f180e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f180e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f180e160]:
+                      - link "문의하기" [ref=f180e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f180e163]:
+                - heading "소셜미디어" [level=3] [ref=f180e164]
+                - list [ref=f180e165]:
+                  - listitem [ref=f180e166]:
+                    - link "Semrush X (Twitter)" [ref=f180e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f180e168]:
+                    - link "Semrush Facebook" [ref=f180e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f180e170]:
+                    - link "Semrush LinkedIn" [ref=f180e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f180e172]:
+                    - link "Semrush Instagram" [ref=f180e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f180e174]:
+                    - link "Semrush YouTube" [ref=f180e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f180e176]:
+                    - link "Semrush Pinterest" [ref=f180e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f180e179]:
+                - heading "언어" [level=3] [ref=f180e180]
+                - combobox "언어 변경" [ref=f180e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f180e184]
+          - generic [ref=f180e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f180e191]:
+    
+  - button "Open Intercom Messenger" [ref=f180e192] [cursor=pointer]:
+    - img [ref=f180e194]
+    - generic:
+      - img

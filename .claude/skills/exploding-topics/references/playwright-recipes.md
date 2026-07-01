@@ -11,6 +11,58 @@ Base URL: `https://ko.semrush.com/app/exploding-topics/pro/`
 - The Pro app runs in a cross-origin iframe — Playwright reads it transparently
 - Viewport: 1920×1080 (set on first navigate if needed)
 - Session is pre-authenticated via persistent profile — never enter credentials
+- **Read via snapshot, not CSV.** File downloads are unreliable to re-read; narrow rows with UI filters first, then snapshot the visible table. CSV export is a fallback only.
+- **Rule 5 hooks (mandatory).** As you go: append each snapshot's key rows to a session `raw/<source>/<date>/<page>.md`, and update a session `progress.md` at each step (`- [x] <target> — <status> — backup: <path> — YYYY-MM-DD HH:MM`). Failed/blocked pages go into the Rule 1 checklist.
+
+---
+
+## Recipe 0: Full-Scan Protocol (breadth — snapshot-based, no CSV)
+
+Drives SKILL.md Sections 1–4. Prevents "camping one zone."
+
+```
+1. Create a coverage matrix (one row per Trends Database category, 20 rows;
+   columns: Pass A done? / Pass B done? / status). Save to session progress.md.
+2. browser_navigate(.../pro/database) → browser_snapshot(filename="raw/db-landing.md")
+   → confirm the category list (20 categories).
+3. For EACH category, run BOTH passes:
+   PASS A (avoidance recon):  Sort By = Growth · Growth = exploding · Volume = High+ · Type = brands
+     a. click category card → apply the 4 filters (click combobox → snapshot open state → click option)
+     b. browser_snapshot(filename="raw/<category>-passA.md")  ← reads the visible table (Volume/Growth/Type)
+     c. paginate/scroll (click Next / scroll) → snapshot each page until the list ends
+     d. append candidate rows to raw backup → mark Pass A ✅ in the matrix
+   PASS B (opportunity hunt): Sort By = Discovered Date OR Lowest Volume · Growth = regular · Volume = Low · Type = non-brands
+     e. re-apply filters → browser_snapshot(filename="raw/<category>-passB.md") → paginate → append → mark Pass B ✅
+   f. On any failure (0 results / blocked / render fail) → log to Rule 1 checklist, keep status not-done.
+4. Sweep Meta Trends across ALL sections (Recipe 9), feeding sub-trend chips into the candidate list.
+5. DO NOT conclude until all 20 categories are ✅/skip-logged for BOTH passes.
+6. Candidates → Depth Ladder (Recipe 0b) → scoring (opportunity-evaluation.md).
+```
+
+**Token control:** Pass A/B filters intentionally shrink the row count before you snapshot, so each snapshot is small. Read only Volume · Growth · Type at Sweep stage; defer other columns to Triage.
+
+---
+
+## Recipe 0b: Depth-Ladder Click Paths (depth — ration by stage)
+
+```
+Stage 0 Sweep     → Recipe 0 snapshots (rows only). Output: candidate list.
+Stage 1 Triage    → open topic detail (Recipe 3). Read the 5 Key Indicators
+                    (Growth/Speed/Seasonality/Volatility/Sentiment) + the 6th, Forecast
+                    (kill any Declining) — see Recipe 3 note; screenshot for the
+                    selected/highlighted values. Classify search intent from the keyword's
+                    modifiers. Mechanical cut. Output: dozens.
+Stage 2 Mid-dive  → on the survivors: (a) screenshot Channel Breakdown (§7 distribution),
+                    (b) snapshot Related Trends panel (substitutes / adjacent niches),
+                    (c) set Timeframe = 15 years (Recipe 3 step 3) to tell structural vs fad,
+                    (d) quick price/competitor check. Output: ~10.
+Stage 3 Deep-dive → full scoring + risk gates + demand cross-check (hand off to
+                    customer-research / competitor-profiling; free WebSearch for G2 /
+                    job postings / dark-funnel communities). Output: 3–5 ranked.
+Log the in→out count of each stage to progress.md.
+```
+
+**5-indicator read (Stage 1):** the Key Indicators block shows Growth · Speed · Seasonality · Volatility · Sentiment. Text labels appear in the snapshot, but the SELECTED/emphasized value is visual-only → `browser_take_screenshot(filename="raw/screenshot-<slug>-indicators.png")` and read it from the image. Strongest entry = Exploding + Exponential + Positive + Low Volatility + Low Seasonality.
 
 ---
 
@@ -144,7 +196,7 @@ browser_take_screenshot(filename="screenshot-topic-<slug>.png")
 
 ---
 
-## Recipe 7: Open Product Detail + TikTok Tab
+## Recipe 7: Open Product Detail
 
 ```
 1. From Trending Products, click a row:
@@ -153,15 +205,9 @@ browser_take_screenshot(filename="screenshot-topic-<slug>.png")
    browser_navigate(url="https://ko.semrush.com/app/exploding-topics/product/<slug>")
 2. browser_snapshot(filename="snap-product-<slug>.md")
    → Key Metrics tab (default): Amazon metrics + Channel Breakdown (⚠️) + Key Indicators + Categories
-3. Click TikTok Insights ADD-ON tab:
-   browser_click(target=<TikTok Insights ADD-ON tab ref>)
-4. browser_snapshot(filename="snap-product-<slug>-tiktok.md")
-   → TikTok Overview: Total Posts · Total Views · Total Likes · Top Views · Top Likes (vs. Database Avg / Category Avg)
-   → Top Recent Posts · Activity Over Time · Top Related Hashtags
-5. To change TikTok Overview timeframe:
-   browser_select_option(target=<combobox ref>, values=["Past Week"])
-   OR leave as "Past Month" default
 ```
+
+**Out of scope — TikTok Insights ADD-ON tab:** the product-level "TikTok Insights ADD-ON" tab is a paid add-on ($59/mo) and is NOT used (see SKILL.md constraints). Do not click it — if unsubscribed it is paywalled and not executable. Physical Amazon products are also low-fit for a solo software builder; use this recipe only for the free Key Metrics tab when a product genuinely matters.
 
 ---
 
@@ -225,16 +271,6 @@ browser_take_screenshot(filename="screenshot-topic-<slug>.png")
    → Each entry: H2 name + analysis text + external source links
 ```
 
----
-
-## Recipe 11: Check API Pricing
-
-```
-1. browser_navigate(url="https://ko.semrush.com/app/exploding-topics/pro/api")
-2. browser_snapshot(filename="snap-api.md")
-   → 4 pricing tiers: 1K ($1000/mo) · 5K ($2000/mo) · 25K ($4000/mo) · CUSTOM
-   → "Add Package" buttons and "Request Pricing" for CUSTOM
-```
 
 ---
 

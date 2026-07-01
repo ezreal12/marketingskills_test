@@ -1,0 +1,846 @@
+- generic [active] [ref=f117e1]:
+  - generic [ref=f117e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f117e4]
+    - generic [ref=f117e5]:
+      - main [ref=f117e6]:
+        - generic [ref=f117e8]:
+          - generic [ref=f117e10]:
+            - generic [ref=f117e11]:
+              - link "Go to Semrush home" [ref=f117e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f117e13]
+              - navigation [ref=f117e15]:
+                - link "My apps" [ref=f117e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f117e18]: My apps
+                - link "Store" [ref=f117e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f117e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f117e22]:
+              - link "Exploding Topics" [ref=f117e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f117e25]: Exploding Topics
+            - generic [ref=f117e26]:
+              - link "User manual" [ref=f117e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f117e28]:
+                  - img
+                  - generic [ref=f117e29]: User manual
+              - button "Send feedback" [ref=f117e30] [cursor=pointer]:
+                - generic [ref=f117e31]:
+                  - img
+                  - generic [ref=f117e32]: Send feedback
+              - button "Open the app settings menu" [ref=f117e33] [cursor=pointer]:
+                - img [ref=f117e35]
+          - iframe [ref=f117e38]:
+            - generic [ref=f118e81]:
+              - generic [ref=f118e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f118e83]:
+                  - link [ref=f118e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f118e85]
+                  - link "Dashboard" [ref=f118e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f118e105]
+                    - generic [ref=f118e109]: Dashboard
+                  - link "Trend Tracking" [ref=f118e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f118e112]
+                    - generic [ref=f118e120]: Trend Tracking
+                  - link "Trends Database" [ref=f118e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f118e123]
+                    - generic [ref=f118e128]: Trends Database
+                    - img [ref=f118e129]
+                  - link "TikTok Insights BETA" [ref=f118e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f118e133]
+                    - generic [ref=f118e137]: TikTok Insights
+                    - generic [ref=f118e138]: BETA
+                  - link "Trend Analysis" [ref=f118e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f118e141]
+                    - generic [ref=f118e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f118e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f118e148]
+                    - generic [ref=f118e151]: Trending Startups
+                  - link "Trending Products" [ref=f118e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f118e154]
+                    - generic [ref=f118e161]: Trending Products
+                  - link "Meta Trends" [ref=f118e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f118e164]
+                    - generic [ref=f118e168]: Meta Trends
+                  - link "Reports Library" [ref=f118e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f118e171]
+                    - generic [ref=f118e178]: Reports Library
+                  - link "API Access" [ref=f118e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f118e181]
+                    - generic [ref=f118e185]: API Access
+              - generic [ref=f118e186]:
+                - generic [ref=f118e187]:
+                  - link "Database" [ref=f118e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f118e189]: /
+                  - generic [ref=f118e190]: Productivity
+                - generic [ref=f118e191]:
+                  - generic [ref=f118e192]: Productivity Topics
+                  - button "Export Trend Data to CSV" [ref=f118e194] [cursor=pointer]:
+                    - img [ref=f118e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f118e199]:
+                  - generic [ref=f118e200]:
+                    - generic [ref=f118e201]: Sort By
+                    - generic [ref=f118e206] [cursor=pointer]:
+                      - generic [ref=f118e207]: Growth
+                      - img [ref=f118e208]
+                  - generic [ref=f118e210]:
+                    - generic [ref=f118e211]: Timeframe
+                    - generic [ref=f118e216] [cursor=pointer]:
+                      - generic [ref=f118e217]: 5 years
+                      - img [ref=f118e218]
+                  - generic [ref=f118e220]:
+                    - generic [ref=f118e221]: Growth
+                    - generic [ref=f118e226] [cursor=pointer]:
+                      - generic [ref=f118e227]: all
+                      - img [ref=f118e228]
+                  - generic [ref=f118e230]:
+                    - generic [ref=f118e231]: Type
+                    - generic [ref=f118e236] [cursor=pointer]:
+                      - generic [ref=f118e237]: non-brands
+                      - img [ref=f118e238]
+                  - generic [ref=f118e240]:
+                    - generic [ref=f118e241]: Volatility
+                    - generic [ref=f118e246] [cursor=pointer]:
+                      - generic [ref=f118e247]: Volatile + Stable
+                      - img [ref=f118e248]
+                - generic [ref=f118e251]:
+                  - link "Fractional ceo 1.3K Volume +99X+ Growth An experienced executive who provides part-time leadership to companies, offering strategic guidance and management expertise without the need for a full-time commitment. This role allows businesses to benefit from high-level executive skills and insights while maintaining flexibility and cost-effectiveness. Fractional CEOs are particularly beneficial for startups, small to medium-sized enterprises, or companies undergoing transitions that require seasoned leadership without the expense of a full-time CEO. Track Topic" [ref=f118e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-ceo-gtzQmHQA
+                    - link "Fractional ceo 1.3K Volume +99X+ Growth An experienced executive who provides part-time leadership to companies, offering strategic guidance and management expertise without the need for a full-time commitment. This role allows businesses to benefit from high-level executive skills and insights while maintaining flexibility and cost-effectiveness. Fractional CEOs are particularly beneficial for startups, small to medium-sized enterprises, or companies undergoing transitions that require seasoned leadership without the expense of a full-time CEO. Track Topic" [ref=f118e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-ceo-gtzQmHQA
+                      - generic [ref=f118e255]:
+                        - generic [ref=f118e256]:
+                          - generic [ref=f118e258]: Fractional ceo
+                          - generic [ref=f118e261]:
+                            - generic [ref=f118e262]:
+                              - generic [ref=f118e263]: 1.3K
+                              - generic [ref=f118e264]: Volume
+                            - generic [ref=f118e265]:
+                              - generic [ref=f118e266]: +99X+
+                              - generic [ref=f118e267]: Growth
+                        - generic [ref=f118e271]:
+                          - generic [ref=f118e272]: An experienced executive who provides part-time leadership to companies, offering strategic guidance and management expertise without the need for a full-time commitment. This role allows businesses to benefit from high-level executive skills and insights while maintaining flexibility and cost-effectiveness. Fractional CEOs are particularly beneficial for startups, small to medium-sized enterprises, or companies undergoing transitions that require seasoned leadership without the expense of a full-time CEO.
+                          - generic [ref=f118e276]: Track Topic
+                  - link "Zero click searches 40 Volume +99X+ Growth Search queries that provide answers directly on the search results page, eliminating the need for users to click on additional links. These searches utilize features such as featured snippets and knowledge panels to deliver immediate information, enhancing user convenience and efficiency. Zero-click searches primarily benefit users seeking quick answers to straightforward questions without navigating through multiple web pages. Track Topic" [ref=f118e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zero-click-searches-36frjzxT
+                    - link "Zero click searches 40 Volume +99X+ Growth Search queries that provide answers directly on the search results page, eliminating the need for users to click on additional links. These searches utilize features such as featured snippets and knowledge panels to deliver immediate information, enhancing user convenience and efficiency. Zero-click searches primarily benefit users seeking quick answers to straightforward questions without navigating through multiple web pages. Track Topic" [ref=f118e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zero-click-searches-36frjzxT
+                      - generic [ref=f118e280]:
+                        - generic [ref=f118e281]:
+                          - generic [ref=f118e283]: Zero click searches
+                          - generic [ref=f118e286]:
+                            - generic [ref=f118e287]:
+                              - generic [ref=f118e288]: "40"
+                              - generic [ref=f118e289]: Volume
+                            - generic [ref=f118e290]:
+                              - generic [ref=f118e291]: +99X+
+                              - generic [ref=f118e292]: Growth
+                        - generic [ref=f118e296]:
+                          - generic [ref=f118e297]: Search queries that provide answers directly on the search results page, eliminating the need for users to click on additional links. These searches utilize features such as featured snippets and knowledge panels to deliver immediate information, enhancing user convenience and efficiency. Zero-click searches primarily benefit users seeking quick answers to straightforward questions without navigating through multiple web pages.
+                          - generic [ref=f118e301]: Track Topic
+                  - link "Generative engine optimization 18.1K Volume +8900% Growth Optimization strategy aimed at enhancing content visibility and relevance in AI-generated responses, similar to traditional search engine optimization but focused on generative engines. It involves tailoring content to align with the algorithms and criteria used by AI systems to generate responses, ensuring that the content is prioritized and accurately represented. This approach benefits content creators and marketers looking to maintain visibility and engagement in platforms utilizing AI-driven content generation. Track Topic" [ref=f118e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/generative-engine-optimization-S2QRwjSz
+                    - link "Generative engine optimization 18.1K Volume +8900% Growth Optimization strategy aimed at enhancing content visibility and relevance in AI-generated responses, similar to traditional search engine optimization but focused on generative engines. It involves tailoring content to align with the algorithms and criteria used by AI systems to generate responses, ensuring that the content is prioritized and accurately represented. This approach benefits content creators and marketers looking to maintain visibility and engagement in platforms utilizing AI-driven content generation. Track Topic" [ref=f118e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/generative-engine-optimization-S2QRwjSz
+                      - generic [ref=f118e305]:
+                        - generic [ref=f118e306]:
+                          - generic [ref=f118e308]: Generative engine optimization
+                          - generic [ref=f118e311]:
+                            - generic [ref=f118e312]:
+                              - generic [ref=f118e313]: 18.1K
+                              - generic [ref=f118e314]: Volume
+                            - generic [ref=f118e315]:
+                              - generic [ref=f118e316]: +8900%
+                              - generic [ref=f118e317]: Growth
+                        - generic [ref=f118e321]:
+                          - generic [ref=f118e322]: Optimization strategy aimed at enhancing content visibility and relevance in AI-generated responses, similar to traditional search engine optimization but focused on generative engines. It involves tailoring content to align with the algorithms and criteria used by AI systems to generate responses, ensuring that the content is prioritized and accurately represented. This approach benefits content creators and marketers looking to maintain visibility and engagement in platforms utilizing AI-driven content generation.
+                          - generic [ref=f118e326]: Track Topic
+                  - link "Plaud Note 110K Volume +8800% Growth Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management. Track Topic" [ref=f118e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plaud-note
+                    - link "Plaud Note 110K Volume +8800% Growth Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management. Track Topic" [ref=f118e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plaud-note
+                      - generic [ref=f118e330]:
+                        - generic [ref=f118e331]:
+                          - generic [ref=f118e333]: Plaud Note
+                          - generic [ref=f118e336]:
+                            - generic [ref=f118e337]:
+                              - generic [ref=f118e338]: 110K
+                              - generic [ref=f118e339]: Volume
+                            - generic [ref=f118e340]:
+                              - generic [ref=f118e341]: +8800%
+                              - generic [ref=f118e342]: Growth
+                        - generic [ref=f118e346]:
+                          - generic [ref=f118e347]: Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management.
+                          - generic [ref=f118e351]: Track Topic
+                  - link "AI assistant box 40 Volume +8400% Growth An AI assistant box is a compact, often voice-activated device that leverages artificial intelligence to provide users with digital assistance through tasks such as information retrieval, smart home control, and scheduling. It typically integrates with various applications and IoT devices, using natural language processing to interpret and respond to user commands. This product is primarily aimed at consumers seeking hands-free, centralized control over digital tasks and smart home environments. Track Topic" [ref=f118e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-assistant-box
+                    - link "AI assistant box 40 Volume +8400% Growth An AI assistant box is a compact, often voice-activated device that leverages artificial intelligence to provide users with digital assistance through tasks such as information retrieval, smart home control, and scheduling. It typically integrates with various applications and IoT devices, using natural language processing to interpret and respond to user commands. This product is primarily aimed at consumers seeking hands-free, centralized control over digital tasks and smart home environments. Track Topic" [ref=f118e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-assistant-box
+                      - generic [ref=f118e355]:
+                        - generic [ref=f118e356]:
+                          - generic [ref=f118e358]: AI assistant box
+                          - generic [ref=f118e361]:
+                            - generic [ref=f118e362]:
+                              - generic [ref=f118e363]: "40"
+                              - generic [ref=f118e364]: Volume
+                            - generic [ref=f118e365]:
+                              - generic [ref=f118e366]: +8400%
+                              - generic [ref=f118e367]: Growth
+                        - generic [ref=f118e371]:
+                          - generic [ref=f118e372]: An AI assistant box is a compact, often voice-activated device that leverages artificial intelligence to provide users with digital assistance through tasks such as information retrieval, smart home control, and scheduling. It typically integrates with various applications and IoT devices, using natural language processing to interpret and respond to user commands. This product is primarily aimed at consumers seeking hands-free, centralized control over digital tasks and smart home environments.
+                          - generic [ref=f118e376]: Track Topic
+                  - link "shottr 33.1K Volume +8400% Growth Screenshot application for macOS that provides various features including scrolling screenshots, OCR (Optical Character Recognition), annotation, and measurement tools. Shottr differentiates itself by offering a comprehensive set of tools for capturing and editing screenshots, making it a versatile utility for users who need detailed and annotated visual documentation. The application is particularly useful for professionals and educators who require advanced screenshot capabilities for presentations, tutorials, and detailed visual communication. Track Topic" [ref=f118e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shottr
+                    - link "shottr 33.1K Volume +8400% Growth Screenshot application for macOS that provides various features including scrolling screenshots, OCR (Optical Character Recognition), annotation, and measurement tools. Shottr differentiates itself by offering a comprehensive set of tools for capturing and editing screenshots, making it a versatile utility for users who need detailed and annotated visual documentation. The application is particularly useful for professionals and educators who require advanced screenshot capabilities for presentations, tutorials, and detailed visual communication. Track Topic" [ref=f118e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shottr
+                      - generic [ref=f118e380]:
+                        - generic [ref=f118e381]:
+                          - generic [ref=f118e383]: shottr
+                          - generic [ref=f118e386]:
+                            - generic [ref=f118e387]:
+                              - generic [ref=f118e388]: 33.1K
+                              - generic [ref=f118e389]: Volume
+                            - generic [ref=f118e390]:
+                              - generic [ref=f118e391]: +8400%
+                              - generic [ref=f118e392]: Growth
+                        - generic [ref=f118e396]:
+                          - generic [ref=f118e397]: Screenshot application for macOS that provides various features including scrolling screenshots, OCR (Optical Character Recognition), annotation, and measurement tools. Shottr differentiates itself by offering a comprehensive set of tools for capturing and editing screenshots, making it a versatile utility for users who need detailed and annotated visual documentation. The application is particularly useful for professionals and educators who require advanced screenshot capabilities for presentations, tutorials, and detailed visual communication.
+                          - generic [ref=f118e401]: Track Topic
+                  - link "Google ai mode 823K Volume +8000% Growth Feature reportedly being tested by Google to enhance search interactions with AI capabilities, allowing users to ask open-ended and exploratory questions. This mode aims to improve the search experience by providing more nuanced and context-aware responses, differentiating itself from traditional search methods. It is primarily targeted at users seeking more interactive and comprehensive search results through advanced AI technology. Track Topic" [ref=f118e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/google-ai-mode-vmwim46B
+                    - link "Google ai mode 823K Volume +8000% Growth Feature reportedly being tested by Google to enhance search interactions with AI capabilities, allowing users to ask open-ended and exploratory questions. This mode aims to improve the search experience by providing more nuanced and context-aware responses, differentiating itself from traditional search methods. It is primarily targeted at users seeking more interactive and comprehensive search results through advanced AI technology. Track Topic" [ref=f118e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/google-ai-mode-vmwim46B
+                      - generic [ref=f118e405]:
+                        - generic [ref=f118e406]:
+                          - generic [ref=f118e408]: Google ai mode
+                          - generic [ref=f118e411]:
+                            - generic [ref=f118e412]:
+                              - generic [ref=f118e413]: 823K
+                              - generic [ref=f118e414]: Volume
+                            - generic [ref=f118e415]:
+                              - generic [ref=f118e416]: +8000%
+                              - generic [ref=f118e417]: Growth
+                        - generic [ref=f118e421]:
+                          - generic [ref=f118e422]: Feature reportedly being tested by Google to enhance search interactions with AI capabilities, allowing users to ask open-ended and exploratory questions. This mode aims to improve the search experience by providing more nuanced and context-aware responses, differentiating itself from traditional search methods. It is primarily targeted at users seeking more interactive and comprehensive search results through advanced AI technology.
+                          - generic [ref=f118e426]: Track Topic
+                  - link "Sweepy app 2.4K Volume +8000% Growth This application assists users in maintaining a clean and organized home by enabling the creation and sharing of a house cleaning schedule. It stands out by allowing family members to efficiently distribute chores, ensuring that cleaning tasks are managed collaboratively. The Sweepy app is particularly beneficial for families and households looking to streamline their cleaning routines and improve household management. Track Topic" [ref=f118e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sweepy-app-oNhthTig
+                    - link "Sweepy app 2.4K Volume +8000% Growth This application assists users in maintaining a clean and organized home by enabling the creation and sharing of a house cleaning schedule. It stands out by allowing family members to efficiently distribute chores, ensuring that cleaning tasks are managed collaboratively. The Sweepy app is particularly beneficial for families and households looking to streamline their cleaning routines and improve household management. Track Topic" [ref=f118e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sweepy-app-oNhthTig
+                      - generic [ref=f118e430]:
+                        - generic [ref=f118e431]:
+                          - generic [ref=f118e433]: Sweepy app
+                          - generic [ref=f118e436]:
+                            - generic [ref=f118e437]:
+                              - generic [ref=f118e438]: 2.4K
+                              - generic [ref=f118e439]: Volume
+                            - generic [ref=f118e440]:
+                              - generic [ref=f118e441]: +8000%
+                              - generic [ref=f118e442]: Growth
+                        - generic [ref=f118e446]:
+                          - generic [ref=f118e447]: This application assists users in maintaining a clean and organized home by enabling the creation and sharing of a house cleaning schedule. It stands out by allowing family members to efficiently distribute chores, ensuring that cleaning tasks are managed collaboratively. The Sweepy app is particularly beneficial for families and households looking to streamline their cleaning routines and improve household management.
+                          - generic [ref=f118e451]: Track Topic
+                  - link "Fractional COO 2.9K Volume +7700% Growth An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive. Track Topic" [ref=f118e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-coo
+                    - link "Fractional COO 2.9K Volume +7700% Growth An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive. Track Topic" [ref=f118e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-coo
+                      - generic [ref=f118e455]:
+                        - generic [ref=f118e456]:
+                          - generic [ref=f118e458]: Fractional COO
+                          - generic [ref=f118e461]:
+                            - generic [ref=f118e462]:
+                              - generic [ref=f118e463]: 2.9K
+                              - generic [ref=f118e464]: Volume
+                            - generic [ref=f118e465]:
+                              - generic [ref=f118e466]: +7700%
+                              - generic [ref=f118e467]: Growth
+                        - generic [ref=f118e471]:
+                          - generic [ref=f118e472]: An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive.
+                          - generic [ref=f118e476]: Track Topic
+                  - link "Viwoods 9.9K Volume +7500% Growth Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers. Track Topic" [ref=f118e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/viwoods-5NxffQDC
+                    - link "Viwoods 9.9K Volume +7500% Growth Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers. Track Topic" [ref=f118e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/viwoods-5NxffQDC
+                      - generic [ref=f118e480]:
+                        - generic [ref=f118e481]:
+                          - generic [ref=f118e483]: Viwoods
+                          - generic [ref=f118e486]:
+                            - generic [ref=f118e487]:
+                              - generic [ref=f118e488]: 9.9K
+                              - generic [ref=f118e489]: Volume
+                            - generic [ref=f118e490]:
+                              - generic [ref=f118e491]: +7500%
+                              - generic [ref=f118e492]: Growth
+                        - generic [ref=f118e496]:
+                          - generic [ref=f118e497]: Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers.
+                          - generic [ref=f118e501]: Track Topic
+                  - link "Reworkd 320 Volume +7300% Growth Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions. Track Topic" [ref=f118e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reworkd-6Mc75dxn
+                    - link "Reworkd 320 Volume +7300% Growth Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions. Track Topic" [ref=f118e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reworkd-6Mc75dxn
+                      - generic [ref=f118e505]:
+                        - generic [ref=f118e506]:
+                          - generic [ref=f118e508]: Reworkd
+                          - generic [ref=f118e511]:
+                            - generic [ref=f118e512]:
+                              - generic [ref=f118e513]: "320"
+                              - generic [ref=f118e514]: Volume
+                            - generic [ref=f118e515]:
+                              - generic [ref=f118e516]: +7300%
+                              - generic [ref=f118e517]: Growth
+                        - generic [ref=f118e521]:
+                          - generic [ref=f118e522]: Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions.
+                          - generic [ref=f118e526]: Track Topic
+                  - link "Ai resume creator 1K Volume +7200% Growth Software tools that automate the creation of resumes by writing, editing, optimizing, and ensuring proper formatting to produce professional-quality documents. These tools differentiate themselves by using artificial intelligence to tailor resumes to specific job descriptions, enhancing the chances of passing through applicant tracking systems. AI resume creators are primarily targeted at job seekers looking to streamline the resume creation process and improve their employment prospects. Track Topic" [ref=f118e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-resume-creator-NAAT8S9A
+                    - link "Ai resume creator 1K Volume +7200% Growth Software tools that automate the creation of resumes by writing, editing, optimizing, and ensuring proper formatting to produce professional-quality documents. These tools differentiate themselves by using artificial intelligence to tailor resumes to specific job descriptions, enhancing the chances of passing through applicant tracking systems. AI resume creators are primarily targeted at job seekers looking to streamline the resume creation process and improve their employment prospects. Track Topic" [ref=f118e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-resume-creator-NAAT8S9A
+                      - generic [ref=f118e530]:
+                        - generic [ref=f118e531]:
+                          - generic [ref=f118e533]: Ai resume creator
+                          - generic [ref=f118e536]:
+                            - generic [ref=f118e537]:
+                              - generic [ref=f118e538]: 1K
+                              - generic [ref=f118e539]: Volume
+                            - generic [ref=f118e540]:
+                              - generic [ref=f118e541]: +7200%
+                              - generic [ref=f118e542]: Growth
+                        - generic [ref=f118e546]:
+                          - generic [ref=f118e547]: Software tools that automate the creation of resumes by writing, editing, optimizing, and ensuring proper formatting to produce professional-quality documents. These tools differentiate themselves by using artificial intelligence to tailor resumes to specific job descriptions, enhancing the chances of passing through applicant tracking systems. AI resume creators are primarily targeted at job seekers looking to streamline the resume creation process and improve their employment prospects.
+                          - generic [ref=f118e551]: Track Topic
+                  - link "Ai video generator 1.5M Volume +7100% Growth Tools that use machine learning algorithms to automate the creation of video content. They can produce high-quality videos quickly and efficiently, making them popular for various applications such as marketing, entertainment, and education. AI video generators are particularly beneficial for content creators, marketers, and educators looking to streamline video production processes. Track Topic" [ref=f118e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-video-generator
+                    - link "Ai video generator 1.5M Volume +7100% Growth Tools that use machine learning algorithms to automate the creation of video content. They can produce high-quality videos quickly and efficiently, making them popular for various applications such as marketing, entertainment, and education. AI video generators are particularly beneficial for content creators, marketers, and educators looking to streamline video production processes. Track Topic" [ref=f118e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-video-generator
+                      - generic [ref=f118e555]:
+                        - generic [ref=f118e556]:
+                          - generic [ref=f118e558]: Ai video generator
+                          - generic [ref=f118e561]:
+                            - generic [ref=f118e562]:
+                              - generic [ref=f118e563]: 1.5M
+                              - generic [ref=f118e564]: Volume
+                            - generic [ref=f118e565]:
+                              - generic [ref=f118e566]: +7100%
+                              - generic [ref=f118e567]: Growth
+                        - generic [ref=f118e571]:
+                          - generic [ref=f118e572]: Tools that use machine learning algorithms to automate the creation of video content. They can produce high-quality videos quickly and efficiently, making them popular for various applications such as marketing, entertainment, and education. AI video generators are particularly beneficial for content creators, marketers, and educators looking to streamline video production processes.
+                          - generic [ref=f118e576]: Track Topic
+                  - link "Opentofu 22.2K Volume +7100% Growth Infrastructure as code tool enabling users to define cloud and on-premises resources through human-readable configuration files. It offers versioning capabilities, facilitating the management and tracking of infrastructure configuration changes. This tool is particularly beneficial for IT professionals and organizations seeking efficient infrastructure management and deployment solutions. Track Topic" [ref=f118e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/opentofu-nTAMqBW5
+                    - link "Opentofu 22.2K Volume +7100% Growth Infrastructure as code tool enabling users to define cloud and on-premises resources through human-readable configuration files. It offers versioning capabilities, facilitating the management and tracking of infrastructure configuration changes. This tool is particularly beneficial for IT professionals and organizations seeking efficient infrastructure management and deployment solutions. Track Topic" [ref=f118e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/opentofu-nTAMqBW5
+                      - generic [ref=f118e580]:
+                        - generic [ref=f118e581]:
+                          - generic [ref=f118e583]: Opentofu
+                          - generic [ref=f118e586]:
+                            - generic [ref=f118e587]:
+                              - generic [ref=f118e588]: 22.2K
+                              - generic [ref=f118e589]: Volume
+                            - generic [ref=f118e590]:
+                              - generic [ref=f118e591]: +7100%
+                              - generic [ref=f118e592]: Growth
+                        - generic [ref=f118e596]:
+                          - generic [ref=f118e597]: Infrastructure as code tool enabling users to define cloud and on-premises resources through human-readable configuration files. It offers versioning capabilities, facilitating the management and tracking of infrastructure configuration changes. This tool is particularly beneficial for IT professionals and organizations seeking efficient infrastructure management and deployment solutions.
+                          - generic [ref=f118e601]: Track Topic
+                  - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f118e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                    - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f118e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                      - generic [ref=f118e605]:
+                        - generic [ref=f118e606]:
+                          - generic [ref=f118e608]: Global capability center
+                          - generic [ref=f118e611]:
+                            - generic [ref=f118e612]:
+                              - generic [ref=f118e613]: 8.1K
+                              - generic [ref=f118e614]: Volume
+                            - generic [ref=f118e615]:
+                              - generic [ref=f118e616]: +7000%
+                              - generic [ref=f118e617]: Growth
+                        - generic [ref=f118e621]:
+                          - generic [ref=f118e622]: Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions.
+                          - generic [ref=f118e626]: Track Topic
+                  - link "Teleprompter glasses 4.4K Volume +6900% Growth Smart eyewear designed to display text directly to the wearer, enabling discreet reading of scripts or notes during public speaking or presentations. These glasses provide a hands-free solution for speakers, allowing them to maintain eye contact with their audience while accessing necessary information. Teleprompter glasses are particularly beneficial for professionals in public speaking, broadcasting, and live presentations who require seamless access to their scripts without breaking engagement with their audience. Track Topic" [ref=f118e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/teleprompter-glasses
+                    - link "Teleprompter glasses 4.4K Volume +6900% Growth Smart eyewear designed to display text directly to the wearer, enabling discreet reading of scripts or notes during public speaking or presentations. These glasses provide a hands-free solution for speakers, allowing them to maintain eye contact with their audience while accessing necessary information. Teleprompter glasses are particularly beneficial for professionals in public speaking, broadcasting, and live presentations who require seamless access to their scripts without breaking engagement with their audience. Track Topic" [ref=f118e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/teleprompter-glasses
+                      - generic [ref=f118e630]:
+                        - generic [ref=f118e631]:
+                          - generic [ref=f118e633]: Teleprompter glasses
+                          - generic [ref=f118e636]:
+                            - generic [ref=f118e637]:
+                              - generic [ref=f118e638]: 4.4K
+                              - generic [ref=f118e639]: Volume
+                            - generic [ref=f118e640]:
+                              - generic [ref=f118e641]: +6900%
+                              - generic [ref=f118e642]: Growth
+                        - generic [ref=f118e646]:
+                          - generic [ref=f118e647]: Smart eyewear designed to display text directly to the wearer, enabling discreet reading of scripts or notes during public speaking or presentations. These glasses provide a hands-free solution for speakers, allowing them to maintain eye contact with their audience while accessing necessary information. Teleprompter glasses are particularly beneficial for professionals in public speaking, broadcasting, and live presentations who require seamless access to their scripts without breaking engagement with their audience.
+                          - generic [ref=f118e651]: Track Topic
+                  - link "Ai Presentation Maker 110K Volume +6400% Growth Tool designed to simplify the process of creating presentations by automating the generation of slides. Users can input their topic and the tool will produce a full 10-slide presentation with well-designed content, effectively acting as a team of designers. This tool is particularly beneficial for professionals, educators, and students who need to create professional presentations quickly and efficiently. Track Topic" [ref=f118e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-presentation-maker
+                    - link "Ai Presentation Maker 110K Volume +6400% Growth Tool designed to simplify the process of creating presentations by automating the generation of slides. Users can input their topic and the tool will produce a full 10-slide presentation with well-designed content, effectively acting as a team of designers. This tool is particularly beneficial for professionals, educators, and students who need to create professional presentations quickly and efficiently. Track Topic" [ref=f118e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-presentation-maker
+                      - generic [ref=f118e655]:
+                        - generic [ref=f118e656]:
+                          - generic [ref=f118e658]: Ai Presentation Maker
+                          - generic [ref=f118e661]:
+                            - generic [ref=f118e662]:
+                              - generic [ref=f118e663]: 110K
+                              - generic [ref=f118e664]: Volume
+                            - generic [ref=f118e665]:
+                              - generic [ref=f118e666]: +6400%
+                              - generic [ref=f118e667]: Growth
+                        - generic [ref=f118e671]:
+                          - generic [ref=f118e672]: Tool designed to simplify the process of creating presentations by automating the generation of slides. Users can input their topic and the tool will produce a full 10-slide presentation with well-designed content, effectively acting as a team of designers. This tool is particularly beneficial for professionals, educators, and students who need to create professional presentations quickly and efficiently.
+                          - generic [ref=f118e676]: Track Topic
+                  - link "kubescape 1.9K Volume +6400% Growth Open-source Kubernetes security tool that scans clusters for misconfigurations and vulnerabilities, providing detailed reports and supporting multiple compliance frameworks. It helps ensure Kubernetes deployments adhere to best practices and security standards, differentiating itself by offering comprehensive security assessments and actionable insights. Kubescape is primarily targeted at DevOps teams, security professionals, and organizations using Kubernetes who seek to enhance the security and compliance of their containerized environments. Track Topic" [ref=f118e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kubescape
+                    - link "kubescape 1.9K Volume +6400% Growth Open-source Kubernetes security tool that scans clusters for misconfigurations and vulnerabilities, providing detailed reports and supporting multiple compliance frameworks. It helps ensure Kubernetes deployments adhere to best practices and security standards, differentiating itself by offering comprehensive security assessments and actionable insights. Kubescape is primarily targeted at DevOps teams, security professionals, and organizations using Kubernetes who seek to enhance the security and compliance of their containerized environments. Track Topic" [ref=f118e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kubescape
+                      - generic [ref=f118e680]:
+                        - generic [ref=f118e681]:
+                          - generic [ref=f118e683]: kubescape
+                          - generic [ref=f118e686]:
+                            - generic [ref=f118e687]:
+                              - generic [ref=f118e688]: 1.9K
+                              - generic [ref=f118e689]: Volume
+                            - generic [ref=f118e690]:
+                              - generic [ref=f118e691]: +6400%
+                              - generic [ref=f118e692]: Growth
+                        - generic [ref=f118e696]:
+                          - generic [ref=f118e697]: Open-source Kubernetes security tool that scans clusters for misconfigurations and vulnerabilities, providing detailed reports and supporting multiple compliance frameworks. It helps ensure Kubernetes deployments adhere to best practices and security standards, differentiating itself by offering comprehensive security assessments and actionable insights. Kubescape is primarily targeted at DevOps teams, security professionals, and organizations using Kubernetes who seek to enhance the security and compliance of their containerized environments.
+                          - generic [ref=f118e701]: Track Topic
+                  - link "Fractional cto 4.4K Volume +6300% Growth A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive. Track Topic" [ref=f118e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-cto
+                    - link "Fractional cto 4.4K Volume +6300% Growth A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive. Track Topic" [ref=f118e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-cto
+                      - generic [ref=f118e705]:
+                        - generic [ref=f118e706]:
+                          - generic [ref=f118e708]: Fractional cto
+                          - generic [ref=f118e711]:
+                            - generic [ref=f118e712]:
+                              - generic [ref=f118e713]: 4.4K
+                              - generic [ref=f118e714]: Volume
+                            - generic [ref=f118e715]:
+                              - generic [ref=f118e716]: +6300%
+                              - generic [ref=f118e717]: Growth
+                        - generic [ref=f118e721]:
+                          - generic [ref=f118e722]: A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive.
+                          - generic [ref=f118e726]: Track Topic
+                  - link "AI Hub 33.1K Volume +6100% Growth Platform that streamlines communication interactions, empowering businesses to automate and innovate with intelligence. AI Hub offers optimized open-source AI models for vision, audio, and speech applications, providing cost efficiencies, enhanced customer experiences, and a competitive edge in a rapidly evolving landscape. The platform is primarily targeted at businesses seeking to leverage AI technologies to improve operational efficiency and customer engagement. Track Topic" [ref=f118e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-hub
+                    - link "AI Hub 33.1K Volume +6100% Growth Platform that streamlines communication interactions, empowering businesses to automate and innovate with intelligence. AI Hub offers optimized open-source AI models for vision, audio, and speech applications, providing cost efficiencies, enhanced customer experiences, and a competitive edge in a rapidly evolving landscape. The platform is primarily targeted at businesses seeking to leverage AI technologies to improve operational efficiency and customer engagement. Track Topic" [ref=f118e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-hub
+                      - generic [ref=f118e730]:
+                        - generic [ref=f118e731]:
+                          - generic [ref=f118e733]: AI Hub
+                          - generic [ref=f118e736]:
+                            - generic [ref=f118e737]:
+                              - generic [ref=f118e738]: 33.1K
+                              - generic [ref=f118e739]: Volume
+                            - generic [ref=f118e740]:
+                              - generic [ref=f118e741]: +6100%
+                              - generic [ref=f118e742]: Growth
+                        - generic [ref=f118e746]:
+                          - generic [ref=f118e747]: Platform that streamlines communication interactions, empowering businesses to automate and innovate with intelligence. AI Hub offers optimized open-source AI models for vision, audio, and speech applications, providing cost efficiencies, enhanced customer experiences, and a competitive edge in a rapidly evolving landscape. The platform is primarily targeted at businesses seeking to leverage AI technologies to improve operational efficiency and customer engagement.
+                          - generic [ref=f118e751]: Track Topic
+                  - link "Ai note taking 49.5K Volume +6100% Growth Tools that leverage natural language processing and machine learning to assist users in capturing, organizing, and retrieving information efficiently. These tools offer features such as automatic transcription, summarization, action item identification, search and retrieval, integration with other tools, and collaboration, differentiating them from traditional note-taking methods. AI note-taking tools are particularly beneficial for professionals, students, and teams who need to manage large volumes of information and enhance productivity. Track Topic" [ref=f118e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-note-taking
+                    - link "Ai note taking 49.5K Volume +6100% Growth Tools that leverage natural language processing and machine learning to assist users in capturing, organizing, and retrieving information efficiently. These tools offer features such as automatic transcription, summarization, action item identification, search and retrieval, integration with other tools, and collaboration, differentiating them from traditional note-taking methods. AI note-taking tools are particularly beneficial for professionals, students, and teams who need to manage large volumes of information and enhance productivity. Track Topic" [ref=f118e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-note-taking
+                      - generic [ref=f118e755]:
+                        - generic [ref=f118e756]:
+                          - generic [ref=f118e758]: Ai note taking
+                          - generic [ref=f118e761]:
+                            - generic [ref=f118e762]:
+                              - generic [ref=f118e763]: 49.5K
+                              - generic [ref=f118e764]: Volume
+                            - generic [ref=f118e765]:
+                              - generic [ref=f118e766]: +6100%
+                              - generic [ref=f118e767]: Growth
+                        - generic [ref=f118e771]:
+                          - generic [ref=f118e772]: Tools that leverage natural language processing and machine learning to assist users in capturing, organizing, and retrieving information efficiently. These tools offer features such as automatic transcription, summarization, action item identification, search and retrieval, integration with other tools, and collaboration, differentiating them from traditional note-taking methods. AI note-taking tools are particularly beneficial for professionals, students, and teams who need to manage large volumes of information and enhance productivity.
+                          - generic [ref=f118e776]: Track Topic
+                  - link "Observability platform 2.4K Volume +6100% Growth A tool that aggregates data into logs, metrics, and traces to provide insights into system performance. It processes this data into events and key performance indicators (KPIs) that help information teams measure and monitor the health and performance of their systems, ensuring reliability and efficiency. Observability platforms are primarily used by IT operations, DevOps teams, and software engineers to maintain and optimize system performance. Track Topic" [ref=f118e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/observability-platform
+                    - link "Observability platform 2.4K Volume +6100% Growth A tool that aggregates data into logs, metrics, and traces to provide insights into system performance. It processes this data into events and key performance indicators (KPIs) that help information teams measure and monitor the health and performance of their systems, ensuring reliability and efficiency. Observability platforms are primarily used by IT operations, DevOps teams, and software engineers to maintain and optimize system performance. Track Topic" [ref=f118e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/observability-platform
+                      - generic [ref=f118e780]:
+                        - generic [ref=f118e781]:
+                          - generic [ref=f118e783]: Observability platform
+                          - generic [ref=f118e786]:
+                            - generic [ref=f118e787]:
+                              - generic [ref=f118e788]: 2.4K
+                              - generic [ref=f118e789]: Volume
+                            - generic [ref=f118e790]:
+                              - generic [ref=f118e791]: +6100%
+                              - generic [ref=f118e792]: Growth
+                        - generic [ref=f118e796]:
+                          - generic [ref=f118e797]: A tool that aggregates data into logs, metrics, and traces to provide insights into system performance. It processes this data into events and key performance indicators (KPIs) that help information teams measure and monitor the health and performance of their systems, ensuring reliability and efficiency. Observability platforms are primarily used by IT operations, DevOps teams, and software engineers to maintain and optimize system performance.
+                          - generic [ref=f118e801]: Track Topic
+                  - link "Ai editor 201K Volume +6000% Growth Software tools that leverage artificial intelligence to enhance and simplify the process of editing photos and videos. AI editors like Pixlr and Luminar Neo offer features such as AI image generation, sky replacement, portrait enhancement, and automatic adjustments, making the editing process more efficient and accessible. These tools are particularly beneficial for users with limited technical skills who seek to achieve professional-quality edits with ease. Track Topic" [ref=f118e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-editor
+                    - link "Ai editor 201K Volume +6000% Growth Software tools that leverage artificial intelligence to enhance and simplify the process of editing photos and videos. AI editors like Pixlr and Luminar Neo offer features such as AI image generation, sky replacement, portrait enhancement, and automatic adjustments, making the editing process more efficient and accessible. These tools are particularly beneficial for users with limited technical skills who seek to achieve professional-quality edits with ease. Track Topic" [ref=f118e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-editor
+                      - generic [ref=f118e805]:
+                        - generic [ref=f118e806]:
+                          - generic [ref=f118e808]: Ai editor
+                          - generic [ref=f118e811]:
+                            - generic [ref=f118e812]:
+                              - generic [ref=f118e813]: 201K
+                              - generic [ref=f118e814]: Volume
+                            - generic [ref=f118e815]:
+                              - generic [ref=f118e816]: +6000%
+                              - generic [ref=f118e817]: Growth
+                        - generic [ref=f118e821]:
+                          - generic [ref=f118e822]: Software tools that leverage artificial intelligence to enhance and simplify the process of editing photos and videos. AI editors like Pixlr and Luminar Neo offer features such as AI image generation, sky replacement, portrait enhancement, and automatic adjustments, making the editing process more efficient and accessible. These tools are particularly beneficial for users with limited technical skills who seek to achieve professional-quality edits with ease.
+                          - generic [ref=f118e826]: Track Topic
+                  - link "No code artificial intelligence 1.6K Volume +6000% Growth No Code Artificial Intelligence (AI) refers to platforms and tools that enable users to build and deploy AI models without writing any code. These platforms typically offer user-friendly interfaces with drag-and-drop features, pre-built templates, and automated processes, making AI accessible to non-technical users for applications such as data analysis, predictive modeling, and natural language processing. No Code AI is particularly beneficial for businesses and individuals who want to leverage AI capabilities without having technical expertise in AI development. Track Topic" [ref=f118e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/no-code-artificial-intelligence
+                    - link "No code artificial intelligence 1.6K Volume +6000% Growth No Code Artificial Intelligence (AI) refers to platforms and tools that enable users to build and deploy AI models without writing any code. These platforms typically offer user-friendly interfaces with drag-and-drop features, pre-built templates, and automated processes, making AI accessible to non-technical users for applications such as data analysis, predictive modeling, and natural language processing. No Code AI is particularly beneficial for businesses and individuals who want to leverage AI capabilities without having technical expertise in AI development. Track Topic" [ref=f118e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/no-code-artificial-intelligence
+                      - generic [ref=f118e830]:
+                        - generic [ref=f118e831]:
+                          - generic [ref=f118e833]: No code artificial intelligence
+                          - generic [ref=f118e836]:
+                            - generic [ref=f118e837]:
+                              - generic [ref=f118e838]: 1.6K
+                              - generic [ref=f118e839]: Volume
+                            - generic [ref=f118e840]:
+                              - generic [ref=f118e841]: +6000%
+                              - generic [ref=f118e842]: Growth
+                        - generic [ref=f118e846]:
+                          - generic [ref=f118e847]: No Code Artificial Intelligence (AI) refers to platforms and tools that enable users to build and deploy AI models without writing any code. These platforms typically offer user-friendly interfaces with drag-and-drop features, pre-built templates, and automated processes, making AI accessible to non-technical users for applications such as data analysis, predictive modeling, and natural language processing. No Code AI is particularly beneficial for businesses and individuals who want to leverage AI capabilities without having technical expertise in AI development.
+                          - generic [ref=f118e851]: Track Topic
+                  - link "Time-based one-time password 2.9K Volume +6000% Growth A two-factor authentication method that generates a temporary, one-time password based on the current time and a shared secret key. This method enhances security by ensuring that the password is only valid for a short period, typically 30 seconds, making it difficult for unauthorized users to gain access. Time-based one-time passwords are commonly used in various authentication systems to provide an additional layer of security for users. Track Topic" [ref=f118e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/time-based-one-time-password
+                    - link "Time-based one-time password 2.9K Volume +6000% Growth A two-factor authentication method that generates a temporary, one-time password based on the current time and a shared secret key. This method enhances security by ensuring that the password is only valid for a short period, typically 30 seconds, making it difficult for unauthorized users to gain access. Time-based one-time passwords are commonly used in various authentication systems to provide an additional layer of security for users. Track Topic" [ref=f118e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/time-based-one-time-password
+                      - generic [ref=f118e855]:
+                        - generic [ref=f118e856]:
+                          - generic [ref=f118e858]: Time-based one-time password
+                          - generic [ref=f118e861]:
+                            - generic [ref=f118e862]:
+                              - generic [ref=f118e863]: 2.9K
+                              - generic [ref=f118e864]: Volume
+                            - generic [ref=f118e865]:
+                              - generic [ref=f118e866]: +6000%
+                              - generic [ref=f118e867]: Growth
+                        - generic [ref=f118e871]:
+                          - generic [ref=f118e872]: A two-factor authentication method that generates a temporary, one-time password based on the current time and a shared secret key. This method enhances security by ensuring that the password is only valid for a short period, typically 30 seconds, making it difficult for unauthorized users to gain access. Time-based one-time passwords are commonly used in various authentication systems to provide an additional layer of security for users.
+                          - generic [ref=f118e876]: Track Topic
+                  - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f118e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                    - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f118e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                      - generic [ref=f118e880]:
+                        - generic [ref=f118e881]:
+                          - generic [ref=f118e883]: Notesnook
+                          - generic [ref=f118e886]:
+                            - generic [ref=f118e887]:
+                              - generic [ref=f118e888]: 18.1K
+                              - generic [ref=f118e889]: Volume
+                            - generic [ref=f118e890]:
+                              - generic [ref=f118e891]: +5800%
+                              - generic [ref=f118e892]: Growth
+                        - generic [ref=f118e896]:
+                          - generic [ref=f118e897]: This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information.
+                          - generic [ref=f118e901]: Track Topic
+                  - link "Reword ai 14.8K Volume +5800% Growth AI-powered tool designed to help users reword and rephrase sentences or paragraphs. It leverages artificial intelligence to understand the context and provide meaningful rephrased content, making it useful for academic writing, content creation, email communication, and social media posts. The tool is particularly beneficial for individuals seeking to improve the clarity and originality of their written content. Track Topic" [ref=f118e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reword-ai
+                    - link "Reword ai 14.8K Volume +5800% Growth AI-powered tool designed to help users reword and rephrase sentences or paragraphs. It leverages artificial intelligence to understand the context and provide meaningful rephrased content, making it useful for academic writing, content creation, email communication, and social media posts. The tool is particularly beneficial for individuals seeking to improve the clarity and originality of their written content. Track Topic" [ref=f118e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reword-ai
+                      - generic [ref=f118e905]:
+                        - generic [ref=f118e906]:
+                          - generic [ref=f118e908]: Reword ai
+                          - generic [ref=f118e911]:
+                            - generic [ref=f118e912]:
+                              - generic [ref=f118e913]: 14.8K
+                              - generic [ref=f118e914]: Volume
+                            - generic [ref=f118e915]:
+                              - generic [ref=f118e916]: +5800%
+                              - generic [ref=f118e917]: Growth
+                        - generic [ref=f118e921]:
+                          - generic [ref=f118e922]: AI-powered tool designed to help users reword and rephrase sentences or paragraphs. It leverages artificial intelligence to understand the context and provide meaningful rephrased content, making it useful for academic writing, content creation, email communication, and social media posts. The tool is particularly beneficial for individuals seeking to improve the clarity and originality of their written content.
+                          - generic [ref=f118e926]: Track Topic
+                  - link "Cnapp 14.8K Volume +5700% Growth Cloud-Native Application Protection Platform (CNAPP) is a security solution that unifies security and compliance capabilities on a single platform. It offers comprehensive threat visibility across multiple cloud environments and workloads through a single user interface, enhancing the ability to prevent, detect, and respond to cloud security threats. CNAPP is primarily targeted at organizations utilizing cloud services that require robust security measures to protect their cloud-native applications and infrastructure. Track Topic" [ref=f118e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cnapp
+                    - link "Cnapp 14.8K Volume +5700% Growth Cloud-Native Application Protection Platform (CNAPP) is a security solution that unifies security and compliance capabilities on a single platform. It offers comprehensive threat visibility across multiple cloud environments and workloads through a single user interface, enhancing the ability to prevent, detect, and respond to cloud security threats. CNAPP is primarily targeted at organizations utilizing cloud services that require robust security measures to protect their cloud-native applications and infrastructure. Track Topic" [ref=f118e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cnapp
+                      - generic [ref=f118e930]:
+                        - generic [ref=f118e931]:
+                          - generic [ref=f118e933]: Cnapp
+                          - generic [ref=f118e936]:
+                            - generic [ref=f118e937]:
+                              - generic [ref=f118e938]: 14.8K
+                              - generic [ref=f118e939]: Volume
+                            - generic [ref=f118e940]:
+                              - generic [ref=f118e941]: +5700%
+                              - generic [ref=f118e942]: Growth
+                        - generic [ref=f118e946]:
+                          - generic [ref=f118e947]: Cloud-Native Application Protection Platform (CNAPP) is a security solution that unifies security and compliance capabilities on a single platform. It offers comprehensive threat visibility across multiple cloud environments and workloads through a single user interface, enhancing the ability to prevent, detect, and respond to cloud security threats. CNAPP is primarily targeted at organizations utilizing cloud services that require robust security measures to protect their cloud-native applications and infrastructure.
+                          - generic [ref=f118e951]: Track Topic
+                  - link "Etsyhunt 4.4K Volume +5600% Growth Tool designed to assist Etsy sellers in enhancing their shop's rank and visibility through data-driven insights. It offers features for Etsy SEO, product listings, and tags optimization, distinguishing itself by providing comprehensive analytics to improve seller performance. Etsyhunt primarily benefits Etsy sellers looking to optimize their shop's visibility and increase sales through strategic data utilization. Track Topic" [ref=f118e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/etsyhunt-keoEeF9z
+                    - link "Etsyhunt 4.4K Volume +5600% Growth Tool designed to assist Etsy sellers in enhancing their shop's rank and visibility through data-driven insights. It offers features for Etsy SEO, product listings, and tags optimization, distinguishing itself by providing comprehensive analytics to improve seller performance. Etsyhunt primarily benefits Etsy sellers looking to optimize their shop's visibility and increase sales through strategic data utilization. Track Topic" [ref=f118e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/etsyhunt-keoEeF9z
+                      - generic [ref=f118e955]:
+                        - generic [ref=f118e956]:
+                          - generic [ref=f118e958]: Etsyhunt
+                          - generic [ref=f118e961]:
+                            - generic [ref=f118e962]:
+                              - generic [ref=f118e963]: 4.4K
+                              - generic [ref=f118e964]: Volume
+                            - generic [ref=f118e965]:
+                              - generic [ref=f118e966]: +5600%
+                              - generic [ref=f118e967]: Growth
+                        - generic [ref=f118e971]:
+                          - generic [ref=f118e972]: Tool designed to assist Etsy sellers in enhancing their shop's rank and visibility through data-driven insights. It offers features for Etsy SEO, product listings, and tags optimization, distinguishing itself by providing comprehensive analytics to improve seller performance. Etsyhunt primarily benefits Etsy sellers looking to optimize their shop's visibility and increase sales through strategic data utilization.
+                          - generic [ref=f118e976]: Track Topic
+                  - link "AI engineering 110K Volume +5500% Growth Field focused on the development and application of artificial intelligence technologies, encompassing a wide range of techniques and tools. In 2023, AI engineering is marked by the proliferation of large language models, continuous innovations, and a strong emphasis on ethical AI practices, driving integration across various industries. This field primarily benefits technology developers, businesses seeking AI solutions, and researchers focused on advancing AI capabilities. Track Topic" [ref=f118e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-engineering
+                    - link "AI engineering 110K Volume +5500% Growth Field focused on the development and application of artificial intelligence technologies, encompassing a wide range of techniques and tools. In 2023, AI engineering is marked by the proliferation of large language models, continuous innovations, and a strong emphasis on ethical AI practices, driving integration across various industries. This field primarily benefits technology developers, businesses seeking AI solutions, and researchers focused on advancing AI capabilities. Track Topic" [ref=f118e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-engineering
+                      - generic [ref=f118e980]:
+                        - generic [ref=f118e981]:
+                          - generic [ref=f118e983]: AI engineering
+                          - generic [ref=f118e986]:
+                            - generic [ref=f118e987]:
+                              - generic [ref=f118e988]: 110K
+                              - generic [ref=f118e989]: Volume
+                            - generic [ref=f118e990]:
+                              - generic [ref=f118e991]: +5500%
+                              - generic [ref=f118e992]: Growth
+                        - generic [ref=f118e996]:
+                          - generic [ref=f118e997]: Field focused on the development and application of artificial intelligence technologies, encompassing a wide range of techniques and tools. In 2023, AI engineering is marked by the proliferation of large language models, continuous innovations, and a strong emphasis on ethical AI practices, driving integration across various industries. This field primarily benefits technology developers, businesses seeking AI solutions, and researchers focused on advancing AI capabilities.
+                          - generic [ref=f118e1001]: Track Topic
+                - generic [ref=f118e1003]:
+                  - generic [ref=f118e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f118e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-topics-by-growth?page=2&brands=false
+                  - link "3" [ref=f118e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-topics-by-growth?page=3&brands=false
+                  - link [ref=f118e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-topics-by-growth?page=2&brands=false
+                    - img [ref=f118e1008]
+              - contentinfo [ref=f118e1010]:
+                - paragraph [ref=f118e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f117e39]:
+          - list "유용한 링크" [ref=f117e41]:
+            - listitem [ref=f117e42]:
+              - link "쿠키 설정" [ref=f117e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f117e44]:
+              - link "법률 정보" [ref=f117e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f117e46]:
+              - link "문의하기" [ref=f117e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f117e48] [cursor=pointer]
+        - contentinfo [ref=f117e53]:
+          - generic [ref=f117e54]:
+            - generic [ref=f117e55]:
+              - generic [ref=f117e56]:
+                - link "문의하기" [ref=f117e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f117e58]
+                  - generic [ref=f117e60]: 문의하기
+                - generic [ref=f117e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f117e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f117e63]:
+                  - link "Semrush 시작하기!" [ref=f117e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f117e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f117e66]:
+              - generic [ref=f117e67]:
+                - generic [ref=f117e68]:
+                  - heading "Semrush" [level=3] [ref=f117e69]
+                  - list [ref=f117e70]:
+                    - listitem [ref=f117e71]:
+                      - link "기능" [ref=f117e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f117e73]:
+                      - link "가격" [ref=f117e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f117e75]:
+                      - link "Semrush 비교" [ref=f117e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f117e77]:
+                      - link "성공사례" [ref=f117e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f117e79]:
+                      - link "통계 자료 및 수치" [ref=f117e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f117e81]:
+                      - link "인사이트" [ref=f117e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f117e83]:
+                      - link "뉴스" [ref=f117e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f117e85]:
+                      - link "제휴 프로그램" [ref=f117e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f117e87]:
+                  - heading "지원" [level=3] [ref=f117e88]
+                  - list [ref=f117e89]:
+                    - listitem [ref=f117e90]:
+                      - link "지식 베이스" [ref=f117e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f117e92]:
+                      - link "아카데미" [ref=f117e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f117e94]:
+                      - link "Semrush API" [ref=f117e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f117e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f117e97]
+                  - list [ref=f117e98]:
+                    - listitem [ref=f117e99]:
+                      - link "Semrush 블로그" [ref=f117e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f117e101]:
+                      - link "웨비나" [ref=f117e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f117e103]:
+                      - link "앰배서더 프로그램" [ref=f117e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f117e105]:
+                  - heading "무료 도구" [level=3] [ref=f117e106]
+                  - list [ref=f117e107]:
+                    - listitem [ref=f117e108]:
+                      - link "상위 웹사이트" [ref=f117e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f117e110]:
+                      - link "SEO 도구" [ref=f117e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f117e112]:
+                      - link "SEOquake" [ref=f117e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f117e114]:
+                      - link "Sensor" [ref=f117e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f117e116]:
+                  - heading "추가 도구" [level=3] [ref=f117e117]
+                  - list [ref=f117e118]:
+                    - listitem [ref=f117e119]:
+                      - link "엔터프라이즈 SEO" [ref=f117e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f117e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f117e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f117e123]:
+                      - link "Insights24" [ref=f117e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f117e125]:
+                      - link "Mfour" [ref=f117e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f117e127]:
+                      - link "Prowly" [ref=f117e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f117e129]:
+                      - link "App Center" [ref=f117e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f117e131]:
+                      - link "에이전시 파트너" [ref=f117e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f117e133]:
+                      - link "SplitSignal" [ref=f117e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f117e135]:
+                  - heading "회사" [level=3] [ref=f117e136]
+                  - list [ref=f117e137]:
+                    - listitem [ref=f117e138]:
+                      - link "회사 정보" [ref=f117e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f117e140]:
+                      - link "뉴스룸" [ref=f117e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f117e142]:
+                      - link "지원 가능 직무" [ref=f117e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f117e144]:
+                      - link "파트너" [ref=f117e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f117e146]:
+                      - link "법률 정보" [ref=f117e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f117e148]:
+                      - link "개인정보처리방침" [ref=f117e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f117e150]:
+                      - link "쿠키 설정" [ref=f117e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f117e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f117e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f117e154]:
+                      - link "보안 정보" [ref=f117e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f117e156]:
+                      - link "Semrush Select" [ref=f117e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f117e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f117e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f117e160]:
+                      - link "문의하기" [ref=f117e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f117e163]:
+                - heading "소셜미디어" [level=3] [ref=f117e164]
+                - list [ref=f117e165]:
+                  - listitem [ref=f117e166]:
+                    - link "Semrush X (Twitter)" [ref=f117e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f117e168]:
+                    - link "Semrush Facebook" [ref=f117e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f117e170]:
+                    - link "Semrush LinkedIn" [ref=f117e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f117e172]:
+                    - link "Semrush Instagram" [ref=f117e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f117e174]:
+                    - link "Semrush YouTube" [ref=f117e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f117e176]:
+                    - link "Semrush Pinterest" [ref=f117e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f117e179]:
+                - heading "언어" [level=3] [ref=f117e180]
+                - combobox "언어 변경" [ref=f117e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f117e184]
+          - generic [ref=f117e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f117e191]:
+    
+  - button "Open Intercom Messenger" [ref=f117e192] [cursor=pointer]:
+    - img [ref=f117e194]
+    - generic:
+      - img

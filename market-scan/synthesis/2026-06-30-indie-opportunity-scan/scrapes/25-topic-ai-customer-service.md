@@ -1,0 +1,551 @@
+- generic [active] [ref=f153e1]:
+  - generic [ref=f153e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f153e4]
+    - generic [ref=f153e5]:
+      - main [ref=f153e6]:
+        - generic [ref=f153e8]:
+          - generic [ref=f153e10]:
+            - generic [ref=f153e11]:
+              - link "Go to Semrush home" [ref=f153e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f153e13]
+              - navigation [ref=f153e15]:
+                - link "My apps" [ref=f153e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f153e18]: My apps
+                - link "Store" [ref=f153e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f153e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f153e22]:
+              - link "Exploding Topics" [ref=f153e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f153e25]: Exploding Topics
+            - generic [ref=f153e26]:
+              - link "User manual" [ref=f153e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f153e28]:
+                  - img
+                  - generic [ref=f153e29]: User manual
+              - button "Send feedback" [ref=f153e30] [cursor=pointer]:
+                - generic [ref=f153e31]:
+                  - img
+                  - generic [ref=f153e32]: Send feedback
+              - button "Open the app settings menu" [ref=f153e33] [cursor=pointer]:
+                - img [ref=f153e35]
+          - iframe [ref=f153e38]:
+            - generic [ref=f154e81]:
+              - generic [ref=f154e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f154e83]:
+                  - link [ref=f154e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f154e85]
+                  - link "Dashboard" [ref=f154e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f154e105]
+                    - generic [ref=f154e109]: Dashboard
+                  - link "Trend Tracking" [ref=f154e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f154e112]
+                    - generic [ref=f154e120]: Trend Tracking
+                  - link "Trends Database" [ref=f154e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f154e123]
+                    - generic [ref=f154e128]: Trends Database
+                    - img [ref=f154e129]
+                  - link "TikTok Insights BETA" [ref=f154e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f154e133]
+                    - generic [ref=f154e137]: TikTok Insights
+                    - generic [ref=f154e138]: BETA
+                  - link "Trend Analysis" [ref=f154e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f154e141]
+                    - generic [ref=f154e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f154e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f154e148]
+                    - generic [ref=f154e151]: Trending Startups
+                  - link "Trending Products" [ref=f154e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f154e154]
+                    - generic [ref=f154e161]: Trending Products
+                  - link "Meta Trends" [ref=f154e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f154e164]
+                    - generic [ref=f154e168]: Meta Trends
+                  - link "Reports Library" [ref=f154e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f154e171]
+                    - generic [ref=f154e178]: Reports Library
+                  - link "API Access" [ref=f154e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f154e181]
+                    - generic [ref=f154e185]: API Access
+              - generic [ref=f154e187]:
+                - generic [ref=f154e189]:
+                  - heading "Ai customer service" [level=1] [ref=f154e191]
+                  - generic [ref=f154e192]:
+                    - button "Export To CSV" [ref=f154e194] [cursor=pointer]:
+                      - img [ref=f154e195]
+                      - text: Export To CSV
+                    - generic [ref=f154e201] [cursor=pointer]: Track Topic
+                - generic [ref=f154e202]:
+                  - generic [ref=f154e205]:
+                    - generic [ref=f154e206]:
+                      - button "5 years" [ref=f154e209] [cursor=pointer]:
+                        - generic [ref=f154e210]: 5 years
+                        - img [ref=f154e211]
+                      - generic [ref=f154e214]:
+                        - generic [ref=f154e215] [cursor=pointer]:
+                          - paragraph [ref=f154e216]:
+                            - img [ref=f154e217]
+                          - paragraph [ref=f154e219]: Forecast
+                          - generic [ref=f154e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f154e224]
+                    - generic [ref=f154e228]:
+                      - generic [ref=f154e229]:
+                        - generic [ref=f154e230]: 12.1K
+                        - generic [ref=f154e231]:
+                          - text: Volume
+                          - img [ref=f154e232]
+                      - generic [ref=f154e234]:
+                        - generic [ref=f154e235]: +99X+
+                        - generic [ref=f154e236]:
+                          - text: Growth
+                          - img [ref=f154e237]
+                  - generic [ref=f154e243]:
+                    - generic [ref=f154e244]:
+                      - text: About the Topic
+                      - img [ref=f154e247]
+                    - paragraph [ref=f154e251]: AI customer service involves the use of artificial intelligence technologies to automate and enhance customer interactions. It includes tools like chatbots and virtual assistants that provide support, handle inquiries, and improve customer experience by operating continuously and learning from interactions. This service is beneficial for businesses seeking to improve efficiency and customer satisfaction by providing round-the-clock support.
+                  - generic [ref=f154e252]:
+                    - generic [ref=f154e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f154e254]
+                    - generic [ref=f154e257]:
+                      - img [ref=f154e260]
+                      - img [ref=f154e268]
+                      - img [ref=f154e275]
+                      - img [ref=f154e282]
+                      - img [ref=f154e290]
+                      - img [ref=f154e298]
+                      - img [ref=f154e305]
+                      - img [ref=f154e313]
+                    - generic [ref=f154e318]:
+                      - button [ref=f154e319] [cursor=pointer]:
+                        - img [ref=f154e320]
+                      - generic [ref=f154e324]:
+                        - generic:
+                          - img [ref=f154e327]
+                          - img [ref=f154e331]
+                          - img [ref=f154e334]
+                          - img [ref=f154e337]
+                          - img [ref=f154e341]
+                          - img [ref=f154e345]
+                          - img [ref=f154e348]
+                          - img [ref=f154e352]
+                  - generic [ref=f154e354]:
+                    - generic [ref=f154e355]: Key Indicators
+                    - generic [ref=f154e357]:
+                      - generic [ref=f154e358]:
+                        - heading "Growth" [level=6] [ref=f154e359]:
+                          - text: Growth
+                          - img [ref=f154e362]
+                        - list [ref=f154e364]:
+                          - listitem [ref=f154e365]:
+                            - generic [ref=f154e366]: Exploding
+                          - listitem [ref=f154e367]:
+                            - generic [ref=f154e368]: Regular
+                          - listitem [ref=f154e369]:
+                            - generic [ref=f154e370]: Peaked
+                      - generic [ref=f154e371]:
+                        - heading "Speed" [level=6] [ref=f154e372]:
+                          - text: Speed
+                          - img [ref=f154e375]
+                        - list [ref=f154e377]:
+                          - listitem [ref=f154e378]:
+                            - generic [ref=f154e379]: Exponential
+                          - listitem [ref=f154e380]:
+                            - generic [ref=f154e381]: Constant
+                          - listitem [ref=f154e382]:
+                            - generic [ref=f154e383]: Stationary
+                      - generic [ref=f154e384]:
+                        - heading "Seasonality" [level=6] [ref=f154e385]:
+                          - text: Seasonality
+                          - img [ref=f154e388]
+                        - list [ref=f154e390]:
+                          - listitem [ref=f154e391]:
+                            - generic [ref=f154e392]: High
+                          - listitem [ref=f154e393]:
+                            - generic [ref=f154e394]: Medium
+                          - listitem [ref=f154e395]:
+                            - generic [ref=f154e396]: Low
+                      - generic [ref=f154e397]:
+                        - heading "Volatility" [level=6] [ref=f154e398]:
+                          - text: Volatility
+                          - img [ref=f154e401]
+                        - list [ref=f154e403]:
+                          - listitem [ref=f154e404]:
+                            - generic [ref=f154e405]: High
+                          - listitem [ref=f154e406]:
+                            - generic [ref=f154e407]: Average
+                          - listitem [ref=f154e408]:
+                            - generic [ref=f154e409]: Low
+                      - generic [ref=f154e410]:
+                        - heading "Sentiment" [level=6] [ref=f154e411]:
+                          - text: Sentiment
+                          - img [ref=f154e414]
+                        - list [ref=f154e416]:
+                          - listitem [ref=f154e417]:
+                            - generic [ref=f154e418]: Positive
+                          - listitem [ref=f154e419]:
+                            - generic [ref=f154e420]: Neutral
+                          - listitem [ref=f154e421]:
+                            - generic [ref=f154e422]: Negative
+                      - generic [ref=f154e423]:
+                        - heading "Forecast" [level=6] [ref=f154e424]:
+                          - text: Forecast
+                          - img [ref=f154e427]
+                        - list [ref=f154e429]:
+                          - listitem [ref=f154e430]:
+                            - generic [ref=f154e431]: Growing
+                          - listitem [ref=f154e432]:
+                            - generic [ref=f154e433]: Stationary
+                          - listitem [ref=f154e434]:
+                            - generic [ref=f154e435]: Declining
+                  - generic [ref=f154e436]:
+                    - generic [ref=f154e437]: Categories
+                    - generic [ref=f154e439]:
+                      - link "Technology" [ref=f154e440] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/technology-topics
+                      - link "Artificial Intelligence" [ref=f154e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/ai-topics
+                      - link "Automation" [ref=f154e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/automation-topics
+                      - link "telecommunication" [ref=f154e443] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/telecommunication-topics
+                  - generic [ref=f154e444]:
+                    - generic [ref=f154e445]: Related Topics
+                    - link "Directly +227% 110K" [ref=f154e449] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/directly
+                      - generic [ref=f154e450]:
+                        - generic [ref=f154e451]: Directly
+                        - generic [ref=f154e456]:
+                          - generic [ref=f154e458]: +227%
+                          - generic [ref=f154e460]: 110K
+                    - link "Workflow automation +1450% 12.1K" [ref=f154e464] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workflow-automation
+                      - generic [ref=f154e465]:
+                        - generic [ref=f154e466]: Workflow automation
+                        - generic [ref=f154e471]:
+                          - generic [ref=f154e473]: +1450%
+                          - generic [ref=f154e475]: 12.1K
+                    - link "SMS phishing +205% 18.1K" [ref=f154e479] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sms-phishing
+                      - generic [ref=f154e480]:
+                        - generic [ref=f154e481]: SMS phishing
+                        - generic [ref=f154e486]:
+                          - generic [ref=f154e488]: +205%
+                          - generic [ref=f154e490]: 18.1K
+                    - link "vantrue +253% 18.1K" [ref=f154e494] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vantrue
+                      - generic [ref=f154e495]:
+                        - generic [ref=f154e496]: vantrue
+                        - generic [ref=f154e501]:
+                          - generic [ref=f154e503]: +253%
+                          - generic [ref=f154e505]: 18.1K
+                    - link "CCaaS +420% 9.9K" [ref=f154e509] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ccaas
+                      - generic [ref=f154e510]:
+                        - generic [ref=f154e511]: CCaaS
+                        - generic [ref=f154e516]:
+                          - generic [ref=f154e518]: +420%
+                          - generic [ref=f154e520]: 9.9K
+                  - generic [ref=f154e522]:
+                    - generic [ref=f154e524]:
+                      - img [ref=f154e526]
+                      - generic [ref=f154e531]: Related Trends
+                    - generic [ref=f154e534]:
+                      - generic [ref=f154e535]:
+                        - link "ai customer service agent +23%" [ref=f154e536] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20service%20agent&geo=ALL
+                          - generic [ref=f154e537]:
+                            - generic [ref=f154e538]: ai customer service agent
+                            - generic [ref=f154e546]: +23%
+                        - link "ai customer service jobs +22%" [ref=f154e547] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20service%20jobs&geo=ALL
+                          - generic [ref=f154e548]:
+                            - generic [ref=f154e549]: ai customer service jobs
+                            - generic [ref=f154e557]: +22%
+                        - link "ai customer service reddit +57%" [ref=f154e558] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20service%20reddit&geo=ALL
+                          - generic [ref=f154e559]:
+                            - generic [ref=f154e560]: ai customer service reddit
+                            - generic [ref=f154e568]: +57%
+                        - link "ai customer service companies +23%" [ref=f154e569] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20service%20companies&geo=ALL
+                          - generic [ref=f154e570]:
+                            - generic [ref=f154e571]: ai customer service companies
+                            - generic [ref=f154e579]: +23%
+                        - link "ai customer service software +81%" [ref=f154e580] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20service%20software&geo=ALL
+                          - generic [ref=f154e581]:
+                            - generic [ref=f154e582]: ai customer service software
+                            - generic [ref=f154e590]: +81%
+                        - link "ai customer service number +40%" [ref=f154e591] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20service%20number&geo=ALL
+                          - generic [ref=f154e592]:
+                            - generic [ref=f154e593]: ai customer service number
+                            - generic [ref=f154e601]: +40%
+                        - link "ai customer service platform +53%" [ref=f154e602] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20service%20platform&geo=ALL
+                          - generic [ref=f154e603]:
+                            - generic [ref=f154e604]: ai customer service platform
+                            - generic [ref=f154e612]: +53%
+                        - link "ai driven customer service +22%" [ref=f154e613] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20driven%20customer%20service&geo=ALL
+                          - generic [ref=f154e614]:
+                            - generic [ref=f154e615]: ai driven customer service
+                            - generic [ref=f154e623]: +22%
+                        - link "ai customer service brands +900%" [ref=f154e624] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20service%20brands&geo=ALL
+                          - generic [ref=f154e625]:
+                            - generic [ref=f154e626]: ai customer service brands
+                            - generic [ref=f154e634]: +900%
+                        - link "ai powered customer service bots +1900%" [ref=f154e635] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20powered%20customer%20service%20bots&geo=ALL
+                          - generic [ref=f154e636]:
+                            - generic [ref=f154e637]: ai powered customer service bots
+                            - generic [ref=f154e645]: +1900%
+                        - link "higgsfield ai customer service number +3900%" [ref=f154e646] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=higgsfield%20ai%20customer%20service%20number&geo=ALL
+                          - generic [ref=f154e647]:
+                            - generic [ref=f154e648]: higgsfield ai customer service number
+                            - generic [ref=f154e656]: +3900%
+                        - link "home ai customer service +900%" [ref=f154e657] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=home%20ai%20customer%20service&geo=ALL
+                          - generic [ref=f154e658]:
+                            - generic [ref=f154e659]: home ai customer service
+                            - generic [ref=f154e667]: +900%
+                        - link "ai customer support agent github +900%" [ref=f154e668] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20support%20agent%20github&geo=ALL
+                          - generic [ref=f154e669]:
+                            - generic [ref=f154e670]: ai customer support agent github
+                            - generic [ref=f154e678]: +900%
+                        - link "ai customer support chatbot github +900%" [ref=f154e679] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20customer%20support%20chatbot%20github&geo=ALL
+                          - generic [ref=f154e680]:
+                            - generic [ref=f154e681]: ai customer support chatbot github
+                            - generic [ref=f154e689]: +900%
+                      - generic [ref=f154e690]:
+                        - generic [ref=f154e691]: Page 1 of 4
+                        - generic [ref=f154e692] [cursor=pointer]:
+                          - generic [ref=f154e693]: Next
+                          - img [ref=f154e694]
+              - contentinfo [ref=f154e696]:
+                - paragraph [ref=f154e697]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f153e39]:
+          - list "유용한 링크" [ref=f153e41]:
+            - listitem [ref=f153e42]:
+              - link "쿠키 설정" [ref=f153e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f153e44]:
+              - link "법률 정보" [ref=f153e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f153e46]:
+              - link "문의하기" [ref=f153e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f153e48] [cursor=pointer]
+        - contentinfo [ref=f153e53]:
+          - generic [ref=f153e54]:
+            - generic [ref=f153e55]:
+              - generic [ref=f153e56]:
+                - link "문의하기" [ref=f153e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f153e58]
+                  - generic [ref=f153e60]: 문의하기
+                - generic [ref=f153e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f153e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f153e63]:
+                  - link "Semrush 시작하기!" [ref=f153e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f153e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f153e66]:
+              - generic [ref=f153e67]:
+                - generic [ref=f153e68]:
+                  - heading "Semrush" [level=3] [ref=f153e69]
+                  - list [ref=f153e70]:
+                    - listitem [ref=f153e71]:
+                      - link "기능" [ref=f153e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f153e73]:
+                      - link "가격" [ref=f153e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f153e75]:
+                      - link "Semrush 비교" [ref=f153e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f153e77]:
+                      - link "성공사례" [ref=f153e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f153e79]:
+                      - link "통계 자료 및 수치" [ref=f153e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f153e81]:
+                      - link "인사이트" [ref=f153e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f153e83]:
+                      - link "뉴스" [ref=f153e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f153e85]:
+                      - link "제휴 프로그램" [ref=f153e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f153e87]:
+                  - heading "지원" [level=3] [ref=f153e88]
+                  - list [ref=f153e89]:
+                    - listitem [ref=f153e90]:
+                      - link "지식 베이스" [ref=f153e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f153e92]:
+                      - link "아카데미" [ref=f153e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f153e94]:
+                      - link "Semrush API" [ref=f153e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f153e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f153e97]
+                  - list [ref=f153e98]:
+                    - listitem [ref=f153e99]:
+                      - link "Semrush 블로그" [ref=f153e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f153e101]:
+                      - link "웨비나" [ref=f153e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f153e103]:
+                      - link "앰배서더 프로그램" [ref=f153e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f153e105]:
+                  - heading "무료 도구" [level=3] [ref=f153e106]
+                  - list [ref=f153e107]:
+                    - listitem [ref=f153e108]:
+                      - link "상위 웹사이트" [ref=f153e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f153e110]:
+                      - link "SEO 도구" [ref=f153e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f153e112]:
+                      - link "SEOquake" [ref=f153e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f153e114]:
+                      - link "Sensor" [ref=f153e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f153e116]:
+                  - heading "추가 도구" [level=3] [ref=f153e117]
+                  - list [ref=f153e118]:
+                    - listitem [ref=f153e119]:
+                      - link "엔터프라이즈 SEO" [ref=f153e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f153e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f153e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f153e123]:
+                      - link "Insights24" [ref=f153e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f153e125]:
+                      - link "Mfour" [ref=f153e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f153e127]:
+                      - link "Prowly" [ref=f153e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f153e129]:
+                      - link "App Center" [ref=f153e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f153e131]:
+                      - link "에이전시 파트너" [ref=f153e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f153e133]:
+                      - link "SplitSignal" [ref=f153e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f153e135]:
+                  - heading "회사" [level=3] [ref=f153e136]
+                  - list [ref=f153e137]:
+                    - listitem [ref=f153e138]:
+                      - link "회사 정보" [ref=f153e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f153e140]:
+                      - link "뉴스룸" [ref=f153e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f153e142]:
+                      - link "지원 가능 직무" [ref=f153e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f153e144]:
+                      - link "파트너" [ref=f153e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f153e146]:
+                      - link "법률 정보" [ref=f153e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f153e148]:
+                      - link "개인정보처리방침" [ref=f153e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f153e150]:
+                      - link "쿠키 설정" [ref=f153e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f153e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f153e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f153e154]:
+                      - link "보안 정보" [ref=f153e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f153e156]:
+                      - link "Semrush Select" [ref=f153e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f153e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f153e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f153e160]:
+                      - link "문의하기" [ref=f153e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f153e163]:
+                - heading "소셜미디어" [level=3] [ref=f153e164]
+                - list [ref=f153e165]:
+                  - listitem [ref=f153e166]:
+                    - link "Semrush X (Twitter)" [ref=f153e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f153e168]:
+                    - link "Semrush Facebook" [ref=f153e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f153e170]:
+                    - link "Semrush LinkedIn" [ref=f153e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f153e172]:
+                    - link "Semrush Instagram" [ref=f153e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f153e174]:
+                    - link "Semrush YouTube" [ref=f153e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f153e176]:
+                    - link "Semrush Pinterest" [ref=f153e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f153e179]:
+                - heading "언어" [level=3] [ref=f153e180]
+                - combobox "언어 변경" [ref=f153e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f153e184]
+          - generic [ref=f153e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f153e191]:
+    
+  - button "Open Intercom Messenger" [ref=f153e192] [cursor=pointer]:
+    - img [ref=f153e194]
+    - generic:
+      - img

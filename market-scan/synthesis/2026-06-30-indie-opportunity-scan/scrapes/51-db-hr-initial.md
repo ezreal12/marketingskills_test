@@ -1,0 +1,846 @@
+- generic [ref=f216e1]:
+  - generic [ref=f216e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f216e4]
+    - generic [ref=f216e5]:
+      - main [ref=f216e6]:
+        - generic [ref=f216e8]:
+          - generic [ref=f216e10]:
+            - generic [ref=f216e11]:
+              - link "Go to Semrush home" [ref=f216e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f216e13]
+              - navigation [ref=f216e15]:
+                - link "My apps" [ref=f216e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f216e18]: My apps
+                - link "Store" [ref=f216e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f216e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f216e22]:
+              - link "Exploding Topics" [ref=f216e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f216e25]: Exploding Topics
+            - generic [ref=f216e26]:
+              - link "User manual" [ref=f216e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f216e28]:
+                  - img
+                  - generic [ref=f216e29]: User manual
+              - button "Send feedback" [ref=f216e30] [cursor=pointer]:
+                - generic [ref=f216e31]:
+                  - img
+                  - generic [ref=f216e32]: Send feedback
+              - button "Open the app settings menu" [ref=f216e33] [cursor=pointer]:
+                - img [ref=f216e35]
+          - iframe [active] [ref=f216e38]:
+            - generic [ref=f217e493]:
+              - generic [ref=f217e494]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f217e495]:
+                  - link [ref=f217e496] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f217e497]
+                  - link "Dashboard" [ref=f217e515] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f217e517]
+                    - generic [ref=f217e521]: Dashboard
+                  - link "Trend Tracking" [ref=f217e522] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f217e524]
+                    - generic [ref=f217e532]: Trend Tracking
+                  - link "Trends Database" [ref=f217e533] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f217e535]
+                    - generic [ref=f217e540]: Trends Database
+                    - img [ref=f217e541]
+                  - link "TikTok Insights BETA" [ref=f217e543] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f217e545]
+                    - generic [ref=f217e549]: TikTok Insights
+                    - generic [ref=f217e550]: BETA
+                  - link "Trend Analysis" [ref=f217e551] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f217e553]
+                    - generic [ref=f217e557]: Trend Analysis
+                  - link "Trending Startups" [ref=f217e558] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f217e560]
+                    - generic [ref=f217e563]: Trending Startups
+                  - link "Trending Products" [ref=f217e564] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f217e566]
+                    - generic [ref=f217e573]: Trending Products
+                  - link "Meta Trends" [ref=f217e574] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f217e576]
+                    - generic [ref=f217e580]: Meta Trends
+                  - link "Reports Library" [ref=f217e581] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f217e583]
+                    - generic [ref=f217e590]: Reports Library
+                  - link "API Access" [ref=f217e591] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f217e593]
+                    - generic [ref=f217e597]: API Access
+              - generic [ref=f217e598]:
+                - generic [ref=f217e599]:
+                  - link "Database" [ref=f217e600] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f217e601]: /
+                  - generic [ref=f217e602]: Human Resources
+                - generic [ref=f217e603]:
+                  - generic [ref=f217e604]: Human Resources Topics
+                  - button "Export Trend Data to CSV" [ref=f217e606] [cursor=pointer]:
+                    - img [ref=f217e607]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f217e611]:
+                  - generic [ref=f217e612]:
+                    - generic [ref=f217e613]: Sort By
+                    - generic [ref=f217e618] [cursor=pointer]:
+                      - generic [ref=f217e619]: Growth
+                      - img [ref=f217e620]
+                  - generic [ref=f217e622]:
+                    - generic [ref=f217e623]: Timeframe
+                    - generic [ref=f217e628] [cursor=pointer]:
+                      - generic [ref=f217e629]: 5 years
+                      - img [ref=f217e630]
+                  - generic [ref=f217e632]:
+                    - generic [ref=f217e633]: Growth
+                    - generic [ref=f217e638] [cursor=pointer]:
+                      - generic [ref=f217e639]: all
+                      - img [ref=f217e640]
+                  - generic [ref=f217e642]:
+                    - generic [ref=f217e643]: Type
+                    - generic [ref=f217e648] [cursor=pointer]:
+                      - generic [ref=f217e649]: brands + non-brands
+                      - img [ref=f217e650]
+                  - generic [ref=f217e652]:
+                    - generic [ref=f217e653]: Volatility
+                    - generic [ref=f217e658] [cursor=pointer]:
+                      - generic [ref=f217e659]: Volatile + Stable
+                      - img [ref=f217e660]
+                - generic [ref=f217e663]:
+                  - link "Fractional ceo 1.3K Volume +99X+ Growth An experienced executive who provides part-time leadership to companies, offering strategic guidance and management expertise without the need for a full-time commitment. This role allows businesses to benefit from high-level executive skills and insights while maintaining flexibility and cost-effectiveness. Fractional CEOs are particularly beneficial for startups, small to medium-sized enterprises, or companies undergoing transitions that require seasoned leadership without the expense of a full-time CEO. Track Topic" [ref=f217e665] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-ceo-gtzQmHQA
+                    - link "Fractional ceo 1.3K Volume +99X+ Growth An experienced executive who provides part-time leadership to companies, offering strategic guidance and management expertise without the need for a full-time commitment. This role allows businesses to benefit from high-level executive skills and insights while maintaining flexibility and cost-effectiveness. Fractional CEOs are particularly beneficial for startups, small to medium-sized enterprises, or companies undergoing transitions that require seasoned leadership without the expense of a full-time CEO. Track Topic" [ref=f217e666]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-ceo-gtzQmHQA
+                      - generic [ref=f217e667]:
+                        - generic [ref=f217e668]:
+                          - generic [ref=f217e670]: Fractional ceo
+                          - generic [ref=f217e673]:
+                            - generic [ref=f217e674]:
+                              - generic [ref=f217e675]: 1.3K
+                              - generic [ref=f217e676]: Volume
+                            - generic [ref=f217e677]:
+                              - generic [ref=f217e678]: +99X+
+                              - generic [ref=f217e679]: Growth
+                        - generic [ref=f217e683]:
+                          - generic [ref=f217e684]: An experienced executive who provides part-time leadership to companies, offering strategic guidance and management expertise without the need for a full-time commitment. This role allows businesses to benefit from high-level executive skills and insights while maintaining flexibility and cost-effectiveness. Fractional CEOs are particularly beneficial for startups, small to medium-sized enterprises, or companies undergoing transitions that require seasoned leadership without the expense of a full-time CEO.
+                          - generic [ref=f217e688]: Track Topic
+                  - link "workwhile 6.6K Volume +9400% Growth Hourly labor technology platform that matches workers to shifts based on their skills, schedule, and location. WorkWhile leverages cognitive science and other technologies to optimize the matching process, ensuring efficient and suitable job placements. This platform primarily benefits hourly workers seeking flexible employment opportunities and employers looking for reliable, skilled labor. Track Topic" [ref=f217e690] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/workwhile
+                    - link "workwhile 6.6K Volume +9400% Growth Hourly labor technology platform that matches workers to shifts based on their skills, schedule, and location. WorkWhile leverages cognitive science and other technologies to optimize the matching process, ensuring efficient and suitable job placements. This platform primarily benefits hourly workers seeking flexible employment opportunities and employers looking for reliable, skilled labor. Track Topic" [ref=f217e691]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workwhile
+                      - generic [ref=f217e692]:
+                        - generic [ref=f217e693]:
+                          - generic [ref=f217e695]: workwhile
+                          - generic [ref=f217e698]:
+                            - generic [ref=f217e699]:
+                              - generic [ref=f217e700]: 6.6K
+                              - generic [ref=f217e701]: Volume
+                            - generic [ref=f217e702]:
+                              - generic [ref=f217e703]: +9400%
+                              - generic [ref=f217e704]: Growth
+                        - generic [ref=f217e708]:
+                          - generic [ref=f217e709]: Hourly labor technology platform that matches workers to shifts based on their skills, schedule, and location. WorkWhile leverages cognitive science and other technologies to optimize the matching process, ensuring efficient and suitable job placements. This platform primarily benefits hourly workers seeking flexible employment opportunities and employers looking for reliable, skilled labor.
+                          - generic [ref=f217e713]: Track Topic
+                  - link "Ai career coach 1.3K Volume +9200% Growth An AI career coach is a digital tool designed to provide personalized career guidance and support to individuals, leveraging artificial intelligence to offer insights and recommendations. It differentiates itself by using data-driven algorithms to identify skill gaps, suggest relevant career paths, and enhance employability through tailored advice. This tool primarily benefits students, job seekers, and professionals looking to improve their career prospects and make informed decisions about their professional development. Track Topic" [ref=f217e715] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-career-coach-tL3wkngo
+                    - link "Ai career coach 1.3K Volume +9200% Growth An AI career coach is a digital tool designed to provide personalized career guidance and support to individuals, leveraging artificial intelligence to offer insights and recommendations. It differentiates itself by using data-driven algorithms to identify skill gaps, suggest relevant career paths, and enhance employability through tailored advice. This tool primarily benefits students, job seekers, and professionals looking to improve their career prospects and make informed decisions about their professional development. Track Topic" [ref=f217e716]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-career-coach-tL3wkngo
+                      - generic [ref=f217e717]:
+                        - generic [ref=f217e718]:
+                          - generic [ref=f217e720]: Ai career coach
+                          - generic [ref=f217e723]:
+                            - generic [ref=f217e724]:
+                              - generic [ref=f217e725]: 1.3K
+                              - generic [ref=f217e726]: Volume
+                            - generic [ref=f217e727]:
+                              - generic [ref=f217e728]: +9200%
+                              - generic [ref=f217e729]: Growth
+                        - generic [ref=f217e733]:
+                          - generic [ref=f217e734]: An AI career coach is a digital tool designed to provide personalized career guidance and support to individuals, leveraging artificial intelligence to offer insights and recommendations. It differentiates itself by using data-driven algorithms to identify skill gaps, suggest relevant career paths, and enhance employability through tailored advice. This tool primarily benefits students, job seekers, and professionals looking to improve their career prospects and make informed decisions about their professional development.
+                          - generic [ref=f217e738]: Track Topic
+                  - link "Prospeo 27.1K Volume +8000% Growth Computer consulting company in Radom, Poland, specializing in implementing Comarch ERP systems to help businesses manage their operations efficiently. Prospeo provides end-to-end support from initial planning to post-implementation and has received several industry awards, distinguishing itself through comprehensive service and recognized expertise. The company primarily targets businesses seeking efficient and reliable ERP solutions to streamline their operations. Track Topic" [ref=f217e740] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/prospeo
+                    - link "Prospeo 27.1K Volume +8000% Growth Computer consulting company in Radom, Poland, specializing in implementing Comarch ERP systems to help businesses manage their operations efficiently. Prospeo provides end-to-end support from initial planning to post-implementation and has received several industry awards, distinguishing itself through comprehensive service and recognized expertise. The company primarily targets businesses seeking efficient and reliable ERP solutions to streamline their operations. Track Topic" [ref=f217e741]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/prospeo
+                      - generic [ref=f217e742]:
+                        - generic [ref=f217e743]:
+                          - generic [ref=f217e745]: Prospeo
+                          - generic [ref=f217e748]:
+                            - generic [ref=f217e749]:
+                              - generic [ref=f217e750]: 27.1K
+                              - generic [ref=f217e751]: Volume
+                            - generic [ref=f217e752]:
+                              - generic [ref=f217e753]: +8000%
+                              - generic [ref=f217e754]: Growth
+                        - generic [ref=f217e758]:
+                          - generic [ref=f217e759]: Computer consulting company in Radom, Poland, specializing in implementing Comarch ERP systems to help businesses manage their operations efficiently. Prospeo provides end-to-end support from initial planning to post-implementation and has received several industry awards, distinguishing itself through comprehensive service and recognized expertise. The company primarily targets businesses seeking efficient and reliable ERP solutions to streamline their operations.
+                          - generic [ref=f217e763]: Track Topic
+                  - link "daysmart 12.1K Volume +7700% Growth Software company founded in 1999 that provides business management solutions. DaySmart offers a range of software products designed to streamline operations, improve customer engagement, and enhance overall business efficiency, distinguishing itself with industry-specific solutions for various sectors. The primary target demographic includes small to medium-sized businesses seeking comprehensive management tools to optimize their operations. Track Topic" [ref=f217e765] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/daysmart
+                    - link "daysmart 12.1K Volume +7700% Growth Software company founded in 1999 that provides business management solutions. DaySmart offers a range of software products designed to streamline operations, improve customer engagement, and enhance overall business efficiency, distinguishing itself with industry-specific solutions for various sectors. The primary target demographic includes small to medium-sized businesses seeking comprehensive management tools to optimize their operations. Track Topic" [ref=f217e766]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/daysmart
+                      - generic [ref=f217e767]:
+                        - generic [ref=f217e768]:
+                          - generic [ref=f217e770]: daysmart
+                          - generic [ref=f217e773]:
+                            - generic [ref=f217e774]:
+                              - generic [ref=f217e775]: 12.1K
+                              - generic [ref=f217e776]: Volume
+                            - generic [ref=f217e777]:
+                              - generic [ref=f217e778]: +7700%
+                              - generic [ref=f217e779]: Growth
+                        - generic [ref=f217e783]:
+                          - generic [ref=f217e784]: Software company founded in 1999 that provides business management solutions. DaySmart offers a range of software products designed to streamline operations, improve customer engagement, and enhance overall business efficiency, distinguishing itself with industry-specific solutions for various sectors. The primary target demographic includes small to medium-sized businesses seeking comprehensive management tools to optimize their operations.
+                          - generic [ref=f217e788]: Track Topic
+                  - link "Agent AI 301K Volume +7600% Growth Agent.ai is a professional network and marketplace for AI agents, enabling users to build, discover, and deploy autonomous software agents that perform real work. It offers a no-code, drag‑and‑drop platform leveraging frontier LLMs (OpenAI, Google, Anthropic, Mistral) and integrates with various data sources, allowing both technical and non‑technical users to create sophisticated agents . The platform is designed for professionals, businesses, and developers seeking to automate workflows, improve productivity, and tap into the growing agentic AI ecosystem. Sources Track Topic" [ref=f217e790] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/agent-ai
+                    - link "Agent AI 301K Volume +7600% Growth Agent.ai is a professional network and marketplace for AI agents, enabling users to build, discover, and deploy autonomous software agents that perform real work. It offers a no-code, drag‑and‑drop platform leveraging frontier LLMs (OpenAI, Google, Anthropic, Mistral) and integrates with various data sources, allowing both technical and non‑technical users to create sophisticated agents . The platform is designed for professionals, businesses, and developers seeking to automate workflows, improve productivity, and tap into the growing agentic AI ecosystem. Sources Track Topic" [ref=f217e791]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/agent-ai
+                      - generic [ref=f217e792]:
+                        - generic [ref=f217e793]:
+                          - generic [ref=f217e795]: Agent AI
+                          - generic [ref=f217e798]:
+                            - generic [ref=f217e799]:
+                              - generic [ref=f217e800]: 301K
+                              - generic [ref=f217e801]: Volume
+                            - generic [ref=f217e802]:
+                              - generic [ref=f217e803]: +7600%
+                              - generic [ref=f217e804]: Growth
+                        - generic [ref=f217e808]:
+                          - generic [ref=f217e809]: Agent.ai is a professional network and marketplace for AI agents, enabling users to build, discover, and deploy autonomous software agents that perform real work. It offers a no-code, drag‑and‑drop platform leveraging frontier LLMs (OpenAI, Google, Anthropic, Mistral) and integrates with various data sources, allowing both technical and non‑technical users to create sophisticated agents . The platform is designed for professionals, businesses, and developers seeking to automate workflows, improve productivity, and tap into the growing agentic AI ecosystem. Sources
+                          - generic [ref=f217e813]: Track Topic
+                  - link "Ai resume creator 1K Volume +7200% Growth Software tools that automate the creation of resumes by writing, editing, optimizing, and ensuring proper formatting to produce professional-quality documents. These tools differentiate themselves by using artificial intelligence to tailor resumes to specific job descriptions, enhancing the chances of passing through applicant tracking systems. AI resume creators are primarily targeted at job seekers looking to streamline the resume creation process and improve their employment prospects. Track Topic" [ref=f217e815] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-resume-creator-NAAT8S9A
+                    - link "Ai resume creator 1K Volume +7200% Growth Software tools that automate the creation of resumes by writing, editing, optimizing, and ensuring proper formatting to produce professional-quality documents. These tools differentiate themselves by using artificial intelligence to tailor resumes to specific job descriptions, enhancing the chances of passing through applicant tracking systems. AI resume creators are primarily targeted at job seekers looking to streamline the resume creation process and improve their employment prospects. Track Topic" [ref=f217e816]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-resume-creator-NAAT8S9A
+                      - generic [ref=f217e817]:
+                        - generic [ref=f217e818]:
+                          - generic [ref=f217e820]: Ai resume creator
+                          - generic [ref=f217e823]:
+                            - generic [ref=f217e824]:
+                              - generic [ref=f217e825]: 1K
+                              - generic [ref=f217e826]: Volume
+                            - generic [ref=f217e827]:
+                              - generic [ref=f217e828]: +7200%
+                              - generic [ref=f217e829]: Growth
+                        - generic [ref=f217e833]:
+                          - generic [ref=f217e834]: Software tools that automate the creation of resumes by writing, editing, optimizing, and ensuring proper formatting to produce professional-quality documents. These tools differentiate themselves by using artificial intelligence to tailor resumes to specific job descriptions, enhancing the chances of passing through applicant tracking systems. AI resume creators are primarily targeted at job seekers looking to streamline the resume creation process and improve their employment prospects.
+                          - generic [ref=f217e838]: Track Topic
+                  - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f217e840] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                    - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f217e841]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                      - generic [ref=f217e842]:
+                        - generic [ref=f217e843]:
+                          - generic [ref=f217e845]: Global capability center
+                          - generic [ref=f217e848]:
+                            - generic [ref=f217e849]:
+                              - generic [ref=f217e850]: 8.1K
+                              - generic [ref=f217e851]: Volume
+                            - generic [ref=f217e852]:
+                              - generic [ref=f217e853]: +7000%
+                              - generic [ref=f217e854]: Growth
+                        - generic [ref=f217e858]:
+                          - generic [ref=f217e859]: Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions.
+                          - generic [ref=f217e863]: Track Topic
+                  - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f217e865] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                    - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f217e866]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                      - generic [ref=f217e867]:
+                        - generic [ref=f217e868]:
+                          - generic [ref=f217e870]: Team ai
+                          - generic [ref=f217e873]:
+                            - generic [ref=f217e874]:
+                              - generic [ref=f217e875]: 3.6K
+                              - generic [ref=f217e876]: Volume
+                            - generic [ref=f217e877]:
+                              - generic [ref=f217e878]: +7000%
+                              - generic [ref=f217e879]: Growth
+                        - generic [ref=f217e883]:
+                          - generic [ref=f217e884]: Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities.
+                          - generic [ref=f217e888]: Track Topic
+                  - link "Growthspace 1K Volume +6600% Growth Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions. Track Topic" [ref=f217e890] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/growthspace
+                    - link "Growthspace 1K Volume +6600% Growth Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions. Track Topic" [ref=f217e891]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/growthspace
+                      - generic [ref=f217e892]:
+                        - generic [ref=f217e893]:
+                          - generic [ref=f217e895]: Growthspace
+                          - generic [ref=f217e898]:
+                            - generic [ref=f217e899]:
+                              - generic [ref=f217e900]: 1K
+                              - generic [ref=f217e901]: Volume
+                            - generic [ref=f217e902]:
+                              - generic [ref=f217e903]: +6600%
+                              - generic [ref=f217e904]: Growth
+                        - generic [ref=f217e908]:
+                          - generic [ref=f217e909]: Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions.
+                          - generic [ref=f217e913]: Track Topic
+                  - link "Fractional cto 4.4K Volume +6300% Growth A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive. Track Topic" [ref=f217e915] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-cto
+                    - link "Fractional cto 4.4K Volume +6300% Growth A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive. Track Topic" [ref=f217e916]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-cto
+                      - generic [ref=f217e917]:
+                        - generic [ref=f217e918]:
+                          - generic [ref=f217e920]: Fractional cto
+                          - generic [ref=f217e923]:
+                            - generic [ref=f217e924]:
+                              - generic [ref=f217e925]: 4.4K
+                              - generic [ref=f217e926]: Volume
+                            - generic [ref=f217e927]:
+                              - generic [ref=f217e928]: +6300%
+                              - generic [ref=f217e929]: Growth
+                        - generic [ref=f217e933]:
+                          - generic [ref=f217e934]: A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive.
+                          - generic [ref=f217e938]: Track Topic
+                  - link "Ai interview practice 5.4K Volume +6200% Growth AI interview practice involves utilizing artificial intelligence tools to simulate job interviews, offering candidates a platform to practice and refine their interview skills. These tools provide personalized feedback and insights, helping users to improve their responses and build confidence in a realistic interview setting. AI interview practice is particularly beneficial for job seekers looking to enhance their interview performance and increase their chances of securing employment. Track Topic" [ref=f217e940] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-interview-practice-2S8vwxvv
+                    - link "Ai interview practice 5.4K Volume +6200% Growth AI interview practice involves utilizing artificial intelligence tools to simulate job interviews, offering candidates a platform to practice and refine their interview skills. These tools provide personalized feedback and insights, helping users to improve their responses and build confidence in a realistic interview setting. AI interview practice is particularly beneficial for job seekers looking to enhance their interview performance and increase their chances of securing employment. Track Topic" [ref=f217e941]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-interview-practice-2S8vwxvv
+                      - generic [ref=f217e942]:
+                        - generic [ref=f217e943]:
+                          - generic [ref=f217e945]: Ai interview practice
+                          - generic [ref=f217e948]:
+                            - generic [ref=f217e949]:
+                              - generic [ref=f217e950]: 5.4K
+                              - generic [ref=f217e951]: Volume
+                            - generic [ref=f217e952]:
+                              - generic [ref=f217e953]: +6200%
+                              - generic [ref=f217e954]: Growth
+                        - generic [ref=f217e958]:
+                          - generic [ref=f217e959]: AI interview practice involves utilizing artificial intelligence tools to simulate job interviews, offering candidates a platform to practice and refine their interview skills. These tools provide personalized feedback and insights, helping users to improve their responses and build confidence in a realistic interview setting. AI interview practice is particularly beneficial for job seekers looking to enhance their interview performance and increase their chances of securing employment.
+                          - generic [ref=f217e963]: Track Topic
+                  - link "Permitflow 5.4K Volume +6100% Growth PermitFlow is a construction permitting software platform designed to streamline the permit application and management process for builders and owners. By digitizing and automating tasks such as permit research, preparation, submission, and tracking, it reduces manual effort and accelerates approval timelines. This platform is particularly beneficial for developers, contractors, architects, and permit expediters seeking efficient solutions to navigate complex permitting procedures across various municipalities. Track Topic" [ref=f217e965] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/permitflow
+                    - link "Permitflow 5.4K Volume +6100% Growth PermitFlow is a construction permitting software platform designed to streamline the permit application and management process for builders and owners. By digitizing and automating tasks such as permit research, preparation, submission, and tracking, it reduces manual effort and accelerates approval timelines. This platform is particularly beneficial for developers, contractors, architects, and permit expediters seeking efficient solutions to navigate complex permitting procedures across various municipalities. Track Topic" [ref=f217e966]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/permitflow
+                      - generic [ref=f217e967]:
+                        - generic [ref=f217e968]:
+                          - generic [ref=f217e970]: Permitflow
+                          - generic [ref=f217e973]:
+                            - generic [ref=f217e974]:
+                              - generic [ref=f217e975]: 5.4K
+                              - generic [ref=f217e976]: Volume
+                            - generic [ref=f217e977]:
+                              - generic [ref=f217e978]: +6100%
+                              - generic [ref=f217e979]: Growth
+                        - generic [ref=f217e983]:
+                          - generic [ref=f217e984]: PermitFlow is a construction permitting software platform designed to streamline the permit application and management process for builders and owners. By digitizing and automating tasks such as permit research, preparation, submission, and tracking, it reduces manual effort and accelerates approval timelines. This platform is particularly beneficial for developers, contractors, architects, and permit expediters seeking efficient solutions to navigate complex permitting procedures across various municipalities.
+                          - generic [ref=f217e988]: Track Topic
+                  - link "Ai recruitment 14.8K Volume +5900% Growth The use of artificial intelligence to streamline and optimize the hiring process. It automates repetitive tasks such as resume screening, candidate matching, and interview scheduling, thereby reducing administrative burdens and improving recruitment efficiency. AI recruitment is particularly beneficial for HR professionals and companies looking to enhance their hiring processes and focus on more strategic activities. Track Topic" [ref=f217e990] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-recruitment
+                    - link "Ai recruitment 14.8K Volume +5900% Growth The use of artificial intelligence to streamline and optimize the hiring process. It automates repetitive tasks such as resume screening, candidate matching, and interview scheduling, thereby reducing administrative burdens and improving recruitment efficiency. AI recruitment is particularly beneficial for HR professionals and companies looking to enhance their hiring processes and focus on more strategic activities. Track Topic" [ref=f217e991]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-recruitment
+                      - generic [ref=f217e992]:
+                        - generic [ref=f217e993]:
+                          - generic [ref=f217e995]: Ai recruitment
+                          - generic [ref=f217e998]:
+                            - generic [ref=f217e999]:
+                              - generic [ref=f217e1000]: 14.8K
+                              - generic [ref=f217e1001]: Volume
+                            - generic [ref=f217e1002]:
+                              - generic [ref=f217e1003]: +5900%
+                              - generic [ref=f217e1004]: Growth
+                        - generic [ref=f217e1008]:
+                          - generic [ref=f217e1009]: The use of artificial intelligence to streamline and optimize the hiring process. It automates repetitive tasks such as resume screening, candidate matching, and interview scheduling, thereby reducing administrative burdens and improving recruitment efficiency. AI recruitment is particularly beneficial for HR professionals and companies looking to enhance their hiring processes and focus on more strategic activities.
+                          - generic [ref=f217e1013]: Track Topic
+                  - link "Bunch ai 110 Volume +5800% Growth AI coach designed to help ambitious leaders enhance their leadership skills through quick, daily learning sessions. It offers a unique value by providing concise, actionable insights that can be consumed in just 2 minutes a day, making it convenient for busy professionals. Bunch AI is targeted at leaders and managers who seek continuous personal and professional development without significant time investment. Track Topic" [ref=f217e1015] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bunch-ai
+                    - link "Bunch ai 110 Volume +5800% Growth AI coach designed to help ambitious leaders enhance their leadership skills through quick, daily learning sessions. It offers a unique value by providing concise, actionable insights that can be consumed in just 2 minutes a day, making it convenient for busy professionals. Bunch AI is targeted at leaders and managers who seek continuous personal and professional development without significant time investment. Track Topic" [ref=f217e1016]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bunch-ai
+                      - generic [ref=f217e1017]:
+                        - generic [ref=f217e1018]:
+                          - generic [ref=f217e1020]: Bunch ai
+                          - generic [ref=f217e1023]:
+                            - generic [ref=f217e1024]:
+                              - generic [ref=f217e1025]: "110"
+                              - generic [ref=f217e1026]: Volume
+                            - generic [ref=f217e1027]:
+                              - generic [ref=f217e1028]: +5800%
+                              - generic [ref=f217e1029]: Growth
+                        - generic [ref=f217e1033]:
+                          - generic [ref=f217e1034]: AI coach designed to help ambitious leaders enhance their leadership skills through quick, daily learning sessions. It offers a unique value by providing concise, actionable insights that can be consumed in just 2 minutes a day, making it convenient for busy professionals. Bunch AI is targeted at leaders and managers who seek continuous personal and professional development without significant time investment.
+                          - generic [ref=f217e1038]: Track Topic
+                  - link "peerlist 6.6K Volume +5800% Growth Peerlist is a professional networking platform designed for tech professionals to showcase their work, credentials, and projects in a unified online portfolio. It differentiates itself by integrating proof-of-work elements such as verified credentials, peer endorsements, and seamless imports from platforms like GitHub, Dribbble, and Medium. Peerlist primarily targets developers, designers, and other technology-focused professionals seeking a more transparent and skill-based alternative to traditional professional networks. Track Topic" [ref=f217e1040] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/peerlist
+                    - link "peerlist 6.6K Volume +5800% Growth Peerlist is a professional networking platform designed for tech professionals to showcase their work, credentials, and projects in a unified online portfolio. It differentiates itself by integrating proof-of-work elements such as verified credentials, peer endorsements, and seamless imports from platforms like GitHub, Dribbble, and Medium. Peerlist primarily targets developers, designers, and other technology-focused professionals seeking a more transparent and skill-based alternative to traditional professional networks. Track Topic" [ref=f217e1041]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/peerlist
+                      - generic [ref=f217e1042]:
+                        - generic [ref=f217e1043]:
+                          - generic [ref=f217e1045]: peerlist
+                          - generic [ref=f217e1048]:
+                            - generic [ref=f217e1049]:
+                              - generic [ref=f217e1050]: 6.6K
+                              - generic [ref=f217e1051]: Volume
+                            - generic [ref=f217e1052]:
+                              - generic [ref=f217e1053]: +5800%
+                              - generic [ref=f217e1054]: Growth
+                        - generic [ref=f217e1058]:
+                          - generic [ref=f217e1059]: Peerlist is a professional networking platform designed for tech professionals to showcase their work, credentials, and projects in a unified online portfolio. It differentiates itself by integrating proof-of-work elements such as verified credentials, peer endorsements, and seamless imports from platforms like GitHub, Dribbble, and Medium. Peerlist primarily targets developers, designers, and other technology-focused professionals seeking a more transparent and skill-based alternative to traditional professional networks.
+                          - generic [ref=f217e1063]: Track Topic
+                  - link "Lemon.io 1.9K Volume +5600% Growth Marketplace that connects early-stage startups with vetted engineers, providing an end-to-end solution for hiring. It differentiates itself by offering a streamlined process that ensures faster and easier hiring for startup founders, focusing on quality and efficiency. The primary target demographic includes early-stage startups and founders seeking reliable and skilled engineering talent. Track Topic" [ref=f217e1065] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lemonio
+                    - link "Lemon.io 1.9K Volume +5600% Growth Marketplace that connects early-stage startups with vetted engineers, providing an end-to-end solution for hiring. It differentiates itself by offering a streamlined process that ensures faster and easier hiring for startup founders, focusing on quality and efficiency. The primary target demographic includes early-stage startups and founders seeking reliable and skilled engineering talent. Track Topic" [ref=f217e1066]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lemonio
+                      - generic [ref=f217e1067]:
+                        - generic [ref=f217e1068]:
+                          - generic [ref=f217e1070]: Lemon.io
+                          - generic [ref=f217e1073]:
+                            - generic [ref=f217e1074]:
+                              - generic [ref=f217e1075]: 1.9K
+                              - generic [ref=f217e1076]: Volume
+                            - generic [ref=f217e1077]:
+                              - generic [ref=f217e1078]: +5600%
+                              - generic [ref=f217e1079]: Growth
+                        - generic [ref=f217e1083]:
+                          - generic [ref=f217e1084]: Marketplace that connects early-stage startups with vetted engineers, providing an end-to-end solution for hiring. It differentiates itself by offering a streamlined process that ensures faster and easier hiring for startup founders, focusing on quality and efficiency. The primary target demographic includes early-stage startups and founders seeking reliable and skilled engineering talent.
+                          - generic [ref=f217e1088]: Track Topic
+                  - link "Work AI 12.1K Volume +5400% Growth Comprehensive employee experience app designed to connect frontline, remote, and onsite workforce. It provides mobile access to an internal social media platform, facilitating better communication and engagement among employees. The app is targeted at organizations looking to enhance overall employee experience by offering tools and features that support connectivity and collaboration. Track Topic" [ref=f217e1090] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/work-ai
+                    - link "Work AI 12.1K Volume +5400% Growth Comprehensive employee experience app designed to connect frontline, remote, and onsite workforce. It provides mobile access to an internal social media platform, facilitating better communication and engagement among employees. The app is targeted at organizations looking to enhance overall employee experience by offering tools and features that support connectivity and collaboration. Track Topic" [ref=f217e1091]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/work-ai
+                      - generic [ref=f217e1092]:
+                        - generic [ref=f217e1093]:
+                          - generic [ref=f217e1095]: Work AI
+                          - generic [ref=f217e1098]:
+                            - generic [ref=f217e1099]:
+                              - generic [ref=f217e1100]: 12.1K
+                              - generic [ref=f217e1101]: Volume
+                            - generic [ref=f217e1102]:
+                              - generic [ref=f217e1103]: +5400%
+                              - generic [ref=f217e1104]: Growth
+                        - generic [ref=f217e1108]:
+                          - generic [ref=f217e1109]: Comprehensive employee experience app designed to connect frontline, remote, and onsite workforce. It provides mobile access to an internal social media platform, facilitating better communication and engagement among employees. The app is targeted at organizations looking to enhance overall employee experience by offering tools and features that support connectivity and collaboration.
+                          - generic [ref=f217e1113]: Track Topic
+                  - link "hireez 8.1K Volume +5400% Growth Software company based in Mountain View, California, specializing in AI-powered sourcing and recruitment CRM platforms. The company offers services such as analytics, automation, Applicant Match, and career sites to streamline talent acquisition, differentiating itself with advanced AI capabilities. The primary target demographic includes HR professionals and recruitment agencies seeking efficient and effective talent acquisition solutions. Track Topic" [ref=f217e1115] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hireez
+                    - link "hireez 8.1K Volume +5400% Growth Software company based in Mountain View, California, specializing in AI-powered sourcing and recruitment CRM platforms. The company offers services such as analytics, automation, Applicant Match, and career sites to streamline talent acquisition, differentiating itself with advanced AI capabilities. The primary target demographic includes HR professionals and recruitment agencies seeking efficient and effective talent acquisition solutions. Track Topic" [ref=f217e1116]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hireez
+                      - generic [ref=f217e1117]:
+                        - generic [ref=f217e1118]:
+                          - generic [ref=f217e1120]: hireez
+                          - generic [ref=f217e1123]:
+                            - generic [ref=f217e1124]:
+                              - generic [ref=f217e1125]: 8.1K
+                              - generic [ref=f217e1126]: Volume
+                            - generic [ref=f217e1127]:
+                              - generic [ref=f217e1128]: +5400%
+                              - generic [ref=f217e1129]: Growth
+                        - generic [ref=f217e1133]:
+                          - generic [ref=f217e1134]: Software company based in Mountain View, California, specializing in AI-powered sourcing and recruitment CRM platforms. The company offers services such as analytics, automation, Applicant Match, and career sites to streamline talent acquisition, differentiating itself with advanced AI capabilities. The primary target demographic includes HR professionals and recruitment agencies seeking efficient and effective talent acquisition solutions.
+                          - generic [ref=f217e1138]: Track Topic
+                  - link "People AI 4.4K Volume +5300% Growth People.ai is a revenue intelligence platform that leverages artificial intelligence to improve sales productivity and optimize revenue operations. The platform aggregates data from various sales and customer engagement sources to provide actionable insights, automate data entry, and identify opportunities for business growth. People.ai primarily serves sales teams, revenue operations professionals, and enterprises aiming to enhance sales performance and improve forecasting accuracy. Track Topic" [ref=f217e1140] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/people-ai
+                    - link "People AI 4.4K Volume +5300% Growth People.ai is a revenue intelligence platform that leverages artificial intelligence to improve sales productivity and optimize revenue operations. The platform aggregates data from various sales and customer engagement sources to provide actionable insights, automate data entry, and identify opportunities for business growth. People.ai primarily serves sales teams, revenue operations professionals, and enterprises aiming to enhance sales performance and improve forecasting accuracy. Track Topic" [ref=f217e1141]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/people-ai
+                      - generic [ref=f217e1142]:
+                        - generic [ref=f217e1143]:
+                          - generic [ref=f217e1145]: People AI
+                          - generic [ref=f217e1148]:
+                            - generic [ref=f217e1149]:
+                              - generic [ref=f217e1150]: 4.4K
+                              - generic [ref=f217e1151]: Volume
+                            - generic [ref=f217e1152]:
+                              - generic [ref=f217e1153]: +5300%
+                              - generic [ref=f217e1154]: Growth
+                        - generic [ref=f217e1158]:
+                          - generic [ref=f217e1159]: People.ai is a revenue intelligence platform that leverages artificial intelligence to improve sales productivity and optimize revenue operations. The platform aggregates data from various sales and customer engagement sources to provide actionable insights, automate data entry, and identify opportunities for business growth. People.ai primarily serves sales teams, revenue operations professionals, and enterprises aiming to enhance sales performance and improve forecasting accuracy.
+                          - generic [ref=f217e1163]: Track Topic
+                  - link "Rezi ai 22.2K Volume +5300% Growth AI-powered resume builder designed to help job seekers create professional resumes quickly and efficiently. Rezi AI differentiates itself by offering ATS compatibility, various customization options, and user-friendly features that guide users through the resume-building process. It is primarily targeted at job seekers looking to enhance their chances of landing interviews with optimized and polished resumes. Track Topic" [ref=f217e1165] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rezi-ai
+                    - link "Rezi ai 22.2K Volume +5300% Growth AI-powered resume builder designed to help job seekers create professional resumes quickly and efficiently. Rezi AI differentiates itself by offering ATS compatibility, various customization options, and user-friendly features that guide users through the resume-building process. It is primarily targeted at job seekers looking to enhance their chances of landing interviews with optimized and polished resumes. Track Topic" [ref=f217e1166]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rezi-ai
+                      - generic [ref=f217e1167]:
+                        - generic [ref=f217e1168]:
+                          - generic [ref=f217e1170]: Rezi ai
+                          - generic [ref=f217e1173]:
+                            - generic [ref=f217e1174]:
+                              - generic [ref=f217e1175]: 22.2K
+                              - generic [ref=f217e1176]: Volume
+                            - generic [ref=f217e1177]:
+                              - generic [ref=f217e1178]: +5300%
+                              - generic [ref=f217e1179]: Growth
+                        - generic [ref=f217e1183]:
+                          - generic [ref=f217e1184]: AI-powered resume builder designed to help job seekers create professional resumes quickly and efficiently. Rezi AI differentiates itself by offering ATS compatibility, various customization options, and user-friendly features that guide users through the resume-building process. It is primarily targeted at job seekers looking to enhance their chances of landing interviews with optimized and polished resumes.
+                          - generic [ref=f217e1188]: Track Topic
+                  - link "workai 12.1K Volume +5300% Growth Unified communication platform designed to enhance internal communications and deliver productive digital experiences for employees. It enables personalized internal communications, aiming to improve engagement and efficiency within organizations. The platform is targeted at businesses seeking to streamline their internal communication processes and enhance employee experience. Track Topic" [ref=f217e1190] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/workai
+                    - link "workai 12.1K Volume +5300% Growth Unified communication platform designed to enhance internal communications and deliver productive digital experiences for employees. It enables personalized internal communications, aiming to improve engagement and efficiency within organizations. The platform is targeted at businesses seeking to streamline their internal communication processes and enhance employee experience. Track Topic" [ref=f217e1191]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workai
+                      - generic [ref=f217e1192]:
+                        - generic [ref=f217e1193]:
+                          - generic [ref=f217e1195]: workai
+                          - generic [ref=f217e1198]:
+                            - generic [ref=f217e1199]:
+                              - generic [ref=f217e1200]: 12.1K
+                              - generic [ref=f217e1201]: Volume
+                            - generic [ref=f217e1202]:
+                              - generic [ref=f217e1203]: +5300%
+                              - generic [ref=f217e1204]: Growth
+                        - generic [ref=f217e1208]:
+                          - generic [ref=f217e1209]: Unified communication platform designed to enhance internal communications and deliver productive digital experiences for employees. It enables personalized internal communications, aiming to improve engagement and efficiency within organizations. The platform is targeted at businesses seeking to streamline their internal communication processes and enhance employee experience.
+                          - generic [ref=f217e1213]: Track Topic
+                  - link "Paperbell 3.6K Volume +5200% Growth System designed to simplify various administrative tasks for businesses and professionals. It handles appointment scheduling, payment processing, contract signing, intake surveys, and client administration, providing a comprehensive solution for managing client interactions and business operations. Paperbell is particularly beneficial for coaches, consultants, and service-based professionals seeking to streamline their administrative workload and improve client management efficiency. Track Topic" [ref=f217e1215] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/paperbell
+                    - link "Paperbell 3.6K Volume +5200% Growth System designed to simplify various administrative tasks for businesses and professionals. It handles appointment scheduling, payment processing, contract signing, intake surveys, and client administration, providing a comprehensive solution for managing client interactions and business operations. Paperbell is particularly beneficial for coaches, consultants, and service-based professionals seeking to streamline their administrative workload and improve client management efficiency. Track Topic" [ref=f217e1216]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/paperbell
+                      - generic [ref=f217e1217]:
+                        - generic [ref=f217e1218]:
+                          - generic [ref=f217e1220]: Paperbell
+                          - generic [ref=f217e1223]:
+                            - generic [ref=f217e1224]:
+                              - generic [ref=f217e1225]: 3.6K
+                              - generic [ref=f217e1226]: Volume
+                            - generic [ref=f217e1227]:
+                              - generic [ref=f217e1228]: +5200%
+                              - generic [ref=f217e1229]: Growth
+                        - generic [ref=f217e1233]:
+                          - generic [ref=f217e1234]: System designed to simplify various administrative tasks for businesses and professionals. It handles appointment scheduling, payment processing, contract signing, intake surveys, and client administration, providing a comprehensive solution for managing client interactions and business operations. Paperbell is particularly beneficial for coaches, consultants, and service-based professionals seeking to streamline their administrative workload and improve client management efficiency.
+                          - generic [ref=f217e1238]: Track Topic
+                  - link "Workflow automation platform 2.9K Volume +5100% Growth Tools designed to automate routine project activities such as task assignment, progress tracking, and communication. These platforms help streamline processes, reduce manual effort, and free up time for more strategic and critical aspects of project management, thereby improving efficiency, consistency, and productivity in various business operations. Workflow automation platforms are primarily used by businesses and organizations looking to enhance their operational efficiency and reduce the burden of repetitive tasks. Track Topic" [ref=f217e1240] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/workflow-automation-platform
+                    - link "Workflow automation platform 2.9K Volume +5100% Growth Tools designed to automate routine project activities such as task assignment, progress tracking, and communication. These platforms help streamline processes, reduce manual effort, and free up time for more strategic and critical aspects of project management, thereby improving efficiency, consistency, and productivity in various business operations. Workflow automation platforms are primarily used by businesses and organizations looking to enhance their operational efficiency and reduce the burden of repetitive tasks. Track Topic" [ref=f217e1241]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workflow-automation-platform
+                      - generic [ref=f217e1242]:
+                        - generic [ref=f217e1243]:
+                          - generic [ref=f217e1245]: Workflow automation platform
+                          - generic [ref=f217e1248]:
+                            - generic [ref=f217e1249]:
+                              - generic [ref=f217e1250]: 2.9K
+                              - generic [ref=f217e1251]: Volume
+                            - generic [ref=f217e1252]:
+                              - generic [ref=f217e1253]: +5100%
+                              - generic [ref=f217e1254]: Growth
+                        - generic [ref=f217e1258]:
+                          - generic [ref=f217e1259]: Tools designed to automate routine project activities such as task assignment, progress tracking, and communication. These platforms help streamline processes, reduce manual effort, and free up time for more strategic and critical aspects of project management, thereby improving efficiency, consistency, and productivity in various business operations. Workflow automation platforms are primarily used by businesses and organizations looking to enhance their operational efficiency and reduce the burden of repetitive tasks.
+                          - generic [ref=f217e1263]: Track Topic
+                  - link "Smile api 210 Volume +5000% Growth The Smile API enables developers to extend the capabilities of the Smile.io platform by adding custom features and functionalities. It allows for the creation of new activity types, integration with other systems, and customization of the user experience, thereby enhancing the platform's flexibility and adaptability. This API is particularly useful for developers and businesses looking to tailor the Smile.io platform to meet specific needs and improve user engagement. Track Topic" [ref=f217e1265] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smile-api
+                    - link "Smile api 210 Volume +5000% Growth The Smile API enables developers to extend the capabilities of the Smile.io platform by adding custom features and functionalities. It allows for the creation of new activity types, integration with other systems, and customization of the user experience, thereby enhancing the platform's flexibility and adaptability. This API is particularly useful for developers and businesses looking to tailor the Smile.io platform to meet specific needs and improve user engagement. Track Topic" [ref=f217e1266]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smile-api
+                      - generic [ref=f217e1267]:
+                        - generic [ref=f217e1268]:
+                          - generic [ref=f217e1270]: Smile api
+                          - generic [ref=f217e1273]:
+                            - generic [ref=f217e1274]:
+                              - generic [ref=f217e1275]: "210"
+                              - generic [ref=f217e1276]: Volume
+                            - generic [ref=f217e1277]:
+                              - generic [ref=f217e1278]: +5000%
+                              - generic [ref=f217e1279]: Growth
+                        - generic [ref=f217e1283]:
+                          - generic [ref=f217e1284]: The Smile API enables developers to extend the capabilities of the Smile.io platform by adding custom features and functionalities. It allows for the creation of new activity types, integration with other systems, and customization of the user experience, thereby enhancing the platform's flexibility and adaptability. This API is particularly useful for developers and businesses looking to tailor the Smile.io platform to meet specific needs and improve user engagement.
+                          - generic [ref=f217e1288]: Track Topic
+                  - link "Learnifier 3.6K Volume +4900% Growth Software company based in Stockholm, Sweden, specializing in a learning platform. It offers a powerful and user-friendly tool for creating, consuming, and sharing knowledge both internally and externally, differentiating itself by assisting over 320 organizations in modernizing their learning processes. The platform is suitable for organizations at various stages of their digital transformation journey, aiming to be a long-term partner in developing effective competence development and internal training programs. Track Topic" [ref=f217e1290] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/learnifier
+                    - link "Learnifier 3.6K Volume +4900% Growth Software company based in Stockholm, Sweden, specializing in a learning platform. It offers a powerful and user-friendly tool for creating, consuming, and sharing knowledge both internally and externally, differentiating itself by assisting over 320 organizations in modernizing their learning processes. The platform is suitable for organizations at various stages of their digital transformation journey, aiming to be a long-term partner in developing effective competence development and internal training programs. Track Topic" [ref=f217e1291]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/learnifier
+                      - generic [ref=f217e1292]:
+                        - generic [ref=f217e1293]:
+                          - generic [ref=f217e1295]: Learnifier
+                          - generic [ref=f217e1298]:
+                            - generic [ref=f217e1299]:
+                              - generic [ref=f217e1300]: 3.6K
+                              - generic [ref=f217e1301]: Volume
+                            - generic [ref=f217e1302]:
+                              - generic [ref=f217e1303]: +4900%
+                              - generic [ref=f217e1304]: Growth
+                        - generic [ref=f217e1308]:
+                          - generic [ref=f217e1309]: Software company based in Stockholm, Sweden, specializing in a learning platform. It offers a powerful and user-friendly tool for creating, consuming, and sharing knowledge both internally and externally, differentiating itself by assisting over 320 organizations in modernizing their learning processes. The platform is suitable for organizations at various stages of their digital transformation journey, aiming to be a long-term partner in developing effective competence development and internal training programs.
+                          - generic [ref=f217e1313]: Track Topic
+                  - link "Occupational burnout 5.4K Volume +4900% Growth A state of physical, emotional, and mental exhaustion caused by prolonged and excessive stress at work. It is characterized by symptoms such as exhaustion, detachment, inefficiency, and cynicism, and can lead to serious health issues if not addressed. Occupational burnout primarily affects individuals in high-stress professions or those with long working hours. Track Topic" [ref=f217e1315] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/occupational-burnout
+                    - link "Occupational burnout 5.4K Volume +4900% Growth A state of physical, emotional, and mental exhaustion caused by prolonged and excessive stress at work. It is characterized by symptoms such as exhaustion, detachment, inefficiency, and cynicism, and can lead to serious health issues if not addressed. Occupational burnout primarily affects individuals in high-stress professions or those with long working hours. Track Topic" [ref=f217e1316]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/occupational-burnout
+                      - generic [ref=f217e1317]:
+                        - generic [ref=f217e1318]:
+                          - generic [ref=f217e1320]: Occupational burnout
+                          - generic [ref=f217e1323]:
+                            - generic [ref=f217e1324]:
+                              - generic [ref=f217e1325]: 5.4K
+                              - generic [ref=f217e1326]: Volume
+                            - generic [ref=f217e1327]:
+                              - generic [ref=f217e1328]: +4900%
+                              - generic [ref=f217e1329]: Growth
+                        - generic [ref=f217e1333]:
+                          - generic [ref=f217e1334]: A state of physical, emotional, and mental exhaustion caused by prolonged and excessive stress at work. It is characterized by symptoms such as exhaustion, detachment, inefficiency, and cynicism, and can lead to serious health issues if not addressed. Occupational burnout primarily affects individuals in high-stress professions or those with long working hours.
+                          - generic [ref=f217e1338]: Track Topic
+                  - link "Tapcheck 27.1K Volume +4900% Growth Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday. Track Topic" [ref=f217e1340] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tapcheck
+                    - link "Tapcheck 27.1K Volume +4900% Growth Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday. Track Topic" [ref=f217e1341]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tapcheck
+                      - generic [ref=f217e1342]:
+                        - generic [ref=f217e1343]:
+                          - generic [ref=f217e1345]: Tapcheck
+                          - generic [ref=f217e1348]:
+                            - generic [ref=f217e1349]:
+                              - generic [ref=f217e1350]: 27.1K
+                              - generic [ref=f217e1351]: Volume
+                            - generic [ref=f217e1352]:
+                              - generic [ref=f217e1353]: +4900%
+                              - generic [ref=f217e1354]: Growth
+                        - generic [ref=f217e1358]:
+                          - generic [ref=f217e1359]: Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday.
+                          - generic [ref=f217e1363]: Track Topic
+                  - link "Ai learning assistant 2.9K Volume +4600% Growth Advanced tools designed to provide personalized educational support by analyzing data from past performance and learning preferences. These assistants recommend optimal study strategies and offer valuable guidance similar to that of a good mentor, helping users to improve their learning efficiency and effectiveness. AI learning assistants are particularly beneficial for students and lifelong learners seeking tailored educational experiences. Track Topic" [ref=f217e1365] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-learning-assistant
+                    - link "Ai learning assistant 2.9K Volume +4600% Growth Advanced tools designed to provide personalized educational support by analyzing data from past performance and learning preferences. These assistants recommend optimal study strategies and offer valuable guidance similar to that of a good mentor, helping users to improve their learning efficiency and effectiveness. AI learning assistants are particularly beneficial for students and lifelong learners seeking tailored educational experiences. Track Topic" [ref=f217e1366]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-learning-assistant
+                      - generic [ref=f217e1367]:
+                        - generic [ref=f217e1368]:
+                          - generic [ref=f217e1370]: Ai learning assistant
+                          - generic [ref=f217e1373]:
+                            - generic [ref=f217e1374]:
+                              - generic [ref=f217e1375]: 2.9K
+                              - generic [ref=f217e1376]: Volume
+                            - generic [ref=f217e1377]:
+                              - generic [ref=f217e1378]: +4600%
+                              - generic [ref=f217e1379]: Growth
+                        - generic [ref=f217e1383]:
+                          - generic [ref=f217e1384]: Advanced tools designed to provide personalized educational support by analyzing data from past performance and learning preferences. These assistants recommend optimal study strategies and offer valuable guidance similar to that of a good mentor, helping users to improve their learning efficiency and effectiveness. AI learning assistants are particularly beneficial for students and lifelong learners seeking tailored educational experiences.
+                          - generic [ref=f217e1388]: Track Topic
+                  - link "Screenloop 880 Volume +4600% Growth Hiring intelligence platform designed to enhance the recruitment process by offering services such as candidate sourcing, interview analysis, and automated reference checks. Screenloop differentiates itself with features like self-scheduling, AI Interview Intelligence, background checks, and quality of hire analytics, aiming to streamline the hiring process and improve candidate assessment. The platform primarily benefits Talent Management and Hiring Management teams seeking to optimize their recruitment strategies and make data-driven hiring decisions. Track Topic" [ref=f217e1390] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/screenloop
+                    - link "Screenloop 880 Volume +4600% Growth Hiring intelligence platform designed to enhance the recruitment process by offering services such as candidate sourcing, interview analysis, and automated reference checks. Screenloop differentiates itself with features like self-scheduling, AI Interview Intelligence, background checks, and quality of hire analytics, aiming to streamline the hiring process and improve candidate assessment. The platform primarily benefits Talent Management and Hiring Management teams seeking to optimize their recruitment strategies and make data-driven hiring decisions. Track Topic" [ref=f217e1391]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/screenloop
+                      - generic [ref=f217e1392]:
+                        - generic [ref=f217e1393]:
+                          - generic [ref=f217e1395]: Screenloop
+                          - generic [ref=f217e1398]:
+                            - generic [ref=f217e1399]:
+                              - generic [ref=f217e1400]: "880"
+                              - generic [ref=f217e1401]: Volume
+                            - generic [ref=f217e1402]:
+                              - generic [ref=f217e1403]: +4600%
+                              - generic [ref=f217e1404]: Growth
+                        - generic [ref=f217e1408]:
+                          - generic [ref=f217e1409]: Hiring intelligence platform designed to enhance the recruitment process by offering services such as candidate sourcing, interview analysis, and automated reference checks. Screenloop differentiates itself with features like self-scheduling, AI Interview Intelligence, background checks, and quality of hire analytics, aiming to streamline the hiring process and improve candidate assessment. The platform primarily benefits Talent Management and Hiring Management teams seeking to optimize their recruitment strategies and make data-driven hiring decisions.
+                          - generic [ref=f217e1413]: Track Topic
+                - generic [ref=f217e1415]:
+                  - generic [ref=f217e1416] [cursor=pointer]: "1"
+                  - link "2" [ref=f217e1417] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-topics-by-growth?page=2
+                  - link "3" [ref=f217e1418] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-topics-by-growth?page=3
+                  - link [ref=f217e1419] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-topics-by-growth?page=2
+                    - img [ref=f217e1420]
+              - contentinfo [ref=f217e1422]:
+                - paragraph [ref=f217e1423]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f216e39]:
+          - list "유용한 링크" [ref=f216e41]:
+            - listitem [ref=f216e42]:
+              - link "쿠키 설정" [ref=f216e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f216e44]:
+              - link "법률 정보" [ref=f216e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f216e46]:
+              - link "문의하기" [ref=f216e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f216e48] [cursor=pointer]
+        - contentinfo [ref=f216e53]:
+          - generic [ref=f216e54]:
+            - generic [ref=f216e55]:
+              - generic [ref=f216e56]:
+                - link "문의하기" [ref=f216e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f216e58]
+                  - generic [ref=f216e60]: 문의하기
+                - generic [ref=f216e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f216e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f216e63]:
+                  - link "Semrush 시작하기!" [ref=f216e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f216e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f216e66]:
+              - generic [ref=f216e67]:
+                - generic [ref=f216e68]:
+                  - heading "Semrush" [level=3] [ref=f216e69]
+                  - list [ref=f216e70]:
+                    - listitem [ref=f216e71]:
+                      - link "기능" [ref=f216e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f216e73]:
+                      - link "가격" [ref=f216e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f216e75]:
+                      - link "Semrush 비교" [ref=f216e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f216e77]:
+                      - link "성공사례" [ref=f216e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f216e79]:
+                      - link "통계 자료 및 수치" [ref=f216e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f216e81]:
+                      - link "인사이트" [ref=f216e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f216e83]:
+                      - link "뉴스" [ref=f216e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f216e85]:
+                      - link "제휴 프로그램" [ref=f216e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f216e87]:
+                  - heading "지원" [level=3] [ref=f216e88]
+                  - list [ref=f216e89]:
+                    - listitem [ref=f216e90]:
+                      - link "지식 베이스" [ref=f216e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f216e92]:
+                      - link "아카데미" [ref=f216e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f216e94]:
+                      - link "Semrush API" [ref=f216e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f216e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f216e97]
+                  - list [ref=f216e98]:
+                    - listitem [ref=f216e99]:
+                      - link "Semrush 블로그" [ref=f216e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f216e101]:
+                      - link "웨비나" [ref=f216e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f216e103]:
+                      - link "앰배서더 프로그램" [ref=f216e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f216e105]:
+                  - heading "무료 도구" [level=3] [ref=f216e106]
+                  - list [ref=f216e107]:
+                    - listitem [ref=f216e108]:
+                      - link "상위 웹사이트" [ref=f216e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f216e110]:
+                      - link "SEO 도구" [ref=f216e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f216e112]:
+                      - link "SEOquake" [ref=f216e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f216e114]:
+                      - link "Sensor" [ref=f216e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f216e116]:
+                  - heading "추가 도구" [level=3] [ref=f216e117]
+                  - list [ref=f216e118]:
+                    - listitem [ref=f216e119]:
+                      - link "엔터프라이즈 SEO" [ref=f216e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f216e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f216e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f216e123]:
+                      - link "Insights24" [ref=f216e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f216e125]:
+                      - link "Mfour" [ref=f216e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f216e127]:
+                      - link "Prowly" [ref=f216e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f216e129]:
+                      - link "App Center" [ref=f216e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f216e131]:
+                      - link "에이전시 파트너" [ref=f216e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f216e133]:
+                      - link "SplitSignal" [ref=f216e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f216e135]:
+                  - heading "회사" [level=3] [ref=f216e136]
+                  - list [ref=f216e137]:
+                    - listitem [ref=f216e138]:
+                      - link "회사 정보" [ref=f216e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f216e140]:
+                      - link "뉴스룸" [ref=f216e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f216e142]:
+                      - link "지원 가능 직무" [ref=f216e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f216e144]:
+                      - link "파트너" [ref=f216e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f216e146]:
+                      - link "법률 정보" [ref=f216e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f216e148]:
+                      - link "개인정보처리방침" [ref=f216e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f216e150]:
+                      - link "쿠키 설정" [ref=f216e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f216e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f216e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f216e154]:
+                      - link "보안 정보" [ref=f216e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f216e156]:
+                      - link "Semrush Select" [ref=f216e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f216e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f216e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f216e160]:
+                      - link "문의하기" [ref=f216e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f216e163]:
+                - heading "소셜미디어" [level=3] [ref=f216e164]
+                - list [ref=f216e165]:
+                  - listitem [ref=f216e166]:
+                    - link "Semrush X (Twitter)" [ref=f216e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f216e168]:
+                    - link "Semrush Facebook" [ref=f216e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f216e170]:
+                    - link "Semrush LinkedIn" [ref=f216e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f216e172]:
+                    - link "Semrush Instagram" [ref=f216e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f216e174]:
+                    - link "Semrush YouTube" [ref=f216e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f216e176]:
+                    - link "Semrush Pinterest" [ref=f216e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f216e179]:
+                - heading "언어" [level=3] [ref=f216e180]
+                - combobox "언어 변경" [ref=f216e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f216e184]
+          - generic [ref=f216e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f216e191]:
+    
+  - button "Open Intercom Messenger" [ref=f216e192] [cursor=pointer]:
+    - img [ref=f216e194]
+    - generic:
+      - img

@@ -222,12 +222,14 @@ Note: Star rating icons are img elements — star count identified via URL slug 
 | Tab | Content |
 |---|---|
 | Key Metrics | Channel Breakdown (⚠️ visual) + Key Indicators + Categories |
-| TikTok Insights ADD-ON | TikTok Overview + Top Recent Posts + Activity Over Time + Top Related Hashtags |
+| TikTok Insights ADD-ON | ⛔ OUT OF SCOPE — paid add-on ($59/mo), do not operate. TikTok Overview + Top Recent Posts + Activity Over Time + Top Related Hashtags |
 | Top Sellers | (DOM confirmed, not clicked) |
 | Related Products | (DOM confirmed, not clicked) |
 | Related Trends | (DOM confirmed, not clicked) |
 
 ### TikTok Insights ADD-ON Tab Controls
+> **⛔ OUT OF SCOPE** — paid add-on ($59/mo), do not operate. Recorded for reference completeness only.
+
 | Control | Options |
 |---|---|
 | TikTok Overview combobox | Past Month (default) · Past Week |
@@ -292,6 +294,8 @@ Each card shows: Date · 4 topic preview thumbnails · "Read Report" link → `/
 ---
 
 ## API Access (/pro/api)
+
+> **⛔ OUT OF SCOPE.** This skill uses Playwright MCP only and does not use the ET API. Recorded for reference completeness — do not act on it or drive an upgrade flow.
 
 API is not included in the base Pro plan. Upgrade message: "Access our growing index of exclusive trends, proprietary metrics, and more." / "Upgrade today to access our robust API."
 

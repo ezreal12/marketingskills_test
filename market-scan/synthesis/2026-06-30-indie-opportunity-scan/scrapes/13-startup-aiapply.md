@@ -1,0 +1,593 @@
+- generic [active] [ref=f90e1]:
+  - generic [ref=f90e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f90e4]
+    - generic [ref=f90e5]:
+      - main [ref=f90e6]:
+        - generic [ref=f90e8]:
+          - generic [ref=f90e10]:
+            - generic [ref=f90e11]:
+              - link "Go to Semrush home" [ref=f90e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f90e13]
+              - navigation [ref=f90e15]:
+                - link "My apps" [ref=f90e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f90e18]: My apps
+                - link "Store" [ref=f90e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f90e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f90e22]:
+              - link "Exploding Topics" [ref=f90e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f90e25]: Exploding Topics
+            - generic [ref=f90e26]:
+              - link "User manual" [ref=f90e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f90e28]:
+                  - img
+                  - generic [ref=f90e29]: User manual
+              - button "Send feedback" [ref=f90e30] [cursor=pointer]:
+                - generic [ref=f90e31]:
+                  - img
+                  - generic [ref=f90e32]: Send feedback
+              - button "Open the app settings menu" [ref=f90e33] [cursor=pointer]:
+                - img [ref=f90e35]
+          - iframe [ref=f90e38]:
+            - generic [ref=f91e81]:
+              - generic [ref=f91e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f91e83]:
+                  - link [ref=f91e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f91e85]
+                  - link "Dashboard" [ref=f91e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f91e105]
+                    - generic [ref=f91e109]: Dashboard
+                  - link "Trend Tracking" [ref=f91e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f91e112]
+                    - generic [ref=f91e120]: Trend Tracking
+                  - link "Trends Database" [ref=f91e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f91e123]
+                    - generic [ref=f91e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f91e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f91e131]
+                    - generic [ref=f91e135]: TikTok Insights
+                    - generic [ref=f91e136]: BETA
+                  - link "Trend Analysis" [ref=f91e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f91e139]
+                    - generic [ref=f91e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f91e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f91e146]
+                    - generic [ref=f91e149]: Trending Startups
+                    - img [ref=f91e150]
+                  - link "Trending Products" [ref=f91e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f91e154]
+                    - generic [ref=f91e161]: Trending Products
+                  - link "Meta Trends" [ref=f91e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f91e164]
+                    - generic [ref=f91e168]: Meta Trends
+                  - link "Reports Library" [ref=f91e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f91e171]
+                    - generic [ref=f91e178]: Reports Library
+                  - link "API Access" [ref=f91e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f91e181]
+                    - generic [ref=f91e185]: API Access
+              - generic [ref=f91e186]:
+                - generic [ref=f91e187]:
+                  - generic [ref=f91e188]: AIApply
+                  - generic [ref=f91e189]:
+                    - button "Export To CSV" [ref=f91e191] [cursor=pointer]:
+                      - img [ref=f91e192]
+                      - text: Export To CSV
+                    - generic [ref=f91e198] [cursor=pointer]: Track Topic
+                - generic [ref=f91e199]:
+                  - generic [ref=f91e201]:
+                    - img [ref=f91e204]
+                    - generic [ref=f91e205]: AIapply is a technology platform designed to streamline and automate the job application process using artificial intelligence. It differentiates itself by offering tools that optimize resume matching, automate personalized cover letter generation, and enhance candidate tracking for recruiters. AIapply primarily targets job seekers looking to improve their chances of securing interviews and companies seeking efficient recruitment processes.
+                    - generic [ref=f91e206]:
+                      - generic [ref=f91e207]:
+                        - heading "August 2023" [level=4] [ref=f91e208]
+                        - paragraph [ref=f91e209]: Founded Date
+                      - generic [ref=f91e210]:
+                        - heading "11-50" [level=4] [ref=f91e211]
+                        - paragraph [ref=f91e212]: No. Employees
+                      - generic [ref=f91e213]:
+                        - heading "$547.5K" [level=4] [ref=f91e214]
+                        - paragraph [ref=f91e215]: total Funding
+                      - generic [ref=f91e216]:
+                        - heading "Pre Seed" [level=4] [ref=f91e217]
+                        - paragraph [ref=f91e218]: Latest Round
+                      - generic [ref=f91e219]:
+                        - heading "London, United Kingdom, Europe" [level=4] [ref=f91e220]
+                        - paragraph [ref=f91e221]: Location
+                      - generic [ref=f91e222]:
+                        - heading "aiapply.co" [level=4] [ref=f91e223]:
+                          - link "aiapply.co" [ref=f91e224] [cursor=pointer]:
+                            - /url: https://aiapply.co/
+                            - text: aiapply.co
+                            - img [ref=f91e225]
+                        - paragraph [ref=f91e228]: Website
+                      - generic [ref=f91e229]:
+                        - heading [level=4] [ref=f91e230]:
+                          - list [ref=f91e231]:
+                            - listitem [ref=f91e232]:
+                              - link [ref=f91e233] [cursor=pointer]:
+                                - /url: https://twitter.com/aiapplyco
+                                - img [ref=f91e234]
+                            - listitem [ref=f91e237]:
+                              - link [ref=f91e238] [cursor=pointer]:
+                                - /url: https://aiapply.co/resume-hosting
+                                - img [ref=f91e239]
+                            - listitem [ref=f91e242]:
+                              - link [ref=f91e243] [cursor=pointer]:
+                                - /url: https://aiapply.co/resume-builder
+                                - img [ref=f91e244]
+                        - paragraph [ref=f91e246]: Social Platforms
+                  - generic [ref=f91e250]:
+                    - generic [ref=f91e251]:
+                      - button "5 years" [ref=f91e254] [cursor=pointer]:
+                        - generic [ref=f91e255]: 5 years
+                        - img [ref=f91e256]
+                      - generic [ref=f91e259]:
+                        - generic [ref=f91e260] [cursor=pointer]:
+                          - paragraph [ref=f91e261]:
+                            - img [ref=f91e262]
+                          - paragraph [ref=f91e264]: Forecast
+                          - generic [ref=f91e265]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f91e269]
+                    - generic [ref=f91e273]:
+                      - generic [ref=f91e274]:
+                        - generic [ref=f91e275]: 74K
+                        - generic [ref=f91e276]:
+                          - text: Volume
+                          - img [ref=f91e277]
+                      - generic [ref=f91e279]:
+                        - generic [ref=f91e280]: +99X+
+                        - generic [ref=f91e281]:
+                          - text: Growth
+                          - img [ref=f91e282]
+                - generic [ref=f91e288]:
+                  - generic [ref=f91e290]:
+                    - generic [ref=f91e291]:
+                      - text: Channel Breakdown
+                      - img [ref=f91e292]
+                    - generic [ref=f91e295]:
+                      - img [ref=f91e298]
+                      - img [ref=f91e306]
+                      - img [ref=f91e313]
+                      - img [ref=f91e320]
+                      - img [ref=f91e328]
+                      - img [ref=f91e336]
+                      - img [ref=f91e343]
+                      - img [ref=f91e351]
+                    - generic [ref=f91e356]:
+                      - button [ref=f91e357] [cursor=pointer]:
+                        - img [ref=f91e358]
+                      - generic [ref=f91e362]:
+                        - generic:
+                          - img [ref=f91e365]
+                          - img [ref=f91e369]
+                          - img [ref=f91e372]
+                          - img [ref=f91e375]
+                          - img [ref=f91e379]
+                          - img [ref=f91e383]
+                          - img [ref=f91e386]
+                          - img [ref=f91e390]
+                  - generic [ref=f91e393]:
+                    - generic [ref=f91e394]: Key Indicators
+                    - generic [ref=f91e396]:
+                      - generic [ref=f91e397]:
+                        - heading "Growth" [level=6] [ref=f91e398]:
+                          - text: Growth
+                          - img [ref=f91e401]
+                        - list [ref=f91e403]:
+                          - listitem [ref=f91e404]:
+                            - generic [ref=f91e405]: Exploding
+                          - listitem [ref=f91e406]:
+                            - generic [ref=f91e407]: Regular
+                          - listitem [ref=f91e408]:
+                            - generic [ref=f91e409]: Peaked
+                      - generic [ref=f91e410]:
+                        - heading "Speed" [level=6] [ref=f91e411]:
+                          - text: Speed
+                          - img [ref=f91e414]
+                        - list [ref=f91e416]:
+                          - listitem [ref=f91e417]:
+                            - generic [ref=f91e418]: Exponential
+                          - listitem [ref=f91e419]:
+                            - generic [ref=f91e420]: Constant
+                          - listitem [ref=f91e421]:
+                            - generic [ref=f91e422]: Stationary
+                      - generic [ref=f91e423]:
+                        - heading "Seasonality" [level=6] [ref=f91e424]:
+                          - text: Seasonality
+                          - img [ref=f91e427]
+                        - list [ref=f91e429]:
+                          - listitem [ref=f91e430]:
+                            - generic [ref=f91e431]: High
+                          - listitem [ref=f91e432]:
+                            - generic [ref=f91e433]: Medium
+                          - listitem [ref=f91e434]:
+                            - generic [ref=f91e435]: Low
+                      - generic [ref=f91e436]:
+                        - heading "Volatility" [level=6] [ref=f91e437]:
+                          - text: Volatility
+                          - img [ref=f91e440]
+                        - list [ref=f91e442]:
+                          - listitem [ref=f91e443]:
+                            - generic [ref=f91e444]: High
+                          - listitem [ref=f91e445]:
+                            - generic [ref=f91e446]: Average
+                          - listitem [ref=f91e447]:
+                            - generic [ref=f91e448]: Low
+                      - generic [ref=f91e449]:
+                        - heading "Sentiment" [level=6] [ref=f91e450]:
+                          - text: Sentiment
+                          - img [ref=f91e453]
+                        - list [ref=f91e455]:
+                          - listitem [ref=f91e456]:
+                            - generic [ref=f91e457]: Positive
+                          - listitem [ref=f91e458]:
+                            - generic [ref=f91e459]: Neutral
+                          - listitem [ref=f91e460]:
+                            - generic [ref=f91e461]: Negative
+                      - generic [ref=f91e462]:
+                        - heading "Forecast" [level=6] [ref=f91e463]:
+                          - text: Forecast
+                          - img [ref=f91e466]
+                        - list [ref=f91e468]:
+                          - listitem [ref=f91e469]:
+                            - generic [ref=f91e470]: Growing
+                          - listitem [ref=f91e471]:
+                            - generic [ref=f91e472]: Stationary
+                          - listitem [ref=f91e473]:
+                            - generic [ref=f91e474]: Declining
+                  - generic [ref=f91e476]:
+                    - generic [ref=f91e477]: Categories
+                    - generic [ref=f91e479]:
+                      - link "Technology" [ref=f91e480] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "Artificial Intelligence" [ref=f91e481] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/ai-trending-startups
+                      - link "Jewelry" [ref=f91e482] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/jewelry-trending-startups
+                      - link "Fashion" [ref=f91e483] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/fashion-trending-startups
+                - generic [ref=f91e485]:
+                  - generic [ref=f91e487]:
+                    - img [ref=f91e489]
+                    - generic [ref=f91e493]: Related Startups
+                  - generic [ref=f91e494]:
+                    - generic [ref=f91e495] [cursor=pointer]:
+                      - generic [ref=f91e496]:
+                        - figure [ref=f91e497]:
+                          - img [ref=f91e498]
+                        - generic [ref=f91e499]: Kick resume
+                      - paragraph [ref=f91e501]: AI-based career tool that offers a comprehensive suite of features for job seekers, including resume and cover letter builders, skills analytics, and automated job search assistance. Kickresume differentiates itself by integrating multiple AI tools to enhance the job application process and increase the chances of securing higher salaries. It is primarily targeted at job seekers looking to optimize their job applications and improve their career prospects.
+                      - generic [ref=f91e505]: +633%
+                      - link [ref=f91e506]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/kick-resume
+                    - generic [ref=f91e507] [cursor=pointer]:
+                      - generic [ref=f91e508]:
+                        - figure [ref=f91e509]:
+                          - img [ref=f91e510]
+                        - generic [ref=f91e511]: Kickresume
+                      - paragraph [ref=f91e513]: Kickresume is a software company that provides a platform for creating resumes and cover letters, utilizing AI technology to simplify the process. The platform is distinguished by its user-friendly interface and mobile accessibility, allowing users to create and edit their career documents from anywhere, with continuous support available 24/7. Kickresume primarily serves job seekers looking to enhance their application materials efficiently and effectively.
+                      - generic [ref=f91e517]: +580%
+                      - link [ref=f91e518]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/kickresume
+                    - generic [ref=f91e519] [cursor=pointer]:
+                      - generic [ref=f91e520]:
+                        - figure [ref=f91e521]:
+                          - img [ref=f91e522]
+                        - generic [ref=f91e523]: Briefly ai
+                      - paragraph [ref=f91e525]: Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up.
+                      - generic [ref=f91e529]: +1600%
+                      - link [ref=f91e530]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/briefly-ai
+                    - generic [ref=f91e531] [cursor=pointer]:
+                      - generic [ref=f91e532]:
+                        - figure [ref=f91e533]:
+                          - img [ref=f91e534]
+                        - generic [ref=f91e535]: Rezi ai
+                      - paragraph [ref=f91e537]: AI-powered resume builder designed to help job seekers create professional resumes quickly and efficiently. Rezi AI differentiates itself by offering ATS compatibility, various customization options, and user-friendly features that guide users through the resume-building process. It is primarily targeted at job seekers looking to enhance their chances of landing interviews with optimized and polished resumes.
+                      - generic [ref=f91e541]: +5300%
+                      - link [ref=f91e542]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/rezi-ai
+                - generic [ref=f91e544]:
+                  - generic [ref=f91e546]:
+                    - img [ref=f91e548]
+                    - generic [ref=f91e553]: Related Trends
+                  - generic [ref=f91e556]:
+                    - generic [ref=f91e557]:
+                      - link "aiapply reviews +50%" [ref=f91e558] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20reviews&geo=ALL
+                        - generic [ref=f91e559]:
+                          - generic [ref=f91e560]: aiapply reviews
+                          - generic [ref=f91e568]: +50%
+                      - link "aiapply how to use +900%" [ref=f91e569] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20how%20to%20use&geo=ALL
+                        - generic [ref=f91e570]:
+                          - generic [ref=f91e571]: aiapply how to use
+                          - generic [ref=f91e579]: +900%
+                      - link "aiapply co +175%" [ref=f91e580] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20co&geo=ALL
+                        - generic [ref=f91e581]:
+                          - generic [ref=f91e582]: aiapply co
+                          - generic [ref=f91e590]: +175%
+                      - link "is aiapply worth it +50%" [ref=f91e591] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=is%20aiapply%20worth%20it&geo=ALL
+                        - generic [ref=f91e592]:
+                          - generic [ref=f91e593]: is aiapply worth it
+                          - generic [ref=f91e601]: +50%
+                      - link "aiapply cost +320%" [ref=f91e602] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20cost&geo=ALL
+                        - generic [ref=f91e603]:
+                          - generic [ref=f91e604]: aiapply cost
+                          - generic [ref=f91e612]: +320%
+                      - link "aiapply customer support +1900%" [ref=f91e613] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20customer%20support&geo=ALL
+                        - generic [ref=f91e614]:
+                          - generic [ref=f91e615]: aiapply customer support
+                          - generic [ref=f91e623]: +1900%
+                      - link "aiapply customer service number +3900%" [ref=f91e624] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20customer%20service%20number&geo=ALL
+                        - generic [ref=f91e625]:
+                          - generic [ref=f91e626]: aiapply customer service number
+                          - generic [ref=f91e634]: +3900%
+                      - link "aiapply careers +100%" [ref=f91e635] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20careers&geo=ALL
+                        - generic [ref=f91e636]:
+                          - generic [ref=f91e637]: aiapply careers
+                          - generic [ref=f91e645]: +100%
+                      - link "aiapply co reviews +51%" [ref=f91e646] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20co%20reviews&geo=ALL
+                        - generic [ref=f91e647]:
+                          - generic [ref=f91e648]: aiapply co reviews
+                          - generic [ref=f91e656]: +51%
+                      - link "aiapply browser extension +900%" [ref=f91e657] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20browser%20extension&geo=ALL
+                        - generic [ref=f91e658]:
+                          - generic [ref=f91e659]: aiapply browser extension
+                          - generic [ref=f91e667]: +900%
+                      - link "aiapply free +180%" [ref=f91e668] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20free&geo=ALL
+                        - generic [ref=f91e669]:
+                          - generic [ref=f91e670]: aiapply free
+                          - generic [ref=f91e678]: +180%
+                      - link "aiapply free alternative +1900%" [ref=f91e679] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20free%20alternative&geo=ALL
+                        - generic [ref=f91e680]:
+                          - generic [ref=f91e681]: aiapply free alternative
+                          - generic [ref=f91e689]: +1900%
+                      - link "aiapply funding +1900%" [ref=f91e690] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20funding&geo=ALL
+                        - generic [ref=f91e691]:
+                          - generic [ref=f91e692]: aiapply funding
+                          - generic [ref=f91e700]: +1900%
+                      - link "aiapply funciona +99X+" [ref=f91e701] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=aiapply%20funciona&geo=ALL
+                        - generic [ref=f91e702]:
+                          - generic [ref=f91e703]: aiapply funciona
+                          - generic [ref=f91e711]: +99X+
+                    - generic [ref=f91e712]:
+                      - generic [ref=f91e713]: Page 1 of 4
+                      - generic [ref=f91e714] [cursor=pointer]:
+                        - generic [ref=f91e715]: Next
+                        - img [ref=f91e716]
+              - contentinfo [ref=f91e718]:
+                - paragraph [ref=f91e719]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f90e39]:
+          - list "유용한 링크" [ref=f90e41]:
+            - listitem [ref=f90e42]:
+              - link "쿠키 설정" [ref=f90e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f90e44]:
+              - link "법률 정보" [ref=f90e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f90e46]:
+              - link "문의하기" [ref=f90e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f90e48] [cursor=pointer]
+        - contentinfo [ref=f90e53]:
+          - generic [ref=f90e54]:
+            - generic [ref=f90e55]:
+              - generic [ref=f90e56]:
+                - link "문의하기" [ref=f90e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f90e58]
+                  - generic [ref=f90e60]: 문의하기
+                - generic [ref=f90e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f90e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f90e63]:
+                  - link "Semrush 시작하기!" [ref=f90e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f90e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f90e66]:
+              - generic [ref=f90e67]:
+                - generic [ref=f90e68]:
+                  - heading "Semrush" [level=3] [ref=f90e69]
+                  - list [ref=f90e70]:
+                    - listitem [ref=f90e71]:
+                      - link "기능" [ref=f90e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f90e73]:
+                      - link "가격" [ref=f90e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f90e75]:
+                      - link "Semrush 비교" [ref=f90e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f90e77]:
+                      - link "성공사례" [ref=f90e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f90e79]:
+                      - link "통계 자료 및 수치" [ref=f90e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f90e81]:
+                      - link "인사이트" [ref=f90e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f90e83]:
+                      - link "뉴스" [ref=f90e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f90e85]:
+                      - link "제휴 프로그램" [ref=f90e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f90e87]:
+                  - heading "지원" [level=3] [ref=f90e88]
+                  - list [ref=f90e89]:
+                    - listitem [ref=f90e90]:
+                      - link "지식 베이스" [ref=f90e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f90e92]:
+                      - link "아카데미" [ref=f90e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f90e94]:
+                      - link "Semrush API" [ref=f90e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f90e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f90e97]
+                  - list [ref=f90e98]:
+                    - listitem [ref=f90e99]:
+                      - link "Semrush 블로그" [ref=f90e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f90e101]:
+                      - link "웨비나" [ref=f90e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f90e103]:
+                      - link "앰배서더 프로그램" [ref=f90e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f90e105]:
+                  - heading "무료 도구" [level=3] [ref=f90e106]
+                  - list [ref=f90e107]:
+                    - listitem [ref=f90e108]:
+                      - link "상위 웹사이트" [ref=f90e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f90e110]:
+                      - link "SEO 도구" [ref=f90e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f90e112]:
+                      - link "SEOquake" [ref=f90e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f90e114]:
+                      - link "Sensor" [ref=f90e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f90e116]:
+                  - heading "추가 도구" [level=3] [ref=f90e117]
+                  - list [ref=f90e118]:
+                    - listitem [ref=f90e119]:
+                      - link "엔터프라이즈 SEO" [ref=f90e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f90e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f90e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f90e123]:
+                      - link "Insights24" [ref=f90e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f90e125]:
+                      - link "Mfour" [ref=f90e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f90e127]:
+                      - link "Prowly" [ref=f90e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f90e129]:
+                      - link "App Center" [ref=f90e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f90e131]:
+                      - link "에이전시 파트너" [ref=f90e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f90e133]:
+                      - link "SplitSignal" [ref=f90e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f90e135]:
+                  - heading "회사" [level=3] [ref=f90e136]
+                  - list [ref=f90e137]:
+                    - listitem [ref=f90e138]:
+                      - link "회사 정보" [ref=f90e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f90e140]:
+                      - link "뉴스룸" [ref=f90e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f90e142]:
+                      - link "지원 가능 직무" [ref=f90e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f90e144]:
+                      - link "파트너" [ref=f90e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f90e146]:
+                      - link "법률 정보" [ref=f90e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f90e148]:
+                      - link "개인정보처리방침" [ref=f90e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f90e150]:
+                      - link "쿠키 설정" [ref=f90e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f90e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f90e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f90e154]:
+                      - link "보안 정보" [ref=f90e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f90e156]:
+                      - link "Semrush Select" [ref=f90e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f90e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f90e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f90e160]:
+                      - link "문의하기" [ref=f90e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f90e163]:
+                - heading "소셜미디어" [level=3] [ref=f90e164]
+                - list [ref=f90e165]:
+                  - listitem [ref=f90e166]:
+                    - link "Semrush X (Twitter)" [ref=f90e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f90e168]:
+                    - link "Semrush Facebook" [ref=f90e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f90e170]:
+                    - link "Semrush LinkedIn" [ref=f90e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f90e172]:
+                    - link "Semrush Instagram" [ref=f90e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f90e174]:
+                    - link "Semrush YouTube" [ref=f90e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f90e176]:
+                    - link "Semrush Pinterest" [ref=f90e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f90e179]:
+                - heading "언어" [level=3] [ref=f90e180]
+                - combobox "언어 변경" [ref=f90e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f90e184]
+          - generic [ref=f90e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f90e191]:
+    
+  - button "Open Intercom Messenger" [ref=f90e192] [cursor=pointer]:
+    - img [ref=f90e194]
+    - generic:
+      - img

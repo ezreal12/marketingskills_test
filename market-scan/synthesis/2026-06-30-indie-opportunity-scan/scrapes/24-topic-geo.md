@@ -1,0 +1,553 @@
+- generic [active] [ref=f144e1]:
+  - generic [ref=f144e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f144e4]
+    - generic [ref=f144e5]:
+      - main [ref=f144e6]:
+        - generic [ref=f144e8]:
+          - generic [ref=f144e10]:
+            - generic [ref=f144e11]:
+              - link "Go to Semrush home" [ref=f144e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f144e13]
+              - navigation [ref=f144e15]:
+                - link "My apps" [ref=f144e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f144e18]: My apps
+                - link "Store" [ref=f144e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f144e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f144e22]:
+              - link "Exploding Topics" [ref=f144e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f144e25]: Exploding Topics
+            - generic [ref=f144e26]:
+              - link "User manual" [ref=f144e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f144e28]:
+                  - img
+                  - generic [ref=f144e29]: User manual
+              - button "Send feedback" [ref=f144e30] [cursor=pointer]:
+                - generic [ref=f144e31]:
+                  - img
+                  - generic [ref=f144e32]: Send feedback
+              - button "Open the app settings menu" [ref=f144e33] [cursor=pointer]:
+                - img [ref=f144e35]
+          - iframe [ref=f144e38]:
+            - generic [ref=f145e81]:
+              - generic [ref=f145e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f145e83]:
+                  - link [ref=f145e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f145e85]
+                  - link "Dashboard" [ref=f145e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f145e105]
+                    - generic [ref=f145e109]: Dashboard
+                  - link "Trend Tracking" [ref=f145e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f145e112]
+                    - generic [ref=f145e120]: Trend Tracking
+                  - link "Trends Database" [ref=f145e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f145e123]
+                    - generic [ref=f145e128]: Trends Database
+                    - img [ref=f145e129]
+                  - link "TikTok Insights BETA" [ref=f145e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f145e133]
+                    - generic [ref=f145e137]: TikTok Insights
+                    - generic [ref=f145e138]: BETA
+                  - link "Trend Analysis" [ref=f145e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f145e141]
+                    - generic [ref=f145e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f145e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f145e148]
+                    - generic [ref=f145e151]: Trending Startups
+                  - link "Trending Products" [ref=f145e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f145e154]
+                    - generic [ref=f145e161]: Trending Products
+                  - link "Meta Trends" [ref=f145e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f145e164]
+                    - generic [ref=f145e168]: Meta Trends
+                  - link "Reports Library" [ref=f145e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f145e171]
+                    - generic [ref=f145e178]: Reports Library
+                  - link "API Access" [ref=f145e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f145e181]
+                    - generic [ref=f145e185]: API Access
+              - generic [ref=f145e187]:
+                - generic [ref=f145e189]:
+                  - heading "Generative engine optimization" [level=1] [ref=f145e191]
+                  - generic [ref=f145e192]:
+                    - button "Export To CSV" [ref=f145e194] [cursor=pointer]:
+                      - img [ref=f145e195]
+                      - text: Export To CSV
+                    - generic [ref=f145e201] [cursor=pointer]: Track Topic
+                - generic [ref=f145e202]:
+                  - generic [ref=f145e205]:
+                    - generic [ref=f145e206]:
+                      - button "5 years" [ref=f145e209] [cursor=pointer]:
+                        - generic [ref=f145e210]: 5 years
+                        - img [ref=f145e211]
+                      - generic [ref=f145e214]:
+                        - generic [ref=f145e215] [cursor=pointer]:
+                          - paragraph [ref=f145e216]:
+                            - img [ref=f145e217]
+                          - paragraph [ref=f145e219]: Forecast
+                          - generic [ref=f145e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f145e224]
+                    - generic [ref=f145e228]:
+                      - generic [ref=f145e229]:
+                        - generic [ref=f145e230]: 18.1K
+                        - generic [ref=f145e231]:
+                          - text: Volume
+                          - img [ref=f145e232]
+                      - generic [ref=f145e234]:
+                        - generic [ref=f145e235]: +8900%
+                        - generic [ref=f145e236]:
+                          - text: Growth
+                          - img [ref=f145e237]
+                  - generic [ref=f145e243]:
+                    - generic [ref=f145e244]:
+                      - text: About the Topic
+                      - img [ref=f145e247]
+                    - paragraph [ref=f145e251]: Optimization strategy aimed at enhancing content visibility and relevance in AI-generated responses, similar to traditional search engine optimization but focused on generative engines. It involves tailoring content to align with the algorithms and criteria used by AI systems to generate responses, ensuring that the content is prioritized and accurately represented. This approach benefits content creators and marketers looking to maintain visibility and engagement in platforms utilizing AI-driven content generation.
+                  - generic [ref=f145e252]:
+                    - generic [ref=f145e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f145e254]
+                    - generic [ref=f145e257]:
+                      - img [ref=f145e260]
+                      - img [ref=f145e268]
+                      - img [ref=f145e275]
+                      - img [ref=f145e282]
+                      - img [ref=f145e290]
+                      - img [ref=f145e298]
+                      - img [ref=f145e305]
+                      - img [ref=f145e313]
+                    - generic [ref=f145e318]:
+                      - button [ref=f145e319] [cursor=pointer]:
+                        - img [ref=f145e320]
+                      - generic [ref=f145e324]:
+                        - generic:
+                          - img [ref=f145e327]
+                          - img [ref=f145e331]
+                          - img [ref=f145e334]
+                          - img [ref=f145e337]
+                          - img [ref=f145e341]
+                          - img [ref=f145e345]
+                          - img [ref=f145e348]
+                          - img [ref=f145e352]
+                  - generic [ref=f145e354]:
+                    - generic [ref=f145e355]: Key Indicators
+                    - generic [ref=f145e357]:
+                      - generic [ref=f145e358]:
+                        - heading "Growth" [level=6] [ref=f145e359]:
+                          - text: Growth
+                          - img [ref=f145e362]
+                        - list [ref=f145e364]:
+                          - listitem [ref=f145e365]:
+                            - generic [ref=f145e366]: Exploding
+                          - listitem [ref=f145e367]:
+                            - generic [ref=f145e368]: Regular
+                          - listitem [ref=f145e369]:
+                            - generic [ref=f145e370]: Peaked
+                      - generic [ref=f145e371]:
+                        - heading "Speed" [level=6] [ref=f145e372]:
+                          - text: Speed
+                          - img [ref=f145e375]
+                        - list [ref=f145e377]:
+                          - listitem [ref=f145e378]:
+                            - generic [ref=f145e379]: Exponential
+                          - listitem [ref=f145e380]:
+                            - generic [ref=f145e381]: Constant
+                          - listitem [ref=f145e382]:
+                            - generic [ref=f145e383]: Stationary
+                      - generic [ref=f145e384]:
+                        - heading "Seasonality" [level=6] [ref=f145e385]:
+                          - text: Seasonality
+                          - img [ref=f145e388]
+                        - list [ref=f145e390]:
+                          - listitem [ref=f145e391]:
+                            - generic [ref=f145e392]: High
+                          - listitem [ref=f145e393]:
+                            - generic [ref=f145e394]: Medium
+                          - listitem [ref=f145e395]:
+                            - generic [ref=f145e396]: Low
+                      - generic [ref=f145e397]:
+                        - heading "Volatility" [level=6] [ref=f145e398]:
+                          - text: Volatility
+                          - img [ref=f145e401]
+                        - list [ref=f145e403]:
+                          - listitem [ref=f145e404]:
+                            - generic [ref=f145e405]: High
+                          - listitem [ref=f145e406]:
+                            - generic [ref=f145e407]: Average
+                          - listitem [ref=f145e408]:
+                            - generic [ref=f145e409]: Low
+                      - generic [ref=f145e410]:
+                        - heading "Sentiment" [level=6] [ref=f145e411]:
+                          - text: Sentiment
+                          - img [ref=f145e414]
+                        - list [ref=f145e416]:
+                          - listitem [ref=f145e417]:
+                            - generic [ref=f145e418]: Positive
+                          - listitem [ref=f145e419]:
+                            - generic [ref=f145e420]: Neutral
+                          - listitem [ref=f145e421]:
+                            - generic [ref=f145e422]: Negative
+                      - generic [ref=f145e423]:
+                        - heading "Forecast" [level=6] [ref=f145e424]:
+                          - text: Forecast
+                          - img [ref=f145e427]
+                        - list [ref=f145e429]:
+                          - listitem [ref=f145e430]:
+                            - generic [ref=f145e431]: Growing
+                          - listitem [ref=f145e432]:
+                            - generic [ref=f145e433]: Stationary
+                          - listitem [ref=f145e434]:
+                            - generic [ref=f145e435]: Declining
+                  - generic [ref=f145e436]:
+                    - generic [ref=f145e437]: Categories
+                    - generic [ref=f145e439]:
+                      - link "Technology" [ref=f145e440] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/technology-topics
+                      - link "software" [ref=f145e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/software-topics
+                      - link "Artificial Intelligence" [ref=f145e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/ai-topics
+                      - link "Marketing" [ref=f145e443] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/marketing-topics
+                      - link "Productivity" [ref=f145e444] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/productivity-topics
+                  - generic [ref=f145e445]:
+                    - generic [ref=f145e446]: Related Topics
+                    - link "Seo.Ai +1400% 33.1K" [ref=f145e450] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/seoai
+                      - generic [ref=f145e451]:
+                        - generic [ref=f145e452]: Seo.Ai
+                        - generic [ref=f145e457]:
+                          - generic [ref=f145e459]: +1400%
+                          - generic [ref=f145e461]: 33.1K
+                    - link "Lily AI +3750% 18.1K" [ref=f145e465] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lily-ai
+                      - generic [ref=f145e466]:
+                        - generic [ref=f145e467]: Lily AI
+                        - generic [ref=f145e472]:
+                          - generic [ref=f145e474]: +3750%
+                          - generic [ref=f145e476]: 18.1K
+                    - link "B2b seo +971% 1.3K" [ref=f145e480] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/b2b-seo
+                      - generic [ref=f145e481]:
+                        - generic [ref=f145e482]: B2b seo
+                        - generic [ref=f145e487]:
+                          - generic [ref=f145e489]: +971%
+                          - generic [ref=f145e491]: 1.3K
+                    - link "Programmatic seo +5400% 4.4K" [ref=f145e495] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/programmatic-seo
+                      - generic [ref=f145e496]:
+                        - generic [ref=f145e497]: Programmatic seo
+                        - generic [ref=f145e502]:
+                          - generic [ref=f145e504]: +5400%
+                          - generic [ref=f145e506]: 4.4K
+                    - link "Ploy +47% 49.5K" [ref=f145e510] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ploy
+                      - generic [ref=f145e511]:
+                        - generic [ref=f145e512]: Ploy
+                        - generic [ref=f145e517]:
+                          - generic [ref=f145e519]: +47%
+                          - generic [ref=f145e521]: 49.5K
+                  - generic [ref=f145e523]:
+                    - generic [ref=f145e525]:
+                      - img [ref=f145e527]
+                      - generic [ref=f145e532]: Related Trends
+                    - generic [ref=f145e535]:
+                      - generic [ref=f145e536]:
+                        - link "generative engine optimization services +171%" [ref=f145e537] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20services&geo=ALL
+                          - generic [ref=f145e538]:
+                            - generic [ref=f145e539]: generative engine optimization services
+                            - generic [ref=f145e547]: +171%
+                        - link "generative engine optimization tools +504%" [ref=f145e548] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20tools&geo=ALL
+                          - generic [ref=f145e549]:
+                            - generic [ref=f145e550]: generative engine optimization tools
+                            - generic [ref=f145e558]: +504%
+                        - link "generative engine optimization agency +488%" [ref=f145e559] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20agency&geo=ALL
+                          - generic [ref=f145e560]:
+                            - generic [ref=f145e561]: generative engine optimization agency
+                            - generic [ref=f145e569]: +488%
+                        - link "generative engine optimization how to dominate ai search +99X+" [ref=f145e570] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20how%20to%20dominate%20ai%20search&geo=ALL
+                          - generic [ref=f145e571]:
+                            - generic [ref=f145e572]: generative engine optimization how to dominate ai search
+                            - generic [ref=f145e580]: +99X+
+                        - link "generative engine optimization strategies +53%" [ref=f145e581] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20strategies&geo=ALL
+                          - generic [ref=f145e582]:
+                            - generic [ref=f145e583]: generative engine optimization strategies
+                            - generic [ref=f145e591]: +53%
+                        - link "generative engine optimization companies +99X+" [ref=f145e592] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20companies&geo=ALL
+                          - generic [ref=f145e593]:
+                            - generic [ref=f145e594]: generative engine optimization companies
+                            - generic [ref=f145e602]: +99X+
+                        - link "generative engine optimization geo +125%" [ref=f145e603] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20geo&geo=ALL
+                          - generic [ref=f145e604]:
+                            - generic [ref=f145e605]: generative engine optimization geo
+                            - generic [ref=f145e613]: +125%
+                        - link "generative engine optimization seo +6900%" [ref=f145e614] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20seo&geo=ALL
+                          - generic [ref=f145e615]:
+                            - generic [ref=f145e616]: generative engine optimization seo
+                            - generic [ref=f145e624]: +6900%
+                        - link "generative engine optimization strategy +53%" [ref=f145e625] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20strategy&geo=ALL
+                          - generic [ref=f145e626]:
+                            - generic [ref=f145e627]: generative engine optimization strategy
+                            - generic [ref=f145e635]: +53%
+                        - link "generative engine optimization tutorial +6900%" [ref=f145e636] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20tutorial&geo=ALL
+                          - generic [ref=f145e637]:
+                            - generic [ref=f145e638]: generative engine optimization tutorial
+                            - generic [ref=f145e646]: +6900%
+                        - link "generative engine optimization full course +900%" [ref=f145e647] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20full%20course&geo=ALL
+                          - generic [ref=f145e648]:
+                            - generic [ref=f145e649]: generative engine optimization full course
+                            - generic [ref=f145e657]: +900%
+                        - link "generative engine optimization in hindi +900%" [ref=f145e658] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20in%20hindi&geo=ALL
+                          - generic [ref=f145e659]:
+                            - generic [ref=f145e660]: generative engine optimization in hindi
+                            - generic [ref=f145e668]: +900%
+                        - link "generative engine optimization malayalam +900%" [ref=f145e669] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20malayalam&geo=ALL
+                          - generic [ref=f145e670]:
+                            - generic [ref=f145e671]: generative engine optimization malayalam
+                            - generic [ref=f145e679]: +900%
+                        - link "generative engine optimization github +4900%" [ref=f145e680] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20engine%20optimization%20github&geo=ALL
+                          - generic [ref=f145e681]:
+                            - generic [ref=f145e682]: generative engine optimization github
+                            - generic [ref=f145e690]: +4900%
+                      - generic [ref=f145e691]:
+                        - generic [ref=f145e692]: Page 1 of 7
+                        - generic [ref=f145e693] [cursor=pointer]:
+                          - generic [ref=f145e694]: Next
+                          - img [ref=f145e695]
+              - contentinfo [ref=f145e697]:
+                - paragraph [ref=f145e698]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f144e39]:
+          - list "유용한 링크" [ref=f144e41]:
+            - listitem [ref=f144e42]:
+              - link "쿠키 설정" [ref=f144e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f144e44]:
+              - link "법률 정보" [ref=f144e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f144e46]:
+              - link "문의하기" [ref=f144e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f144e48] [cursor=pointer]
+        - contentinfo [ref=f144e53]:
+          - generic [ref=f144e54]:
+            - generic [ref=f144e55]:
+              - generic [ref=f144e56]:
+                - link "문의하기" [ref=f144e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f144e58]
+                  - generic [ref=f144e60]: 문의하기
+                - generic [ref=f144e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f144e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f144e63]:
+                  - link "Semrush 시작하기!" [ref=f144e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f144e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f144e66]:
+              - generic [ref=f144e67]:
+                - generic [ref=f144e68]:
+                  - heading "Semrush" [level=3] [ref=f144e69]
+                  - list [ref=f144e70]:
+                    - listitem [ref=f144e71]:
+                      - link "기능" [ref=f144e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f144e73]:
+                      - link "가격" [ref=f144e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f144e75]:
+                      - link "Semrush 비교" [ref=f144e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f144e77]:
+                      - link "성공사례" [ref=f144e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f144e79]:
+                      - link "통계 자료 및 수치" [ref=f144e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f144e81]:
+                      - link "인사이트" [ref=f144e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f144e83]:
+                      - link "뉴스" [ref=f144e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f144e85]:
+                      - link "제휴 프로그램" [ref=f144e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f144e87]:
+                  - heading "지원" [level=3] [ref=f144e88]
+                  - list [ref=f144e89]:
+                    - listitem [ref=f144e90]:
+                      - link "지식 베이스" [ref=f144e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f144e92]:
+                      - link "아카데미" [ref=f144e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f144e94]:
+                      - link "Semrush API" [ref=f144e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f144e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f144e97]
+                  - list [ref=f144e98]:
+                    - listitem [ref=f144e99]:
+                      - link "Semrush 블로그" [ref=f144e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f144e101]:
+                      - link "웨비나" [ref=f144e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f144e103]:
+                      - link "앰배서더 프로그램" [ref=f144e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f144e105]:
+                  - heading "무료 도구" [level=3] [ref=f144e106]
+                  - list [ref=f144e107]:
+                    - listitem [ref=f144e108]:
+                      - link "상위 웹사이트" [ref=f144e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f144e110]:
+                      - link "SEO 도구" [ref=f144e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f144e112]:
+                      - link "SEOquake" [ref=f144e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f144e114]:
+                      - link "Sensor" [ref=f144e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f144e116]:
+                  - heading "추가 도구" [level=3] [ref=f144e117]
+                  - list [ref=f144e118]:
+                    - listitem [ref=f144e119]:
+                      - link "엔터프라이즈 SEO" [ref=f144e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f144e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f144e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f144e123]:
+                      - link "Insights24" [ref=f144e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f144e125]:
+                      - link "Mfour" [ref=f144e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f144e127]:
+                      - link "Prowly" [ref=f144e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f144e129]:
+                      - link "App Center" [ref=f144e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f144e131]:
+                      - link "에이전시 파트너" [ref=f144e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f144e133]:
+                      - link "SplitSignal" [ref=f144e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f144e135]:
+                  - heading "회사" [level=3] [ref=f144e136]
+                  - list [ref=f144e137]:
+                    - listitem [ref=f144e138]:
+                      - link "회사 정보" [ref=f144e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f144e140]:
+                      - link "뉴스룸" [ref=f144e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f144e142]:
+                      - link "지원 가능 직무" [ref=f144e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f144e144]:
+                      - link "파트너" [ref=f144e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f144e146]:
+                      - link "법률 정보" [ref=f144e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f144e148]:
+                      - link "개인정보처리방침" [ref=f144e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f144e150]:
+                      - link "쿠키 설정" [ref=f144e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f144e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f144e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f144e154]:
+                      - link "보안 정보" [ref=f144e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f144e156]:
+                      - link "Semrush Select" [ref=f144e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f144e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f144e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f144e160]:
+                      - link "문의하기" [ref=f144e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f144e163]:
+                - heading "소셜미디어" [level=3] [ref=f144e164]
+                - list [ref=f144e165]:
+                  - listitem [ref=f144e166]:
+                    - link "Semrush X (Twitter)" [ref=f144e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f144e168]:
+                    - link "Semrush Facebook" [ref=f144e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f144e170]:
+                    - link "Semrush LinkedIn" [ref=f144e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f144e172]:
+                    - link "Semrush Instagram" [ref=f144e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f144e174]:
+                    - link "Semrush YouTube" [ref=f144e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f144e176]:
+                    - link "Semrush Pinterest" [ref=f144e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f144e179]:
+                - heading "언어" [level=3] [ref=f144e180]
+                - combobox "언어 변경" [ref=f144e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f144e184]
+          - generic [ref=f144e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f144e191]:
+    
+  - button "Open Intercom Messenger" [ref=f144e192] [cursor=pointer]:
+    - img [ref=f144e194]
+    - generic:
+      - img

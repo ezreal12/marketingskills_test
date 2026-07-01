@@ -1,0 +1,589 @@
+- generic [active] [ref=f63e1]:
+  - generic [ref=f63e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f63e4]
+    - generic [ref=f63e5]:
+      - main [ref=f63e6]:
+        - generic [ref=f63e8]:
+          - generic [ref=f63e10]:
+            - generic [ref=f63e11]:
+              - link "Go to Semrush home" [ref=f63e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f63e13]
+              - navigation [ref=f63e15]:
+                - link "My apps" [ref=f63e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f63e18]: My apps
+                - link "Store" [ref=f63e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f63e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f63e22]:
+              - link "Exploding Topics" [ref=f63e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f63e25]: Exploding Topics
+            - generic [ref=f63e26]:
+              - link "User manual" [ref=f63e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f63e28]:
+                  - img
+                  - generic [ref=f63e29]: User manual
+              - button "Send feedback" [ref=f63e30] [cursor=pointer]:
+                - generic [ref=f63e31]:
+                  - img
+                  - generic [ref=f63e32]: Send feedback
+              - button "Open the app settings menu" [ref=f63e33] [cursor=pointer]:
+                - img [ref=f63e35]
+          - iframe [ref=f63e38]:
+            - generic [ref=f64e81]:
+              - generic [ref=f64e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f64e83]:
+                  - link [ref=f64e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f64e85]
+                  - link "Dashboard" [ref=f64e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f64e105]
+                    - generic [ref=f64e109]: Dashboard
+                  - link "Trend Tracking" [ref=f64e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f64e112]
+                    - generic [ref=f64e120]: Trend Tracking
+                  - link "Trends Database" [ref=f64e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f64e123]
+                    - generic [ref=f64e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f64e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f64e131]
+                    - generic [ref=f64e135]: TikTok Insights
+                    - generic [ref=f64e136]: BETA
+                  - link "Trend Analysis" [ref=f64e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f64e139]
+                    - generic [ref=f64e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f64e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f64e146]
+                    - generic [ref=f64e149]: Trending Startups
+                    - img [ref=f64e150]
+                  - link "Trending Products" [ref=f64e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f64e154]
+                    - generic [ref=f64e161]: Trending Products
+                  - link "Meta Trends" [ref=f64e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f64e164]
+                    - generic [ref=f64e168]: Meta Trends
+                  - link "Reports Library" [ref=f64e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f64e171]
+                    - generic [ref=f64e178]: Reports Library
+                  - link "API Access" [ref=f64e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f64e181]
+                    - generic [ref=f64e185]: API Access
+              - generic [ref=f64e186]:
+                - generic [ref=f64e187]:
+                  - generic [ref=f64e188]: Tiphaus
+                  - generic [ref=f64e189]:
+                    - button "Export To CSV" [ref=f64e191] [cursor=pointer]:
+                      - img [ref=f64e192]
+                      - text: Export To CSV
+                    - generic [ref=f64e198] [cursor=pointer]: Track Topic
+                - generic [ref=f64e199]:
+                  - generic [ref=f64e201]:
+                    - img [ref=f64e204]
+                    - generic [ref=f64e205]: Software solution designed to automate the calculation and distribution of tips in the hospitality industry. It integrates with POS systems, offers instant deposits, ensures compliance with labor laws, and provides detailed reporting to increase transparency and trust among employees. Tiphaus primarily benefits hospitality businesses and their employees by streamlining tip management and enhancing operational efficiency.
+                    - generic [ref=f64e206]:
+                      - generic [ref=f64e207]:
+                        - heading "January 2018" [level=4] [ref=f64e208]
+                        - paragraph [ref=f64e209]: Founded Date
+                      - generic [ref=f64e210]:
+                        - heading "1-10" [level=4] [ref=f64e211]
+                        - paragraph [ref=f64e212]: No. Employees
+                      - generic [ref=f64e213]:
+                        - heading "$4.7M" [level=4] [ref=f64e214]
+                        - paragraph [ref=f64e215]: total Funding
+                      - generic [ref=f64e216]:
+                        - heading "Venture Round" [level=4] [ref=f64e217]
+                        - paragraph [ref=f64e218]: Latest Round
+                      - generic [ref=f64e219]:
+                        - heading "Seattle, United States, North America" [level=4] [ref=f64e220]
+                        - paragraph [ref=f64e221]: Location
+                      - generic [ref=f64e222]:
+                        - heading "www.tiphaus.com" [level=4] [ref=f64e223]:
+                          - link "www.tiphaus.com" [ref=f64e224] [cursor=pointer]:
+                            - /url: https://www.tiphaus.com/
+                            - text: www.tiphaus.com
+                            - img [ref=f64e225]
+                        - paragraph [ref=f64e228]: Website
+                      - generic [ref=f64e229]:
+                        - heading [level=4] [ref=f64e230]:
+                          - list [ref=f64e231]:
+                            - listitem [ref=f64e232]:
+                              - link [ref=f64e233] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/company/tiphaus/
+                                - img [ref=f64e234]
+                        - paragraph [ref=f64e237]: Social Platforms
+                  - generic [ref=f64e241]:
+                    - generic [ref=f64e242]:
+                      - button "5 years" [ref=f64e245] [cursor=pointer]:
+                        - generic [ref=f64e246]: 5 years
+                        - img [ref=f64e247]
+                      - generic [ref=f64e250]:
+                        - generic [ref=f64e251] [cursor=pointer]:
+                          - paragraph [ref=f64e252]:
+                            - img [ref=f64e253]
+                          - paragraph [ref=f64e255]: Forecast
+                          - generic [ref=f64e256]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f64e260]
+                    - generic [ref=f64e264]:
+                      - generic [ref=f64e265]:
+                        - generic [ref=f64e266]: 22.2K
+                        - generic [ref=f64e267]:
+                          - text: Volume
+                          - img [ref=f64e268]
+                      - generic [ref=f64e270]:
+                        - generic [ref=f64e271]: +99X+
+                        - generic [ref=f64e272]:
+                          - text: Growth
+                          - img [ref=f64e273]
+                - generic [ref=f64e279]:
+                  - generic [ref=f64e281]:
+                    - generic [ref=f64e282]:
+                      - text: Channel Breakdown
+                      - img [ref=f64e283]
+                    - generic [ref=f64e286]:
+                      - img [ref=f64e289]
+                      - img [ref=f64e297]
+                      - img [ref=f64e304]
+                      - img [ref=f64e311]
+                      - img [ref=f64e319]
+                      - img [ref=f64e327]
+                      - img [ref=f64e334]
+                      - img [ref=f64e342]
+                    - generic [ref=f64e346]:
+                      - button [ref=f64e347] [cursor=pointer]:
+                        - img [ref=f64e348]
+                      - generic [ref=f64e352]:
+                        - generic:
+                          - img [ref=f64e355]
+                          - img [ref=f64e359]
+                          - img [ref=f64e362]
+                          - img [ref=f64e365]
+                          - img [ref=f64e369]
+                          - img [ref=f64e373]
+                          - img [ref=f64e376]
+                          - img [ref=f64e380]
+                  - generic [ref=f64e383]:
+                    - generic [ref=f64e384]: Key Indicators
+                    - generic [ref=f64e386]:
+                      - generic [ref=f64e387]:
+                        - heading "Growth" [level=6] [ref=f64e388]:
+                          - text: Growth
+                          - img [ref=f64e391]
+                        - list [ref=f64e393]:
+                          - listitem [ref=f64e394]:
+                            - generic [ref=f64e395]: Exploding
+                          - listitem [ref=f64e396]:
+                            - generic [ref=f64e397]: Regular
+                          - listitem [ref=f64e398]:
+                            - generic [ref=f64e399]: Peaked
+                      - generic [ref=f64e400]:
+                        - heading "Speed" [level=6] [ref=f64e401]:
+                          - text: Speed
+                          - img [ref=f64e404]
+                        - list [ref=f64e406]:
+                          - listitem [ref=f64e407]:
+                            - generic [ref=f64e408]: Exponential
+                          - listitem [ref=f64e409]:
+                            - generic [ref=f64e410]: Constant
+                          - listitem [ref=f64e411]:
+                            - generic [ref=f64e412]: Stationary
+                      - generic [ref=f64e413]:
+                        - heading "Seasonality" [level=6] [ref=f64e414]:
+                          - text: Seasonality
+                          - img [ref=f64e417]
+                        - list [ref=f64e419]:
+                          - listitem [ref=f64e420]:
+                            - generic [ref=f64e421]: High
+                          - listitem [ref=f64e422]:
+                            - generic [ref=f64e423]: Medium
+                          - listitem [ref=f64e424]:
+                            - generic [ref=f64e425]: Low
+                      - generic [ref=f64e426]:
+                        - heading "Volatility" [level=6] [ref=f64e427]:
+                          - text: Volatility
+                          - img [ref=f64e430]
+                        - list [ref=f64e432]:
+                          - listitem [ref=f64e433]:
+                            - generic [ref=f64e434]: High
+                          - listitem [ref=f64e435]:
+                            - generic [ref=f64e436]: Average
+                          - listitem [ref=f64e437]:
+                            - generic [ref=f64e438]: Low
+                      - generic [ref=f64e439]:
+                        - heading "Sentiment" [level=6] [ref=f64e440]:
+                          - text: Sentiment
+                          - img [ref=f64e443]
+                        - list [ref=f64e445]:
+                          - listitem [ref=f64e446]:
+                            - generic [ref=f64e447]: Positive
+                          - listitem [ref=f64e448]:
+                            - generic [ref=f64e449]: Neutral
+                          - listitem [ref=f64e450]:
+                            - generic [ref=f64e451]: Negative
+                      - generic [ref=f64e452]:
+                        - heading "Forecast" [level=6] [ref=f64e453]:
+                          - text: Forecast
+                          - img [ref=f64e456]
+                        - list [ref=f64e458]:
+                          - listitem [ref=f64e459]:
+                            - generic [ref=f64e460]: Growing
+                          - listitem [ref=f64e461]:
+                            - generic [ref=f64e462]: Stationary
+                          - listitem [ref=f64e463]:
+                            - generic [ref=f64e464]: Declining
+                  - generic [ref=f64e466]:
+                    - generic [ref=f64e467]: Categories
+                    - generic [ref=f64e469]:
+                      - link "Business" [ref=f64e470] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/business-trending-startups
+                      - link "Technology" [ref=f64e471] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "software" [ref=f64e472] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/software-trending-startups
+                      - link "Productivity" [ref=f64e473] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/productivity-trending-startups
+                      - link "Automation" [ref=f64e474] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/automation-trending-startups
+                      - link "Workplace" [ref=f64e475] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/workplace-trending-startups
+                - generic [ref=f64e477]:
+                  - generic [ref=f64e479]:
+                    - img [ref=f64e481]
+                    - generic [ref=f64e485]: Related Startups
+                  - generic [ref=f64e486]:
+                    - generic [ref=f64e487] [cursor=pointer]:
+                      - generic [ref=f64e488]:
+                        - figure [ref=f64e489]:
+                          - img [ref=f64e490]
+                        - generic [ref=f64e491]: Kickfin
+                      - paragraph [ref=f64e493]: Software company based in Austin, Texas, specializing in cashless tipping solutions for the hospitality industry. The platform allows businesses to manage tip payments efficiently, providing a secure and streamlined process for both employers and employees, and is highly rated on G2. Kickfin primarily serves hospitality businesses looking to modernize their tipping processes and improve financial transparency.
+                      - generic [ref=f64e497]: +347%
+                      - link [ref=f64e498]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/kickfin
+                    - generic [ref=f64e499] [cursor=pointer]:
+                      - generic [ref=f64e500]:
+                        - figure [ref=f64e501]:
+                          - img [ref=f64e502]
+                        - generic [ref=f64e503]: 7shifts
+                      - paragraph [ref=f64e505]: Workforce management software tailored for the restaurant industry, offering features such as employee scheduling, time tracking, team communication, labor compliance, and reporting. It helps restaurant managers and owners streamline operations, reduce labor costs, and enhance team productivity by providing a comprehensive suite of tools designed specifically for the unique needs of the restaurant sector. The primary users of this software are restaurant managers and owners looking to optimize their workforce management processes.
+                      - generic [ref=f64e509]: +139%
+                      - link [ref=f64e510]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/7shifts
+                    - generic [ref=f64e511] [cursor=pointer]:
+                      - generic [ref=f64e512]:
+                        - figure [ref=f64e513]:
+                          - img [ref=f64e514]
+                        - generic [ref=f64e515]: Good game network
+                      - paragraph [ref=f64e517]: The Good Game Network (GGNetwork) is recognized as the world's largest poker network, providing continuous poker action around the clock. It differentiates itself by offering all cash games in a 6-max format and does not support heads-up games, catering to a broad range of poker enthusiasts. The network primarily attracts players from Asia and Europe, with peak activity during the evenings in these regions.
+                      - generic [ref=f64e521]: +750%
+                      - link [ref=f64e522]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/good-game-network
+                    - generic [ref=f64e523] [cursor=pointer]:
+                      - generic [ref=f64e524]:
+                        - figure [ref=f64e525]:
+                          - img [ref=f64e526]
+                        - generic [ref=f64e527]: Nomentia
+                      - paragraph [ref=f64e529]: Software company based in Espoo, Finland, specializing in global cash and treasury management solutions. Their SaaS-based platform offers services such as cash forecasting, liquidity management, global payments, and risk management, differentiating itself with comprehensive bank connectivity and advanced financial tools. Nomentia primarily serves large enterprises and financial institutions, providing solutions to over 2,300 clients in more than 100 countries.
+                      - generic [ref=f64e533]: +267%
+                      - link [ref=f64e534]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/nomentia
+                - generic [ref=f64e536]:
+                  - generic [ref=f64e538]:
+                    - img [ref=f64e540]
+                    - generic [ref=f64e545]: Related Trends
+                  - generic [ref=f64e548]:
+                    - generic [ref=f64e549]:
+                      - link "tiphaus login +50%" [ref=f64e550] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20login&geo=ALL
+                        - generic [ref=f64e551]:
+                          - generic [ref=f64e552]: tiphaus login
+                          - generic [ref=f64e560]: +50%
+                      - link "tiphaus app +90%" [ref=f64e561] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20app&geo=ALL
+                        - generic [ref=f64e562]:
+                          - generic [ref=f64e563]: tiphaus app
+                          - generic [ref=f64e571]: +90%
+                      - link "tiphaus employee login +48%" [ref=f64e572] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20employee%20login&geo=ALL
+                        - generic [ref=f64e573]:
+                          - generic [ref=f64e574]: tiphaus employee login
+                          - generic [ref=f64e582]: +48%
+                      - link "tiphaus employee app +436%" [ref=f64e583] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20employee%20app&geo=ALL
+                        - generic [ref=f64e584]:
+                          - generic [ref=f64e585]: tiphaus employee app
+                          - generic [ref=f64e593]: +436%
+                      - link "tiphaus reviews +57%" [ref=f64e594] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20reviews&geo=ALL
+                        - generic [ref=f64e595]:
+                          - generic [ref=f64e596]: tiphaus reviews
+                          - generic [ref=f64e604]: +57%
+                      - link "tiphaus app download +120%" [ref=f64e605] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20app%20download&geo=ALL
+                        - generic [ref=f64e606]:
+                          - generic [ref=f64e607]: tiphaus app download
+                          - generic [ref=f64e615]: +120%
+                      - link "tiphaus client login +91%" [ref=f64e616] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20client%20login&geo=ALL
+                        - generic [ref=f64e617]:
+                          - generic [ref=f64e618]: tiphaus client login
+                          - generic [ref=f64e626]: +91%
+                      - link "tiphaus client +80%" [ref=f64e627] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20client&geo=ALL
+                        - generic [ref=f64e628]:
+                          - generic [ref=f64e629]: tiphaus client
+                          - generic [ref=f64e637]: +80%
+                      - link "tiphaus manager login +120%" [ref=f64e638] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20manager%20login&geo=ALL
+                        - generic [ref=f64e639]:
+                          - generic [ref=f64e640]: tiphaus manager login
+                          - generic [ref=f64e648]: +120%
+                      - link "tiphaus customer service number +1900%" [ref=f64e649] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20customer%20service%20number&geo=ALL
+                        - generic [ref=f64e650]:
+                          - generic [ref=f64e651]: tiphaus customer service number
+                          - generic [ref=f64e659]: +1900%
+                      - link "tiphaus direct +100%" [ref=f64e660] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20direct&geo=ALL
+                        - generic [ref=f64e661]:
+                          - generic [ref=f64e662]: tiphaus direct
+                          - generic [ref=f64e670]: +100%
+                      - link "tiphaus cost +100%" [ref=f64e671] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20cost&geo=ALL
+                        - generic [ref=f64e672]:
+                          - generic [ref=f64e673]: tiphaus cost
+                          - generic [ref=f64e681]: +100%
+                      - link "tiphaus phone number +1900%" [ref=f64e682] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=tiphaus%20phone%20number&geo=ALL
+                        - generic [ref=f64e683]:
+                          - generic [ref=f64e684]: tiphaus phone number
+                          - generic [ref=f64e692]: +1900%
+                      - link "my tiphaus employee login +57%" [ref=f64e693] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=my%20tiphaus%20employee%20login&geo=ALL
+                        - generic [ref=f64e694]:
+                          - generic [ref=f64e695]: my tiphaus employee login
+                          - generic [ref=f64e703]: +57%
+                    - generic [ref=f64e704]:
+                      - generic [ref=f64e705]: Page 1 of 2
+                      - generic [ref=f64e706] [cursor=pointer]:
+                        - generic [ref=f64e707]: Next
+                        - img [ref=f64e708]
+              - contentinfo [ref=f64e710]:
+                - paragraph [ref=f64e711]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f63e39]:
+          - list "유용한 링크" [ref=f63e41]:
+            - listitem [ref=f63e42]:
+              - link "쿠키 설정" [ref=f63e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f63e44]:
+              - link "법률 정보" [ref=f63e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f63e46]:
+              - link "문의하기" [ref=f63e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f63e48] [cursor=pointer]
+        - contentinfo [ref=f63e53]:
+          - generic [ref=f63e54]:
+            - generic [ref=f63e55]:
+              - generic [ref=f63e56]:
+                - link "문의하기" [ref=f63e57] [cursor=pointer]:
+                  - /url: /company/contacts/
+                  - img [ref=f63e58]
+                  - generic [ref=f63e60]: 문의하기
+                - generic [ref=f63e61]: USA, 800 Boylston Street, Suite 2475, Boston, MA 02199
+              - generic [ref=f63e62]:
+                - heading "Semrush 시작하기!" [level=2] [ref=f63e63]:
+                  - link "Semrush 시작하기!" [ref=f63e64] [cursor=pointer]:
+                    - /url: /signup/get-free-trial
+                - link "요금제 및 가격 책정 보기" [ref=f63e65] [cursor=pointer]:
+                  - /url: /pricing/
+            - navigation "하단 메뉴" [ref=f63e66]:
+              - generic [ref=f63e67]:
+                - generic [ref=f63e68]:
+                  - heading "Semrush" [level=3] [ref=f63e69]
+                  - list [ref=f63e70]:
+                    - listitem [ref=f63e71]:
+                      - link "기능" [ref=f63e72] [cursor=pointer]:
+                        - /url: /features/
+                    - listitem [ref=f63e73]:
+                      - link "가격" [ref=f63e74] [cursor=pointer]:
+                        - /url: /pricing/
+                    - listitem [ref=f63e75]:
+                      - link "Semrush 비교" [ref=f63e76] [cursor=pointer]:
+                        - /url: /vs/
+                    - listitem [ref=f63e77]:
+                      - link "성공사례" [ref=f63e78] [cursor=pointer]:
+                        - /url: /company/stories/
+                    - listitem [ref=f63e79]:
+                      - link "통계 자료 및 수치" [ref=f63e80] [cursor=pointer]:
+                        - /url: /stats/
+                    - listitem [ref=f63e81]:
+                      - link "인사이트" [ref=f63e82] [cursor=pointer]:
+                        - /url: /news/releases/data-insights/
+                    - listitem [ref=f63e83]:
+                      - link "뉴스" [ref=f63e84] [cursor=pointer]:
+                        - /url: /news/releases/product-news/
+                    - listitem [ref=f63e85]:
+                      - link "제휴 프로그램" [ref=f63e86] [cursor=pointer]:
+                        - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f63e87]:
+                  - heading "지원" [level=3] [ref=f63e88]
+                  - list [ref=f63e89]:
+                    - listitem [ref=f63e90]:
+                      - link "지식 베이스" [ref=f63e91] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f63e92]:
+                      - link "아카데미" [ref=f63e93] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f63e94]:
+                      - link "Semrush API" [ref=f63e95] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f63e96]:
+                  - heading "업계 뉴스" [level=3] [ref=f63e97]
+                  - list [ref=f63e98]:
+                    - listitem [ref=f63e99]:
+                      - link "Semrush 블로그" [ref=f63e100] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f63e101]:
+                      - link "웨비나" [ref=f63e102] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f63e103]:
+                      - link "앰배서더 프로그램" [ref=f63e104] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f63e105]:
+                  - heading "무료 도구" [level=3] [ref=f63e106]
+                  - list [ref=f63e107]:
+                    - listitem [ref=f63e108]:
+                      - link "상위 웹사이트" [ref=f63e109] [cursor=pointer]:
+                        - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f63e110]:
+                      - link "SEO 도구" [ref=f63e111] [cursor=pointer]:
+                        - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f63e112]:
+                      - link "SEOquake" [ref=f63e113] [cursor=pointer]:
+                        - /url: https://www.seoquake.com/
+                    - listitem [ref=f63e114]:
+                      - link "Sensor" [ref=f63e115] [cursor=pointer]:
+                        - /url: /sensor/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f63e116]:
+                  - heading "추가 도구" [level=3] [ref=f63e117]
+                  - list [ref=f63e118]:
+                    - listitem [ref=f63e119]:
+                      - link "엔터프라이즈 SEO" [ref=f63e120] [cursor=pointer]:
+                        - /url: /enterprise/seo/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f63e121]:
+                      - link "엔터프라이즈 크롤러" [ref=f63e122] [cursor=pointer]:
+                        - /url: /lp/enterprise-crawler/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f63e123]:
+                      - link "Insights24" [ref=f63e124] [cursor=pointer]:
+                        - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f63e125]:
+                      - link "Mfour" [ref=f63e126] [cursor=pointer]:
+                        - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f63e127]:
+                      - link "Prowly" [ref=f63e128] [cursor=pointer]:
+                        - /url: https://prowly.com/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f63e129]:
+                      - link "App Center" [ref=f63e130] [cursor=pointer]:
+                        - /url: /apps/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f63e131]:
+                      - link "에이전시 파트너" [ref=f63e132] [cursor=pointer]:
+                        - /url: /agencies/?utm_source=semrush&utm_medium=footer
+                    - listitem [ref=f63e133]:
+                      - link "SplitSignal" [ref=f63e134] [cursor=pointer]:
+                        - /url: /splitsignal/?utm_source=semrush&utm_medium=footer
+                - generic [ref=f63e135]:
+                  - heading "회사" [level=3] [ref=f63e136]
+                  - list [ref=f63e137]:
+                    - listitem [ref=f63e138]:
+                      - link "회사 정보" [ref=f63e139] [cursor=pointer]:
+                        - /url: /company/
+                    - listitem [ref=f63e140]:
+                      - link "뉴스룸" [ref=f63e141] [cursor=pointer]:
+                        - /url: /news/
+                    - listitem [ref=f63e142]:
+                      - link "지원 가능 직무" [ref=f63e143] [cursor=pointer]:
+                        - /url: https://careers.semrush.com/
+                    - listitem [ref=f63e144]:
+                      - link "파트너" [ref=f63e145] [cursor=pointer]:
+                        - /url: /company/partners/
+                    - listitem [ref=f63e146]:
+                      - link "법률 정보" [ref=f63e147] [cursor=pointer]:
+                        - /url: /company/legal/
+                    - listitem [ref=f63e148]:
+                      - link "개인정보처리방침" [ref=f63e149] [cursor=pointer]:
+                        - /url: /company/legal/privacy-policy/
+                    - listitem [ref=f63e150]:
+                      - link "쿠키 설정" [ref=f63e151] [cursor=pointer]:
+                        - /url: javascript:window.showConsentSettings();
+                    - listitem [ref=f63e152]:
+                      - link "내 개인 정보를 판매하지 마세요" [ref=f63e153] [cursor=pointer]:
+                        - /url: javascript:window.showDontSellMyDataSettings();
+                    - listitem [ref=f63e154]:
+                      - link "보안 정보" [ref=f63e155] [cursor=pointer]:
+                        - /url: /company/security/
+                    - listitem [ref=f63e156]:
+                      - link "Semrush Select" [ref=f63e157] [cursor=pointer]:
+                        - /url: /company/semrush-select/
+                    - listitem [ref=f63e158]:
+                      - link "글로벌 이슈 인덱스" [ref=f63e159] [cursor=pointer]:
+                        - /url: /company/global-issues/
+                    - listitem [ref=f63e160]:
+                      - link "문의하기" [ref=f63e161] [cursor=pointer]:
+                        - /url: /company/contacts/
+              - generic [ref=f63e163]:
+                - heading "소셜미디어" [level=3] [ref=f63e164]
+                - list [ref=f63e165]:
+                  - listitem [ref=f63e166]:
+                    - link "Semrush X (Twitter)" [ref=f63e167] [cursor=pointer]:
+                      - /url: https://x.com/semrush
+                      - text: X (Twitter)
+                  - listitem [ref=f63e168]:
+                    - link "Semrush Facebook" [ref=f63e169] [cursor=pointer]:
+                      - /url: https://www.facebook.com/Semrush
+                      - text: Facebook
+                  - listitem [ref=f63e170]:
+                    - link "Semrush LinkedIn" [ref=f63e171] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/company/semrush
+                      - text: LinkedIn
+                  - listitem [ref=f63e172]:
+                    - link "Semrush Instagram" [ref=f63e173] [cursor=pointer]:
+                      - /url: https://instagram.com/semrush/
+                      - text: Instagram
+                  - listitem [ref=f63e174]:
+                    - link "Semrush YouTube" [ref=f63e175] [cursor=pointer]:
+                      - /url: https://www.youtube.com/user/SemrushHQ
+                      - text: YouTube
+                  - listitem [ref=f63e176]:
+                    - link "Semrush Pinterest" [ref=f63e177] [cursor=pointer]:
+                      - /url: https://www.pinterest.com/semrush/
+                      - text: Pinterest
+              - generic [ref=f63e179]:
+                - heading "언어" [level=3] [ref=f63e180]
+                - combobox "언어 변경" [ref=f63e183] [cursor=pointer]:
+                  - text: 한국어
+                  - img [ref=f63e184]
+          - generic [ref=f63e189]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f63e191]:
+    
+  - button "Open Intercom Messenger" [ref=f63e192] [cursor=pointer]:
+    - img [ref=f63e194]
+    - generic:
+      - img
