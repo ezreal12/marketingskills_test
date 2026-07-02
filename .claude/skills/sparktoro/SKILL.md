@@ -18,10 +18,10 @@ directly — no browser, no snapshots, no DOM scraping, no CSV export, no visual
 It also creates reports. Requires a paid plan (Personal $50/mo and up); auth is OAuth 2.1 (no API key).
 
 - Endpoint `https://mcp.sparktoro.com/mcp`; tools appear as `mcp__sparktoro__<tool>`.
-- The 16 tools, the full page→tool map, and setup/OAuth steps: **`references/mcp-tools.md`**.
-- If the `sparktoro` MCP tools are not available in the session, tell the user to connect once
-  (`claude mcp add sparktoro https://mcp.sparktoro.com/mcp --transport http` → `claude mcp connect sparktoro`),
-  then fall back to Playwright in the meantime.
+- The 18 tools (live-verified 2026-07-01), the full page→tool map, and setup/OAuth steps: **`references/mcp-tools.md`**.
+- If the `sparktoro` MCP tools are not available in the session, connect once — the server is
+  already in `.mcp.json`, so just authenticate: `claude mcp login sparktoro` (one-time browser
+  OAuth; `claude mcp list` should then show `sparktoro ✔ Connected`). Fall back to Playwright in the meantime.
 
 **Use the Playwright fallback (below) only for what the MCP cannot do**: Lists, Projects,
 Hidden Gems sub-views, Demographics → Skills & Education, email-list Import, and the in-app
@@ -30,6 +30,7 @@ Take Action UI. See the ❌ rows in `references/mcp-tools.md`.
 ## Critical Constraints
 
 - **Interface order**: MCP first (`mcp__sparktoro__*`); Playwright (`mcp__playwright__browser_*`) only for the app-only features listed above. Do not use browsermcp.
+- **No REST API path**: the SparkToro REST API (`api.sparktoro.com/v3`) requires a separate Bearer key that is **waitlist-gated and NOT issued on this account** (verified 2026-07-01 at `/api/dashboard`). This skill therefore never calls the REST API. Anything the MCP cannot return is done via the **Playwright fallback**, not the API.
 - **Report generation costs quota**: `create_report` (MCP) and clicking "Create Report" (browser) both decrement the plan's report quota (Personal = 4/mo, Free = 3). Do NOT create a report unless the user explicitly asked. To explore data without spending quota, use the always-free example reports in the Help Hub (see `references/site-map.md`).
 - **Take Action costs credits (browser only)**: Generating a Take Action result in-app spends a credit and is Business+ only. The MCP has no Take-Action tool — instead pull the data via MCP and generate the marketing action yourself (see Mode 6). Don't generate the in-app version unless asked.
 - **Playwright fallback — URL boundary**: Stay within `https://sparktoro.com/product/`. Reports: `/product/report/{reportId}/{section}`; Account: `/account/*`. Never rely on the public marketing pages (`/product`, `/pricing`, `/api`) for audience data — they are sales pages.
@@ -94,34 +95,51 @@ Each mode leads with the **MCP tool** (primary). The Playwright path is the fall
 where noted. Full tool reference + page→tool map: `references/mcp-tools.md`.
 
 ### Mode 1: Create an Audience Report
-- **MCP**: `create_report(description)` → returns `report_id`; poll `get_report_status` until ready.
-  Spends 1 report from quota — only call when the user explicitly asked. `list_reports` to reuse
-  an existing report instead. (⚠️ Location targeting param not yet confirmed on the MCP tool.)
+- **MCP**: `create_report(prompt, location)` → returns `report_id` with status "processing";
+  poll `get_report_status(report_id)` every 5–10s until "ready". Spends 1 report from quota —
+  only call when the user explicitly asked. `list_reports(limit)` to reuse an existing report;
+  `get_quota()` to check reports remaining / billing period / locked sections.
+  - `location` accepts **country codes only** (`us`, `ca`, `uk`). For finer geography (state/city/ZIP),
+    put it in the natural-language `prompt` (e.g. `location="us"`, `prompt="male golfers 30-50 in Washington state"`).
+  - Audience = **people, not topics**; demographics/interests/brands go in the `prompt` text.
 - **Fallback (Playwright)**: `/product/audience/new`, Describe box (max 500 chars) + Location dropdown → "Create Report".
 - **Import mode** (single-column CSV of 5,000–10,000 emails, **Agency only**) has no MCP tool → Playwright only.
 
 ### Mode 2: Read Demographics (personas)
-- **MCP**: `get_demographics(report_id)` → age, gender, seniority, company size, salary, location;
-  `get_tam` → market size; `get_bio_keywords` → self-description terms.
-- **Fallback (Playwright)**: **Skills & Education** (`/demographics/education`) is NOT covered by
-  `get_demographics` fields → read it via browser at `/product/report/{id}/demographics/education`.
+- **MCP**: `get_demographics(report_id, location?)` → gender split, age distribution, salary bands,
+  job titles by role & seniority, company size (`location` is an input country-code filter, **not**
+  a returned field); `get_tam` → market size; `get_bio_keywords` → self-description terms.
+- **Fallback (Playwright)**: two sub-pages are NOT confirmed in `get_demographics` output →
+  read them via browser at `/product/report/{id}/demographics/…`:
+  - **Skills & Education** (`/demographics/education`) — not among the returned fields.
+  - **Geography** (`/demographics/geography`) — the tool's returned fields don't list a geographic
+    *distribution*; `location` only filters the audience. Confirm with a sample call or use the app.
 
 ### Mode 3: Platform Preferences (social/search/AI strategy)
-- **MCP**: `get_networks(report_id)` → most-active social networks; `get_apps(report_id)` → apps used.
-- **Fallback (Playwright)**: if you need the full **"vs US Average"** comparison table, the 8-category
-  split (Search & AI / Entertainment / Lifestyle / Finance / Sports / E-commerce), or the per-row
-  **View History** timeseries, those are not confirmed on the MCP tools — read the platform pages in-app.
+- **MCP**: `get_networks(report_id)` → most-active social networks; `get_apps(report_id, app_type)` → apps
+  by category. `app_type` is **required** and returns **one category per call** — valid values (live-verified):
+  `ai`, `productivity`, `entertainment`, `lifestyle`, `finance`, `sports`, `ecommerce`. Call once per
+  category you need (do NOT loop all seven unless asked). (Free plan: only `app_type="ai"` is allowed.)
+- **Fallback (Playwright)**: the **"vs US Average"** comparison column and the per-row **View History**
+  timeseries are app presentation features not returned by the tools — read the platform pages in-app if needed.
 
-### Mode 4: Affinity Targets (websites, YouTube, podcasts, subreddits, social)
-- **MCP**: `get_websites` (sites read), `get_press` (news outlets for PR), `get_youtube`,
-  `get_new_podcasts`, `get_social` (accounts followed), `get_reddit` (subreddits).
+### Mode 4: Affinity Targets (websites, YouTube, podcasts, subreddits, social, brands)
+- **MCP**: `get_websites` (domains + affinity + monthly-visit est. + domain authority),
+  `get_press` (news/press outlets for PR), `get_youtube` (channels + subscriber counts + affinity),
+  `get_podcasts` (shows + hosts + networks + affinity), `get_social` (accounts + follower counts + affinity),
+  `get_reddit` (subreddits + member counts + affinity), `get_brands` (brands/products the audience
+  resonates with, scored 25–100 + category tag). `get_tam(report_id)` → estimated population, YoY growth,
+  annual market value (USD) + rationale.
 - **Fallback (Playwright)**: **Hidden Gems** (`/websites-gems`, `/social-gems`) — high-reach,
   lower-affinity, easier-to-win targets — have no dedicated MCP tool → read in-app.
+- ⚠️ Cold-path sections (`get_bio_keywords`, `get_search_keywords`, `get_podcasts`, `get_brands`,
+  `get_prompts`) call OpenAI on first fetch and can take up to ~2 min; cached calls are sub-second. Retry once on timeout.
 
 ### Mode 5: Search & AI Demand (SEO / AIO / content)
-- **MCP**: `get_keywords(report_id)` → search keywords; `get_prompts(report_id)` → AI-prompt topics.
-- **Fallback (Playwright)**: if you specifically need Keyword **Volume/CPC/Volume-History** columns or
-  the **Example Prompts** modal text and they are absent from the MCP JSON, read `/keywords` / `/prompts` in-app.
+- **MCP**: `get_search_keywords(report_id)` → search keywords ranked by audience affinity;
+  `get_prompts(report_id)` → likely AI-assistant prompts the audience uses.
+- **Fallback (Playwright)**: the tools rank keywords by affinity but do **not** surface Google
+  **Volume/CPC/Volume-History** columns or the **Example Prompts** modal text — read `/keywords` / `/prompts` in-app if you need those.
 
 ### Mode 6: Turn Data into Actions (Take Action)
 - **No MCP tool.** The in-app Take Action generator is Business+ only. Instead, pull the relevant data
