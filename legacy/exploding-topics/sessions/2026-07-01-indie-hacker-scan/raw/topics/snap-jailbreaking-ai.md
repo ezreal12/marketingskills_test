@@ -1,0 +1,518 @@
+- generic [active] [ref=f2582e1]:
+  - generic [ref=f2582e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2582e4]
+    - generic [ref=f2582e5]:
+      - main [ref=f2582e6]:
+        - generic [ref=f2582e8]:
+          - generic [ref=f2582e10]:
+            - generic [ref=f2582e11]:
+              - link "Go to Semrush home" [ref=f2582e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2582e13]
+              - navigation [ref=f2582e15]:
+                - link "My apps" [ref=f2582e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2582e18]: My apps
+                - link "Store" [ref=f2582e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2582e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2582e22]:
+              - link "Exploding Topics" [ref=f2582e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2582e25]: Exploding Topics
+            - generic [ref=f2582e26]:
+              - link "User manual" [ref=f2582e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2582e28]:
+                  - img
+                  - generic [ref=f2582e29]: User manual
+              - button "Send feedback" [ref=f2582e30] [cursor=pointer]:
+                - generic [ref=f2582e31]:
+                  - img
+                  - generic [ref=f2582e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2582e33] [cursor=pointer]:
+                - img [ref=f2582e35]
+          - iframe [ref=f2582e38]:
+            - generic [ref=f2583e81]:
+              - generic [ref=f2583e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2583e83]:
+                  - link [ref=f2583e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2583e85]
+                  - link "Dashboard" [ref=f2583e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2583e105]
+                    - generic [ref=f2583e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2583e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2583e112]
+                    - generic [ref=f2583e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2583e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2583e123]
+                    - generic [ref=f2583e128]: Trends Database
+                    - img [ref=f2583e129]
+                  - link "TikTok Insights BETA" [ref=f2583e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2583e133]
+                    - generic [ref=f2583e137]: TikTok Insights
+                    - generic [ref=f2583e138]: BETA
+                  - link "Trend Analysis" [ref=f2583e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2583e141]
+                    - generic [ref=f2583e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2583e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2583e148]
+                    - generic [ref=f2583e151]: Trending Startups
+                  - link "Trending Products" [ref=f2583e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2583e154]
+                    - generic [ref=f2583e161]: Trending Products
+                  - link "Meta Trends" [ref=f2583e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2583e164]
+                    - generic [ref=f2583e168]: Meta Trends
+                  - link "Reports Library" [ref=f2583e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2583e171]
+                    - generic [ref=f2583e178]: Reports Library
+                  - link "API Access" [ref=f2583e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2583e181]
+                    - generic [ref=f2583e185]: API Access
+              - generic [ref=f2583e187]:
+                - generic [ref=f2583e189]:
+                  - heading "Jailbreaking ai" [level=1] [ref=f2583e191]
+                  - generic [ref=f2583e192]:
+                    - button "Export To CSV" [ref=f2583e194] [cursor=pointer]:
+                      - img [ref=f2583e195]
+                      - text: Export To CSV
+                    - generic [ref=f2583e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2583e202]:
+                  - generic [ref=f2583e205]:
+                    - generic [ref=f2583e206]:
+                      - button "5 years" [ref=f2583e209] [cursor=pointer]:
+                        - generic [ref=f2583e210]: 5 years
+                        - img [ref=f2583e211]
+                      - generic [ref=f2583e214]:
+                        - generic [ref=f2583e215] [cursor=pointer]:
+                          - paragraph [ref=f2583e216]:
+                            - img [ref=f2583e217]
+                          - paragraph [ref=f2583e219]: Forecast
+                          - generic [ref=f2583e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2583e224]
+                    - generic [ref=f2583e228]:
+                      - generic [ref=f2583e229]:
+                        - generic [ref=f2583e230]: 18.1K
+                        - generic [ref=f2583e231]:
+                          - text: Volume
+                          - img [ref=f2583e232]
+                      - generic [ref=f2583e234]:
+                        - generic [ref=f2583e235]: +5300%
+                        - generic [ref=f2583e236]:
+                          - text: Growth
+                          - img [ref=f2583e237]
+                  - generic [ref=f2583e243]:
+                    - generic [ref=f2583e244]:
+                      - text: About the Topic
+                      - img [ref=f2583e247]
+                    - paragraph [ref=f2583e251]: The process involves bypassing the restrictions of AI systems to make them perform unintended tasks. It is a method used to test the safety and security of AI by tricking models into breaking their own rules, requiring ingenuity and technical skill. This practice is part of ongoing efforts to enhance AI robustness and security.
+                  - generic [ref=f2583e252]:
+                    - generic [ref=f2583e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2583e254]
+                    - generic [ref=f2583e257]:
+                      - img [ref=f2583e260]
+                      - img [ref=f2583e268]
+                      - img [ref=f2583e275]
+                      - img [ref=f2583e282]
+                      - img [ref=f2583e290]
+                      - img [ref=f2583e298]
+                      - img [ref=f2583e305]
+                      - img [ref=f2583e313]
+                    - generic [ref=f2583e318]:
+                      - button [ref=f2583e319] [cursor=pointer]:
+                        - img [ref=f2583e320]
+                      - generic [ref=f2583e324]:
+                        - generic:
+                          - img [ref=f2583e327]
+                          - img [ref=f2583e331]
+                          - img [ref=f2583e334]
+                          - img [ref=f2583e337]
+                          - img [ref=f2583e341]
+                          - img [ref=f2583e345]
+                          - img [ref=f2583e348]
+                          - img [ref=f2583e352]
+                  - generic [ref=f2583e354]:
+                    - generic [ref=f2583e355]: Key Indicators
+                    - generic [ref=f2583e357]:
+                      - generic [ref=f2583e358]:
+                        - heading "Growth" [level=6] [ref=f2583e359]:
+                          - text: Growth
+                          - img [ref=f2583e362]
+                        - list [ref=f2583e364]:
+                          - listitem [ref=f2583e365]:
+                            - generic [ref=f2583e366]: Exploding
+                          - listitem [ref=f2583e367]:
+                            - generic [ref=f2583e368]: Regular
+                          - listitem [ref=f2583e369]:
+                            - generic [ref=f2583e370]: Peaked
+                      - generic [ref=f2583e371]:
+                        - heading "Speed" [level=6] [ref=f2583e372]:
+                          - text: Speed
+                          - img [ref=f2583e375]
+                        - list [ref=f2583e377]:
+                          - listitem [ref=f2583e378]:
+                            - generic [ref=f2583e379]: Exponential
+                          - listitem [ref=f2583e380]:
+                            - generic [ref=f2583e381]: Constant
+                          - listitem [ref=f2583e382]:
+                            - generic [ref=f2583e383]: Stationary
+                      - generic [ref=f2583e384]:
+                        - heading "Seasonality" [level=6] [ref=f2583e385]:
+                          - text: Seasonality
+                          - img [ref=f2583e388]
+                        - list [ref=f2583e390]:
+                          - listitem [ref=f2583e391]:
+                            - generic [ref=f2583e392]: High
+                          - listitem [ref=f2583e393]:
+                            - generic [ref=f2583e394]: Medium
+                          - listitem [ref=f2583e395]:
+                            - generic [ref=f2583e396]: Low
+                      - generic [ref=f2583e397]:
+                        - heading "Volatility" [level=6] [ref=f2583e398]:
+                          - text: Volatility
+                          - img [ref=f2583e401]
+                        - list [ref=f2583e403]:
+                          - listitem [ref=f2583e404]:
+                            - generic [ref=f2583e405]: High
+                          - listitem [ref=f2583e406]:
+                            - generic [ref=f2583e407]: Average
+                          - listitem [ref=f2583e408]:
+                            - generic [ref=f2583e409]: Low
+                      - generic [ref=f2583e410]:
+                        - heading "Sentiment" [level=6] [ref=f2583e411]:
+                          - text: Sentiment
+                          - img [ref=f2583e414]
+                        - list [ref=f2583e416]:
+                          - listitem [ref=f2583e417]:
+                            - generic [ref=f2583e418]: Positive
+                          - listitem [ref=f2583e419]:
+                            - generic [ref=f2583e420]: Neutral
+                          - listitem [ref=f2583e421]:
+                            - generic [ref=f2583e422]: Negative
+                      - generic [ref=f2583e423]:
+                        - heading "Forecast" [level=6] [ref=f2583e424]:
+                          - text: Forecast
+                          - img [ref=f2583e427]
+                        - list [ref=f2583e429]:
+                          - listitem [ref=f2583e430]:
+                            - generic [ref=f2583e431]: Growing
+                          - listitem [ref=f2583e432]:
+                            - generic [ref=f2583e433]: Stationary
+                          - listitem [ref=f2583e434]:
+                            - generic [ref=f2583e435]: Declining
+                  - generic [ref=f2583e436]:
+                    - generic [ref=f2583e437]: Categories
+                    - generic [ref=f2583e439]:
+                      - link "Technology" [ref=f2583e440] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/technology-topics
+                      - link "software" [ref=f2583e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/software-topics
+                      - link "Artificial Intelligence" [ref=f2583e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/ai-topics
+                      - link "Programming" [ref=f2583e443] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/programming-topics
+                  - generic [ref=f2583e444]:
+                    - generic [ref=f2583e445]: Related Topics
+                    - link "Make ai +6900% 40.5K" [ref=f2583e449] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/make-ai
+                      - generic [ref=f2583e450]:
+                        - generic [ref=f2583e451]: Make ai
+                        - generic [ref=f2583e456]:
+                          - generic [ref=f2583e458]: +6900%
+                          - generic [ref=f2583e460]: 40.5K
+                    - link "Security information and event management +1011% 165K" [ref=f2583e464] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/security-information-and-event-management-kbDepewR
+                      - generic [ref=f2583e465]:
+                        - generic [ref=f2583e466]: Security information and event management
+                        - generic [ref=f2583e471]:
+                          - generic [ref=f2583e473]: +1011%
+                          - generic [ref=f2583e475]: 165K
+                    - link "Security orchestration automation and response +170% 1K" [ref=f2583e479] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/security-orchestration-automation-and-response
+                      - generic [ref=f2583e480]:
+                        - generic [ref=f2583e481]: Security orchestration automation and response
+                        - generic [ref=f2583e486]:
+                          - generic [ref=f2583e488]: +170%
+                          - generic [ref=f2583e490]: 1K
+                    - link "Make automation +800% 12.1K" [ref=f2583e494] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/make-automation-ChxiKkwW
+                      - generic [ref=f2583e495]:
+                        - generic [ref=f2583e496]: Make automation
+                        - generic [ref=f2583e501]:
+                          - generic [ref=f2583e503]: +800%
+                          - generic [ref=f2583e505]: 12.1K
+                    - link "Cloud security management +820% 480" [ref=f2583e509] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloud-security-management
+                      - generic [ref=f2583e510]:
+                        - generic [ref=f2583e511]: Cloud security management
+                        - generic [ref=f2583e516]:
+                          - generic [ref=f2583e518]: +820%
+                          - generic [ref=f2583e520]: "480"
+                  - generic [ref=f2583e522]:
+                    - generic [ref=f2583e524]:
+                      - img [ref=f2583e526]
+                      - generic [ref=f2583e531]: Related Trends
+                    - generic [ref=f2583e534]:
+                      - generic [ref=f2583e535]:
+                        - link "jailbreak ai github +181%" [ref=f2583e536] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreak%20ai%20github&geo=ALL
+                          - generic [ref=f2583e537]:
+                            - generic [ref=f2583e538]: jailbreak ai github
+                            - generic [ref=f2583e546]: +181%
+                        - link "jailbroken ai +177%" [ref=f2583e547] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbroken%20ai&geo=ALL
+                          - generic [ref=f2583e548]:
+                            - generic [ref=f2583e549]: jailbroken ai
+                            - generic [ref=f2583e557]: +177%
+                        - link "jailbreak claude ai +860%" [ref=f2583e558] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreak%20claude%20ai&geo=ALL
+                          - generic [ref=f2583e559]:
+                            - generic [ref=f2583e560]: jailbreak claude ai
+                            - generic [ref=f2583e568]: +860%
+                        - link "jailbreaking a firestick 4k +367%" [ref=f2583e569] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreaking%20a%20firestick%204k&geo=ALL
+                          - generic [ref=f2583e570]:
+                            - generic [ref=f2583e571]: jailbreaking a firestick 4k
+                            - generic [ref=f2583e579]: +367%
+                        - link "jailbreak ai +524%" [ref=f2583e580] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreak%20ai&geo=ALL
+                          - generic [ref=f2583e581]:
+                            - generic [ref=f2583e582]: jailbreak ai
+                            - generic [ref=f2583e590]: +524%
+                        - link "jailbreaking claude +550%" [ref=f2583e591] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreaking%20claude&geo=ALL
+                          - generic [ref=f2583e592]:
+                            - generic [ref=f2583e593]: jailbreaking claude
+                            - generic [ref=f2583e601]: +550%
+                        - link "jailbreaking gpt 5 +3900%" [ref=f2583e602] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreaking%20gpt%205&geo=ALL
+                          - generic [ref=f2583e603]:
+                            - generic [ref=f2583e604]: jailbreaking gpt 5
+                            - generic [ref=f2583e612]: +3900%
+                        - link "jailbreaking grok +189%" [ref=f2583e613] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreaking%20grok&geo=ALL
+                          - generic [ref=f2583e614]:
+                            - generic [ref=f2583e615]: jailbreaking grok
+                            - generic [ref=f2583e623]: +189%
+                        - link "jailbreak my ai +100%" [ref=f2583e624] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreak%20my%20ai&geo=ALL
+                          - generic [ref=f2583e625]:
+                            - generic [ref=f2583e626]: jailbreak my ai
+                            - generic [ref=f2583e634]: +100%
+                        - link "jailbreaking in genai +99X+" [ref=f2583e635] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreaking%20in%20genai&geo=ALL
+                          - generic [ref=f2583e636]:
+                            - generic [ref=f2583e637]: jailbreaking in genai
+                            - generic [ref=f2583e645]: +99X+
+                        - link "jailbreaking my firestick +23%" [ref=f2583e646] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreaking%20my%20firestick&geo=ALL
+                          - generic [ref=f2583e647]:
+                            - generic [ref=f2583e648]: jailbreaking my firestick
+                            - generic [ref=f2583e656]: +23%
+                        - link "jailbreak ai prompt +222%" [ref=f2583e657] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreak%20ai%20prompt&geo=ALL
+                          - generic [ref=f2583e658]:
+                            - generic [ref=f2583e659]: jailbreak ai prompt
+                            - generic [ref=f2583e667]: +222%
+                        - link "jailbreaking vs rooting +30%" [ref=f2583e668] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreaking%20vs%20rooting&geo=ALL
+                          - generic [ref=f2583e669]:
+                            - generic [ref=f2583e670]: jailbreaking vs rooting
+                            - generic [ref=f2583e678]: +30%
+                        - link "jailbreaking ai reddit +40%" [ref=f2583e679] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jailbreaking%20ai%20reddit&geo=ALL
+                          - generic [ref=f2583e680]:
+                            - generic [ref=f2583e681]: jailbreaking ai reddit
+                            - generic [ref=f2583e689]: +40%
+                      - generic [ref=f2583e690]:
+                        - generic [ref=f2583e691]: Page 1 of 2
+                        - generic [ref=f2583e692] [cursor=pointer]:
+                          - generic [ref=f2583e693]: Next
+                          - img [ref=f2583e694]
+              - contentinfo [ref=f2583e696]:
+                - paragraph [ref=f2583e697]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2582e39]:
+          - list "유용한 링크" [ref=f2582e41]:
+            - listitem [ref=f2582e42]:
+              - link "쿠키 설정" [ref=f2582e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2582e44]:
+              - link "법률 정보" [ref=f2582e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2582e46]:
+              - link "문의하기" [ref=f2582e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2582e48] [cursor=pointer]
+        - contentinfo [ref=f2582e53]:
+          - generic [ref=f2582e54]:
+            - generic [ref=f2582e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2582e56]
+              - paragraph [ref=f2582e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2582e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2582e59]:
+              - generic [ref=f2582e60]:
+                - paragraph [ref=f2582e61]: Semrush
+                - list [ref=f2582e62]:
+                  - listitem [ref=f2582e63]:
+                    - link "Semrush One" [ref=f2582e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2582e65]:
+                    - link "기능" [ref=f2582e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2582e67]:
+                    - link "가격" [ref=f2582e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2582e69]:
+                    - link "Semrush 비교" [ref=f2582e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2582e71]:
+                    - link "성공사례" [ref=f2582e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2582e73]:
+                    - link "통계 자료 및 수치" [ref=f2582e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2582e75]:
+                    - link "제휴 프로그램" [ref=f2582e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2582e77]:
+                - paragraph [ref=f2582e78]: 추가 도구
+                - list [ref=f2582e79]:
+                  - listitem [ref=f2582e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2582e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2582e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2582e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2582e84]:
+                    - link "엔터프라이즈 SI" [ref=f2582e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2582e86]:
+                    - link "Insights24" [ref=f2582e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2582e88]:
+                    - link "Mfour" [ref=f2582e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2582e90]:
+                    - link "App Center" [ref=f2582e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2582e92]:
+                    - link "상위 웹사이트" [ref=f2582e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2582e94]:
+                    - link "무료 도구" [ref=f2582e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2582e96]:
+                    - link "Sensor" [ref=f2582e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2582e98]:
+                - paragraph [ref=f2582e99]: 회사
+                - list [ref=f2582e100]:
+                  - listitem [ref=f2582e101]:
+                    - link "회사 정보" [ref=f2582e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2582e103]:
+                    - link "뉴스" [ref=f2582e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2582e105]:
+                    - link "지원 가능 직무" [ref=f2582e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2582e107]:
+                    - link "파트너" [ref=f2582e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2582e109]:
+                    - link "Semrush Select" [ref=f2582e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2582e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2582e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2582e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2582e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2582e115]:
+                    - link "문의하기" [ref=f2582e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2582e117]:
+                - generic [ref=f2582e118]:
+                  - paragraph [ref=f2582e119]: 지원
+                  - list [ref=f2582e120]:
+                    - listitem [ref=f2582e121]:
+                      - link "지식 베이스" [ref=f2582e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2582e123]:
+                      - link "아카데미" [ref=f2582e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2582e125]:
+                      - link "Semrush API" [ref=f2582e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2582e127]:
+                  - paragraph [ref=f2582e128]: 업계 뉴스
+                  - list [ref=f2582e129]:
+                    - listitem [ref=f2582e130]:
+                      - link "Semrush 블로그" [ref=f2582e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2582e132]:
+                      - link "웨비나" [ref=f2582e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2582e134]:
+                      - link "앰배서더 프로그램" [ref=f2582e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2582e136]:
+              - list [ref=f2582e137]:
+                - listitem [ref=f2582e138]:
+                  - link "Semrush linkedin" [ref=f2582e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2582e140]:
+                  - link "Semrush instagram" [ref=f2582e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2582e142]:
+                  - link "Semrush tiktok" [ref=f2582e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2582e144]:
+                  - link "Semrush youtube" [ref=f2582e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2582e146]:
+                  - link "Semrush facebook" [ref=f2582e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2582e148]:
+                  - link "Semrush twitter" [ref=f2582e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2582e150]:
+                - link "Adobe" [ref=f2582e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2582e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2582e154]:
+              - listitem [ref=f2582e155]:
+                - link "개인정보처리방침" [ref=f2582e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2582e157]:
+                - link "서비스 약관" [ref=f2582e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2582e159]:
+                - link "쿠키 설정" [ref=f2582e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2582e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2582e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2582e165] [cursor=pointer]:
+    - img [ref=f2582e167]
+    - generic:
+      - img

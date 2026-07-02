@@ -1,0 +1,813 @@
+- generic [active] [ref=f341e1]:
+  - generic [ref=f341e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f341e4]
+    - generic [ref=f341e5]:
+      - main [ref=f341e6]:
+        - generic [ref=f341e8]:
+          - generic [ref=f341e10]:
+            - generic [ref=f341e11]:
+              - link "Go to Semrush home" [ref=f341e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f341e13]
+              - navigation [ref=f341e15]:
+                - link "My apps" [ref=f341e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f341e18]: My apps
+                - link "Store" [ref=f341e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f341e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f341e22]:
+              - link "Exploding Topics" [ref=f341e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f341e25]: Exploding Topics
+            - generic [ref=f341e26]:
+              - link "User manual" [ref=f341e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f341e28]:
+                  - img
+                  - generic [ref=f341e29]: User manual
+              - button "Send feedback" [ref=f341e30] [cursor=pointer]:
+                - generic [ref=f341e31]:
+                  - img
+                  - generic [ref=f341e32]: Send feedback
+              - button "Open the app settings menu" [ref=f341e33] [cursor=pointer]:
+                - img [ref=f341e35]
+          - iframe [ref=f341e38]:
+            - generic [ref=f342e81]:
+              - generic [ref=f342e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f342e83]:
+                  - link [ref=f342e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f342e85]
+                  - link "Dashboard" [ref=f342e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f342e105]
+                    - generic [ref=f342e109]: Dashboard
+                  - link "Trend Tracking" [ref=f342e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f342e112]
+                    - generic [ref=f342e120]: Trend Tracking
+                  - link "Trends Database" [ref=f342e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f342e123]
+                    - generic [ref=f342e128]: Trends Database
+                    - img [ref=f342e129]
+                  - link "TikTok Insights BETA" [ref=f342e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f342e133]
+                    - generic [ref=f342e137]: TikTok Insights
+                    - generic [ref=f342e138]: BETA
+                  - link "Trend Analysis" [ref=f342e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f342e141]
+                    - generic [ref=f342e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f342e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f342e148]
+                    - generic [ref=f342e151]: Trending Startups
+                  - link "Trending Products" [ref=f342e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f342e154]
+                    - generic [ref=f342e161]: Trending Products
+                  - link "Meta Trends" [ref=f342e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f342e164]
+                    - generic [ref=f342e168]: Meta Trends
+                  - link "Reports Library" [ref=f342e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f342e171]
+                    - generic [ref=f342e178]: Reports Library
+                  - link "API Access" [ref=f342e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f342e181]
+                    - generic [ref=f342e185]: API Access
+              - generic [ref=f342e186]:
+                - generic [ref=f342e187]:
+                  - link "Database" [ref=f342e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f342e189]: /
+                  - generic [ref=f342e190]: Home
+                - generic [ref=f342e191]:
+                  - generic [ref=f342e192]: Home Topics
+                  - button "Export Trend Data to CSV" [ref=f342e194] [cursor=pointer]:
+                    - img [ref=f342e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f342e199]:
+                  - generic [ref=f342e200]:
+                    - generic [ref=f342e201]: Sort By
+                    - generic [ref=f342e206] [cursor=pointer]:
+                      - generic [ref=f342e207]: Discovered Date
+                      - img [ref=f342e208]
+                  - generic [ref=f342e210]:
+                    - generic [ref=f342e211]: Timeframe
+                    - generic [ref=f342e216] [cursor=pointer]:
+                      - generic [ref=f342e217]: 5 years
+                      - img [ref=f342e218]
+                  - generic [ref=f342e220]:
+                    - generic [ref=f342e221]: Growth
+                    - generic [ref=f342e226] [cursor=pointer]:
+                      - generic [ref=f342e227]: regular
+                      - img [ref=f342e228]
+                  - generic [ref=f342e230]:
+                    - generic [ref=f342e231]: Type
+                    - generic [ref=f342e236] [cursor=pointer]:
+                      - generic [ref=f342e237]: non-brands
+                      - img [ref=f342e238]
+                  - generic [ref=f342e240]:
+                    - generic [ref=f342e241]: Volatility
+                    - generic [ref=f342e246] [cursor=pointer]:
+                      - generic [ref=f342e247]: Volatile + Stable
+                      - img [ref=f342e248]
+                - generic [ref=f342e251]:
+                  - link "Tonka bean fragrance 6.6K Volume +720% Growth Known for its warm, sweet, and slightly spicy aroma, this fragrance features notes of vanilla, almond, cinnamon, and cloves. It is commonly utilized in both men's and women's perfumes, particularly in oriental and gourmand fragrances, offering a rich and comforting scent profile. The fragrance appeals to individuals seeking a luxurious and exotic scent experience, often favored by those who appreciate complex and layered aromas. Track Topic" [ref=f342e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tonka-bean-fragrance
+                    - link "Tonka bean fragrance 6.6K Volume +720% Growth Known for its warm, sweet, and slightly spicy aroma, this fragrance features notes of vanilla, almond, cinnamon, and cloves. It is commonly utilized in both men's and women's perfumes, particularly in oriental and gourmand fragrances, offering a rich and comforting scent profile. The fragrance appeals to individuals seeking a luxurious and exotic scent experience, often favored by those who appreciate complex and layered aromas. Track Topic" [ref=f342e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tonka-bean-fragrance
+                      - generic [ref=f342e255]:
+                        - generic [ref=f342e256]:
+                          - generic [ref=f342e258]: Tonka bean fragrance
+                          - generic [ref=f342e261]:
+                            - generic [ref=f342e262]:
+                              - generic [ref=f342e263]: 6.6K
+                              - generic [ref=f342e264]: Volume
+                            - generic [ref=f342e265]:
+                              - generic [ref=f342e266]: +720%
+                              - generic [ref=f342e267]: Growth
+                        - generic [ref=f342e271]:
+                          - generic [ref=f342e272]: Known for its warm, sweet, and slightly spicy aroma, this fragrance features notes of vanilla, almond, cinnamon, and cloves. It is commonly utilized in both men's and women's perfumes, particularly in oriental and gourmand fragrances, offering a rich and comforting scent profile. The fragrance appeals to individuals seeking a luxurious and exotic scent experience, often favored by those who appreciate complex and layered aromas.
+                          - generic [ref=f342e276]: Track Topic
+                  - link "Antibacterial towel 880 Volume +717% Growth Towels designed to inhibit the growth of bacteria and other microorganisms, often incorporating antimicrobial materials such as silver ions. These towels provide enhanced hygiene by reducing the risk of bacterial contamination, making them particularly useful in environments where cleanliness is crucial, such as kitchens, gyms, and bathrooms. Antibacterial towels are ideal for individuals and facilities prioritizing hygiene and sanitation in their daily routines. Track Topic" [ref=f342e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/antibacterial-towel-JkFzMKsa
+                    - link "Antibacterial towel 880 Volume +717% Growth Towels designed to inhibit the growth of bacteria and other microorganisms, often incorporating antimicrobial materials such as silver ions. These towels provide enhanced hygiene by reducing the risk of bacterial contamination, making them particularly useful in environments where cleanliness is crucial, such as kitchens, gyms, and bathrooms. Antibacterial towels are ideal for individuals and facilities prioritizing hygiene and sanitation in their daily routines. Track Topic" [ref=f342e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/antibacterial-towel-JkFzMKsa
+                      - generic [ref=f342e280]:
+                        - generic [ref=f342e281]:
+                          - generic [ref=f342e283]: Antibacterial towel
+                          - generic [ref=f342e286]:
+                            - generic [ref=f342e287]:
+                              - generic [ref=f342e288]: "880"
+                              - generic [ref=f342e289]: Volume
+                            - generic [ref=f342e290]:
+                              - generic [ref=f342e291]: +717%
+                              - generic [ref=f342e292]: Growth
+                        - generic [ref=f342e296]:
+                          - generic [ref=f342e297]: Towels designed to inhibit the growth of bacteria and other microorganisms, often incorporating antimicrobial materials such as silver ions. These towels provide enhanced hygiene by reducing the risk of bacterial contamination, making them particularly useful in environments where cleanliness is crucial, such as kitchens, gyms, and bathrooms. Antibacterial towels are ideal for individuals and facilities prioritizing hygiene and sanitation in their daily routines.
+                          - generic [ref=f342e301]: Track Topic
+                  - link "Color drenching paint 2.4K Volume +7500% Growth This painting technique involves applying the same color to the walls, trim, and ceiling of a room to create a unified and immersive atmosphere. By using a single color throughout, color drenching enhances the visual impact and can make a space feel more expansive or intimate, depending on the chosen hue. It is particularly appealing to interior designers and homeowners looking to achieve a bold, cohesive look in their living spaces. Track Topic" [ref=f342e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/color-drenching-paint
+                    - link "Color drenching paint 2.4K Volume +7500% Growth This painting technique involves applying the same color to the walls, trim, and ceiling of a room to create a unified and immersive atmosphere. By using a single color throughout, color drenching enhances the visual impact and can make a space feel more expansive or intimate, depending on the chosen hue. It is particularly appealing to interior designers and homeowners looking to achieve a bold, cohesive look in their living spaces. Track Topic" [ref=f342e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/color-drenching-paint
+                      - generic [ref=f342e305]:
+                        - generic [ref=f342e306]:
+                          - generic [ref=f342e308]: Color drenching paint
+                          - generic [ref=f342e311]:
+                            - generic [ref=f342e312]:
+                              - generic [ref=f342e313]: 2.4K
+                              - generic [ref=f342e314]: Volume
+                            - generic [ref=f342e315]:
+                              - generic [ref=f342e316]: +7500%
+                              - generic [ref=f342e317]: Growth
+                        - generic [ref=f342e321]:
+                          - generic [ref=f342e322]: This painting technique involves applying the same color to the walls, trim, and ceiling of a room to create a unified and immersive atmosphere. By using a single color throughout, color drenching enhances the visual impact and can make a space feel more expansive or intimate, depending on the chosen hue. It is particularly appealing to interior designers and homeowners looking to achieve a bold, cohesive look in their living spaces.
+                          - generic [ref=f342e326]: Track Topic
+                  - link "Interactive pet camera 1.9K Volume +99X+ Growth Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely. Track Topic" [ref=f342e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/interactive-pet-camera
+                    - link "Interactive pet camera 1.9K Volume +99X+ Growth Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely. Track Topic" [ref=f342e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/interactive-pet-camera
+                      - generic [ref=f342e330]:
+                        - generic [ref=f342e331]:
+                          - generic [ref=f342e333]: Interactive pet camera
+                          - generic [ref=f342e336]:
+                            - generic [ref=f342e337]:
+                              - generic [ref=f342e338]: 1.9K
+                              - generic [ref=f342e339]: Volume
+                            - generic [ref=f342e340]:
+                              - generic [ref=f342e341]: +99X+
+                              - generic [ref=f342e342]: Growth
+                        - generic [ref=f342e346]:
+                          - generic [ref=f342e347]: Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely.
+                          - generic [ref=f342e351]: Track Topic
+                  - link "Non toxic skillet 49.5K Volume +5000% Growth Cookware designed to be free from harmful chemicals, ensuring safer food preparation. These skillets are typically made from materials such as stainless steel, cast iron, and enameled cast iron, which do not contain substances like PFAS. They are ideal for health-conscious individuals seeking to minimize exposure to potentially toxic materials in their cooking utensils. Track Topic" [ref=f342e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-skillet
+                    - link "Non toxic skillet 49.5K Volume +5000% Growth Cookware designed to be free from harmful chemicals, ensuring safer food preparation. These skillets are typically made from materials such as stainless steel, cast iron, and enameled cast iron, which do not contain substances like PFAS. They are ideal for health-conscious individuals seeking to minimize exposure to potentially toxic materials in their cooking utensils. Track Topic" [ref=f342e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-skillet
+                      - generic [ref=f342e355]:
+                        - generic [ref=f342e356]:
+                          - generic [ref=f342e358]: Non toxic skillet
+                          - generic [ref=f342e361]:
+                            - generic [ref=f342e362]:
+                              - generic [ref=f342e363]: 49.5K
+                              - generic [ref=f342e364]: Volume
+                            - generic [ref=f342e365]:
+                              - generic [ref=f342e366]: +5000%
+                              - generic [ref=f342e367]: Growth
+                        - generic [ref=f342e371]:
+                          - generic [ref=f342e372]: Cookware designed to be free from harmful chemicals, ensuring safer food preparation. These skillets are typically made from materials such as stainless steel, cast iron, and enameled cast iron, which do not contain substances like PFAS. They are ideal for health-conscious individuals seeking to minimize exposure to potentially toxic materials in their cooking utensils.
+                          - generic [ref=f342e376]: Track Topic
+                  - link "Boneless couch 301K Volume +7600% Growth A flexible and modern-style sofa designed for compact living spaces, offering ease of maintenance and adaptability. This couch is distinguished by its ability to fit into small apartments while providing comfort and style. It is particularly beneficial for individuals living in urban environments with limited space, seeking functional and stylish furniture solutions. Track Topic" [ref=f342e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boneless-couch-8KgxTKH9
+                    - link "Boneless couch 301K Volume +7600% Growth A flexible and modern-style sofa designed for compact living spaces, offering ease of maintenance and adaptability. This couch is distinguished by its ability to fit into small apartments while providing comfort and style. It is particularly beneficial for individuals living in urban environments with limited space, seeking functional and stylish furniture solutions. Track Topic" [ref=f342e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boneless-couch-8KgxTKH9
+                      - generic [ref=f342e380]:
+                        - generic [ref=f342e381]:
+                          - generic [ref=f342e383]: Boneless couch
+                          - generic [ref=f342e386]:
+                            - generic [ref=f342e387]:
+                              - generic [ref=f342e388]: 301K
+                              - generic [ref=f342e389]: Volume
+                            - generic [ref=f342e390]:
+                              - generic [ref=f342e391]: +7600%
+                              - generic [ref=f342e392]: Growth
+                        - generic [ref=f342e396]:
+                          - generic [ref=f342e397]: A flexible and modern-style sofa designed for compact living spaces, offering ease of maintenance and adaptability. This couch is distinguished by its ability to fit into small apartments while providing comfort and style. It is particularly beneficial for individuals living in urban environments with limited space, seeking functional and stylish furniture solutions.
+                          - generic [ref=f342e401]: Track Topic
+                  - link "Picopresso 9.9K Volume +556% Growth This is a portable, manual espresso maker designed by Wacaco, recognized for its compact size and capability to produce high-quality espresso shots without the need for electricity. It stands out due to its innovative design that allows coffee enthusiasts to enjoy barista-level espresso on the go, making it a unique offering in the portable coffee maker market. The Picopresso is particularly appealing to coffee aficionados and travelers who value convenience and quality in their coffee experience. Track Topic" [ref=f342e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/picopresso-crifCbz2
+                    - link "Picopresso 9.9K Volume +556% Growth This is a portable, manual espresso maker designed by Wacaco, recognized for its compact size and capability to produce high-quality espresso shots without the need for electricity. It stands out due to its innovative design that allows coffee enthusiasts to enjoy barista-level espresso on the go, making it a unique offering in the portable coffee maker market. The Picopresso is particularly appealing to coffee aficionados and travelers who value convenience and quality in their coffee experience. Track Topic" [ref=f342e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/picopresso-crifCbz2
+                      - generic [ref=f342e405]:
+                        - generic [ref=f342e406]:
+                          - generic [ref=f342e408]: Picopresso
+                          - generic [ref=f342e411]:
+                            - generic [ref=f342e412]:
+                              - generic [ref=f342e413]: 9.9K
+                              - generic [ref=f342e414]: Volume
+                            - generic [ref=f342e415]:
+                              - generic [ref=f342e416]: +556%
+                              - generic [ref=f342e417]: Growth
+                        - generic [ref=f342e421]:
+                          - generic [ref=f342e422]: This is a portable, manual espresso maker designed by Wacaco, recognized for its compact size and capability to produce high-quality espresso shots without the need for electricity. It stands out due to its innovative design that allows coffee enthusiasts to enjoy barista-level espresso on the go, making it a unique offering in the portable coffee maker market. The Picopresso is particularly appealing to coffee aficionados and travelers who value convenience and quality in their coffee experience.
+                          - generic [ref=f342e426]: Track Topic
+                  - link "Scalloped pillow 590 Volume +4900% Growth Decorative cushion featuring a scalloped edge design, characterized by its curved or wavy borders. This design element adds a touch of elegance and can enhance various interior styles, such as coastal, modern, or minimalist themes. Scalloped pillows are popular among homeowners and interior decorators looking to add a sophisticated and stylish accent to their living spaces. Track Topic" [ref=f342e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalloped-pillow-AkYXEHu5
+                    - link "Scalloped pillow 590 Volume +4900% Growth Decorative cushion featuring a scalloped edge design, characterized by its curved or wavy borders. This design element adds a touch of elegance and can enhance various interior styles, such as coastal, modern, or minimalist themes. Scalloped pillows are popular among homeowners and interior decorators looking to add a sophisticated and stylish accent to their living spaces. Track Topic" [ref=f342e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalloped-pillow-AkYXEHu5
+                      - generic [ref=f342e430]:
+                        - generic [ref=f342e431]:
+                          - generic [ref=f342e433]: Scalloped pillow
+                          - generic [ref=f342e436]:
+                            - generic [ref=f342e437]:
+                              - generic [ref=f342e438]: "590"
+                              - generic [ref=f342e439]: Volume
+                            - generic [ref=f342e440]:
+                              - generic [ref=f342e441]: +4900%
+                              - generic [ref=f342e442]: Growth
+                        - generic [ref=f342e446]:
+                          - generic [ref=f342e447]: Decorative cushion featuring a scalloped edge design, characterized by its curved or wavy borders. This design element adds a touch of elegance and can enhance various interior styles, such as coastal, modern, or minimalist themes. Scalloped pillows are popular among homeowners and interior decorators looking to add a sophisticated and stylish accent to their living spaces.
+                          - generic [ref=f342e451]: Track Topic
+                  - link "Scalloped side table 1.6K Volume +6800% Growth An accent table characterized by its unique scalloped design, often featuring handcrafted details and available in various colors. It serves both functional and aesthetic purposes, typically used as a bedside or sofa side table to enhance interior decor. This table appeals to individuals seeking to add a stylish and distinctive element to their living spaces. Track Topic" [ref=f342e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalloped-side-table-4HdsyviR
+                    - link "Scalloped side table 1.6K Volume +6800% Growth An accent table characterized by its unique scalloped design, often featuring handcrafted details and available in various colors. It serves both functional and aesthetic purposes, typically used as a bedside or sofa side table to enhance interior decor. This table appeals to individuals seeking to add a stylish and distinctive element to their living spaces. Track Topic" [ref=f342e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalloped-side-table-4HdsyviR
+                      - generic [ref=f342e455]:
+                        - generic [ref=f342e456]:
+                          - generic [ref=f342e458]: Scalloped side table
+                          - generic [ref=f342e461]:
+                            - generic [ref=f342e462]:
+                              - generic [ref=f342e463]: 1.6K
+                              - generic [ref=f342e464]: Volume
+                            - generic [ref=f342e465]:
+                              - generic [ref=f342e466]: +6800%
+                              - generic [ref=f342e467]: Growth
+                        - generic [ref=f342e471]:
+                          - generic [ref=f342e472]: An accent table characterized by its unique scalloped design, often featuring handcrafted details and available in various colors. It serves both functional and aesthetic purposes, typically used as a bedside or sofa side table to enhance interior decor. This table appeals to individuals seeking to add a stylish and distinctive element to their living spaces.
+                          - generic [ref=f342e476]: Track Topic
+                  - link "Scalloped wallpaper 1.3K Volume +644% Growth This type of wall covering features a pattern with scalloped edges or designs, incorporating curves and semi-circular shapes that resemble the edge of a scallop shell. It adds a decorative and elegant touch to interior spaces, often used in living rooms, bedrooms, or dining areas to create a visually appealing and unique look. Scalloped wallpaper is versatile in design and application, available in various colors and materials. Track Topic" [ref=f342e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalloped-wallpaper-KBrrjidv
+                    - link "Scalloped wallpaper 1.3K Volume +644% Growth This type of wall covering features a pattern with scalloped edges or designs, incorporating curves and semi-circular shapes that resemble the edge of a scallop shell. It adds a decorative and elegant touch to interior spaces, often used in living rooms, bedrooms, or dining areas to create a visually appealing and unique look. Scalloped wallpaper is versatile in design and application, available in various colors and materials. Track Topic" [ref=f342e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalloped-wallpaper-KBrrjidv
+                      - generic [ref=f342e480]:
+                        - generic [ref=f342e481]:
+                          - generic [ref=f342e483]: Scalloped wallpaper
+                          - generic [ref=f342e486]:
+                            - generic [ref=f342e487]:
+                              - generic [ref=f342e488]: 1.3K
+                              - generic [ref=f342e489]: Volume
+                            - generic [ref=f342e490]:
+                              - generic [ref=f342e491]: +644%
+                              - generic [ref=f342e492]: Growth
+                        - generic [ref=f342e496]:
+                          - generic [ref=f342e497]: This type of wall covering features a pattern with scalloped edges or designs, incorporating curves and semi-circular shapes that resemble the edge of a scallop shell. It adds a decorative and elegant touch to interior spaces, often used in living rooms, bedrooms, or dining areas to create a visually appealing and unique look. Scalloped wallpaper is versatile in design and application, available in various colors and materials.
+                          - generic [ref=f342e501]: Track Topic
+                  - link "Scalloped runner 880 Volume +5800% Growth A jute runner rug featuring a scalloped design, often used for indoor decoration in spaces such as entryways, kitchens, bedrooms, or living rooms. This type of runner is characterized by its rustic and vintage appeal, being handwoven from natural fibers, which adds a touch of elegance and texture to home interiors. The scalloped runner is ideal for individuals seeking to enhance their living spaces with a blend of traditional craftsmanship and natural aesthetics. Track Topic" [ref=f342e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalloped-runner-6fuWQw4s
+                    - link "Scalloped runner 880 Volume +5800% Growth A jute runner rug featuring a scalloped design, often used for indoor decoration in spaces such as entryways, kitchens, bedrooms, or living rooms. This type of runner is characterized by its rustic and vintage appeal, being handwoven from natural fibers, which adds a touch of elegance and texture to home interiors. The scalloped runner is ideal for individuals seeking to enhance their living spaces with a blend of traditional craftsmanship and natural aesthetics. Track Topic" [ref=f342e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalloped-runner-6fuWQw4s
+                      - generic [ref=f342e505]:
+                        - generic [ref=f342e506]:
+                          - generic [ref=f342e508]: Scalloped runner
+                          - generic [ref=f342e511]:
+                            - generic [ref=f342e512]:
+                              - generic [ref=f342e513]: "880"
+                              - generic [ref=f342e514]: Volume
+                            - generic [ref=f342e515]:
+                              - generic [ref=f342e516]: +5800%
+                              - generic [ref=f342e517]: Growth
+                        - generic [ref=f342e521]:
+                          - generic [ref=f342e522]: A jute runner rug featuring a scalloped design, often used for indoor decoration in spaces such as entryways, kitchens, bedrooms, or living rooms. This type of runner is characterized by its rustic and vintage appeal, being handwoven from natural fibers, which adds a touch of elegance and texture to home interiors. The scalloped runner is ideal for individuals seeking to enhance their living spaces with a blend of traditional craftsmanship and natural aesthetics.
+                          - generic [ref=f342e526]: Track Topic
+                  - link "Sabai couch 1.6K Volume +128% Growth The Sabai couch is a sustainable furniture product designed by Sabai, a company focused on eco-friendly practices. It is crafted in the United States using recycled and natural materials, offering affordability and easy assembly as key features. This couch is targeted at environmentally conscious consumers seeking stylish and sustainable home furnishings. Track Topic" [ref=f342e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sabai-couch-rkbHR2EY
+                    - link "Sabai couch 1.6K Volume +128% Growth The Sabai couch is a sustainable furniture product designed by Sabai, a company focused on eco-friendly practices. It is crafted in the United States using recycled and natural materials, offering affordability and easy assembly as key features. This couch is targeted at environmentally conscious consumers seeking stylish and sustainable home furnishings. Track Topic" [ref=f342e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sabai-couch-rkbHR2EY
+                      - generic [ref=f342e530]:
+                        - generic [ref=f342e531]:
+                          - generic [ref=f342e533]: Sabai couch
+                          - generic [ref=f342e536]:
+                            - generic [ref=f342e537]:
+                              - generic [ref=f342e538]: 1.6K
+                              - generic [ref=f342e539]: Volume
+                            - generic [ref=f342e540]:
+                              - generic [ref=f342e541]: +128%
+                              - generic [ref=f342e542]: Growth
+                        - generic [ref=f342e546]:
+                          - generic [ref=f342e547]: The Sabai couch is a sustainable furniture product designed by Sabai, a company focused on eco-friendly practices. It is crafted in the United States using recycled and natural materials, offering affordability and easy assembly as key features. This couch is targeted at environmentally conscious consumers seeking stylish and sustainable home furnishings.
+                          - generic [ref=f342e551]: Track Topic
+                  - link "Non toxic air fryer 40.5K Volume +5800% Growth Non-toxic air fryers are kitchen appliances designed to cook food using hot air circulation while minimizing the risk of harmful chemicals leaching into the food. These air fryers typically use materials free from PFOA and PTFE, and often feature ceramic or stainless steel interiors to ensure safety. They are ideal for health-conscious individuals seeking to reduce exposure to potentially harmful substances in their cooking appliances. Track Topic" [ref=f342e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-air-fryer-epaNNPf6
+                    - link "Non toxic air fryer 40.5K Volume +5800% Growth Non-toxic air fryers are kitchen appliances designed to cook food using hot air circulation while minimizing the risk of harmful chemicals leaching into the food. These air fryers typically use materials free from PFOA and PTFE, and often feature ceramic or stainless steel interiors to ensure safety. They are ideal for health-conscious individuals seeking to reduce exposure to potentially harmful substances in their cooking appliances. Track Topic" [ref=f342e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-air-fryer-epaNNPf6
+                      - generic [ref=f342e555]:
+                        - generic [ref=f342e556]:
+                          - generic [ref=f342e558]: Non toxic air fryer
+                          - generic [ref=f342e561]:
+                            - generic [ref=f342e562]:
+                              - generic [ref=f342e563]: 40.5K
+                              - generic [ref=f342e564]: Volume
+                            - generic [ref=f342e565]:
+                              - generic [ref=f342e566]: +5800%
+                              - generic [ref=f342e567]: Growth
+                        - generic [ref=f342e571]:
+                          - generic [ref=f342e572]: Non-toxic air fryers are kitchen appliances designed to cook food using hot air circulation while minimizing the risk of harmful chemicals leaching into the food. These air fryers typically use materials free from PFOA and PTFE, and often feature ceramic or stainless steel interiors to ensure safety. They are ideal for health-conscious individuals seeking to reduce exposure to potentially harmful substances in their cooking appliances.
+                          - generic [ref=f342e576]: Track Topic
+                  - link "Portable cold plunge 1.3K Volume +4700% Growth A movable tub designed for cold water therapy, often utilized by athletes to aid in muscle recovery and reduce inflammation. These portable cold plunges, such as the CalmMax Oval Ice Bath Tub, offer convenience with features like a 130-gallon capacity, making them suitable for use at home, outdoors, or in a gym setting. They are primarily targeted at athletes and fitness enthusiasts seeking effective recovery solutions and inflammation reduction through cold water immersion. Track Topic" [ref=f342e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/portable-cold-plunge
+                    - link "Portable cold plunge 1.3K Volume +4700% Growth A movable tub designed for cold water therapy, often utilized by athletes to aid in muscle recovery and reduce inflammation. These portable cold plunges, such as the CalmMax Oval Ice Bath Tub, offer convenience with features like a 130-gallon capacity, making them suitable for use at home, outdoors, or in a gym setting. They are primarily targeted at athletes and fitness enthusiasts seeking effective recovery solutions and inflammation reduction through cold water immersion. Track Topic" [ref=f342e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/portable-cold-plunge
+                      - generic [ref=f342e580]:
+                        - generic [ref=f342e581]:
+                          - generic [ref=f342e583]: Portable cold plunge
+                          - generic [ref=f342e586]:
+                            - generic [ref=f342e587]:
+                              - generic [ref=f342e588]: 1.3K
+                              - generic [ref=f342e589]: Volume
+                            - generic [ref=f342e590]:
+                              - generic [ref=f342e591]: +4700%
+                              - generic [ref=f342e592]: Growth
+                        - generic [ref=f342e596]:
+                          - generic [ref=f342e597]: A movable tub designed for cold water therapy, often utilized by athletes to aid in muscle recovery and reduce inflammation. These portable cold plunges, such as the CalmMax Oval Ice Bath Tub, offer convenience with features like a 130-gallon capacity, making them suitable for use at home, outdoors, or in a gym setting. They are primarily targeted at athletes and fitness enthusiasts seeking effective recovery solutions and inflammation reduction through cold water immersion.
+                          - generic [ref=f342e601]: Track Topic
+                  - link "Maximalist wallpaper 1.6K Volume +3800% Growth Characterized by bold colors and intricate patterns, maximalist wallpaper is designed to create a visually immersive and dynamic space. It often features dark backgrounds with lighter patterns, adding depth and a sense of drama to interior decor. This style is particularly appealing to individuals who appreciate vibrant, eclectic aesthetics and wish to make a strong visual statement in their living or working environments. Track Topic" [ref=f342e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/maximalist-wallpaper-rw43XC2B
+                    - link "Maximalist wallpaper 1.6K Volume +3800% Growth Characterized by bold colors and intricate patterns, maximalist wallpaper is designed to create a visually immersive and dynamic space. It often features dark backgrounds with lighter patterns, adding depth and a sense of drama to interior decor. This style is particularly appealing to individuals who appreciate vibrant, eclectic aesthetics and wish to make a strong visual statement in their living or working environments. Track Topic" [ref=f342e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/maximalist-wallpaper-rw43XC2B
+                      - generic [ref=f342e605]:
+                        - generic [ref=f342e606]:
+                          - generic [ref=f342e608]: Maximalist wallpaper
+                          - generic [ref=f342e611]:
+                            - generic [ref=f342e612]:
+                              - generic [ref=f342e613]: 1.6K
+                              - generic [ref=f342e614]: Volume
+                            - generic [ref=f342e615]:
+                              - generic [ref=f342e616]: +3800%
+                              - generic [ref=f342e617]: Growth
+                        - generic [ref=f342e621]:
+                          - generic [ref=f342e622]: Characterized by bold colors and intricate patterns, maximalist wallpaper is designed to create a visually immersive and dynamic space. It often features dark backgrounds with lighter patterns, adding depth and a sense of drama to interior decor. This style is particularly appealing to individuals who appreciate vibrant, eclectic aesthetics and wish to make a strong visual statement in their living or working environments.
+                          - generic [ref=f342e626]: Track Topic
+                  - link "Maximalist living room 1.3K Volume +3800% Growth Characterized by bold colors, diverse patterns, and an eclectic mix of furnishings and decor, this type of living room creates a vibrant and dynamic space. It often includes a variety of textures, art pieces, and personal collections, embracing a 'more is more' philosophy that allows for personal expression and creativity in design. This style appeals to individuals who enjoy a lively and personalized environment, often attracting those who appreciate artistic expression and eclectic aesthetics. Track Topic" [ref=f342e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/maximalist-living-room-Ek7toEZQ
+                    - link "Maximalist living room 1.3K Volume +3800% Growth Characterized by bold colors, diverse patterns, and an eclectic mix of furnishings and decor, this type of living room creates a vibrant and dynamic space. It often includes a variety of textures, art pieces, and personal collections, embracing a 'more is more' philosophy that allows for personal expression and creativity in design. This style appeals to individuals who enjoy a lively and personalized environment, often attracting those who appreciate artistic expression and eclectic aesthetics. Track Topic" [ref=f342e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/maximalist-living-room-Ek7toEZQ
+                      - generic [ref=f342e630]:
+                        - generic [ref=f342e631]:
+                          - generic [ref=f342e633]: Maximalist living room
+                          - generic [ref=f342e636]:
+                            - generic [ref=f342e637]:
+                              - generic [ref=f342e638]: 1.3K
+                              - generic [ref=f342e639]: Volume
+                            - generic [ref=f342e640]:
+                              - generic [ref=f342e641]: +3800%
+                              - generic [ref=f342e642]: Growth
+                        - generic [ref=f342e646]:
+                          - generic [ref=f342e647]: Characterized by bold colors, diverse patterns, and an eclectic mix of furnishings and decor, this type of living room creates a vibrant and dynamic space. It often includes a variety of textures, art pieces, and personal collections, embracing a 'more is more' philosophy that allows for personal expression and creativity in design. This style appeals to individuals who enjoy a lively and personalized environment, often attracting those who appreciate artistic expression and eclectic aesthetics.
+                          - generic [ref=f342e651]: Track Topic
+                  - link "Maximalist bedroom 1.6K Volume +76% Growth Characterized by bold use of colors, patterns, and textures, this bedroom style often includes a mix of different styles and eras, emphasizing personal expression and eclectic decor. It embraces layering with multiple textiles, artworks, and decorative items to create a rich and vibrant atmosphere, aiming for a sense of organized chaos. This style appeals to individuals who enjoy a lively and expressive environment, often valuing creativity and individuality in their living spaces. Track Topic" [ref=f342e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/maximalist-bedroom-xbRaYbbF
+                    - link "Maximalist bedroom 1.6K Volume +76% Growth Characterized by bold use of colors, patterns, and textures, this bedroom style often includes a mix of different styles and eras, emphasizing personal expression and eclectic decor. It embraces layering with multiple textiles, artworks, and decorative items to create a rich and vibrant atmosphere, aiming for a sense of organized chaos. This style appeals to individuals who enjoy a lively and expressive environment, often valuing creativity and individuality in their living spaces. Track Topic" [ref=f342e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/maximalist-bedroom-xbRaYbbF
+                      - generic [ref=f342e655]:
+                        - generic [ref=f342e656]:
+                          - generic [ref=f342e658]: Maximalist bedroom
+                          - generic [ref=f342e661]:
+                            - generic [ref=f342e662]:
+                              - generic [ref=f342e663]: 1.6K
+                              - generic [ref=f342e664]: Volume
+                            - generic [ref=f342e665]:
+                              - generic [ref=f342e666]: +76%
+                              - generic [ref=f342e667]: Growth
+                        - generic [ref=f342e671]:
+                          - generic [ref=f342e672]: Characterized by bold use of colors, patterns, and textures, this bedroom style often includes a mix of different styles and eras, emphasizing personal expression and eclectic decor. It embraces layering with multiple textiles, artworks, and decorative items to create a rich and vibrant atmosphere, aiming for a sense of organized chaos. This style appeals to individuals who enjoy a lively and expressive environment, often valuing creativity and individuality in their living spaces.
+                          - generic [ref=f342e676]: Track Topic
+                  - link "Ai appliances 1.6K Volume +4300% Growth Smart home devices that incorporate artificial intelligence to enhance their functionality, efficiency, and user experience. These appliances, such as smart refrigerators and washing machines, are capable of learning user preferences and integrating with other smart home systems to provide a seamless and automated experience. AI appliances are primarily targeted at tech-savvy homeowners looking to optimize their home management and improve convenience through advanced technology. Track Topic" [ref=f342e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-appliances-jbMgakmZ
+                    - link "Ai appliances 1.6K Volume +4300% Growth Smart home devices that incorporate artificial intelligence to enhance their functionality, efficiency, and user experience. These appliances, such as smart refrigerators and washing machines, are capable of learning user preferences and integrating with other smart home systems to provide a seamless and automated experience. AI appliances are primarily targeted at tech-savvy homeowners looking to optimize their home management and improve convenience through advanced technology. Track Topic" [ref=f342e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-appliances-jbMgakmZ
+                      - generic [ref=f342e680]:
+                        - generic [ref=f342e681]:
+                          - generic [ref=f342e683]: Ai appliances
+                          - generic [ref=f342e686]:
+                            - generic [ref=f342e687]:
+                              - generic [ref=f342e688]: 1.6K
+                              - generic [ref=f342e689]: Volume
+                            - generic [ref=f342e690]:
+                              - generic [ref=f342e691]: +4300%
+                              - generic [ref=f342e692]: Growth
+                        - generic [ref=f342e696]:
+                          - generic [ref=f342e697]: Smart home devices that incorporate artificial intelligence to enhance their functionality, efficiency, and user experience. These appliances, such as smart refrigerators and washing machines, are capable of learning user preferences and integrating with other smart home systems to provide a seamless and automated experience. AI appliances are primarily targeted at tech-savvy homeowners looking to optimize their home management and improve convenience through advanced technology.
+                          - generic [ref=f342e701]: Track Topic
+                  - link "Color drenching 18.1K Volume +7200% Growth This design trend involves the use of a single color in various shades and textures throughout a space to create a cohesive and immersive environment. By employing different tones and materials, color drenching adds depth and interest while maintaining a unified aesthetic. It is particularly appealing to interior designers and homeowners looking to make a bold, yet harmonious statement in their living or working spaces. Track Topic" [ref=f342e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/color-drenching-jxdyMY7h
+                    - link "Color drenching 18.1K Volume +7200% Growth This design trend involves the use of a single color in various shades and textures throughout a space to create a cohesive and immersive environment. By employing different tones and materials, color drenching adds depth and interest while maintaining a unified aesthetic. It is particularly appealing to interior designers and homeowners looking to make a bold, yet harmonious statement in their living or working spaces. Track Topic" [ref=f342e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/color-drenching-jxdyMY7h
+                      - generic [ref=f342e705]:
+                        - generic [ref=f342e706]:
+                          - generic [ref=f342e708]: Color drenching
+                          - generic [ref=f342e711]:
+                            - generic [ref=f342e712]:
+                              - generic [ref=f342e713]: 18.1K
+                              - generic [ref=f342e714]: Volume
+                            - generic [ref=f342e715]:
+                              - generic [ref=f342e716]: +7200%
+                              - generic [ref=f342e717]: Growth
+                        - generic [ref=f342e721]:
+                          - generic [ref=f342e722]: This design trend involves the use of a single color in various shades and textures throughout a space to create a cohesive and immersive environment. By employing different tones and materials, color drenching adds depth and interest while maintaining a unified aesthetic. It is particularly appealing to interior designers and homeowners looking to make a bold, yet harmonious statement in their living or working spaces.
+                          - generic [ref=f342e726]: Track Topic
+                  - link "Boot scraper 4.4K Volume +29% Growth Tool designed to remove dirt, mud, and debris from footwear, typically used in outdoor environments or at the entrances of buildings. It often features a sturdy frame with brushes or scrapers to effectively clean the soles and sides of boots, providing convenience and maintaining cleanliness in areas with heavy foot traffic. Boot scrapers are particularly beneficial for individuals who frequently engage in outdoor activities or work in environments where footwear can easily become soiled. Track Topic" [ref=f342e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boot-scraper
+                    - link "Boot scraper 4.4K Volume +29% Growth Tool designed to remove dirt, mud, and debris from footwear, typically used in outdoor environments or at the entrances of buildings. It often features a sturdy frame with brushes or scrapers to effectively clean the soles and sides of boots, providing convenience and maintaining cleanliness in areas with heavy foot traffic. Boot scrapers are particularly beneficial for individuals who frequently engage in outdoor activities or work in environments where footwear can easily become soiled. Track Topic" [ref=f342e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boot-scraper
+                      - generic [ref=f342e730]:
+                        - generic [ref=f342e731]:
+                          - generic [ref=f342e733]: Boot scraper
+                          - generic [ref=f342e736]:
+                            - generic [ref=f342e737]:
+                              - generic [ref=f342e738]: 4.4K
+                              - generic [ref=f342e739]: Volume
+                            - generic [ref=f342e740]:
+                              - generic [ref=f342e741]: +29%
+                              - generic [ref=f342e742]: Growth
+                        - generic [ref=f342e746]:
+                          - generic [ref=f342e747]: Tool designed to remove dirt, mud, and debris from footwear, typically used in outdoor environments or at the entrances of buildings. It often features a sturdy frame with brushes or scrapers to effectively clean the soles and sides of boots, providing convenience and maintaining cleanliness in areas with heavy foot traffic. Boot scrapers are particularly beneficial for individuals who frequently engage in outdoor activities or work in environments where footwear can easily become soiled.
+                          - generic [ref=f342e751]: Track Topic
+                  - link "Under Desk Elliptical Machine 8.1K Volume +3000% Growth An under-desk elliptical machine is a compact fitness device designed to provide low-impact exercise while seated, making it ideal for use under desks or in small spaces. It features smooth pedaling motion and adjustable resistance levels to help improve circulation, burn calories, and promote physical activity during sedentary activities like working or studying. Under-desk elliptical machines are popular among office workers, remote employees, and individuals looking to stay active in a convenient and space-saving manner. Track Topic" [ref=f342e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/under-desk-elliptical-machine
+                    - link "Under Desk Elliptical Machine 8.1K Volume +3000% Growth An under-desk elliptical machine is a compact fitness device designed to provide low-impact exercise while seated, making it ideal for use under desks or in small spaces. It features smooth pedaling motion and adjustable resistance levels to help improve circulation, burn calories, and promote physical activity during sedentary activities like working or studying. Under-desk elliptical machines are popular among office workers, remote employees, and individuals looking to stay active in a convenient and space-saving manner. Track Topic" [ref=f342e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/under-desk-elliptical-machine
+                      - generic [ref=f342e755]:
+                        - generic [ref=f342e756]:
+                          - generic [ref=f342e758]: Under Desk Elliptical Machine
+                          - generic [ref=f342e761]:
+                            - generic [ref=f342e762]:
+                              - generic [ref=f342e763]: 8.1K
+                              - generic [ref=f342e764]: Volume
+                            - generic [ref=f342e765]:
+                              - generic [ref=f342e766]: +3000%
+                              - generic [ref=f342e767]: Growth
+                        - generic [ref=f342e771]:
+                          - generic [ref=f342e772]: An under-desk elliptical machine is a compact fitness device designed to provide low-impact exercise while seated, making it ideal for use under desks or in small spaces. It features smooth pedaling motion and adjustable resistance levels to help improve circulation, burn calories, and promote physical activity during sedentary activities like working or studying. Under-desk elliptical machines are popular among office workers, remote employees, and individuals looking to stay active in a convenient and space-saving manner.
+                          - generic [ref=f342e776]: Track Topic
+                  - link "Transparent OLED tv 480 Volume +517% Growth A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design. Track Topic" [ref=f342e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/transparent-oled-tv
+                    - link "Transparent OLED tv 480 Volume +517% Growth A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design. Track Topic" [ref=f342e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/transparent-oled-tv
+                      - generic [ref=f342e780]:
+                        - generic [ref=f342e781]:
+                          - generic [ref=f342e783]: Transparent OLED tv
+                          - generic [ref=f342e786]:
+                            - generic [ref=f342e787]:
+                              - generic [ref=f342e788]: "480"
+                              - generic [ref=f342e789]: Volume
+                            - generic [ref=f342e790]:
+                              - generic [ref=f342e791]: +517%
+                              - generic [ref=f342e792]: Growth
+                        - generic [ref=f342e796]:
+                          - generic [ref=f342e797]: A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design.
+                          - generic [ref=f342e801]: Track Topic
+                  - link "Balcony solar panels 14.8K Volume +1400% Growth Compact solar energy systems designed for installation on balconies, these panels are ideal for urban environments with limited space. Typically consisting of 2 to 4 panels, they help reduce electricity bills and promote the use of renewable energy by harnessing solar power in small spaces. Balcony solar panels are particularly beneficial for urban dwellers and apartment residents looking to adopt sustainable energy solutions without requiring extensive space. Track Topic" [ref=f342e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/balcony-solar-panels-nMGB9hSH
+                    - link "Balcony solar panels 14.8K Volume +1400% Growth Compact solar energy systems designed for installation on balconies, these panels are ideal for urban environments with limited space. Typically consisting of 2 to 4 panels, they help reduce electricity bills and promote the use of renewable energy by harnessing solar power in small spaces. Balcony solar panels are particularly beneficial for urban dwellers and apartment residents looking to adopt sustainable energy solutions without requiring extensive space. Track Topic" [ref=f342e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/balcony-solar-panels-nMGB9hSH
+                      - generic [ref=f342e805]:
+                        - generic [ref=f342e806]:
+                          - generic [ref=f342e808]: Balcony solar panels
+                          - generic [ref=f342e811]:
+                            - generic [ref=f342e812]:
+                              - generic [ref=f342e813]: 14.8K
+                              - generic [ref=f342e814]: Volume
+                            - generic [ref=f342e815]:
+                              - generic [ref=f342e816]: +1400%
+                              - generic [ref=f342e817]: Growth
+                        - generic [ref=f342e821]:
+                          - generic [ref=f342e822]: Compact solar energy systems designed for installation on balconies, these panels are ideal for urban environments with limited space. Typically consisting of 2 to 4 panels, they help reduce electricity bills and promote the use of renewable energy by harnessing solar power in small spaces. Balcony solar panels are particularly beneficial for urban dwellers and apartment residents looking to adopt sustainable energy solutions without requiring extensive space.
+                          - generic [ref=f342e826]: Track Topic
+                  - link "3D Book Nook 390 Volume +1400% Growth A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements. Track Topic" [ref=f342e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/3d-book-nook
+                    - link "3D Book Nook 390 Volume +1400% Growth A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements. Track Topic" [ref=f342e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-book-nook
+                      - generic [ref=f342e830]:
+                        - generic [ref=f342e831]:
+                          - generic [ref=f342e833]: 3D Book Nook
+                          - generic [ref=f342e836]:
+                            - generic [ref=f342e837]:
+                              - generic [ref=f342e838]: "390"
+                              - generic [ref=f342e839]: Volume
+                            - generic [ref=f342e840]:
+                              - generic [ref=f342e841]: +1400%
+                              - generic [ref=f342e842]: Growth
+                        - generic [ref=f342e846]:
+                          - generic [ref=f342e847]: A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements.
+                          - generic [ref=f342e851]: Track Topic
+                  - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f342e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                    - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f342e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                      - generic [ref=f342e855]:
+                        - generic [ref=f342e856]:
+                          - generic [ref=f342e858]: Smart Standing Desk
+                          - generic [ref=f342e861]:
+                            - generic [ref=f342e862]:
+                              - generic [ref=f342e863]: "260"
+                              - generic [ref=f342e864]: Volume
+                            - generic [ref=f342e865]:
+                              - generic [ref=f342e866]: +1900%
+                              - generic [ref=f342e867]: Growth
+                        - generic [ref=f342e871]:
+                          - generic [ref=f342e872]: A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture.
+                          - generic [ref=f342e876]: Track Topic
+                  - link "Grounding blanket 5.4K Volume +443% Growth A grounding blanket is a therapeutic product designed to connect users with the Earth's natural electrons, which is believed to provide various health benefits. It typically features conductive materials that facilitate this connection, potentially reducing inflammation, alleviating stress, and enhancing sleep quality. The primary users of grounding blankets are individuals seeking alternative health solutions to improve their overall well-being and sleep patterns. Track Topic" [ref=f342e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grounding-blanket-8PsF7T7s
+                    - link "Grounding blanket 5.4K Volume +443% Growth A grounding blanket is a therapeutic product designed to connect users with the Earth's natural electrons, which is believed to provide various health benefits. It typically features conductive materials that facilitate this connection, potentially reducing inflammation, alleviating stress, and enhancing sleep quality. The primary users of grounding blankets are individuals seeking alternative health solutions to improve their overall well-being and sleep patterns. Track Topic" [ref=f342e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grounding-blanket-8PsF7T7s
+                      - generic [ref=f342e880]:
+                        - generic [ref=f342e881]:
+                          - generic [ref=f342e883]: Grounding blanket
+                          - generic [ref=f342e886]:
+                            - generic [ref=f342e887]:
+                              - generic [ref=f342e888]: 5.4K
+                              - generic [ref=f342e889]: Volume
+                            - generic [ref=f342e890]:
+                              - generic [ref=f342e891]: +443%
+                              - generic [ref=f342e892]: Growth
+                        - generic [ref=f342e896]:
+                          - generic [ref=f342e897]: A grounding blanket is a therapeutic product designed to connect users with the Earth's natural electrons, which is believed to provide various health benefits. It typically features conductive materials that facilitate this connection, potentially reducing inflammation, alleviating stress, and enhancing sleep quality. The primary users of grounding blankets are individuals seeking alternative health solutions to improve their overall well-being and sleep patterns.
+                          - generic [ref=f342e901]: Track Topic
+                  - link "3D bookmark 1.6K Volume +350% Growth A 3D bookmark is a reading accessory that incorporates three-dimensional designs or effects, creating an illusion of depth and enhancing the visual appeal of the bookmark. These bookmarks often feature themes or images that appear to pop out, making them unique compared to traditional flat bookmarks. They are popular among readers who appreciate artistic and visually engaging tools to mark their place in books. Track Topic" [ref=f342e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/3d-bookmark
+                    - link "3D bookmark 1.6K Volume +350% Growth A 3D bookmark is a reading accessory that incorporates three-dimensional designs or effects, creating an illusion of depth and enhancing the visual appeal of the bookmark. These bookmarks often feature themes or images that appear to pop out, making them unique compared to traditional flat bookmarks. They are popular among readers who appreciate artistic and visually engaging tools to mark their place in books. Track Topic" [ref=f342e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-bookmark
+                      - generic [ref=f342e905]:
+                        - generic [ref=f342e906]:
+                          - generic [ref=f342e908]: 3D bookmark
+                          - generic [ref=f342e911]:
+                            - generic [ref=f342e912]:
+                              - generic [ref=f342e913]: 1.6K
+                              - generic [ref=f342e914]: Volume
+                            - generic [ref=f342e915]:
+                              - generic [ref=f342e916]: +350%
+                              - generic [ref=f342e917]: Growth
+                        - generic [ref=f342e921]:
+                          - generic [ref=f342e922]: A 3D bookmark is a reading accessory that incorporates three-dimensional designs or effects, creating an illusion of depth and enhancing the visual appeal of the bookmark. These bookmarks often feature themes or images that appear to pop out, making them unique compared to traditional flat bookmarks. They are popular among readers who appreciate artistic and visually engaging tools to mark their place in books.
+                          - generic [ref=f342e926]: Track Topic
+                  - link "Crochet charms 2.4K Volume +920% Growth Small decorative items crafted using crochet techniques, often utilized as keychains or bag charms. These charms are distinguished by their variety of shapes and designs, offering a personalized touch to accessories. They primarily appeal to individuals interested in handmade crafts and personalized fashion accessories. Track Topic" [ref=f342e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crochet-charms-bcAkdJfg
+                    - link "Crochet charms 2.4K Volume +920% Growth Small decorative items crafted using crochet techniques, often utilized as keychains or bag charms. These charms are distinguished by their variety of shapes and designs, offering a personalized touch to accessories. They primarily appeal to individuals interested in handmade crafts and personalized fashion accessories. Track Topic" [ref=f342e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crochet-charms-bcAkdJfg
+                      - generic [ref=f342e930]:
+                        - generic [ref=f342e931]:
+                          - generic [ref=f342e933]: Crochet charms
+                          - generic [ref=f342e936]:
+                            - generic [ref=f342e937]:
+                              - generic [ref=f342e938]: 2.4K
+                              - generic [ref=f342e939]: Volume
+                            - generic [ref=f342e940]:
+                              - generic [ref=f342e941]: +920%
+                              - generic [ref=f342e942]: Growth
+                        - generic [ref=f342e946]:
+                          - generic [ref=f342e947]: Small decorative items crafted using crochet techniques, often utilized as keychains or bag charms. These charms are distinguished by their variety of shapes and designs, offering a personalized touch to accessories. They primarily appeal to individuals interested in handmade crafts and personalized fashion accessories.
+                          - generic [ref=f342e951]: Track Topic
+                  - link "Japandi rug 1.9K Volume +3500% Growth Characterized by minimal and timeless designs, Japandi rugs reflect a blend of Japanese and Scandinavian aesthetics, often featuring neutral colors and natural materials. These rugs provide a harmonious and calming addition to interior spaces, emphasizing simplicity and functionality. Japandi rugs are ideal for individuals who appreciate minimalist design and seek to create a serene and balanced home environment. Track Topic" [ref=f342e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/japandi-rug-PhXDbtwB
+                    - link "Japandi rug 1.9K Volume +3500% Growth Characterized by minimal and timeless designs, Japandi rugs reflect a blend of Japanese and Scandinavian aesthetics, often featuring neutral colors and natural materials. These rugs provide a harmonious and calming addition to interior spaces, emphasizing simplicity and functionality. Japandi rugs are ideal for individuals who appreciate minimalist design and seek to create a serene and balanced home environment. Track Topic" [ref=f342e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/japandi-rug-PhXDbtwB
+                      - generic [ref=f342e955]:
+                        - generic [ref=f342e956]:
+                          - generic [ref=f342e958]: Japandi rug
+                          - generic [ref=f342e961]:
+                            - generic [ref=f342e962]:
+                              - generic [ref=f342e963]: 1.9K
+                              - generic [ref=f342e964]: Volume
+                            - generic [ref=f342e965]:
+                              - generic [ref=f342e966]: +3500%
+                              - generic [ref=f342e967]: Growth
+                        - generic [ref=f342e971]:
+                          - generic [ref=f342e972]: Characterized by minimal and timeless designs, Japandi rugs reflect a blend of Japanese and Scandinavian aesthetics, often featuring neutral colors and natural materials. These rugs provide a harmonious and calming addition to interior spaces, emphasizing simplicity and functionality. Japandi rugs are ideal for individuals who appreciate minimalist design and seek to create a serene and balanced home environment.
+                          - generic [ref=f342e976]: Track Topic
+                  - link "Anabei couch 18.1K Volume +6300% Growth This line of modular, washable sectionals is designed to be pet-friendly and customizable with various configurations and fabric options. Offered by Anabei, these couches stand out due to their flexibility and convenience, including features like free 30-day returns and free shipping. The Anabei couch is ideal for pet owners and individuals seeking versatile and easy-to-maintain furniture solutions. Track Topic" [ref=f342e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/anabei-couch-YX2szimC
+                    - link "Anabei couch 18.1K Volume +6300% Growth This line of modular, washable sectionals is designed to be pet-friendly and customizable with various configurations and fabric options. Offered by Anabei, these couches stand out due to their flexibility and convenience, including features like free 30-day returns and free shipping. The Anabei couch is ideal for pet owners and individuals seeking versatile and easy-to-maintain furniture solutions. Track Topic" [ref=f342e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/anabei-couch-YX2szimC
+                      - generic [ref=f342e980]:
+                        - generic [ref=f342e981]:
+                          - generic [ref=f342e983]: Anabei couch
+                          - generic [ref=f342e986]:
+                            - generic [ref=f342e987]:
+                              - generic [ref=f342e988]: 18.1K
+                              - generic [ref=f342e989]: Volume
+                            - generic [ref=f342e990]:
+                              - generic [ref=f342e991]: +6300%
+                              - generic [ref=f342e992]: Growth
+                        - generic [ref=f342e996]:
+                          - generic [ref=f342e997]: This line of modular, washable sectionals is designed to be pet-friendly and customizable with various configurations and fabric options. Offered by Anabei, these couches stand out due to their flexibility and convenience, including features like free 30-day returns and free shipping. The Anabei couch is ideal for pet owners and individuals seeking versatile and easy-to-maintain furniture solutions.
+                          - generic [ref=f342e1001]: Track Topic
+                - generic [ref=f342e1003]:
+                  - generic [ref=f342e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f342e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-regular-topics-by-discovered-date?page=2&brands=false
+                  - link "3" [ref=f342e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-regular-topics-by-discovered-date?page=3&brands=false
+                  - link [ref=f342e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f342e1008]
+              - contentinfo [ref=f342e1010]:
+                - paragraph [ref=f342e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f341e39]:
+          - list "유용한 링크" [ref=f341e41]:
+            - listitem [ref=f341e42]:
+              - link "쿠키 설정" [ref=f341e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f341e44]:
+              - link "법률 정보" [ref=f341e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f341e46]:
+              - link "문의하기" [ref=f341e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f341e48] [cursor=pointer]
+        - contentinfo [ref=f341e53]:
+          - generic [ref=f341e54]:
+            - generic [ref=f341e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f341e56]
+              - paragraph [ref=f341e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f341e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f341e59]:
+              - generic [ref=f341e60]:
+                - paragraph [ref=f341e61]: Semrush
+                - list [ref=f341e62]:
+                  - listitem [ref=f341e63]:
+                    - link "Semrush One" [ref=f341e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f341e65]:
+                    - link "기능" [ref=f341e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f341e67]:
+                    - link "가격" [ref=f341e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f341e69]:
+                    - link "Semrush 비교" [ref=f341e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f341e71]:
+                    - link "성공사례" [ref=f341e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f341e73]:
+                    - link "통계 자료 및 수치" [ref=f341e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f341e75]:
+                    - link "제휴 프로그램" [ref=f341e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f341e77]:
+                - paragraph [ref=f341e78]: 추가 도구
+                - list [ref=f341e79]:
+                  - listitem [ref=f341e80]:
+                    - link "엔터프라이즈 SEO" [ref=f341e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f341e82]:
+                    - link "엔터프라이즈 AIO" [ref=f341e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f341e84]:
+                    - link "엔터프라이즈 SI" [ref=f341e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f341e86]:
+                    - link "Insights24" [ref=f341e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f341e88]:
+                    - link "Mfour" [ref=f341e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f341e90]:
+                    - link "App Center" [ref=f341e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f341e92]:
+                    - link "상위 웹사이트" [ref=f341e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f341e94]:
+                    - link "무료 도구" [ref=f341e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f341e96]:
+                    - link "Sensor" [ref=f341e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f341e98]:
+                - paragraph [ref=f341e99]: 회사
+                - list [ref=f341e100]:
+                  - listitem [ref=f341e101]:
+                    - link "회사 정보" [ref=f341e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f341e103]:
+                    - link "뉴스" [ref=f341e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f341e105]:
+                    - link "지원 가능 직무" [ref=f341e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f341e107]:
+                    - link "파트너" [ref=f341e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f341e109]:
+                    - link "Semrush Select" [ref=f341e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f341e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f341e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f341e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f341e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f341e115]:
+                    - link "문의하기" [ref=f341e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f341e117]:
+                - generic [ref=f341e118]:
+                  - paragraph [ref=f341e119]: 지원
+                  - list [ref=f341e120]:
+                    - listitem [ref=f341e121]:
+                      - link "지식 베이스" [ref=f341e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f341e123]:
+                      - link "아카데미" [ref=f341e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f341e125]:
+                      - link "Semrush API" [ref=f341e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f341e127]:
+                  - paragraph [ref=f341e128]: 업계 뉴스
+                  - list [ref=f341e129]:
+                    - listitem [ref=f341e130]:
+                      - link "Semrush 블로그" [ref=f341e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f341e132]:
+                      - link "웨비나" [ref=f341e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f341e134]:
+                      - link "앰배서더 프로그램" [ref=f341e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f341e136]:
+              - list [ref=f341e137]:
+                - listitem [ref=f341e138]:
+                  - link "Semrush linkedin" [ref=f341e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f341e140]:
+                  - link "Semrush instagram" [ref=f341e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f341e142]:
+                  - link "Semrush tiktok" [ref=f341e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f341e144]:
+                  - link "Semrush youtube" [ref=f341e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f341e146]:
+                  - link "Semrush facebook" [ref=f341e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f341e148]:
+                  - link "Semrush twitter" [ref=f341e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f341e150]:
+                - link "Adobe" [ref=f341e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f341e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f341e154]:
+              - listitem [ref=f341e155]:
+                - link "개인정보처리방침" [ref=f341e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f341e157]:
+                - link "서비스 약관" [ref=f341e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f341e159]:
+                - link "쿠키 설정" [ref=f341e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f341e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f341e164]:
+    
+  - button "Open Intercom Messenger" [ref=f341e165] [cursor=pointer]:
+    - img [ref=f341e167]
+    - generic:
+      - img

@@ -1,0 +1,539 @@
+- generic [active] [ref=f1341e1]:
+  - generic [ref=f1341e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1341e4]
+    - generic [ref=f1341e5]:
+      - main [ref=f1341e6]:
+        - generic [ref=f1341e8]:
+          - generic [ref=f1341e10]:
+            - generic [ref=f1341e11]:
+              - link "Go to Semrush home" [ref=f1341e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1341e13]
+              - navigation [ref=f1341e15]:
+                - link "My apps" [ref=f1341e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1341e18]: My apps
+                - link "Store" [ref=f1341e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1341e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1341e22]:
+              - link "Exploding Topics" [ref=f1341e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1341e25]: Exploding Topics
+            - generic [ref=f1341e26]:
+              - link "User manual" [ref=f1341e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1341e28]:
+                  - img
+                  - generic [ref=f1341e29]: User manual
+              - button "Send feedback" [ref=f1341e30] [cursor=pointer]:
+                - generic [ref=f1341e31]:
+                  - img
+                  - generic [ref=f1341e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1341e33] [cursor=pointer]:
+                - img [ref=f1341e35]
+          - iframe [ref=f1341e38]:
+            - generic [ref=f1342e81]:
+              - generic [ref=f1342e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1342e83]:
+                  - link [ref=f1342e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1342e85]
+                  - link "Dashboard" [ref=f1342e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1342e105]
+                    - generic [ref=f1342e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1342e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1342e112]
+                    - generic [ref=f1342e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1342e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1342e123]
+                    - generic [ref=f1342e128]: Trends Database
+                    - img [ref=f1342e129]
+                  - link "TikTok Insights BETA" [ref=f1342e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1342e133]
+                    - generic [ref=f1342e137]: TikTok Insights
+                    - generic [ref=f1342e138]: BETA
+                  - link "Trend Analysis" [ref=f1342e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1342e141]
+                    - generic [ref=f1342e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1342e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1342e148]
+                    - generic [ref=f1342e151]: Trending Startups
+                  - link "Trending Products" [ref=f1342e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1342e154]
+                    - generic [ref=f1342e161]: Trending Products
+                  - link "Meta Trends" [ref=f1342e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1342e164]
+                    - generic [ref=f1342e168]: Meta Trends
+                  - link "Reports Library" [ref=f1342e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1342e171]
+                    - generic [ref=f1342e178]: Reports Library
+                  - link "API Access" [ref=f1342e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1342e181]
+                    - generic [ref=f1342e185]: API Access
+              - generic [ref=f1342e186]:
+                - generic [ref=f1342e187]:
+                  - link "Database" [ref=f1342e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1342e189]: /
+                  - generic [ref=f1342e190]: Workplace
+                - generic [ref=f1342e191]:
+                  - generic [ref=f1342e192]: Workplace Topics
+                  - button "Export Trend Data to CSV" [ref=f1342e194] [cursor=pointer]:
+                    - img [ref=f1342e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1342e199]:
+                  - generic [ref=f1342e200]:
+                    - generic [ref=f1342e201]: Sort By
+                    - generic [ref=f1342e206] [cursor=pointer]:
+                      - generic [ref=f1342e207]: Discovered Date
+                      - img [ref=f1342e208]
+                  - generic [ref=f1342e210]:
+                    - generic [ref=f1342e211]: Timeframe
+                    - generic [ref=f1342e216] [cursor=pointer]:
+                      - generic [ref=f1342e217]: 5 years
+                      - img [ref=f1342e218]
+                  - generic [ref=f1342e220]:
+                    - generic [ref=f1342e221]: Growth
+                    - generic [ref=f1342e226] [cursor=pointer]:
+                      - generic [ref=f1342e227]: regular
+                      - img [ref=f1342e228]
+                  - generic [ref=f1342e230]:
+                    - generic [ref=f1342e231]: Type
+                    - generic [ref=f1342e236] [cursor=pointer]:
+                      - generic [ref=f1342e237]: non-brands
+                      - img [ref=f1342e238]
+                  - generic [ref=f1342e240]:
+                    - generic [ref=f1342e241]: Volatility
+                    - generic [ref=f1342e246] [cursor=pointer]:
+                      - generic [ref=f1342e247]: Volatile + Stable
+                      - img [ref=f1342e248]
+                - generic [ref=f1342e251]:
+                  - link "Team Bonding 6.6K Volume +167% Growth Activities and events designed to help employees get to know each other better, interact more, and build trust. These activities aim to enhance social relations, define roles within teams, and often involve collaborative tasks, thereby improving overall team performance and cohesion. Team bonding is particularly beneficial for organizations looking to foster a positive work environment and improve employee morale and productivity. Track Topic" [ref=f1342e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/team-bonding
+                    - link "Team Bonding 6.6K Volume +167% Growth Activities and events designed to help employees get to know each other better, interact more, and build trust. These activities aim to enhance social relations, define roles within teams, and often involve collaborative tasks, thereby improving overall team performance and cohesion. Team bonding is particularly beneficial for organizations looking to foster a positive work environment and improve employee morale and productivity. Track Topic" [ref=f1342e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/team-bonding
+                      - generic [ref=f1342e255]:
+                        - generic [ref=f1342e256]:
+                          - generic [ref=f1342e258]: Team Bonding
+                          - generic [ref=f1342e261]:
+                            - generic [ref=f1342e262]:
+                              - generic [ref=f1342e263]: 6.6K
+                              - generic [ref=f1342e264]: Volume
+                            - generic [ref=f1342e265]:
+                              - generic [ref=f1342e266]: +167%
+                              - generic [ref=f1342e267]: Growth
+                        - generic [ref=f1342e271]:
+                          - generic [ref=f1342e272]: Activities and events designed to help employees get to know each other better, interact more, and build trust. These activities aim to enhance social relations, define roles within teams, and often involve collaborative tasks, thereby improving overall team performance and cohesion. Team bonding is particularly beneficial for organizations looking to foster a positive work environment and improve employee morale and productivity.
+                          - generic [ref=f1342e276]: Track Topic
+                  - link "timeboxing 27.1K Volume +143% Growth Time management technique where a fixed unit of time is allocated to work on a specific task or activity. This method enhances focus and productivity by limiting the time spent on a task, promoting efficiency, and allowing for prioritization and review. Timeboxing is particularly beneficial for individuals and teams looking to improve time management and task completion rates. Track Topic" [ref=f1342e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/timeboxing
+                    - link "timeboxing 27.1K Volume +143% Growth Time management technique where a fixed unit of time is allocated to work on a specific task or activity. This method enhances focus and productivity by limiting the time spent on a task, promoting efficiency, and allowing for prioritization and review. Timeboxing is particularly beneficial for individuals and teams looking to improve time management and task completion rates. Track Topic" [ref=f1342e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/timeboxing
+                      - generic [ref=f1342e280]:
+                        - generic [ref=f1342e281]:
+                          - generic [ref=f1342e283]: timeboxing
+                          - generic [ref=f1342e286]:
+                            - generic [ref=f1342e287]:
+                              - generic [ref=f1342e288]: 27.1K
+                              - generic [ref=f1342e289]: Volume
+                            - generic [ref=f1342e290]:
+                              - generic [ref=f1342e291]: +143%
+                              - generic [ref=f1342e292]: Growth
+                        - generic [ref=f1342e296]:
+                          - generic [ref=f1342e297]: Time management technique where a fixed unit of time is allocated to work on a specific task or activity. This method enhances focus and productivity by limiting the time spent on a task, promoting efficiency, and allowing for prioritization and review. Timeboxing is particularly beneficial for individuals and teams looking to improve time management and task completion rates.
+                          - generic [ref=f1342e301]: Track Topic
+                  - link "Knowledge culture 1.9K Volume +292% Growth Knowledge culture encompasses the various methods by which individuals acquire, store, and utilize knowledge, including through experience, thinking, and reading. It emphasizes the importance of knowledge sharing and management within organizations and societies to foster innovation and informed decision-making. This concept is particularly relevant to educators, researchers, and professionals in knowledge-intensive industries who seek to optimize the use and dissemination of information. Track Topic" [ref=f1342e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/knowledge-culture
+                    - link "Knowledge culture 1.9K Volume +292% Growth Knowledge culture encompasses the various methods by which individuals acquire, store, and utilize knowledge, including through experience, thinking, and reading. It emphasizes the importance of knowledge sharing and management within organizations and societies to foster innovation and informed decision-making. This concept is particularly relevant to educators, researchers, and professionals in knowledge-intensive industries who seek to optimize the use and dissemination of information. Track Topic" [ref=f1342e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/knowledge-culture
+                      - generic [ref=f1342e305]:
+                        - generic [ref=f1342e306]:
+                          - generic [ref=f1342e308]: Knowledge culture
+                          - generic [ref=f1342e311]:
+                            - generic [ref=f1342e312]:
+                              - generic [ref=f1342e313]: 1.9K
+                              - generic [ref=f1342e314]: Volume
+                            - generic [ref=f1342e315]:
+                              - generic [ref=f1342e316]: +292%
+                              - generic [ref=f1342e317]: Growth
+                        - generic [ref=f1342e321]:
+                          - generic [ref=f1342e322]: Knowledge culture encompasses the various methods by which individuals acquire, store, and utilize knowledge, including through experience, thinking, and reading. It emphasizes the importance of knowledge sharing and management within organizations and societies to foster innovation and informed decision-making. This concept is particularly relevant to educators, researchers, and professionals in knowledge-intensive industries who seek to optimize the use and dissemination of information.
+                          - generic [ref=f1342e326]: Track Topic
+                  - link "Online whiteboard 60.5K Volume +56% Growth Digital tools that facilitate real-time collaboration, allowing users to draw, write, and annotate on a shared virtual canvas. They offer features like drawing tools, sticky notes, templates, multimedia support, and integration with other productivity tools, enhancing collaboration and productivity. These tools are particularly beneficial for remote teams, educators, and businesses seeking flexible and cost-effective solutions for interactive and collaborative work. Track Topic" [ref=f1342e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/online-whiteboard
+                    - link "Online whiteboard 60.5K Volume +56% Growth Digital tools that facilitate real-time collaboration, allowing users to draw, write, and annotate on a shared virtual canvas. They offer features like drawing tools, sticky notes, templates, multimedia support, and integration with other productivity tools, enhancing collaboration and productivity. These tools are particularly beneficial for remote teams, educators, and businesses seeking flexible and cost-effective solutions for interactive and collaborative work. Track Topic" [ref=f1342e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/online-whiteboard
+                      - generic [ref=f1342e330]:
+                        - generic [ref=f1342e331]:
+                          - generic [ref=f1342e333]: Online whiteboard
+                          - generic [ref=f1342e336]:
+                            - generic [ref=f1342e337]:
+                              - generic [ref=f1342e338]: 60.5K
+                              - generic [ref=f1342e339]: Volume
+                            - generic [ref=f1342e340]:
+                              - generic [ref=f1342e341]: +56%
+                              - generic [ref=f1342e342]: Growth
+                        - generic [ref=f1342e346]:
+                          - generic [ref=f1342e347]: Digital tools that facilitate real-time collaboration, allowing users to draw, write, and annotate on a shared virtual canvas. They offer features like drawing tools, sticky notes, templates, multimedia support, and integration with other productivity tools, enhancing collaboration and productivity. These tools are particularly beneficial for remote teams, educators, and businesses seeking flexible and cost-effective solutions for interactive and collaborative work.
+                          - generic [ref=f1342e351]: Track Topic
+                  - link "remote-first 9.9K Volume +4600% Growth A work culture or organizational strategy where remote work is the primary mode of operation. In this model, the default assumption is that employees will work remotely, and the company's policies, tools, and communication methods are designed to support this mode of work, emphasizing flexibility, inclusivity, and performance measurement based on output. This approach primarily benefits employees seeking better work-life balance and companies looking to access a broader talent pool and achieve cost savings. Track Topic" [ref=f1342e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/remote-first
+                    - link "remote-first 9.9K Volume +4600% Growth A work culture or organizational strategy where remote work is the primary mode of operation. In this model, the default assumption is that employees will work remotely, and the company's policies, tools, and communication methods are designed to support this mode of work, emphasizing flexibility, inclusivity, and performance measurement based on output. This approach primarily benefits employees seeking better work-life balance and companies looking to access a broader talent pool and achieve cost savings. Track Topic" [ref=f1342e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/remote-first
+                      - generic [ref=f1342e355]:
+                        - generic [ref=f1342e356]:
+                          - generic [ref=f1342e358]: remote-first
+                          - generic [ref=f1342e361]:
+                            - generic [ref=f1342e362]:
+                              - generic [ref=f1342e363]: 9.9K
+                              - generic [ref=f1342e364]: Volume
+                            - generic [ref=f1342e365]:
+                              - generic [ref=f1342e366]: +4600%
+                              - generic [ref=f1342e367]: Growth
+                        - generic [ref=f1342e371]:
+                          - generic [ref=f1342e372]: A work culture or organizational strategy where remote work is the primary mode of operation. In this model, the default assumption is that employees will work remotely, and the company's policies, tools, and communication methods are designed to support this mode of work, emphasizing flexibility, inclusivity, and performance measurement based on output. This approach primarily benefits employees seeking better work-life balance and companies looking to access a broader talent pool and achieve cost savings.
+                          - generic [ref=f1342e376]: Track Topic
+                  - link "overworking 14.8K Volume +27% Growth Overworking refers to the act of working excessively and beyond one's capacity, often leading to negative physical and mental health outcomes. It can result in burnout, stress, fatigue, and a decrease in overall productivity, driven by high job demands, lack of work-life balance, and sometimes by personal or organizational expectations. Overworking primarily affects employees in high-pressure jobs, individuals with multiple responsibilities, and those in environments with demanding workloads. Track Topic" [ref=f1342e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/overworking
+                    - link "overworking 14.8K Volume +27% Growth Overworking refers to the act of working excessively and beyond one's capacity, often leading to negative physical and mental health outcomes. It can result in burnout, stress, fatigue, and a decrease in overall productivity, driven by high job demands, lack of work-life balance, and sometimes by personal or organizational expectations. Overworking primarily affects employees in high-pressure jobs, individuals with multiple responsibilities, and those in environments with demanding workloads. Track Topic" [ref=f1342e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/overworking
+                      - generic [ref=f1342e380]:
+                        - generic [ref=f1342e381]:
+                          - generic [ref=f1342e383]: overworking
+                          - generic [ref=f1342e386]:
+                            - generic [ref=f1342e387]:
+                              - generic [ref=f1342e388]: 14.8K
+                              - generic [ref=f1342e389]: Volume
+                            - generic [ref=f1342e390]:
+                              - generic [ref=f1342e391]: +27%
+                              - generic [ref=f1342e392]: Growth
+                        - generic [ref=f1342e396]:
+                          - generic [ref=f1342e397]: Overworking refers to the act of working excessively and beyond one's capacity, often leading to negative physical and mental health outcomes. It can result in burnout, stress, fatigue, and a decrease in overall productivity, driven by high job demands, lack of work-life balance, and sometimes by personal or organizational expectations. Overworking primarily affects employees in high-pressure jobs, individuals with multiple responsibilities, and those in environments with demanding workloads.
+                          - generic [ref=f1342e401]: Track Topic
+                  - link "Victim mentality 22.2K Volume +36% Growth Psychological state where an individual consistently perceives themselves as a victim of the negative actions of others, even when evidence to the contrary exists. This mindset can lead to feelings of powerlessness, helplessness, and a tendency to blame external factors for one's problems rather than taking personal responsibility. It primarily affects individuals who struggle with self-esteem and personal accountability, often resulting in a cycle of negativity and dependency. Track Topic" [ref=f1342e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/victim-mentality
+                    - link "Victim mentality 22.2K Volume +36% Growth Psychological state where an individual consistently perceives themselves as a victim of the negative actions of others, even when evidence to the contrary exists. This mindset can lead to feelings of powerlessness, helplessness, and a tendency to blame external factors for one's problems rather than taking personal responsibility. It primarily affects individuals who struggle with self-esteem and personal accountability, often resulting in a cycle of negativity and dependency. Track Topic" [ref=f1342e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/victim-mentality
+                      - generic [ref=f1342e405]:
+                        - generic [ref=f1342e406]:
+                          - generic [ref=f1342e408]: Victim mentality
+                          - generic [ref=f1342e411]:
+                            - generic [ref=f1342e412]:
+                              - generic [ref=f1342e413]: 22.2K
+                              - generic [ref=f1342e414]: Volume
+                            - generic [ref=f1342e415]:
+                              - generic [ref=f1342e416]: +36%
+                              - generic [ref=f1342e417]: Growth
+                        - generic [ref=f1342e421]:
+                          - generic [ref=f1342e422]: Psychological state where an individual consistently perceives themselves as a victim of the negative actions of others, even when evidence to the contrary exists. This mindset can lead to feelings of powerlessness, helplessness, and a tendency to blame external factors for one's problems rather than taking personal responsibility. It primarily affects individuals who struggle with self-esteem and personal accountability, often resulting in a cycle of negativity and dependency.
+                          - generic [ref=f1342e426]: Track Topic
+                  - link "Lofi music 60.5K Volume +23% Growth Lofi, short for 'low fidelity,' is a genre of music characterized by its relaxed, mellow, and often nostalgic sound, featuring imperfections and background noise that give it a raw, unpolished feel. It often incorporates elements of jazz, hip-hop, and ambient music, making it suitable for background listening while studying, relaxing, or working due to its calming and unobtrusive nature. Lofi music primarily appeals to individuals seeking a soothing auditory environment, particularly students and professionals looking for focus-enhancing background music. Track Topic" [ref=f1342e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lofi-music
+                    - link "Lofi music 60.5K Volume +23% Growth Lofi, short for 'low fidelity,' is a genre of music characterized by its relaxed, mellow, and often nostalgic sound, featuring imperfections and background noise that give it a raw, unpolished feel. It often incorporates elements of jazz, hip-hop, and ambient music, making it suitable for background listening while studying, relaxing, or working due to its calming and unobtrusive nature. Lofi music primarily appeals to individuals seeking a soothing auditory environment, particularly students and professionals looking for focus-enhancing background music. Track Topic" [ref=f1342e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lofi-music
+                      - generic [ref=f1342e430]:
+                        - generic [ref=f1342e431]:
+                          - generic [ref=f1342e433]: Lofi music
+                          - generic [ref=f1342e436]:
+                            - generic [ref=f1342e437]:
+                              - generic [ref=f1342e438]: 60.5K
+                              - generic [ref=f1342e439]: Volume
+                            - generic [ref=f1342e440]:
+                              - generic [ref=f1342e441]: +23%
+                              - generic [ref=f1342e442]: Growth
+                        - generic [ref=f1342e446]:
+                          - generic [ref=f1342e447]: Lofi, short for 'low fidelity,' is a genre of music characterized by its relaxed, mellow, and often nostalgic sound, featuring imperfections and background noise that give it a raw, unpolished feel. It often incorporates elements of jazz, hip-hop, and ambient music, making it suitable for background listening while studying, relaxing, or working due to its calming and unobtrusive nature. Lofi music primarily appeals to individuals seeking a soothing auditory environment, particularly students and professionals looking for focus-enhancing background music.
+                          - generic [ref=f1342e451]: Track Topic
+                  - link "5 Whys 49.5K Volume +95% Growth The 5 Whys is a problem-solving method used to explore the cause-and-effect relationships underlying a particular problem. The primary goal of the technique is to determine the root cause of a defect or problem by repeating the question 'Why?' five times, with each answer forming the basis of the next question. This technique is particularly useful for teams in various fields such as manufacturing, healthcare, and software development to identify root causes and develop effective solutions. Track Topic" [ref=f1342e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/5-whys
+                    - link "5 Whys 49.5K Volume +95% Growth The 5 Whys is a problem-solving method used to explore the cause-and-effect relationships underlying a particular problem. The primary goal of the technique is to determine the root cause of a defect or problem by repeating the question 'Why?' five times, with each answer forming the basis of the next question. This technique is particularly useful for teams in various fields such as manufacturing, healthcare, and software development to identify root causes and develop effective solutions. Track Topic" [ref=f1342e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/5-whys
+                      - generic [ref=f1342e455]:
+                        - generic [ref=f1342e456]:
+                          - generic [ref=f1342e458]: 5 Whys
+                          - generic [ref=f1342e461]:
+                            - generic [ref=f1342e462]:
+                              - generic [ref=f1342e463]: 49.5K
+                              - generic [ref=f1342e464]: Volume
+                            - generic [ref=f1342e465]:
+                              - generic [ref=f1342e466]: +95%
+                              - generic [ref=f1342e467]: Growth
+                        - generic [ref=f1342e471]:
+                          - generic [ref=f1342e472]: The 5 Whys is a problem-solving method used to explore the cause-and-effect relationships underlying a particular problem. The primary goal of the technique is to determine the root cause of a defect or problem by repeating the question 'Why?' five times, with each answer forming the basis of the next question. This technique is particularly useful for teams in various fields such as manufacturing, healthcare, and software development to identify root causes and develop effective solutions.
+                          - generic [ref=f1342e476]: Track Topic
+                  - link "Sick leave 135K Volume +46% Growth Time off from work that employees are allowed to take due to illness or injury. Sick leave allows employees to recover from health issues without the risk of losing their job or income, and policies can vary widely depending on the country, state, or specific employer. It primarily benefits employees who need time to recuperate from health-related issues. Track Topic" [ref=f1342e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sick-leave
+                    - link "Sick leave 135K Volume +46% Growth Time off from work that employees are allowed to take due to illness or injury. Sick leave allows employees to recover from health issues without the risk of losing their job or income, and policies can vary widely depending on the country, state, or specific employer. It primarily benefits employees who need time to recuperate from health-related issues. Track Topic" [ref=f1342e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sick-leave
+                      - generic [ref=f1342e480]:
+                        - generic [ref=f1342e481]:
+                          - generic [ref=f1342e483]: Sick leave
+                          - generic [ref=f1342e486]:
+                            - generic [ref=f1342e487]:
+                              - generic [ref=f1342e488]: 135K
+                              - generic [ref=f1342e489]: Volume
+                            - generic [ref=f1342e490]:
+                              - generic [ref=f1342e491]: +46%
+                              - generic [ref=f1342e492]: Growth
+                        - generic [ref=f1342e496]:
+                          - generic [ref=f1342e497]: Time off from work that employees are allowed to take due to illness or injury. Sick leave allows employees to recover from health issues without the risk of losing their job or income, and policies can vary widely depending on the country, state, or specific employer. It primarily benefits employees who need time to recuperate from health-related issues.
+                          - generic [ref=f1342e501]: Track Topic
+                  - link "Unlimited vacation 1.9K Volume +18% Growth A policy where employees do not have a fixed number of paid days off per year, allowing them to request time off as needed. This approach offers unstructured freedom and flexibility, enabling employees to take time off based on their personal needs and work commitments, subject to managerial approval. Unlimited vacation policies are particularly appealing to employees seeking a better work-life balance and companies aiming to attract top talent by offering more flexible benefits. Track Topic" [ref=f1342e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/unlimited-vacation
+                    - link "Unlimited vacation 1.9K Volume +18% Growth A policy where employees do not have a fixed number of paid days off per year, allowing them to request time off as needed. This approach offers unstructured freedom and flexibility, enabling employees to take time off based on their personal needs and work commitments, subject to managerial approval. Unlimited vacation policies are particularly appealing to employees seeking a better work-life balance and companies aiming to attract top talent by offering more flexible benefits. Track Topic" [ref=f1342e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unlimited-vacation
+                      - generic [ref=f1342e505]:
+                        - generic [ref=f1342e506]:
+                          - generic [ref=f1342e508]: Unlimited vacation
+                          - generic [ref=f1342e511]:
+                            - generic [ref=f1342e512]:
+                              - generic [ref=f1342e513]: 1.9K
+                              - generic [ref=f1342e514]: Volume
+                            - generic [ref=f1342e515]:
+                              - generic [ref=f1342e516]: +18%
+                              - generic [ref=f1342e517]: Growth
+                        - generic [ref=f1342e521]:
+                          - generic [ref=f1342e522]: A policy where employees do not have a fixed number of paid days off per year, allowing them to request time off as needed. This approach offers unstructured freedom and flexibility, enabling employees to take time off based on their personal needs and work commitments, subject to managerial approval. Unlimited vacation policies are particularly appealing to employees seeking a better work-life balance and companies aiming to attract top talent by offering more flexible benefits.
+                          - generic [ref=f1342e526]: Track Topic
+                  - link "Narcissistic abuse 27.1K Volume +6% Growth Narcissistic abuse refers to the emotional, psychological, and sometimes physical abuse inflicted by someone with narcissistic traits or Narcissistic Personality Disorder (NPD). This type of abuse often involves manipulation, gaslighting, lack of empathy, and control tactics, leading to significant psychological harm to the victim. It primarily affects individuals in close relationships with the abuser, such as romantic partners, family members, or colleagues. Track Topic" [ref=f1342e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/narcissistic-abuse
+                    - link "Narcissistic abuse 27.1K Volume +6% Growth Narcissistic abuse refers to the emotional, psychological, and sometimes physical abuse inflicted by someone with narcissistic traits or Narcissistic Personality Disorder (NPD). This type of abuse often involves manipulation, gaslighting, lack of empathy, and control tactics, leading to significant psychological harm to the victim. It primarily affects individuals in close relationships with the abuser, such as romantic partners, family members, or colleagues. Track Topic" [ref=f1342e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/narcissistic-abuse
+                      - generic [ref=f1342e530]:
+                        - generic [ref=f1342e531]:
+                          - generic [ref=f1342e533]: Narcissistic abuse
+                          - generic [ref=f1342e536]:
+                            - generic [ref=f1342e537]:
+                              - generic [ref=f1342e538]: 27.1K
+                              - generic [ref=f1342e539]: Volume
+                            - generic [ref=f1342e540]:
+                              - generic [ref=f1342e541]: +6%
+                              - generic [ref=f1342e542]: Growth
+                        - generic [ref=f1342e546]:
+                          - generic [ref=f1342e547]: Narcissistic abuse refers to the emotional, psychological, and sometimes physical abuse inflicted by someone with narcissistic traits or Narcissistic Personality Disorder (NPD). This type of abuse often involves manipulation, gaslighting, lack of empathy, and control tactics, leading to significant psychological harm to the victim. It primarily affects individuals in close relationships with the abuser, such as romantic partners, family members, or colleagues.
+                          - generic [ref=f1342e551]: Track Topic
+                  - link "Paid Family Leave 27.1K Volume +52% Growth Benefit program that provides employees with paid time off to care for a new child, a seriously ill family member, or to address certain military family needs. The specifics of Paid Family Leave (PFL) can vary by country and even by state or region within a country, offering different durations and compensation levels. This program primarily benefits working parents, caregivers, and military families who require time off for personal or family-related reasons. Track Topic" [ref=f1342e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/paid-family-leave
+                    - link "Paid Family Leave 27.1K Volume +52% Growth Benefit program that provides employees with paid time off to care for a new child, a seriously ill family member, or to address certain military family needs. The specifics of Paid Family Leave (PFL) can vary by country and even by state or region within a country, offering different durations and compensation levels. This program primarily benefits working parents, caregivers, and military families who require time off for personal or family-related reasons. Track Topic" [ref=f1342e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/paid-family-leave
+                      - generic [ref=f1342e555]:
+                        - generic [ref=f1342e556]:
+                          - generic [ref=f1342e558]: Paid Family Leave
+                          - generic [ref=f1342e561]:
+                            - generic [ref=f1342e562]:
+                              - generic [ref=f1342e563]: 27.1K
+                              - generic [ref=f1342e564]: Volume
+                            - generic [ref=f1342e565]:
+                              - generic [ref=f1342e566]: +52%
+                              - generic [ref=f1342e567]: Growth
+                        - generic [ref=f1342e571]:
+                          - generic [ref=f1342e572]: Benefit program that provides employees with paid time off to care for a new child, a seriously ill family member, or to address certain military family needs. The specifics of Paid Family Leave (PFL) can vary by country and even by state or region within a country, offering different durations and compensation levels. This program primarily benefits working parents, caregivers, and military families who require time off for personal or family-related reasons.
+                          - generic [ref=f1342e576]: Track Topic
+                  - link "Stand-up meeting 8.1K Volume +93% Growth A stand-up meeting is a brief, daily gathering where team members share quick status updates. It aims to keep everyone aligned by discussing what was accomplished the previous day, plans for the current day, and any obstacles faced. This meeting format is particularly beneficial for agile teams and project managers seeking to enhance collaboration and transparency. Track Topic" [ref=f1342e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stand-up-meeting
+                    - link "Stand-up meeting 8.1K Volume +93% Growth A stand-up meeting is a brief, daily gathering where team members share quick status updates. It aims to keep everyone aligned by discussing what was accomplished the previous day, plans for the current day, and any obstacles faced. This meeting format is particularly beneficial for agile teams and project managers seeking to enhance collaboration and transparency. Track Topic" [ref=f1342e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stand-up-meeting
+                      - generic [ref=f1342e580]:
+                        - generic [ref=f1342e581]:
+                          - generic [ref=f1342e583]: Stand-up meeting
+                          - generic [ref=f1342e586]:
+                            - generic [ref=f1342e587]:
+                              - generic [ref=f1342e588]: 8.1K
+                              - generic [ref=f1342e589]: Volume
+                            - generic [ref=f1342e590]:
+                              - generic [ref=f1342e591]: +93%
+                              - generic [ref=f1342e592]: Growth
+                        - generic [ref=f1342e596]:
+                          - generic [ref=f1342e597]: A stand-up meeting is a brief, daily gathering where team members share quick status updates. It aims to keep everyone aligned by discussing what was accomplished the previous day, plans for the current day, and any obstacles faced. This meeting format is particularly beneficial for agile teams and project managers seeking to enhance collaboration and transparency.
+                          - generic [ref=f1342e601]: Track Topic
+                - generic [ref=f1342e603]:
+                  - link [ref=f1342e604] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-regular-topics-by-discovered-date?brands=false
+                    - img [ref=f1342e605]
+                  - link "1" [ref=f1342e607] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-regular-topics-by-discovered-date?brands=false
+                  - generic [ref=f1342e608] [cursor=pointer]: "2"
+              - contentinfo [ref=f1342e609]:
+                - paragraph [ref=f1342e610]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1341e39]:
+          - list "유용한 링크" [ref=f1341e41]:
+            - listitem [ref=f1341e42]:
+              - link "쿠키 설정" [ref=f1341e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1341e44]:
+              - link "법률 정보" [ref=f1341e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1341e46]:
+              - link "문의하기" [ref=f1341e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1341e48] [cursor=pointer]
+        - contentinfo [ref=f1341e53]:
+          - generic [ref=f1341e54]:
+            - generic [ref=f1341e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1341e56]
+              - paragraph [ref=f1341e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1341e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1341e59]:
+              - generic [ref=f1341e60]:
+                - paragraph [ref=f1341e61]: Semrush
+                - list [ref=f1341e62]:
+                  - listitem [ref=f1341e63]:
+                    - link "Semrush One" [ref=f1341e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1341e65]:
+                    - link "기능" [ref=f1341e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1341e67]:
+                    - link "가격" [ref=f1341e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1341e69]:
+                    - link "Semrush 비교" [ref=f1341e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1341e71]:
+                    - link "성공사례" [ref=f1341e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1341e73]:
+                    - link "통계 자료 및 수치" [ref=f1341e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1341e75]:
+                    - link "제휴 프로그램" [ref=f1341e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1341e77]:
+                - paragraph [ref=f1341e78]: 추가 도구
+                - list [ref=f1341e79]:
+                  - listitem [ref=f1341e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1341e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1341e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1341e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1341e84]:
+                    - link "엔터프라이즈 SI" [ref=f1341e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1341e86]:
+                    - link "Insights24" [ref=f1341e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1341e88]:
+                    - link "Mfour" [ref=f1341e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1341e90]:
+                    - link "App Center" [ref=f1341e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1341e92]:
+                    - link "상위 웹사이트" [ref=f1341e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1341e94]:
+                    - link "무료 도구" [ref=f1341e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1341e96]:
+                    - link "Sensor" [ref=f1341e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1341e98]:
+                - paragraph [ref=f1341e99]: 회사
+                - list [ref=f1341e100]:
+                  - listitem [ref=f1341e101]:
+                    - link "회사 정보" [ref=f1341e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1341e103]:
+                    - link "뉴스" [ref=f1341e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1341e105]:
+                    - link "지원 가능 직무" [ref=f1341e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1341e107]:
+                    - link "파트너" [ref=f1341e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1341e109]:
+                    - link "Semrush Select" [ref=f1341e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1341e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1341e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1341e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1341e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1341e115]:
+                    - link "문의하기" [ref=f1341e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1341e117]:
+                - generic [ref=f1341e118]:
+                  - paragraph [ref=f1341e119]: 지원
+                  - list [ref=f1341e120]:
+                    - listitem [ref=f1341e121]:
+                      - link "지식 베이스" [ref=f1341e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1341e123]:
+                      - link "아카데미" [ref=f1341e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1341e125]:
+                      - link "Semrush API" [ref=f1341e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1341e127]:
+                  - paragraph [ref=f1341e128]: 업계 뉴스
+                  - list [ref=f1341e129]:
+                    - listitem [ref=f1341e130]:
+                      - link "Semrush 블로그" [ref=f1341e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1341e132]:
+                      - link "웨비나" [ref=f1341e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1341e134]:
+                      - link "앰배서더 프로그램" [ref=f1341e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1341e136]:
+              - list [ref=f1341e137]:
+                - listitem [ref=f1341e138]:
+                  - link "Semrush linkedin" [ref=f1341e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1341e140]:
+                  - link "Semrush instagram" [ref=f1341e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1341e142]:
+                  - link "Semrush tiktok" [ref=f1341e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1341e144]:
+                  - link "Semrush youtube" [ref=f1341e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1341e146]:
+                  - link "Semrush facebook" [ref=f1341e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1341e148]:
+                  - link "Semrush twitter" [ref=f1341e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1341e150]:
+                - link "Adobe" [ref=f1341e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1341e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1341e154]:
+              - listitem [ref=f1341e155]:
+                - link "개인정보처리방침" [ref=f1341e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1341e157]:
+                - link "서비스 약관" [ref=f1341e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1341e159]:
+                - link "쿠키 설정" [ref=f1341e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1341e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1341e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1341e165] [cursor=pointer]:
+    - img [ref=f1341e167]
+    - generic:
+      - img

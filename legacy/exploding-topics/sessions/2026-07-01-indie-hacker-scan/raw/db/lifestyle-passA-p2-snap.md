@@ -1,0 +1,818 @@
+- generic [active] [ref=f693e1]:
+  - generic [ref=f693e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f693e4]
+    - generic [ref=f693e5]:
+      - main [ref=f693e6]:
+        - generic [ref=f693e8]:
+          - generic [ref=f693e10]:
+            - generic [ref=f693e11]:
+              - link "Go to Semrush home" [ref=f693e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f693e13]
+              - navigation [ref=f693e15]:
+                - link "My apps" [ref=f693e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f693e18]: My apps
+                - link "Store" [ref=f693e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f693e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f693e22]:
+              - link "Exploding Topics" [ref=f693e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f693e25]: Exploding Topics
+            - generic [ref=f693e26]:
+              - link "User manual" [ref=f693e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f693e28]:
+                  - img
+                  - generic [ref=f693e29]: User manual
+              - button "Send feedback" [ref=f693e30] [cursor=pointer]:
+                - generic [ref=f693e31]:
+                  - img
+                  - generic [ref=f693e32]: Send feedback
+              - button "Open the app settings menu" [ref=f693e33] [cursor=pointer]:
+                - img [ref=f693e35]
+          - iframe [ref=f693e38]:
+            - generic [ref=f694e81]:
+              - generic [ref=f694e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f694e83]:
+                  - link [ref=f694e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f694e85]
+                  - link "Dashboard" [ref=f694e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f694e105]
+                    - generic [ref=f694e109]: Dashboard
+                  - link "Trend Tracking" [ref=f694e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f694e112]
+                    - generic [ref=f694e120]: Trend Tracking
+                  - link "Trends Database" [ref=f694e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f694e123]
+                    - generic [ref=f694e128]: Trends Database
+                    - img [ref=f694e129]
+                  - link "TikTok Insights BETA" [ref=f694e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f694e133]
+                    - generic [ref=f694e137]: TikTok Insights
+                    - generic [ref=f694e138]: BETA
+                  - link "Trend Analysis" [ref=f694e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f694e141]
+                    - generic [ref=f694e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f694e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f694e148]
+                    - generic [ref=f694e151]: Trending Startups
+                  - link "Trending Products" [ref=f694e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f694e154]
+                    - generic [ref=f694e161]: Trending Products
+                  - link "Meta Trends" [ref=f694e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f694e164]
+                    - generic [ref=f694e168]: Meta Trends
+                  - link "Reports Library" [ref=f694e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f694e171]
+                    - generic [ref=f694e178]: Reports Library
+                  - link "API Access" [ref=f694e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f694e181]
+                    - generic [ref=f694e185]: API Access
+              - generic [ref=f694e186]:
+                - generic [ref=f694e187]:
+                  - link "Database" [ref=f694e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f694e189]: /
+                  - generic [ref=f694e190]: Lifestyle & Culture
+                - generic [ref=f694e191]:
+                  - generic [ref=f694e192]: Lifestyle & Culture Topics
+                  - button "Export Trend Data to CSV" [ref=f694e194] [cursor=pointer]:
+                    - img [ref=f694e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f694e199]:
+                  - generic [ref=f694e200]:
+                    - generic [ref=f694e201]: Sort By
+                    - generic [ref=f694e206] [cursor=pointer]:
+                      - generic [ref=f694e207]: Growth
+                      - img [ref=f694e208]
+                  - generic [ref=f694e210]:
+                    - generic [ref=f694e211]: Timeframe
+                    - generic [ref=f694e216] [cursor=pointer]:
+                      - generic [ref=f694e217]: 5 years
+                      - img [ref=f694e218]
+                  - generic [ref=f694e220]:
+                    - generic [ref=f694e221]: Growth
+                    - generic [ref=f694e226] [cursor=pointer]:
+                      - generic [ref=f694e227]: exploding
+                      - img [ref=f694e228]
+                  - generic [ref=f694e230]:
+                    - generic [ref=f694e231]: Type
+                    - generic [ref=f694e236] [cursor=pointer]:
+                      - generic [ref=f694e237]: brands
+                      - img [ref=f694e238]
+                  - generic [ref=f694e240]:
+                    - generic [ref=f694e241]: Volatility
+                    - generic [ref=f694e246] [cursor=pointer]:
+                      - generic [ref=f694e247]: Volatile + Stable
+                      - img [ref=f694e248]
+                - generic [ref=f694e251]:
+                  - link "Molly's suds 33.1K Volume +3000% Growth Molly's Suds is a company specializing in eco-friendly laundry and household cleaning products formulated with natural ingredients. Founded by a pediatric nurse and mother, the brand offers items such as laundry powders, liquid detergents, and stain removers, all free from harsh chemicals like synthetic fragrances, dyes, and phosphates, aiming to provide effective cleaning while ensuring safety for both users and the environment. Their products are particularly suitable for individuals with sensitive skin or those seeking non-toxic, sustainable cleaning alternatives Track Topic" [ref=f694e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mollys-suds-8Li6GBRE
+                    - link "Molly's suds 33.1K Volume +3000% Growth Molly's Suds is a company specializing in eco-friendly laundry and household cleaning products formulated with natural ingredients. Founded by a pediatric nurse and mother, the brand offers items such as laundry powders, liquid detergents, and stain removers, all free from harsh chemicals like synthetic fragrances, dyes, and phosphates, aiming to provide effective cleaning while ensuring safety for both users and the environment. Their products are particularly suitable for individuals with sensitive skin or those seeking non-toxic, sustainable cleaning alternatives Track Topic" [ref=f694e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mollys-suds-8Li6GBRE
+                      - generic [ref=f694e255]:
+                        - generic [ref=f694e256]:
+                          - generic [ref=f694e258]: Molly's suds
+                          - generic [ref=f694e261]:
+                            - generic [ref=f694e262]:
+                              - generic [ref=f694e263]: 33.1K
+                              - generic [ref=f694e264]: Volume
+                            - generic [ref=f694e265]:
+                              - generic [ref=f694e266]: +3000%
+                              - generic [ref=f694e267]: Growth
+                        - generic [ref=f694e271]:
+                          - generic [ref=f694e272]: Molly's Suds is a company specializing in eco-friendly laundry and household cleaning products formulated with natural ingredients. Founded by a pediatric nurse and mother, the brand offers items such as laundry powders, liquid detergents, and stain removers, all free from harsh chemicals like synthetic fragrances, dyes, and phosphates, aiming to provide effective cleaning while ensuring safety for both users and the environment. Their products are particularly suitable for individuals with sensitive skin or those seeking non-toxic, sustainable cleaning alternatives
+                          - generic [ref=f694e276]: Track Topic
+                  - link "Vmake 90.5K Volume +2850% Growth Online image and video editing studio designed to simplify the creation of product photos and social media content. Vmake offers a user-friendly interface and a variety of tools that allow users to enhance their visual content quickly and efficiently, setting it apart from more complex editing software. It is primarily targeted at small business owners, social media influencers, and content creators looking for an accessible and efficient way to produce high-quality visual content. Track Topic" [ref=f694e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vmake
+                    - link "Vmake 90.5K Volume +2850% Growth Online image and video editing studio designed to simplify the creation of product photos and social media content. Vmake offers a user-friendly interface and a variety of tools that allow users to enhance their visual content quickly and efficiently, setting it apart from more complex editing software. It is primarily targeted at small business owners, social media influencers, and content creators looking for an accessible and efficient way to produce high-quality visual content. Track Topic" [ref=f694e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vmake
+                      - generic [ref=f694e280]:
+                        - generic [ref=f694e281]:
+                          - generic [ref=f694e283]: Vmake
+                          - generic [ref=f694e286]:
+                            - generic [ref=f694e287]:
+                              - generic [ref=f694e288]: 90.5K
+                              - generic [ref=f694e289]: Volume
+                            - generic [ref=f694e290]:
+                              - generic [ref=f694e291]: +2850%
+                              - generic [ref=f694e292]: Growth
+                        - generic [ref=f694e296]:
+                          - generic [ref=f694e297]: Online image and video editing studio designed to simplify the creation of product photos and social media content. Vmake offers a user-friendly interface and a variety of tools that allow users to enhance their visual content quickly and efficiently, setting it apart from more complex editing software. It is primarily targeted at small business owners, social media influencers, and content creators looking for an accessible and efficient way to produce high-quality visual content.
+                          - generic [ref=f694e301]: Track Topic
+                  - link "Runna 90.5K Volume +2833% Growth Personalized running coach service offering tailored training plans designed by expert coaches and enhanced by AI technology. This service differentiates itself by providing customized plans that adapt to individual progress and goals, aiming to optimize performance and motivation for runners. Runna primarily targets individuals seeking structured and personalized guidance to improve their running capabilities, from beginners to advanced athletes. Track Topic" [ref=f694e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/runna-J8xX3kts
+                    - link "Runna 90.5K Volume +2833% Growth Personalized running coach service offering tailored training plans designed by expert coaches and enhanced by AI technology. This service differentiates itself by providing customized plans that adapt to individual progress and goals, aiming to optimize performance and motivation for runners. Runna primarily targets individuals seeking structured and personalized guidance to improve their running capabilities, from beginners to advanced athletes. Track Topic" [ref=f694e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/runna-J8xX3kts
+                      - generic [ref=f694e305]:
+                        - generic [ref=f694e306]:
+                          - generic [ref=f694e308]: Runna
+                          - generic [ref=f694e311]:
+                            - generic [ref=f694e312]:
+                              - generic [ref=f694e313]: 90.5K
+                              - generic [ref=f694e314]: Volume
+                            - generic [ref=f694e315]:
+                              - generic [ref=f694e316]: +2833%
+                              - generic [ref=f694e317]: Growth
+                        - generic [ref=f694e321]:
+                          - generic [ref=f694e322]: Personalized running coach service offering tailored training plans designed by expert coaches and enhanced by AI technology. This service differentiates itself by providing customized plans that adapt to individual progress and goals, aiming to optimize performance and motivation for runners. Runna primarily targets individuals seeking structured and personalized guidance to improve their running capabilities, from beginners to advanced athletes.
+                          - generic [ref=f694e326]: Track Topic
+                  - link "Atolea 1.22M Volume +2800% Growth Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions. Track Topic" [ref=f694e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/atolea-JCAwQE5z
+                    - link "Atolea 1.22M Volume +2800% Growth Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions. Track Topic" [ref=f694e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/atolea-JCAwQE5z
+                      - generic [ref=f694e330]:
+                        - generic [ref=f694e331]:
+                          - generic [ref=f694e333]: Atolea
+                          - generic [ref=f694e336]:
+                            - generic [ref=f694e337]:
+                              - generic [ref=f694e338]: 1.22M
+                              - generic [ref=f694e339]: Volume
+                            - generic [ref=f694e340]:
+                              - generic [ref=f694e341]: +2800%
+                              - generic [ref=f694e342]: Growth
+                        - generic [ref=f694e346]:
+                          - generic [ref=f694e347]: Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions.
+                          - generic [ref=f694e351]: Track Topic
+                  - link "Romantic AI 9.9K Volume +2700% Growth Application that allows users to create and interact with AI chatbot girlfriends. For a subscription fee, users can either create their own dream AI chatbot girlfriend or interact with existing AI characters, offering a personalized and engaging experience. The app caters to individuals seeking virtual companionship, with options for both general and romantic interactions. Track Topic" [ref=f694e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/romantic-ai
+                    - link "Romantic AI 9.9K Volume +2700% Growth Application that allows users to create and interact with AI chatbot girlfriends. For a subscription fee, users can either create their own dream AI chatbot girlfriend or interact with existing AI characters, offering a personalized and engaging experience. The app caters to individuals seeking virtual companionship, with options for both general and romantic interactions. Track Topic" [ref=f694e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/romantic-ai
+                      - generic [ref=f694e355]:
+                        - generic [ref=f694e356]:
+                          - generic [ref=f694e358]: Romantic AI
+                          - generic [ref=f694e361]:
+                            - generic [ref=f694e362]:
+                              - generic [ref=f694e363]: 9.9K
+                              - generic [ref=f694e364]: Volume
+                            - generic [ref=f694e365]:
+                              - generic [ref=f694e366]: +2700%
+                              - generic [ref=f694e367]: Growth
+                        - generic [ref=f694e371]:
+                          - generic [ref=f694e372]: Application that allows users to create and interact with AI chatbot girlfriends. For a subscription fee, users can either create their own dream AI chatbot girlfriend or interact with existing AI characters, offering a personalized and engaging experience. The app caters to individuals seeking virtual companionship, with options for both general and romantic interactions.
+                          - generic [ref=f694e376]: Track Topic
+                  - link "Blueland laundry 720 Volume +2600% Growth Eco-friendly laundry products designed to reduce plastic waste and promote sustainability. Blueland's offerings include plastic-free laundry detergent tablets and wool dryer balls, which differentiate them by focusing on reducing environmental impact through sustainable packaging and ingredients. These products are targeted at environmentally conscious consumers seeking sustainable alternatives to traditional laundry products. Track Topic" [ref=f694e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blueland-laundry-iymWoAzC
+                    - link "Blueland laundry 720 Volume +2600% Growth Eco-friendly laundry products designed to reduce plastic waste and promote sustainability. Blueland's offerings include plastic-free laundry detergent tablets and wool dryer balls, which differentiate them by focusing on reducing environmental impact through sustainable packaging and ingredients. These products are targeted at environmentally conscious consumers seeking sustainable alternatives to traditional laundry products. Track Topic" [ref=f694e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blueland-laundry-iymWoAzC
+                      - generic [ref=f694e380]:
+                        - generic [ref=f694e381]:
+                          - generic [ref=f694e383]: Blueland laundry
+                          - generic [ref=f694e386]:
+                            - generic [ref=f694e387]:
+                              - generic [ref=f694e388]: "720"
+                              - generic [ref=f694e389]: Volume
+                            - generic [ref=f694e390]:
+                              - generic [ref=f694e391]: +2600%
+                              - generic [ref=f694e392]: Growth
+                        - generic [ref=f694e396]:
+                          - generic [ref=f694e397]: Eco-friendly laundry products designed to reduce plastic waste and promote sustainability. Blueland's offerings include plastic-free laundry detergent tablets and wool dryer balls, which differentiate them by focusing on reducing environmental impact through sustainable packaging and ingredients. These products are targeted at environmentally conscious consumers seeking sustainable alternatives to traditional laundry products.
+                          - generic [ref=f694e401]: Track Topic
+                  - link "Lectric ebikes 60.5K Volume +2600% Growth Lectric eBikes is a company that offers a variety of electric bikes designed for different purposes, including commuting, cargo transport, and senior mobility. Their products are known for their lightweight design, advanced technology, and affordability, with prices ranging from $1,399 to $2,199. The target demographic includes commuters, families needing cargo solutions, and seniors seeking convenient mobility options. Track Topic" [ref=f694e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lectric-ebikes
+                    - link "Lectric ebikes 60.5K Volume +2600% Growth Lectric eBikes is a company that offers a variety of electric bikes designed for different purposes, including commuting, cargo transport, and senior mobility. Their products are known for their lightweight design, advanced technology, and affordability, with prices ranging from $1,399 to $2,199. The target demographic includes commuters, families needing cargo solutions, and seniors seeking convenient mobility options. Track Topic" [ref=f694e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lectric-ebikes
+                      - generic [ref=f694e405]:
+                        - generic [ref=f694e406]:
+                          - generic [ref=f694e408]: Lectric ebikes
+                          - generic [ref=f694e411]:
+                            - generic [ref=f694e412]:
+                              - generic [ref=f694e413]: 60.5K
+                              - generic [ref=f694e414]: Volume
+                            - generic [ref=f694e415]:
+                              - generic [ref=f694e416]: +2600%
+                              - generic [ref=f694e417]: Growth
+                        - generic [ref=f694e421]:
+                          - generic [ref=f694e422]: Lectric eBikes is a company that offers a variety of electric bikes designed for different purposes, including commuting, cargo transport, and senior mobility. Their products are known for their lightweight design, advanced technology, and affordability, with prices ranging from $1,399 to $2,199. The target demographic includes commuters, families needing cargo solutions, and seniors seeking convenient mobility options.
+                          - generic [ref=f694e426]: Track Topic
+                  - link "youscience 90.5K Volume +2400% Growth YouScience is an educational technology platform that combines aptitude-based assessments with career and college readiness tools. It differentiates itself by using short brain-game exercises grounded in over 50 years of aptitude research to identify users' natural strengths and intelligently match them to in-demand careers and industry-recognized certifications Track Topic" [ref=f694e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/youscience
+                    - link "youscience 90.5K Volume +2400% Growth YouScience is an educational technology platform that combines aptitude-based assessments with career and college readiness tools. It differentiates itself by using short brain-game exercises grounded in over 50 years of aptitude research to identify users' natural strengths and intelligently match them to in-demand careers and industry-recognized certifications Track Topic" [ref=f694e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/youscience
+                      - generic [ref=f694e430]:
+                        - generic [ref=f694e431]:
+                          - generic [ref=f694e433]: youscience
+                          - generic [ref=f694e436]:
+                            - generic [ref=f694e437]:
+                              - generic [ref=f694e438]: 90.5K
+                              - generic [ref=f694e439]: Volume
+                            - generic [ref=f694e440]:
+                              - generic [ref=f694e441]: +2400%
+                              - generic [ref=f694e442]: Growth
+                        - generic [ref=f694e446]:
+                          - generic [ref=f694e447]: YouScience is an educational technology platform that combines aptitude-based assessments with career and college readiness tools. It differentiates itself by using short brain-game exercises grounded in over 50 years of aptitude research to identify users' natural strengths and intelligently match them to in-demand careers and industry-recognized certifications
+                          - generic [ref=f694e451]: Track Topic
+                  - link "BougeRV 27.1K Volume +2200% Growth Company specializing in portable refrigerators designed for car camping, RVs, and boating. BougeRV offers a variety of products in different sizes and configurations, often at discounted prices, providing value through affordability and versatility. The target audience includes outdoor enthusiasts and RV owners seeking reliable and portable refrigeration solutions. Track Topic" [ref=f694e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bougerv
+                    - link "BougeRV 27.1K Volume +2200% Growth Company specializing in portable refrigerators designed for car camping, RVs, and boating. BougeRV offers a variety of products in different sizes and configurations, often at discounted prices, providing value through affordability and versatility. The target audience includes outdoor enthusiasts and RV owners seeking reliable and portable refrigeration solutions. Track Topic" [ref=f694e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bougerv
+                      - generic [ref=f694e455]:
+                        - generic [ref=f694e456]:
+                          - generic [ref=f694e458]: BougeRV
+                          - generic [ref=f694e461]:
+                            - generic [ref=f694e462]:
+                              - generic [ref=f694e463]: 27.1K
+                              - generic [ref=f694e464]: Volume
+                            - generic [ref=f694e465]:
+                              - generic [ref=f694e466]: +2200%
+                              - generic [ref=f694e467]: Growth
+                        - generic [ref=f694e471]:
+                          - generic [ref=f694e472]: Company specializing in portable refrigerators designed for car camping, RVs, and boating. BougeRV offers a variety of products in different sizes and configurations, often at discounted prices, providing value through affordability and versatility. The target audience includes outdoor enthusiasts and RV owners seeking reliable and portable refrigeration solutions.
+                          - generic [ref=f694e476]: Track Topic
+                  - link "Game influencer 880 Volume +2000% Growth Internet marketing service based in Munich, Germany, specializing in influencer marketing campaigns for the gaming industry. GameInfluencer GmbH differentiates itself by collaborating with gaming influencers to promote games and gaming-related products, leveraging the influencers' reach and engagement to drive marketing success. The service primarily targets game developers, publishers, and brands looking to enhance their visibility and engagement within the gaming community. Track Topic" [ref=f694e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/game-influencer
+                    - link "Game influencer 880 Volume +2000% Growth Internet marketing service based in Munich, Germany, specializing in influencer marketing campaigns for the gaming industry. GameInfluencer GmbH differentiates itself by collaborating with gaming influencers to promote games and gaming-related products, leveraging the influencers' reach and engagement to drive marketing success. The service primarily targets game developers, publishers, and brands looking to enhance their visibility and engagement within the gaming community. Track Topic" [ref=f694e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/game-influencer
+                      - generic [ref=f694e480]:
+                        - generic [ref=f694e481]:
+                          - generic [ref=f694e483]: Game influencer
+                          - generic [ref=f694e486]:
+                            - generic [ref=f694e487]:
+                              - generic [ref=f694e488]: "880"
+                              - generic [ref=f694e489]: Volume
+                            - generic [ref=f694e490]:
+                              - generic [ref=f694e491]: +2000%
+                              - generic [ref=f694e492]: Growth
+                        - generic [ref=f694e496]:
+                          - generic [ref=f694e497]: Internet marketing service based in Munich, Germany, specializing in influencer marketing campaigns for the gaming industry. GameInfluencer GmbH differentiates itself by collaborating with gaming influencers to promote games and gaming-related products, leveraging the influencers' reach and engagement to drive marketing success. The service primarily targets game developers, publishers, and brands looking to enhance their visibility and engagement within the gaming community.
+                          - generic [ref=f694e501]: Track Topic
+                  - link "The Social Hub 74K Volume +1967% Growth Hybrid hospitality concept offering a range of accommodations such as hotel rooms, extended stay options, and student rooms. The Social Hub differentiates itself by providing co-working spaces, meeting and event facilities, a community kitchen, restaurants, bars, gyms, and a schedule of curated events, creating a versatile and community-focused environment. It primarily targets students, business travelers, and digital nomads seeking flexible and community-oriented living and working spaces in Europe. Track Topic" [ref=f694e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-social-hub
+                    - link "The Social Hub 74K Volume +1967% Growth Hybrid hospitality concept offering a range of accommodations such as hotel rooms, extended stay options, and student rooms. The Social Hub differentiates itself by providing co-working spaces, meeting and event facilities, a community kitchen, restaurants, bars, gyms, and a schedule of curated events, creating a versatile and community-focused environment. It primarily targets students, business travelers, and digital nomads seeking flexible and community-oriented living and working spaces in Europe. Track Topic" [ref=f694e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-social-hub
+                      - generic [ref=f694e505]:
+                        - generic [ref=f694e506]:
+                          - generic [ref=f694e508]: The Social Hub
+                          - generic [ref=f694e511]:
+                            - generic [ref=f694e512]:
+                              - generic [ref=f694e513]: 74K
+                              - generic [ref=f694e514]: Volume
+                            - generic [ref=f694e515]:
+                              - generic [ref=f694e516]: +1967%
+                              - generic [ref=f694e517]: Growth
+                        - generic [ref=f694e521]:
+                          - generic [ref=f694e522]: Hybrid hospitality concept offering a range of accommodations such as hotel rooms, extended stay options, and student rooms. The Social Hub differentiates itself by providing co-working spaces, meeting and event facilities, a community kitchen, restaurants, bars, gyms, and a schedule of curated events, creating a versatile and community-focused environment. It primarily targets students, business travelers, and digital nomads seeking flexible and community-oriented living and working spaces in Europe.
+                          - generic [ref=f694e526]: Track Topic
+                  - link "Bounce storage 3.6K Volume +1933% Growth Luggage storage service providing 24/7 storage solutions at various locations globally, accessible through a mobile app. Bounce differentiates itself by offering a convenient and secure way to store luggage, allowing users to book and manage storage easily via their app. This service is particularly beneficial for travelers and tourists who need temporary storage for their belongings while exploring a city or waiting for accommodations. Track Topic" [ref=f694e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bounce-storage
+                    - link "Bounce storage 3.6K Volume +1933% Growth Luggage storage service providing 24/7 storage solutions at various locations globally, accessible through a mobile app. Bounce differentiates itself by offering a convenient and secure way to store luggage, allowing users to book and manage storage easily via their app. This service is particularly beneficial for travelers and tourists who need temporary storage for their belongings while exploring a city or waiting for accommodations. Track Topic" [ref=f694e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bounce-storage
+                      - generic [ref=f694e530]:
+                        - generic [ref=f694e531]:
+                          - generic [ref=f694e533]: Bounce storage
+                          - generic [ref=f694e536]:
+                            - generic [ref=f694e537]:
+                              - generic [ref=f694e538]: 3.6K
+                              - generic [ref=f694e539]: Volume
+                            - generic [ref=f694e540]:
+                              - generic [ref=f694e541]: +1933%
+                              - generic [ref=f694e542]: Growth
+                        - generic [ref=f694e546]:
+                          - generic [ref=f694e547]: Luggage storage service providing 24/7 storage solutions at various locations globally, accessible through a mobile app. Bounce differentiates itself by offering a convenient and secure way to store luggage, allowing users to book and manage storage easily via their app. This service is particularly beneficial for travelers and tourists who need temporary storage for their belongings while exploring a city or waiting for accommodations.
+                          - generic [ref=f694e551]: Track Topic
+                  - link "BalanceFrom 720 Volume +1900% Growth Retail company based in Ontario, California, specializing in exercise and fitness products. BalanceFrom Fitness offers a wide range of items suitable for beginners to experts, differentiating itself with affordable pricing and a variety of options. The target demographic includes fitness enthusiasts and individuals looking to enhance their home workout routines. Track Topic" [ref=f694e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/balancefrom
+                    - link "BalanceFrom 720 Volume +1900% Growth Retail company based in Ontario, California, specializing in exercise and fitness products. BalanceFrom Fitness offers a wide range of items suitable for beginners to experts, differentiating itself with affordable pricing and a variety of options. The target demographic includes fitness enthusiasts and individuals looking to enhance their home workout routines. Track Topic" [ref=f694e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/balancefrom
+                      - generic [ref=f694e555]:
+                        - generic [ref=f694e556]:
+                          - generic [ref=f694e558]: BalanceFrom
+                          - generic [ref=f694e561]:
+                            - generic [ref=f694e562]:
+                              - generic [ref=f694e563]: "720"
+                              - generic [ref=f694e564]: Volume
+                            - generic [ref=f694e565]:
+                              - generic [ref=f694e566]: +1900%
+                              - generic [ref=f694e567]: Growth
+                        - generic [ref=f694e571]:
+                          - generic [ref=f694e572]: Retail company based in Ontario, California, specializing in exercise and fitness products. BalanceFrom Fitness offers a wide range of items suitable for beginners to experts, differentiating itself with affordable pricing and a variety of options. The target demographic includes fitness enthusiasts and individuals looking to enhance their home workout routines.
+                          - generic [ref=f694e576]: Track Topic
+                  - link "Millie moon 27.1K Volume +1900% Growth Millie Moon is a brand that offers luxury disposable diapers designed for babies with sensitive skin. These diapers are known for their super absorbent and very soft materials, providing comfort and protection. Millie Moon primarily targets parents seeking high-quality, gentle diapering options for their infants. Track Topic" [ref=f694e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/millie-moon
+                    - link "Millie moon 27.1K Volume +1900% Growth Millie Moon is a brand that offers luxury disposable diapers designed for babies with sensitive skin. These diapers are known for their super absorbent and very soft materials, providing comfort and protection. Millie Moon primarily targets parents seeking high-quality, gentle diapering options for their infants. Track Topic" [ref=f694e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/millie-moon
+                      - generic [ref=f694e580]:
+                        - generic [ref=f694e581]:
+                          - generic [ref=f694e583]: Millie moon
+                          - generic [ref=f694e586]:
+                            - generic [ref=f694e587]:
+                              - generic [ref=f694e588]: 27.1K
+                              - generic [ref=f694e589]: Volume
+                            - generic [ref=f694e590]:
+                              - generic [ref=f694e591]: +1900%
+                              - generic [ref=f694e592]: Growth
+                        - generic [ref=f694e596]:
+                          - generic [ref=f694e597]: Millie Moon is a brand that offers luxury disposable diapers designed for babies with sensitive skin. These diapers are known for their super absorbent and very soft materials, providing comfort and protection. Millie Moon primarily targets parents seeking high-quality, gentle diapering options for their infants.
+                          - generic [ref=f694e601]: Track Topic
+                  - link "Codeyoung 22.2K Volume +1880% Growth Educational institution based in Bengaluru, India, offering live coding classes for children aged 5-17. The platform aims to foster creativity and innovation by teaching students to use coding in unique and imaginative ways, with courses tailored to different age groups, including subjects like Scratch programming. Codeyoung primarily targets young learners and their parents who are interested in enhancing their children's coding skills and creativity. Track Topic" [ref=f694e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/codeyoung
+                    - link "Codeyoung 22.2K Volume +1880% Growth Educational institution based in Bengaluru, India, offering live coding classes for children aged 5-17. The platform aims to foster creativity and innovation by teaching students to use coding in unique and imaginative ways, with courses tailored to different age groups, including subjects like Scratch programming. Codeyoung primarily targets young learners and their parents who are interested in enhancing their children's coding skills and creativity. Track Topic" [ref=f694e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/codeyoung
+                      - generic [ref=f694e605]:
+                        - generic [ref=f694e606]:
+                          - generic [ref=f694e608]: Codeyoung
+                          - generic [ref=f694e611]:
+                            - generic [ref=f694e612]:
+                              - generic [ref=f694e613]: 22.2K
+                              - generic [ref=f694e614]: Volume
+                            - generic [ref=f694e615]:
+                              - generic [ref=f694e616]: +1880%
+                              - generic [ref=f694e617]: Growth
+                        - generic [ref=f694e621]:
+                          - generic [ref=f694e622]: Educational institution based in Bengaluru, India, offering live coding classes for children aged 5-17. The platform aims to foster creativity and innovation by teaching students to use coding in unique and imaginative ways, with courses tailored to different age groups, including subjects like Scratch programming. Codeyoung primarily targets young learners and their parents who are interested in enhancing their children's coding skills and creativity.
+                          - generic [ref=f694e626]: Track Topic
+                  - link "Momanda 22.2K Volume +1880% Growth Brand specializing in chic and elevated maternity clothing, offering products like maternity rompers and high-waisted midi skirts. Momanda differentiates itself by combining comfort and style, ensuring that pregnant women can maintain a fashionable appearance without sacrificing comfort. The brand primarily targets expectant mothers looking for stylish and comfortable maternity wear. Track Topic" [ref=f694e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/momanda
+                    - link "Momanda 22.2K Volume +1880% Growth Brand specializing in chic and elevated maternity clothing, offering products like maternity rompers and high-waisted midi skirts. Momanda differentiates itself by combining comfort and style, ensuring that pregnant women can maintain a fashionable appearance without sacrificing comfort. The brand primarily targets expectant mothers looking for stylish and comfortable maternity wear. Track Topic" [ref=f694e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/momanda
+                      - generic [ref=f694e630]:
+                        - generic [ref=f694e631]:
+                          - generic [ref=f694e633]: Momanda
+                          - generic [ref=f694e636]:
+                            - generic [ref=f694e637]:
+                              - generic [ref=f694e638]: 22.2K
+                              - generic [ref=f694e639]: Volume
+                            - generic [ref=f694e640]:
+                              - generic [ref=f694e641]: +1880%
+                              - generic [ref=f694e642]: Growth
+                        - generic [ref=f694e646]:
+                          - generic [ref=f694e647]: Brand specializing in chic and elevated maternity clothing, offering products like maternity rompers and high-waisted midi skirts. Momanda differentiates itself by combining comfort and style, ensuring that pregnant women can maintain a fashionable appearance without sacrificing comfort. The brand primarily targets expectant mothers looking for stylish and comfortable maternity wear.
+                          - generic [ref=f694e651]: Track Topic
+                  - link "Portable ev charger 40.5K Volume +1875% Growth Devices designed to enable electric vehicle owners to charge their vehicles while on the move, eliminating the need for a fixed charging station. These chargers vary in types, including Level 1, Level 2, and portable DC fast chargers, each offering different charging speeds and requiring specific power outlets. Portable EV chargers are particularly beneficial for electric vehicle owners who require flexibility and convenience in charging their vehicles during travel. Track Topic" [ref=f694e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/portable-ev-charger
+                    - link "Portable ev charger 40.5K Volume +1875% Growth Devices designed to enable electric vehicle owners to charge their vehicles while on the move, eliminating the need for a fixed charging station. These chargers vary in types, including Level 1, Level 2, and portable DC fast chargers, each offering different charging speeds and requiring specific power outlets. Portable EV chargers are particularly beneficial for electric vehicle owners who require flexibility and convenience in charging their vehicles during travel. Track Topic" [ref=f694e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/portable-ev-charger
+                      - generic [ref=f694e655]:
+                        - generic [ref=f694e656]:
+                          - generic [ref=f694e658]: Portable ev charger
+                          - generic [ref=f694e661]:
+                            - generic [ref=f694e662]:
+                              - generic [ref=f694e663]: 40.5K
+                              - generic [ref=f694e664]: Volume
+                            - generic [ref=f694e665]:
+                              - generic [ref=f694e666]: +1875%
+                              - generic [ref=f694e667]: Growth
+                        - generic [ref=f694e671]:
+                          - generic [ref=f694e672]: Devices designed to enable electric vehicle owners to charge their vehicles while on the move, eliminating the need for a fixed charging station. These chargers vary in types, including Level 1, Level 2, and portable DC fast chargers, each offering different charging speeds and requiring specific power outlets. Portable EV chargers are particularly beneficial for electric vehicle owners who require flexibility and convenience in charging their vehicles during travel.
+                          - generic [ref=f694e676]: Track Topic
+                  - link "Carbon equity 4.4K Volume +1867% Growth Carbon Equity is a financial technology platform that enables individuals to invest in climate-focused venture capital and private equity funds. It distinguishes itself by providing a simplified, accessible way for people to participate in climate investments, typically reserved for institutional investors, with a focus on funding technologies and projects that combat climate change. Carbon Equity is designed for environmentally conscious individuals and small investors who aim to align their financial portfolios with sustainable and impactful goals. Track Topic" [ref=f694e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/carbon-equity
+                    - link "Carbon equity 4.4K Volume +1867% Growth Carbon Equity is a financial technology platform that enables individuals to invest in climate-focused venture capital and private equity funds. It distinguishes itself by providing a simplified, accessible way for people to participate in climate investments, typically reserved for institutional investors, with a focus on funding technologies and projects that combat climate change. Carbon Equity is designed for environmentally conscious individuals and small investors who aim to align their financial portfolios with sustainable and impactful goals. Track Topic" [ref=f694e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/carbon-equity
+                      - generic [ref=f694e680]:
+                        - generic [ref=f694e681]:
+                          - generic [ref=f694e683]: Carbon equity
+                          - generic [ref=f694e686]:
+                            - generic [ref=f694e687]:
+                              - generic [ref=f694e688]: 4.4K
+                              - generic [ref=f694e689]: Volume
+                            - generic [ref=f694e690]:
+                              - generic [ref=f694e691]: +1867%
+                              - generic [ref=f694e692]: Growth
+                        - generic [ref=f694e696]:
+                          - generic [ref=f694e697]: Carbon Equity is a financial technology platform that enables individuals to invest in climate-focused venture capital and private equity funds. It distinguishes itself by providing a simplified, accessible way for people to participate in climate investments, typically reserved for institutional investors, with a focus on funding technologies and projects that combat climate change. Carbon Equity is designed for environmentally conscious individuals and small investors who aim to align their financial portfolios with sustainable and impactful goals.
+                          - generic [ref=f694e701]: Track Topic
+                  - link "Timekettle 27.1K Volume +1800% Growth Timekettle is a technology company specializing in AI-powered translation devices designed to facilitate seamless cross-language communication. Their product lineup includes translation earbuds and handheld translators that support real-time translation in multiple languages and accents, utilizing technologies such as HybridComm™ to enhance translation accuracy and user experience. Timekettle primarily serves travelers, business professionals, and international students seeking efficient and natural communication across language barriers. Track Topic" [ref=f694e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/timekettle
+                    - link "Timekettle 27.1K Volume +1800% Growth Timekettle is a technology company specializing in AI-powered translation devices designed to facilitate seamless cross-language communication. Their product lineup includes translation earbuds and handheld translators that support real-time translation in multiple languages and accents, utilizing technologies such as HybridComm™ to enhance translation accuracy and user experience. Timekettle primarily serves travelers, business professionals, and international students seeking efficient and natural communication across language barriers. Track Topic" [ref=f694e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/timekettle
+                      - generic [ref=f694e705]:
+                        - generic [ref=f694e706]:
+                          - generic [ref=f694e708]: Timekettle
+                          - generic [ref=f694e711]:
+                            - generic [ref=f694e712]:
+                              - generic [ref=f694e713]: 27.1K
+                              - generic [ref=f694e714]: Volume
+                            - generic [ref=f694e715]:
+                              - generic [ref=f694e716]: +1800%
+                              - generic [ref=f694e717]: Growth
+                        - generic [ref=f694e721]:
+                          - generic [ref=f694e722]: Timekettle is a technology company specializing in AI-powered translation devices designed to facilitate seamless cross-language communication. Their product lineup includes translation earbuds and handheld translators that support real-time translation in multiple languages and accents, utilizing technologies such as HybridComm™ to enhance translation accuracy and user experience. Timekettle primarily serves travelers, business professionals, and international students seeking efficient and natural communication across language barriers.
+                          - generic [ref=f694e726]: Track Topic
+                  - link "Nuuly 550K Volume +1775% Growth Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly. Track Topic" [ref=f694e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nuuly
+                    - link "Nuuly 550K Volume +1775% Growth Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly. Track Topic" [ref=f694e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nuuly
+                      - generic [ref=f694e730]:
+                        - generic [ref=f694e731]:
+                          - generic [ref=f694e733]: Nuuly
+                          - generic [ref=f694e736]:
+                            - generic [ref=f694e737]:
+                              - generic [ref=f694e738]: 550K
+                              - generic [ref=f694e739]: Volume
+                            - generic [ref=f694e740]:
+                              - generic [ref=f694e741]: +1775%
+                              - generic [ref=f694e742]: Growth
+                        - generic [ref=f694e746]:
+                          - generic [ref=f694e747]: Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly.
+                          - generic [ref=f694e751]: Track Topic
+                  - link "lilygo 49.5K Volume +1675% Growth Company specializing in electronic modules and development boards, particularly for IoT projects. It offers a range of products including ESP32-based boards, e-paper displays, and other components popular among hobbyists and developers, differentiating itself with a focus on versatile and affordable solutions. The primary target demographic includes electronics enthusiasts, hobbyists, and developers working on IoT and embedded systems projects. Track Topic" [ref=f694e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lilygo
+                    - link "lilygo 49.5K Volume +1675% Growth Company specializing in electronic modules and development boards, particularly for IoT projects. It offers a range of products including ESP32-based boards, e-paper displays, and other components popular among hobbyists and developers, differentiating itself with a focus on versatile and affordable solutions. The primary target demographic includes electronics enthusiasts, hobbyists, and developers working on IoT and embedded systems projects. Track Topic" [ref=f694e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lilygo
+                      - generic [ref=f694e755]:
+                        - generic [ref=f694e756]:
+                          - generic [ref=f694e758]: lilygo
+                          - generic [ref=f694e761]:
+                            - generic [ref=f694e762]:
+                              - generic [ref=f694e763]: 49.5K
+                              - generic [ref=f694e764]: Volume
+                            - generic [ref=f694e765]:
+                              - generic [ref=f694e766]: +1675%
+                              - generic [ref=f694e767]: Growth
+                        - generic [ref=f694e771]:
+                          - generic [ref=f694e772]: Company specializing in electronic modules and development boards, particularly for IoT projects. It offers a range of products including ESP32-based boards, e-paper displays, and other components popular among hobbyists and developers, differentiating itself with a focus on versatile and affordable solutions. The primary target demographic includes electronics enthusiasts, hobbyists, and developers working on IoT and embedded systems projects.
+                          - generic [ref=f694e776]: Track Topic
+                  - link "pebblebee 18.1K Volume +1625% Growth Pebblebee is a company that designs Bluetooth-enabled tracking devices aimed at helping users locate personal items like keys, wallets, and bags. Their trackers, such as the Pebblebee Clip and Pebblebee Card, integrate with both Apple's Find My and Google's Find My Device networks, offering users cross-platform compatibility. What sets Pebblebee apart is its commitment to sustainability, with rechargeable batteries that reduce waste, and features like a long Bluetooth range, loud alarms, and water resistance, making their products ideal for users seeking reliable and eco-friendly tracking solutions Track Topic" [ref=f694e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pebblebee
+                    - link "pebblebee 18.1K Volume +1625% Growth Pebblebee is a company that designs Bluetooth-enabled tracking devices aimed at helping users locate personal items like keys, wallets, and bags. Their trackers, such as the Pebblebee Clip and Pebblebee Card, integrate with both Apple's Find My and Google's Find My Device networks, offering users cross-platform compatibility. What sets Pebblebee apart is its commitment to sustainability, with rechargeable batteries that reduce waste, and features like a long Bluetooth range, loud alarms, and water resistance, making their products ideal for users seeking reliable and eco-friendly tracking solutions Track Topic" [ref=f694e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pebblebee
+                      - generic [ref=f694e780]:
+                        - generic [ref=f694e781]:
+                          - generic [ref=f694e783]: pebblebee
+                          - generic [ref=f694e786]:
+                            - generic [ref=f694e787]:
+                              - generic [ref=f694e788]: 18.1K
+                              - generic [ref=f694e789]: Volume
+                            - generic [ref=f694e790]:
+                              - generic [ref=f694e791]: +1625%
+                              - generic [ref=f694e792]: Growth
+                        - generic [ref=f694e796]:
+                          - generic [ref=f694e797]: Pebblebee is a company that designs Bluetooth-enabled tracking devices aimed at helping users locate personal items like keys, wallets, and bags. Their trackers, such as the Pebblebee Clip and Pebblebee Card, integrate with both Apple's Find My and Google's Find My Device networks, offering users cross-platform compatibility. What sets Pebblebee apart is its commitment to sustainability, with rechargeable batteries that reduce waste, and features like a long Bluetooth range, loud alarms, and water resistance, making their products ideal for users seeking reliable and eco-friendly tracking solutions
+                          - generic [ref=f694e801]: Track Topic
+                  - link "Briefly ai 1K Volume +1600% Growth Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up. Track Topic" [ref=f694e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/briefly-ai
+                    - link "Briefly ai 1K Volume +1600% Growth Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up. Track Topic" [ref=f694e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/briefly-ai
+                      - generic [ref=f694e805]:
+                        - generic [ref=f694e806]:
+                          - generic [ref=f694e808]: Briefly ai
+                          - generic [ref=f694e811]:
+                            - generic [ref=f694e812]:
+                              - generic [ref=f694e813]: 1K
+                              - generic [ref=f694e814]: Volume
+                            - generic [ref=f694e815]:
+                              - generic [ref=f694e816]: +1600%
+                              - generic [ref=f694e817]: Growth
+                        - generic [ref=f694e821]:
+                          - generic [ref=f694e822]: Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up.
+                          - generic [ref=f694e826]: Track Topic
+                  - link "EVA AI 12.1K Volume +1600% Growth Versatile artificial intelligence system designed to serve as a virtual AI partner for companionship, including romantic interactions. EVA AI also functions as a predictive and conversational AI within a process automation platform for HR and HCM professionals, enhancing Talent Acquisition and Talent Management experiences through innovative solutions. The primary users of EVA AI include individuals seeking virtual companionship and HR professionals looking to optimize their talent management processes. Track Topic" [ref=f694e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/eva-ai
+                    - link "EVA AI 12.1K Volume +1600% Growth Versatile artificial intelligence system designed to serve as a virtual AI partner for companionship, including romantic interactions. EVA AI also functions as a predictive and conversational AI within a process automation platform for HR and HCM professionals, enhancing Talent Acquisition and Talent Management experiences through innovative solutions. The primary users of EVA AI include individuals seeking virtual companionship and HR professionals looking to optimize their talent management processes. Track Topic" [ref=f694e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/eva-ai
+                      - generic [ref=f694e830]:
+                        - generic [ref=f694e831]:
+                          - generic [ref=f694e833]: EVA AI
+                          - generic [ref=f694e836]:
+                            - generic [ref=f694e837]:
+                              - generic [ref=f694e838]: 12.1K
+                              - generic [ref=f694e839]: Volume
+                            - generic [ref=f694e840]:
+                              - generic [ref=f694e841]: +1600%
+                              - generic [ref=f694e842]: Growth
+                        - generic [ref=f694e846]:
+                          - generic [ref=f694e847]: Versatile artificial intelligence system designed to serve as a virtual AI partner for companionship, including romantic interactions. EVA AI also functions as a predictive and conversational AI within a process automation platform for HR and HCM professionals, enhancing Talent Acquisition and Talent Management experiences through innovative solutions. The primary users of EVA AI include individuals seeking virtual companionship and HR professionals looking to optimize their talent management processes.
+                          - generic [ref=f694e851]: Track Topic
+                  - link "Powder gg 880 Volume +1600% Growth Powder.gg is a platform that utilizes artificial intelligence to convert gaming streams into optimized clips for sharing on social media platforms. It offers value by automating the clip creation process, making it easier for gamers to share highlights and engage with their audience across platforms like TikTok, Twitter, Instagram, and YouTube. Powder.gg primarily targets gamers and content creators who want to efficiently produce and distribute engaging video content from their gaming sessions. Track Topic" [ref=f694e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/powder-gg
+                    - link "Powder gg 880 Volume +1600% Growth Powder.gg is a platform that utilizes artificial intelligence to convert gaming streams into optimized clips for sharing on social media platforms. It offers value by automating the clip creation process, making it easier for gamers to share highlights and engage with their audience across platforms like TikTok, Twitter, Instagram, and YouTube. Powder.gg primarily targets gamers and content creators who want to efficiently produce and distribute engaging video content from their gaming sessions. Track Topic" [ref=f694e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/powder-gg
+                      - generic [ref=f694e855]:
+                        - generic [ref=f694e856]:
+                          - generic [ref=f694e858]: Powder gg
+                          - generic [ref=f694e861]:
+                            - generic [ref=f694e862]:
+                              - generic [ref=f694e863]: "880"
+                              - generic [ref=f694e864]: Volume
+                            - generic [ref=f694e865]:
+                              - generic [ref=f694e866]: +1600%
+                              - generic [ref=f694e867]: Growth
+                        - generic [ref=f694e871]:
+                          - generic [ref=f694e872]: Powder.gg is a platform that utilizes artificial intelligence to convert gaming streams into optimized clips for sharing on social media platforms. It offers value by automating the clip creation process, making it easier for gamers to share highlights and engage with their audience across platforms like TikTok, Twitter, Instagram, and YouTube. Powder.gg primarily targets gamers and content creators who want to efficiently produce and distribute engaging video content from their gaming sessions.
+                          - generic [ref=f694e876]: Track Topic
+                  - link "Sacheu 18.1K Volume +1575% Growth Beauty brand recognized for its durable makeup products, particularly viral lip liners and lip stains. Sacheu distinguishes itself with its proprietary STAY-N® technology, which enhances the longevity and performance of its products. The brand primarily targets makeup enthusiasts and individuals seeking long-lasting cosmetic solutions. Track Topic" [ref=f694e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sacheu-wfDbt6AH
+                    - link "Sacheu 18.1K Volume +1575% Growth Beauty brand recognized for its durable makeup products, particularly viral lip liners and lip stains. Sacheu distinguishes itself with its proprietary STAY-N® technology, which enhances the longevity and performance of its products. The brand primarily targets makeup enthusiasts and individuals seeking long-lasting cosmetic solutions. Track Topic" [ref=f694e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sacheu-wfDbt6AH
+                      - generic [ref=f694e880]:
+                        - generic [ref=f694e881]:
+                          - generic [ref=f694e883]: Sacheu
+                          - generic [ref=f694e886]:
+                            - generic [ref=f694e887]:
+                              - generic [ref=f694e888]: 18.1K
+                              - generic [ref=f694e889]: Volume
+                            - generic [ref=f694e890]:
+                              - generic [ref=f694e891]: +1575%
+                              - generic [ref=f694e892]: Growth
+                        - generic [ref=f694e896]:
+                          - generic [ref=f694e897]: Beauty brand recognized for its durable makeup products, particularly viral lip liners and lip stains. Sacheu distinguishes itself with its proprietary STAY-N® technology, which enhances the longevity and performance of its products. The brand primarily targets makeup enthusiasts and individuals seeking long-lasting cosmetic solutions.
+                          - generic [ref=f694e901]: Track Topic
+                  - link "Function health 201K Volume +1567% Growth Healthcare technology company offering an insurance-free model with transparent pricing. Function Health partners with independent providers to deliver laboratory and medical services, aiming to simplify access to healthcare. It primarily targets individuals seeking straightforward, cost-effective healthcare solutions without the complexities of traditional insurance models. Track Topic" [ref=f694e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/function-health-R6FLPLsZ
+                    - link "Function health 201K Volume +1567% Growth Healthcare technology company offering an insurance-free model with transparent pricing. Function Health partners with independent providers to deliver laboratory and medical services, aiming to simplify access to healthcare. It primarily targets individuals seeking straightforward, cost-effective healthcare solutions without the complexities of traditional insurance models. Track Topic" [ref=f694e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/function-health-R6FLPLsZ
+                      - generic [ref=f694e905]:
+                        - generic [ref=f694e906]:
+                          - generic [ref=f694e908]: Function health
+                          - generic [ref=f694e911]:
+                            - generic [ref=f694e912]:
+                              - generic [ref=f694e913]: 201K
+                              - generic [ref=f694e914]: Volume
+                            - generic [ref=f694e915]:
+                              - generic [ref=f694e916]: +1567%
+                              - generic [ref=f694e917]: Growth
+                        - generic [ref=f694e921]:
+                          - generic [ref=f694e922]: Healthcare technology company offering an insurance-free model with transparent pricing. Function Health partners with independent providers to deliver laboratory and medical services, aiming to simplify access to healthcare. It primarily targets individuals seeking straightforward, cost-effective healthcare solutions without the complexities of traditional insurance models.
+                          - generic [ref=f694e926]: Track Topic
+                  - link "wellio 33.1K Volume +1520% Growth Wellio is an AI food tech company based in San Francisco, focused on enhancing meal planning and preparation through intelligent technology. Acquired by Kraft Heinz in 2018, Wellio's platform acts as a personal nutritionist, chef, and shopper, helping users discover, order, and prepare meals by delivering fresh ingredients and providing on-demand cooking support. This acquisition was part of Kraft Heinz's strategy to bolster its digital innovation efforts through its Evolv Ventures, a $100 million venture capital fund aimed at disrupting the food industry with emerging technologies. Track Topic" [ref=f694e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wellio
+                    - link "wellio 33.1K Volume +1520% Growth Wellio is an AI food tech company based in San Francisco, focused on enhancing meal planning and preparation through intelligent technology. Acquired by Kraft Heinz in 2018, Wellio's platform acts as a personal nutritionist, chef, and shopper, helping users discover, order, and prepare meals by delivering fresh ingredients and providing on-demand cooking support. This acquisition was part of Kraft Heinz's strategy to bolster its digital innovation efforts through its Evolv Ventures, a $100 million venture capital fund aimed at disrupting the food industry with emerging technologies. Track Topic" [ref=f694e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wellio
+                      - generic [ref=f694e930]:
+                        - generic [ref=f694e931]:
+                          - generic [ref=f694e933]: wellio
+                          - generic [ref=f694e936]:
+                            - generic [ref=f694e937]:
+                              - generic [ref=f694e938]: 33.1K
+                              - generic [ref=f694e939]: Volume
+                            - generic [ref=f694e940]:
+                              - generic [ref=f694e941]: +1520%
+                              - generic [ref=f694e942]: Growth
+                        - generic [ref=f694e946]:
+                          - generic [ref=f694e947]: Wellio is an AI food tech company based in San Francisco, focused on enhancing meal planning and preparation through intelligent technology. Acquired by Kraft Heinz in 2018, Wellio's platform acts as a personal nutritionist, chef, and shopper, helping users discover, order, and prepare meals by delivering fresh ingredients and providing on-demand cooking support. This acquisition was part of Kraft Heinz's strategy to bolster its digital innovation efforts through its Evolv Ventures, a $100 million venture capital fund aimed at disrupting the food industry with emerging technologies.
+                          - generic [ref=f694e951]: Track Topic
+                  - link "Jinx dog food 22.2K Volume +1500% Growth Premium pet food brand offering grain-free kibble options made with high-quality ingredients such as salmon, beef, chicken, sweet potatoes, and carrots. Jinx dog food is distinguished by its focus on using natural, nutrient-rich components to promote overall pet health and well-being, which has garnered high customer ratings and satisfaction. The brand primarily targets pet owners who are seeking nutritious, high-quality food options for their dogs. Track Topic" [ref=f694e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jinx-dog-food
+                    - link "Jinx dog food 22.2K Volume +1500% Growth Premium pet food brand offering grain-free kibble options made with high-quality ingredients such as salmon, beef, chicken, sweet potatoes, and carrots. Jinx dog food is distinguished by its focus on using natural, nutrient-rich components to promote overall pet health and well-being, which has garnered high customer ratings and satisfaction. The brand primarily targets pet owners who are seeking nutritious, high-quality food options for their dogs. Track Topic" [ref=f694e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jinx-dog-food
+                      - generic [ref=f694e955]:
+                        - generic [ref=f694e956]:
+                          - generic [ref=f694e958]: Jinx dog food
+                          - generic [ref=f694e961]:
+                            - generic [ref=f694e962]:
+                              - generic [ref=f694e963]: 22.2K
+                              - generic [ref=f694e964]: Volume
+                            - generic [ref=f694e965]:
+                              - generic [ref=f694e966]: +1500%
+                              - generic [ref=f694e967]: Growth
+                        - generic [ref=f694e971]:
+                          - generic [ref=f694e972]: Premium pet food brand offering grain-free kibble options made with high-quality ingredients such as salmon, beef, chicken, sweet potatoes, and carrots. Jinx dog food is distinguished by its focus on using natural, nutrient-rich components to promote overall pet health and well-being, which has garnered high customer ratings and satisfaction. The brand primarily targets pet owners who are seeking nutritious, high-quality food options for their dogs.
+                          - generic [ref=f694e976]: Track Topic
+                  - link "Petlibro 60.5K Volume +1500% Growth Company that designs products aimed at promoting pet health and convenience for pet owners. Petlibro offers items such as automated feeding dispensers and electric nail trimmers, which provide accurate and fast grinding for pets, differentiating itself through innovative and user-friendly designs. The target demographic includes pet owners seeking efficient and reliable solutions for pet care. Track Topic" [ref=f694e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/petlibro
+                    - link "Petlibro 60.5K Volume +1500% Growth Company that designs products aimed at promoting pet health and convenience for pet owners. Petlibro offers items such as automated feeding dispensers and electric nail trimmers, which provide accurate and fast grinding for pets, differentiating itself through innovative and user-friendly designs. The target demographic includes pet owners seeking efficient and reliable solutions for pet care. Track Topic" [ref=f694e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/petlibro
+                      - generic [ref=f694e980]:
+                        - generic [ref=f694e981]:
+                          - generic [ref=f694e983]: Petlibro
+                          - generic [ref=f694e986]:
+                            - generic [ref=f694e987]:
+                              - generic [ref=f694e988]: 60.5K
+                              - generic [ref=f694e989]: Volume
+                            - generic [ref=f694e990]:
+                              - generic [ref=f694e991]: +1500%
+                              - generic [ref=f694e992]: Growth
+                        - generic [ref=f694e996]:
+                          - generic [ref=f694e997]: Company that designs products aimed at promoting pet health and convenience for pet owners. Petlibro offers items such as automated feeding dispensers and electric nail trimmers, which provide accurate and fast grinding for pets, differentiating itself through innovative and user-friendly designs. The target demographic includes pet owners seeking efficient and reliable solutions for pet care.
+                          - generic [ref=f694e1001]: Track Topic
+                - generic [ref=f694e1003]:
+                  - link [ref=f694e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?brands=true
+                    - img [ref=f694e1005]
+                  - link "1" [ref=f694e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?brands=true
+                  - generic [ref=f694e1008] [cursor=pointer]: "2"
+                  - link "3" [ref=f694e1009] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=3&brands=true
+                  - link "4" [ref=f694e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=4&brands=true
+                  - link [ref=f694e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=3&brands=true
+                    - img [ref=f694e1012]
+              - contentinfo [ref=f694e1014]:
+                - paragraph [ref=f694e1015]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f693e39]:
+          - list "유용한 링크" [ref=f693e41]:
+            - listitem [ref=f693e42]:
+              - link "쿠키 설정" [ref=f693e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f693e44]:
+              - link "법률 정보" [ref=f693e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f693e46]:
+              - link "문의하기" [ref=f693e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f693e48] [cursor=pointer]
+        - contentinfo [ref=f693e53]:
+          - generic [ref=f693e54]:
+            - generic [ref=f693e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f693e56]
+              - paragraph [ref=f693e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f693e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f693e59]:
+              - generic [ref=f693e60]:
+                - paragraph [ref=f693e61]: Semrush
+                - list [ref=f693e62]:
+                  - listitem [ref=f693e63]:
+                    - link "Semrush One" [ref=f693e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f693e65]:
+                    - link "기능" [ref=f693e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f693e67]:
+                    - link "가격" [ref=f693e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f693e69]:
+                    - link "Semrush 비교" [ref=f693e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f693e71]:
+                    - link "성공사례" [ref=f693e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f693e73]:
+                    - link "통계 자료 및 수치" [ref=f693e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f693e75]:
+                    - link "제휴 프로그램" [ref=f693e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f693e77]:
+                - paragraph [ref=f693e78]: 추가 도구
+                - list [ref=f693e79]:
+                  - listitem [ref=f693e80]:
+                    - link "엔터프라이즈 SEO" [ref=f693e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f693e82]:
+                    - link "엔터프라이즈 AIO" [ref=f693e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f693e84]:
+                    - link "엔터프라이즈 SI" [ref=f693e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f693e86]:
+                    - link "Insights24" [ref=f693e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f693e88]:
+                    - link "Mfour" [ref=f693e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f693e90]:
+                    - link "App Center" [ref=f693e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f693e92]:
+                    - link "상위 웹사이트" [ref=f693e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f693e94]:
+                    - link "무료 도구" [ref=f693e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f693e96]:
+                    - link "Sensor" [ref=f693e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f693e98]:
+                - paragraph [ref=f693e99]: 회사
+                - list [ref=f693e100]:
+                  - listitem [ref=f693e101]:
+                    - link "회사 정보" [ref=f693e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f693e103]:
+                    - link "뉴스" [ref=f693e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f693e105]:
+                    - link "지원 가능 직무" [ref=f693e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f693e107]:
+                    - link "파트너" [ref=f693e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f693e109]:
+                    - link "Semrush Select" [ref=f693e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f693e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f693e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f693e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f693e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f693e115]:
+                    - link "문의하기" [ref=f693e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f693e117]:
+                - generic [ref=f693e118]:
+                  - paragraph [ref=f693e119]: 지원
+                  - list [ref=f693e120]:
+                    - listitem [ref=f693e121]:
+                      - link "지식 베이스" [ref=f693e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f693e123]:
+                      - link "아카데미" [ref=f693e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f693e125]:
+                      - link "Semrush API" [ref=f693e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f693e127]:
+                  - paragraph [ref=f693e128]: 업계 뉴스
+                  - list [ref=f693e129]:
+                    - listitem [ref=f693e130]:
+                      - link "Semrush 블로그" [ref=f693e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f693e132]:
+                      - link "웨비나" [ref=f693e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f693e134]:
+                      - link "앰배서더 프로그램" [ref=f693e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f693e136]:
+              - list [ref=f693e137]:
+                - listitem [ref=f693e138]:
+                  - link "Semrush linkedin" [ref=f693e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f693e140]:
+                  - link "Semrush instagram" [ref=f693e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f693e142]:
+                  - link "Semrush tiktok" [ref=f693e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f693e144]:
+                  - link "Semrush youtube" [ref=f693e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f693e146]:
+                  - link "Semrush facebook" [ref=f693e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f693e148]:
+                  - link "Semrush twitter" [ref=f693e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f693e150]:
+                - link "Adobe" [ref=f693e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f693e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f693e154]:
+              - listitem [ref=f693e155]:
+                - link "개인정보처리방침" [ref=f693e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f693e157]:
+                - link "서비스 약관" [ref=f693e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f693e159]:
+                - link "쿠키 설정" [ref=f693e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f693e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f693e164]:
+    
+  - button "Open Intercom Messenger" [ref=f693e165] [cursor=pointer]:
+    - img [ref=f693e167]
+    - generic:
+      - img

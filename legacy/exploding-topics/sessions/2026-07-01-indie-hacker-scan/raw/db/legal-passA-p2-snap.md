@@ -1,0 +1,471 @@
+- generic [active] [ref=f1198e1]:
+  - generic [ref=f1198e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1198e4]
+    - generic [ref=f1198e5]:
+      - main [ref=f1198e6]:
+        - generic [ref=f1198e8]:
+          - generic [ref=f1198e10]:
+            - generic [ref=f1198e11]:
+              - link "Go to Semrush home" [ref=f1198e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1198e13]
+              - navigation [ref=f1198e15]:
+                - link "My apps" [ref=f1198e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1198e18]: My apps
+                - link "Store" [ref=f1198e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1198e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1198e22]:
+              - link "Exploding Topics" [ref=f1198e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1198e25]: Exploding Topics
+            - generic [ref=f1198e26]:
+              - link "User manual" [ref=f1198e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1198e28]:
+                  - img
+                  - generic [ref=f1198e29]: User manual
+              - button "Send feedback" [ref=f1198e30] [cursor=pointer]:
+                - generic [ref=f1198e31]:
+                  - img
+                  - generic [ref=f1198e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1198e33] [cursor=pointer]:
+                - img [ref=f1198e35]
+          - iframe [ref=f1198e38]:
+            - generic [ref=f1199e81]:
+              - generic [ref=f1199e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1199e83]:
+                  - link [ref=f1199e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1199e85]
+                  - link "Dashboard" [ref=f1199e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1199e105]
+                    - generic [ref=f1199e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1199e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1199e112]
+                    - generic [ref=f1199e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1199e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1199e123]
+                    - generic [ref=f1199e128]: Trends Database
+                    - img [ref=f1199e129]
+                  - link "TikTok Insights BETA" [ref=f1199e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1199e133]
+                    - generic [ref=f1199e137]: TikTok Insights
+                    - generic [ref=f1199e138]: BETA
+                  - link "Trend Analysis" [ref=f1199e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1199e141]
+                    - generic [ref=f1199e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1199e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1199e148]
+                    - generic [ref=f1199e151]: Trending Startups
+                  - link "Trending Products" [ref=f1199e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1199e154]
+                    - generic [ref=f1199e161]: Trending Products
+                  - link "Meta Trends" [ref=f1199e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1199e164]
+                    - generic [ref=f1199e168]: Meta Trends
+                  - link "Reports Library" [ref=f1199e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1199e171]
+                    - generic [ref=f1199e178]: Reports Library
+                  - link "API Access" [ref=f1199e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1199e181]
+                    - generic [ref=f1199e185]: API Access
+              - generic [ref=f1199e186]:
+                - generic [ref=f1199e187]:
+                  - link "Database" [ref=f1199e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1199e189]: /
+                  - generic [ref=f1199e190]: Legal
+                - generic [ref=f1199e191]:
+                  - generic [ref=f1199e192]: Legal Topics
+                  - button "Export Trend Data to CSV" [ref=f1199e194] [cursor=pointer]:
+                    - img [ref=f1199e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1199e199]:
+                  - generic [ref=f1199e200]:
+                    - generic [ref=f1199e201]: Sort By
+                    - generic [ref=f1199e206] [cursor=pointer]:
+                      - generic [ref=f1199e207]: Growth
+                      - img [ref=f1199e208]
+                  - generic [ref=f1199e210]:
+                    - generic [ref=f1199e211]: Timeframe
+                    - generic [ref=f1199e216] [cursor=pointer]:
+                      - generic [ref=f1199e217]: 5 years
+                      - img [ref=f1199e218]
+                  - generic [ref=f1199e220]:
+                    - generic [ref=f1199e221]: Growth
+                    - generic [ref=f1199e226] [cursor=pointer]:
+                      - generic [ref=f1199e227]: exploding
+                      - img [ref=f1199e228]
+                  - generic [ref=f1199e230]:
+                    - generic [ref=f1199e231]: Type
+                    - generic [ref=f1199e236] [cursor=pointer]:
+                      - generic [ref=f1199e237]: brands
+                      - img [ref=f1199e238]
+                  - generic [ref=f1199e240]:
+                    - generic [ref=f1199e241]: Volatility
+                    - generic [ref=f1199e246] [cursor=pointer]:
+                      - generic [ref=f1199e247]: Volatile + Stable
+                      - img [ref=f1199e248]
+                - generic [ref=f1199e251]:
+                  - link "work better 1.9K Volume +224% Growth It refers to a premium coworking space located in Sofia, Bulgaria, known as WorkBetter. This space provides over 500 seats and fosters a collaborative ecosystem for diverse business requirements. Additionally, it features a digital learning platform specifically designed for law firm associates. Track Topic" [ref=f1199e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/work-better
+                    - link "work better 1.9K Volume +224% Growth It refers to a premium coworking space located in Sofia, Bulgaria, known as WorkBetter. This space provides over 500 seats and fosters a collaborative ecosystem for diverse business requirements. Additionally, it features a digital learning platform specifically designed for law firm associates. Track Topic" [ref=f1199e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/work-better
+                      - generic [ref=f1199e255]:
+                        - generic [ref=f1199e256]:
+                          - generic [ref=f1199e258]: work better
+                          - generic [ref=f1199e261]:
+                            - generic [ref=f1199e262]:
+                              - generic [ref=f1199e263]: 1.9K
+                              - generic [ref=f1199e264]: Volume
+                            - generic [ref=f1199e265]:
+                              - generic [ref=f1199e266]: +224%
+                              - generic [ref=f1199e267]: Growth
+                        - generic [ref=f1199e271]:
+                          - generic [ref=f1199e272]: It refers to a premium coworking space located in Sofia, Bulgaria, known as WorkBetter. This space provides over 500 seats and fosters a collaborative ecosystem for diverse business requirements. Additionally, it features a digital learning platform specifically designed for law firm associates.
+                          - generic [ref=f1199e276]: Track Topic
+                  - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f1199e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stake
+                    - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f1199e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stake
+                      - generic [ref=f1199e280]:
+                        - generic [ref=f1199e281]:
+                          - generic [ref=f1199e283]: Stake
+                          - generic [ref=f1199e286]:
+                            - generic [ref=f1199e287]:
+                              - generic [ref=f1199e288]: 7.48M
+                              - generic [ref=f1199e289]: Volume
+                            - generic [ref=f1199e290]:
+                              - generic [ref=f1199e291]: +208%
+                              - generic [ref=f1199e292]: Growth
+                        - generic [ref=f1199e296]:
+                          - generic [ref=f1199e297]: Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios.
+                          - generic [ref=f1199e301]: Track Topic
+                  - link "Yousign 110K Volume +184% Growth A company founded in 2013 by Luc Pallavidino and Antoine Louiset, headquartered in Caen and Paris, France, that provides electronic signature services. Yousign differentiates itself by offering a user-friendly platform that ensures secure and legally binding digital signatures, facilitating agreements for businesses worldwide. The primary target demographic includes businesses of all sizes seeking efficient and secure solutions for document signing and management. Track Topic" [ref=f1199e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yousign
+                    - link "Yousign 110K Volume +184% Growth A company founded in 2013 by Luc Pallavidino and Antoine Louiset, headquartered in Caen and Paris, France, that provides electronic signature services. Yousign differentiates itself by offering a user-friendly platform that ensures secure and legally binding digital signatures, facilitating agreements for businesses worldwide. The primary target demographic includes businesses of all sizes seeking efficient and secure solutions for document signing and management. Track Topic" [ref=f1199e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yousign
+                      - generic [ref=f1199e305]:
+                        - generic [ref=f1199e306]:
+                          - generic [ref=f1199e308]: Yousign
+                          - generic [ref=f1199e311]:
+                            - generic [ref=f1199e312]:
+                              - generic [ref=f1199e313]: 110K
+                              - generic [ref=f1199e314]: Volume
+                            - generic [ref=f1199e315]:
+                              - generic [ref=f1199e316]: +184%
+                              - generic [ref=f1199e317]: Growth
+                        - generic [ref=f1199e321]:
+                          - generic [ref=f1199e322]: A company founded in 2013 by Luc Pallavidino and Antoine Louiset, headquartered in Caen and Paris, France, that provides electronic signature services. Yousign differentiates itself by offering a user-friendly platform that ensures secure and legally binding digital signatures, facilitating agreements for businesses worldwide. The primary target demographic includes businesses of all sizes seeking efficient and secure solutions for document signing and management.
+                          - generic [ref=f1199e326]: Track Topic
+                  - link "Zenbusiness 60.5K Volume +175% Growth Zenbusiness is a platform that provides tools, services, and expert support to help individuals start, run, and grow their businesses. It acts as an operating system for small business success, offering services such as liability protection, money management, and online business establishment, all in one place. Zenbusiness primarily targets entrepreneurs and small business owners seeking comprehensive support to streamline their business operations and ensure compliance with legal requirements. Track Topic" [ref=f1199e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zenbusiness
+                    - link "Zenbusiness 60.5K Volume +175% Growth Zenbusiness is a platform that provides tools, services, and expert support to help individuals start, run, and grow their businesses. It acts as an operating system for small business success, offering services such as liability protection, money management, and online business establishment, all in one place. Zenbusiness primarily targets entrepreneurs and small business owners seeking comprehensive support to streamline their business operations and ensure compliance with legal requirements. Track Topic" [ref=f1199e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zenbusiness
+                      - generic [ref=f1199e330]:
+                        - generic [ref=f1199e331]:
+                          - generic [ref=f1199e333]: Zenbusiness
+                          - generic [ref=f1199e336]:
+                            - generic [ref=f1199e337]:
+                              - generic [ref=f1199e338]: 60.5K
+                              - generic [ref=f1199e339]: Volume
+                            - generic [ref=f1199e340]:
+                              - generic [ref=f1199e341]: +175%
+                              - generic [ref=f1199e342]: Growth
+                        - generic [ref=f1199e346]:
+                          - generic [ref=f1199e347]: Zenbusiness is a platform that provides tools, services, and expert support to help individuals start, run, and grow their businesses. It acts as an operating system for small business success, offering services such as liability protection, money management, and online business establishment, all in one place. Zenbusiness primarily targets entrepreneurs and small business owners seeking comprehensive support to streamline their business operations and ensure compliance with legal requirements.
+                          - generic [ref=f1199e351]: Track Topic
+                  - link "draftable 22.2K Volume +172% Growth Software company that offers tools for comparing documents, identifying changes, deletions, and additions. Draftable supports Word, PDF, PowerPoint, and Excel documents, and is designed to be fast, easy to use, and secure, differentiating itself with its comprehensive document comparison capabilities. The primary users of Draftable are businesses and professionals who need to efficiently manage and review document changes. Track Topic" [ref=f1199e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/draftable
+                    - link "draftable 22.2K Volume +172% Growth Software company that offers tools for comparing documents, identifying changes, deletions, and additions. Draftable supports Word, PDF, PowerPoint, and Excel documents, and is designed to be fast, easy to use, and secure, differentiating itself with its comprehensive document comparison capabilities. The primary users of Draftable are businesses and professionals who need to efficiently manage and review document changes. Track Topic" [ref=f1199e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/draftable
+                      - generic [ref=f1199e355]:
+                        - generic [ref=f1199e356]:
+                          - generic [ref=f1199e358]: draftable
+                          - generic [ref=f1199e361]:
+                            - generic [ref=f1199e362]:
+                              - generic [ref=f1199e363]: 22.2K
+                              - generic [ref=f1199e364]: Volume
+                            - generic [ref=f1199e365]:
+                              - generic [ref=f1199e366]: +172%
+                              - generic [ref=f1199e367]: Growth
+                        - generic [ref=f1199e371]:
+                          - generic [ref=f1199e372]: Software company that offers tools for comparing documents, identifying changes, deletions, and additions. Draftable supports Word, PDF, PowerPoint, and Excel documents, and is designed to be fast, easy to use, and secure, differentiating itself with its comprehensive document comparison capabilities. The primary users of Draftable are businesses and professionals who need to efficiently manage and review document changes.
+                          - generic [ref=f1199e376]: Track Topic
+                  - link "Casetext 3.6K Volume +163% Growth Legal technology company that offers a public legal research tool and online community. It provides an open, searchable online database of legal documents, which are annotated by attorneys and experts, distinguishing itself by enhancing the accessibility and usability of legal information. Casetext primarily serves legal professionals, including attorneys and law firms, who require efficient and comprehensive legal research capabilities. Track Topic" [ref=f1199e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/casetext
+                    - link "Casetext 3.6K Volume +163% Growth Legal technology company that offers a public legal research tool and online community. It provides an open, searchable online database of legal documents, which are annotated by attorneys and experts, distinguishing itself by enhancing the accessibility and usability of legal information. Casetext primarily serves legal professionals, including attorneys and law firms, who require efficient and comprehensive legal research capabilities. Track Topic" [ref=f1199e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/casetext
+                      - generic [ref=f1199e380]:
+                        - generic [ref=f1199e381]:
+                          - generic [ref=f1199e383]: Casetext
+                          - generic [ref=f1199e386]:
+                            - generic [ref=f1199e387]:
+                              - generic [ref=f1199e388]: 3.6K
+                              - generic [ref=f1199e389]: Volume
+                            - generic [ref=f1199e390]:
+                              - generic [ref=f1199e391]: +163%
+                              - generic [ref=f1199e392]: Growth
+                        - generic [ref=f1199e396]:
+                          - generic [ref=f1199e397]: Legal technology company that offers a public legal research tool and online community. It provides an open, searchable online database of legal documents, which are annotated by attorneys and experts, distinguishing itself by enhancing the accessibility and usability of legal information. Casetext primarily serves legal professionals, including attorneys and law firms, who require efficient and comprehensive legal research capabilities.
+                          - generic [ref=f1199e401]: Track Topic
+                  - link "Dealcloud 14.8K Volume +132% Growth Comprehensive deal and relationship management platform designed to capture, unify, and apply the collective intelligence that flows through a firm. It offers features such as deal management, relationship management, pipeline tracking, and data analytics, helping firms streamline their workflows, improve collaboration, and make data-driven decisions. DealCloud is primarily used by financial services firms, including investment banks, private equity firms, and other capital markets participants. Track Topic" [ref=f1199e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dealcloud
+                    - link "Dealcloud 14.8K Volume +132% Growth Comprehensive deal and relationship management platform designed to capture, unify, and apply the collective intelligence that flows through a firm. It offers features such as deal management, relationship management, pipeline tracking, and data analytics, helping firms streamline their workflows, improve collaboration, and make data-driven decisions. DealCloud is primarily used by financial services firms, including investment banks, private equity firms, and other capital markets participants. Track Topic" [ref=f1199e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dealcloud
+                      - generic [ref=f1199e405]:
+                        - generic [ref=f1199e406]:
+                          - generic [ref=f1199e408]: Dealcloud
+                          - generic [ref=f1199e411]:
+                            - generic [ref=f1199e412]:
+                              - generic [ref=f1199e413]: 14.8K
+                              - generic [ref=f1199e414]: Volume
+                            - generic [ref=f1199e415]:
+                              - generic [ref=f1199e416]: +132%
+                              - generic [ref=f1199e417]: Growth
+                        - generic [ref=f1199e421]:
+                          - generic [ref=f1199e422]: Comprehensive deal and relationship management platform designed to capture, unify, and apply the collective intelligence that flows through a firm. It offers features such as deal management, relationship management, pipeline tracking, and data analytics, helping firms streamline their workflows, improve collaboration, and make data-driven decisions. DealCloud is primarily used by financial services firms, including investment banks, private equity firms, and other capital markets participants.
+                          - generic [ref=f1199e426]: Track Topic
+                  - link "Lawpath 9.9K Volume +121% Growth Legal software platform in Australia that provides online and transparent legal solutions for businesses and individuals. Lawpath differentiates itself by offering a comprehensive suite of legal services, including document creation, legal advice, and business registration, primarily aimed at small businesses. The platform is particularly beneficial for small business owners and entrepreneurs seeking accessible and cost-effective legal support. Track Topic" [ref=f1199e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lawpath
+                    - link "Lawpath 9.9K Volume +121% Growth Legal software platform in Australia that provides online and transparent legal solutions for businesses and individuals. Lawpath differentiates itself by offering a comprehensive suite of legal services, including document creation, legal advice, and business registration, primarily aimed at small businesses. The platform is particularly beneficial for small business owners and entrepreneurs seeking accessible and cost-effective legal support. Track Topic" [ref=f1199e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lawpath
+                      - generic [ref=f1199e430]:
+                        - generic [ref=f1199e431]:
+                          - generic [ref=f1199e433]: Lawpath
+                          - generic [ref=f1199e436]:
+                            - generic [ref=f1199e437]:
+                              - generic [ref=f1199e438]: 9.9K
+                              - generic [ref=f1199e439]: Volume
+                            - generic [ref=f1199e440]:
+                              - generic [ref=f1199e441]: +121%
+                              - generic [ref=f1199e442]: Growth
+                        - generic [ref=f1199e446]:
+                          - generic [ref=f1199e447]: Legal software platform in Australia that provides online and transparent legal solutions for businesses and individuals. Lawpath differentiates itself by offering a comprehensive suite of legal services, including document creation, legal advice, and business registration, primarily aimed at small businesses. The platform is particularly beneficial for small business owners and entrepreneurs seeking accessible and cost-effective legal support.
+                          - generic [ref=f1199e451]: Track Topic
+                  - link "Luminance 40.5K Volume +116% Growth Luminance is a UK-based legal technology company that provides artificial intelligence solutions for contract analysis, negotiation, and eDiscovery. Its proprietary Legal-Grade™ AI platform, developed by experts from the University of Cambridge, utilizes a 'mixture of experts' approach to automate and enhance various aspects of legal document processing, distinguishing itself by its ability to understand documents conceptually and operate across multiple languages . Luminance primarily serves law firms and corporate legal departments seeking to improve efficiency and accuracy in legal workflows Track Topic" [ref=f1199e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/luminance
+                    - link "Luminance 40.5K Volume +116% Growth Luminance is a UK-based legal technology company that provides artificial intelligence solutions for contract analysis, negotiation, and eDiscovery. Its proprietary Legal-Grade™ AI platform, developed by experts from the University of Cambridge, utilizes a 'mixture of experts' approach to automate and enhance various aspects of legal document processing, distinguishing itself by its ability to understand documents conceptually and operate across multiple languages . Luminance primarily serves law firms and corporate legal departments seeking to improve efficiency and accuracy in legal workflows Track Topic" [ref=f1199e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/luminance
+                      - generic [ref=f1199e455]:
+                        - generic [ref=f1199e456]:
+                          - generic [ref=f1199e458]: Luminance
+                          - generic [ref=f1199e461]:
+                            - generic [ref=f1199e462]:
+                              - generic [ref=f1199e463]: 40.5K
+                              - generic [ref=f1199e464]: Volume
+                            - generic [ref=f1199e465]:
+                              - generic [ref=f1199e466]: +116%
+                              - generic [ref=f1199e467]: Growth
+                        - generic [ref=f1199e471]:
+                          - generic [ref=f1199e472]: Luminance is a UK-based legal technology company that provides artificial intelligence solutions for contract analysis, negotiation, and eDiscovery. Its proprietary Legal-Grade™ AI platform, developed by experts from the University of Cambridge, utilizes a 'mixture of experts' approach to automate and enhance various aspects of legal document processing, distinguishing itself by its ability to understand documents conceptually and operate across multiple languages . Luminance primarily serves law firms and corporate legal departments seeking to improve efficiency and accuracy in legal workflows
+                          - generic [ref=f1199e476]: Track Topic
+                  - link "Pledge 165K Volume +72% Growth A solemn promise or commitment, often used in various contexts such as the Pledge of Allegiance in the United States, which is a vow of loyalty to the nation. The term can also refer to a brand of cleaning products known for its furniture polish and surface cleaners, providing effective cleaning solutions for households. The target demographic varies depending on the context, ranging from citizens participating in national pledges to consumers seeking reliable cleaning products. Track Topic" [ref=f1199e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pledge
+                    - link "Pledge 165K Volume +72% Growth A solemn promise or commitment, often used in various contexts such as the Pledge of Allegiance in the United States, which is a vow of loyalty to the nation. The term can also refer to a brand of cleaning products known for its furniture polish and surface cleaners, providing effective cleaning solutions for households. The target demographic varies depending on the context, ranging from citizens participating in national pledges to consumers seeking reliable cleaning products. Track Topic" [ref=f1199e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pledge
+                      - generic [ref=f1199e480]:
+                        - generic [ref=f1199e481]:
+                          - generic [ref=f1199e483]: Pledge
+                          - generic [ref=f1199e486]:
+                            - generic [ref=f1199e487]:
+                              - generic [ref=f1199e488]: 165K
+                              - generic [ref=f1199e489]: Volume
+                            - generic [ref=f1199e490]:
+                              - generic [ref=f1199e491]: +72%
+                              - generic [ref=f1199e492]: Growth
+                        - generic [ref=f1199e496]:
+                          - generic [ref=f1199e497]: A solemn promise or commitment, often used in various contexts such as the Pledge of Allegiance in the United States, which is a vow of loyalty to the nation. The term can also refer to a brand of cleaning products known for its furniture polish and surface cleaners, providing effective cleaning solutions for households. The target demographic varies depending on the context, ranging from citizens participating in national pledges to consumers seeking reliable cleaning products.
+                          - generic [ref=f1199e501]: Track Topic
+                - generic [ref=f1199e503]:
+                  - link [ref=f1199e504] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/legal-exploding-topics-by-growth?brands=true
+                    - img [ref=f1199e505]
+                  - link "1" [ref=f1199e507] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/legal-exploding-topics-by-growth?brands=true
+                  - generic [ref=f1199e508] [cursor=pointer]: "2"
+              - contentinfo [ref=f1199e509]:
+                - paragraph [ref=f1199e510]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1198e39]:
+          - list "유용한 링크" [ref=f1198e41]:
+            - listitem [ref=f1198e42]:
+              - link "쿠키 설정" [ref=f1198e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1198e44]:
+              - link "법률 정보" [ref=f1198e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1198e46]:
+              - link "문의하기" [ref=f1198e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1198e48] [cursor=pointer]
+        - contentinfo [ref=f1198e53]:
+          - generic [ref=f1198e54]:
+            - generic [ref=f1198e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1198e56]
+              - paragraph [ref=f1198e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1198e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1198e59]:
+              - generic [ref=f1198e60]:
+                - paragraph [ref=f1198e61]: Semrush
+                - list [ref=f1198e62]:
+                  - listitem [ref=f1198e63]:
+                    - link "Semrush One" [ref=f1198e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1198e65]:
+                    - link "기능" [ref=f1198e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1198e67]:
+                    - link "가격" [ref=f1198e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1198e69]:
+                    - link "Semrush 비교" [ref=f1198e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1198e71]:
+                    - link "성공사례" [ref=f1198e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1198e73]:
+                    - link "통계 자료 및 수치" [ref=f1198e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1198e75]:
+                    - link "제휴 프로그램" [ref=f1198e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1198e77]:
+                - paragraph [ref=f1198e78]: 추가 도구
+                - list [ref=f1198e79]:
+                  - listitem [ref=f1198e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1198e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1198e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1198e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1198e84]:
+                    - link "엔터프라이즈 SI" [ref=f1198e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1198e86]:
+                    - link "Insights24" [ref=f1198e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1198e88]:
+                    - link "Mfour" [ref=f1198e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1198e90]:
+                    - link "App Center" [ref=f1198e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1198e92]:
+                    - link "상위 웹사이트" [ref=f1198e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1198e94]:
+                    - link "무료 도구" [ref=f1198e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1198e96]:
+                    - link "Sensor" [ref=f1198e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1198e98]:
+                - paragraph [ref=f1198e99]: 회사
+                - list [ref=f1198e100]:
+                  - listitem [ref=f1198e101]:
+                    - link "회사 정보" [ref=f1198e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1198e103]:
+                    - link "뉴스" [ref=f1198e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1198e105]:
+                    - link "지원 가능 직무" [ref=f1198e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1198e107]:
+                    - link "파트너" [ref=f1198e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1198e109]:
+                    - link "Semrush Select" [ref=f1198e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1198e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1198e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1198e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1198e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1198e115]:
+                    - link "문의하기" [ref=f1198e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1198e117]:
+                - generic [ref=f1198e118]:
+                  - paragraph [ref=f1198e119]: 지원
+                  - list [ref=f1198e120]:
+                    - listitem [ref=f1198e121]:
+                      - link "지식 베이스" [ref=f1198e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1198e123]:
+                      - link "아카데미" [ref=f1198e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1198e125]:
+                      - link "Semrush API" [ref=f1198e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1198e127]:
+                  - paragraph [ref=f1198e128]: 업계 뉴스
+                  - list [ref=f1198e129]:
+                    - listitem [ref=f1198e130]:
+                      - link "Semrush 블로그" [ref=f1198e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1198e132]:
+                      - link "웨비나" [ref=f1198e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1198e134]:
+                      - link "앰배서더 프로그램" [ref=f1198e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1198e136]:
+              - list [ref=f1198e137]:
+                - listitem [ref=f1198e138]:
+                  - link "Semrush linkedin" [ref=f1198e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1198e140]:
+                  - link "Semrush instagram" [ref=f1198e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1198e142]:
+                  - link "Semrush tiktok" [ref=f1198e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1198e144]:
+                  - link "Semrush youtube" [ref=f1198e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1198e146]:
+                  - link "Semrush facebook" [ref=f1198e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1198e148]:
+                  - link "Semrush twitter" [ref=f1198e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1198e150]:
+                - link "Adobe" [ref=f1198e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1198e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1198e154]:
+              - listitem [ref=f1198e155]:
+                - link "개인정보처리방침" [ref=f1198e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1198e157]:
+                - link "서비스 약관" [ref=f1198e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1198e159]:
+                - link "쿠키 설정" [ref=f1198e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1198e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1198e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1198e165] [cursor=pointer]:
+    - img [ref=f1198e167]
+    - generic:
+      - img

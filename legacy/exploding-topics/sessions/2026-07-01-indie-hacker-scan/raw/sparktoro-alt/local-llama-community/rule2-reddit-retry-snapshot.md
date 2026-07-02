@@ -1,0 +1,9 @@
+- generic [ref=f186e3]:
+  - img [ref=f186e5]
+  - generic [ref=f186e7]:
+    - generic [ref=f186e8]: You've been blocked by network security.
+    - generic [ref=f186e10]:
+      - text: If you think you've been blocked by mistake, file a ticket below and we'll look into it.
+      - link "File a ticket" [ref=f186e12] [cursor=pointer]:
+        - /url: https://support.reddithelp.com/hc/en-us/requests/new?ticket_form_id=21879292693140
+        - generic [ref=f186e14]: File a ticket

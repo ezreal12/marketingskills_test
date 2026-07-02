@@ -1,0 +1,522 @@
+- generic [active] [ref=f1159e1]:
+  - generic [ref=f1159e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1159e4]
+    - generic [ref=f1159e5]:
+      - main [ref=f1159e6]:
+        - generic [ref=f1159e8]:
+          - generic [ref=f1159e10]:
+            - generic [ref=f1159e11]:
+              - link "Go to Semrush home" [ref=f1159e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1159e13]
+              - navigation [ref=f1159e15]:
+                - link "My apps" [ref=f1159e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1159e18]: My apps
+                - link "Store" [ref=f1159e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1159e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1159e22]:
+              - link "Exploding Topics" [ref=f1159e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1159e25]: Exploding Topics
+            - generic [ref=f1159e26]:
+              - link "User manual" [ref=f1159e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1159e28]:
+                  - img
+                  - generic [ref=f1159e29]: User manual
+              - button "Send feedback" [ref=f1159e30] [cursor=pointer]:
+                - generic [ref=f1159e31]:
+                  - img
+                  - generic [ref=f1159e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1159e33] [cursor=pointer]:
+                - img [ref=f1159e35]
+          - iframe [ref=f1159e38]:
+            - generic [ref=f1160e81]:
+              - generic [ref=f1160e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1160e83]:
+                  - link [ref=f1160e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1160e85]
+                  - link "Dashboard" [ref=f1160e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1160e105]
+                    - generic [ref=f1160e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1160e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1160e112]
+                    - generic [ref=f1160e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1160e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1160e123]
+                    - generic [ref=f1160e128]: Trends Database
+                    - img [ref=f1160e129]
+                  - link "TikTok Insights BETA" [ref=f1160e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1160e133]
+                    - generic [ref=f1160e137]: TikTok Insights
+                    - generic [ref=f1160e138]: BETA
+                  - link "Trend Analysis" [ref=f1160e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1160e141]
+                    - generic [ref=f1160e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1160e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1160e148]
+                    - generic [ref=f1160e151]: Trending Startups
+                  - link "Trending Products" [ref=f1160e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1160e154]
+                    - generic [ref=f1160e161]: Trending Products
+                  - link "Meta Trends" [ref=f1160e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1160e164]
+                    - generic [ref=f1160e168]: Meta Trends
+                  - link "Reports Library" [ref=f1160e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1160e171]
+                    - generic [ref=f1160e178]: Reports Library
+                  - link "API Access" [ref=f1160e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1160e181]
+                    - generic [ref=f1160e185]: API Access
+              - generic [ref=f1160e186]:
+                - generic [ref=f1160e187]:
+                  - link "Database" [ref=f1160e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1160e189]: /
+                  - generic [ref=f1160e190]: Human Resources
+                - generic [ref=f1160e191]:
+                  - generic [ref=f1160e192]: Human Resources Topics
+                  - button "Export Trend Data to CSV" [ref=f1160e194] [cursor=pointer]:
+                    - img [ref=f1160e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1160e199]:
+                  - generic [ref=f1160e200]:
+                    - generic [ref=f1160e201]: Sort By
+                    - generic [ref=f1160e206] [cursor=pointer]:
+                      - generic [ref=f1160e207]: Discovered Date
+                      - img [ref=f1160e208]
+                  - generic [ref=f1160e210]:
+                    - generic [ref=f1160e211]: Timeframe
+                    - generic [ref=f1160e216] [cursor=pointer]:
+                      - generic [ref=f1160e217]: 5 years
+                      - img [ref=f1160e218]
+                  - generic [ref=f1160e220]:
+                    - generic [ref=f1160e221]: Growth
+                    - generic [ref=f1160e226] [cursor=pointer]:
+                      - generic [ref=f1160e227]: regular
+                      - img [ref=f1160e228]
+                  - generic [ref=f1160e230]:
+                    - generic [ref=f1160e231]: Type
+                    - generic [ref=f1160e236] [cursor=pointer]:
+                      - generic [ref=f1160e237]: non-brands
+                      - img [ref=f1160e238]
+                  - generic [ref=f1160e240]:
+                    - generic [ref=f1160e241]: Volatility
+                    - generic [ref=f1160e246] [cursor=pointer]:
+                      - generic [ref=f1160e247]: Volatile + Stable
+                      - img [ref=f1160e248]
+                - generic [ref=f1160e251]:
+                  - link "Contingent worker 22.2K Volume +51% Growth Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences. Track Topic" [ref=f1160e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/contingent-worker
+                    - link "Contingent worker 22.2K Volume +51% Growth Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences. Track Topic" [ref=f1160e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/contingent-worker
+                      - generic [ref=f1160e255]:
+                        - generic [ref=f1160e256]:
+                          - generic [ref=f1160e258]: Contingent worker
+                          - generic [ref=f1160e261]:
+                            - generic [ref=f1160e262]:
+                              - generic [ref=f1160e263]: 22.2K
+                              - generic [ref=f1160e264]: Volume
+                            - generic [ref=f1160e265]:
+                              - generic [ref=f1160e266]: +51%
+                              - generic [ref=f1160e267]: Growth
+                        - generic [ref=f1160e271]:
+                          - generic [ref=f1160e272]: Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences.
+                          - generic [ref=f1160e276]: Track Topic
+                  - link "Team Bonding 6.6K Volume +167% Growth Activities and events designed to help employees get to know each other better, interact more, and build trust. These activities aim to enhance social relations, define roles within teams, and often involve collaborative tasks, thereby improving overall team performance and cohesion. Team bonding is particularly beneficial for organizations looking to foster a positive work environment and improve employee morale and productivity. Track Topic" [ref=f1160e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/team-bonding
+                    - link "Team Bonding 6.6K Volume +167% Growth Activities and events designed to help employees get to know each other better, interact more, and build trust. These activities aim to enhance social relations, define roles within teams, and often involve collaborative tasks, thereby improving overall team performance and cohesion. Team bonding is particularly beneficial for organizations looking to foster a positive work environment and improve employee morale and productivity. Track Topic" [ref=f1160e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/team-bonding
+                      - generic [ref=f1160e280]:
+                        - generic [ref=f1160e281]:
+                          - generic [ref=f1160e283]: Team Bonding
+                          - generic [ref=f1160e286]:
+                            - generic [ref=f1160e287]:
+                              - generic [ref=f1160e288]: 6.6K
+                              - generic [ref=f1160e289]: Volume
+                            - generic [ref=f1160e290]:
+                              - generic [ref=f1160e291]: +167%
+                              - generic [ref=f1160e292]: Growth
+                        - generic [ref=f1160e296]:
+                          - generic [ref=f1160e297]: Activities and events designed to help employees get to know each other better, interact more, and build trust. These activities aim to enhance social relations, define roles within teams, and often involve collaborative tasks, thereby improving overall team performance and cohesion. Team bonding is particularly beneficial for organizations looking to foster a positive work environment and improve employee morale and productivity.
+                          - generic [ref=f1160e301]: Track Topic
+                  - link "UX researcher 12.1K Volume +122% Growth A professional focused on understanding user behaviors, needs, and motivations through various research methods. They gather insights that inform the design and development of products, ensuring that the end result is user-friendly and meets the needs of the target audience. UX researchers primarily benefit product designers, developers, and businesses aiming to create user-centric products. Track Topic" [ref=f1160e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ux-researcher
+                    - link "UX researcher 12.1K Volume +122% Growth A professional focused on understanding user behaviors, needs, and motivations through various research methods. They gather insights that inform the design and development of products, ensuring that the end result is user-friendly and meets the needs of the target audience. UX researchers primarily benefit product designers, developers, and businesses aiming to create user-centric products. Track Topic" [ref=f1160e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ux-researcher
+                      - generic [ref=f1160e305]:
+                        - generic [ref=f1160e306]:
+                          - generic [ref=f1160e308]: UX researcher
+                          - generic [ref=f1160e311]:
+                            - generic [ref=f1160e312]:
+                              - generic [ref=f1160e313]: 12.1K
+                              - generic [ref=f1160e314]: Volume
+                            - generic [ref=f1160e315]:
+                              - generic [ref=f1160e316]: +122%
+                              - generic [ref=f1160e317]: Growth
+                        - generic [ref=f1160e321]:
+                          - generic [ref=f1160e322]: A professional focused on understanding user behaviors, needs, and motivations through various research methods. They gather insights that inform the design and development of products, ensuring that the end result is user-friendly and meets the needs of the target audience. UX researchers primarily benefit product designers, developers, and businesses aiming to create user-centric products.
+                          - generic [ref=f1160e326]: Track Topic
+                  - link "Fractional cto 4.4K Volume +6300% Growth A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive. Track Topic" [ref=f1160e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-cto
+                    - link "Fractional cto 4.4K Volume +6300% Growth A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive. Track Topic" [ref=f1160e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-cto
+                      - generic [ref=f1160e330]:
+                        - generic [ref=f1160e331]:
+                          - generic [ref=f1160e333]: Fractional cto
+                          - generic [ref=f1160e336]:
+                            - generic [ref=f1160e337]:
+                              - generic [ref=f1160e338]: 4.4K
+                              - generic [ref=f1160e339]: Volume
+                            - generic [ref=f1160e340]:
+                              - generic [ref=f1160e341]: +6300%
+                              - generic [ref=f1160e342]: Growth
+                        - generic [ref=f1160e346]:
+                          - generic [ref=f1160e347]: A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive.
+                          - generic [ref=f1160e351]: Track Topic
+                  - link "overworking 14.8K Volume +27% Growth Overworking refers to the act of working excessively and beyond one's capacity, often leading to negative physical and mental health outcomes. It can result in burnout, stress, fatigue, and a decrease in overall productivity, driven by high job demands, lack of work-life balance, and sometimes by personal or organizational expectations. Overworking primarily affects employees in high-pressure jobs, individuals with multiple responsibilities, and those in environments with demanding workloads. Track Topic" [ref=f1160e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/overworking
+                    - link "overworking 14.8K Volume +27% Growth Overworking refers to the act of working excessively and beyond one's capacity, often leading to negative physical and mental health outcomes. It can result in burnout, stress, fatigue, and a decrease in overall productivity, driven by high job demands, lack of work-life balance, and sometimes by personal or organizational expectations. Overworking primarily affects employees in high-pressure jobs, individuals with multiple responsibilities, and those in environments with demanding workloads. Track Topic" [ref=f1160e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/overworking
+                      - generic [ref=f1160e355]:
+                        - generic [ref=f1160e356]:
+                          - generic [ref=f1160e358]: overworking
+                          - generic [ref=f1160e361]:
+                            - generic [ref=f1160e362]:
+                              - generic [ref=f1160e363]: 14.8K
+                              - generic [ref=f1160e364]: Volume
+                            - generic [ref=f1160e365]:
+                              - generic [ref=f1160e366]: +27%
+                              - generic [ref=f1160e367]: Growth
+                        - generic [ref=f1160e371]:
+                          - generic [ref=f1160e372]: Overworking refers to the act of working excessively and beyond one's capacity, often leading to negative physical and mental health outcomes. It can result in burnout, stress, fatigue, and a decrease in overall productivity, driven by high job demands, lack of work-life balance, and sometimes by personal or organizational expectations. Overworking primarily affects employees in high-pressure jobs, individuals with multiple responsibilities, and those in environments with demanding workloads.
+                          - generic [ref=f1160e376]: Track Topic
+                  - link "Social justice 49.5K Volume +100% Growth Concept that refers to the fair and just relationship between individuals and society, based on principles of equality, human rights, and fairness. It aims to address and rectify inequalities in various aspects of society, including economic, social, and political spheres, ensuring equal access to resources and opportunities for all individuals. Social justice primarily benefits marginalized and disadvantaged groups by advocating for policies and practices that promote fairness and inclusivity. Track Topic" [ref=f1160e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/social-justice
+                    - link "Social justice 49.5K Volume +100% Growth Concept that refers to the fair and just relationship between individuals and society, based on principles of equality, human rights, and fairness. It aims to address and rectify inequalities in various aspects of society, including economic, social, and political spheres, ensuring equal access to resources and opportunities for all individuals. Social justice primarily benefits marginalized and disadvantaged groups by advocating for policies and practices that promote fairness and inclusivity. Track Topic" [ref=f1160e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/social-justice
+                      - generic [ref=f1160e380]:
+                        - generic [ref=f1160e381]:
+                          - generic [ref=f1160e383]: Social justice
+                          - generic [ref=f1160e386]:
+                            - generic [ref=f1160e387]:
+                              - generic [ref=f1160e388]: 49.5K
+                              - generic [ref=f1160e389]: Volume
+                            - generic [ref=f1160e390]:
+                              - generic [ref=f1160e391]: +100%
+                              - generic [ref=f1160e392]: Growth
+                        - generic [ref=f1160e396]:
+                          - generic [ref=f1160e397]: Concept that refers to the fair and just relationship between individuals and society, based on principles of equality, human rights, and fairness. It aims to address and rectify inequalities in various aspects of society, including economic, social, and political spheres, ensuring equal access to resources and opportunities for all individuals. Social justice primarily benefits marginalized and disadvantaged groups by advocating for policies and practices that promote fairness and inclusivity.
+                          - generic [ref=f1160e401]: Track Topic
+                  - link "scammer 90.5K Volume +7% Growth Individuals or groups who engage in fraudulent activities to deceive people and steal their money, personal information, or other valuable assets. They use various tactics, such as phishing emails, fake websites, phone calls, and social engineering, to trick their victims. Scammers often exploit people's trust, fear, or greed to achieve their goals. Track Topic" [ref=f1160e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scammer
+                    - link "scammer 90.5K Volume +7% Growth Individuals or groups who engage in fraudulent activities to deceive people and steal their money, personal information, or other valuable assets. They use various tactics, such as phishing emails, fake websites, phone calls, and social engineering, to trick their victims. Scammers often exploit people's trust, fear, or greed to achieve their goals. Track Topic" [ref=f1160e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scammer
+                      - generic [ref=f1160e405]:
+                        - generic [ref=f1160e406]:
+                          - generic [ref=f1160e408]: scammer
+                          - generic [ref=f1160e411]:
+                            - generic [ref=f1160e412]:
+                              - generic [ref=f1160e413]: 90.5K
+                              - generic [ref=f1160e414]: Volume
+                            - generic [ref=f1160e415]:
+                              - generic [ref=f1160e416]: +7%
+                              - generic [ref=f1160e417]: Growth
+                        - generic [ref=f1160e421]:
+                          - generic [ref=f1160e422]: Individuals or groups who engage in fraudulent activities to deceive people and steal their money, personal information, or other valuable assets. They use various tactics, such as phishing emails, fake websites, phone calls, and social engineering, to trick their victims. Scammers often exploit people's trust, fear, or greed to achieve their goals.
+                          - generic [ref=f1160e426]: Track Topic
+                  - link "Ageism 49.5K Volume +32% Growth Discrimination and prejudice based on age, affecting individuals or groups. It often targets older adults, leading to stereotypes and unequal treatment in areas such as employment, healthcare, and media. Ageism primarily impacts older adults, resulting in social isolation, reduced access to services, and mental health challenges. Track Topic" [ref=f1160e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ageism
+                    - link "Ageism 49.5K Volume +32% Growth Discrimination and prejudice based on age, affecting individuals or groups. It often targets older adults, leading to stereotypes and unequal treatment in areas such as employment, healthcare, and media. Ageism primarily impacts older adults, resulting in social isolation, reduced access to services, and mental health challenges. Track Topic" [ref=f1160e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ageism
+                      - generic [ref=f1160e430]:
+                        - generic [ref=f1160e431]:
+                          - generic [ref=f1160e433]: Ageism
+                          - generic [ref=f1160e436]:
+                            - generic [ref=f1160e437]:
+                              - generic [ref=f1160e438]: 49.5K
+                              - generic [ref=f1160e439]: Volume
+                            - generic [ref=f1160e440]:
+                              - generic [ref=f1160e441]: +32%
+                              - generic [ref=f1160e442]: Growth
+                        - generic [ref=f1160e446]:
+                          - generic [ref=f1160e447]: Discrimination and prejudice based on age, affecting individuals or groups. It often targets older adults, leading to stereotypes and unequal treatment in areas such as employment, healthcare, and media. Ageism primarily impacts older adults, resulting in social isolation, reduced access to services, and mental health challenges.
+                          - generic [ref=f1160e451]: Track Topic
+                  - link "Sick leave 135K Volume +46% Growth Time off from work that employees are allowed to take due to illness or injury. Sick leave allows employees to recover from health issues without the risk of losing their job or income, and policies can vary widely depending on the country, state, or specific employer. It primarily benefits employees who need time to recuperate from health-related issues. Track Topic" [ref=f1160e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sick-leave
+                    - link "Sick leave 135K Volume +46% Growth Time off from work that employees are allowed to take due to illness or injury. Sick leave allows employees to recover from health issues without the risk of losing their job or income, and policies can vary widely depending on the country, state, or specific employer. It primarily benefits employees who need time to recuperate from health-related issues. Track Topic" [ref=f1160e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sick-leave
+                      - generic [ref=f1160e455]:
+                        - generic [ref=f1160e456]:
+                          - generic [ref=f1160e458]: Sick leave
+                          - generic [ref=f1160e461]:
+                            - generic [ref=f1160e462]:
+                              - generic [ref=f1160e463]: 135K
+                              - generic [ref=f1160e464]: Volume
+                            - generic [ref=f1160e465]:
+                              - generic [ref=f1160e466]: +46%
+                              - generic [ref=f1160e467]: Growth
+                        - generic [ref=f1160e471]:
+                          - generic [ref=f1160e472]: Time off from work that employees are allowed to take due to illness or injury. Sick leave allows employees to recover from health issues without the risk of losing their job or income, and policies can vary widely depending on the country, state, or specific employer. It primarily benefits employees who need time to recuperate from health-related issues.
+                          - generic [ref=f1160e476]: Track Topic
+                  - link "Unlimited vacation 1.9K Volume +18% Growth A policy where employees do not have a fixed number of paid days off per year, allowing them to request time off as needed. This approach offers unstructured freedom and flexibility, enabling employees to take time off based on their personal needs and work commitments, subject to managerial approval. Unlimited vacation policies are particularly appealing to employees seeking a better work-life balance and companies aiming to attract top talent by offering more flexible benefits. Track Topic" [ref=f1160e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/unlimited-vacation
+                    - link "Unlimited vacation 1.9K Volume +18% Growth A policy where employees do not have a fixed number of paid days off per year, allowing them to request time off as needed. This approach offers unstructured freedom and flexibility, enabling employees to take time off based on their personal needs and work commitments, subject to managerial approval. Unlimited vacation policies are particularly appealing to employees seeking a better work-life balance and companies aiming to attract top talent by offering more flexible benefits. Track Topic" [ref=f1160e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unlimited-vacation
+                      - generic [ref=f1160e480]:
+                        - generic [ref=f1160e481]:
+                          - generic [ref=f1160e483]: Unlimited vacation
+                          - generic [ref=f1160e486]:
+                            - generic [ref=f1160e487]:
+                              - generic [ref=f1160e488]: 1.9K
+                              - generic [ref=f1160e489]: Volume
+                            - generic [ref=f1160e490]:
+                              - generic [ref=f1160e491]: +18%
+                              - generic [ref=f1160e492]: Growth
+                        - generic [ref=f1160e496]:
+                          - generic [ref=f1160e497]: A policy where employees do not have a fixed number of paid days off per year, allowing them to request time off as needed. This approach offers unstructured freedom and flexibility, enabling employees to take time off based on their personal needs and work commitments, subject to managerial approval. Unlimited vacation policies are particularly appealing to employees seeking a better work-life balance and companies aiming to attract top talent by offering more flexible benefits.
+                          - generic [ref=f1160e501]: Track Topic
+                  - link "Narcissistic abuse 27.1K Volume +6% Growth Narcissistic abuse refers to the emotional, psychological, and sometimes physical abuse inflicted by someone with narcissistic traits or Narcissistic Personality Disorder (NPD). This type of abuse often involves manipulation, gaslighting, lack of empathy, and control tactics, leading to significant psychological harm to the victim. It primarily affects individuals in close relationships with the abuser, such as romantic partners, family members, or colleagues. Track Topic" [ref=f1160e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/narcissistic-abuse
+                    - link "Narcissistic abuse 27.1K Volume +6% Growth Narcissistic abuse refers to the emotional, psychological, and sometimes physical abuse inflicted by someone with narcissistic traits or Narcissistic Personality Disorder (NPD). This type of abuse often involves manipulation, gaslighting, lack of empathy, and control tactics, leading to significant psychological harm to the victim. It primarily affects individuals in close relationships with the abuser, such as romantic partners, family members, or colleagues. Track Topic" [ref=f1160e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/narcissistic-abuse
+                      - generic [ref=f1160e505]:
+                        - generic [ref=f1160e506]:
+                          - generic [ref=f1160e508]: Narcissistic abuse
+                          - generic [ref=f1160e511]:
+                            - generic [ref=f1160e512]:
+                              - generic [ref=f1160e513]: 27.1K
+                              - generic [ref=f1160e514]: Volume
+                            - generic [ref=f1160e515]:
+                              - generic [ref=f1160e516]: +6%
+                              - generic [ref=f1160e517]: Growth
+                        - generic [ref=f1160e521]:
+                          - generic [ref=f1160e522]: Narcissistic abuse refers to the emotional, psychological, and sometimes physical abuse inflicted by someone with narcissistic traits or Narcissistic Personality Disorder (NPD). This type of abuse often involves manipulation, gaslighting, lack of empathy, and control tactics, leading to significant psychological harm to the victim. It primarily affects individuals in close relationships with the abuser, such as romantic partners, family members, or colleagues.
+                          - generic [ref=f1160e526]: Track Topic
+                  - link "Unconscious bias training 6.6K Volume +13% Growth Training program aimed at helping individuals recognize and mitigate implicit biases that can influence behavior and decision-making. It typically involves educating participants about the existence and impact of unconscious biases, helping them identify their own biases, and providing strategies to reduce their influence. This training is beneficial for organizations and individuals seeking to create a more inclusive and equitable environment. Track Topic" [ref=f1160e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/unconscious-bias-training
+                    - link "Unconscious bias training 6.6K Volume +13% Growth Training program aimed at helping individuals recognize and mitigate implicit biases that can influence behavior and decision-making. It typically involves educating participants about the existence and impact of unconscious biases, helping them identify their own biases, and providing strategies to reduce their influence. This training is beneficial for organizations and individuals seeking to create a more inclusive and equitable environment. Track Topic" [ref=f1160e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unconscious-bias-training
+                      - generic [ref=f1160e530]:
+                        - generic [ref=f1160e531]:
+                          - generic [ref=f1160e533]: Unconscious bias training
+                          - generic [ref=f1160e536]:
+                            - generic [ref=f1160e537]:
+                              - generic [ref=f1160e538]: 6.6K
+                              - generic [ref=f1160e539]: Volume
+                            - generic [ref=f1160e540]:
+                              - generic [ref=f1160e541]: +13%
+                              - generic [ref=f1160e542]: Growth
+                        - generic [ref=f1160e546]:
+                          - generic [ref=f1160e547]: Training program aimed at helping individuals recognize and mitigate implicit biases that can influence behavior and decision-making. It typically involves educating participants about the existence and impact of unconscious biases, helping them identify their own biases, and providing strategies to reduce their influence. This training is beneficial for organizations and individuals seeking to create a more inclusive and equitable environment.
+                          - generic [ref=f1160e551]: Track Topic
+                  - link "Paid Family Leave 27.1K Volume +52% Growth Benefit program that provides employees with paid time off to care for a new child, a seriously ill family member, or to address certain military family needs. The specifics of Paid Family Leave (PFL) can vary by country and even by state or region within a country, offering different durations and compensation levels. This program primarily benefits working parents, caregivers, and military families who require time off for personal or family-related reasons. Track Topic" [ref=f1160e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/paid-family-leave
+                    - link "Paid Family Leave 27.1K Volume +52% Growth Benefit program that provides employees with paid time off to care for a new child, a seriously ill family member, or to address certain military family needs. The specifics of Paid Family Leave (PFL) can vary by country and even by state or region within a country, offering different durations and compensation levels. This program primarily benefits working parents, caregivers, and military families who require time off for personal or family-related reasons. Track Topic" [ref=f1160e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/paid-family-leave
+                      - generic [ref=f1160e555]:
+                        - generic [ref=f1160e556]:
+                          - generic [ref=f1160e558]: Paid Family Leave
+                          - generic [ref=f1160e561]:
+                            - generic [ref=f1160e562]:
+                              - generic [ref=f1160e563]: 27.1K
+                              - generic [ref=f1160e564]: Volume
+                            - generic [ref=f1160e565]:
+                              - generic [ref=f1160e566]: +52%
+                              - generic [ref=f1160e567]: Growth
+                        - generic [ref=f1160e571]:
+                          - generic [ref=f1160e572]: Benefit program that provides employees with paid time off to care for a new child, a seriously ill family member, or to address certain military family needs. The specifics of Paid Family Leave (PFL) can vary by country and even by state or region within a country, offering different durations and compensation levels. This program primarily benefits working parents, caregivers, and military families who require time off for personal or family-related reasons.
+                          - generic [ref=f1160e576]: Track Topic
+                - generic [ref=f1160e578]:
+                  - link [ref=f1160e579] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-regular-topics-by-discovered-date?brands=false
+                    - img [ref=f1160e580]
+                  - link "1" [ref=f1160e582] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-regular-topics-by-discovered-date?brands=false
+                  - generic [ref=f1160e583] [cursor=pointer]: "2"
+              - contentinfo [ref=f1160e584]:
+                - paragraph [ref=f1160e585]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1159e39]:
+          - list "유용한 링크" [ref=f1159e41]:
+            - listitem [ref=f1159e42]:
+              - link "쿠키 설정" [ref=f1159e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1159e44]:
+              - link "법률 정보" [ref=f1159e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1159e46]:
+              - link "문의하기" [ref=f1159e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1159e48] [cursor=pointer]
+        - contentinfo [ref=f1159e53]:
+          - generic [ref=f1159e54]:
+            - generic [ref=f1159e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1159e56]
+              - paragraph [ref=f1159e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1159e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1159e59]:
+              - generic [ref=f1159e60]:
+                - paragraph [ref=f1159e61]: Semrush
+                - list [ref=f1159e62]:
+                  - listitem [ref=f1159e63]:
+                    - link "Semrush One" [ref=f1159e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1159e65]:
+                    - link "기능" [ref=f1159e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1159e67]:
+                    - link "가격" [ref=f1159e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1159e69]:
+                    - link "Semrush 비교" [ref=f1159e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1159e71]:
+                    - link "성공사례" [ref=f1159e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1159e73]:
+                    - link "통계 자료 및 수치" [ref=f1159e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1159e75]:
+                    - link "제휴 프로그램" [ref=f1159e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1159e77]:
+                - paragraph [ref=f1159e78]: 추가 도구
+                - list [ref=f1159e79]:
+                  - listitem [ref=f1159e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1159e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1159e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1159e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1159e84]:
+                    - link "엔터프라이즈 SI" [ref=f1159e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1159e86]:
+                    - link "Insights24" [ref=f1159e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1159e88]:
+                    - link "Mfour" [ref=f1159e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1159e90]:
+                    - link "App Center" [ref=f1159e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1159e92]:
+                    - link "상위 웹사이트" [ref=f1159e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1159e94]:
+                    - link "무료 도구" [ref=f1159e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1159e96]:
+                    - link "Sensor" [ref=f1159e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1159e98]:
+                - paragraph [ref=f1159e99]: 회사
+                - list [ref=f1159e100]:
+                  - listitem [ref=f1159e101]:
+                    - link "회사 정보" [ref=f1159e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1159e103]:
+                    - link "뉴스" [ref=f1159e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1159e105]:
+                    - link "지원 가능 직무" [ref=f1159e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1159e107]:
+                    - link "파트너" [ref=f1159e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1159e109]:
+                    - link "Semrush Select" [ref=f1159e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1159e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1159e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1159e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1159e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1159e115]:
+                    - link "문의하기" [ref=f1159e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1159e117]:
+                - generic [ref=f1159e118]:
+                  - paragraph [ref=f1159e119]: 지원
+                  - list [ref=f1159e120]:
+                    - listitem [ref=f1159e121]:
+                      - link "지식 베이스" [ref=f1159e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1159e123]:
+                      - link "아카데미" [ref=f1159e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1159e125]:
+                      - link "Semrush API" [ref=f1159e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1159e127]:
+                  - paragraph [ref=f1159e128]: 업계 뉴스
+                  - list [ref=f1159e129]:
+                    - listitem [ref=f1159e130]:
+                      - link "Semrush 블로그" [ref=f1159e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1159e132]:
+                      - link "웨비나" [ref=f1159e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1159e134]:
+                      - link "앰배서더 프로그램" [ref=f1159e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1159e136]:
+              - list [ref=f1159e137]:
+                - listitem [ref=f1159e138]:
+                  - link "Semrush linkedin" [ref=f1159e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1159e140]:
+                  - link "Semrush instagram" [ref=f1159e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1159e142]:
+                  - link "Semrush tiktok" [ref=f1159e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1159e144]:
+                  - link "Semrush youtube" [ref=f1159e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1159e146]:
+                  - link "Semrush facebook" [ref=f1159e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1159e148]:
+                  - link "Semrush twitter" [ref=f1159e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1159e150]:
+                - link "Adobe" [ref=f1159e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1159e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1159e154]:
+              - listitem [ref=f1159e155]:
+                - link "개인정보처리방침" [ref=f1159e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1159e157]:
+                - link "서비스 약관" [ref=f1159e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1159e159]:
+                - link "쿠키 설정" [ref=f1159e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1159e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1159e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1159e165] [cursor=pointer]:
+    - img [ref=f1159e167]
+    - generic:
+      - img

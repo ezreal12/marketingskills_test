@@ -1,0 +1,516 @@
+- generic [active] [ref=f2052e1]:
+  - generic [ref=f2052e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2052e4]
+    - generic [ref=f2052e5]:
+      - main [ref=f2052e6]:
+        - generic [ref=f2052e8]:
+          - generic [ref=f2052e10]:
+            - generic [ref=f2052e11]:
+              - link "Go to Semrush home" [ref=f2052e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2052e13]
+              - navigation [ref=f2052e15]:
+                - link "My apps" [ref=f2052e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2052e18]: My apps
+                - link "Store" [ref=f2052e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2052e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2052e22]:
+              - link "Exploding Topics" [ref=f2052e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2052e25]: Exploding Topics
+            - generic [ref=f2052e26]:
+              - link "User manual" [ref=f2052e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2052e28]:
+                  - img
+                  - generic [ref=f2052e29]: User manual
+              - button "Send feedback" [ref=f2052e30] [cursor=pointer]:
+                - generic [ref=f2052e31]:
+                  - img
+                  - generic [ref=f2052e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2052e33] [cursor=pointer]:
+                - img [ref=f2052e35]
+          - iframe [ref=f2052e38]:
+            - generic [ref=f2053e81]:
+              - generic [ref=f2053e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2053e83]:
+                  - link [ref=f2053e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2053e85]
+                  - link "Dashboard" [ref=f2053e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2053e105]
+                    - generic [ref=f2053e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2053e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2053e112]
+                    - generic [ref=f2053e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2053e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2053e123]
+                    - generic [ref=f2053e128]: Trends Database
+                    - img [ref=f2053e129]
+                  - link "TikTok Insights BETA" [ref=f2053e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2053e133]
+                    - generic [ref=f2053e137]: TikTok Insights
+                    - generic [ref=f2053e138]: BETA
+                  - link "Trend Analysis" [ref=f2053e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2053e141]
+                    - generic [ref=f2053e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2053e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2053e148]
+                    - generic [ref=f2053e151]: Trending Startups
+                  - link "Trending Products" [ref=f2053e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2053e154]
+                    - generic [ref=f2053e161]: Trending Products
+                  - link "Meta Trends" [ref=f2053e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2053e164]
+                    - generic [ref=f2053e168]: Meta Trends
+                  - link "Reports Library" [ref=f2053e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2053e171]
+                    - generic [ref=f2053e178]: Reports Library
+                  - link "API Access" [ref=f2053e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2053e181]
+                    - generic [ref=f2053e185]: API Access
+              - generic [ref=f2053e187]:
+                - generic [ref=f2053e189]:
+                  - heading "Data security posture management" [level=1] [ref=f2053e191]
+                  - generic [ref=f2053e192]:
+                    - button "Export To CSV" [ref=f2053e194] [cursor=pointer]:
+                      - img [ref=f2053e195]
+                      - text: Export To CSV
+                    - generic [ref=f2053e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2053e202]:
+                  - generic [ref=f2053e205]:
+                    - generic [ref=f2053e206]:
+                      - button "5 years" [ref=f2053e209] [cursor=pointer]:
+                        - generic [ref=f2053e210]: 5 years
+                        - img [ref=f2053e211]
+                      - generic [ref=f2053e214]:
+                        - generic [ref=f2053e215] [cursor=pointer]:
+                          - paragraph [ref=f2053e216]:
+                            - img [ref=f2053e217]
+                          - paragraph [ref=f2053e219]: Forecast
+                          - generic [ref=f2053e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2053e224]
+                    - generic [ref=f2053e228]:
+                      - generic [ref=f2053e229]:
+                        - generic [ref=f2053e230]: 1.3K
+                        - generic [ref=f2053e231]:
+                          - text: Volume
+                          - img [ref=f2053e232]
+                      - generic [ref=f2053e234]:
+                        - generic [ref=f2053e235]: +3200%
+                        - generic [ref=f2053e236]:
+                          - text: Growth
+                          - img [ref=f2053e237]
+                  - generic [ref=f2053e243]:
+                    - generic [ref=f2053e244]:
+                      - text: About the Topic
+                      - img [ref=f2053e247]
+                    - paragraph [ref=f2053e251]: This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place.
+                  - generic [ref=f2053e252]:
+                    - generic [ref=f2053e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2053e254]
+                    - generic [ref=f2053e257]:
+                      - img [ref=f2053e260]
+                      - img [ref=f2053e268]
+                      - img [ref=f2053e275]
+                      - img [ref=f2053e282]
+                      - img [ref=f2053e290]
+                      - img [ref=f2053e298]
+                      - img [ref=f2053e305]
+                      - img [ref=f2053e313]
+                    - generic [ref=f2053e318]:
+                      - button [ref=f2053e319] [cursor=pointer]:
+                        - img [ref=f2053e320]
+                      - generic [ref=f2053e324]:
+                        - generic:
+                          - img [ref=f2053e327]
+                          - img [ref=f2053e331]
+                          - img [ref=f2053e334]
+                          - img [ref=f2053e337]
+                          - img [ref=f2053e341]
+                          - img [ref=f2053e345]
+                          - img [ref=f2053e348]
+                          - img [ref=f2053e352]
+                  - generic [ref=f2053e354]:
+                    - generic [ref=f2053e355]: Key Indicators
+                    - generic [ref=f2053e357]:
+                      - generic [ref=f2053e358]:
+                        - heading "Growth" [level=6] [ref=f2053e359]:
+                          - text: Growth
+                          - img [ref=f2053e362]
+                        - list [ref=f2053e364]:
+                          - listitem [ref=f2053e365]:
+                            - generic [ref=f2053e366]: Exploding
+                          - listitem [ref=f2053e367]:
+                            - generic [ref=f2053e368]: Regular
+                          - listitem [ref=f2053e369]:
+                            - generic [ref=f2053e370]: Peaked
+                      - generic [ref=f2053e371]:
+                        - heading "Speed" [level=6] [ref=f2053e372]:
+                          - text: Speed
+                          - img [ref=f2053e375]
+                        - list [ref=f2053e377]:
+                          - listitem [ref=f2053e378]:
+                            - generic [ref=f2053e379]: Exponential
+                          - listitem [ref=f2053e380]:
+                            - generic [ref=f2053e381]: Constant
+                          - listitem [ref=f2053e382]:
+                            - generic [ref=f2053e383]: Stationary
+                      - generic [ref=f2053e384]:
+                        - heading "Seasonality" [level=6] [ref=f2053e385]:
+                          - text: Seasonality
+                          - img [ref=f2053e388]
+                        - list [ref=f2053e390]:
+                          - listitem [ref=f2053e391]:
+                            - generic [ref=f2053e392]: High
+                          - listitem [ref=f2053e393]:
+                            - generic [ref=f2053e394]: Medium
+                          - listitem [ref=f2053e395]:
+                            - generic [ref=f2053e396]: Low
+                      - generic [ref=f2053e397]:
+                        - heading "Volatility" [level=6] [ref=f2053e398]:
+                          - text: Volatility
+                          - img [ref=f2053e401]
+                        - list [ref=f2053e403]:
+                          - listitem [ref=f2053e404]:
+                            - generic [ref=f2053e405]: High
+                          - listitem [ref=f2053e406]:
+                            - generic [ref=f2053e407]: Average
+                          - listitem [ref=f2053e408]:
+                            - generic [ref=f2053e409]: Low
+                      - generic [ref=f2053e410]:
+                        - heading "Sentiment" [level=6] [ref=f2053e411]:
+                          - text: Sentiment
+                          - img [ref=f2053e414]
+                        - list [ref=f2053e416]:
+                          - listitem [ref=f2053e417]:
+                            - generic [ref=f2053e418]: Positive
+                          - listitem [ref=f2053e419]:
+                            - generic [ref=f2053e420]: Neutral
+                          - listitem [ref=f2053e421]:
+                            - generic [ref=f2053e422]: Negative
+                      - generic [ref=f2053e423]:
+                        - heading "Forecast" [level=6] [ref=f2053e424]:
+                          - text: Forecast
+                          - img [ref=f2053e427]
+                        - list [ref=f2053e429]:
+                          - listitem [ref=f2053e430]:
+                            - generic [ref=f2053e431]: Growing
+                          - listitem [ref=f2053e432]:
+                            - generic [ref=f2053e433]: Stationary
+                          - listitem [ref=f2053e434]:
+                            - generic [ref=f2053e435]: Declining
+                  - generic [ref=f2053e436]:
+                    - generic [ref=f2053e437]: Categories
+                    - generic [ref=f2053e439]:
+                      - link "Technology" [ref=f2053e440] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/technology-topics
+                      - link "Finance" [ref=f2053e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/finance-topics
+                      - link "Business" [ref=f2053e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/business-topics
+                  - generic [ref=f2053e443]:
+                    - generic [ref=f2053e444]: Related Topics
+                    - link "Normalyze +2300% 210" [ref=f2053e448] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/normalyze-h3LpToxC
+                      - generic [ref=f2053e449]:
+                        - generic [ref=f2053e450]: Normalyze
+                        - generic [ref=f2053e455]:
+                          - generic [ref=f2053e457]: +2300%
+                          - generic [ref=f2053e459]: "210"
+                    - link "Sspm +91% 18.1K" [ref=f2053e463] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sspm
+                      - generic [ref=f2053e464]:
+                        - generic [ref=f2053e465]: Sspm
+                        - generic [ref=f2053e470]:
+                          - generic [ref=f2053e472]: +91%
+                          - generic [ref=f2053e474]: 18.1K
+                    - link "Security as a service +150% 880" [ref=f2053e478] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/security-as-a-service
+                      - generic [ref=f2053e479]:
+                        - generic [ref=f2053e480]: Security as a service
+                        - generic [ref=f2053e485]:
+                          - generic [ref=f2053e487]: +150%
+                          - generic [ref=f2053e489]: "880"
+                    - link "Xdr +175% 33.1K" [ref=f2053e493] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/xdr
+                      - generic [ref=f2053e494]:
+                        - generic [ref=f2053e495]: Xdr
+                        - generic [ref=f2053e500]:
+                          - generic [ref=f2053e502]: +175%
+                          - generic [ref=f2053e504]: 33.1K
+                    - link "Akeyless +1380% 3.6K" [ref=f2053e508] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/akeyless
+                      - generic [ref=f2053e509]:
+                        - generic [ref=f2053e510]: Akeyless
+                        - generic [ref=f2053e515]:
+                          - generic [ref=f2053e517]: +1380%
+                          - generic [ref=f2053e519]: 3.6K
+                  - generic [ref=f2053e521]:
+                    - generic [ref=f2053e523]:
+                      - img [ref=f2053e525]
+                      - generic [ref=f2053e530]: Related Trends
+                    - generic [ref=f2053e533]:
+                      - generic [ref=f2053e534]:
+                        - link "data security posture management dspm +179%" [ref=f2053e535] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=data%20security%20posture%20management%20dspm&geo=ALL
+                          - generic [ref=f2053e536]:
+                            - generic [ref=f2053e537]: data security posture management dspm
+                            - generic [ref=f2053e545]: +179%
+                        - link "data security posture management dspm for ai +3900%" [ref=f2053e546] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=data%20security%20posture%20management%20dspm%20for%20ai&geo=ALL
+                          - generic [ref=f2053e547]:
+                            - generic [ref=f2053e548]: data security posture management dspm for ai
+                            - generic [ref=f2053e556]: +3900%
+                        - link "microsoft purview data security posture management for ai +99X+" [ref=f2053e557] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=microsoft%20purview%20data%20security%20posture%20management%20for%20ai&geo=ALL
+                          - generic [ref=f2053e558]:
+                            - generic [ref=f2053e559]: microsoft purview data security posture management for ai
+                            - generic [ref=f2053e567]: +99X+
+                        - link "microsoft purview data security posture management dspm for ai +1900%" [ref=f2053e568] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=microsoft%20purview%20data%20security%20posture%20management%20dspm%20for%20ai&geo=ALL
+                          - generic [ref=f2053e569]:
+                            - generic [ref=f2053e570]: microsoft purview data security posture management dspm for ai
+                            - generic [ref=f2053e578]: +1900%
+                        - link "posture scanner +24%" [ref=f2053e579] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=posture%20scanner&geo=ALL
+                          - generic [ref=f2053e580]:
+                            - generic [ref=f2053e581]: posture scanner
+                            - generic [ref=f2053e589]: +24%
+                        - link "what is cloud security posture management +22%" [ref=f2053e590] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=what%20is%20cloud%20security%20posture%20management&geo=ALL
+                          - generic [ref=f2053e591]:
+                            - generic [ref=f2053e592]: what is cloud security posture management
+                            - generic [ref=f2053e600]: +22%
+                        - link "data security posture management platform +6900%" [ref=f2053e601] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=data%20security%20posture%20management%20platform&geo=ALL
+                          - generic [ref=f2053e602]:
+                            - generic [ref=f2053e603]: data security posture management platform
+                            - generic [ref=f2053e611]: +6900%
+                        - link "what is posture management in cyber security +50%" [ref=f2053e612] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=what%20is%20posture%20management%20in%20cyber%20security&geo=ALL
+                          - generic [ref=f2053e613]:
+                            - generic [ref=f2053e614]: what is posture management in cyber security
+                            - generic [ref=f2053e622]: +50%
+                        - link "data security vs cyber security +27%" [ref=f2053e623] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=data%20security%20vs%20cyber%20security&geo=ALL
+                          - generic [ref=f2053e624]:
+                            - generic [ref=f2053e625]: data security vs cyber security
+                            - generic [ref=f2053e633]: +27%
+                        - link "data security posture management dspm +179%" [ref=f2053e634] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=data%20security%20posture%20management%20dspm&geo=ALL
+                          - generic [ref=f2053e635]:
+                            - generic [ref=f2053e636]: data security posture management dspm
+                            - generic [ref=f2053e644]: +179%
+                        - link "ai security posture management +129%" [ref=f2053e645] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20security%20posture%20management&geo=ALL
+                          - generic [ref=f2053e646]:
+                            - generic [ref=f2053e647]: ai security posture management
+                            - generic [ref=f2053e655]: +129%
+                        - link "clean desk policy cyber security +50%" [ref=f2053e656] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=clean%20desk%20policy%20cyber%20security&geo=ALL
+                          - generic [ref=f2053e657]:
+                            - generic [ref=f2053e658]: clean desk policy cyber security
+                            - generic [ref=f2053e666]: +50%
+                        - link "dmp security system +125%" [ref=f2053e667] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=dmp%20security%20system&geo=ALL
+                          - generic [ref=f2053e668]:
+                            - generic [ref=f2053e669]: dmp security system
+                            - generic [ref=f2053e677]: +125%
+                        - link "atd security system +84%" [ref=f2053e678] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=atd%20security%20system&geo=ALL
+                          - generic [ref=f2053e679]:
+                            - generic [ref=f2053e680]: atd security system
+                            - generic [ref=f2053e688]: +84%
+                      - generic [ref=f2053e689]:
+                        - generic [ref=f2053e690]: Page 1 of 2
+                        - generic [ref=f2053e691] [cursor=pointer]:
+                          - generic [ref=f2053e692]: Next
+                          - img [ref=f2053e693]
+              - contentinfo [ref=f2053e695]:
+                - paragraph [ref=f2053e696]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2052e39]:
+          - list "유용한 링크" [ref=f2052e41]:
+            - listitem [ref=f2052e42]:
+              - link "쿠키 설정" [ref=f2052e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2052e44]:
+              - link "법률 정보" [ref=f2052e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2052e46]:
+              - link "문의하기" [ref=f2052e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2052e48] [cursor=pointer]
+        - contentinfo [ref=f2052e53]:
+          - generic [ref=f2052e54]:
+            - generic [ref=f2052e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2052e56]
+              - paragraph [ref=f2052e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2052e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2052e59]:
+              - generic [ref=f2052e60]:
+                - paragraph [ref=f2052e61]: Semrush
+                - list [ref=f2052e62]:
+                  - listitem [ref=f2052e63]:
+                    - link "Semrush One" [ref=f2052e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2052e65]:
+                    - link "기능" [ref=f2052e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2052e67]:
+                    - link "가격" [ref=f2052e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2052e69]:
+                    - link "Semrush 비교" [ref=f2052e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2052e71]:
+                    - link "성공사례" [ref=f2052e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2052e73]:
+                    - link "통계 자료 및 수치" [ref=f2052e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2052e75]:
+                    - link "제휴 프로그램" [ref=f2052e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2052e77]:
+                - paragraph [ref=f2052e78]: 추가 도구
+                - list [ref=f2052e79]:
+                  - listitem [ref=f2052e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2052e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2052e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2052e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2052e84]:
+                    - link "엔터프라이즈 SI" [ref=f2052e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2052e86]:
+                    - link "Insights24" [ref=f2052e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2052e88]:
+                    - link "Mfour" [ref=f2052e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2052e90]:
+                    - link "App Center" [ref=f2052e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2052e92]:
+                    - link "상위 웹사이트" [ref=f2052e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2052e94]:
+                    - link "무료 도구" [ref=f2052e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2052e96]:
+                    - link "Sensor" [ref=f2052e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2052e98]:
+                - paragraph [ref=f2052e99]: 회사
+                - list [ref=f2052e100]:
+                  - listitem [ref=f2052e101]:
+                    - link "회사 정보" [ref=f2052e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2052e103]:
+                    - link "뉴스" [ref=f2052e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2052e105]:
+                    - link "지원 가능 직무" [ref=f2052e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2052e107]:
+                    - link "파트너" [ref=f2052e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2052e109]:
+                    - link "Semrush Select" [ref=f2052e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2052e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2052e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2052e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2052e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2052e115]:
+                    - link "문의하기" [ref=f2052e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2052e117]:
+                - generic [ref=f2052e118]:
+                  - paragraph [ref=f2052e119]: 지원
+                  - list [ref=f2052e120]:
+                    - listitem [ref=f2052e121]:
+                      - link "지식 베이스" [ref=f2052e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2052e123]:
+                      - link "아카데미" [ref=f2052e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2052e125]:
+                      - link "Semrush API" [ref=f2052e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2052e127]:
+                  - paragraph [ref=f2052e128]: 업계 뉴스
+                  - list [ref=f2052e129]:
+                    - listitem [ref=f2052e130]:
+                      - link "Semrush 블로그" [ref=f2052e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2052e132]:
+                      - link "웨비나" [ref=f2052e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2052e134]:
+                      - link "앰배서더 프로그램" [ref=f2052e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2052e136]:
+              - list [ref=f2052e137]:
+                - listitem [ref=f2052e138]:
+                  - link "Semrush linkedin" [ref=f2052e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2052e140]:
+                  - link "Semrush instagram" [ref=f2052e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2052e142]:
+                  - link "Semrush tiktok" [ref=f2052e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2052e144]:
+                  - link "Semrush youtube" [ref=f2052e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2052e146]:
+                  - link "Semrush facebook" [ref=f2052e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2052e148]:
+                  - link "Semrush twitter" [ref=f2052e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2052e150]:
+                - link "Adobe" [ref=f2052e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2052e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2052e154]:
+              - listitem [ref=f2052e155]:
+                - link "개인정보처리방침" [ref=f2052e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2052e157]:
+                - link "서비스 약관" [ref=f2052e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2052e159]:
+                - link "쿠키 설정" [ref=f2052e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2052e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2052e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2052e165] [cursor=pointer]:
+    - img [ref=f2052e167]
+    - generic:
+      - img

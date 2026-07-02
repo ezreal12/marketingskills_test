@@ -1,0 +1,818 @@
+- generic [active] [ref=f165e1]:
+  - generic [ref=f165e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f165e4]
+    - generic [ref=f165e5]:
+      - main [ref=f165e6]:
+        - generic [ref=f165e8]:
+          - generic [ref=f165e10]:
+            - generic [ref=f165e11]:
+              - link "Go to Semrush home" [ref=f165e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f165e13]
+              - navigation [ref=f165e15]:
+                - link "My apps" [ref=f165e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f165e18]: My apps
+                - link "Store" [ref=f165e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f165e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f165e22]:
+              - link "Exploding Topics" [ref=f165e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f165e25]: Exploding Topics
+            - generic [ref=f165e26]:
+              - link "User manual" [ref=f165e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f165e28]:
+                  - img
+                  - generic [ref=f165e29]: User manual
+              - button "Send feedback" [ref=f165e30] [cursor=pointer]:
+                - generic [ref=f165e31]:
+                  - img
+                  - generic [ref=f165e32]: Send feedback
+              - button "Open the app settings menu" [ref=f165e33] [cursor=pointer]:
+                - img [ref=f165e35]
+          - iframe [ref=f165e38]:
+            - generic [ref=f166e81]:
+              - generic [ref=f166e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f166e83]:
+                  - link [ref=f166e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f166e85]
+                  - link "Dashboard" [ref=f166e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f166e105]
+                    - generic [ref=f166e109]: Dashboard
+                  - link "Trend Tracking" [ref=f166e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f166e112]
+                    - generic [ref=f166e120]: Trend Tracking
+                  - link "Trends Database" [ref=f166e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f166e123]
+                    - generic [ref=f166e128]: Trends Database
+                    - img [ref=f166e129]
+                  - link "TikTok Insights BETA" [ref=f166e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f166e133]
+                    - generic [ref=f166e137]: TikTok Insights
+                    - generic [ref=f166e138]: BETA
+                  - link "Trend Analysis" [ref=f166e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f166e141]
+                    - generic [ref=f166e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f166e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f166e148]
+                    - generic [ref=f166e151]: Trending Startups
+                  - link "Trending Products" [ref=f166e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f166e154]
+                    - generic [ref=f166e161]: Trending Products
+                  - link "Meta Trends" [ref=f166e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f166e164]
+                    - generic [ref=f166e168]: Meta Trends
+                  - link "Reports Library" [ref=f166e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f166e171]
+                    - generic [ref=f166e178]: Reports Library
+                  - link "API Access" [ref=f166e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f166e181]
+                    - generic [ref=f166e185]: API Access
+              - generic [ref=f166e186]:
+                - generic [ref=f166e187]:
+                  - link "Database" [ref=f166e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f166e189]: /
+                  - generic [ref=f166e190]: Technology
+                - generic [ref=f166e191]:
+                  - generic [ref=f166e192]: Technology Topics
+                  - button "Export Trend Data to CSV" [ref=f166e194] [cursor=pointer]:
+                    - img [ref=f166e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f166e199]:
+                  - generic [ref=f166e200]:
+                    - generic [ref=f166e201]: Sort By
+                    - generic [ref=f166e206] [cursor=pointer]:
+                      - generic [ref=f166e207]: Discovered Date
+                      - img [ref=f166e208]
+                  - generic [ref=f166e210]:
+                    - generic [ref=f166e211]: Timeframe
+                    - generic [ref=f166e216] [cursor=pointer]:
+                      - generic [ref=f166e217]: 5 years
+                      - img [ref=f166e218]
+                  - generic [ref=f166e220]:
+                    - generic [ref=f166e221]: Growth
+                    - generic [ref=f166e226] [cursor=pointer]:
+                      - generic [ref=f166e227]: regular
+                      - img [ref=f166e228]
+                  - generic [ref=f166e230]:
+                    - generic [ref=f166e231]: Type
+                    - generic [ref=f166e236] [cursor=pointer]:
+                      - generic [ref=f166e237]: non-brands
+                      - img [ref=f166e238]
+                  - generic [ref=f166e240]:
+                    - generic [ref=f166e241]: Volatility
+                    - generic [ref=f166e246] [cursor=pointer]:
+                      - generic [ref=f166e247]: Volatile + Stable
+                      - img [ref=f166e248]
+                - generic [ref=f166e251]:
+                  - link "Reworkd 320 Volume +7300% Growth Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions. Track Topic" [ref=f166e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reworkd-6Mc75dxn
+                    - link "Reworkd 320 Volume +7300% Growth Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions. Track Topic" [ref=f166e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reworkd-6Mc75dxn
+                      - generic [ref=f166e255]:
+                        - generic [ref=f166e256]:
+                          - generic [ref=f166e258]: Reworkd
+                          - generic [ref=f166e261]:
+                            - generic [ref=f166e262]:
+                              - generic [ref=f166e263]: "320"
+                              - generic [ref=f166e264]: Volume
+                            - generic [ref=f166e265]:
+                              - generic [ref=f166e266]: +7300%
+                              - generic [ref=f166e267]: Growth
+                        - generic [ref=f166e271]:
+                          - generic [ref=f166e272]: Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions.
+                          - generic [ref=f166e276]: Track Topic
+                  - link "Ai bill of rights 1.3K Volume +7700% Growth A set of principles designed to ensure the ethical and fair use of artificial intelligence, focusing on preventing biases and protecting civil rights. It aims to address concerns related to discrimination and privacy, particularly in areas like the criminal justice system and federal programs. The AI Bill of Rights is relevant to policymakers, technology developers, and organizations implementing AI systems, ensuring they adhere to ethical standards and protect individual rights. Track Topic" [ref=f166e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-bill-of-rights-55mLzDjS
+                    - link "Ai bill of rights 1.3K Volume +7700% Growth A set of principles designed to ensure the ethical and fair use of artificial intelligence, focusing on preventing biases and protecting civil rights. It aims to address concerns related to discrimination and privacy, particularly in areas like the criminal justice system and federal programs. The AI Bill of Rights is relevant to policymakers, technology developers, and organizations implementing AI systems, ensuring they adhere to ethical standards and protect individual rights. Track Topic" [ref=f166e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-bill-of-rights-55mLzDjS
+                      - generic [ref=f166e280]:
+                        - generic [ref=f166e281]:
+                          - generic [ref=f166e283]: Ai bill of rights
+                          - generic [ref=f166e286]:
+                            - generic [ref=f166e287]:
+                              - generic [ref=f166e288]: 1.3K
+                              - generic [ref=f166e289]: Volume
+                            - generic [ref=f166e290]:
+                              - generic [ref=f166e291]: +7700%
+                              - generic [ref=f166e292]: Growth
+                        - generic [ref=f166e296]:
+                          - generic [ref=f166e297]: A set of principles designed to ensure the ethical and fair use of artificial intelligence, focusing on preventing biases and protecting civil rights. It aims to address concerns related to discrimination and privacy, particularly in areas like the criminal justice system and federal programs. The AI Bill of Rights is relevant to policymakers, technology developers, and organizations implementing AI systems, ensuring they adhere to ethical standards and protect individual rights.
+                          - generic [ref=f166e301]: Track Topic
+                  - link "Ai personal trainer 1.9K Volume +6800% Growth Digital platforms in 2023 that utilize artificial intelligence to deliver personalized fitness coaching. These platforms analyze users' movements to create customized workout plans, enhancing accessibility and automation in exercise routines. AI personal trainers are designed for fitness enthusiasts seeking tailored guidance, real-time feedback, and progress tracking, often integrating with wearable devices for improved accuracy. Track Topic" [ref=f166e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-personal-trainer-aRD7mmfk
+                    - link "Ai personal trainer 1.9K Volume +6800% Growth Digital platforms in 2023 that utilize artificial intelligence to deliver personalized fitness coaching. These platforms analyze users' movements to create customized workout plans, enhancing accessibility and automation in exercise routines. AI personal trainers are designed for fitness enthusiasts seeking tailored guidance, real-time feedback, and progress tracking, often integrating with wearable devices for improved accuracy. Track Topic" [ref=f166e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-personal-trainer-aRD7mmfk
+                      - generic [ref=f166e305]:
+                        - generic [ref=f166e306]:
+                          - generic [ref=f166e308]: Ai personal trainer
+                          - generic [ref=f166e311]:
+                            - generic [ref=f166e312]:
+                              - generic [ref=f166e313]: 1.9K
+                              - generic [ref=f166e314]: Volume
+                            - generic [ref=f166e315]:
+                              - generic [ref=f166e316]: +6800%
+                              - generic [ref=f166e317]: Growth
+                        - generic [ref=f166e321]:
+                          - generic [ref=f166e322]: Digital platforms in 2023 that utilize artificial intelligence to deliver personalized fitness coaching. These platforms analyze users' movements to create customized workout plans, enhancing accessibility and automation in exercise routines. AI personal trainers are designed for fitness enthusiasts seeking tailored guidance, real-time feedback, and progress tracking, often integrating with wearable devices for improved accuracy.
+                          - generic [ref=f166e326]: Track Topic
+                  - link "Red light for hair growth 9.9K Volume +7500% Growth Red light therapy is a non-invasive treatment that uses red or near-infrared light to stimulate hair growth by increasing blood flow to the scalp and stimulating hair follicles. It is used to treat hair loss conditions like androgenetic alopecia and is considered safe with minimal side effects. This therapy is primarily targeted at individuals experiencing hair thinning or loss, seeking a non-surgical solution to improve hair density and health. Track Topic" [ref=f166e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/red-light-for-hair-growth-ZFSC4pGs
+                    - link "Red light for hair growth 9.9K Volume +7500% Growth Red light therapy is a non-invasive treatment that uses red or near-infrared light to stimulate hair growth by increasing blood flow to the scalp and stimulating hair follicles. It is used to treat hair loss conditions like androgenetic alopecia and is considered safe with minimal side effects. This therapy is primarily targeted at individuals experiencing hair thinning or loss, seeking a non-surgical solution to improve hair density and health. Track Topic" [ref=f166e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/red-light-for-hair-growth-ZFSC4pGs
+                      - generic [ref=f166e330]:
+                        - generic [ref=f166e331]:
+                          - generic [ref=f166e333]: Red light for hair growth
+                          - generic [ref=f166e336]:
+                            - generic [ref=f166e337]:
+                              - generic [ref=f166e338]: 9.9K
+                              - generic [ref=f166e339]: Volume
+                            - generic [ref=f166e340]:
+                              - generic [ref=f166e341]: +7500%
+                              - generic [ref=f166e342]: Growth
+                        - generic [ref=f166e346]:
+                          - generic [ref=f166e347]: Red light therapy is a non-invasive treatment that uses red or near-infrared light to stimulate hair growth by increasing blood flow to the scalp and stimulating hair follicles. It is used to treat hair loss conditions like androgenetic alopecia and is considered safe with minimal side effects. This therapy is primarily targeted at individuals experiencing hair thinning or loss, seeking a non-surgical solution to improve hair density and health.
+                          - generic [ref=f166e351]: Track Topic
+                  - link "Plaud Note 110K Volume +8800% Growth Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management. Track Topic" [ref=f166e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plaud-note
+                    - link "Plaud Note 110K Volume +8800% Growth Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management. Track Topic" [ref=f166e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plaud-note
+                      - generic [ref=f166e355]:
+                        - generic [ref=f166e356]:
+                          - generic [ref=f166e358]: Plaud Note
+                          - generic [ref=f166e361]:
+                            - generic [ref=f166e362]:
+                              - generic [ref=f166e363]: 110K
+                              - generic [ref=f166e364]: Volume
+                            - generic [ref=f166e365]:
+                              - generic [ref=f166e366]: +8800%
+                              - generic [ref=f166e367]: Growth
+                        - generic [ref=f166e371]:
+                          - generic [ref=f166e372]: Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management.
+                          - generic [ref=f166e376]: Track Topic
+                  - link "Ai superintelligence 4.4K Volume +5900% Growth AI superintelligence refers to a form of artificial intelligence that surpasses human intelligence in all aspects, including creativity, problem-solving, and social intelligence. It is a theoretical concept that has been discussed extensively in the fields of AI research, ethics, and philosophy, with potential for significant societal impact both positive and negative. The topic is of interest to researchers, ethicists, and technologists concerned with the future implications of advanced AI systems. Track Topic" [ref=f166e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-superintelligence-zD5ws43x
+                    - link "Ai superintelligence 4.4K Volume +5900% Growth AI superintelligence refers to a form of artificial intelligence that surpasses human intelligence in all aspects, including creativity, problem-solving, and social intelligence. It is a theoretical concept that has been discussed extensively in the fields of AI research, ethics, and philosophy, with potential for significant societal impact both positive and negative. The topic is of interest to researchers, ethicists, and technologists concerned with the future implications of advanced AI systems. Track Topic" [ref=f166e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-superintelligence-zD5ws43x
+                      - generic [ref=f166e380]:
+                        - generic [ref=f166e381]:
+                          - generic [ref=f166e383]: Ai superintelligence
+                          - generic [ref=f166e386]:
+                            - generic [ref=f166e387]:
+                              - generic [ref=f166e388]: 4.4K
+                              - generic [ref=f166e389]: Volume
+                            - generic [ref=f166e390]:
+                              - generic [ref=f166e391]: +5900%
+                              - generic [ref=f166e392]: Growth
+                        - generic [ref=f166e396]:
+                          - generic [ref=f166e397]: AI superintelligence refers to a form of artificial intelligence that surpasses human intelligence in all aspects, including creativity, problem-solving, and social intelligence. It is a theoretical concept that has been discussed extensively in the fields of AI research, ethics, and philosophy, with potential for significant societal impact both positive and negative. The topic is of interest to researchers, ethicists, and technologists concerned with the future implications of advanced AI systems.
+                          - generic [ref=f166e401]: Track Topic
+                  - link "Level 3 charging stations 5.4K Volume +104% Growth Level 3 charging stations, also known as DC fast chargers, are designed to provide rapid charging for electric vehicles by delivering high-power direct current directly to the vehicle's battery. These stations significantly reduce charging time compared to Level 1 and Level 2 chargers, making them essential for long-distance travel and quick recharging needs. They are primarily targeted at electric vehicle owners who require fast charging solutions, especially during long trips or in urban areas where time efficiency is crucial. Track Topic" [ref=f166e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/level-3-charging-stations-ivWj6J9p
+                    - link "Level 3 charging stations 5.4K Volume +104% Growth Level 3 charging stations, also known as DC fast chargers, are designed to provide rapid charging for electric vehicles by delivering high-power direct current directly to the vehicle's battery. These stations significantly reduce charging time compared to Level 1 and Level 2 chargers, making them essential for long-distance travel and quick recharging needs. They are primarily targeted at electric vehicle owners who require fast charging solutions, especially during long trips or in urban areas where time efficiency is crucial. Track Topic" [ref=f166e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/level-3-charging-stations-ivWj6J9p
+                      - generic [ref=f166e405]:
+                        - generic [ref=f166e406]:
+                          - generic [ref=f166e408]: Level 3 charging stations
+                          - generic [ref=f166e411]:
+                            - generic [ref=f166e412]:
+                              - generic [ref=f166e413]: 5.4K
+                              - generic [ref=f166e414]: Volume
+                            - generic [ref=f166e415]:
+                              - generic [ref=f166e416]: +104%
+                              - generic [ref=f166e417]: Growth
+                        - generic [ref=f166e421]:
+                          - generic [ref=f166e422]: Level 3 charging stations, also known as DC fast chargers, are designed to provide rapid charging for electric vehicles by delivering high-power direct current directly to the vehicle's battery. These stations significantly reduce charging time compared to Level 1 and Level 2 chargers, making them essential for long-distance travel and quick recharging needs. They are primarily targeted at electric vehicle owners who require fast charging solutions, especially during long trips or in urban areas where time efficiency is crucial.
+                          - generic [ref=f166e426]: Track Topic
+                  - link "Ai legal research 1.3K Volume +7300% Growth AI legal research utilizes artificial intelligence technologies to streamline and enhance the process of legal research by automating the search through legal documents, case law, statutes, and other resources. These AI tools offer legal professionals faster and more accurate results, predictive analytics, and drafting assistance, distinguishing themselves by improving efficiency and accuracy in legal research tasks. The primary beneficiaries of AI legal research are legal professionals, including lawyers and paralegals, who seek to optimize their research processes and improve the quality of their legal work. Track Topic" [ref=f166e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-legal-research-oHrLfhFF
+                    - link "Ai legal research 1.3K Volume +7300% Growth AI legal research utilizes artificial intelligence technologies to streamline and enhance the process of legal research by automating the search through legal documents, case law, statutes, and other resources. These AI tools offer legal professionals faster and more accurate results, predictive analytics, and drafting assistance, distinguishing themselves by improving efficiency and accuracy in legal research tasks. The primary beneficiaries of AI legal research are legal professionals, including lawyers and paralegals, who seek to optimize their research processes and improve the quality of their legal work. Track Topic" [ref=f166e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-legal-research-oHrLfhFF
+                      - generic [ref=f166e430]:
+                        - generic [ref=f166e431]:
+                          - generic [ref=f166e433]: Ai legal research
+                          - generic [ref=f166e436]:
+                            - generic [ref=f166e437]:
+                              - generic [ref=f166e438]: 1.3K
+                              - generic [ref=f166e439]: Volume
+                            - generic [ref=f166e440]:
+                              - generic [ref=f166e441]: +7300%
+                              - generic [ref=f166e442]: Growth
+                        - generic [ref=f166e446]:
+                          - generic [ref=f166e447]: AI legal research utilizes artificial intelligence technologies to streamline and enhance the process of legal research by automating the search through legal documents, case law, statutes, and other resources. These AI tools offer legal professionals faster and more accurate results, predictive analytics, and drafting assistance, distinguishing themselves by improving efficiency and accuracy in legal research tasks. The primary beneficiaries of AI legal research are legal professionals, including lawyers and paralegals, who seek to optimize their research processes and improve the quality of their legal work.
+                          - generic [ref=f166e451]: Track Topic
+                  - link "Smart posture corrector 2.9K Volume +650% Growth Devices designed to aid in improving posture by offering feedback or reminders to maintain an upright position. These correctors often use sensors to detect slouching and provide gentle reminders or vibrations to encourage better posture, distinguishing themselves by their ability to integrate with mobile apps for tracking progress. They are primarily targeted at individuals seeking to improve their posture, including office workers, students, and those experiencing back or neck discomfort due to poor posture habits. Track Topic" [ref=f166e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-posture-corrector
+                    - link "Smart posture corrector 2.9K Volume +650% Growth Devices designed to aid in improving posture by offering feedback or reminders to maintain an upright position. These correctors often use sensors to detect slouching and provide gentle reminders or vibrations to encourage better posture, distinguishing themselves by their ability to integrate with mobile apps for tracking progress. They are primarily targeted at individuals seeking to improve their posture, including office workers, students, and those experiencing back or neck discomfort due to poor posture habits. Track Topic" [ref=f166e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-posture-corrector
+                      - generic [ref=f166e455]:
+                        - generic [ref=f166e456]:
+                          - generic [ref=f166e458]: Smart posture corrector
+                          - generic [ref=f166e461]:
+                            - generic [ref=f166e462]:
+                              - generic [ref=f166e463]: 2.9K
+                              - generic [ref=f166e464]: Volume
+                            - generic [ref=f166e465]:
+                              - generic [ref=f166e466]: +650%
+                              - generic [ref=f166e467]: Growth
+                        - generic [ref=f166e471]:
+                          - generic [ref=f166e472]: Devices designed to aid in improving posture by offering feedback or reminders to maintain an upright position. These correctors often use sensors to detect slouching and provide gentle reminders or vibrations to encourage better posture, distinguishing themselves by their ability to integrate with mobile apps for tracking progress. They are primarily targeted at individuals seeking to improve their posture, including office workers, students, and those experiencing back or neck discomfort due to poor posture habits.
+                          - generic [ref=f166e476]: Track Topic
+                  - link "Ai appliances 1.6K Volume +4300% Growth Smart home devices that incorporate artificial intelligence to enhance their functionality, efficiency, and user experience. These appliances, such as smart refrigerators and washing machines, are capable of learning user preferences and integrating with other smart home systems to provide a seamless and automated experience. AI appliances are primarily targeted at tech-savvy homeowners looking to optimize their home management and improve convenience through advanced technology. Track Topic" [ref=f166e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-appliances-jbMgakmZ
+                    - link "Ai appliances 1.6K Volume +4300% Growth Smart home devices that incorporate artificial intelligence to enhance their functionality, efficiency, and user experience. These appliances, such as smart refrigerators and washing machines, are capable of learning user preferences and integrating with other smart home systems to provide a seamless and automated experience. AI appliances are primarily targeted at tech-savvy homeowners looking to optimize their home management and improve convenience through advanced technology. Track Topic" [ref=f166e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-appliances-jbMgakmZ
+                      - generic [ref=f166e480]:
+                        - generic [ref=f166e481]:
+                          - generic [ref=f166e483]: Ai appliances
+                          - generic [ref=f166e486]:
+                            - generic [ref=f166e487]:
+                              - generic [ref=f166e488]: 1.6K
+                              - generic [ref=f166e489]: Volume
+                            - generic [ref=f166e490]:
+                              - generic [ref=f166e491]: +4300%
+                              - generic [ref=f166e492]: Growth
+                        - generic [ref=f166e496]:
+                          - generic [ref=f166e497]: Smart home devices that incorporate artificial intelligence to enhance their functionality, efficiency, and user experience. These appliances, such as smart refrigerators and washing machines, are capable of learning user preferences and integrating with other smart home systems to provide a seamless and automated experience. AI appliances are primarily targeted at tech-savvy homeowners looking to optimize their home management and improve convenience through advanced technology.
+                          - generic [ref=f166e501]: Track Topic
+                  - link "Feno toothbrush 12.1K Volume +5100% Growth The Feno Smartbrush is an innovative dental hygiene tool designed to enhance brushing effectiveness by minimizing human error. It achieves near-complete plaque removal and ensures a consistent full-mouth clean with efficiency, setting it apart from traditional toothbrushes. This product is particularly beneficial for individuals seeking to improve their oral hygiene routine with advanced technology. Track Topic" [ref=f166e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/feno-toothbrush-oN2w5iTv
+                    - link "Feno toothbrush 12.1K Volume +5100% Growth The Feno Smartbrush is an innovative dental hygiene tool designed to enhance brushing effectiveness by minimizing human error. It achieves near-complete plaque removal and ensures a consistent full-mouth clean with efficiency, setting it apart from traditional toothbrushes. This product is particularly beneficial for individuals seeking to improve their oral hygiene routine with advanced technology. Track Topic" [ref=f166e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/feno-toothbrush-oN2w5iTv
+                      - generic [ref=f166e505]:
+                        - generic [ref=f166e506]:
+                          - generic [ref=f166e508]: Feno toothbrush
+                          - generic [ref=f166e511]:
+                            - generic [ref=f166e512]:
+                              - generic [ref=f166e513]: 12.1K
+                              - generic [ref=f166e514]: Volume
+                            - generic [ref=f166e515]:
+                              - generic [ref=f166e516]: +5100%
+                              - generic [ref=f166e517]: Growth
+                        - generic [ref=f166e521]:
+                          - generic [ref=f166e522]: The Feno Smartbrush is an innovative dental hygiene tool designed to enhance brushing effectiveness by minimizing human error. It achieves near-complete plaque removal and ensures a consistent full-mouth clean with efficiency, setting it apart from traditional toothbrushes. This product is particularly beneficial for individuals seeking to improve their oral hygiene routine with advanced technology.
+                          - generic [ref=f166e526]: Track Topic
+                  - link "Llm training 2.4K Volume +4700% Growth The process involves training large language models using vast datasets to enable them to understand and generate human-like text. This training includes data collection, preprocessing, model architecture selection, training, fine-tuning, evaluation, and deployment, often utilizing transformer architectures for effective learning. The target demographic for LLM training includes AI researchers, developers, and companies seeking to implement advanced natural language processing capabilities in their applications. Track Topic" [ref=f166e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/llm-training-BuDwF2Rr
+                    - link "Llm training 2.4K Volume +4700% Growth The process involves training large language models using vast datasets to enable them to understand and generate human-like text. This training includes data collection, preprocessing, model architecture selection, training, fine-tuning, evaluation, and deployment, often utilizing transformer architectures for effective learning. The target demographic for LLM training includes AI researchers, developers, and companies seeking to implement advanced natural language processing capabilities in their applications. Track Topic" [ref=f166e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/llm-training-BuDwF2Rr
+                      - generic [ref=f166e530]:
+                        - generic [ref=f166e531]:
+                          - generic [ref=f166e533]: Llm training
+                          - generic [ref=f166e536]:
+                            - generic [ref=f166e537]:
+                              - generic [ref=f166e538]: 2.4K
+                              - generic [ref=f166e539]: Volume
+                            - generic [ref=f166e540]:
+                              - generic [ref=f166e541]: +4700%
+                              - generic [ref=f166e542]: Growth
+                        - generic [ref=f166e546]:
+                          - generic [ref=f166e547]: The process involves training large language models using vast datasets to enable them to understand and generate human-like text. This training includes data collection, preprocessing, model architecture selection, training, fine-tuning, evaluation, and deployment, often utilizing transformer architectures for effective learning. The target demographic for LLM training includes AI researchers, developers, and companies seeking to implement advanced natural language processing capabilities in their applications.
+                          - generic [ref=f166e551]: Track Topic
+                  - link "Mixture of experts 12.1K Volume +4800% Growth Machine learning technique that combines multiple specialized models, known as 'experts,' to enhance performance on complex tasks. This approach uses a gating mechanism to allocate tasks to the most suitable expert, thereby leveraging the strengths of different models for improved accuracy and efficiency. The Mixture of Experts technique is particularly beneficial for tasks requiring diverse model capabilities and is often utilized in fields like natural language processing and computer vision. Track Topic" [ref=f166e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mixture-of-experts-r5NsvDhQ
+                    - link "Mixture of experts 12.1K Volume +4800% Growth Machine learning technique that combines multiple specialized models, known as 'experts,' to enhance performance on complex tasks. This approach uses a gating mechanism to allocate tasks to the most suitable expert, thereby leveraging the strengths of different models for improved accuracy and efficiency. The Mixture of Experts technique is particularly beneficial for tasks requiring diverse model capabilities and is often utilized in fields like natural language processing and computer vision. Track Topic" [ref=f166e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mixture-of-experts-r5NsvDhQ
+                      - generic [ref=f166e555]:
+                        - generic [ref=f166e556]:
+                          - generic [ref=f166e558]: Mixture of experts
+                          - generic [ref=f166e561]:
+                            - generic [ref=f166e562]:
+                              - generic [ref=f166e563]: 12.1K
+                              - generic [ref=f166e564]: Volume
+                            - generic [ref=f166e565]:
+                              - generic [ref=f166e566]: +4800%
+                              - generic [ref=f166e567]: Growth
+                        - generic [ref=f166e571]:
+                          - generic [ref=f166e572]: Machine learning technique that combines multiple specialized models, known as 'experts,' to enhance performance on complex tasks. This approach uses a gating mechanism to allocate tasks to the most suitable expert, thereby leveraging the strengths of different models for improved accuracy and efficiency. The Mixture of Experts technique is particularly beneficial for tasks requiring diverse model capabilities and is often utilized in fields like natural language processing and computer vision.
+                          - generic [ref=f166e576]: Track Topic
+                  - link "Llm programming 3.6K Volume +4900% Growth Programming with large language models (LLMs) involves developing and utilizing AI models that are capable of understanding and generating human language through transformer neural networks. This field focuses on creating applications that leverage the capabilities of LLMs for tasks such as natural language processing, text generation, and language translation, distinguishing itself by its ability to handle complex language tasks with high accuracy. The primary audience for LLM programming includes AI researchers, developers, and companies looking to integrate advanced language processing capabilities into their products and services. Track Topic" [ref=f166e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/llm-programming-9bCWJHha
+                    - link "Llm programming 3.6K Volume +4900% Growth Programming with large language models (LLMs) involves developing and utilizing AI models that are capable of understanding and generating human language through transformer neural networks. This field focuses on creating applications that leverage the capabilities of LLMs for tasks such as natural language processing, text generation, and language translation, distinguishing itself by its ability to handle complex language tasks with high accuracy. The primary audience for LLM programming includes AI researchers, developers, and companies looking to integrate advanced language processing capabilities into their products and services. Track Topic" [ref=f166e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/llm-programming-9bCWJHha
+                      - generic [ref=f166e580]:
+                        - generic [ref=f166e581]:
+                          - generic [ref=f166e583]: Llm programming
+                          - generic [ref=f166e586]:
+                            - generic [ref=f166e587]:
+                              - generic [ref=f166e588]: 3.6K
+                              - generic [ref=f166e589]: Volume
+                            - generic [ref=f166e590]:
+                              - generic [ref=f166e591]: +4900%
+                              - generic [ref=f166e592]: Growth
+                        - generic [ref=f166e596]:
+                          - generic [ref=f166e597]: Programming with large language models (LLMs) involves developing and utilizing AI models that are capable of understanding and generating human language through transformer neural networks. This field focuses on creating applications that leverage the capabilities of LLMs for tasks such as natural language processing, text generation, and language translation, distinguishing itself by its ability to handle complex language tasks with high accuracy. The primary audience for LLM programming includes AI researchers, developers, and companies looking to integrate advanced language processing capabilities into their products and services.
+                          - generic [ref=f166e601]: Track Topic
+                  - link "Hydrogen jet engine 480 Volume +170% Growth Hydrogen jet engines are propulsion systems that utilize hydrogen as a fuel source to power aircraft, aiming to reduce carbon emissions in aviation. These engines, such as the ZEROe concept, employ hydrogen fuel cells to generate electricity for electric propulsion systems, offering a cleaner alternative to traditional jet fuel. The primary beneficiaries of hydrogen jet engines are the aviation industry and environmentally conscious travelers seeking sustainable air travel options. Track Topic" [ref=f166e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hydrogen-jet-engine-wskzmiQr
+                    - link "Hydrogen jet engine 480 Volume +170% Growth Hydrogen jet engines are propulsion systems that utilize hydrogen as a fuel source to power aircraft, aiming to reduce carbon emissions in aviation. These engines, such as the ZEROe concept, employ hydrogen fuel cells to generate electricity for electric propulsion systems, offering a cleaner alternative to traditional jet fuel. The primary beneficiaries of hydrogen jet engines are the aviation industry and environmentally conscious travelers seeking sustainable air travel options. Track Topic" [ref=f166e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hydrogen-jet-engine-wskzmiQr
+                      - generic [ref=f166e605]:
+                        - generic [ref=f166e606]:
+                          - generic [ref=f166e608]: Hydrogen jet engine
+                          - generic [ref=f166e611]:
+                            - generic [ref=f166e612]:
+                              - generic [ref=f166e613]: "480"
+                              - generic [ref=f166e614]: Volume
+                            - generic [ref=f166e615]:
+                              - generic [ref=f166e616]: +170%
+                              - generic [ref=f166e617]: Growth
+                        - generic [ref=f166e621]:
+                          - generic [ref=f166e622]: Hydrogen jet engines are propulsion systems that utilize hydrogen as a fuel source to power aircraft, aiming to reduce carbon emissions in aviation. These engines, such as the ZEROe concept, employ hydrogen fuel cells to generate electricity for electric propulsion systems, offering a cleaner alternative to traditional jet fuel. The primary beneficiaries of hydrogen jet engines are the aviation industry and environmentally conscious travelers seeking sustainable air travel options.
+                          - generic [ref=f166e626]: Track Topic
+                  - link "Chain of Thought Reasoning 1K Volume +5400% Growth Method in AI that involves breaking down complex reasoning tasks into intermediate steps to improve logical reasoning and problem-solving. This approach enhances the AI's ability to handle intricate tasks by structuring the reasoning process into manageable segments, thereby increasing accuracy and efficiency. Chain of Thought Reasoning is particularly beneficial for AI systems tasked with complex decision-making and problem-solving scenarios. Track Topic" [ref=f166e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/chain-of-thought-reasoning
+                    - link "Chain of Thought Reasoning 1K Volume +5400% Growth Method in AI that involves breaking down complex reasoning tasks into intermediate steps to improve logical reasoning and problem-solving. This approach enhances the AI's ability to handle intricate tasks by structuring the reasoning process into manageable segments, thereby increasing accuracy and efficiency. Chain of Thought Reasoning is particularly beneficial for AI systems tasked with complex decision-making and problem-solving scenarios. Track Topic" [ref=f166e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/chain-of-thought-reasoning
+                      - generic [ref=f166e630]:
+                        - generic [ref=f166e631]:
+                          - generic [ref=f166e633]: Chain of Thought Reasoning
+                          - generic [ref=f166e636]:
+                            - generic [ref=f166e637]:
+                              - generic [ref=f166e638]: 1K
+                              - generic [ref=f166e639]: Volume
+                            - generic [ref=f166e640]:
+                              - generic [ref=f166e641]: +5400%
+                              - generic [ref=f166e642]: Growth
+                        - generic [ref=f166e646]:
+                          - generic [ref=f166e647]: Method in AI that involves breaking down complex reasoning tasks into intermediate steps to improve logical reasoning and problem-solving. This approach enhances the AI's ability to handle intricate tasks by structuring the reasoning process into manageable segments, thereby increasing accuracy and efficiency. Chain of Thought Reasoning is particularly beneficial for AI systems tasked with complex decision-making and problem-solving scenarios.
+                          - generic [ref=f166e651]: Track Topic
+                  - link "chain-of-thought reasoning 1K Volume +4500% Growth Method in AI and cognitive science that involves breaking down complex problems into intermediate steps, improving problem-solving and interpretability. It enhances reasoning and accuracy in complex tasks by allowing AI systems to process information in a more structured and logical manner. This approach is beneficial for AI developers and researchers aiming to improve the performance and transparency of AI models. Track Topic" [ref=f166e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/chain-of-thought-reasoning-zoE4kcPD
+                    - link "chain-of-thought reasoning 1K Volume +4500% Growth Method in AI and cognitive science that involves breaking down complex problems into intermediate steps, improving problem-solving and interpretability. It enhances reasoning and accuracy in complex tasks by allowing AI systems to process information in a more structured and logical manner. This approach is beneficial for AI developers and researchers aiming to improve the performance and transparency of AI models. Track Topic" [ref=f166e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/chain-of-thought-reasoning-zoE4kcPD
+                      - generic [ref=f166e655]:
+                        - generic [ref=f166e656]:
+                          - generic [ref=f166e658]: chain-of-thought reasoning
+                          - generic [ref=f166e661]:
+                            - generic [ref=f166e662]:
+                              - generic [ref=f166e663]: 1K
+                              - generic [ref=f166e664]: Volume
+                            - generic [ref=f166e665]:
+                              - generic [ref=f166e666]: +4500%
+                              - generic [ref=f166e667]: Growth
+                        - generic [ref=f166e671]:
+                          - generic [ref=f166e672]: Method in AI and cognitive science that involves breaking down complex problems into intermediate steps, improving problem-solving and interpretability. It enhances reasoning and accuracy in complex tasks by allowing AI systems to process information in a more structured and logical manner. This approach is beneficial for AI developers and researchers aiming to improve the performance and transparency of AI models.
+                          - generic [ref=f166e676]: Track Topic
+                  - link "Ai automation 60.5K Volume +3700% Growth The use of artificial intelligence technologies to automate tasks and processes that typically require human intervention. This can include a wide range of applications, from simple repetitive tasks to complex decision-making processes, improving efficiency, reducing costs, and enhancing productivity across various industries. AI automation is particularly beneficial for businesses seeking to streamline operations and leverage advanced technologies for competitive advantage. Track Topic" [ref=f166e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-automation-2dW5cx4S
+                    - link "Ai automation 60.5K Volume +3700% Growth The use of artificial intelligence technologies to automate tasks and processes that typically require human intervention. This can include a wide range of applications, from simple repetitive tasks to complex decision-making processes, improving efficiency, reducing costs, and enhancing productivity across various industries. AI automation is particularly beneficial for businesses seeking to streamline operations and leverage advanced technologies for competitive advantage. Track Topic" [ref=f166e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-automation-2dW5cx4S
+                      - generic [ref=f166e680]:
+                        - generic [ref=f166e681]:
+                          - generic [ref=f166e683]: Ai automation
+                          - generic [ref=f166e686]:
+                            - generic [ref=f166e687]:
+                              - generic [ref=f166e688]: 60.5K
+                              - generic [ref=f166e689]: Volume
+                            - generic [ref=f166e690]:
+                              - generic [ref=f166e691]: +3700%
+                              - generic [ref=f166e692]: Growth
+                        - generic [ref=f166e696]:
+                          - generic [ref=f166e697]: The use of artificial intelligence technologies to automate tasks and processes that typically require human intervention. This can include a wide range of applications, from simple repetitive tasks to complex decision-making processes, improving efficiency, reducing costs, and enhancing productivity across various industries. AI automation is particularly beneficial for businesses seeking to streamline operations and leverage advanced technologies for competitive advantage.
+                          - generic [ref=f166e701]: Track Topic
+                  - link "Technofeudalism 22.2K Volume +4000% Growth Concept where technology companies and digital platforms hold significant power over economic and social structures, akin to feudal lords. This idea is explored in Yanis Varoufakis's 2023 book, suggesting that capitalism has been replaced by this new system. The concept primarily concerns economists, sociologists, and individuals interested in the impact of technology on societal structures. Track Topic" [ref=f166e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/technofeudalism-ZTLnFGxu
+                    - link "Technofeudalism 22.2K Volume +4000% Growth Concept where technology companies and digital platforms hold significant power over economic and social structures, akin to feudal lords. This idea is explored in Yanis Varoufakis's 2023 book, suggesting that capitalism has been replaced by this new system. The concept primarily concerns economists, sociologists, and individuals interested in the impact of technology on societal structures. Track Topic" [ref=f166e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/technofeudalism-ZTLnFGxu
+                      - generic [ref=f166e705]:
+                        - generic [ref=f166e706]:
+                          - generic [ref=f166e708]: Technofeudalism
+                          - generic [ref=f166e711]:
+                            - generic [ref=f166e712]:
+                              - generic [ref=f166e713]: 22.2K
+                              - generic [ref=f166e714]: Volume
+                            - generic [ref=f166e715]:
+                              - generic [ref=f166e716]: +4000%
+                              - generic [ref=f166e717]: Growth
+                        - generic [ref=f166e721]:
+                          - generic [ref=f166e722]: Concept where technology companies and digital platforms hold significant power over economic and social structures, akin to feudal lords. This idea is explored in Yanis Varoufakis's 2023 book, suggesting that capitalism has been replaced by this new system. The concept primarily concerns economists, sociologists, and individuals interested in the impact of technology on societal structures.
+                          - generic [ref=f166e726]: Track Topic
+                  - link "Answer engine optimization 6.6K Volume +5500% Growth Optimization strategy aimed at enhancing content to provide direct answers to user queries, particularly for voice search and digital assistants. It focuses on using structured data, concise answers, and featured snippets to improve visibility and accessibility of information. This approach benefits businesses and content creators looking to increase engagement and reach through digital platforms. Track Topic" [ref=f166e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/answer-engine-optimization-GSw9wR5H
+                    - link "Answer engine optimization 6.6K Volume +5500% Growth Optimization strategy aimed at enhancing content to provide direct answers to user queries, particularly for voice search and digital assistants. It focuses on using structured data, concise answers, and featured snippets to improve visibility and accessibility of information. This approach benefits businesses and content creators looking to increase engagement and reach through digital platforms. Track Topic" [ref=f166e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/answer-engine-optimization-GSw9wR5H
+                      - generic [ref=f166e730]:
+                        - generic [ref=f166e731]:
+                          - generic [ref=f166e733]: Answer engine optimization
+                          - generic [ref=f166e736]:
+                            - generic [ref=f166e737]:
+                              - generic [ref=f166e738]: 6.6K
+                              - generic [ref=f166e739]: Volume
+                            - generic [ref=f166e740]:
+                              - generic [ref=f166e741]: +5500%
+                              - generic [ref=f166e742]: Growth
+                        - generic [ref=f166e746]:
+                          - generic [ref=f166e747]: Optimization strategy aimed at enhancing content to provide direct answers to user queries, particularly for voice search and digital assistants. It focuses on using structured data, concise answers, and featured snippets to improve visibility and accessibility of information. This approach benefits businesses and content creators looking to increase engagement and reach through digital platforms.
+                          - generic [ref=f166e751]: Track Topic
+                  - link "AI video translation 9.9K Volume +3400% Growth AI video translation is a technology that uses artificial intelligence to automatically translate spoken or written content in videos into different languages. It employs speech recognition, machine translation, and voice synthesis to generate subtitles or dubbed audio while maintaining synchronization with the original content. This technology is primarily used by content creators, media companies, and businesses looking to expand their global reach and improve accessibility for multilingual audiences. Track Topic" [ref=f166e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-video-translation
+                    - link "AI video translation 9.9K Volume +3400% Growth AI video translation is a technology that uses artificial intelligence to automatically translate spoken or written content in videos into different languages. It employs speech recognition, machine translation, and voice synthesis to generate subtitles or dubbed audio while maintaining synchronization with the original content. This technology is primarily used by content creators, media companies, and businesses looking to expand their global reach and improve accessibility for multilingual audiences. Track Topic" [ref=f166e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-video-translation
+                      - generic [ref=f166e755]:
+                        - generic [ref=f166e756]:
+                          - generic [ref=f166e758]: AI video translation
+                          - generic [ref=f166e761]:
+                            - generic [ref=f166e762]:
+                              - generic [ref=f166e763]: 9.9K
+                              - generic [ref=f166e764]: Volume
+                            - generic [ref=f166e765]:
+                              - generic [ref=f166e766]: +3400%
+                              - generic [ref=f166e767]: Growth
+                        - generic [ref=f166e771]:
+                          - generic [ref=f166e772]: AI video translation is a technology that uses artificial intelligence to automatically translate spoken or written content in videos into different languages. It employs speech recognition, machine translation, and voice synthesis to generate subtitles or dubbed audio while maintaining synchronization with the original content. This technology is primarily used by content creators, media companies, and businesses looking to expand their global reach and improve accessibility for multilingual audiences.
+                          - generic [ref=f166e776]: Track Topic
+                  - link "Delphi AI 6.6K Volume +4500% Growth Project developed by the Allen Institute for AI (AI2) that aims to provide ethical judgments on a wide range of everyday situations. It is designed to help people understand the moral implications of their actions by providing insights into what might be considered right or wrong in various contexts. Delphi AI uses machine learning models trained on large datasets to make these ethical assessments. Track Topic" [ref=f166e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/delphi-ai
+                    - link "Delphi AI 6.6K Volume +4500% Growth Project developed by the Allen Institute for AI (AI2) that aims to provide ethical judgments on a wide range of everyday situations. It is designed to help people understand the moral implications of their actions by providing insights into what might be considered right or wrong in various contexts. Delphi AI uses machine learning models trained on large datasets to make these ethical assessments. Track Topic" [ref=f166e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/delphi-ai
+                      - generic [ref=f166e780]:
+                        - generic [ref=f166e781]:
+                          - generic [ref=f166e783]: Delphi AI
+                          - generic [ref=f166e786]:
+                            - generic [ref=f166e787]:
+                              - generic [ref=f166e788]: 6.6K
+                              - generic [ref=f166e789]: Volume
+                            - generic [ref=f166e790]:
+                              - generic [ref=f166e791]: +4500%
+                              - generic [ref=f166e792]: Growth
+                        - generic [ref=f166e796]:
+                          - generic [ref=f166e797]: Project developed by the Allen Institute for AI (AI2) that aims to provide ethical judgments on a wide range of everyday situations. It is designed to help people understand the moral implications of their actions by providing insights into what might be considered right or wrong in various contexts. Delphi AI uses machine learning models trained on large datasets to make these ethical assessments.
+                          - generic [ref=f166e801]: Track Topic
+                  - link "Tempest browser 390 Volume +1900% Growth This web browser is engineered to prioritize speed, security, and privacy, offering users enhanced control over their personal data while online. It differentiates itself by blocking tracking, profiling, fingerprinting, and targeted advertisements, ensuring a seamless and fast browsing experience. The Tempest browser is particularly beneficial for privacy-conscious individuals who seek to protect their online activities from intrusive data collection and targeted marketing. Track Topic" [ref=f166e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tempest-browser-TtAqogzZ
+                    - link "Tempest browser 390 Volume +1900% Growth This web browser is engineered to prioritize speed, security, and privacy, offering users enhanced control over their personal data while online. It differentiates itself by blocking tracking, profiling, fingerprinting, and targeted advertisements, ensuring a seamless and fast browsing experience. The Tempest browser is particularly beneficial for privacy-conscious individuals who seek to protect their online activities from intrusive data collection and targeted marketing. Track Topic" [ref=f166e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tempest-browser-TtAqogzZ
+                      - generic [ref=f166e805]:
+                        - generic [ref=f166e806]:
+                          - generic [ref=f166e808]: Tempest browser
+                          - generic [ref=f166e811]:
+                            - generic [ref=f166e812]:
+                              - generic [ref=f166e813]: "390"
+                              - generic [ref=f166e814]: Volume
+                            - generic [ref=f166e815]:
+                              - generic [ref=f166e816]: +1900%
+                              - generic [ref=f166e817]: Growth
+                        - generic [ref=f166e821]:
+                          - generic [ref=f166e822]: This web browser is engineered to prioritize speed, security, and privacy, offering users enhanced control over their personal data while online. It differentiates itself by blocking tracking, profiling, fingerprinting, and targeted advertisements, ensuring a seamless and fast browsing experience. The Tempest browser is particularly beneficial for privacy-conscious individuals who seek to protect their online activities from intrusive data collection and targeted marketing.
+                          - generic [ref=f166e826]: Track Topic
+                  - link "Phi-3 4.4K Volume +1500% Growth Generative AI models available on Microsoft Azure, designed for developers to integrate into AI applications. These models, known as Phi-3-small and Phi-3-medium, offer scalable solutions for creating AI-driven functionalities, distinguishing themselves by their accessibility and integration capabilities within the Azure ecosystem. The primary users of these models are developers and businesses seeking to enhance their applications with advanced AI features. Track Topic" [ref=f166e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/phi-3-hBpxQtDE
+                    - link "Phi-3 4.4K Volume +1500% Growth Generative AI models available on Microsoft Azure, designed for developers to integrate into AI applications. These models, known as Phi-3-small and Phi-3-medium, offer scalable solutions for creating AI-driven functionalities, distinguishing themselves by their accessibility and integration capabilities within the Azure ecosystem. The primary users of these models are developers and businesses seeking to enhance their applications with advanced AI features. Track Topic" [ref=f166e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/phi-3-hBpxQtDE
+                      - generic [ref=f166e830]:
+                        - generic [ref=f166e831]:
+                          - generic [ref=f166e833]: Phi-3
+                          - generic [ref=f166e836]:
+                            - generic [ref=f166e837]:
+                              - generic [ref=f166e838]: 4.4K
+                              - generic [ref=f166e839]: Volume
+                            - generic [ref=f166e840]:
+                              - generic [ref=f166e841]: +1500%
+                              - generic [ref=f166e842]: Growth
+                        - generic [ref=f166e846]:
+                          - generic [ref=f166e847]: Generative AI models available on Microsoft Azure, designed for developers to integrate into AI applications. These models, known as Phi-3-small and Phi-3-medium, offer scalable solutions for creating AI-driven functionalities, distinguishing themselves by their accessibility and integration capabilities within the Azure ecosystem. The primary users of these models are developers and businesses seeking to enhance their applications with advanced AI features.
+                          - generic [ref=f166e851]: Track Topic
+                  - link "AI Exoskeleton 320 Volume +2800% Growth An AI exoskeleton is a wearable robotic device that incorporates artificial intelligence to enhance human mobility, strength, and endurance. It utilizes sensors, actuators, and AI algorithms to adapt to the user's movements and needs, providing support for rehabilitation, heavy lifting, or assisting individuals with physical impairments. AI exoskeletons are designed for use by healthcare patients, industrial workers, and military personnel requiring augmented physical capabilities. Track Topic" [ref=f166e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-exoskeleton
+                    - link "AI Exoskeleton 320 Volume +2800% Growth An AI exoskeleton is a wearable robotic device that incorporates artificial intelligence to enhance human mobility, strength, and endurance. It utilizes sensors, actuators, and AI algorithms to adapt to the user's movements and needs, providing support for rehabilitation, heavy lifting, or assisting individuals with physical impairments. AI exoskeletons are designed for use by healthcare patients, industrial workers, and military personnel requiring augmented physical capabilities. Track Topic" [ref=f166e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-exoskeleton
+                      - generic [ref=f166e855]:
+                        - generic [ref=f166e856]:
+                          - generic [ref=f166e858]: AI Exoskeleton
+                          - generic [ref=f166e861]:
+                            - generic [ref=f166e862]:
+                              - generic [ref=f166e863]: "320"
+                              - generic [ref=f166e864]: Volume
+                            - generic [ref=f166e865]:
+                              - generic [ref=f166e866]: +2800%
+                              - generic [ref=f166e867]: Growth
+                        - generic [ref=f166e871]:
+                          - generic [ref=f166e872]: An AI exoskeleton is a wearable robotic device that incorporates artificial intelligence to enhance human mobility, strength, and endurance. It utilizes sensors, actuators, and AI algorithms to adapt to the user's movements and needs, providing support for rehabilitation, heavy lifting, or assisting individuals with physical impairments. AI exoskeletons are designed for use by healthcare patients, industrial workers, and military personnel requiring augmented physical capabilities.
+                          - generic [ref=f166e876]: Track Topic
+                  - link "AI Laptop Lock 10 Volume +2500% Growth An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data. Track Topic" [ref=f166e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-laptop-lock
+                    - link "AI Laptop Lock 10 Volume +2500% Growth An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data. Track Topic" [ref=f166e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-laptop-lock
+                      - generic [ref=f166e880]:
+                        - generic [ref=f166e881]:
+                          - generic [ref=f166e883]: AI Laptop Lock
+                          - generic [ref=f166e886]:
+                            - generic [ref=f166e887]:
+                              - generic [ref=f166e888]: "10"
+                              - generic [ref=f166e889]: Volume
+                            - generic [ref=f166e890]:
+                              - generic [ref=f166e891]: +2500%
+                              - generic [ref=f166e892]: Growth
+                        - generic [ref=f166e896]:
+                          - generic [ref=f166e897]: An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data.
+                          - generic [ref=f166e901]: Track Topic
+                  - link "Small language models 9.9K Volume +3800% Growth Efficient, lightweight models designed for scenarios with limited computational resources, offering a balance between performance and resource consumption. These models, such as DistilBERT and TinyBERT, provide a streamlined version of larger language models, maintaining essential capabilities while reducing size and complexity. They are particularly beneficial for applications requiring quick deployment and operation on devices with constrained resources, such as mobile phones and edge devices. Track Topic" [ref=f166e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/small-language-models
+                    - link "Small language models 9.9K Volume +3800% Growth Efficient, lightweight models designed for scenarios with limited computational resources, offering a balance between performance and resource consumption. These models, such as DistilBERT and TinyBERT, provide a streamlined version of larger language models, maintaining essential capabilities while reducing size and complexity. They are particularly beneficial for applications requiring quick deployment and operation on devices with constrained resources, such as mobile phones and edge devices. Track Topic" [ref=f166e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/small-language-models
+                      - generic [ref=f166e905]:
+                        - generic [ref=f166e906]:
+                          - generic [ref=f166e908]: Small language models
+                          - generic [ref=f166e911]:
+                            - generic [ref=f166e912]:
+                              - generic [ref=f166e913]: 9.9K
+                              - generic [ref=f166e914]: Volume
+                            - generic [ref=f166e915]:
+                              - generic [ref=f166e916]: +3800%
+                              - generic [ref=f166e917]: Growth
+                        - generic [ref=f166e921]:
+                          - generic [ref=f166e922]: Efficient, lightweight models designed for scenarios with limited computational resources, offering a balance between performance and resource consumption. These models, such as DistilBERT and TinyBERT, provide a streamlined version of larger language models, maintaining essential capabilities while reducing size and complexity. They are particularly beneficial for applications requiring quick deployment and operation on devices with constrained resources, such as mobile phones and edge devices.
+                          - generic [ref=f166e926]: Track Topic
+                  - link "Small language models 9.9K Volume +3600% Growth A subset of language models designed to be more efficient and lightweight compared to larger models like GPT-3 or GPT-4. These models are optimized for scenarios with limited computational resources or where real-time processing is required, maintaining a balance between performance and resource consumption. They are suitable for deployment on edge devices or in applications with strict latency requirements, benefiting users who need efficient AI solutions in constrained environments. Track Topic" [ref=f166e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/small-language-models-gD8uPiDp
+                    - link "Small language models 9.9K Volume +3600% Growth A subset of language models designed to be more efficient and lightweight compared to larger models like GPT-3 or GPT-4. These models are optimized for scenarios with limited computational resources or where real-time processing is required, maintaining a balance between performance and resource consumption. They are suitable for deployment on edge devices or in applications with strict latency requirements, benefiting users who need efficient AI solutions in constrained environments. Track Topic" [ref=f166e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/small-language-models-gD8uPiDp
+                      - generic [ref=f166e930]:
+                        - generic [ref=f166e931]:
+                          - generic [ref=f166e933]: Small language models
+                          - generic [ref=f166e936]:
+                            - generic [ref=f166e937]:
+                              - generic [ref=f166e938]: 9.9K
+                              - generic [ref=f166e939]: Volume
+                            - generic [ref=f166e940]:
+                              - generic [ref=f166e941]: +3600%
+                              - generic [ref=f166e942]: Growth
+                        - generic [ref=f166e946]:
+                          - generic [ref=f166e947]: A subset of language models designed to be more efficient and lightweight compared to larger models like GPT-3 or GPT-4. These models are optimized for scenarios with limited computational resources or where real-time processing is required, maintaining a balance between performance and resource consumption. They are suitable for deployment on edge devices or in applications with strict latency requirements, benefiting users who need efficient AI solutions in constrained environments.
+                          - generic [ref=f166e951]: Track Topic
+                  - link "Vector embeddings 6.6K Volume +3800% Growth Fundamental concept in machine learning and natural language processing, vector embeddings represent words, phrases, or documents as vectors of real numbers in a continuous vector space. This representation captures semantic meaning and relationships, enabling applications like information retrieval and sentiment analysis. Vector embeddings are essential for developers and researchers in AI and NLP fields seeking to enhance text understanding and processing capabilities. Track Topic" [ref=f166e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vector-embeddings-YoxvCDwT
+                    - link "Vector embeddings 6.6K Volume +3800% Growth Fundamental concept in machine learning and natural language processing, vector embeddings represent words, phrases, or documents as vectors of real numbers in a continuous vector space. This representation captures semantic meaning and relationships, enabling applications like information retrieval and sentiment analysis. Vector embeddings are essential for developers and researchers in AI and NLP fields seeking to enhance text understanding and processing capabilities. Track Topic" [ref=f166e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vector-embeddings-YoxvCDwT
+                      - generic [ref=f166e955]:
+                        - generic [ref=f166e956]:
+                          - generic [ref=f166e958]: Vector embeddings
+                          - generic [ref=f166e961]:
+                            - generic [ref=f166e962]:
+                              - generic [ref=f166e963]: 6.6K
+                              - generic [ref=f166e964]: Volume
+                            - generic [ref=f166e965]:
+                              - generic [ref=f166e966]: +3800%
+                              - generic [ref=f166e967]: Growth
+                        - generic [ref=f166e971]:
+                          - generic [ref=f166e972]: Fundamental concept in machine learning and natural language processing, vector embeddings represent words, phrases, or documents as vectors of real numbers in a continuous vector space. This representation captures semantic meaning and relationships, enabling applications like information retrieval and sentiment analysis. Vector embeddings are essential for developers and researchers in AI and NLP fields seeking to enhance text understanding and processing capabilities.
+                          - generic [ref=f166e976]: Track Topic
+                  - link "Transparent OLED tv 480 Volume +517% Growth A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design. Track Topic" [ref=f166e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/transparent-oled-tv
+                    - link "Transparent OLED tv 480 Volume +517% Growth A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design. Track Topic" [ref=f166e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/transparent-oled-tv
+                      - generic [ref=f166e980]:
+                        - generic [ref=f166e981]:
+                          - generic [ref=f166e983]: Transparent OLED tv
+                          - generic [ref=f166e986]:
+                            - generic [ref=f166e987]:
+                              - generic [ref=f166e988]: "480"
+                              - generic [ref=f166e989]: Volume
+                            - generic [ref=f166e990]:
+                              - generic [ref=f166e991]: +517%
+                              - generic [ref=f166e992]: Growth
+                        - generic [ref=f166e996]:
+                          - generic [ref=f166e997]: A transparent OLED TV is a display device that uses organic light-emitting diode (OLED) technology to create a screen that is partially or fully transparent when powered off or displaying certain content. This innovative technology allows images to appear as if they are floating in mid-air, blending seamlessly with the surrounding environment while maintaining vibrant colors and high contrast. Transparent OLED TVs are primarily targeted at luxury consumers, businesses, and commercial spaces looking to create visually stunning, futuristic displays for presentations, advertisements, or interior design.
+                          - generic [ref=f166e1001]: Track Topic
+                - generic [ref=f166e1003]:
+                  - link [ref=f166e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?brands=false
+                    - img [ref=f166e1005]
+                  - link "1" [ref=f166e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?brands=false
+                  - generic [ref=f166e1008] [cursor=pointer]: "2"
+                  - link "3" [ref=f166e1009] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=3&brands=false
+                  - link "4" [ref=f166e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=4&brands=false
+                  - link [ref=f166e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=3&brands=false
+                    - img [ref=f166e1012]
+              - contentinfo [ref=f166e1014]:
+                - paragraph [ref=f166e1015]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f165e39]:
+          - list "유용한 링크" [ref=f165e41]:
+            - listitem [ref=f165e42]:
+              - link "쿠키 설정" [ref=f165e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f165e44]:
+              - link "법률 정보" [ref=f165e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f165e46]:
+              - link "문의하기" [ref=f165e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f165e48] [cursor=pointer]
+        - contentinfo [ref=f165e53]:
+          - generic [ref=f165e54]:
+            - generic [ref=f165e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f165e56]
+              - paragraph [ref=f165e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f165e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f165e59]:
+              - generic [ref=f165e60]:
+                - paragraph [ref=f165e61]: Semrush
+                - list [ref=f165e62]:
+                  - listitem [ref=f165e63]:
+                    - link "Semrush One" [ref=f165e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f165e65]:
+                    - link "기능" [ref=f165e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f165e67]:
+                    - link "가격" [ref=f165e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f165e69]:
+                    - link "Semrush 비교" [ref=f165e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f165e71]:
+                    - link "성공사례" [ref=f165e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f165e73]:
+                    - link "통계 자료 및 수치" [ref=f165e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f165e75]:
+                    - link "제휴 프로그램" [ref=f165e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f165e77]:
+                - paragraph [ref=f165e78]: 추가 도구
+                - list [ref=f165e79]:
+                  - listitem [ref=f165e80]:
+                    - link "엔터프라이즈 SEO" [ref=f165e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e82]:
+                    - link "엔터프라이즈 AIO" [ref=f165e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f165e84]:
+                    - link "엔터프라이즈 SI" [ref=f165e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f165e86]:
+                    - link "Insights24" [ref=f165e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e88]:
+                    - link "Mfour" [ref=f165e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e90]:
+                    - link "App Center" [ref=f165e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e92]:
+                    - link "상위 웹사이트" [ref=f165e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e94]:
+                    - link "무료 도구" [ref=f165e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e96]:
+                    - link "Sensor" [ref=f165e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f165e98]:
+                - paragraph [ref=f165e99]: 회사
+                - list [ref=f165e100]:
+                  - listitem [ref=f165e101]:
+                    - link "회사 정보" [ref=f165e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f165e103]:
+                    - link "뉴스" [ref=f165e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f165e105]:
+                    - link "지원 가능 직무" [ref=f165e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f165e107]:
+                    - link "파트너" [ref=f165e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f165e109]:
+                    - link "Semrush Select" [ref=f165e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f165e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f165e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f165e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f165e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f165e115]:
+                    - link "문의하기" [ref=f165e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f165e117]:
+                - generic [ref=f165e118]:
+                  - paragraph [ref=f165e119]: 지원
+                  - list [ref=f165e120]:
+                    - listitem [ref=f165e121]:
+                      - link "지식 베이스" [ref=f165e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f165e123]:
+                      - link "아카데미" [ref=f165e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f165e125]:
+                      - link "Semrush API" [ref=f165e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f165e127]:
+                  - paragraph [ref=f165e128]: 업계 뉴스
+                  - list [ref=f165e129]:
+                    - listitem [ref=f165e130]:
+                      - link "Semrush 블로그" [ref=f165e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f165e132]:
+                      - link "웨비나" [ref=f165e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f165e134]:
+                      - link "앰배서더 프로그램" [ref=f165e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f165e136]:
+              - list [ref=f165e137]:
+                - listitem [ref=f165e138]:
+                  - link "Semrush linkedin" [ref=f165e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f165e140]:
+                  - link "Semrush instagram" [ref=f165e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f165e142]:
+                  - link "Semrush tiktok" [ref=f165e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f165e144]:
+                  - link "Semrush youtube" [ref=f165e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f165e146]:
+                  - link "Semrush facebook" [ref=f165e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f165e148]:
+                  - link "Semrush twitter" [ref=f165e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f165e150]:
+                - link "Adobe" [ref=f165e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f165e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f165e154]:
+              - listitem [ref=f165e155]:
+                - link "개인정보처리방침" [ref=f165e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f165e157]:
+                - link "서비스 약관" [ref=f165e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f165e159]:
+                - link "쿠키 설정" [ref=f165e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f165e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f165e164]:
+    
+  - button "Open Intercom Messenger" [ref=f165e165] [cursor=pointer]:
+    - img [ref=f165e167]
+    - generic:
+      - img

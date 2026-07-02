@@ -1,0 +1,590 @@
+- generic [active] [ref=f188e1]:
+  - generic [ref=f188e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f188e4]
+    - generic [ref=f188e5]:
+      - main [ref=f188e6]:
+        - generic [ref=f188e8]:
+          - generic [ref=f188e10]:
+            - generic [ref=f188e11]:
+              - link "Go to Semrush home" [ref=f188e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f188e13]
+              - navigation [ref=f188e15]:
+                - link "My apps" [ref=f188e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f188e18]: My apps
+                - link "Store" [ref=f188e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f188e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f188e22]:
+              - link "Exploding Topics" [ref=f188e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f188e25]: Exploding Topics
+            - generic [ref=f188e26]:
+              - link "User manual" [ref=f188e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f188e28]:
+                  - img
+                  - generic [ref=f188e29]: User manual
+              - button "Send feedback" [ref=f188e30] [cursor=pointer]:
+                - generic [ref=f188e31]:
+                  - img
+                  - generic [ref=f188e32]: Send feedback
+              - button "Open the app settings menu" [ref=f188e33] [cursor=pointer]:
+                - img [ref=f188e35]
+          - iframe [ref=f188e38]:
+            - generic [ref=f189e81]:
+              - generic [ref=f189e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f189e83]:
+                  - link [ref=f189e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f189e85]
+                  - link "Dashboard" [ref=f189e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f189e105]
+                    - generic [ref=f189e109]: Dashboard
+                  - link "Trend Tracking" [ref=f189e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f189e112]
+                    - generic [ref=f189e120]: Trend Tracking
+                  - link "Trends Database" [ref=f189e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f189e123]
+                    - generic [ref=f189e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f189e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f189e131]
+                    - generic [ref=f189e135]: TikTok Insights
+                    - generic [ref=f189e136]: BETA
+                  - link "Trend Analysis" [ref=f189e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f189e139]
+                    - generic [ref=f189e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f189e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f189e146]
+                    - generic [ref=f189e149]: Trending Startups
+                    - img [ref=f189e150]
+                  - link "Trending Products" [ref=f189e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f189e154]
+                    - generic [ref=f189e161]: Trending Products
+                  - link "Meta Trends" [ref=f189e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f189e164]
+                    - generic [ref=f189e168]: Meta Trends
+                  - link "Reports Library" [ref=f189e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f189e171]
+                    - generic [ref=f189e178]: Reports Library
+                  - link "API Access" [ref=f189e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f189e181]
+                    - generic [ref=f189e185]: API Access
+              - generic [ref=f189e186]:
+                - generic [ref=f189e187]:
+                  - generic [ref=f189e188]: Obsidian
+                  - generic [ref=f189e189]:
+                    - button "Export To CSV" [ref=f189e191] [cursor=pointer]:
+                      - img [ref=f189e192]
+                      - text: Export To CSV
+                    - generic [ref=f189e198] [cursor=pointer]: Track Topic
+                - generic [ref=f189e199]:
+                  - generic [ref=f189e201]:
+                    - img [ref=f189e204]
+                    - generic [ref=f189e205]: Obsidian is a knowledge management and note-taking application designed for individuals and teams who require a highly customizable and interconnected workspace. It differentiates itself from other note-taking tools by offering a local-first, markdown-based environment with powerful backlinking and graph visualization features, enabling users to create a structured web of ideas. Obsidian is primarily used by researchers, writers, and knowledge workers who need a flexible, non-linear approach to organizing and retrieving information.
+                    - generic [ref=f189e206]:
+                      - generic [ref=f189e207]:
+                        - heading "January 2020" [level=4] [ref=f189e208]
+                        - paragraph [ref=f189e209]: Founded Date
+                      - generic [ref=f189e210]:
+                        - heading "11-50" [level=4] [ref=f189e211]
+                        - paragraph [ref=f189e212]: No. Employees
+                      - generic [ref=f189e213]:
+                        - heading "Undisclosed" [level=4] [ref=f189e214]
+                        - paragraph [ref=f189e215]: total Funding
+                      - generic [ref=f189e216]:
+                        - heading "Bootstrapped" [level=4] [ref=f189e217]
+                        - paragraph [ref=f189e218]: Latest Round
+                      - generic [ref=f189e219]:
+                        - heading "Oakville, Canada, North America" [level=4] [ref=f189e220]
+                        - paragraph [ref=f189e221]: Location
+                      - generic [ref=f189e222]:
+                        - heading "obsidian.md" [level=4] [ref=f189e223]:
+                          - link "obsidian.md" [ref=f189e224] [cursor=pointer]:
+                            - /url: https://obsidian.md/
+                            - text: obsidian.md
+                            - img [ref=f189e225]
+                        - paragraph [ref=f189e228]: Website
+                      - generic [ref=f189e229]:
+                        - heading [level=4] [ref=f189e230]:
+                          - list [ref=f189e231]:
+                            - listitem [ref=f189e232]:
+                              - link [ref=f189e233] [cursor=pointer]:
+                                - /url: https://twitter.com/obsdmd
+                                - img [ref=f189e234]
+                        - paragraph [ref=f189e237]: Social Platforms
+                  - generic [ref=f189e241]:
+                    - generic [ref=f189e242]:
+                      - button "5 years" [ref=f189e245] [cursor=pointer]:
+                        - generic [ref=f189e246]: 5 years
+                        - img [ref=f189e247]
+                      - generic [ref=f189e250]:
+                        - generic [ref=f189e251] [cursor=pointer]:
+                          - paragraph [ref=f189e252]:
+                            - img [ref=f189e253]
+                          - paragraph [ref=f189e255]: Forecast
+                          - generic [ref=f189e256]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f189e260]
+                    - generic [ref=f189e264]:
+                      - generic [ref=f189e265]:
+                        - generic [ref=f189e266]: 2.24M
+                        - generic [ref=f189e267]:
+                          - text: Volume
+                          - img [ref=f189e268]
+                      - generic [ref=f189e270]:
+                        - generic [ref=f189e271]: +192%
+                        - generic [ref=f189e272]:
+                          - text: Growth
+                          - img [ref=f189e273]
+                - generic [ref=f189e279]:
+                  - generic [ref=f189e281]:
+                    - generic [ref=f189e282]:
+                      - text: Channel Breakdown
+                      - img [ref=f189e283]
+                    - generic [ref=f189e286]:
+                      - img [ref=f189e289]
+                      - img [ref=f189e297]
+                      - img [ref=f189e304]
+                      - img [ref=f189e311]
+                      - img [ref=f189e319]
+                      - img [ref=f189e327]
+                      - img [ref=f189e334]
+                      - img [ref=f189e342]
+                    - generic [ref=f189e347]:
+                      - button [ref=f189e348] [cursor=pointer]:
+                        - img [ref=f189e349]
+                      - generic [ref=f189e353]:
+                        - generic:
+                          - img [ref=f189e356]
+                          - img [ref=f189e360]
+                          - img [ref=f189e363]
+                          - img [ref=f189e366]
+                          - img [ref=f189e370]
+                          - img [ref=f189e374]
+                          - img [ref=f189e377]
+                          - img [ref=f189e381]
+                  - generic [ref=f189e384]:
+                    - generic [ref=f189e385]: Key Indicators
+                    - generic [ref=f189e387]:
+                      - generic [ref=f189e388]:
+                        - heading "Growth" [level=6] [ref=f189e389]:
+                          - text: Growth
+                          - img [ref=f189e392]
+                        - list [ref=f189e394]:
+                          - listitem [ref=f189e395]:
+                            - generic [ref=f189e396]: Exploding
+                          - listitem [ref=f189e397]:
+                            - generic [ref=f189e398]: Regular
+                          - listitem [ref=f189e399]:
+                            - generic [ref=f189e400]: Peaked
+                      - generic [ref=f189e401]:
+                        - heading "Speed" [level=6] [ref=f189e402]:
+                          - text: Speed
+                          - img [ref=f189e405]
+                        - list [ref=f189e407]:
+                          - listitem [ref=f189e408]:
+                            - generic [ref=f189e409]: Exponential
+                          - listitem [ref=f189e410]:
+                            - generic [ref=f189e411]: Constant
+                          - listitem [ref=f189e412]:
+                            - generic [ref=f189e413]: Stationary
+                      - generic [ref=f189e414]:
+                        - heading "Seasonality" [level=6] [ref=f189e415]:
+                          - text: Seasonality
+                          - img [ref=f189e418]
+                        - list [ref=f189e420]:
+                          - listitem [ref=f189e421]:
+                            - generic [ref=f189e422]: High
+                          - listitem [ref=f189e423]:
+                            - generic [ref=f189e424]: Medium
+                          - listitem [ref=f189e425]:
+                            - generic [ref=f189e426]: Low
+                      - generic [ref=f189e427]:
+                        - heading "Volatility" [level=6] [ref=f189e428]:
+                          - text: Volatility
+                          - img [ref=f189e431]
+                        - list [ref=f189e433]:
+                          - listitem [ref=f189e434]:
+                            - generic [ref=f189e435]: High
+                          - listitem [ref=f189e436]:
+                            - generic [ref=f189e437]: Average
+                          - listitem [ref=f189e438]:
+                            - generic [ref=f189e439]: Low
+                      - generic [ref=f189e440]:
+                        - heading "Sentiment" [level=6] [ref=f189e441]:
+                          - text: Sentiment
+                          - img [ref=f189e444]
+                        - list [ref=f189e446]:
+                          - listitem [ref=f189e447]:
+                            - generic [ref=f189e448]: Positive
+                          - listitem [ref=f189e449]:
+                            - generic [ref=f189e450]: Neutral
+                          - listitem [ref=f189e451]:
+                            - generic [ref=f189e452]: Negative
+                      - generic [ref=f189e453]:
+                        - heading "Forecast" [level=6] [ref=f189e454]:
+                          - text: Forecast
+                          - img [ref=f189e457]
+                        - list [ref=f189e459]:
+                          - listitem [ref=f189e460]:
+                            - generic [ref=f189e461]: Growing
+                          - listitem [ref=f189e462]:
+                            - generic [ref=f189e463]: Stationary
+                          - listitem [ref=f189e464]:
+                            - generic [ref=f189e465]: Declining
+                  - generic [ref=f189e467]:
+                    - generic [ref=f189e468]: Categories
+                    - generic [ref=f189e470]:
+                      - link "Technology" [ref=f189e471] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "Automation" [ref=f189e472] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/automation-trending-startups
+                      - link "Productivity" [ref=f189e473] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/productivity-trending-startups
+                      - link "software" [ref=f189e474] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/software-trending-startups
+                - generic [ref=f189e476]:
+                  - generic [ref=f189e478]:
+                    - img [ref=f189e480]
+                    - generic [ref=f189e484]: Related Startups
+                  - generic [ref=f189e485]:
+                    - generic [ref=f189e486] [cursor=pointer]:
+                      - generic [ref=f189e487]:
+                        - figure [ref=f189e488]:
+                          - img [ref=f189e489]
+                        - generic [ref=f189e490]: Obsidian.md
+                      - paragraph [ref=f189e492]: A knowledge management application that operates on a local folder of plain text Markdown files. It offers features such as bidirectional linking, graph view, and extensive plugin support, enabling users to create a network of interconnected notes and customize their workflow. Obsidian.md is ideal for individuals seeking a robust, non-linear note-taking system with full control over their data.
+                      - generic [ref=f189e496]: +221%
+                      - link [ref=f189e497]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/obsidianmd
+                    - generic [ref=f189e498] [cursor=pointer]:
+                      - generic [ref=f189e499]:
+                        - figure [ref=f189e500]:
+                          - img [ref=f189e501]
+                        - generic [ref=f189e502]: Obsidian md
+                      - paragraph [ref=f189e504]: Note-taking and knowledge management application that allows users to create a network of linked notes. It uses Markdown for formatting and supports plugins and themes for extensive customization, helping users organize and visualize their thoughts and ideas effectively. Obsidian is particularly beneficial for individuals and professionals who need a robust tool for managing complex information and enhancing productivity.
+                      - generic [ref=f189e508]: +400%
+                      - link [ref=f189e509]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/obsidian-md
+                    - generic [ref=f189e510] [cursor=pointer]:
+                      - generic [ref=f189e511]:
+                        - figure [ref=f189e512]:
+                          - img [ref=f189e513]
+                        - generic [ref=f189e514]: Notesnook
+                      - paragraph [ref=f189e516]: A note-taking application designed to provide users with a secure and private way to manage their notes. It emphasizes privacy and security, offering features such as end-to-end encryption to ensure that users' data remains confidential. The application is available on multiple platforms, including web, desktop, and mobile devices, catering to users who need to take notes on the go.
+                      - generic [ref=f189e520]: +5600%
+                      - link [ref=f189e521]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/notesnook
+                    - generic [ref=f189e522] [cursor=pointer]:
+                      - generic [ref=f189e523]:
+                        - figure [ref=f189e524]:
+                          - img [ref=f189e525]
+                        - generic [ref=f189e526]: Bear app
+                      - paragraph [ref=f189e528]: Note-taking application developed by Shiny Frog, available for iOS and macOS platforms. It is distinguished by its beautiful and simple interface, utilizing Markdown for capturing, writing, and organizing notes, and Bear 2 launched in July 2023. The app is primarily targeted at users who value a clean, efficient, and aesthetically pleasing note-taking experience, including students, professionals, and writers.
+                      - generic [ref=f189e532]: +556%
+                      - link [ref=f189e533]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/bear-app
+                - generic [ref=f189e534]:
+                  - generic [ref=f189e537]:
+                    - generic [ref=f189e538]: Related Topics
+                    - link "Joplin app +378% 2.9K" [ref=f189e542] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/joplin-app-We3RFRKL
+                      - generic [ref=f189e543]:
+                        - generic [ref=f189e544]: Joplin app
+                        - generic [ref=f189e549]:
+                          - generic [ref=f189e551]: +378%
+                          - generic [ref=f189e553]: 2.9K
+                    - link "Note-taking app +192% 49.5K" [ref=f189e557] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/note-taking-app
+                      - generic [ref=f189e558]:
+                        - generic [ref=f189e559]: Note-taking app
+                        - generic [ref=f189e564]:
+                          - generic [ref=f189e566]: +192%
+                          - generic [ref=f189e568]: 49.5K
+                    - link "Notesnook +5800% 18.1K" [ref=f189e572] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                      - generic [ref=f189e573]:
+                        - generic [ref=f189e574]: Notesnook
+                        - generic [ref=f189e579]:
+                          - generic [ref=f189e581]: +5800%
+                          - generic [ref=f189e583]: 18.1K
+                    - link "Obs studio +79% 1.22M" [ref=f189e587] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/obs-studio
+                      - generic [ref=f189e588]:
+                        - generic [ref=f189e589]: Obs studio
+                        - generic [ref=f189e594]:
+                          - generic [ref=f189e596]: +79%
+                          - generic [ref=f189e598]: 1.22M
+                    - link "uplot +300% 3.6K" [ref=f189e602] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/uplot
+                      - generic [ref=f189e603]:
+                        - generic [ref=f189e604]: uplot
+                        - generic [ref=f189e609]:
+                          - generic [ref=f189e611]: +300%
+                          - generic [ref=f189e613]: 3.6K
+                  - generic [ref=f189e615]:
+                    - generic [ref=f189e617]:
+                      - img [ref=f189e619]
+                      - generic [ref=f189e624]: Related Trends
+                    - generic [ref=f189e627]:
+                      - generic [ref=f189e628]:
+                        - link "obsidian download +124%" [ref=f189e629] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20download&geo=ALL
+                          - generic [ref=f189e630]:
+                            - generic [ref=f189e631]: obsidian download
+                            - generic [ref=f189e639]: +124%
+                        - link "obsidian stone +22%" [ref=f189e640] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20stone&geo=ALL
+                          - generic [ref=f189e641]:
+                            - generic [ref=f189e642]: obsidian stone
+                            - generic [ref=f189e650]: +22%
+                        - link "obsidian flames etb +22%" [ref=f189e651] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20flames%20etb&geo=ALL
+                          - generic [ref=f189e652]:
+                            - generic [ref=f189e653]: obsidian flames etb
+                            - generic [ref=f189e661]: +22%
+                        - link "obsidian meaning +22%" [ref=f189e662] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20meaning&geo=ALL
+                          - generic [ref=f189e663]:
+                            - generic [ref=f189e664]: obsidian meaning
+                            - generic [ref=f189e672]: +22%
+                        - link "obsidian app +83%" [ref=f189e673] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20app&geo=ALL
+                          - generic [ref=f189e674]:
+                            - generic [ref=f189e675]: obsidian app
+                            - generic [ref=f189e683]: +83%
+                        - link "obsidian sync +82%" [ref=f189e684] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20sync&geo=ALL
+                          - generic [ref=f189e685]:
+                            - generic [ref=f189e686]: obsidian sync
+                            - generic [ref=f189e694]: +82%
+                        - link "obsidian tutorial +22%" [ref=f189e695] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20tutorial&geo=ALL
+                          - generic [ref=f189e696]:
+                            - generic [ref=f189e697]: obsidian tutorial
+                            - generic [ref=f189e705]: +22%
+                        - link "obsidian man +129%" [ref=f189e706] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20man&geo=ALL
+                          - generic [ref=f189e707]:
+                            - generic [ref=f189e708]: obsidian man
+                            - generic [ref=f189e716]: +129%
+                        - link "obsidian claude +4493%" [ref=f189e717] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20claude&geo=ALL
+                          - generic [ref=f189e718]:
+                            - generic [ref=f189e719]: obsidian claude
+                            - generic [ref=f189e727]: +4493%
+                        - link "obsidian swing +99X+" [ref=f189e728] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20swing&geo=ALL
+                          - generic [ref=f189e729]:
+                            - generic [ref=f189e730]: obsidian swing
+                            - generic [ref=f189e738]: +99X+
+                        - link "obsidian 9 suppressor +125%" [ref=f189e739] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%209%20suppressor&geo=ALL
+                          - generic [ref=f189e740]:
+                            - generic [ref=f189e741]: obsidian 9 suppressor
+                            - generic [ref=f189e749]: +125%
+                        - link "obsidian vault +311%" [ref=f189e750] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20vault&geo=ALL
+                          - generic [ref=f189e751]:
+                            - generic [ref=f189e752]: obsidian vault
+                            - generic [ref=f189e760]: +311%
+                        - link "obsidian extensions +233%" [ref=f189e761] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20extensions&geo=ALL
+                          - generic [ref=f189e762]:
+                            - generic [ref=f189e763]: obsidian extensions
+                            - generic [ref=f189e771]: +233%
+                        - link "obsidian editor +48%" [ref=f189e772] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=obsidian%20editor&geo=ALL
+                          - generic [ref=f189e773]:
+                            - generic [ref=f189e774]: obsidian editor
+                            - generic [ref=f189e782]: +48%
+                      - generic [ref=f189e783]:
+                        - generic [ref=f189e784]: Page 1 of 15
+                        - generic [ref=f189e785] [cursor=pointer]:
+                          - generic [ref=f189e786]: Next
+                          - img [ref=f189e787]
+              - contentinfo [ref=f189e789]:
+                - paragraph [ref=f189e790]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f188e39]:
+          - list "유용한 링크" [ref=f188e41]:
+            - listitem [ref=f188e42]:
+              - link "쿠키 설정" [ref=f188e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f188e44]:
+              - link "법률 정보" [ref=f188e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f188e46]:
+              - link "문의하기" [ref=f188e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f188e48] [cursor=pointer]
+        - contentinfo [ref=f188e53]:
+          - generic [ref=f188e54]:
+            - generic [ref=f188e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f188e56]
+              - paragraph [ref=f188e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f188e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f188e59]:
+              - generic [ref=f188e60]:
+                - paragraph [ref=f188e61]: Semrush
+                - list [ref=f188e62]:
+                  - listitem [ref=f188e63]:
+                    - link "Semrush One" [ref=f188e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f188e65]:
+                    - link "기능" [ref=f188e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f188e67]:
+                    - link "가격" [ref=f188e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f188e69]:
+                    - link "Semrush 비교" [ref=f188e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f188e71]:
+                    - link "성공사례" [ref=f188e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f188e73]:
+                    - link "통계 자료 및 수치" [ref=f188e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f188e75]:
+                    - link "제휴 프로그램" [ref=f188e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f188e77]:
+                - paragraph [ref=f188e78]: 추가 도구
+                - list [ref=f188e79]:
+                  - listitem [ref=f188e80]:
+                    - link "엔터프라이즈 SEO" [ref=f188e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f188e82]:
+                    - link "엔터프라이즈 AIO" [ref=f188e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f188e84]:
+                    - link "엔터프라이즈 SI" [ref=f188e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f188e86]:
+                    - link "Insights24" [ref=f188e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f188e88]:
+                    - link "Mfour" [ref=f188e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f188e90]:
+                    - link "App Center" [ref=f188e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f188e92]:
+                    - link "상위 웹사이트" [ref=f188e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f188e94]:
+                    - link "무료 도구" [ref=f188e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f188e96]:
+                    - link "Sensor" [ref=f188e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f188e98]:
+                - paragraph [ref=f188e99]: 회사
+                - list [ref=f188e100]:
+                  - listitem [ref=f188e101]:
+                    - link "회사 정보" [ref=f188e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f188e103]:
+                    - link "뉴스" [ref=f188e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f188e105]:
+                    - link "지원 가능 직무" [ref=f188e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f188e107]:
+                    - link "파트너" [ref=f188e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f188e109]:
+                    - link "Semrush Select" [ref=f188e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f188e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f188e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f188e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f188e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f188e115]:
+                    - link "문의하기" [ref=f188e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f188e117]:
+                - generic [ref=f188e118]:
+                  - paragraph [ref=f188e119]: 지원
+                  - list [ref=f188e120]:
+                    - listitem [ref=f188e121]:
+                      - link "지식 베이스" [ref=f188e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f188e123]:
+                      - link "아카데미" [ref=f188e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f188e125]:
+                      - link "Semrush API" [ref=f188e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f188e127]:
+                  - paragraph [ref=f188e128]: 업계 뉴스
+                  - list [ref=f188e129]:
+                    - listitem [ref=f188e130]:
+                      - link "Semrush 블로그" [ref=f188e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f188e132]:
+                      - link "웨비나" [ref=f188e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f188e134]:
+                      - link "앰배서더 프로그램" [ref=f188e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f188e136]:
+              - list [ref=f188e137]:
+                - listitem [ref=f188e138]:
+                  - link "Semrush linkedin" [ref=f188e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f188e140]:
+                  - link "Semrush instagram" [ref=f188e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f188e142]:
+                  - link "Semrush tiktok" [ref=f188e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f188e144]:
+                  - link "Semrush youtube" [ref=f188e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f188e146]:
+                  - link "Semrush facebook" [ref=f188e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f188e148]:
+                  - link "Semrush twitter" [ref=f188e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f188e150]:
+                - link "Adobe" [ref=f188e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f188e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f188e154]:
+              - listitem [ref=f188e155]:
+                - link "개인정보처리방침" [ref=f188e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f188e157]:
+                - link "서비스 약관" [ref=f188e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f188e159]:
+                - link "쿠키 설정" [ref=f188e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f188e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f188e164]:
+    
+  - button "Open Intercom Messenger" [ref=f188e165] [cursor=pointer]:
+    - img [ref=f188e167]
+    - generic:
+      - img

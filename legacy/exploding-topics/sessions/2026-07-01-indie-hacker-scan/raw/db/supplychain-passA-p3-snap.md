@@ -1,0 +1,820 @@
+- generic [active] [ref=f902e1]:
+  - generic [ref=f902e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f902e4]
+    - generic [ref=f902e5]:
+      - main [ref=f902e6]:
+        - generic [ref=f902e8]:
+          - generic [ref=f902e10]:
+            - generic [ref=f902e11]:
+              - link "Go to Semrush home" [ref=f902e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f902e13]
+              - navigation [ref=f902e15]:
+                - link "My apps" [ref=f902e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f902e18]: My apps
+                - link "Store" [ref=f902e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f902e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f902e22]:
+              - link "Exploding Topics" [ref=f902e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f902e25]: Exploding Topics
+            - generic [ref=f902e26]:
+              - link "User manual" [ref=f902e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f902e28]:
+                  - img
+                  - generic [ref=f902e29]: User manual
+              - button "Send feedback" [ref=f902e30] [cursor=pointer]:
+                - generic [ref=f902e31]:
+                  - img
+                  - generic [ref=f902e32]: Send feedback
+              - button "Open the app settings menu" [ref=f902e33] [cursor=pointer]:
+                - img [ref=f902e35]
+          - iframe [ref=f902e38]:
+            - generic [ref=f903e81]:
+              - generic [ref=f903e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f903e83]:
+                  - link [ref=f903e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f903e85]
+                  - link "Dashboard" [ref=f903e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f903e105]
+                    - generic [ref=f903e109]: Dashboard
+                  - link "Trend Tracking" [ref=f903e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f903e112]
+                    - generic [ref=f903e120]: Trend Tracking
+                  - link "Trends Database" [ref=f903e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f903e123]
+                    - generic [ref=f903e128]: Trends Database
+                    - img [ref=f903e129]
+                  - link "TikTok Insights BETA" [ref=f903e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f903e133]
+                    - generic [ref=f903e137]: TikTok Insights
+                    - generic [ref=f903e138]: BETA
+                  - link "Trend Analysis" [ref=f903e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f903e141]
+                    - generic [ref=f903e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f903e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f903e148]
+                    - generic [ref=f903e151]: Trending Startups
+                  - link "Trending Products" [ref=f903e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f903e154]
+                    - generic [ref=f903e161]: Trending Products
+                  - link "Meta Trends" [ref=f903e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f903e164]
+                    - generic [ref=f903e168]: Meta Trends
+                  - link "Reports Library" [ref=f903e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f903e171]
+                    - generic [ref=f903e178]: Reports Library
+                  - link "API Access" [ref=f903e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f903e181]
+                    - generic [ref=f903e185]: API Access
+              - generic [ref=f903e186]:
+                - generic [ref=f903e187]:
+                  - link "Database" [ref=f903e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f903e189]: /
+                  - generic [ref=f903e190]: Supply Chain & Logistics
+                - generic [ref=f903e191]:
+                  - generic [ref=f903e192]: Supply Chain & Logistics Topics
+                  - button "Export Trend Data to CSV" [ref=f903e194] [cursor=pointer]:
+                    - img [ref=f903e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f903e199]:
+                  - generic [ref=f903e200]:
+                    - generic [ref=f903e201]: Sort By
+                    - generic [ref=f903e206] [cursor=pointer]:
+                      - generic [ref=f903e207]: Growth
+                      - img [ref=f903e208]
+                  - generic [ref=f903e210]:
+                    - generic [ref=f903e211]: Timeframe
+                    - generic [ref=f903e216] [cursor=pointer]:
+                      - generic [ref=f903e217]: 5 years
+                      - img [ref=f903e218]
+                  - generic [ref=f903e220]:
+                    - generic [ref=f903e221]: Growth
+                    - generic [ref=f903e226] [cursor=pointer]:
+                      - generic [ref=f903e227]: exploding
+                      - img [ref=f903e228]
+                  - generic [ref=f903e230]:
+                    - generic [ref=f903e231]: Type
+                    - generic [ref=f903e236] [cursor=pointer]:
+                      - generic [ref=f903e237]: brands
+                      - img [ref=f903e238]
+                  - generic [ref=f903e240]:
+                    - generic [ref=f903e241]: Volatility
+                    - generic [ref=f903e246] [cursor=pointer]:
+                      - generic [ref=f903e247]: Volatile + Stable
+                      - img [ref=f903e248]
+                - generic [ref=f903e251]:
+                  - link "Clickship 27.1K Volume +400% Growth Innovative and easy-to-use shipping solution designed for eCommerce professionals. It helps manage the shipping and fulfillment process for eCommerce stores and offers exclusive discounted carrier rates, allowing users to import orders from any platform using a CSV file, thereby streamlining the shipping process and potentially saving on shipping costs. Clickship is primarily targeted at eCommerce businesses looking to optimize their shipping operations and reduce costs. Track Topic" [ref=f903e1154] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clickship
+                    - link "Clickship 27.1K Volume +400% Growth Innovative and easy-to-use shipping solution designed for eCommerce professionals. It helps manage the shipping and fulfillment process for eCommerce stores and offers exclusive discounted carrier rates, allowing users to import orders from any platform using a CSV file, thereby streamlining the shipping process and potentially saving on shipping costs. Clickship is primarily targeted at eCommerce businesses looking to optimize their shipping operations and reduce costs. Track Topic" [ref=f903e1155]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clickship
+                      - generic [ref=f903e1156]:
+                        - generic [ref=f903e1157]:
+                          - generic [ref=f903e1159]: Clickship
+                          - generic [ref=f903e1162]:
+                            - generic [ref=f903e1163]:
+                              - generic [ref=f903e1164]: 27.1K
+                              - generic [ref=f903e1165]: Volume
+                            - generic [ref=f903e1166]:
+                              - generic [ref=f903e1167]: +400%
+                              - generic [ref=f903e1168]: Growth
+                        - generic [ref=f903e1172]:
+                          - generic [ref=f903e1173]: Innovative and easy-to-use shipping solution designed for eCommerce professionals. It helps manage the shipping and fulfillment process for eCommerce stores and offers exclusive discounted carrier rates, allowing users to import orders from any platform using a CSV file, thereby streamlining the shipping process and potentially saving on shipping costs. Clickship is primarily targeted at eCommerce businesses looking to optimize their shipping operations and reduce costs.
+                          - generic [ref=f903e1177]: Track Topic
+                  - link "Sensible Weather 880 Volume +388% Growth Climate technology company focused on making weather unpredictability more manageable. It offers a product called the Weather Guarantee, which provides protection against adverse weather conditions, helping individuals and businesses plan their activities with greater confidence. Sensible Weather primarily serves businesses and individuals looking to mitigate the risks associated with unpredictable weather. Track Topic" [ref=f903e1178] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sensible-weather
+                    - link "Sensible Weather 880 Volume +388% Growth Climate technology company focused on making weather unpredictability more manageable. It offers a product called the Weather Guarantee, which provides protection against adverse weather conditions, helping individuals and businesses plan their activities with greater confidence. Sensible Weather primarily serves businesses and individuals looking to mitigate the risks associated with unpredictable weather. Track Topic" [ref=f903e1179]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sensible-weather
+                      - generic [ref=f903e1180]:
+                        - generic [ref=f903e1181]:
+                          - generic [ref=f903e1183]: Sensible Weather
+                          - generic [ref=f903e1186]:
+                            - generic [ref=f903e1187]:
+                              - generic [ref=f903e1188]: "880"
+                              - generic [ref=f903e1189]: Volume
+                            - generic [ref=f903e1190]:
+                              - generic [ref=f903e1191]: +388%
+                              - generic [ref=f903e1192]: Growth
+                        - generic [ref=f903e1196]:
+                          - generic [ref=f903e1197]: Climate technology company focused on making weather unpredictability more manageable. It offers a product called the Weather Guarantee, which provides protection against adverse weather conditions, helping individuals and businesses plan their activities with greater confidence. Sensible Weather primarily serves businesses and individuals looking to mitigate the risks associated with unpredictable weather.
+                          - generic [ref=f903e1201]: Track Topic
+                  - link "erpnext 90.5K Volume +387% Growth Open-source Enterprise Resource Planning (ERP) software designed to help businesses manage various functions such as accounting, inventory, sales, purchasing, and human resources. ERPNext is built on the Frappe framework and offers a range of customizable modules to cover different business needs, making it suitable for small and medium-sized enterprises (SMEs). The software is particularly beneficial for businesses seeking a flexible, user-friendly solution to streamline operations and improve efficiency. Track Topic" [ref=f903e1202] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/erpnext
+                    - link "erpnext 90.5K Volume +387% Growth Open-source Enterprise Resource Planning (ERP) software designed to help businesses manage various functions such as accounting, inventory, sales, purchasing, and human resources. ERPNext is built on the Frappe framework and offers a range of customizable modules to cover different business needs, making it suitable for small and medium-sized enterprises (SMEs). The software is particularly beneficial for businesses seeking a flexible, user-friendly solution to streamline operations and improve efficiency. Track Topic" [ref=f903e1203]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/erpnext
+                      - generic [ref=f903e1204]:
+                        - generic [ref=f903e1205]:
+                          - generic [ref=f903e1207]: erpnext
+                          - generic [ref=f903e1210]:
+                            - generic [ref=f903e1211]:
+                              - generic [ref=f903e1212]: 90.5K
+                              - generic [ref=f903e1213]: Volume
+                            - generic [ref=f903e1214]:
+                              - generic [ref=f903e1215]: +387%
+                              - generic [ref=f903e1216]: Growth
+                        - generic [ref=f903e1220]:
+                          - generic [ref=f903e1221]: Open-source Enterprise Resource Planning (ERP) software designed to help businesses manage various functions such as accounting, inventory, sales, purchasing, and human resources. ERPNext is built on the Frappe framework and offers a range of customizable modules to cover different business needs, making it suitable for small and medium-sized enterprises (SMEs). The software is particularly beneficial for businesses seeking a flexible, user-friendly solution to streamline operations and improve efficiency.
+                          - generic [ref=f903e1225]: Track Topic
+                  - link "ShipBob 27.1K Volume +379% Growth Global omnifulfillment platform that supports thousands of ecommerce brands by providing logistics and fulfillment services. ShipBob operates a network of over 50 fulfillment centers across multiple countries, offering efficient inventory management, order processing, and shipping solutions. The platform primarily benefits ecommerce businesses looking to streamline their fulfillment operations and improve delivery times. Track Topic" [ref=f903e1226] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shipbob
+                    - link "ShipBob 27.1K Volume +379% Growth Global omnifulfillment platform that supports thousands of ecommerce brands by providing logistics and fulfillment services. ShipBob operates a network of over 50 fulfillment centers across multiple countries, offering efficient inventory management, order processing, and shipping solutions. The platform primarily benefits ecommerce businesses looking to streamline their fulfillment operations and improve delivery times. Track Topic" [ref=f903e1227]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shipbob
+                      - generic [ref=f903e1228]:
+                        - generic [ref=f903e1229]:
+                          - generic [ref=f903e1231]: ShipBob
+                          - generic [ref=f903e1234]:
+                            - generic [ref=f903e1235]:
+                              - generic [ref=f903e1236]: 27.1K
+                              - generic [ref=f903e1237]: Volume
+                            - generic [ref=f903e1238]:
+                              - generic [ref=f903e1239]: +379%
+                              - generic [ref=f903e1240]: Growth
+                        - generic [ref=f903e1244]:
+                          - generic [ref=f903e1245]: Global omnifulfillment platform that supports thousands of ecommerce brands by providing logistics and fulfillment services. ShipBob operates a network of over 50 fulfillment centers across multiple countries, offering efficient inventory management, order processing, and shipping solutions. The platform primarily benefits ecommerce businesses looking to streamline their fulfillment operations and improve delivery times.
+                          - generic [ref=f903e1249]: Track Topic
+                  - link "serenelife 3.6K Volume +371% Growth Serenelife is a company that designs products aimed at creating a more comfortable living space, both indoors and outdoors. The company offers a wide range of products, including electronics, indoor and outdoor items, and baby needs, emphasizing innovative lifestyle solutions and effortless shopping experiences. Serenelife primarily targets consumers looking for convenient and innovative home and lifestyle products, with a focus on enhancing comfort and ease of use. Track Topic" [ref=f903e1250] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/serenelife
+                    - link "serenelife 3.6K Volume +371% Growth Serenelife is a company that designs products aimed at creating a more comfortable living space, both indoors and outdoors. The company offers a wide range of products, including electronics, indoor and outdoor items, and baby needs, emphasizing innovative lifestyle solutions and effortless shopping experiences. Serenelife primarily targets consumers looking for convenient and innovative home and lifestyle products, with a focus on enhancing comfort and ease of use. Track Topic" [ref=f903e1251]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/serenelife
+                      - generic [ref=f903e1252]:
+                        - generic [ref=f903e1253]:
+                          - generic [ref=f903e1255]: serenelife
+                          - generic [ref=f903e1258]:
+                            - generic [ref=f903e1259]:
+                              - generic [ref=f903e1260]: 3.6K
+                              - generic [ref=f903e1261]: Volume
+                            - generic [ref=f903e1262]:
+                              - generic [ref=f903e1263]: +371%
+                              - generic [ref=f903e1264]: Growth
+                        - generic [ref=f903e1268]:
+                          - generic [ref=f903e1269]: Serenelife is a company that designs products aimed at creating a more comfortable living space, both indoors and outdoors. The company offers a wide range of products, including electronics, indoor and outdoor items, and baby needs, emphasizing innovative lifestyle solutions and effortless shopping experiences. Serenelife primarily targets consumers looking for convenient and innovative home and lifestyle products, with a focus on enhancing comfort and ease of use.
+                          - generic [ref=f903e1273]: Track Topic
+                  - link "Field complete 170 Volume +362% Growth Field Complete is a software company that provides free software solutions for field service companies to enhance their operations and profitability. The software is designed to assist home services management by offering tools that streamline tasks and improve efficiency. Field Complete primarily targets field service businesses looking to optimize their workflow and increase profitability. Track Topic" [ref=f903e1274] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/field-complete
+                    - link "Field complete 170 Volume +362% Growth Field Complete is a software company that provides free software solutions for field service companies to enhance their operations and profitability. The software is designed to assist home services management by offering tools that streamline tasks and improve efficiency. Field Complete primarily targets field service businesses looking to optimize their workflow and increase profitability. Track Topic" [ref=f903e1275]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/field-complete
+                      - generic [ref=f903e1276]:
+                        - generic [ref=f903e1277]:
+                          - generic [ref=f903e1279]: Field complete
+                          - generic [ref=f903e1282]:
+                            - generic [ref=f903e1283]:
+                              - generic [ref=f903e1284]: "170"
+                              - generic [ref=f903e1285]: Volume
+                            - generic [ref=f903e1286]:
+                              - generic [ref=f903e1287]: +362%
+                              - generic [ref=f903e1288]: Growth
+                        - generic [ref=f903e1292]:
+                          - generic [ref=f903e1293]: Field Complete is a software company that provides free software solutions for field service companies to enhance their operations and profitability. The software is designed to assist home services management by offering tools that streamline tasks and improve efficiency. Field Complete primarily targets field service businesses looking to optimize their workflow and increase profitability.
+                          - generic [ref=f903e1297]: Track Topic
+                  - link "odoo 1.22M Volume +356% Growth Open-source suite of business applications that covers various business needs such as CRM, e-commerce, accounting, inventory, point of sale, and project management. It is designed to be highly modular, allowing businesses to start with a few modules and add more as their needs grow, known for its flexibility and user-friendly interface. Odoo primarily targets small to medium-sized enterprises looking for an integrated and customizable business management solution. Track Topic" [ref=f903e1298] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/odoo
+                    - link "odoo 1.22M Volume +356% Growth Open-source suite of business applications that covers various business needs such as CRM, e-commerce, accounting, inventory, point of sale, and project management. It is designed to be highly modular, allowing businesses to start with a few modules and add more as their needs grow, known for its flexibility and user-friendly interface. Odoo primarily targets small to medium-sized enterprises looking for an integrated and customizable business management solution. Track Topic" [ref=f903e1299]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/odoo
+                      - generic [ref=f903e1300]:
+                        - generic [ref=f903e1301]:
+                          - generic [ref=f903e1303]: odoo
+                          - generic [ref=f903e1306]:
+                            - generic [ref=f903e1307]:
+                              - generic [ref=f903e1308]: 1.22M
+                              - generic [ref=f903e1309]: Volume
+                            - generic [ref=f903e1310]:
+                              - generic [ref=f903e1311]: +356%
+                              - generic [ref=f903e1312]: Growth
+                        - generic [ref=f903e1316]:
+                          - generic [ref=f903e1317]: Open-source suite of business applications that covers various business needs such as CRM, e-commerce, accounting, inventory, point of sale, and project management. It is designed to be highly modular, allowing businesses to start with a few modules and add more as their needs grow, known for its flexibility and user-friendly interface. Odoo primarily targets small to medium-sized enterprises looking for an integrated and customizable business management solution.
+                          - generic [ref=f903e1321]: Track Topic
+                  - link "Scandit 12.1K Volume +355% Growth Company specializing in cloud-based enterprise mobility and data capture platforms for smart devices. Scandit differentiates itself through its proprietary computer vision, machine learning, and augmented reality technologies, making it a leader in mobile image processing and the Internet of Things (IoT). The company's solutions are primarily targeted at enterprises seeking advanced data capture and mobility solutions to enhance operational efficiency. Track Topic" [ref=f903e1322] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scandit
+                    - link "Scandit 12.1K Volume +355% Growth Company specializing in cloud-based enterprise mobility and data capture platforms for smart devices. Scandit differentiates itself through its proprietary computer vision, machine learning, and augmented reality technologies, making it a leader in mobile image processing and the Internet of Things (IoT). The company's solutions are primarily targeted at enterprises seeking advanced data capture and mobility solutions to enhance operational efficiency. Track Topic" [ref=f903e1323]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scandit
+                      - generic [ref=f903e1324]:
+                        - generic [ref=f903e1325]:
+                          - generic [ref=f903e1327]: Scandit
+                          - generic [ref=f903e1330]:
+                            - generic [ref=f903e1331]:
+                              - generic [ref=f903e1332]: 12.1K
+                              - generic [ref=f903e1333]: Volume
+                            - generic [ref=f903e1334]:
+                              - generic [ref=f903e1335]: +355%
+                              - generic [ref=f903e1336]: Growth
+                        - generic [ref=f903e1340]:
+                          - generic [ref=f903e1341]: Company specializing in cloud-based enterprise mobility and data capture platforms for smart devices. Scandit differentiates itself through its proprietary computer vision, machine learning, and augmented reality technologies, making it a leader in mobile image processing and the Internet of Things (IoT). The company's solutions are primarily targeted at enterprises seeking advanced data capture and mobility solutions to enhance operational efficiency.
+                          - generic [ref=f903e1345]: Track Topic
+                  - link "FreightWaves 22.2K Volume +350% Growth A fast-growing enterprise SaaS company that provides data and analytics for the global freight market. Founded in 2016, it is the leading supply chain intelligence platform, used by over one million professionals and more than 500 global enterprises, offering insights and analytics to help businesses make informed decisions in the freight and logistics industry. FreightWaves primarily serves professionals and enterprises in the freight and logistics sector seeking comprehensive data and analytics solutions. Track Topic" [ref=f903e1346] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/freightwaves-inc
+                    - link "FreightWaves 22.2K Volume +350% Growth A fast-growing enterprise SaaS company that provides data and analytics for the global freight market. Founded in 2016, it is the leading supply chain intelligence platform, used by over one million professionals and more than 500 global enterprises, offering insights and analytics to help businesses make informed decisions in the freight and logistics industry. FreightWaves primarily serves professionals and enterprises in the freight and logistics sector seeking comprehensive data and analytics solutions. Track Topic" [ref=f903e1347]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/freightwaves-inc
+                      - generic [ref=f903e1348]:
+                        - generic [ref=f903e1349]:
+                          - generic [ref=f903e1351]: FreightWaves
+                          - generic [ref=f903e1354]:
+                            - generic [ref=f903e1355]:
+                              - generic [ref=f903e1356]: 22.2K
+                              - generic [ref=f903e1357]: Volume
+                            - generic [ref=f903e1358]:
+                              - generic [ref=f903e1359]: +350%
+                              - generic [ref=f903e1360]: Growth
+                        - generic [ref=f903e1364]:
+                          - generic [ref=f903e1365]: A fast-growing enterprise SaaS company that provides data and analytics for the global freight market. Founded in 2016, it is the leading supply chain intelligence platform, used by over one million professionals and more than 500 global enterprises, offering insights and analytics to help businesses make informed decisions in the freight and logistics industry. FreightWaves primarily serves professionals and enterprises in the freight and logistics sector seeking comprehensive data and analytics solutions.
+                          - generic [ref=f903e1369]: Track Topic
+                  - link "Machine eye 170 Volume +350% Growth Intelligent safety system developed by Machine Eye Technology Limited for agricultural and industrial machinery. This system enhances operational safety by acting as a safety net, utilizing advanced technology to prevent accidents and improve overall safety standards in these environments. The primary beneficiaries of this technology are operators and workers in agricultural and industrial sectors who require enhanced safety measures. Track Topic" [ref=f903e1370] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/machine-eye
+                    - link "Machine eye 170 Volume +350% Growth Intelligent safety system developed by Machine Eye Technology Limited for agricultural and industrial machinery. This system enhances operational safety by acting as a safety net, utilizing advanced technology to prevent accidents and improve overall safety standards in these environments. The primary beneficiaries of this technology are operators and workers in agricultural and industrial sectors who require enhanced safety measures. Track Topic" [ref=f903e1371]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/machine-eye
+                      - generic [ref=f903e1372]:
+                        - generic [ref=f903e1373]:
+                          - generic [ref=f903e1375]: Machine eye
+                          - generic [ref=f903e1378]:
+                            - generic [ref=f903e1379]:
+                              - generic [ref=f903e1380]: "170"
+                              - generic [ref=f903e1381]: Volume
+                            - generic [ref=f903e1382]:
+                              - generic [ref=f903e1383]: +350%
+                              - generic [ref=f903e1384]: Growth
+                        - generic [ref=f903e1388]:
+                          - generic [ref=f903e1389]: Intelligent safety system developed by Machine Eye Technology Limited for agricultural and industrial machinery. This system enhances operational safety by acting as a safety net, utilizing advanced technology to prevent accidents and improve overall safety standards in these environments. The primary beneficiaries of this technology are operators and workers in agricultural and industrial sectors who require enhanced safety measures.
+                          - generic [ref=f903e1393]: Track Topic
+                  - link "The crop project 20 Volume +350% Growth Agricultural processing and wholesale company based in New York, dedicated to bringing regenerative crops to the marketplace. The company differentiates itself by acting as a next-generation ingredient supplier, focusing on making regenerative crops useful, which positively impacts water and soil health, farming communities, and consumer health. The Crop Project primarily targets businesses and consumers interested in sustainable and regenerative agricultural products. Track Topic" [ref=f903e1394] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-crop-project
+                    - link "The crop project 20 Volume +350% Growth Agricultural processing and wholesale company based in New York, dedicated to bringing regenerative crops to the marketplace. The company differentiates itself by acting as a next-generation ingredient supplier, focusing on making regenerative crops useful, which positively impacts water and soil health, farming communities, and consumer health. The Crop Project primarily targets businesses and consumers interested in sustainable and regenerative agricultural products. Track Topic" [ref=f903e1395]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-crop-project
+                      - generic [ref=f903e1396]:
+                        - generic [ref=f903e1397]:
+                          - generic [ref=f903e1399]: The crop project
+                          - generic [ref=f903e1402]:
+                            - generic [ref=f903e1403]:
+                              - generic [ref=f903e1404]: "20"
+                              - generic [ref=f903e1405]: Volume
+                            - generic [ref=f903e1406]:
+                              - generic [ref=f903e1407]: +350%
+                              - generic [ref=f903e1408]: Growth
+                        - generic [ref=f903e1412]:
+                          - generic [ref=f903e1413]: Agricultural processing and wholesale company based in New York, dedicated to bringing regenerative crops to the marketplace. The company differentiates itself by acting as a next-generation ingredient supplier, focusing on making regenerative crops useful, which positively impacts water and soil health, farming communities, and consumer health. The Crop Project primarily targets businesses and consumers interested in sustainable and regenerative agricultural products.
+                          - generic [ref=f903e1417]: Track Topic
+                  - link "chainway 2.9K Volume +347% Growth Leading Internet of Things company in China, specializing in RFID and barcode technologies. Founded in 2005, it is recognized as a high-tech enterprise and has received multiple awards for its RFID readers. Chainway primarily serves businesses and industries requiring advanced data collection and identification solutions. Track Topic" [ref=f903e1418] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/chainway
+                    - link "chainway 2.9K Volume +347% Growth Leading Internet of Things company in China, specializing in RFID and barcode technologies. Founded in 2005, it is recognized as a high-tech enterprise and has received multiple awards for its RFID readers. Chainway primarily serves businesses and industries requiring advanced data collection and identification solutions. Track Topic" [ref=f903e1419]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/chainway
+                      - generic [ref=f903e1420]:
+                        - generic [ref=f903e1421]:
+                          - generic [ref=f903e1423]: chainway
+                          - generic [ref=f903e1426]:
+                            - generic [ref=f903e1427]:
+                              - generic [ref=f903e1428]: 2.9K
+                              - generic [ref=f903e1429]: Volume
+                            - generic [ref=f903e1430]:
+                              - generic [ref=f903e1431]: +347%
+                              - generic [ref=f903e1432]: Growth
+                        - generic [ref=f903e1436]:
+                          - generic [ref=f903e1437]: Leading Internet of Things company in China, specializing in RFID and barcode technologies. Founded in 2005, it is recognized as a high-tech enterprise and has received multiple awards for its RFID readers. Chainway primarily serves businesses and industries requiring advanced data collection and identification solutions.
+                          - generic [ref=f903e1441]: Track Topic
+                  - link "The Folklore 880 Volume +345% Growth Company that is leading a global movement for brands, retailers, and service providers to learn, connect, sell, and thrive as a community. The Folklore differentiates itself by focusing on promoting and supporting African and diasporic brands, providing a platform for these brands to reach a wider audience and grow their businesses. The Folklore primarily targets fashion enthusiasts, retailers, and consumers interested in unique, culturally rich products from African and diasporic designers. Track Topic" [ref=f903e1442] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-folklore
+                    - link "The Folklore 880 Volume +345% Growth Company that is leading a global movement for brands, retailers, and service providers to learn, connect, sell, and thrive as a community. The Folklore differentiates itself by focusing on promoting and supporting African and diasporic brands, providing a platform for these brands to reach a wider audience and grow their businesses. The Folklore primarily targets fashion enthusiasts, retailers, and consumers interested in unique, culturally rich products from African and diasporic designers. Track Topic" [ref=f903e1443]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-folklore
+                      - generic [ref=f903e1444]:
+                        - generic [ref=f903e1445]:
+                          - generic [ref=f903e1447]: The Folklore
+                          - generic [ref=f903e1450]:
+                            - generic [ref=f903e1451]:
+                              - generic [ref=f903e1452]: "880"
+                              - generic [ref=f903e1453]: Volume
+                            - generic [ref=f903e1454]:
+                              - generic [ref=f903e1455]: +345%
+                              - generic [ref=f903e1456]: Growth
+                        - generic [ref=f903e1460]:
+                          - generic [ref=f903e1461]: Company that is leading a global movement for brands, retailers, and service providers to learn, connect, sell, and thrive as a community. The Folklore differentiates itself by focusing on promoting and supporting African and diasporic brands, providing a platform for these brands to reach a wider audience and grow their businesses. The Folklore primarily targets fashion enthusiasts, retailers, and consumers interested in unique, culturally rich products from African and diasporic designers.
+                          - generic [ref=f903e1465]: Track Topic
+                  - link "instawork 60.5K Volume +345% Growth Platform designed to create economic opportunities for local businesses and hourly workers around the world. It empowers users to thrive in their careers by providing them with necessary tools and opportunities, differentiating itself through its focus on flexible work arrangements and a user-friendly interface. The primary target demographic includes local businesses in need of temporary staff and hourly workers seeking flexible job opportunities. Track Topic" [ref=f903e1466] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/instawork
+                    - link "instawork 60.5K Volume +345% Growth Platform designed to create economic opportunities for local businesses and hourly workers around the world. It empowers users to thrive in their careers by providing them with necessary tools and opportunities, differentiating itself through its focus on flexible work arrangements and a user-friendly interface. The primary target demographic includes local businesses in need of temporary staff and hourly workers seeking flexible job opportunities. Track Topic" [ref=f903e1467]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/instawork
+                      - generic [ref=f903e1468]:
+                        - generic [ref=f903e1469]:
+                          - generic [ref=f903e1471]: instawork
+                          - generic [ref=f903e1474]:
+                            - generic [ref=f903e1475]:
+                              - generic [ref=f903e1476]: 60.5K
+                              - generic [ref=f903e1477]: Volume
+                            - generic [ref=f903e1478]:
+                              - generic [ref=f903e1479]: +345%
+                              - generic [ref=f903e1480]: Growth
+                        - generic [ref=f903e1484]:
+                          - generic [ref=f903e1485]: Platform designed to create economic opportunities for local businesses and hourly workers around the world. It empowers users to thrive in their careers by providing them with necessary tools and opportunities, differentiating itself through its focus on flexible work arrangements and a user-friendly interface. The primary target demographic includes local businesses in need of temporary staff and hourly workers seeking flexible job opportunities.
+                          - generic [ref=f903e1489]: Track Topic
+                  - link "Parachute Health 27.1K Volume +336% Growth Software company that provides an online ordering platform for medical equipment and supplies. The platform is designed to offer the fastest and most reliable way to order these items, enhancing visibility and efficiency in the ordering process for the DME/HME industry. Parachute Health primarily serves healthcare providers and patients requiring durable medical equipment. Track Topic" [ref=f903e1490] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/parachute-health
+                    - link "Parachute Health 27.1K Volume +336% Growth Software company that provides an online ordering platform for medical equipment and supplies. The platform is designed to offer the fastest and most reliable way to order these items, enhancing visibility and efficiency in the ordering process for the DME/HME industry. Parachute Health primarily serves healthcare providers and patients requiring durable medical equipment. Track Topic" [ref=f903e1491]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/parachute-health
+                      - generic [ref=f903e1492]:
+                        - generic [ref=f903e1493]:
+                          - generic [ref=f903e1495]: Parachute Health
+                          - generic [ref=f903e1498]:
+                            - generic [ref=f903e1499]:
+                              - generic [ref=f903e1500]: 27.1K
+                              - generic [ref=f903e1501]: Volume
+                            - generic [ref=f903e1502]:
+                              - generic [ref=f903e1503]: +336%
+                              - generic [ref=f903e1504]: Growth
+                        - generic [ref=f903e1508]:
+                          - generic [ref=f903e1509]: Software company that provides an online ordering platform for medical equipment and supplies. The platform is designed to offer the fastest and most reliable way to order these items, enhancing visibility and efficiency in the ordering process for the DME/HME industry. Parachute Health primarily serves healthcare providers and patients requiring durable medical equipment.
+                          - generic [ref=f903e1513]: Track Topic
+                  - link "cirium 6.6K Volume +336% Growth Company that provides data and analytics for the aviation and travel industries. Cirium offers services such as flight status information, aircraft fleet data, and market analysis, known for its comprehensive and accurate data sourced from various industry partners and proprietary systems. The primary users of Cirium's services include airlines, airports, travel agencies, and other stakeholders in the aviation and travel sectors. Track Topic" [ref=f903e1514] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cirium
+                    - link "cirium 6.6K Volume +336% Growth Company that provides data and analytics for the aviation and travel industries. Cirium offers services such as flight status information, aircraft fleet data, and market analysis, known for its comprehensive and accurate data sourced from various industry partners and proprietary systems. The primary users of Cirium's services include airlines, airports, travel agencies, and other stakeholders in the aviation and travel sectors. Track Topic" [ref=f903e1515]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cirium
+                      - generic [ref=f903e1516]:
+                        - generic [ref=f903e1517]:
+                          - generic [ref=f903e1519]: cirium
+                          - generic [ref=f903e1522]:
+                            - generic [ref=f903e1523]:
+                              - generic [ref=f903e1524]: 6.6K
+                              - generic [ref=f903e1525]: Volume
+                            - generic [ref=f903e1526]:
+                              - generic [ref=f903e1527]: +336%
+                              - generic [ref=f903e1528]: Growth
+                        - generic [ref=f903e1532]:
+                          - generic [ref=f903e1533]: Company that provides data and analytics for the aviation and travel industries. Cirium offers services such as flight status information, aircraft fleet data, and market analysis, known for its comprehensive and accurate data sourced from various industry partners and proprietary systems. The primary users of Cirium's services include airlines, airports, travel agencies, and other stakeholders in the aviation and travel sectors.
+                          - generic [ref=f903e1537]: Track Topic
+                  - link "Starship Technologies 4.4K Volume +329% Growth An Estonian company specializing in the development of autonomous delivery vehicles. The company aims to enhance the efficiency, convenience, and sustainability of food and package deliveries through the use of its autonomous robots, setting it apart from traditional delivery methods. Starship Technologies primarily serves businesses and consumers looking for innovative and reliable delivery solutions. Track Topic" [ref=f903e1538] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/starship-technologies
+                    - link "Starship Technologies 4.4K Volume +329% Growth An Estonian company specializing in the development of autonomous delivery vehicles. The company aims to enhance the efficiency, convenience, and sustainability of food and package deliveries through the use of its autonomous robots, setting it apart from traditional delivery methods. Starship Technologies primarily serves businesses and consumers looking for innovative and reliable delivery solutions. Track Topic" [ref=f903e1539]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/starship-technologies
+                      - generic [ref=f903e1540]:
+                        - generic [ref=f903e1541]:
+                          - generic [ref=f903e1543]: Starship Technologies
+                          - generic [ref=f903e1546]:
+                            - generic [ref=f903e1547]:
+                              - generic [ref=f903e1548]: 4.4K
+                              - generic [ref=f903e1549]: Volume
+                            - generic [ref=f903e1550]:
+                              - generic [ref=f903e1551]: +329%
+                              - generic [ref=f903e1552]: Growth
+                        - generic [ref=f903e1556]:
+                          - generic [ref=f903e1557]: An Estonian company specializing in the development of autonomous delivery vehicles. The company aims to enhance the efficiency, convenience, and sustainability of food and package deliveries through the use of its autonomous robots, setting it apart from traditional delivery methods. Starship Technologies primarily serves businesses and consumers looking for innovative and reliable delivery solutions.
+                          - generic [ref=f903e1561]: Track Topic
+                  - link "catl 165K Volume +327% Growth Chinese company specializing in the manufacturing of lithium-ion batteries for electric vehicles (EVs) and energy storage systems. Known for its advanced battery technology, CATL supplies batteries to major automakers such as Tesla, BMW, and Volkswagen, contributing significantly to the EV industry. The company's products are primarily targeted at automotive manufacturers and energy storage solution providers. Track Topic" [ref=f903e1562] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/catl
+                    - link "catl 165K Volume +327% Growth Chinese company specializing in the manufacturing of lithium-ion batteries for electric vehicles (EVs) and energy storage systems. Known for its advanced battery technology, CATL supplies batteries to major automakers such as Tesla, BMW, and Volkswagen, contributing significantly to the EV industry. The company's products are primarily targeted at automotive manufacturers and energy storage solution providers. Track Topic" [ref=f903e1563]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/catl
+                      - generic [ref=f903e1564]:
+                        - generic [ref=f903e1565]:
+                          - generic [ref=f903e1567]: catl
+                          - generic [ref=f903e1570]:
+                            - generic [ref=f903e1571]:
+                              - generic [ref=f903e1572]: 165K
+                              - generic [ref=f903e1573]: Volume
+                            - generic [ref=f903e1574]:
+                              - generic [ref=f903e1575]: +327%
+                              - generic [ref=f903e1576]: Growth
+                        - generic [ref=f903e1580]:
+                          - generic [ref=f903e1581]: Chinese company specializing in the manufacturing of lithium-ion batteries for electric vehicles (EVs) and energy storage systems. Known for its advanced battery technology, CATL supplies batteries to major automakers such as Tesla, BMW, and Volkswagen, contributing significantly to the EV industry. The company's products are primarily targeted at automotive manufacturers and energy storage solution providers.
+                          - generic [ref=f903e1585]: Track Topic
+                  - link "Caretaker medical 260 Volume +320% Growth Company that offers VitalStream®, an FDA-approved and clinically-validated wireless, ICU-grade noninvasive hemodynamic and blood pressure monitor. Caretaker Medical differentiates itself by providing a noninvasive solution that delivers continuous, real-time monitoring of vital signs, which is crucial for patient care in critical settings. The primary target demographic includes healthcare providers and medical facilities seeking advanced, reliable monitoring solutions for patient management. Track Topic" [ref=f903e1586] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/caretaker-medical
+                    - link "Caretaker medical 260 Volume +320% Growth Company that offers VitalStream®, an FDA-approved and clinically-validated wireless, ICU-grade noninvasive hemodynamic and blood pressure monitor. Caretaker Medical differentiates itself by providing a noninvasive solution that delivers continuous, real-time monitoring of vital signs, which is crucial for patient care in critical settings. The primary target demographic includes healthcare providers and medical facilities seeking advanced, reliable monitoring solutions for patient management. Track Topic" [ref=f903e1587]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/caretaker-medical
+                      - generic [ref=f903e1588]:
+                        - generic [ref=f903e1589]:
+                          - generic [ref=f903e1591]: Caretaker medical
+                          - generic [ref=f903e1594]:
+                            - generic [ref=f903e1595]:
+                              - generic [ref=f903e1596]: "260"
+                              - generic [ref=f903e1597]: Volume
+                            - generic [ref=f903e1598]:
+                              - generic [ref=f903e1599]: +320%
+                              - generic [ref=f903e1600]: Growth
+                        - generic [ref=f903e1604]:
+                          - generic [ref=f903e1605]: Company that offers VitalStream®, an FDA-approved and clinically-validated wireless, ICU-grade noninvasive hemodynamic and blood pressure monitor. Caretaker Medical differentiates itself by providing a noninvasive solution that delivers continuous, real-time monitoring of vital signs, which is crucial for patient care in critical settings. The primary target demographic includes healthcare providers and medical facilities seeking advanced, reliable monitoring solutions for patient management.
+                          - generic [ref=f903e1609]: Track Topic
+                  - link "Foodics 40.5K Volume +320% Growth Software company based in Riyadh, Saudi Arabia, founded in 2013 by Ahmad Alzaini and Mosab Al Othmani. It provides an all-in-one, cloud-based point-of-sale (POS) and restaurant management solution, offering features such as customer relationship management, payment acceptance, sales and inventory tracking, and integration with third-party apps. Foodics primarily targets restaurant owners and operators seeking comprehensive management tools to streamline their operations and enhance efficiency. Track Topic" [ref=f903e1610] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/foodics
+                    - link "Foodics 40.5K Volume +320% Growth Software company based in Riyadh, Saudi Arabia, founded in 2013 by Ahmad Alzaini and Mosab Al Othmani. It provides an all-in-one, cloud-based point-of-sale (POS) and restaurant management solution, offering features such as customer relationship management, payment acceptance, sales and inventory tracking, and integration with third-party apps. Foodics primarily targets restaurant owners and operators seeking comprehensive management tools to streamline their operations and enhance efficiency. Track Topic" [ref=f903e1611]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/foodics
+                      - generic [ref=f903e1612]:
+                        - generic [ref=f903e1613]:
+                          - generic [ref=f903e1615]: Foodics
+                          - generic [ref=f903e1618]:
+                            - generic [ref=f903e1619]:
+                              - generic [ref=f903e1620]: 40.5K
+                              - generic [ref=f903e1621]: Volume
+                            - generic [ref=f903e1622]:
+                              - generic [ref=f903e1623]: +320%
+                              - generic [ref=f903e1624]: Growth
+                        - generic [ref=f903e1628]:
+                          - generic [ref=f903e1629]: Software company based in Riyadh, Saudi Arabia, founded in 2013 by Ahmad Alzaini and Mosab Al Othmani. It provides an all-in-one, cloud-based point-of-sale (POS) and restaurant management solution, offering features such as customer relationship management, payment acceptance, sales and inventory tracking, and integration with third-party apps. Foodics primarily targets restaurant owners and operators seeking comprehensive management tools to streamline their operations and enhance efficiency.
+                          - generic [ref=f903e1633]: Track Topic
+                  - link "EcoVadis 90.5K Volume +314% Growth Global provider of business sustainability ratings, established in 2007. EcoVadis offers a platform that evaluates the environmental, social, and ethical performance of companies, helping them enhance their sustainability practices and make informed decisions. The service is primarily targeted at businesses seeking to improve their sustainability credentials and transparency. Track Topic" [ref=f903e1634] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ecovadis
+                    - link "EcoVadis 90.5K Volume +314% Growth Global provider of business sustainability ratings, established in 2007. EcoVadis offers a platform that evaluates the environmental, social, and ethical performance of companies, helping them enhance their sustainability practices and make informed decisions. The service is primarily targeted at businesses seeking to improve their sustainability credentials and transparency. Track Topic" [ref=f903e1635]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ecovadis
+                      - generic [ref=f903e1636]:
+                        - generic [ref=f903e1637]:
+                          - generic [ref=f903e1639]: EcoVadis
+                          - generic [ref=f903e1642]:
+                            - generic [ref=f903e1643]:
+                              - generic [ref=f903e1644]: 90.5K
+                              - generic [ref=f903e1645]: Volume
+                            - generic [ref=f903e1646]:
+                              - generic [ref=f903e1647]: +314%
+                              - generic [ref=f903e1648]: Growth
+                        - generic [ref=f903e1652]:
+                          - generic [ref=f903e1653]: Global provider of business sustainability ratings, established in 2007. EcoVadis offers a platform that evaluates the environmental, social, and ethical performance of companies, helping them enhance their sustainability practices and make informed decisions. The service is primarily targeted at businesses seeking to improve their sustainability credentials and transparency.
+                          - generic [ref=f903e1657]: Track Topic
+                  - link "Perfora 74K Volume +313% Growth Dental supply store located in Gurgaon, India, offering a range of oral care products. The brand focuses on elevating everyday oral hygiene with products like electric toothbrushes, teeth whitening pens, toothpastes, and probiotic rinses, all developed with advanced ingredients and technology. Perfora primarily targets individuals seeking practical and precisely designed oral care solutions. Track Topic" [ref=f903e1658] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/perfora
+                    - link "Perfora 74K Volume +313% Growth Dental supply store located in Gurgaon, India, offering a range of oral care products. The brand focuses on elevating everyday oral hygiene with products like electric toothbrushes, teeth whitening pens, toothpastes, and probiotic rinses, all developed with advanced ingredients and technology. Perfora primarily targets individuals seeking practical and precisely designed oral care solutions. Track Topic" [ref=f903e1659]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/perfora
+                      - generic [ref=f903e1660]:
+                        - generic [ref=f903e1661]:
+                          - generic [ref=f903e1663]: Perfora
+                          - generic [ref=f903e1666]:
+                            - generic [ref=f903e1667]:
+                              - generic [ref=f903e1668]: 74K
+                              - generic [ref=f903e1669]: Volume
+                            - generic [ref=f903e1670]:
+                              - generic [ref=f903e1671]: +313%
+                              - generic [ref=f903e1672]: Growth
+                        - generic [ref=f903e1676]:
+                          - generic [ref=f903e1677]: Dental supply store located in Gurgaon, India, offering a range of oral care products. The brand focuses on elevating everyday oral hygiene with products like electric toothbrushes, teeth whitening pens, toothpastes, and probiotic rinses, all developed with advanced ingredients and technology. Perfora primarily targets individuals seeking practical and precisely designed oral care solutions.
+                          - generic [ref=f903e1681]: Track Topic
+                  - link "Leanix 22.2K Volume +306% Growth Enterprise Architecture platform that focuses on the modernization of IT landscapes and continuous business transformation. Leanix offers a data-driven and automated approach, enhanced with AI, to help organizations make informed decisions and collaborate more effectively, differentiating itself through its comprehensive and user-friendly interface. The platform is primarily targeted at large enterprises and IT professionals seeking to optimize their IT infrastructure and drive digital transformation initiatives. Track Topic" [ref=f903e1682] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/leanix
+                    - link "Leanix 22.2K Volume +306% Growth Enterprise Architecture platform that focuses on the modernization of IT landscapes and continuous business transformation. Leanix offers a data-driven and automated approach, enhanced with AI, to help organizations make informed decisions and collaborate more effectively, differentiating itself through its comprehensive and user-friendly interface. The platform is primarily targeted at large enterprises and IT professionals seeking to optimize their IT infrastructure and drive digital transformation initiatives. Track Topic" [ref=f903e1683]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/leanix
+                      - generic [ref=f903e1684]:
+                        - generic [ref=f903e1685]:
+                          - generic [ref=f903e1687]: Leanix
+                          - generic [ref=f903e1690]:
+                            - generic [ref=f903e1691]:
+                              - generic [ref=f903e1692]: 22.2K
+                              - generic [ref=f903e1693]: Volume
+                            - generic [ref=f903e1694]:
+                              - generic [ref=f903e1695]: +306%
+                              - generic [ref=f903e1696]: Growth
+                        - generic [ref=f903e1700]:
+                          - generic [ref=f903e1701]: Enterprise Architecture platform that focuses on the modernization of IT landscapes and continuous business transformation. Leanix offers a data-driven and automated approach, enhanced with AI, to help organizations make informed decisions and collaborate more effectively, differentiating itself through its comprehensive and user-friendly interface. The platform is primarily targeted at large enterprises and IT professionals seeking to optimize their IT infrastructure and drive digital transformation initiatives.
+                          - generic [ref=f903e1705]: Track Topic
+                  - link "Inventec 14.8K Volume +300% Growth A global company that develops, manufactures, processes, and trades IT hardware products. Inventec Corp's product portfolio includes laptops, storage equipment, notebooks, gaming devices, consumer electronics, servers, wireless communication products, and cloud computing solutions, differentiating itself through a diverse range of high-tech offerings. The company primarily targets businesses and consumers seeking advanced and reliable IT hardware solutions. Track Topic" [ref=f903e1706] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/inventec
+                    - link "Inventec 14.8K Volume +300% Growth A global company that develops, manufactures, processes, and trades IT hardware products. Inventec Corp's product portfolio includes laptops, storage equipment, notebooks, gaming devices, consumer electronics, servers, wireless communication products, and cloud computing solutions, differentiating itself through a diverse range of high-tech offerings. The company primarily targets businesses and consumers seeking advanced and reliable IT hardware solutions. Track Topic" [ref=f903e1707]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/inventec
+                      - generic [ref=f903e1708]:
+                        - generic [ref=f903e1709]:
+                          - generic [ref=f903e1711]: Inventec
+                          - generic [ref=f903e1714]:
+                            - generic [ref=f903e1715]:
+                              - generic [ref=f903e1716]: 14.8K
+                              - generic [ref=f903e1717]: Volume
+                            - generic [ref=f903e1718]:
+                              - generic [ref=f903e1719]: +300%
+                              - generic [ref=f903e1720]: Growth
+                        - generic [ref=f903e1724]:
+                          - generic [ref=f903e1725]: A global company that develops, manufactures, processes, and trades IT hardware products. Inventec Corp's product portfolio includes laptops, storage equipment, notebooks, gaming devices, consumer electronics, servers, wireless communication products, and cloud computing solutions, differentiating itself through a diverse range of high-tech offerings. The company primarily targets businesses and consumers seeking advanced and reliable IT hardware solutions.
+                          - generic [ref=f903e1729]: Track Topic
+                  - link "vivosun 40.5K Volume +300% Growth Company specializing in products for indoor gardening and hydroponics. Vivosun offers a variety of items including smart grow systems, grow kits, grow tents, grow lights, climate control equipment, and gardening supplies, focusing on low-environmental-impact designs. The target demographic includes indoor gardeners and hydroponic enthusiasts seeking efficient and sustainable growing solutions. Track Topic" [ref=f903e1730] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vivosun
+                    - link "vivosun 40.5K Volume +300% Growth Company specializing in products for indoor gardening and hydroponics. Vivosun offers a variety of items including smart grow systems, grow kits, grow tents, grow lights, climate control equipment, and gardening supplies, focusing on low-environmental-impact designs. The target demographic includes indoor gardeners and hydroponic enthusiasts seeking efficient and sustainable growing solutions. Track Topic" [ref=f903e1731]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vivosun
+                      - generic [ref=f903e1732]:
+                        - generic [ref=f903e1733]:
+                          - generic [ref=f903e1735]: vivosun
+                          - generic [ref=f903e1738]:
+                            - generic [ref=f903e1739]:
+                              - generic [ref=f903e1740]: 40.5K
+                              - generic [ref=f903e1741]: Volume
+                            - generic [ref=f903e1742]:
+                              - generic [ref=f903e1743]: +300%
+                              - generic [ref=f903e1744]: Growth
+                        - generic [ref=f903e1748]:
+                          - generic [ref=f903e1749]: Company specializing in products for indoor gardening and hydroponics. Vivosun offers a variety of items including smart grow systems, grow kits, grow tents, grow lights, climate control equipment, and gardening supplies, focusing on low-environmental-impact designs. The target demographic includes indoor gardeners and hydroponic enthusiasts seeking efficient and sustainable growing solutions.
+                          - generic [ref=f903e1753]: Track Topic
+                  - link "Knowify 8.1K Volume +293% Growth Construction project management software designed for contractors, providing tools for budgeting, project management, invoicing, and business insights. It differentiates itself by integrating directly with QuickBooks, allowing for seamless job cost tracking and financial management. Knowify is primarily targeted at small to medium-sized construction businesses seeking to streamline their operations and improve project efficiency. Track Topic" [ref=f903e1754] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/knowify
+                    - link "Knowify 8.1K Volume +293% Growth Construction project management software designed for contractors, providing tools for budgeting, project management, invoicing, and business insights. It differentiates itself by integrating directly with QuickBooks, allowing for seamless job cost tracking and financial management. Knowify is primarily targeted at small to medium-sized construction businesses seeking to streamline their operations and improve project efficiency. Track Topic" [ref=f903e1755]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/knowify
+                      - generic [ref=f903e1756]:
+                        - generic [ref=f903e1757]:
+                          - generic [ref=f903e1759]: Knowify
+                          - generic [ref=f903e1762]:
+                            - generic [ref=f903e1763]:
+                              - generic [ref=f903e1764]: 8.1K
+                              - generic [ref=f903e1765]: Volume
+                            - generic [ref=f903e1766]:
+                              - generic [ref=f903e1767]: +293%
+                              - generic [ref=f903e1768]: Growth
+                        - generic [ref=f903e1772]:
+                          - generic [ref=f903e1773]: Construction project management software designed for contractors, providing tools for budgeting, project management, invoicing, and business insights. It differentiates itself by integrating directly with QuickBooks, allowing for seamless job cost tracking and financial management. Knowify is primarily targeted at small to medium-sized construction businesses seeking to streamline their operations and improve project efficiency.
+                          - generic [ref=f903e1777]: Track Topic
+                  - link "EdgeCore 6.6K Volume +290% Growth Company that provides scalable and flexible networking solutions for data centers. Leveraging Software-Defined Networking (SDN) fabric, EdgeCore offers centralized management and optimized traffic flows, along with AI data center solutions such as AI servers, high-capacity switches, and performance-optimizing software. EdgeCore primarily targets data center operators and enterprises seeking advanced networking and AI infrastructure solutions. Track Topic" [ref=f903e1778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/edgecore
+                    - link "EdgeCore 6.6K Volume +290% Growth Company that provides scalable and flexible networking solutions for data centers. Leveraging Software-Defined Networking (SDN) fabric, EdgeCore offers centralized management and optimized traffic flows, along with AI data center solutions such as AI servers, high-capacity switches, and performance-optimizing software. EdgeCore primarily targets data center operators and enterprises seeking advanced networking and AI infrastructure solutions. Track Topic" [ref=f903e1779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/edgecore
+                      - generic [ref=f903e1780]:
+                        - generic [ref=f903e1781]:
+                          - generic [ref=f903e1783]: EdgeCore
+                          - generic [ref=f903e1786]:
+                            - generic [ref=f903e1787]:
+                              - generic [ref=f903e1788]: 6.6K
+                              - generic [ref=f903e1789]: Volume
+                            - generic [ref=f903e1790]:
+                              - generic [ref=f903e1791]: +290%
+                              - generic [ref=f903e1792]: Growth
+                        - generic [ref=f903e1796]:
+                          - generic [ref=f903e1797]: Company that provides scalable and flexible networking solutions for data centers. Leveraging Software-Defined Networking (SDN) fabric, EdgeCore offers centralized management and optimized traffic flows, along with AI data center solutions such as AI servers, high-capacity switches, and performance-optimizing software. EdgeCore primarily targets data center operators and enterprises seeking advanced networking and AI infrastructure solutions.
+                          - generic [ref=f903e1801]: Track Topic
+                  - link "Palantir 1.83M Volume +290% Growth A software company specializing in big data analytics, known for its work with government and commercial clients. It differentiates itself through platforms like Gotham and Foundry, which provide comprehensive data integration and analysis capabilities. The company primarily serves government agencies, financial institutions, and large enterprises seeking advanced data solutions. Track Topic" [ref=f903e1802] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/palantir-3zGQ9Weq
+                    - link "Palantir 1.83M Volume +290% Growth A software company specializing in big data analytics, known for its work with government and commercial clients. It differentiates itself through platforms like Gotham and Foundry, which provide comprehensive data integration and analysis capabilities. The company primarily serves government agencies, financial institutions, and large enterprises seeking advanced data solutions. Track Topic" [ref=f903e1803]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/palantir-3zGQ9Weq
+                      - generic [ref=f903e1804]:
+                        - generic [ref=f903e1805]:
+                          - generic [ref=f903e1807]: Palantir
+                          - generic [ref=f903e1810]:
+                            - generic [ref=f903e1811]:
+                              - generic [ref=f903e1812]: 1.83M
+                              - generic [ref=f903e1813]: Volume
+                            - generic [ref=f903e1814]:
+                              - generic [ref=f903e1815]: +290%
+                              - generic [ref=f903e1816]: Growth
+                        - generic [ref=f903e1820]:
+                          - generic [ref=f903e1821]: A software company specializing in big data analytics, known for its work with government and commercial clients. It differentiates itself through platforms like Gotham and Foundry, which provide comprehensive data integration and analysis capabilities. The company primarily serves government agencies, financial institutions, and large enterprises seeking advanced data solutions.
+                          - generic [ref=f903e1825]: Track Topic
+                  - link "The pure option 30 Volume +288% Growth Concept in Knockout.js, a JavaScript library, referring to 'pure computed observables'. Introduced in Knockout 3.2.0, pure computed observables provide performance and memory benefits over regular computed observables by automatically managing dependencies and disposing of unused subscriptions. This feature is particularly beneficial for developers looking to optimize the performance of their Knockout.js applications. Track Topic" [ref=f903e1826] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-pure-option
+                    - link "The pure option 30 Volume +288% Growth Concept in Knockout.js, a JavaScript library, referring to 'pure computed observables'. Introduced in Knockout 3.2.0, pure computed observables provide performance and memory benefits over regular computed observables by automatically managing dependencies and disposing of unused subscriptions. This feature is particularly beneficial for developers looking to optimize the performance of their Knockout.js applications. Track Topic" [ref=f903e1827]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-pure-option
+                      - generic [ref=f903e1828]:
+                        - generic [ref=f903e1829]:
+                          - generic [ref=f903e1831]: The pure option
+                          - generic [ref=f903e1834]:
+                            - generic [ref=f903e1835]:
+                              - generic [ref=f903e1836]: "30"
+                              - generic [ref=f903e1837]: Volume
+                            - generic [ref=f903e1838]:
+                              - generic [ref=f903e1839]: +288%
+                              - generic [ref=f903e1840]: Growth
+                        - generic [ref=f903e1844]:
+                          - generic [ref=f903e1845]: Concept in Knockout.js, a JavaScript library, referring to 'pure computed observables'. Introduced in Knockout 3.2.0, pure computed observables provide performance and memory benefits over regular computed observables by automatically managing dependencies and disposing of unused subscriptions. This feature is particularly beneficial for developers looking to optimize the performance of their Knockout.js applications.
+                          - generic [ref=f903e1849]: Track Topic
+                  - link "Element 6 4.4K Volume +287% Growth Element Six is a company specializing in the development and production of synthetic diamond and supermaterials for industrial applications. The company differentiates itself by leveraging advanced material science to create high-performance solutions for industries such as mining, machining, and electronics, offering superior hardness, thermal conductivity, and wear resistance. Element Six primarily serves industrial sectors that require cutting-edge materials for enhanced performance and efficiency. Track Topic" [ref=f903e1850] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/element-6
+                    - link "Element 6 4.4K Volume +287% Growth Element Six is a company specializing in the development and production of synthetic diamond and supermaterials for industrial applications. The company differentiates itself by leveraging advanced material science to create high-performance solutions for industries such as mining, machining, and electronics, offering superior hardness, thermal conductivity, and wear resistance. Element Six primarily serves industrial sectors that require cutting-edge materials for enhanced performance and efficiency. Track Topic" [ref=f903e1851]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/element-6
+                      - generic [ref=f903e1852]:
+                        - generic [ref=f903e1853]:
+                          - generic [ref=f903e1855]: Element 6
+                          - generic [ref=f903e1858]:
+                            - generic [ref=f903e1859]:
+                              - generic [ref=f903e1860]: 4.4K
+                              - generic [ref=f903e1861]: Volume
+                            - generic [ref=f903e1862]:
+                              - generic [ref=f903e1863]: +287%
+                              - generic [ref=f903e1864]: Growth
+                        - generic [ref=f903e1868]:
+                          - generic [ref=f903e1869]: Element Six is a company specializing in the development and production of synthetic diamond and supermaterials for industrial applications. The company differentiates itself by leveraging advanced material science to create high-performance solutions for industries such as mining, machining, and electronics, offering superior hardness, thermal conductivity, and wear resistance. Element Six primarily serves industrial sectors that require cutting-edge materials for enhanced performance and efficiency.
+                          - generic [ref=f903e1873]: Track Topic
+                - generic [ref=f903e1875]:
+                  - link [ref=f903e1876] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f903e1877]
+                  - link "1" [ref=f903e1879] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-exploding-topics-by-growth?brands=true
+                  - link "2" [ref=f903e1880] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-exploding-topics-by-growth?page=2&brands=true
+                  - generic [ref=f903e1881] [cursor=pointer]: "3"
+                  - link "4" [ref=f903e1882] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-exploding-topics-by-growth?page=4&brands=true
+                  - link "5" [ref=f903e1883] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-exploding-topics-by-growth?page=5&brands=true
+                  - link [ref=f903e1884] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-exploding-topics-by-growth?page=4&brands=true
+                    - img [ref=f903e1885]
+              - contentinfo [ref=f903e1152]:
+                - paragraph [ref=f903e1153]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f902e39]:
+          - list "유용한 링크" [ref=f902e41]:
+            - listitem [ref=f902e42]:
+              - link "쿠키 설정" [ref=f902e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f902e44]:
+              - link "법률 정보" [ref=f902e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f902e46]:
+              - link "문의하기" [ref=f902e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f902e48] [cursor=pointer]
+        - contentinfo [ref=f902e53]:
+          - generic [ref=f902e54]:
+            - generic [ref=f902e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f902e56]
+              - paragraph [ref=f902e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f902e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f902e59]:
+              - generic [ref=f902e60]:
+                - paragraph [ref=f902e61]: Semrush
+                - list [ref=f902e62]:
+                  - listitem [ref=f902e63]:
+                    - link "Semrush One" [ref=f902e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f902e65]:
+                    - link "기능" [ref=f902e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f902e67]:
+                    - link "가격" [ref=f902e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f902e69]:
+                    - link "Semrush 비교" [ref=f902e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f902e71]:
+                    - link "성공사례" [ref=f902e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f902e73]:
+                    - link "통계 자료 및 수치" [ref=f902e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f902e75]:
+                    - link "제휴 프로그램" [ref=f902e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f902e77]:
+                - paragraph [ref=f902e78]: 추가 도구
+                - list [ref=f902e79]:
+                  - listitem [ref=f902e80]:
+                    - link "엔터프라이즈 SEO" [ref=f902e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f902e82]:
+                    - link "엔터프라이즈 AIO" [ref=f902e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f902e84]:
+                    - link "엔터프라이즈 SI" [ref=f902e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f902e86]:
+                    - link "Insights24" [ref=f902e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f902e88]:
+                    - link "Mfour" [ref=f902e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f902e90]:
+                    - link "App Center" [ref=f902e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f902e92]:
+                    - link "상위 웹사이트" [ref=f902e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f902e94]:
+                    - link "무료 도구" [ref=f902e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f902e96]:
+                    - link "Sensor" [ref=f902e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f902e98]:
+                - paragraph [ref=f902e99]: 회사
+                - list [ref=f902e100]:
+                  - listitem [ref=f902e101]:
+                    - link "회사 정보" [ref=f902e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f902e103]:
+                    - link "뉴스" [ref=f902e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f902e105]:
+                    - link "지원 가능 직무" [ref=f902e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f902e107]:
+                    - link "파트너" [ref=f902e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f902e109]:
+                    - link "Semrush Select" [ref=f902e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f902e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f902e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f902e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f902e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f902e115]:
+                    - link "문의하기" [ref=f902e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f902e117]:
+                - generic [ref=f902e118]:
+                  - paragraph [ref=f902e119]: 지원
+                  - list [ref=f902e120]:
+                    - listitem [ref=f902e121]:
+                      - link "지식 베이스" [ref=f902e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f902e123]:
+                      - link "아카데미" [ref=f902e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f902e125]:
+                      - link "Semrush API" [ref=f902e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f902e127]:
+                  - paragraph [ref=f902e128]: 업계 뉴스
+                  - list [ref=f902e129]:
+                    - listitem [ref=f902e130]:
+                      - link "Semrush 블로그" [ref=f902e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f902e132]:
+                      - link "웨비나" [ref=f902e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f902e134]:
+                      - link "앰배서더 프로그램" [ref=f902e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f902e136]:
+              - list [ref=f902e137]:
+                - listitem [ref=f902e138]:
+                  - link "Semrush linkedin" [ref=f902e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f902e140]:
+                  - link "Semrush instagram" [ref=f902e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f902e142]:
+                  - link "Semrush tiktok" [ref=f902e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f902e144]:
+                  - link "Semrush youtube" [ref=f902e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f902e146]:
+                  - link "Semrush facebook" [ref=f902e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f902e148]:
+                  - link "Semrush twitter" [ref=f902e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f902e150]:
+                - link "Adobe" [ref=f902e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f902e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f902e154]:
+              - listitem [ref=f902e155]:
+                - link "개인정보처리방침" [ref=f902e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f902e157]:
+                - link "서비스 약관" [ref=f902e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f902e159]:
+                - link "쿠키 설정" [ref=f902e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f902e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f902e164]:
+    
+  - button "Open Intercom Messenger" [ref=f902e165] [cursor=pointer]:
+    - img [ref=f902e167]
+    - generic:
+      - img

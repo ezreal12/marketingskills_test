@@ -1,0 +1,813 @@
+- generic [active] [ref=f1068e1]:
+  - generic [ref=f1068e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1068e4]
+    - generic [ref=f1068e5]:
+      - main [ref=f1068e6]:
+        - generic [ref=f1068e8]:
+          - generic [ref=f1068e10]:
+            - generic [ref=f1068e11]:
+              - link "Go to Semrush home" [ref=f1068e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1068e13]
+              - navigation [ref=f1068e15]:
+                - link "My apps" [ref=f1068e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1068e18]: My apps
+                - link "Store" [ref=f1068e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1068e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1068e22]:
+              - link "Exploding Topics" [ref=f1068e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1068e25]: Exploding Topics
+            - generic [ref=f1068e26]:
+              - link "User manual" [ref=f1068e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1068e28]:
+                  - img
+                  - generic [ref=f1068e29]: User manual
+              - button "Send feedback" [ref=f1068e30] [cursor=pointer]:
+                - generic [ref=f1068e31]:
+                  - img
+                  - generic [ref=f1068e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1068e33] [cursor=pointer]:
+                - img [ref=f1068e35]
+          - iframe [ref=f1068e38]:
+            - generic [ref=f1069e81]:
+              - generic [ref=f1069e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1069e83]:
+                  - link [ref=f1069e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1069e85]
+                  - link "Dashboard" [ref=f1069e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1069e105]
+                    - generic [ref=f1069e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1069e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1069e112]
+                    - generic [ref=f1069e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1069e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1069e123]
+                    - generic [ref=f1069e128]: Trends Database
+                    - img [ref=f1069e129]
+                  - link "TikTok Insights BETA" [ref=f1069e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1069e133]
+                    - generic [ref=f1069e137]: TikTok Insights
+                    - generic [ref=f1069e138]: BETA
+                  - link "Trend Analysis" [ref=f1069e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1069e141]
+                    - generic [ref=f1069e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1069e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1069e148]
+                    - generic [ref=f1069e151]: Trending Startups
+                  - link "Trending Products" [ref=f1069e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1069e154]
+                    - generic [ref=f1069e161]: Trending Products
+                  - link "Meta Trends" [ref=f1069e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1069e164]
+                    - generic [ref=f1069e168]: Meta Trends
+                  - link "Reports Library" [ref=f1069e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1069e171]
+                    - generic [ref=f1069e178]: Reports Library
+                  - link "API Access" [ref=f1069e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1069e181]
+                    - generic [ref=f1069e185]: API Access
+              - generic [ref=f1069e186]:
+                - generic [ref=f1069e187]:
+                  - link "Database" [ref=f1069e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1069e189]: /
+                  - generic [ref=f1069e190]: Cybersecurity
+                - generic [ref=f1069e191]:
+                  - generic [ref=f1069e192]: Cybersecurity Topics
+                  - button "Export Trend Data to CSV" [ref=f1069e194] [cursor=pointer]:
+                    - img [ref=f1069e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1069e199]:
+                  - generic [ref=f1069e200]:
+                    - generic [ref=f1069e201]: Sort By
+                    - generic [ref=f1069e206] [cursor=pointer]:
+                      - generic [ref=f1069e207]: Discovered Date
+                      - img [ref=f1069e208]
+                  - generic [ref=f1069e210]:
+                    - generic [ref=f1069e211]: Timeframe
+                    - generic [ref=f1069e216] [cursor=pointer]:
+                      - generic [ref=f1069e217]: 5 years
+                      - img [ref=f1069e218]
+                  - generic [ref=f1069e220]:
+                    - generic [ref=f1069e221]: Growth
+                    - generic [ref=f1069e226] [cursor=pointer]:
+                      - generic [ref=f1069e227]: regular
+                      - img [ref=f1069e228]
+                  - generic [ref=f1069e230]:
+                    - generic [ref=f1069e231]: Type
+                    - generic [ref=f1069e236] [cursor=pointer]:
+                      - generic [ref=f1069e237]: non-brands
+                      - img [ref=f1069e238]
+                  - generic [ref=f1069e240]:
+                    - generic [ref=f1069e241]: Volatility
+                    - generic [ref=f1069e246] [cursor=pointer]:
+                      - generic [ref=f1069e247]: Volatile + Stable
+                      - img [ref=f1069e248]
+                - generic [ref=f1069e251]:
+                  - link "Technofeudalism 22.2K Volume +4000% Growth Concept where technology companies and digital platforms hold significant power over economic and social structures, akin to feudal lords. This idea is explored in Yanis Varoufakis's 2023 book, suggesting that capitalism has been replaced by this new system. The concept primarily concerns economists, sociologists, and individuals interested in the impact of technology on societal structures. Track Topic" [ref=f1069e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/technofeudalism-ZTLnFGxu
+                    - link "Technofeudalism 22.2K Volume +4000% Growth Concept where technology companies and digital platforms hold significant power over economic and social structures, akin to feudal lords. This idea is explored in Yanis Varoufakis's 2023 book, suggesting that capitalism has been replaced by this new system. The concept primarily concerns economists, sociologists, and individuals interested in the impact of technology on societal structures. Track Topic" [ref=f1069e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/technofeudalism-ZTLnFGxu
+                      - generic [ref=f1069e255]:
+                        - generic [ref=f1069e256]:
+                          - generic [ref=f1069e258]: Technofeudalism
+                          - generic [ref=f1069e261]:
+                            - generic [ref=f1069e262]:
+                              - generic [ref=f1069e263]: 22.2K
+                              - generic [ref=f1069e264]: Volume
+                            - generic [ref=f1069e265]:
+                              - generic [ref=f1069e266]: +4000%
+                              - generic [ref=f1069e267]: Growth
+                        - generic [ref=f1069e271]:
+                          - generic [ref=f1069e272]: Concept where technology companies and digital platforms hold significant power over economic and social structures, akin to feudal lords. This idea is explored in Yanis Varoufakis's 2023 book, suggesting that capitalism has been replaced by this new system. The concept primarily concerns economists, sociologists, and individuals interested in the impact of technology on societal structures.
+                          - generic [ref=f1069e276]: Track Topic
+                  - link "Tempest browser 390 Volume +1900% Growth This web browser is engineered to prioritize speed, security, and privacy, offering users enhanced control over their personal data while online. It differentiates itself by blocking tracking, profiling, fingerprinting, and targeted advertisements, ensuring a seamless and fast browsing experience. The Tempest browser is particularly beneficial for privacy-conscious individuals who seek to protect their online activities from intrusive data collection and targeted marketing. Track Topic" [ref=f1069e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tempest-browser-TtAqogzZ
+                    - link "Tempest browser 390 Volume +1900% Growth This web browser is engineered to prioritize speed, security, and privacy, offering users enhanced control over their personal data while online. It differentiates itself by blocking tracking, profiling, fingerprinting, and targeted advertisements, ensuring a seamless and fast browsing experience. The Tempest browser is particularly beneficial for privacy-conscious individuals who seek to protect their online activities from intrusive data collection and targeted marketing. Track Topic" [ref=f1069e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tempest-browser-TtAqogzZ
+                      - generic [ref=f1069e280]:
+                        - generic [ref=f1069e281]:
+                          - generic [ref=f1069e283]: Tempest browser
+                          - generic [ref=f1069e286]:
+                            - generic [ref=f1069e287]:
+                              - generic [ref=f1069e288]: "390"
+                              - generic [ref=f1069e289]: Volume
+                            - generic [ref=f1069e290]:
+                              - generic [ref=f1069e291]: +1900%
+                              - generic [ref=f1069e292]: Growth
+                        - generic [ref=f1069e296]:
+                          - generic [ref=f1069e297]: This web browser is engineered to prioritize speed, security, and privacy, offering users enhanced control over their personal data while online. It differentiates itself by blocking tracking, profiling, fingerprinting, and targeted advertisements, ensuring a seamless and fast browsing experience. The Tempest browser is particularly beneficial for privacy-conscious individuals who seek to protect their online activities from intrusive data collection and targeted marketing.
+                          - generic [ref=f1069e301]: Track Topic
+                  - link "AI Laptop Lock 10 Volume +2500% Growth An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data. Track Topic" [ref=f1069e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-laptop-lock
+                    - link "AI Laptop Lock 10 Volume +2500% Growth An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data. Track Topic" [ref=f1069e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-laptop-lock
+                      - generic [ref=f1069e305]:
+                        - generic [ref=f1069e306]:
+                          - generic [ref=f1069e308]: AI Laptop Lock
+                          - generic [ref=f1069e311]:
+                            - generic [ref=f1069e312]:
+                              - generic [ref=f1069e313]: "10"
+                              - generic [ref=f1069e314]: Volume
+                            - generic [ref=f1069e315]:
+                              - generic [ref=f1069e316]: +2500%
+                              - generic [ref=f1069e317]: Growth
+                        - generic [ref=f1069e321]:
+                          - generic [ref=f1069e322]: An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data.
+                          - generic [ref=f1069e326]: Track Topic
+                  - link "Ai email security 90 Volume +2000% Growth AI email security leverages artificial intelligence to improve the protection of email systems by identifying and mitigating threats like phishing, business email compromise, and account takeovers. It utilizes machine learning algorithms to analyze communication patterns and detect anomalies, thereby enhancing the ability to block potential security threats before they cause harm. This technology is particularly beneficial for businesses and organizations seeking to safeguard sensitive information and maintain secure communication channels. Track Topic" [ref=f1069e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-email-security-Xmg8Hu2t
+                    - link "Ai email security 90 Volume +2000% Growth AI email security leverages artificial intelligence to improve the protection of email systems by identifying and mitigating threats like phishing, business email compromise, and account takeovers. It utilizes machine learning algorithms to analyze communication patterns and detect anomalies, thereby enhancing the ability to block potential security threats before they cause harm. This technology is particularly beneficial for businesses and organizations seeking to safeguard sensitive information and maintain secure communication channels. Track Topic" [ref=f1069e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-email-security-Xmg8Hu2t
+                      - generic [ref=f1069e330]:
+                        - generic [ref=f1069e331]:
+                          - generic [ref=f1069e333]: Ai email security
+                          - generic [ref=f1069e336]:
+                            - generic [ref=f1069e337]:
+                              - generic [ref=f1069e338]: "90"
+                              - generic [ref=f1069e339]: Volume
+                            - generic [ref=f1069e340]:
+                              - generic [ref=f1069e341]: +2000%
+                              - generic [ref=f1069e342]: Growth
+                        - generic [ref=f1069e346]:
+                          - generic [ref=f1069e347]: AI email security leverages artificial intelligence to improve the protection of email systems by identifying and mitigating threats like phishing, business email compromise, and account takeovers. It utilizes machine learning algorithms to analyze communication patterns and detect anomalies, thereby enhancing the ability to block potential security threats before they cause harm. This technology is particularly beneficial for businesses and organizations seeking to safeguard sensitive information and maintain secure communication channels.
+                          - generic [ref=f1069e351]: Track Topic
+                  - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f1069e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                    - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f1069e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                      - generic [ref=f1069e355]:
+                        - generic [ref=f1069e356]:
+                          - generic [ref=f1069e358]: Notesnook
+                          - generic [ref=f1069e361]:
+                            - generic [ref=f1069e362]:
+                              - generic [ref=f1069e363]: 18.1K
+                              - generic [ref=f1069e364]: Volume
+                            - generic [ref=f1069e365]:
+                              - generic [ref=f1069e366]: +5800%
+                              - generic [ref=f1069e367]: Growth
+                        - generic [ref=f1069e371]:
+                          - generic [ref=f1069e372]: This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information.
+                          - generic [ref=f1069e376]: Track Topic
+                  - link "Data security posture management 1.3K Volume +3200% Growth This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place. Track Topic" [ref=f1069e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-security-posture-management-dpKDtuAT
+                    - link "Data security posture management 1.3K Volume +3200% Growth This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place. Track Topic" [ref=f1069e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-security-posture-management-dpKDtuAT
+                      - generic [ref=f1069e380]:
+                        - generic [ref=f1069e381]:
+                          - generic [ref=f1069e383]: Data security posture management
+                          - generic [ref=f1069e386]:
+                            - generic [ref=f1069e387]:
+                              - generic [ref=f1069e388]: 1.3K
+                              - generic [ref=f1069e389]: Volume
+                            - generic [ref=f1069e390]:
+                              - generic [ref=f1069e391]: +3200%
+                              - generic [ref=f1069e392]: Growth
+                        - generic [ref=f1069e396]:
+                          - generic [ref=f1069e397]: This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place.
+                          - generic [ref=f1069e401]: Track Topic
+                  - link "Dolphin anty 49.5K Volume +5300% Growth Anti-detect browser designed to assist users in affiliate marketing, traffic arbitrage, and managing multiple accounts without detection. It differentiates itself by providing tools that help users mask their digital fingerprints, allowing for seamless operation across various platforms without being flagged. The primary users of this browser are digital marketers and individuals involved in online activities requiring anonymity and account management. Track Topic" [ref=f1069e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dolphin-anty-yaSL5Jgz
+                    - link "Dolphin anty 49.5K Volume +5300% Growth Anti-detect browser designed to assist users in affiliate marketing, traffic arbitrage, and managing multiple accounts without detection. It differentiates itself by providing tools that help users mask their digital fingerprints, allowing for seamless operation across various platforms without being flagged. The primary users of this browser are digital marketers and individuals involved in online activities requiring anonymity and account management. Track Topic" [ref=f1069e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dolphin-anty-yaSL5Jgz
+                      - generic [ref=f1069e405]:
+                        - generic [ref=f1069e406]:
+                          - generic [ref=f1069e408]: Dolphin anty
+                          - generic [ref=f1069e411]:
+                            - generic [ref=f1069e412]:
+                              - generic [ref=f1069e413]: 49.5K
+                              - generic [ref=f1069e414]: Volume
+                            - generic [ref=f1069e415]:
+                              - generic [ref=f1069e416]: +5300%
+                              - generic [ref=f1069e417]: Growth
+                        - generic [ref=f1069e421]:
+                          - generic [ref=f1069e422]: Anti-detect browser designed to assist users in affiliate marketing, traffic arbitrage, and managing multiple accounts without detection. It differentiates itself by providing tools that help users mask their digital fingerprints, allowing for seamless operation across various platforms without being flagged. The primary users of this browser are digital marketers and individuals involved in online activities requiring anonymity and account management.
+                          - generic [ref=f1069e426]: Track Topic
+                  - link "Private llm 2.9K Volume +2400% Growth Customized language model tailored for specific organizational needs, ensuring data integrity and confidentiality for regulatory compliance. These models offer enhanced performance and efficiency due to dedicated resources and tailored training data, making them suitable for specialized applications. Private LLMs are primarily targeted at organizations requiring high levels of data security and compliance, such as financial institutions, healthcare providers, and government agencies. Track Topic" [ref=f1069e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/private-llm
+                    - link "Private llm 2.9K Volume +2400% Growth Customized language model tailored for specific organizational needs, ensuring data integrity and confidentiality for regulatory compliance. These models offer enhanced performance and efficiency due to dedicated resources and tailored training data, making them suitable for specialized applications. Private LLMs are primarily targeted at organizations requiring high levels of data security and compliance, such as financial institutions, healthcare providers, and government agencies. Track Topic" [ref=f1069e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/private-llm
+                      - generic [ref=f1069e430]:
+                        - generic [ref=f1069e431]:
+                          - generic [ref=f1069e433]: Private llm
+                          - generic [ref=f1069e436]:
+                            - generic [ref=f1069e437]:
+                              - generic [ref=f1069e438]: 2.9K
+                              - generic [ref=f1069e439]: Volume
+                            - generic [ref=f1069e440]:
+                              - generic [ref=f1069e441]: +2400%
+                              - generic [ref=f1069e442]: Growth
+                        - generic [ref=f1069e446]:
+                          - generic [ref=f1069e447]: Customized language model tailored for specific organizational needs, ensuring data integrity and confidentiality for regulatory compliance. These models offer enhanced performance and efficiency due to dedicated resources and tailored training data, making them suitable for specialized applications. Private LLMs are primarily targeted at organizations requiring high levels of data security and compliance, such as financial institutions, healthcare providers, and government agencies.
+                          - generic [ref=f1069e451]: Track Topic
+                  - link "Temp mail 6.12M Volume +60% Growth Service that provides temporary, disposable email addresses to protect users' privacy, avoid spam, and allow anonymous sign-ups on websites. These email addresses are short-lived and automatically deleted after a certain period, offering a convenient solution for users who need a quick and disposable email address without long-term commitment. Temp mail services are particularly useful for individuals who want to maintain privacy and avoid spam when signing up for online services or websites. Track Topic" [ref=f1069e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/temp-mail
+                    - link "Temp mail 6.12M Volume +60% Growth Service that provides temporary, disposable email addresses to protect users' privacy, avoid spam, and allow anonymous sign-ups on websites. These email addresses are short-lived and automatically deleted after a certain period, offering a convenient solution for users who need a quick and disposable email address without long-term commitment. Temp mail services are particularly useful for individuals who want to maintain privacy and avoid spam when signing up for online services or websites. Track Topic" [ref=f1069e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/temp-mail
+                      - generic [ref=f1069e455]:
+                        - generic [ref=f1069e456]:
+                          - generic [ref=f1069e458]: Temp mail
+                          - generic [ref=f1069e461]:
+                            - generic [ref=f1069e462]:
+                              - generic [ref=f1069e463]: 6.12M
+                              - generic [ref=f1069e464]: Volume
+                            - generic [ref=f1069e465]:
+                              - generic [ref=f1069e466]: +60%
+                              - generic [ref=f1069e467]: Growth
+                        - generic [ref=f1069e471]:
+                          - generic [ref=f1069e472]: Service that provides temporary, disposable email addresses to protect users' privacy, avoid spam, and allow anonymous sign-ups on websites. These email addresses are short-lived and automatically deleted after a certain period, offering a convenient solution for users who need a quick and disposable email address without long-term commitment. Temp mail services are particularly useful for individuals who want to maintain privacy and avoid spam when signing up for online services or websites.
+                          - generic [ref=f1069e476]: Track Topic
+                  - link "Ai penetration testing 1.6K Volume +3300% Growth AI penetration testing involves emulating an adversary's interaction with AI modules deployed on an organization's attack surface. This process includes mimicking the carefully crafted prompts an attacker would send, analyzing the technology stacks surrounding the AI, and exploring for any potential points of entry to uncover common application security flaws and vulnerabilities. It is particularly valuable for organizations deploying AI technologies who seek to enhance their security posture and protect against potential cyber threats. Track Topic" [ref=f1069e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-penetration-testing
+                    - link "Ai penetration testing 1.6K Volume +3300% Growth AI penetration testing involves emulating an adversary's interaction with AI modules deployed on an organization's attack surface. This process includes mimicking the carefully crafted prompts an attacker would send, analyzing the technology stacks surrounding the AI, and exploring for any potential points of entry to uncover common application security flaws and vulnerabilities. It is particularly valuable for organizations deploying AI technologies who seek to enhance their security posture and protect against potential cyber threats. Track Topic" [ref=f1069e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-penetration-testing
+                      - generic [ref=f1069e480]:
+                        - generic [ref=f1069e481]:
+                          - generic [ref=f1069e483]: Ai penetration testing
+                          - generic [ref=f1069e486]:
+                            - generic [ref=f1069e487]:
+                              - generic [ref=f1069e488]: 1.6K
+                              - generic [ref=f1069e489]: Volume
+                            - generic [ref=f1069e490]:
+                              - generic [ref=f1069e491]: +3300%
+                              - generic [ref=f1069e492]: Growth
+                        - generic [ref=f1069e496]:
+                          - generic [ref=f1069e497]: AI penetration testing involves emulating an adversary's interaction with AI modules deployed on an organization's attack surface. This process includes mimicking the carefully crafted prompts an attacker would send, analyzing the technology stacks surrounding the AI, and exploring for any potential points of entry to uncover common application security flaws and vulnerabilities. It is particularly valuable for organizations deploying AI technologies who seek to enhance their security posture and protect against potential cyber threats.
+                          - generic [ref=f1069e501]: Track Topic
+                  - link "Ai voice detector 3.6K Volume +5900% Growth Tools that use machine learning algorithms to analyze speech patterns and determine whether a voice is generated by AI or by a human. These detectors work by comparing the analyzed voice patterns to a database of known AI-generated voice patterns, providing a method to verify the authenticity of audio recordings and protect against deepfake audio. AI voice detectors are particularly useful for organizations and individuals concerned with audio security, fraud prevention, and the integrity of digital communications. Track Topic" [ref=f1069e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-voice-detector
+                    - link "Ai voice detector 3.6K Volume +5900% Growth Tools that use machine learning algorithms to analyze speech patterns and determine whether a voice is generated by AI or by a human. These detectors work by comparing the analyzed voice patterns to a database of known AI-generated voice patterns, providing a method to verify the authenticity of audio recordings and protect against deepfake audio. AI voice detectors are particularly useful for organizations and individuals concerned with audio security, fraud prevention, and the integrity of digital communications. Track Topic" [ref=f1069e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-voice-detector
+                      - generic [ref=f1069e505]:
+                        - generic [ref=f1069e506]:
+                          - generic [ref=f1069e508]: Ai voice detector
+                          - generic [ref=f1069e511]:
+                            - generic [ref=f1069e512]:
+                              - generic [ref=f1069e513]: 3.6K
+                              - generic [ref=f1069e514]: Volume
+                            - generic [ref=f1069e515]:
+                              - generic [ref=f1069e516]: +5900%
+                              - generic [ref=f1069e517]: Growth
+                        - generic [ref=f1069e521]:
+                          - generic [ref=f1069e522]: Tools that use machine learning algorithms to analyze speech patterns and determine whether a voice is generated by AI or by a human. These detectors work by comparing the analyzed voice patterns to a database of known AI-generated voice patterns, providing a method to verify the authenticity of audio recordings and protect against deepfake audio. AI voice detectors are particularly useful for organizations and individuals concerned with audio security, fraud prevention, and the integrity of digital communications.
+                          - generic [ref=f1069e526]: Track Topic
+                  - link "Cyber threat hunting 590 Volume +76% Growth Proactive approach to identifying and mitigating cyber threats that have evaded traditional security measures. It involves actively searching through networks, endpoints, and datasets to detect and isolate advanced threats that may not have triggered any alerts, using a combination of automated tools and manual techniques. Cyber threat hunting is essential for organizations aiming to stay ahead of sophisticated attackers and enhance their overall cybersecurity posture. Track Topic" [ref=f1069e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cyber-threat-hunting
+                    - link "Cyber threat hunting 590 Volume +76% Growth Proactive approach to identifying and mitigating cyber threats that have evaded traditional security measures. It involves actively searching through networks, endpoints, and datasets to detect and isolate advanced threats that may not have triggered any alerts, using a combination of automated tools and manual techniques. Cyber threat hunting is essential for organizations aiming to stay ahead of sophisticated attackers and enhance their overall cybersecurity posture. Track Topic" [ref=f1069e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cyber-threat-hunting
+                      - generic [ref=f1069e530]:
+                        - generic [ref=f1069e531]:
+                          - generic [ref=f1069e533]: Cyber threat hunting
+                          - generic [ref=f1069e536]:
+                            - generic [ref=f1069e537]:
+                              - generic [ref=f1069e538]: "590"
+                              - generic [ref=f1069e539]: Volume
+                            - generic [ref=f1069e540]:
+                              - generic [ref=f1069e541]: +76%
+                              - generic [ref=f1069e542]: Growth
+                        - generic [ref=f1069e546]:
+                          - generic [ref=f1069e547]: Proactive approach to identifying and mitigating cyber threats that have evaded traditional security measures. It involves actively searching through networks, endpoints, and datasets to detect and isolate advanced threats that may not have triggered any alerts, using a combination of automated tools and manual techniques. Cyber threat hunting is essential for organizations aiming to stay ahead of sophisticated attackers and enhance their overall cybersecurity posture.
+                          - generic [ref=f1069e551]: Track Topic
+                  - link "Smishing 60.5K Volume +110% Growth A type of phishing attack that uses SMS to deliver fraudulent messages, often to trick recipients into clicking on malicious links or providing personal information. Smishing can lead to identity theft, financial loss, and unauthorized access to personal accounts, differentiating itself from other phishing methods by utilizing text messages as the primary medium. This type of attack primarily targets mobile phone users who may be less vigilant about the security of SMS communications. Track Topic" [ref=f1069e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smishing
+                    - link "Smishing 60.5K Volume +110% Growth A type of phishing attack that uses SMS to deliver fraudulent messages, often to trick recipients into clicking on malicious links or providing personal information. Smishing can lead to identity theft, financial loss, and unauthorized access to personal accounts, differentiating itself from other phishing methods by utilizing text messages as the primary medium. This type of attack primarily targets mobile phone users who may be less vigilant about the security of SMS communications. Track Topic" [ref=f1069e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smishing
+                      - generic [ref=f1069e555]:
+                        - generic [ref=f1069e556]:
+                          - generic [ref=f1069e558]: Smishing
+                          - generic [ref=f1069e561]:
+                            - generic [ref=f1069e562]:
+                              - generic [ref=f1069e563]: 60.5K
+                              - generic [ref=f1069e564]: Volume
+                            - generic [ref=f1069e565]:
+                              - generic [ref=f1069e566]: +110%
+                              - generic [ref=f1069e567]: Growth
+                        - generic [ref=f1069e571]:
+                          - generic [ref=f1069e572]: A type of phishing attack that uses SMS to deliver fraudulent messages, often to trick recipients into clicking on malicious links or providing personal information. Smishing can lead to identity theft, financial loss, and unauthorized access to personal accounts, differentiating itself from other phishing methods by utilizing text messages as the primary medium. This type of attack primarily targets mobile phone users who may be less vigilant about the security of SMS communications.
+                          - generic [ref=f1069e576]: Track Topic
+                  - link "Software Testing 40.5K Volume +95% Growth Software testing is a critical process in the software development lifecycle that involves evaluating and verifying that a software application or system meets the specified requirements and works as intended. It encompasses various types of testing such as manual, automated, unit, integration, system, and acceptance testing, each serving to identify defects and ensure the quality of the software. Software testing is essential for developers, quality assurance teams, and businesses aiming to deliver reliable, secure, and high-performing software products. Track Topic" [ref=f1069e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/software-testing
+                    - link "Software Testing 40.5K Volume +95% Growth Software testing is a critical process in the software development lifecycle that involves evaluating and verifying that a software application or system meets the specified requirements and works as intended. It encompasses various types of testing such as manual, automated, unit, integration, system, and acceptance testing, each serving to identify defects and ensure the quality of the software. Software testing is essential for developers, quality assurance teams, and businesses aiming to deliver reliable, secure, and high-performing software products. Track Topic" [ref=f1069e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/software-testing
+                      - generic [ref=f1069e580]:
+                        - generic [ref=f1069e581]:
+                          - generic [ref=f1069e583]: Software Testing
+                          - generic [ref=f1069e586]:
+                            - generic [ref=f1069e587]:
+                              - generic [ref=f1069e588]: 40.5K
+                              - generic [ref=f1069e589]: Volume
+                            - generic [ref=f1069e590]:
+                              - generic [ref=f1069e591]: +95%
+                              - generic [ref=f1069e592]: Growth
+                        - generic [ref=f1069e596]:
+                          - generic [ref=f1069e597]: Software testing is a critical process in the software development lifecycle that involves evaluating and verifying that a software application or system meets the specified requirements and works as intended. It encompasses various types of testing such as manual, automated, unit, integration, system, and acceptance testing, each serving to identify defects and ensure the quality of the software. Software testing is essential for developers, quality assurance teams, and businesses aiming to deliver reliable, secure, and high-performing software products.
+                          - generic [ref=f1069e601]: Track Topic
+                  - link "Indicator of compromise 1.3K Volume +13% Growth Indicators of Compromise (IOCs) are pieces of forensic data that identify potentially malicious activity on a system or network. They are used by cybersecurity professionals to detect, respond to, and prevent cyber threats, and can include file hashes, IP addresses, domain names, URLs, email addresses, registry keys, file paths, and network artifacts. IOCs are essential for security teams to identify and mitigate threats effectively, benefiting organizations looking to enhance their cybersecurity posture. Track Topic" [ref=f1069e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/indicator-of-compromise
+                    - link "Indicator of compromise 1.3K Volume +13% Growth Indicators of Compromise (IOCs) are pieces of forensic data that identify potentially malicious activity on a system or network. They are used by cybersecurity professionals to detect, respond to, and prevent cyber threats, and can include file hashes, IP addresses, domain names, URLs, email addresses, registry keys, file paths, and network artifacts. IOCs are essential for security teams to identify and mitigate threats effectively, benefiting organizations looking to enhance their cybersecurity posture. Track Topic" [ref=f1069e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/indicator-of-compromise
+                      - generic [ref=f1069e605]:
+                        - generic [ref=f1069e606]:
+                          - generic [ref=f1069e608]: Indicator of compromise
+                          - generic [ref=f1069e611]:
+                            - generic [ref=f1069e612]:
+                              - generic [ref=f1069e613]: 1.3K
+                              - generic [ref=f1069e614]: Volume
+                            - generic [ref=f1069e615]:
+                              - generic [ref=f1069e616]: +13%
+                              - generic [ref=f1069e617]: Growth
+                        - generic [ref=f1069e621]:
+                          - generic [ref=f1069e622]: Indicators of Compromise (IOCs) are pieces of forensic data that identify potentially malicious activity on a system or network. They are used by cybersecurity professionals to detect, respond to, and prevent cyber threats, and can include file hashes, IP addresses, domain names, URLs, email addresses, registry keys, file paths, and network artifacts. IOCs are essential for security teams to identify and mitigate threats effectively, benefiting organizations looking to enhance their cybersecurity posture.
+                          - generic [ref=f1069e626]: Track Topic
+                  - link "fact-checker 110K Volume +246% Growth A fact-checker is a person or entity that verifies the factual accuracy of statements, reports, and other content. This process can be conducted before or after the content is published or disseminated, ensuring the reliability and truthfulness of the information. Fact-checking is essential for journalists, researchers, and the general public who seek accurate, unbiased analysis of public statements and claims. Track Topic" [ref=f1069e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fact-checker
+                    - link "fact-checker 110K Volume +246% Growth A fact-checker is a person or entity that verifies the factual accuracy of statements, reports, and other content. This process can be conducted before or after the content is published or disseminated, ensuring the reliability and truthfulness of the information. Fact-checking is essential for journalists, researchers, and the general public who seek accurate, unbiased analysis of public statements and claims. Track Topic" [ref=f1069e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fact-checker
+                      - generic [ref=f1069e630]:
+                        - generic [ref=f1069e631]:
+                          - generic [ref=f1069e633]: fact-checker
+                          - generic [ref=f1069e636]:
+                            - generic [ref=f1069e637]:
+                              - generic [ref=f1069e638]: 110K
+                              - generic [ref=f1069e639]: Volume
+                            - generic [ref=f1069e640]:
+                              - generic [ref=f1069e641]: +246%
+                              - generic [ref=f1069e642]: Growth
+                        - generic [ref=f1069e646]:
+                          - generic [ref=f1069e647]: A fact-checker is a person or entity that verifies the factual accuracy of statements, reports, and other content. This process can be conducted before or after the content is published or disseminated, ensuring the reliability and truthfulness of the information. Fact-checking is essential for journalists, researchers, and the general public who seek accurate, unbiased analysis of public statements and claims.
+                          - generic [ref=f1069e651]: Track Topic
+                  - link "Cyber defamation law 720 Volume +200% Growth Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content. Track Topic" [ref=f1069e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cyber-defamation-law
+                    - link "Cyber defamation law 720 Volume +200% Growth Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content. Track Topic" [ref=f1069e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cyber-defamation-law
+                      - generic [ref=f1069e655]:
+                        - generic [ref=f1069e656]:
+                          - generic [ref=f1069e658]: Cyber defamation law
+                          - generic [ref=f1069e661]:
+                            - generic [ref=f1069e662]:
+                              - generic [ref=f1069e663]: "720"
+                              - generic [ref=f1069e664]: Volume
+                            - generic [ref=f1069e665]:
+                              - generic [ref=f1069e666]: +200%
+                              - generic [ref=f1069e667]: Growth
+                        - generic [ref=f1069e671]:
+                          - generic [ref=f1069e672]: Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content.
+                          - generic [ref=f1069e676]: Track Topic
+                  - link "Non-disclosure agreement 60.5K Volume +93% Growth A legally binding contract that establishes a confidential relationship between parties to protect sensitive information from being disclosed to others. It includes key elements such as the definition of confidential information, obligations of the receiving party, exclusions, term, permitted disclosures, and consequences of breach, ensuring that proprietary information remains secure. Non-disclosure agreements are commonly used in business transactions, employment relationships, and partnerships where sensitive information is exchanged. Track Topic" [ref=f1069e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/non-disclosure-agreement
+                    - link "Non-disclosure agreement 60.5K Volume +93% Growth A legally binding contract that establishes a confidential relationship between parties to protect sensitive information from being disclosed to others. It includes key elements such as the definition of confidential information, obligations of the receiving party, exclusions, term, permitted disclosures, and consequences of breach, ensuring that proprietary information remains secure. Non-disclosure agreements are commonly used in business transactions, employment relationships, and partnerships where sensitive information is exchanged. Track Topic" [ref=f1069e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/non-disclosure-agreement
+                      - generic [ref=f1069e680]:
+                        - generic [ref=f1069e681]:
+                          - generic [ref=f1069e683]: Non-disclosure agreement
+                          - generic [ref=f1069e686]:
+                            - generic [ref=f1069e687]:
+                              - generic [ref=f1069e688]: 60.5K
+                              - generic [ref=f1069e689]: Volume
+                            - generic [ref=f1069e690]:
+                              - generic [ref=f1069e691]: +93%
+                              - generic [ref=f1069e692]: Growth
+                        - generic [ref=f1069e696]:
+                          - generic [ref=f1069e697]: A legally binding contract that establishes a confidential relationship between parties to protect sensitive information from being disclosed to others. It includes key elements such as the definition of confidential information, obligations of the receiving party, exclusions, term, permitted disclosures, and consequences of breach, ensuring that proprietary information remains secure. Non-disclosure agreements are commonly used in business transactions, employment relationships, and partnerships where sensitive information is exchanged.
+                          - generic [ref=f1069e701]: Track Topic
+                  - link "Time-based one-time password 2.9K Volume +6000% Growth A two-factor authentication method that generates a temporary, one-time password based on the current time and a shared secret key. This method enhances security by ensuring that the password is only valid for a short period, typically 30 seconds, making it difficult for unauthorized users to gain access. Time-based one-time passwords are commonly used in various authentication systems to provide an additional layer of security for users. Track Topic" [ref=f1069e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/time-based-one-time-password
+                    - link "Time-based one-time password 2.9K Volume +6000% Growth A two-factor authentication method that generates a temporary, one-time password based on the current time and a shared secret key. This method enhances security by ensuring that the password is only valid for a short period, typically 30 seconds, making it difficult for unauthorized users to gain access. Time-based one-time passwords are commonly used in various authentication systems to provide an additional layer of security for users. Track Topic" [ref=f1069e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/time-based-one-time-password
+                      - generic [ref=f1069e705]:
+                        - generic [ref=f1069e706]:
+                          - generic [ref=f1069e708]: Time-based one-time password
+                          - generic [ref=f1069e711]:
+                            - generic [ref=f1069e712]:
+                              - generic [ref=f1069e713]: 2.9K
+                              - generic [ref=f1069e714]: Volume
+                            - generic [ref=f1069e715]:
+                              - generic [ref=f1069e716]: +6000%
+                              - generic [ref=f1069e717]: Growth
+                        - generic [ref=f1069e721]:
+                          - generic [ref=f1069e722]: A two-factor authentication method that generates a temporary, one-time password based on the current time and a shared secret key. This method enhances security by ensuring that the password is only valid for a short period, typically 30 seconds, making it difficult for unauthorized users to gain access. Time-based one-time passwords are commonly used in various authentication systems to provide an additional layer of security for users.
+                          - generic [ref=f1069e726]: Track Topic
+                  - link "waf 110K Volume +88% Growth Security system that monitors, filters, and blocks data packets as they travel to and from a web application. It protects web applications from various types of cyber attacks, including SQL injection, cross-site scripting (XSS), and other common web exploits, by inspecting HTTP requests and responses and applying a set of customizable rules. WAFs are beneficial for organizations seeking to enhance their web application security and meet regulatory compliance requirements. Track Topic" [ref=f1069e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/waf
+                    - link "waf 110K Volume +88% Growth Security system that monitors, filters, and blocks data packets as they travel to and from a web application. It protects web applications from various types of cyber attacks, including SQL injection, cross-site scripting (XSS), and other common web exploits, by inspecting HTTP requests and responses and applying a set of customizable rules. WAFs are beneficial for organizations seeking to enhance their web application security and meet regulatory compliance requirements. Track Topic" [ref=f1069e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/waf
+                      - generic [ref=f1069e730]:
+                        - generic [ref=f1069e731]:
+                          - generic [ref=f1069e733]: waf
+                          - generic [ref=f1069e736]:
+                            - generic [ref=f1069e737]:
+                              - generic [ref=f1069e738]: 110K
+                              - generic [ref=f1069e739]: Volume
+                            - generic [ref=f1069e740]:
+                              - generic [ref=f1069e741]: +88%
+                              - generic [ref=f1069e742]: Growth
+                        - generic [ref=f1069e746]:
+                          - generic [ref=f1069e747]: Security system that monitors, filters, and blocks data packets as they travel to and from a web application. It protects web applications from various types of cyber attacks, including SQL injection, cross-site scripting (XSS), and other common web exploits, by inspecting HTTP requests and responses and applying a set of customizable rules. WAFs are beneficial for organizations seeking to enhance their web application security and meet regulatory compliance requirements.
+                          - generic [ref=f1069e751]: Track Topic
+                  - link "Self-hosting 22.2K Volume +3900% Growth The practice of running and maintaining a service or application on one's own server, rather than relying on third-party providers. This approach offers greater control over data, privacy, and customization but requires technical knowledge and resources to manage and secure the infrastructure. Self-hosting is particularly beneficial for individuals or organizations that prioritize data privacy, customization, and have the technical expertise to manage their own servers. Track Topic" [ref=f1069e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/self-hosting
+                    - link "Self-hosting 22.2K Volume +3900% Growth The practice of running and maintaining a service or application on one's own server, rather than relying on third-party providers. This approach offers greater control over data, privacy, and customization but requires technical knowledge and resources to manage and secure the infrastructure. Self-hosting is particularly beneficial for individuals or organizations that prioritize data privacy, customization, and have the technical expertise to manage their own servers. Track Topic" [ref=f1069e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/self-hosting
+                      - generic [ref=f1069e755]:
+                        - generic [ref=f1069e756]:
+                          - generic [ref=f1069e758]: Self-hosting
+                          - generic [ref=f1069e761]:
+                            - generic [ref=f1069e762]:
+                              - generic [ref=f1069e763]: 22.2K
+                              - generic [ref=f1069e764]: Volume
+                            - generic [ref=f1069e765]:
+                              - generic [ref=f1069e766]: +3900%
+                              - generic [ref=f1069e767]: Growth
+                        - generic [ref=f1069e771]:
+                          - generic [ref=f1069e772]: The practice of running and maintaining a service or application on one's own server, rather than relying on third-party providers. This approach offers greater control over data, privacy, and customization but requires technical knowledge and resources to manage and secure the infrastructure. Self-hosting is particularly beneficial for individuals or organizations that prioritize data privacy, customization, and have the technical expertise to manage their own servers.
+                          - generic [ref=f1069e776]: Track Topic
+                  - link "dodid 2.9K Volume +118% Growth Identification card issued by the U.S. Department of Defense to military members, their dependents, and other eligible individuals. The DoD ID Card serves as proof of identity and affiliation with the Department of Defense, granting access to various services and benefits, including healthcare, commissary, and base access. It is primarily used by active duty military personnel, reservists, retirees, and their families. Track Topic" [ref=f1069e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dodid
+                    - link "dodid 2.9K Volume +118% Growth Identification card issued by the U.S. Department of Defense to military members, their dependents, and other eligible individuals. The DoD ID Card serves as proof of identity and affiliation with the Department of Defense, granting access to various services and benefits, including healthcare, commissary, and base access. It is primarily used by active duty military personnel, reservists, retirees, and their families. Track Topic" [ref=f1069e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dodid
+                      - generic [ref=f1069e780]:
+                        - generic [ref=f1069e781]:
+                          - generic [ref=f1069e783]: dodid
+                          - generic [ref=f1069e786]:
+                            - generic [ref=f1069e787]:
+                              - generic [ref=f1069e788]: 2.9K
+                              - generic [ref=f1069e789]: Volume
+                            - generic [ref=f1069e790]:
+                              - generic [ref=f1069e791]: +118%
+                              - generic [ref=f1069e792]: Growth
+                        - generic [ref=f1069e796]:
+                          - generic [ref=f1069e797]: Identification card issued by the U.S. Department of Defense to military members, their dependents, and other eligible individuals. The DoD ID Card serves as proof of identity and affiliation with the Department of Defense, granting access to various services and benefits, including healthcare, commissary, and base access. It is primarily used by active duty military personnel, reservists, retirees, and their families.
+                          - generic [ref=f1069e801]: Track Topic
+                  - link "DS Logon 49.5K Volume +34% Growth The Department of Defense Self-Service Logon (DS Logon) is a secure, self-service logon ID that allows individuals to access several websites using a single username and password. It provides a convenient and secure way for users to access various online services and resources provided by the Department of Defense and other affiliated organizations, enhancing user experience and security. DS Logon is primarily targeted at military personnel, veterans, and their families who need streamlined access to multiple DoD-related online services. Track Topic" [ref=f1069e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ds-logon
+                    - link "DS Logon 49.5K Volume +34% Growth The Department of Defense Self-Service Logon (DS Logon) is a secure, self-service logon ID that allows individuals to access several websites using a single username and password. It provides a convenient and secure way for users to access various online services and resources provided by the Department of Defense and other affiliated organizations, enhancing user experience and security. DS Logon is primarily targeted at military personnel, veterans, and their families who need streamlined access to multiple DoD-related online services. Track Topic" [ref=f1069e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ds-logon
+                      - generic [ref=f1069e805]:
+                        - generic [ref=f1069e806]:
+                          - generic [ref=f1069e808]: DS Logon
+                          - generic [ref=f1069e811]:
+                            - generic [ref=f1069e812]:
+                              - generic [ref=f1069e813]: 49.5K
+                              - generic [ref=f1069e814]: Volume
+                            - generic [ref=f1069e815]:
+                              - generic [ref=f1069e816]: +34%
+                              - generic [ref=f1069e817]: Growth
+                        - generic [ref=f1069e821]:
+                          - generic [ref=f1069e822]: The Department of Defense Self-Service Logon (DS Logon) is a secure, self-service logon ID that allows individuals to access several websites using a single username and password. It provides a convenient and secure way for users to access various online services and resources provided by the Department of Defense and other affiliated organizations, enhancing user experience and security. DS Logon is primarily targeted at military personnel, veterans, and their families who need streamlined access to multiple DoD-related online services.
+                          - generic [ref=f1069e826]: Track Topic
+                  - link "faceid 135K Volume +105% Growth Facial recognition system designed and developed by Apple Inc. for its iPhone and iPad Pro devices. It uses a combination of hardware and software, including a TrueDepth camera system, to create a detailed 3D map of the user's face for secure authentication. Face ID is primarily targeted at users of Apple devices who seek a convenient and secure method for unlocking their devices and authenticating purchases. Track Topic" [ref=f1069e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/faceid
+                    - link "faceid 135K Volume +105% Growth Facial recognition system designed and developed by Apple Inc. for its iPhone and iPad Pro devices. It uses a combination of hardware and software, including a TrueDepth camera system, to create a detailed 3D map of the user's face for secure authentication. Face ID is primarily targeted at users of Apple devices who seek a convenient and secure method for unlocking their devices and authenticating purchases. Track Topic" [ref=f1069e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/faceid
+                      - generic [ref=f1069e830]:
+                        - generic [ref=f1069e831]:
+                          - generic [ref=f1069e833]: faceid
+                          - generic [ref=f1069e836]:
+                            - generic [ref=f1069e837]:
+                              - generic [ref=f1069e838]: 135K
+                              - generic [ref=f1069e839]: Volume
+                            - generic [ref=f1069e840]:
+                              - generic [ref=f1069e841]: +105%
+                              - generic [ref=f1069e842]: Growth
+                        - generic [ref=f1069e846]:
+                          - generic [ref=f1069e847]: Facial recognition system designed and developed by Apple Inc. for its iPhone and iPad Pro devices. It uses a combination of hardware and software, including a TrueDepth camera system, to create a detailed 3D map of the user's face for secure authentication. Face ID is primarily targeted at users of Apple devices who seek a convenient and secure method for unlocking their devices and authenticating purchases.
+                          - generic [ref=f1069e851]: Track Topic
+                  - link "yakuzas 4.07K Volume +66% Growth Members of organized crime syndicates in Japan involved in various illegal activities such as gambling, drug trafficking, and extortion. These groups have a long history dating back to the Edo period and are known for their strict codes of conduct, hierarchical structure, and distinctive tattoos. The yakuza primarily impact Japanese society, including both criminal enterprises and occasional charitable activities. Track Topic" [ref=f1069e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yakuzas
+                    - link "yakuzas 4.07K Volume +66% Growth Members of organized crime syndicates in Japan involved in various illegal activities such as gambling, drug trafficking, and extortion. These groups have a long history dating back to the Edo period and are known for their strict codes of conduct, hierarchical structure, and distinctive tattoos. The yakuza primarily impact Japanese society, including both criminal enterprises and occasional charitable activities. Track Topic" [ref=f1069e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yakuzas
+                      - generic [ref=f1069e855]:
+                        - generic [ref=f1069e856]:
+                          - generic [ref=f1069e858]: yakuzas
+                          - generic [ref=f1069e861]:
+                            - generic [ref=f1069e862]:
+                              - generic [ref=f1069e863]: 4.07K
+                              - generic [ref=f1069e864]: Volume
+                            - generic [ref=f1069e865]:
+                              - generic [ref=f1069e866]: +66%
+                              - generic [ref=f1069e867]: Growth
+                        - generic [ref=f1069e871]:
+                          - generic [ref=f1069e872]: Members of organized crime syndicates in Japan involved in various illegal activities such as gambling, drug trafficking, and extortion. These groups have a long history dating back to the Edo period and are known for their strict codes of conduct, hierarchical structure, and distinctive tattoos. The yakuza primarily impact Japanese society, including both criminal enterprises and occasional charitable activities.
+                          - generic [ref=f1069e876]: Track Topic
+                  - link "ptaas 1K Volume +2700% Growth Service model that combines manual human penetration testing with a modern delivery platform. PTaaS is designed to deploy ongoing penetration testing programs efficiently, offering features like integrations, ease of reporting, and eliminating the need for repeated procurement processes for each test. This service is particularly beneficial for organizations seeking continuous security assessments and streamlined vulnerability management. Track Topic" [ref=f1069e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ptaas
+                    - link "ptaas 1K Volume +2700% Growth Service model that combines manual human penetration testing with a modern delivery platform. PTaaS is designed to deploy ongoing penetration testing programs efficiently, offering features like integrations, ease of reporting, and eliminating the need for repeated procurement processes for each test. This service is particularly beneficial for organizations seeking continuous security assessments and streamlined vulnerability management. Track Topic" [ref=f1069e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ptaas
+                      - generic [ref=f1069e880]:
+                        - generic [ref=f1069e881]:
+                          - generic [ref=f1069e883]: ptaas
+                          - generic [ref=f1069e886]:
+                            - generic [ref=f1069e887]:
+                              - generic [ref=f1069e888]: 1K
+                              - generic [ref=f1069e889]: Volume
+                            - generic [ref=f1069e890]:
+                              - generic [ref=f1069e891]: +2700%
+                              - generic [ref=f1069e892]: Growth
+                        - generic [ref=f1069e896]:
+                          - generic [ref=f1069e897]: Service model that combines manual human penetration testing with a modern delivery platform. PTaaS is designed to deploy ongoing penetration testing programs efficiently, offering features like integrations, ease of reporting, and eliminating the need for repeated procurement processes for each test. This service is particularly beneficial for organizations seeking continuous security assessments and streamlined vulnerability management.
+                          - generic [ref=f1069e901]: Track Topic
+                  - link "Data clean rooms 1.9K Volume +4900% Growth Secure environments where organizations can analyze and process data without exposing sensitive information. They provide tools and infrastructure for advanced data analysis while ensuring data privacy and security, allowing analysts to explore correlations, identify patterns, and extract valuable insights without the risk of data breaches. These environments are particularly useful for industries handling sensitive data, such as finance, healthcare, and marketing, enabling collaborative data analysis with strict privacy controls. Track Topic" [ref=f1069e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-clean-rooms
+                    - link "Data clean rooms 1.9K Volume +4900% Growth Secure environments where organizations can analyze and process data without exposing sensitive information. They provide tools and infrastructure for advanced data analysis while ensuring data privacy and security, allowing analysts to explore correlations, identify patterns, and extract valuable insights without the risk of data breaches. These environments are particularly useful for industries handling sensitive data, such as finance, healthcare, and marketing, enabling collaborative data analysis with strict privacy controls. Track Topic" [ref=f1069e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-clean-rooms
+                      - generic [ref=f1069e905]:
+                        - generic [ref=f1069e906]:
+                          - generic [ref=f1069e908]: Data clean rooms
+                          - generic [ref=f1069e911]:
+                            - generic [ref=f1069e912]:
+                              - generic [ref=f1069e913]: 1.9K
+                              - generic [ref=f1069e914]: Volume
+                            - generic [ref=f1069e915]:
+                              - generic [ref=f1069e916]: +4900%
+                              - generic [ref=f1069e917]: Growth
+                        - generic [ref=f1069e921]:
+                          - generic [ref=f1069e922]: Secure environments where organizations can analyze and process data without exposing sensitive information. They provide tools and infrastructure for advanced data analysis while ensuring data privacy and security, allowing analysts to explore correlations, identify patterns, and extract valuable insights without the risk of data breaches. These environments are particularly useful for industries handling sensitive data, such as finance, healthcare, and marketing, enabling collaborative data analysis with strict privacy controls.
+                          - generic [ref=f1069e926]: Track Topic
+                  - link "pihole 60.5K Volume +56% Growth Network-wide ad blocker that acts as a DNS sinkhole, primarily used to block advertisements at the network level. It intercepts DNS requests and blocks domains known to serve ads, tracking, and malware, providing a cleaner browsing experience across all devices on the network. Pi-hole is particularly beneficial for users looking to enhance their privacy and reduce ad clutter on their home or office networks. Track Topic" [ref=f1069e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pihole
+                    - link "pihole 60.5K Volume +56% Growth Network-wide ad blocker that acts as a DNS sinkhole, primarily used to block advertisements at the network level. It intercepts DNS requests and blocks domains known to serve ads, tracking, and malware, providing a cleaner browsing experience across all devices on the network. Pi-hole is particularly beneficial for users looking to enhance their privacy and reduce ad clutter on their home or office networks. Track Topic" [ref=f1069e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pihole
+                      - generic [ref=f1069e930]:
+                        - generic [ref=f1069e931]:
+                          - generic [ref=f1069e933]: pihole
+                          - generic [ref=f1069e936]:
+                            - generic [ref=f1069e937]:
+                              - generic [ref=f1069e938]: 60.5K
+                              - generic [ref=f1069e939]: Volume
+                            - generic [ref=f1069e940]:
+                              - generic [ref=f1069e941]: +56%
+                              - generic [ref=f1069e942]: Growth
+                        - generic [ref=f1069e946]:
+                          - generic [ref=f1069e947]: Network-wide ad blocker that acts as a DNS sinkhole, primarily used to block advertisements at the network level. It intercepts DNS requests and blocks domains known to serve ads, tracking, and malware, providing a cleaner browsing experience across all devices on the network. Pi-hole is particularly beneficial for users looking to enhance their privacy and reduce ad clutter on their home or office networks.
+                          - generic [ref=f1069e951]: Track Topic
+                  - link "filestore 3.6K Volume +95% Growth Fully managed file storage service that provides high-performance file systems for applications requiring a file system interface and shared file system for data. It offers features such as instantaneous backups, snapshots, and scalability, making it a persistent and shareable storage layer suitable for various use cases. Filestore is ideal for businesses needing data protection, application development, and high-performance computing solutions. Track Topic" [ref=f1069e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/filestore
+                    - link "filestore 3.6K Volume +95% Growth Fully managed file storage service that provides high-performance file systems for applications requiring a file system interface and shared file system for data. It offers features such as instantaneous backups, snapshots, and scalability, making it a persistent and shareable storage layer suitable for various use cases. Filestore is ideal for businesses needing data protection, application development, and high-performance computing solutions. Track Topic" [ref=f1069e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/filestore
+                      - generic [ref=f1069e955]:
+                        - generic [ref=f1069e956]:
+                          - generic [ref=f1069e958]: filestore
+                          - generic [ref=f1069e961]:
+                            - generic [ref=f1069e962]:
+                              - generic [ref=f1069e963]: 3.6K
+                              - generic [ref=f1069e964]: Volume
+                            - generic [ref=f1069e965]:
+                              - generic [ref=f1069e966]: +95%
+                              - generic [ref=f1069e967]: Growth
+                        - generic [ref=f1069e971]:
+                          - generic [ref=f1069e972]: Fully managed file storage service that provides high-performance file systems for applications requiring a file system interface and shared file system for data. It offers features such as instantaneous backups, snapshots, and scalability, making it a persistent and shareable storage layer suitable for various use cases. Filestore is ideal for businesses needing data protection, application development, and high-performance computing solutions.
+                          - generic [ref=f1069e976]: Track Topic
+                  - link "Near-field communication 12.1K Volume +3800% Growth Near-field communication (NFC) is a set of communication protocols that enable two electronic devices to establish communication by bringing them within close proximity, typically within 4 cm. It operates at a frequency of 13.56 MHz and can transfer data at rates ranging from 106 to 424 kbit/s, making it suitable for applications like contactless payment systems, electronic ticketing, and data exchange. NFC is particularly beneficial for users seeking secure and convenient methods for quick transactions and data sharing. Track Topic" [ref=f1069e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/near-field-communication
+                    - link "Near-field communication 12.1K Volume +3800% Growth Near-field communication (NFC) is a set of communication protocols that enable two electronic devices to establish communication by bringing them within close proximity, typically within 4 cm. It operates at a frequency of 13.56 MHz and can transfer data at rates ranging from 106 to 424 kbit/s, making it suitable for applications like contactless payment systems, electronic ticketing, and data exchange. NFC is particularly beneficial for users seeking secure and convenient methods for quick transactions and data sharing. Track Topic" [ref=f1069e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/near-field-communication
+                      - generic [ref=f1069e980]:
+                        - generic [ref=f1069e981]:
+                          - generic [ref=f1069e983]: Near-field communication
+                          - generic [ref=f1069e986]:
+                            - generic [ref=f1069e987]:
+                              - generic [ref=f1069e988]: 12.1K
+                              - generic [ref=f1069e989]: Volume
+                            - generic [ref=f1069e990]:
+                              - generic [ref=f1069e991]: +3800%
+                              - generic [ref=f1069e992]: Growth
+                        - generic [ref=f1069e996]:
+                          - generic [ref=f1069e997]: Near-field communication (NFC) is a set of communication protocols that enable two electronic devices to establish communication by bringing them within close proximity, typically within 4 cm. It operates at a frequency of 13.56 MHz and can transfer data at rates ranging from 106 to 424 kbit/s, making it suitable for applications like contactless payment systems, electronic ticketing, and data exchange. NFC is particularly beneficial for users seeking secure and convenient methods for quick transactions and data sharing.
+                          - generic [ref=f1069e1001]: Track Topic
+                - generic [ref=f1069e1003]:
+                  - generic [ref=f1069e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f1069e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-regular-topics-by-discovered-date?page=2&brands=false
+                  - link "3" [ref=f1069e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-regular-topics-by-discovered-date?page=3&brands=false
+                  - link [ref=f1069e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f1069e1008]
+              - contentinfo [ref=f1069e1010]:
+                - paragraph [ref=f1069e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1068e39]:
+          - list "유용한 링크" [ref=f1068e41]:
+            - listitem [ref=f1068e42]:
+              - link "쿠키 설정" [ref=f1068e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1068e44]:
+              - link "법률 정보" [ref=f1068e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1068e46]:
+              - link "문의하기" [ref=f1068e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1068e48] [cursor=pointer]
+        - contentinfo [ref=f1068e53]:
+          - generic [ref=f1068e54]:
+            - generic [ref=f1068e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1068e56]
+              - paragraph [ref=f1068e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1068e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1068e59]:
+              - generic [ref=f1068e60]:
+                - paragraph [ref=f1068e61]: Semrush
+                - list [ref=f1068e62]:
+                  - listitem [ref=f1068e63]:
+                    - link "Semrush One" [ref=f1068e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1068e65]:
+                    - link "기능" [ref=f1068e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1068e67]:
+                    - link "가격" [ref=f1068e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1068e69]:
+                    - link "Semrush 비교" [ref=f1068e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1068e71]:
+                    - link "성공사례" [ref=f1068e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1068e73]:
+                    - link "통계 자료 및 수치" [ref=f1068e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1068e75]:
+                    - link "제휴 프로그램" [ref=f1068e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1068e77]:
+                - paragraph [ref=f1068e78]: 추가 도구
+                - list [ref=f1068e79]:
+                  - listitem [ref=f1068e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1068e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1068e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1068e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1068e84]:
+                    - link "엔터프라이즈 SI" [ref=f1068e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1068e86]:
+                    - link "Insights24" [ref=f1068e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1068e88]:
+                    - link "Mfour" [ref=f1068e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1068e90]:
+                    - link "App Center" [ref=f1068e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1068e92]:
+                    - link "상위 웹사이트" [ref=f1068e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1068e94]:
+                    - link "무료 도구" [ref=f1068e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1068e96]:
+                    - link "Sensor" [ref=f1068e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1068e98]:
+                - paragraph [ref=f1068e99]: 회사
+                - list [ref=f1068e100]:
+                  - listitem [ref=f1068e101]:
+                    - link "회사 정보" [ref=f1068e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1068e103]:
+                    - link "뉴스" [ref=f1068e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1068e105]:
+                    - link "지원 가능 직무" [ref=f1068e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1068e107]:
+                    - link "파트너" [ref=f1068e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1068e109]:
+                    - link "Semrush Select" [ref=f1068e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1068e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1068e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1068e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1068e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1068e115]:
+                    - link "문의하기" [ref=f1068e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1068e117]:
+                - generic [ref=f1068e118]:
+                  - paragraph [ref=f1068e119]: 지원
+                  - list [ref=f1068e120]:
+                    - listitem [ref=f1068e121]:
+                      - link "지식 베이스" [ref=f1068e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1068e123]:
+                      - link "아카데미" [ref=f1068e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1068e125]:
+                      - link "Semrush API" [ref=f1068e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1068e127]:
+                  - paragraph [ref=f1068e128]: 업계 뉴스
+                  - list [ref=f1068e129]:
+                    - listitem [ref=f1068e130]:
+                      - link "Semrush 블로그" [ref=f1068e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1068e132]:
+                      - link "웨비나" [ref=f1068e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1068e134]:
+                      - link "앰배서더 프로그램" [ref=f1068e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1068e136]:
+              - list [ref=f1068e137]:
+                - listitem [ref=f1068e138]:
+                  - link "Semrush linkedin" [ref=f1068e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1068e140]:
+                  - link "Semrush instagram" [ref=f1068e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1068e142]:
+                  - link "Semrush tiktok" [ref=f1068e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1068e144]:
+                  - link "Semrush youtube" [ref=f1068e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1068e146]:
+                  - link "Semrush facebook" [ref=f1068e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1068e148]:
+                  - link "Semrush twitter" [ref=f1068e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1068e150]:
+                - link "Adobe" [ref=f1068e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1068e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1068e154]:
+              - listitem [ref=f1068e155]:
+                - link "개인정보처리방침" [ref=f1068e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1068e157]:
+                - link "서비스 약관" [ref=f1068e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1068e159]:
+                - link "쿠키 설정" [ref=f1068e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1068e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1068e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1068e165] [cursor=pointer]:
+    - img [ref=f1068e167]
+    - generic:
+      - img

@@ -1,0 +1,816 @@
+- generic [active] [ref=f1120e1]:
+  - generic [ref=f1120e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1120e4]
+    - generic [ref=f1120e5]:
+      - main [ref=f1120e6]:
+        - generic [ref=f1120e8]:
+          - generic [ref=f1120e10]:
+            - generic [ref=f1120e11]:
+              - link "Go to Semrush home" [ref=f1120e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1120e13]
+              - navigation [ref=f1120e15]:
+                - link "My apps" [ref=f1120e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1120e18]: My apps
+                - link "Store" [ref=f1120e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1120e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1120e22]:
+              - link "Exploding Topics" [ref=f1120e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1120e25]: Exploding Topics
+            - generic [ref=f1120e26]:
+              - link "User manual" [ref=f1120e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1120e28]:
+                  - img
+                  - generic [ref=f1120e29]: User manual
+              - button "Send feedback" [ref=f1120e30] [cursor=pointer]:
+                - generic [ref=f1120e31]:
+                  - img
+                  - generic [ref=f1120e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1120e33] [cursor=pointer]:
+                - img [ref=f1120e35]
+          - iframe [ref=f1120e38]:
+            - generic [ref=f1121e81]:
+              - generic [ref=f1121e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1121e83]:
+                  - link [ref=f1121e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1121e85]
+                  - link "Dashboard" [ref=f1121e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1121e105]
+                    - generic [ref=f1121e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1121e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1121e112]
+                    - generic [ref=f1121e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1121e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1121e123]
+                    - generic [ref=f1121e128]: Trends Database
+                    - img [ref=f1121e129]
+                  - link "TikTok Insights BETA" [ref=f1121e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1121e133]
+                    - generic [ref=f1121e137]: TikTok Insights
+                    - generic [ref=f1121e138]: BETA
+                  - link "Trend Analysis" [ref=f1121e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1121e141]
+                    - generic [ref=f1121e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1121e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1121e148]
+                    - generic [ref=f1121e151]: Trending Startups
+                  - link "Trending Products" [ref=f1121e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1121e154]
+                    - generic [ref=f1121e161]: Trending Products
+                  - link "Meta Trends" [ref=f1121e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1121e164]
+                    - generic [ref=f1121e168]: Meta Trends
+                  - link "Reports Library" [ref=f1121e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1121e171]
+                    - generic [ref=f1121e178]: Reports Library
+                  - link "API Access" [ref=f1121e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1121e181]
+                    - generic [ref=f1121e185]: API Access
+              - generic [ref=f1121e186]:
+                - generic [ref=f1121e187]:
+                  - link "Database" [ref=f1121e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1121e189]: /
+                  - generic [ref=f1121e190]: Human Resources
+                - generic [ref=f1121e191]:
+                  - generic [ref=f1121e192]: Human Resources Topics
+                  - button "Export Trend Data to CSV" [ref=f1121e194] [cursor=pointer]:
+                    - img [ref=f1121e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1121e199]:
+                  - generic [ref=f1121e200]:
+                    - generic [ref=f1121e201]: Sort By
+                    - generic [ref=f1121e206] [cursor=pointer]:
+                      - generic [ref=f1121e207]: Growth
+                      - img [ref=f1121e208]
+                  - generic [ref=f1121e210]:
+                    - generic [ref=f1121e211]: Timeframe
+                    - generic [ref=f1121e216] [cursor=pointer]:
+                      - generic [ref=f1121e217]: 5 years
+                      - img [ref=f1121e218]
+                  - generic [ref=f1121e220]:
+                    - generic [ref=f1121e221]: Growth
+                    - generic [ref=f1121e226] [cursor=pointer]:
+                      - generic [ref=f1121e227]: exploding
+                      - img [ref=f1121e228]
+                  - generic [ref=f1121e230]:
+                    - generic [ref=f1121e231]: Type
+                    - generic [ref=f1121e236] [cursor=pointer]:
+                      - generic [ref=f1121e237]: brands
+                      - img [ref=f1121e238]
+                  - generic [ref=f1121e240]:
+                    - generic [ref=f1121e241]: Volatility
+                    - generic [ref=f1121e246] [cursor=pointer]:
+                      - generic [ref=f1121e247]: Volatile + Stable
+                      - img [ref=f1121e248]
+                - generic [ref=f1121e251]:
+                  - link "Oyster hr 5.4K Volume +500% Growth Distributed talent enablement platform designed to assist HR leaders in managing a global workforce. Oyster HR differentiates itself by offering comprehensive solutions for hiring, paying, managing, and developing remote employees, ensuring compliance with local regulations and providing a seamless experience for distributed teams. The platform primarily targets HR professionals and companies looking to efficiently manage and support a geographically dispersed workforce. Track Topic" [ref=f1121e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/oyster-hr
+                    - link "Oyster hr 5.4K Volume +500% Growth Distributed talent enablement platform designed to assist HR leaders in managing a global workforce. Oyster HR differentiates itself by offering comprehensive solutions for hiring, paying, managing, and developing remote employees, ensuring compliance with local regulations and providing a seamless experience for distributed teams. The platform primarily targets HR professionals and companies looking to efficiently manage and support a geographically dispersed workforce. Track Topic" [ref=f1121e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/oyster-hr
+                      - generic [ref=f1121e255]:
+                        - generic [ref=f1121e256]:
+                          - generic [ref=f1121e258]: Oyster hr
+                          - generic [ref=f1121e261]:
+                            - generic [ref=f1121e262]:
+                              - generic [ref=f1121e263]: 5.4K
+                              - generic [ref=f1121e264]: Volume
+                            - generic [ref=f1121e265]:
+                              - generic [ref=f1121e266]: +500%
+                              - generic [ref=f1121e267]: Growth
+                        - generic [ref=f1121e271]:
+                          - generic [ref=f1121e272]: Distributed talent enablement platform designed to assist HR leaders in managing a global workforce. Oyster HR differentiates itself by offering comprehensive solutions for hiring, paying, managing, and developing remote employees, ensuring compliance with local regulations and providing a seamless experience for distributed teams. The platform primarily targets HR professionals and companies looking to efficiently manage and support a geographically dispersed workforce.
+                          - generic [ref=f1121e276]: Track Topic
+                  - link "coatue 12.1K Volume +500% Growth Investment management firm specializing in technology-focused investments across public and private markets. Coatue differentiates itself by leveraging deep industry expertise and a data-driven approach to identify high-growth opportunities in sectors such as technology, media, telecommunications, consumer, and healthcare. The firm primarily targets institutional investors and high-net-worth individuals seeking exposure to innovative and high-potential companies. Track Topic" [ref=f1121e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/coatue
+                    - link "coatue 12.1K Volume +500% Growth Investment management firm specializing in technology-focused investments across public and private markets. Coatue differentiates itself by leveraging deep industry expertise and a data-driven approach to identify high-growth opportunities in sectors such as technology, media, telecommunications, consumer, and healthcare. The firm primarily targets institutional investors and high-net-worth individuals seeking exposure to innovative and high-potential companies. Track Topic" [ref=f1121e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/coatue
+                      - generic [ref=f1121e280]:
+                        - generic [ref=f1121e281]:
+                          - generic [ref=f1121e283]: coatue
+                          - generic [ref=f1121e286]:
+                            - generic [ref=f1121e287]:
+                              - generic [ref=f1121e288]: 12.1K
+                              - generic [ref=f1121e289]: Volume
+                            - generic [ref=f1121e290]:
+                              - generic [ref=f1121e291]: +500%
+                              - generic [ref=f1121e292]: Growth
+                        - generic [ref=f1121e296]:
+                          - generic [ref=f1121e297]: Investment management firm specializing in technology-focused investments across public and private markets. Coatue differentiates itself by leveraging deep industry expertise and a data-driven approach to identify high-growth opportunities in sectors such as technology, media, telecommunications, consumer, and healthcare. The firm primarily targets institutional investors and high-net-worth individuals seeking exposure to innovative and high-potential companies.
+                          - generic [ref=f1121e301]: Track Topic
+                  - link "Clipboard Health 18.1K Volume +490% Growth Technology-focused company in the healthcare sector that provides a platform to connect healthcare professionals with open shifts at various healthcare facilities. The platform offers flexibility and freedom for healthcare professionals while providing efficient staffing solutions for healthcare facilities, differentiating itself through its user-friendly interface and real-time shift matching. Clipboard Health primarily targets healthcare professionals seeking flexible work opportunities and healthcare facilities in need of reliable staffing solutions. Track Topic" [ref=f1121e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clipboard-health
+                    - link "Clipboard Health 18.1K Volume +490% Growth Technology-focused company in the healthcare sector that provides a platform to connect healthcare professionals with open shifts at various healthcare facilities. The platform offers flexibility and freedom for healthcare professionals while providing efficient staffing solutions for healthcare facilities, differentiating itself through its user-friendly interface and real-time shift matching. Clipboard Health primarily targets healthcare professionals seeking flexible work opportunities and healthcare facilities in need of reliable staffing solutions. Track Topic" [ref=f1121e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clipboard-health
+                      - generic [ref=f1121e305]:
+                        - generic [ref=f1121e306]:
+                          - generic [ref=f1121e308]: Clipboard Health
+                          - generic [ref=f1121e311]:
+                            - generic [ref=f1121e312]:
+                              - generic [ref=f1121e313]: 18.1K
+                              - generic [ref=f1121e314]: Volume
+                            - generic [ref=f1121e315]:
+                              - generic [ref=f1121e316]: +490%
+                              - generic [ref=f1121e317]: Growth
+                        - generic [ref=f1121e321]:
+                          - generic [ref=f1121e322]: Technology-focused company in the healthcare sector that provides a platform to connect healthcare professionals with open shifts at various healthcare facilities. The platform offers flexibility and freedom for healthcare professionals while providing efficient staffing solutions for healthcare facilities, differentiating itself through its user-friendly interface and real-time shift matching. Clipboard Health primarily targets healthcare professionals seeking flexible work opportunities and healthcare facilities in need of reliable staffing solutions.
+                          - generic [ref=f1121e326]: Track Topic
+                  - link "Modern hire 880 Volume +478% Growth End-to-end hiring platform that leverages AI to accelerate the hiring process and enhance the experience for both candidates and recruiters. The platform engages candidates through conversational AI and text automation, which helps increase recruiter productivity and streamline the hiring workflow. Modern Hire is primarily targeted at HR professionals and organizations looking to optimize their recruitment processes and improve candidate engagement. Track Topic" [ref=f1121e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/modern-hire
+                    - link "Modern hire 880 Volume +478% Growth End-to-end hiring platform that leverages AI to accelerate the hiring process and enhance the experience for both candidates and recruiters. The platform engages candidates through conversational AI and text automation, which helps increase recruiter productivity and streamline the hiring workflow. Modern Hire is primarily targeted at HR professionals and organizations looking to optimize their recruitment processes and improve candidate engagement. Track Topic" [ref=f1121e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/modern-hire
+                      - generic [ref=f1121e330]:
+                        - generic [ref=f1121e331]:
+                          - generic [ref=f1121e333]: Modern hire
+                          - generic [ref=f1121e336]:
+                            - generic [ref=f1121e337]:
+                              - generic [ref=f1121e338]: "880"
+                              - generic [ref=f1121e339]: Volume
+                            - generic [ref=f1121e340]:
+                              - generic [ref=f1121e341]: +478%
+                              - generic [ref=f1121e342]: Growth
+                        - generic [ref=f1121e346]:
+                          - generic [ref=f1121e347]: End-to-end hiring platform that leverages AI to accelerate the hiring process and enhance the experience for both candidates and recruiters. The platform engages candidates through conversational AI and text automation, which helps increase recruiter productivity and streamline the hiring workflow. Modern Hire is primarily targeted at HR professionals and organizations looking to optimize their recruitment processes and improve candidate engagement.
+                          - generic [ref=f1121e351]: Track Topic
+                  - link "rocketreach 201K Volume +469% Growth Company that provides verified contact details for a vast database of professionals across a variety of fields, allowing businesses to phone or email decision-makers directly. Track Topic" [ref=f1121e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rocketreach
+                    - link "rocketreach 201K Volume +469% Growth Company that provides verified contact details for a vast database of professionals across a variety of fields, allowing businesses to phone or email decision-makers directly. Track Topic" [ref=f1121e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rocketreach
+                      - generic [ref=f1121e355]:
+                        - generic [ref=f1121e356]:
+                          - generic [ref=f1121e358]: rocketreach
+                          - generic [ref=f1121e361]:
+                            - generic [ref=f1121e362]:
+                              - generic [ref=f1121e363]: 201K
+                              - generic [ref=f1121e364]: Volume
+                            - generic [ref=f1121e365]:
+                              - generic [ref=f1121e366]: +469%
+                              - generic [ref=f1121e367]: Growth
+                        - generic [ref=f1121e371]:
+                          - generic [ref=f1121e372]: Company that provides verified contact details for a vast database of professionals across a variety of fields, allowing businesses to phone or email decision-makers directly.
+                          - generic [ref=f1121e376]: Track Topic
+                  - link "Teamtailor 60.5K Volume +446% Growth Recruitment software platform offering a comprehensive suite of tools to streamline the hiring process for businesses. It differentiates itself with features like candidate evaluations, automated workflows, and a user-friendly interface, enhancing the candidate experience and simplifying recruitment tasks. The platform is primarily targeted at companies looking to improve their talent acquisition and management processes. Track Topic" [ref=f1121e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/teamtailor
+                    - link "Teamtailor 60.5K Volume +446% Growth Recruitment software platform offering a comprehensive suite of tools to streamline the hiring process for businesses. It differentiates itself with features like candidate evaluations, automated workflows, and a user-friendly interface, enhancing the candidate experience and simplifying recruitment tasks. The platform is primarily targeted at companies looking to improve their talent acquisition and management processes. Track Topic" [ref=f1121e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/teamtailor
+                      - generic [ref=f1121e380]:
+                        - generic [ref=f1121e381]:
+                          - generic [ref=f1121e383]: Teamtailor
+                          - generic [ref=f1121e386]:
+                            - generic [ref=f1121e387]:
+                              - generic [ref=f1121e388]: 60.5K
+                              - generic [ref=f1121e389]: Volume
+                            - generic [ref=f1121e390]:
+                              - generic [ref=f1121e391]: +446%
+                              - generic [ref=f1121e392]: Growth
+                        - generic [ref=f1121e396]:
+                          - generic [ref=f1121e397]: Recruitment software platform offering a comprehensive suite of tools to streamline the hiring process for businesses. It differentiates itself with features like candidate evaluations, automated workflows, and a user-friendly interface, enhancing the candidate experience and simplifying recruitment tasks. The platform is primarily targeted at companies looking to improve their talent acquisition and management processes.
+                          - generic [ref=f1121e401]: Track Topic
+                  - link "Workpay 8.1K Volume +443% Growth Software company based in Nairobi, Kenya, offering HR and payroll solutions for businesses in Africa. The platform allows employers to manage HR, payroll, and compliance across multiple countries from a single interface, differentiating itself with its regional focus and comprehensive features. Workpay primarily targets businesses in Africa seeking efficient and compliant HR and payroll management solutions. Track Topic" [ref=f1121e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/workpay
+                    - link "Workpay 8.1K Volume +443% Growth Software company based in Nairobi, Kenya, offering HR and payroll solutions for businesses in Africa. The platform allows employers to manage HR, payroll, and compliance across multiple countries from a single interface, differentiating itself with its regional focus and comprehensive features. Workpay primarily targets businesses in Africa seeking efficient and compliant HR and payroll management solutions. Track Topic" [ref=f1121e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workpay
+                      - generic [ref=f1121e405]:
+                        - generic [ref=f1121e406]:
+                          - generic [ref=f1121e408]: Workpay
+                          - generic [ref=f1121e411]:
+                            - generic [ref=f1121e412]:
+                              - generic [ref=f1121e413]: 8.1K
+                              - generic [ref=f1121e414]: Volume
+                            - generic [ref=f1121e415]:
+                              - generic [ref=f1121e416]: +443%
+                              - generic [ref=f1121e417]: Growth
+                        - generic [ref=f1121e421]:
+                          - generic [ref=f1121e422]: Software company based in Nairobi, Kenya, offering HR and payroll solutions for businesses in Africa. The platform allows employers to manage HR, payroll, and compliance across multiple countries from a single interface, differentiating itself with its regional focus and comprehensive features. Workpay primarily targets businesses in Africa seeking efficient and compliant HR and payroll management solutions.
+                          - generic [ref=f1121e426]: Track Topic
+                  - link "Humaans 8.1K Volume +438% Growth Design library that enables users to create mix-and-match illustrations of people. It is particularly useful for designers using tools like InVision Studio and Sketch, allowing them to rotate and position different elements of the human body to create custom illustrations. Humaans is primarily targeted at graphic designers and digital artists seeking customizable and versatile illustration options for their projects. Track Topic" [ref=f1121e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/humaans
+                    - link "Humaans 8.1K Volume +438% Growth Design library that enables users to create mix-and-match illustrations of people. It is particularly useful for designers using tools like InVision Studio and Sketch, allowing them to rotate and position different elements of the human body to create custom illustrations. Humaans is primarily targeted at graphic designers and digital artists seeking customizable and versatile illustration options for their projects. Track Topic" [ref=f1121e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/humaans
+                      - generic [ref=f1121e430]:
+                        - generic [ref=f1121e431]:
+                          - generic [ref=f1121e433]: Humaans
+                          - generic [ref=f1121e436]:
+                            - generic [ref=f1121e437]:
+                              - generic [ref=f1121e438]: 8.1K
+                              - generic [ref=f1121e439]: Volume
+                            - generic [ref=f1121e440]:
+                              - generic [ref=f1121e441]: +438%
+                              - generic [ref=f1121e442]: Growth
+                        - generic [ref=f1121e446]:
+                          - generic [ref=f1121e447]: Design library that enables users to create mix-and-match illustrations of people. It is particularly useful for designers using tools like InVision Studio and Sketch, allowing them to rotate and position different elements of the human body to create custom illustrations. Humaans is primarily targeted at graphic designers and digital artists seeking customizable and versatile illustration options for their projects.
+                          - generic [ref=f1121e451]: Track Topic
+                  - link "Jobscan 135K Volume +421% Growth Tool designed to help job seekers optimize their resumes and LinkedIn profiles to align with job descriptions. It utilizes algorithms to analyze job postings and compare them with the user's resume or profile, offering suggestions for improvement to enhance visibility to recruiters and applicant tracking systems (ATS). Jobscan is particularly beneficial for job seekers aiming to increase their chances of getting noticed and securing interviews. Track Topic" [ref=f1121e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jobscan
+                    - link "Jobscan 135K Volume +421% Growth Tool designed to help job seekers optimize their resumes and LinkedIn profiles to align with job descriptions. It utilizes algorithms to analyze job postings and compare them with the user's resume or profile, offering suggestions for improvement to enhance visibility to recruiters and applicant tracking systems (ATS). Jobscan is particularly beneficial for job seekers aiming to increase their chances of getting noticed and securing interviews. Track Topic" [ref=f1121e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jobscan
+                      - generic [ref=f1121e455]:
+                        - generic [ref=f1121e456]:
+                          - generic [ref=f1121e458]: Jobscan
+                          - generic [ref=f1121e461]:
+                            - generic [ref=f1121e462]:
+                              - generic [ref=f1121e463]: 135K
+                              - generic [ref=f1121e464]: Volume
+                            - generic [ref=f1121e465]:
+                              - generic [ref=f1121e466]: +421%
+                              - generic [ref=f1121e467]: Growth
+                        - generic [ref=f1121e471]:
+                          - generic [ref=f1121e472]: Tool designed to help job seekers optimize their resumes and LinkedIn profiles to align with job descriptions. It utilizes algorithms to analyze job postings and compare them with the user's resume or profile, offering suggestions for improvement to enhance visibility to recruiters and applicant tracking systems (ATS). Jobscan is particularly beneficial for job seekers aiming to increase their chances of getting noticed and securing interviews.
+                          - generic [ref=f1121e476]: Track Topic
+                  - link "Onedigital 22.2K Volume +417% Growth OneDigital is a comprehensive provider of employee benefits, financial services, and human resources solutions for small and mid-sized businesses. The company combines personalized, tech-enabled services to enhance employee experience and support business growth through health, retirement, and wealth strategies. OneDigital is targeted at employers looking to improve their bottom line and employee engagement, offering a unified platform that includes compliance, risk management, payroll, and optimization services. Track Topic" [ref=f1121e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/onedigital
+                    - link "Onedigital 22.2K Volume +417% Growth OneDigital is a comprehensive provider of employee benefits, financial services, and human resources solutions for small and mid-sized businesses. The company combines personalized, tech-enabled services to enhance employee experience and support business growth through health, retirement, and wealth strategies. OneDigital is targeted at employers looking to improve their bottom line and employee engagement, offering a unified platform that includes compliance, risk management, payroll, and optimization services. Track Topic" [ref=f1121e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/onedigital
+                      - generic [ref=f1121e480]:
+                        - generic [ref=f1121e481]:
+                          - generic [ref=f1121e483]: Onedigital
+                          - generic [ref=f1121e486]:
+                            - generic [ref=f1121e487]:
+                              - generic [ref=f1121e488]: 22.2K
+                              - generic [ref=f1121e489]: Volume
+                            - generic [ref=f1121e490]:
+                              - generic [ref=f1121e491]: +417%
+                              - generic [ref=f1121e492]: Growth
+                        - generic [ref=f1121e496]:
+                          - generic [ref=f1121e497]: OneDigital is a comprehensive provider of employee benefits, financial services, and human resources solutions for small and mid-sized businesses. The company combines personalized, tech-enabled services to enhance employee experience and support business growth through health, retirement, and wealth strategies. OneDigital is targeted at employers looking to improve their bottom line and employee engagement, offering a unified platform that includes compliance, risk management, payroll, and optimization services.
+                          - generic [ref=f1121e501]: Track Topic
+                  - link "Factorial HR 14.8K Volume +400% Growth Software platform designed to assist HR teams with various tasks such as absence management, document management, and performance assessments. It includes features like customizable surveys, performance reviews, and built-in analytics, differentiating itself by emphasizing data security and solving daily challenges faced by HR professionals. Factorial HR is primarily targeted at HR departments in small to medium-sized businesses seeking to streamline their HR processes and improve efficiency. Track Topic" [ref=f1121e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/factorial-hr
+                    - link "Factorial HR 14.8K Volume +400% Growth Software platform designed to assist HR teams with various tasks such as absence management, document management, and performance assessments. It includes features like customizable surveys, performance reviews, and built-in analytics, differentiating itself by emphasizing data security and solving daily challenges faced by HR professionals. Factorial HR is primarily targeted at HR departments in small to medium-sized businesses seeking to streamline their HR processes and improve efficiency. Track Topic" [ref=f1121e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/factorial-hr
+                      - generic [ref=f1121e505]:
+                        - generic [ref=f1121e506]:
+                          - generic [ref=f1121e508]: Factorial HR
+                          - generic [ref=f1121e511]:
+                            - generic [ref=f1121e512]:
+                              - generic [ref=f1121e513]: 14.8K
+                              - generic [ref=f1121e514]: Volume
+                            - generic [ref=f1121e515]:
+                              - generic [ref=f1121e516]: +400%
+                              - generic [ref=f1121e517]: Growth
+                        - generic [ref=f1121e521]:
+                          - generic [ref=f1121e522]: Software platform designed to assist HR teams with various tasks such as absence management, document management, and performance assessments. It includes features like customizable surveys, performance reviews, and built-in analytics, differentiating itself by emphasizing data security and solving daily challenges faced by HR professionals. Factorial HR is primarily targeted at HR departments in small to medium-sized businesses seeking to streamline their HR processes and improve efficiency.
+                          - generic [ref=f1121e526]: Track Topic
+                  - link "Signalhire 49.5K Volume +400% Growth Talent acquisition software that leverages Big Data to identify trends in staff flow, company climate, and hiring activities. It offers a comprehensive database of potential candidates, verified contact details, integration with various ATS and CRM tools, advanced search filters, and analytics to streamline the recruitment process. SignalHire is primarily targeted at recruiters and HR professionals seeking to enhance their hiring efficiency and make data-driven decisions. Track Topic" [ref=f1121e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/signalhire
+                    - link "Signalhire 49.5K Volume +400% Growth Talent acquisition software that leverages Big Data to identify trends in staff flow, company climate, and hiring activities. It offers a comprehensive database of potential candidates, verified contact details, integration with various ATS and CRM tools, advanced search filters, and analytics to streamline the recruitment process. SignalHire is primarily targeted at recruiters and HR professionals seeking to enhance their hiring efficiency and make data-driven decisions. Track Topic" [ref=f1121e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/signalhire
+                      - generic [ref=f1121e530]:
+                        - generic [ref=f1121e531]:
+                          - generic [ref=f1121e533]: Signalhire
+                          - generic [ref=f1121e536]:
+                            - generic [ref=f1121e537]:
+                              - generic [ref=f1121e538]: 49.5K
+                              - generic [ref=f1121e539]: Volume
+                            - generic [ref=f1121e540]:
+                              - generic [ref=f1121e541]: +400%
+                              - generic [ref=f1121e542]: Growth
+                        - generic [ref=f1121e546]:
+                          - generic [ref=f1121e547]: Talent acquisition software that leverages Big Data to identify trends in staff flow, company climate, and hiring activities. It offers a comprehensive database of potential candidates, verified contact details, integration with various ATS and CRM tools, advanced search filters, and analytics to streamline the recruitment process. SignalHire is primarily targeted at recruiters and HR professionals seeking to enhance their hiring efficiency and make data-driven decisions.
+                          - generic [ref=f1121e551]: Track Topic
+                  - link "Zayzoon 90.5K Volume +400% Growth ZayZoon is a financial technology company specializing in earned wage access (EWA) and employee financial wellness solutions. Founded in 2014, ZayZoon offers employees the ability to access their earned wages before traditional payday schedules, aiming to reduce financial stress and improve overall financial well-being. This service is particularly beneficial for small and medium-sized businesses seeking to enhance employee satisfaction, productivity, and retention by offering flexible pay options and financial education resources. Track Topic" [ref=f1121e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zayzoon-9ee8SrZr
+                    - link "Zayzoon 90.5K Volume +400% Growth ZayZoon is a financial technology company specializing in earned wage access (EWA) and employee financial wellness solutions. Founded in 2014, ZayZoon offers employees the ability to access their earned wages before traditional payday schedules, aiming to reduce financial stress and improve overall financial well-being. This service is particularly beneficial for small and medium-sized businesses seeking to enhance employee satisfaction, productivity, and retention by offering flexible pay options and financial education resources. Track Topic" [ref=f1121e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zayzoon-9ee8SrZr
+                      - generic [ref=f1121e555]:
+                        - generic [ref=f1121e556]:
+                          - generic [ref=f1121e558]: Zayzoon
+                          - generic [ref=f1121e561]:
+                            - generic [ref=f1121e562]:
+                              - generic [ref=f1121e563]: 90.5K
+                              - generic [ref=f1121e564]: Volume
+                            - generic [ref=f1121e565]:
+                              - generic [ref=f1121e566]: +400%
+                              - generic [ref=f1121e567]: Growth
+                        - generic [ref=f1121e571]:
+                          - generic [ref=f1121e572]: ZayZoon is a financial technology company specializing in earned wage access (EWA) and employee financial wellness solutions. Founded in 2014, ZayZoon offers employees the ability to access their earned wages before traditional payday schedules, aiming to reduce financial stress and improve overall financial well-being. This service is particularly beneficial for small and medium-sized businesses seeking to enhance employee satisfaction, productivity, and retention by offering flexible pay options and financial education resources.
+                          - generic [ref=f1121e576]: Track Topic
+                  - link "smartsuite 8.1K Volume +400% Growth Software company providing a collaborative work management platform designed to assist organizations in planning, tracking, and managing workflows. It offers customizable workflows and over 200 templates to facilitate task coordination across teams, aiming to enhance efficiency in solving business problems. The platform is targeted at businesses and organizations seeking to improve their workflow management and team collaboration. Track Topic" [ref=f1121e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smartsuite
+                    - link "smartsuite 8.1K Volume +400% Growth Software company providing a collaborative work management platform designed to assist organizations in planning, tracking, and managing workflows. It offers customizable workflows and over 200 templates to facilitate task coordination across teams, aiming to enhance efficiency in solving business problems. The platform is targeted at businesses and organizations seeking to improve their workflow management and team collaboration. Track Topic" [ref=f1121e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smartsuite
+                      - generic [ref=f1121e580]:
+                        - generic [ref=f1121e581]:
+                          - generic [ref=f1121e583]: smartsuite
+                          - generic [ref=f1121e586]:
+                            - generic [ref=f1121e587]:
+                              - generic [ref=f1121e588]: 8.1K
+                              - generic [ref=f1121e589]: Volume
+                            - generic [ref=f1121e590]:
+                              - generic [ref=f1121e591]: +400%
+                              - generic [ref=f1121e592]: Growth
+                        - generic [ref=f1121e596]:
+                          - generic [ref=f1121e597]: Software company providing a collaborative work management platform designed to assist organizations in planning, tracking, and managing workflows. It offers customizable workflows and over 200 templates to facilitate task coordination across teams, aiming to enhance efficiency in solving business problems. The platform is targeted at businesses and organizations seeking to improve their workflow management and team collaboration.
+                          - generic [ref=f1121e601]: Track Topic
+                  - link "The hire talent 70 Volume +386% Growth Executive search firm and temporary staffing solutions provider offering a range of services including direct hire, contract-to-hire, MSP staffing, Vendor Neutral Program staffing, and consulting services. The Hire Talent differentiates itself by providing comprehensive staffing solutions on a national level, catering to various client needs across multiple industries. The primary target demographic includes businesses and organizations seeking specialized staffing and executive search services to fulfill their workforce requirements. Track Topic" [ref=f1121e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-hire-talent
+                    - link "The hire talent 70 Volume +386% Growth Executive search firm and temporary staffing solutions provider offering a range of services including direct hire, contract-to-hire, MSP staffing, Vendor Neutral Program staffing, and consulting services. The Hire Talent differentiates itself by providing comprehensive staffing solutions on a national level, catering to various client needs across multiple industries. The primary target demographic includes businesses and organizations seeking specialized staffing and executive search services to fulfill their workforce requirements. Track Topic" [ref=f1121e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-hire-talent
+                      - generic [ref=f1121e605]:
+                        - generic [ref=f1121e606]:
+                          - generic [ref=f1121e608]: The hire talent
+                          - generic [ref=f1121e611]:
+                            - generic [ref=f1121e612]:
+                              - generic [ref=f1121e613]: "70"
+                              - generic [ref=f1121e614]: Volume
+                            - generic [ref=f1121e615]:
+                              - generic [ref=f1121e616]: +386%
+                              - generic [ref=f1121e617]: Growth
+                        - generic [ref=f1121e621]:
+                          - generic [ref=f1121e622]: Executive search firm and temporary staffing solutions provider offering a range of services including direct hire, contract-to-hire, MSP staffing, Vendor Neutral Program staffing, and consulting services. The Hire Talent differentiates itself by providing comprehensive staffing solutions on a national level, catering to various client needs across multiple industries. The primary target demographic includes businesses and organizations seeking specialized staffing and executive search services to fulfill their workforce requirements.
+                          - generic [ref=f1121e626]: Track Topic
+                  - link "Alva labs 6.6K Volume +378% Growth Company that designs and develops application software focused on personality and logic assessments, training, and visual reporting. Their solutions are distinguished by their ability to provide comprehensive assessments and detailed visual reports, aiding in better decision-making processes. Alva Labs primarily serves businesses and organizations in Sweden looking to enhance their recruitment and training processes. Track Topic" [ref=f1121e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/alva-labs
+                    - link "Alva labs 6.6K Volume +378% Growth Company that designs and develops application software focused on personality and logic assessments, training, and visual reporting. Their solutions are distinguished by their ability to provide comprehensive assessments and detailed visual reports, aiding in better decision-making processes. Alva Labs primarily serves businesses and organizations in Sweden looking to enhance their recruitment and training processes. Track Topic" [ref=f1121e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/alva-labs
+                      - generic [ref=f1121e630]:
+                        - generic [ref=f1121e631]:
+                          - generic [ref=f1121e633]: Alva labs
+                          - generic [ref=f1121e636]:
+                            - generic [ref=f1121e637]:
+                              - generic [ref=f1121e638]: 6.6K
+                              - generic [ref=f1121e639]: Volume
+                            - generic [ref=f1121e640]:
+                              - generic [ref=f1121e641]: +378%
+                              - generic [ref=f1121e642]: Growth
+                        - generic [ref=f1121e646]:
+                          - generic [ref=f1121e647]: Company that designs and develops application software focused on personality and logic assessments, training, and visual reporting. Their solutions are distinguished by their ability to provide comprehensive assessments and detailed visual reports, aiding in better decision-making processes. Alva Labs primarily serves businesses and organizations in Sweden looking to enhance their recruitment and training processes.
+                          - generic [ref=f1121e651]: Track Topic
+                  - link "Time Doctor 33.1K Volume +377% Growth Time tracking software designed to help increase productivity by providing insights into how time is spent. It tracks the total time spent on different projects and tasks, offering features such as detailed reporting, screenshots, and integrations with other productivity tools. Time Doctor is primarily targeted at businesses and remote teams looking to optimize their workflow and improve time management. Track Topic" [ref=f1121e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/time-doctor
+                    - link "Time Doctor 33.1K Volume +377% Growth Time tracking software designed to help increase productivity by providing insights into how time is spent. It tracks the total time spent on different projects and tasks, offering features such as detailed reporting, screenshots, and integrations with other productivity tools. Time Doctor is primarily targeted at businesses and remote teams looking to optimize their workflow and improve time management. Track Topic" [ref=f1121e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/time-doctor
+                      - generic [ref=f1121e655]:
+                        - generic [ref=f1121e656]:
+                          - generic [ref=f1121e658]: Time Doctor
+                          - generic [ref=f1121e661]:
+                            - generic [ref=f1121e662]:
+                              - generic [ref=f1121e663]: 33.1K
+                              - generic [ref=f1121e664]: Volume
+                            - generic [ref=f1121e665]:
+                              - generic [ref=f1121e666]: +377%
+                              - generic [ref=f1121e667]: Growth
+                        - generic [ref=f1121e671]:
+                          - generic [ref=f1121e672]: Time tracking software designed to help increase productivity by providing insights into how time is spent. It tracks the total time spent on different projects and tasks, offering features such as detailed reporting, screenshots, and integrations with other productivity tools. Time Doctor is primarily targeted at businesses and remote teams looking to optimize their workflow and improve time management.
+                          - generic [ref=f1121e676]: Track Topic
+                  - link "Glints 368K Volume +376% Growth Talent development and recruitment platform designed to bridge the gap between education and employment. Glints focuses on career discovery and development for young people, offering tools and resources to help them navigate their career paths and gain relevant skills. The platform primarily targets young professionals and students seeking career guidance and job opportunities. Track Topic" [ref=f1121e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/glints
+                    - link "Glints 368K Volume +376% Growth Talent development and recruitment platform designed to bridge the gap between education and employment. Glints focuses on career discovery and development for young people, offering tools and resources to help them navigate their career paths and gain relevant skills. The platform primarily targets young professionals and students seeking career guidance and job opportunities. Track Topic" [ref=f1121e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/glints
+                      - generic [ref=f1121e680]:
+                        - generic [ref=f1121e681]:
+                          - generic [ref=f1121e683]: Glints
+                          - generic [ref=f1121e686]:
+                            - generic [ref=f1121e687]:
+                              - generic [ref=f1121e688]: 368K
+                              - generic [ref=f1121e689]: Volume
+                            - generic [ref=f1121e690]:
+                              - generic [ref=f1121e691]: +376%
+                              - generic [ref=f1121e692]: Growth
+                        - generic [ref=f1121e696]:
+                          - generic [ref=f1121e697]: Talent development and recruitment platform designed to bridge the gap between education and employment. Glints focuses on career discovery and development for young people, offering tools and resources to help them navigate their career paths and gain relevant skills. The platform primarily targets young professionals and students seeking career guidance and job opportunities.
+                          - generic [ref=f1121e701]: Track Topic
+                  - link "Attensi 18.1K Volume +375% Growth Software company based in Oslo, Norway, specializing in gamified simulation-based corporate training. It combines psychology, technology, and gaming principles to enhance training and performance for organizations, differentiating itself by offering interactive and engaging training solutions. Attensi serves a wide range of industries, including global pharma, food retail, quality assurance, and pharmacy chains, targeting businesses looking to improve employee training and performance. Track Topic" [ref=f1121e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/attensi
+                    - link "Attensi 18.1K Volume +375% Growth Software company based in Oslo, Norway, specializing in gamified simulation-based corporate training. It combines psychology, technology, and gaming principles to enhance training and performance for organizations, differentiating itself by offering interactive and engaging training solutions. Attensi serves a wide range of industries, including global pharma, food retail, quality assurance, and pharmacy chains, targeting businesses looking to improve employee training and performance. Track Topic" [ref=f1121e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/attensi
+                      - generic [ref=f1121e705]:
+                        - generic [ref=f1121e706]:
+                          - generic [ref=f1121e708]: Attensi
+                          - generic [ref=f1121e711]:
+                            - generic [ref=f1121e712]:
+                              - generic [ref=f1121e713]: 18.1K
+                              - generic [ref=f1121e714]: Volume
+                            - generic [ref=f1121e715]:
+                              - generic [ref=f1121e716]: +375%
+                              - generic [ref=f1121e717]: Growth
+                        - generic [ref=f1121e721]:
+                          - generic [ref=f1121e722]: Software company based in Oslo, Norway, specializing in gamified simulation-based corporate training. It combines psychology, technology, and gaming principles to enhance training and performance for organizations, differentiating itself by offering interactive and engaging training solutions. Attensi serves a wide range of industries, including global pharma, food retail, quality assurance, and pharmacy chains, targeting businesses looking to improve employee training and performance.
+                          - generic [ref=f1121e726]: Track Topic
+                  - link "Note house 1K Volume +375% Growth Case management and note-taking software designed to be simple and affordable. It helps nonprofits and social workers manage their case files and notes efficiently, offering a streamlined and user-friendly interface. The primary users are nonprofits and social workers seeking an effective tool for case management and documentation. Track Topic" [ref=f1121e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/note-house
+                    - link "Note house 1K Volume +375% Growth Case management and note-taking software designed to be simple and affordable. It helps nonprofits and social workers manage their case files and notes efficiently, offering a streamlined and user-friendly interface. The primary users are nonprofits and social workers seeking an effective tool for case management and documentation. Track Topic" [ref=f1121e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/note-house
+                      - generic [ref=f1121e730]:
+                        - generic [ref=f1121e731]:
+                          - generic [ref=f1121e733]: Note house
+                          - generic [ref=f1121e736]:
+                            - generic [ref=f1121e737]:
+                              - generic [ref=f1121e738]: 1K
+                              - generic [ref=f1121e739]: Volume
+                            - generic [ref=f1121e740]:
+                              - generic [ref=f1121e741]: +375%
+                              - generic [ref=f1121e742]: Growth
+                        - generic [ref=f1121e746]:
+                          - generic [ref=f1121e747]: Case management and note-taking software designed to be simple and affordable. It helps nonprofits and social workers manage their case files and notes efficiently, offering a streamlined and user-friendly interface. The primary users are nonprofits and social workers seeking an effective tool for case management and documentation.
+                          - generic [ref=f1121e751]: Track Topic
+                  - link "boardsi 18.1K Volume +367% Growth Platform designed to connect executives with board opportunities and assist companies in finding accomplished board members. Boardsi offers tailored solutions for businesses of all sizes and industries, focusing on building effective and diverse boards of directors and advisors through services like executive search, board development, and placement. The platform primarily targets executives seeking board positions and companies looking to enhance their boards with experienced and diverse members. Track Topic" [ref=f1121e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boardsi
+                    - link "boardsi 18.1K Volume +367% Growth Platform designed to connect executives with board opportunities and assist companies in finding accomplished board members. Boardsi offers tailored solutions for businesses of all sizes and industries, focusing on building effective and diverse boards of directors and advisors through services like executive search, board development, and placement. The platform primarily targets executives seeking board positions and companies looking to enhance their boards with experienced and diverse members. Track Topic" [ref=f1121e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boardsi
+                      - generic [ref=f1121e755]:
+                        - generic [ref=f1121e756]:
+                          - generic [ref=f1121e758]: boardsi
+                          - generic [ref=f1121e761]:
+                            - generic [ref=f1121e762]:
+                              - generic [ref=f1121e763]: 18.1K
+                              - generic [ref=f1121e764]: Volume
+                            - generic [ref=f1121e765]:
+                              - generic [ref=f1121e766]: +367%
+                              - generic [ref=f1121e767]: Growth
+                        - generic [ref=f1121e771]:
+                          - generic [ref=f1121e772]: Platform designed to connect executives with board opportunities and assist companies in finding accomplished board members. Boardsi offers tailored solutions for businesses of all sizes and industries, focusing on building effective and diverse boards of directors and advisors through services like executive search, board development, and placement. The platform primarily targets executives seeking board positions and companies looking to enhance their boards with experienced and diverse members.
+                          - generic [ref=f1121e776]: Track Topic
+                  - link "Arctic shores 2.9K Volume +360% Growth The coastal regions surrounding the Arctic Ocean are characterized by extreme cold, ice-covered waters, and unique ecosystems. These shores are located within the Arctic Circle and host a variety of plant and animal species adapted to the harsh climate. Climate change is significantly impacting the region, leading to environmental concerns. Track Topic" [ref=f1121e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arctic-shores
+                    - link "Arctic shores 2.9K Volume +360% Growth The coastal regions surrounding the Arctic Ocean are characterized by extreme cold, ice-covered waters, and unique ecosystems. These shores are located within the Arctic Circle and host a variety of plant and animal species adapted to the harsh climate. Climate change is significantly impacting the region, leading to environmental concerns. Track Topic" [ref=f1121e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arctic-shores
+                      - generic [ref=f1121e780]:
+                        - generic [ref=f1121e781]:
+                          - generic [ref=f1121e783]: Arctic shores
+                          - generic [ref=f1121e786]:
+                            - generic [ref=f1121e787]:
+                              - generic [ref=f1121e788]: 2.9K
+                              - generic [ref=f1121e789]: Volume
+                            - generic [ref=f1121e790]:
+                              - generic [ref=f1121e791]: +360%
+                              - generic [ref=f1121e792]: Growth
+                        - generic [ref=f1121e796]:
+                          - generic [ref=f1121e797]: The coastal regions surrounding the Arctic Ocean are characterized by extreme cold, ice-covered waters, and unique ecosystems. These shores are located within the Arctic Circle and host a variety of plant and animal species adapted to the harsh climate. Climate change is significantly impacting the region, leading to environmental concerns.
+                          - generic [ref=f1121e801]: Track Topic
+                  - link "Truein 6.6K Volume +350% Growth Face recognition-based time and attendance solution designed specifically for contractual and distributed workforces. It helps to plug revenue leakages, increase workforce productivity, and optimize utilization by providing accurate and efficient attendance tracking. Truein is primarily targeted at businesses with a large number of contractual or distributed employees who need a reliable and automated attendance management system. Track Topic" [ref=f1121e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/truein
+                    - link "Truein 6.6K Volume +350% Growth Face recognition-based time and attendance solution designed specifically for contractual and distributed workforces. It helps to plug revenue leakages, increase workforce productivity, and optimize utilization by providing accurate and efficient attendance tracking. Truein is primarily targeted at businesses with a large number of contractual or distributed employees who need a reliable and automated attendance management system. Track Topic" [ref=f1121e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/truein
+                      - generic [ref=f1121e805]:
+                        - generic [ref=f1121e806]:
+                          - generic [ref=f1121e808]: Truein
+                          - generic [ref=f1121e811]:
+                            - generic [ref=f1121e812]:
+                              - generic [ref=f1121e813]: 6.6K
+                              - generic [ref=f1121e814]: Volume
+                            - generic [ref=f1121e815]:
+                              - generic [ref=f1121e816]: +350%
+                              - generic [ref=f1121e817]: Growth
+                        - generic [ref=f1121e821]:
+                          - generic [ref=f1121e822]: Face recognition-based time and attendance solution designed specifically for contractual and distributed workforces. It helps to plug revenue leakages, increase workforce productivity, and optimize utilization by providing accurate and efficient attendance tracking. Truein is primarily targeted at businesses with a large number of contractual or distributed employees who need a reliable and automated attendance management system.
+                          - generic [ref=f1121e826]: Track Topic
+                  - link "Kickfin 9.9K Volume +347% Growth Software company based in Austin, Texas, specializing in cashless tipping solutions for the hospitality industry. The platform allows businesses to manage tip payments efficiently, providing a secure and streamlined process for both employers and employees, and is highly rated on G2. Kickfin primarily serves hospitality businesses looking to modernize their tipping processes and improve financial transparency. Track Topic" [ref=f1121e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kickfin
+                    - link "Kickfin 9.9K Volume +347% Growth Software company based in Austin, Texas, specializing in cashless tipping solutions for the hospitality industry. The platform allows businesses to manage tip payments efficiently, providing a secure and streamlined process for both employers and employees, and is highly rated on G2. Kickfin primarily serves hospitality businesses looking to modernize their tipping processes and improve financial transparency. Track Topic" [ref=f1121e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kickfin
+                      - generic [ref=f1121e830]:
+                        - generic [ref=f1121e831]:
+                          - generic [ref=f1121e833]: Kickfin
+                          - generic [ref=f1121e836]:
+                            - generic [ref=f1121e837]:
+                              - generic [ref=f1121e838]: 9.9K
+                              - generic [ref=f1121e839]: Volume
+                            - generic [ref=f1121e840]:
+                              - generic [ref=f1121e841]: +347%
+                              - generic [ref=f1121e842]: Growth
+                        - generic [ref=f1121e846]:
+                          - generic [ref=f1121e847]: Software company based in Austin, Texas, specializing in cashless tipping solutions for the hospitality industry. The platform allows businesses to manage tip payments efficiently, providing a secure and streamlined process for both employers and employees, and is highly rated on G2. Kickfin primarily serves hospitality businesses looking to modernize their tipping processes and improve financial transparency.
+                          - generic [ref=f1121e851]: Track Topic
+                  - link "instawork 60.5K Volume +345% Growth Platform designed to create economic opportunities for local businesses and hourly workers around the world. It empowers users to thrive in their careers by providing them with necessary tools and opportunities, differentiating itself through its focus on flexible work arrangements and a user-friendly interface. The primary target demographic includes local businesses in need of temporary staff and hourly workers seeking flexible job opportunities. Track Topic" [ref=f1121e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/instawork
+                    - link "instawork 60.5K Volume +345% Growth Platform designed to create economic opportunities for local businesses and hourly workers around the world. It empowers users to thrive in their careers by providing them with necessary tools and opportunities, differentiating itself through its focus on flexible work arrangements and a user-friendly interface. The primary target demographic includes local businesses in need of temporary staff and hourly workers seeking flexible job opportunities. Track Topic" [ref=f1121e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/instawork
+                      - generic [ref=f1121e855]:
+                        - generic [ref=f1121e856]:
+                          - generic [ref=f1121e858]: instawork
+                          - generic [ref=f1121e861]:
+                            - generic [ref=f1121e862]:
+                              - generic [ref=f1121e863]: 60.5K
+                              - generic [ref=f1121e864]: Volume
+                            - generic [ref=f1121e865]:
+                              - generic [ref=f1121e866]: +345%
+                              - generic [ref=f1121e867]: Growth
+                        - generic [ref=f1121e871]:
+                          - generic [ref=f1121e872]: Platform designed to create economic opportunities for local businesses and hourly workers around the world. It empowers users to thrive in their careers by providing them with necessary tools and opportunities, differentiating itself through its focus on flexible work arrangements and a user-friendly interface. The primary target demographic includes local businesses in need of temporary staff and hourly workers seeking flexible job opportunities.
+                          - generic [ref=f1121e876]: Track Topic
+                  - link "PeopleStrong 110K Volume +322% Growth A company that provides a mobile-first, AI and ML-powered talent operating system. PeopleStrong's technology covers the entire employee lifecycle from hiring to exit, including Human Capital Management, Payroll, Talent Acquisition & Management, and Collaboration, differentiating itself with its comprehensive and integrated approach. The primary beneficiaries of PeopleStrong's services are businesses and organizations looking to streamline and enhance their HR processes and employee management. Track Topic" [ref=f1121e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/peoplestrong
+                    - link "PeopleStrong 110K Volume +322% Growth A company that provides a mobile-first, AI and ML-powered talent operating system. PeopleStrong's technology covers the entire employee lifecycle from hiring to exit, including Human Capital Management, Payroll, Talent Acquisition & Management, and Collaboration, differentiating itself with its comprehensive and integrated approach. The primary beneficiaries of PeopleStrong's services are businesses and organizations looking to streamline and enhance their HR processes and employee management. Track Topic" [ref=f1121e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/peoplestrong
+                      - generic [ref=f1121e880]:
+                        - generic [ref=f1121e881]:
+                          - generic [ref=f1121e883]: PeopleStrong
+                          - generic [ref=f1121e886]:
+                            - generic [ref=f1121e887]:
+                              - generic [ref=f1121e888]: 110K
+                              - generic [ref=f1121e889]: Volume
+                            - generic [ref=f1121e890]:
+                              - generic [ref=f1121e891]: +322%
+                              - generic [ref=f1121e892]: Growth
+                        - generic [ref=f1121e896]:
+                          - generic [ref=f1121e897]: A company that provides a mobile-first, AI and ML-powered talent operating system. PeopleStrong's technology covers the entire employee lifecycle from hiring to exit, including Human Capital Management, Payroll, Talent Acquisition & Management, and Collaboration, differentiating itself with its comprehensive and integrated approach. The primary beneficiaries of PeopleStrong's services are businesses and organizations looking to streamline and enhance their HR processes and employee management.
+                          - generic [ref=f1121e901]: Track Topic
+                  - link "Codesignal 33.1K Volume +273% Growth Online platform that offers coding tests and assessments for software engineers. It provides a variety of coding problems, ranging from algorithmic challenges to real-world scenarios, and supports multiple programming languages, distinguishing itself with features like automated grading, detailed performance analytics, and a collaborative coding environment. CodeSignal is primarily used by companies for technical interviews and coding challenges, as well as by individuals preparing for coding assessments. Track Topic" [ref=f1121e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/codesignal
+                    - link "Codesignal 33.1K Volume +273% Growth Online platform that offers coding tests and assessments for software engineers. It provides a variety of coding problems, ranging from algorithmic challenges to real-world scenarios, and supports multiple programming languages, distinguishing itself with features like automated grading, detailed performance analytics, and a collaborative coding environment. CodeSignal is primarily used by companies for technical interviews and coding challenges, as well as by individuals preparing for coding assessments. Track Topic" [ref=f1121e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/codesignal
+                      - generic [ref=f1121e905]:
+                        - generic [ref=f1121e906]:
+                          - generic [ref=f1121e908]: Codesignal
+                          - generic [ref=f1121e911]:
+                            - generic [ref=f1121e912]:
+                              - generic [ref=f1121e913]: 33.1K
+                              - generic [ref=f1121e914]: Volume
+                            - generic [ref=f1121e915]:
+                              - generic [ref=f1121e916]: +273%
+                              - generic [ref=f1121e917]: Growth
+                        - generic [ref=f1121e921]:
+                          - generic [ref=f1121e922]: Online platform that offers coding tests and assessments for software engineers. It provides a variety of coding problems, ranging from algorithmic challenges to real-world scenarios, and supports multiple programming languages, distinguishing itself with features like automated grading, detailed performance analytics, and a collaborative coding environment. CodeSignal is primarily used by companies for technical interviews and coding challenges, as well as by individuals preparing for coding assessments.
+                          - generic [ref=f1121e926]: Track Topic
+                  - link "Grow group 1.6K Volume +273% Growth Company that offers services to align medical cannabis tools, processes, and practices with those accepted by the pharmaceutical community. Grow Group facilitates the production of cost-effective medical cannabis by providing expertise and support to producers, ensuring compliance with pharmaceutical standards. The primary beneficiaries of Grow Group's services are medical cannabis producers seeking to enhance the quality and affordability of their products. Track Topic" [ref=f1121e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grow-group
+                    - link "Grow group 1.6K Volume +273% Growth Company that offers services to align medical cannabis tools, processes, and practices with those accepted by the pharmaceutical community. Grow Group facilitates the production of cost-effective medical cannabis by providing expertise and support to producers, ensuring compliance with pharmaceutical standards. The primary beneficiaries of Grow Group's services are medical cannabis producers seeking to enhance the quality and affordability of their products. Track Topic" [ref=f1121e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grow-group
+                      - generic [ref=f1121e930]:
+                        - generic [ref=f1121e931]:
+                          - generic [ref=f1121e933]: Grow group
+                          - generic [ref=f1121e936]:
+                            - generic [ref=f1121e937]:
+                              - generic [ref=f1121e938]: 1.6K
+                              - generic [ref=f1121e939]: Volume
+                            - generic [ref=f1121e940]:
+                              - generic [ref=f1121e941]: +273%
+                              - generic [ref=f1121e942]: Growth
+                        - generic [ref=f1121e946]:
+                          - generic [ref=f1121e947]: Company that offers services to align medical cannabis tools, processes, and practices with those accepted by the pharmaceutical community. Grow Group facilitates the production of cost-effective medical cannabis by providing expertise and support to producers, ensuring compliance with pharmaceutical standards. The primary beneficiaries of Grow Group's services are medical cannabis producers seeking to enhance the quality and affordability of their products.
+                          - generic [ref=f1121e951]: Track Topic
+                  - link "Ezra Coaching 3.6K Volume +263% Growth Virtual coaching platform designed to improve business performance through professional coaching services. It differentiates itself by offering accredited coaches who provide tailored guidance to help businesses achieve performance improvements. The platform primarily targets business professionals and organizations seeking to enhance their operational efficiency and leadership capabilities. Track Topic" [ref=f1121e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ezra-coaching
+                    - link "Ezra Coaching 3.6K Volume +263% Growth Virtual coaching platform designed to improve business performance through professional coaching services. It differentiates itself by offering accredited coaches who provide tailored guidance to help businesses achieve performance improvements. The platform primarily targets business professionals and organizations seeking to enhance their operational efficiency and leadership capabilities. Track Topic" [ref=f1121e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ezra-coaching
+                      - generic [ref=f1121e955]:
+                        - generic [ref=f1121e956]:
+                          - generic [ref=f1121e958]: Ezra Coaching
+                          - generic [ref=f1121e961]:
+                            - generic [ref=f1121e962]:
+                              - generic [ref=f1121e963]: 3.6K
+                              - generic [ref=f1121e964]: Volume
+                            - generic [ref=f1121e965]:
+                              - generic [ref=f1121e966]: +263%
+                              - generic [ref=f1121e967]: Growth
+                        - generic [ref=f1121e971]:
+                          - generic [ref=f1121e972]: Virtual coaching platform designed to improve business performance through professional coaching services. It differentiates itself by offering accredited coaches who provide tailored guidance to help businesses achieve performance improvements. The platform primarily targets business professionals and organizations seeking to enhance their operational efficiency and leadership capabilities.
+                          - generic [ref=f1121e976]: Track Topic
+                  - link "Skip the Drive 5.4K Volume +259% Growth Platform that lists remote and work-from-home jobs across various fields such as customer service, accounting, development, and more. Skip the Drive differentiates itself by including entry-level and part-time job opportunities, making it accessible to a wide range of job seekers. The platform primarily targets individuals seeking flexible work arrangements and remote job opportunities across different industries. Track Topic" [ref=f1121e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/skip-the-drive
+                    - link "Skip the Drive 5.4K Volume +259% Growth Platform that lists remote and work-from-home jobs across various fields such as customer service, accounting, development, and more. Skip the Drive differentiates itself by including entry-level and part-time job opportunities, making it accessible to a wide range of job seekers. The platform primarily targets individuals seeking flexible work arrangements and remote job opportunities across different industries. Track Topic" [ref=f1121e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/skip-the-drive
+                      - generic [ref=f1121e980]:
+                        - generic [ref=f1121e981]:
+                          - generic [ref=f1121e983]: Skip the Drive
+                          - generic [ref=f1121e986]:
+                            - generic [ref=f1121e987]:
+                              - generic [ref=f1121e988]: 5.4K
+                              - generic [ref=f1121e989]: Volume
+                            - generic [ref=f1121e990]:
+                              - generic [ref=f1121e991]: +259%
+                              - generic [ref=f1121e992]: Growth
+                        - generic [ref=f1121e996]:
+                          - generic [ref=f1121e997]: Platform that lists remote and work-from-home jobs across various fields such as customer service, accounting, development, and more. Skip the Drive differentiates itself by including entry-level and part-time job opportunities, making it accessible to a wide range of job seekers. The platform primarily targets individuals seeking flexible work arrangements and remote job opportunities across different industries.
+                          - generic [ref=f1121e1001]: Track Topic
+                - generic [ref=f1121e1003]:
+                  - link [ref=f1121e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?brands=true
+                    - img [ref=f1121e1005]
+                  - link "1" [ref=f1121e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?brands=true
+                  - generic [ref=f1121e1008] [cursor=pointer]: "2"
+                  - link "3" [ref=f1121e1009] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f1121e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?page=3&brands=true
+                    - img [ref=f1121e1011]
+              - contentinfo [ref=f1121e1013]:
+                - paragraph [ref=f1121e1014]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1120e39]:
+          - list "유용한 링크" [ref=f1120e41]:
+            - listitem [ref=f1120e42]:
+              - link "쿠키 설정" [ref=f1120e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1120e44]:
+              - link "법률 정보" [ref=f1120e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1120e46]:
+              - link "문의하기" [ref=f1120e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1120e48] [cursor=pointer]
+        - contentinfo [ref=f1120e53]:
+          - generic [ref=f1120e54]:
+            - generic [ref=f1120e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1120e56]
+              - paragraph [ref=f1120e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1120e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1120e59]:
+              - generic [ref=f1120e60]:
+                - paragraph [ref=f1120e61]: Semrush
+                - list [ref=f1120e62]:
+                  - listitem [ref=f1120e63]:
+                    - link "Semrush One" [ref=f1120e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1120e65]:
+                    - link "기능" [ref=f1120e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1120e67]:
+                    - link "가격" [ref=f1120e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1120e69]:
+                    - link "Semrush 비교" [ref=f1120e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1120e71]:
+                    - link "성공사례" [ref=f1120e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1120e73]:
+                    - link "통계 자료 및 수치" [ref=f1120e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1120e75]:
+                    - link "제휴 프로그램" [ref=f1120e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1120e77]:
+                - paragraph [ref=f1120e78]: 추가 도구
+                - list [ref=f1120e79]:
+                  - listitem [ref=f1120e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1120e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1120e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1120e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1120e84]:
+                    - link "엔터프라이즈 SI" [ref=f1120e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1120e86]:
+                    - link "Insights24" [ref=f1120e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1120e88]:
+                    - link "Mfour" [ref=f1120e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1120e90]:
+                    - link "App Center" [ref=f1120e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1120e92]:
+                    - link "상위 웹사이트" [ref=f1120e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1120e94]:
+                    - link "무료 도구" [ref=f1120e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1120e96]:
+                    - link "Sensor" [ref=f1120e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1120e98]:
+                - paragraph [ref=f1120e99]: 회사
+                - list [ref=f1120e100]:
+                  - listitem [ref=f1120e101]:
+                    - link "회사 정보" [ref=f1120e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1120e103]:
+                    - link "뉴스" [ref=f1120e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1120e105]:
+                    - link "지원 가능 직무" [ref=f1120e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1120e107]:
+                    - link "파트너" [ref=f1120e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1120e109]:
+                    - link "Semrush Select" [ref=f1120e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1120e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1120e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1120e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1120e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1120e115]:
+                    - link "문의하기" [ref=f1120e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1120e117]:
+                - generic [ref=f1120e118]:
+                  - paragraph [ref=f1120e119]: 지원
+                  - list [ref=f1120e120]:
+                    - listitem [ref=f1120e121]:
+                      - link "지식 베이스" [ref=f1120e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1120e123]:
+                      - link "아카데미" [ref=f1120e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1120e125]:
+                      - link "Semrush API" [ref=f1120e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1120e127]:
+                  - paragraph [ref=f1120e128]: 업계 뉴스
+                  - list [ref=f1120e129]:
+                    - listitem [ref=f1120e130]:
+                      - link "Semrush 블로그" [ref=f1120e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1120e132]:
+                      - link "웨비나" [ref=f1120e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1120e134]:
+                      - link "앰배서더 프로그램" [ref=f1120e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1120e136]:
+              - list [ref=f1120e137]:
+                - listitem [ref=f1120e138]:
+                  - link "Semrush linkedin" [ref=f1120e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1120e140]:
+                  - link "Semrush instagram" [ref=f1120e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1120e142]:
+                  - link "Semrush tiktok" [ref=f1120e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1120e144]:
+                  - link "Semrush youtube" [ref=f1120e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1120e146]:
+                  - link "Semrush facebook" [ref=f1120e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1120e148]:
+                  - link "Semrush twitter" [ref=f1120e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1120e150]:
+                - link "Adobe" [ref=f1120e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1120e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1120e154]:
+              - listitem [ref=f1120e155]:
+                - link "개인정보처리방침" [ref=f1120e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1120e157]:
+                - link "서비스 약관" [ref=f1120e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1120e159]:
+                - link "쿠키 설정" [ref=f1120e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1120e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1120e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1120e165] [cursor=pointer]:
+    - img [ref=f1120e167]
+    - generic:
+      - img

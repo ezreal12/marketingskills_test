@@ -1,0 +1,124 @@
+- generic [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - navigation [ref=e6]:
+    - link "SparkToro" [ref=e7] [cursor=pointer]:
+      - /url: /
+      - img "SparkToro" [ref=e8]
+    - list [ref=e10]:
+      - listitem [ref=e11]:
+        - link "Product" [ref=e12] [cursor=pointer]:
+          - /url: /product
+          - generic [ref=e13]: Product
+      - listitem [ref=e14]:
+        - link "Plans" [ref=e15] [cursor=pointer]:
+          - /url: /pricing
+          - generic [ref=e16]: Plans
+      - listitem [ref=e17]:
+        - link "API & MCP" [ref=e18] [cursor=pointer]:
+          - /url: /api
+          - generic [ref=e19]: API & MCP
+      - listitem [ref=e20]:
+        - link "Resources" [ref=e21] [cursor=pointer]:
+          - /url: /resources
+          - generic [ref=e22]: Resources
+      - listitem [ref=e23]:
+        - link "Blog" [ref=e24] [cursor=pointer]:
+          - /url: /blog/
+          - generic [ref=e25]: Blog
+    - generic [ref=e26]:
+      - link "Try it Free" [ref=e28] [cursor=pointer]:
+        - /url: /account/register
+      - link "Log In" [ref=e30] [cursor=pointer]:
+        - /url: /account/login
+  - generic [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e34]:
+        - heading "Login to SparkToro" [level=4] [ref=e35]
+        - paragraph [ref=e36]: Welcome back to SparkToro, enter your email and password to get started.
+      - link "Log In With Google" [ref=e39] [cursor=pointer]:
+        - /url: https://accounts.google.com/o/oauth2/v2/auth?response_type=code&access_type=online&client_id=811994676914-liur9sjjjmhieman2obi1ssb3odgv7ds.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fsparktoro.com%2Faccount%2Foauth_callback&state=eyJyZWRpcmVjdF90byI6IlwvcHJvZHVjdFwvcmVwb3J0XC81NTE2MzRjNDU5NjJcL2Jpby1rZXl3b3JkcyIsImFjY291bnRfdHlwZSI6ImZyZWUiLCJ0eXBlIjoibG9naW4ifQ%2C%2C&scope=email%20profile&approval_prompt=auto&disallow_webview=true
+        - text: Log In With Google
+    - generic [ref=e43]: or
+    - generic [ref=e44]:
+      - group [ref=e47]:
+        - generic [ref=e48]:
+          - generic [ref=e49]: Email
+          - textbox "Email" [active] [ref=e50]:
+            - /placeholder: ""
+        - generic [ref=e51]:
+          - generic [ref=e52]: Password
+          - textbox "Password" [ref=e53]:
+            - /placeholder: ""
+        - button "Log In" [ref=e54] [cursor=pointer]
+      - link "Forgot Password?" [ref=e56] [cursor=pointer]:
+        - /url: /account/recover
+  - generic [ref=e58]:
+    - generic [ref=e59]:
+      - heading "Keep up with SparkToro®" [level=2] [ref=e61]:
+        - generic [ref=e62]: Keep up with
+        - text: SparkToro
+        - superscript [ref=e63]: ®
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - img [ref=e68]
+          - link "@SparkToro" [ref=e71] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/sparktoro
+        - generic [ref=e72]:
+          - img [ref=e74]
+          - link "@SparkToroHQ" [ref=e77] [cursor=pointer]:
+            - /url: https://www.threads.net/@sparktorohq
+        - generic [ref=e78]:
+          - img [ref=e80]
+          - link "@SparkToroHQ" [ref=e83] [cursor=pointer]:
+            - /url: https://instagram.com/sparktorohq
+        - generic [ref=e84]:
+          - img [ref=e86]
+          - link "@SparkToro" [ref=e89] [cursor=pointer]:
+            - /url: https://facebook.com/sparktoro
+        - generic [ref=e90]:
+          - img [ref=e92]
+          - link "@SparkToro" [ref=e95] [cursor=pointer]:
+            - /url: https://twitter.com/sparktoro
+        - generic [ref=e96]:
+          - img [ref=e98]
+          - link "@SparkToro" [ref=e101] [cursor=pointer]:
+            - /url: https://mastodon.social/@SparkToro
+    - list [ref=e104]:
+      - listitem [ref=e105]:
+        - link "About SparkToro" [ref=e106] [cursor=pointer]:
+          - /url: /about
+      - listitem [ref=e107]:
+        - link "Zero Click Marketing" [ref=e108] [cursor=pointer]:
+          - /url: /book
+      - listitem [ref=e109]:
+        - link "Support" [ref=e110] [cursor=pointer]:
+          - /url: /support/
+      - listitem [ref=e111]:
+        - link "Jobs" [ref=e112] [cursor=pointer]:
+          - /url: /careers
+      - listitem [ref=e113]:
+        - link "Resources" [ref=e114] [cursor=pointer]:
+          - /url: /resources
+      - listitem [ref=e115]:
+        - link "Blog" [ref=e116] [cursor=pointer]:
+          - /url: /blog/
+      - listitem [ref=e117]:
+        - link "RSS" [ref=e118] [cursor=pointer]:
+          - /url: https://sparktoro.com/blog/feed/
+      - listitem [ref=e119]:
+        - link "Entity Map" [ref=e120] [cursor=pointer]:
+          - /url: /entitymap.html
+    - list [ref=e123]:
+      - listitem [ref=e124]:
+        - link "Privacy Policy" [ref=e125] [cursor=pointer]:
+          - /url: /policies/privacy
+      - listitem [ref=e126]:
+        - link "Terms of Service" [ref=e127] [cursor=pointer]:
+          - /url: /policies/terms
+      - listitem [ref=e128]:
+        - link "Do Not Sell My Personal Information" [ref=e129] [cursor=pointer]:
+          - /url: /policies/do-not-sell
+      - listitem [ref=e130]:
+        - link "CA Privacy Rights" [ref=e131] [cursor=pointer]:
+          - /url: /policies/privacy#california-privacy-rights

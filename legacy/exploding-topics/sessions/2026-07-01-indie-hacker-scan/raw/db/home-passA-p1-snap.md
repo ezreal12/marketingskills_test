@@ -1,0 +1,813 @@
+- generic [active] [ref=f308e1]:
+  - generic [ref=f308e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f308e4]
+    - generic [ref=f308e5]:
+      - main [ref=f308e6]:
+        - generic [ref=f308e8]:
+          - generic [ref=f308e10]:
+            - generic [ref=f308e11]:
+              - link "Go to Semrush home" [ref=f308e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f308e13]
+              - navigation [ref=f308e15]:
+                - link "My apps" [ref=f308e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f308e18]: My apps
+                - link "Store" [ref=f308e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f308e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f308e22]:
+              - link "Exploding Topics" [ref=f308e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f308e25]: Exploding Topics
+            - generic [ref=f308e26]:
+              - link "User manual" [ref=f308e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f308e28]:
+                  - img
+                  - generic [ref=f308e29]: User manual
+              - button "Send feedback" [ref=f308e30] [cursor=pointer]:
+                - generic [ref=f308e31]:
+                  - img
+                  - generic [ref=f308e32]: Send feedback
+              - button "Open the app settings menu" [ref=f308e33] [cursor=pointer]:
+                - img [ref=f308e35]
+          - iframe [ref=f308e38]:
+            - generic [ref=f309e81]:
+              - generic [ref=f309e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f309e83]:
+                  - link [ref=f309e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f309e85]
+                  - link "Dashboard" [ref=f309e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f309e105]
+                    - generic [ref=f309e109]: Dashboard
+                  - link "Trend Tracking" [ref=f309e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f309e112]
+                    - generic [ref=f309e120]: Trend Tracking
+                  - link "Trends Database" [ref=f309e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f309e123]
+                    - generic [ref=f309e128]: Trends Database
+                    - img [ref=f309e129]
+                  - link "TikTok Insights BETA" [ref=f309e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f309e133]
+                    - generic [ref=f309e137]: TikTok Insights
+                    - generic [ref=f309e138]: BETA
+                  - link "Trend Analysis" [ref=f309e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f309e141]
+                    - generic [ref=f309e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f309e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f309e148]
+                    - generic [ref=f309e151]: Trending Startups
+                  - link "Trending Products" [ref=f309e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f309e154]
+                    - generic [ref=f309e161]: Trending Products
+                  - link "Meta Trends" [ref=f309e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f309e164]
+                    - generic [ref=f309e168]: Meta Trends
+                  - link "Reports Library" [ref=f309e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f309e171]
+                    - generic [ref=f309e178]: Reports Library
+                  - link "API Access" [ref=f309e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f309e181]
+                    - generic [ref=f309e185]: API Access
+              - generic [ref=f309e186]:
+                - generic [ref=f309e187]:
+                  - link "Database" [ref=f309e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f309e189]: /
+                  - generic [ref=f309e190]: Home
+                - generic [ref=f309e191]:
+                  - generic [ref=f309e192]: Home Topics
+                  - button "Export Trend Data to CSV" [ref=f309e194] [cursor=pointer]:
+                    - img [ref=f309e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f309e199]:
+                  - generic [ref=f309e200]:
+                    - generic [ref=f309e201]: Sort By
+                    - generic [ref=f309e206] [cursor=pointer]:
+                      - generic [ref=f309e207]: Growth
+                      - img [ref=f309e208]
+                  - generic [ref=f309e210]:
+                    - generic [ref=f309e211]: Timeframe
+                    - generic [ref=f309e216] [cursor=pointer]:
+                      - generic [ref=f309e217]: 5 years
+                      - img [ref=f309e218]
+                  - generic [ref=f309e220]:
+                    - generic [ref=f309e221]: Growth
+                    - generic [ref=f309e226] [cursor=pointer]:
+                      - generic [ref=f309e227]: exploding
+                      - img [ref=f309e228]
+                  - generic [ref=f309e230]:
+                    - generic [ref=f309e231]: Type
+                    - generic [ref=f309e236] [cursor=pointer]:
+                      - generic [ref=f309e237]: brands
+                      - img [ref=f309e238]
+                  - generic [ref=f309e240]:
+                    - generic [ref=f309e241]: Volatility
+                    - generic [ref=f309e246] [cursor=pointer]:
+                      - generic [ref=f309e247]: Volatile + Stable
+                      - img [ref=f309e248]
+                - generic [ref=f309e251]:
+                  - link "Piccalio 3.6K Volume +99X+ Growth Brand offering products like the 'Mini Chef Foldable Helper Tower' designed to assist children in safely reaching elevated surfaces such as kitchen counters. These products are distinguished by their positive reviews and availability in various finishes, emphasizing safety and functionality. Piccalio primarily targets parents and caregivers seeking safe and practical solutions for involving children in kitchen activities. Track Topic" [ref=f309e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/piccalio
+                    - link "Piccalio 3.6K Volume +99X+ Growth Brand offering products like the 'Mini Chef Foldable Helper Tower' designed to assist children in safely reaching elevated surfaces such as kitchen counters. These products are distinguished by their positive reviews and availability in various finishes, emphasizing safety and functionality. Piccalio primarily targets parents and caregivers seeking safe and practical solutions for involving children in kitchen activities. Track Topic" [ref=f309e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/piccalio
+                      - generic [ref=f309e255]:
+                        - generic [ref=f309e256]:
+                          - generic [ref=f309e258]: Piccalio
+                          - generic [ref=f309e261]:
+                            - generic [ref=f309e262]:
+                              - generic [ref=f309e263]: 3.6K
+                              - generic [ref=f309e264]: Volume
+                            - generic [ref=f309e265]:
+                              - generic [ref=f309e266]: +99X+
+                              - generic [ref=f309e267]: Growth
+                        - generic [ref=f309e271]:
+                          - generic [ref=f309e272]: Brand offering products like the 'Mini Chef Foldable Helper Tower' designed to assist children in safely reaching elevated surfaces such as kitchen counters. These products are distinguished by their positive reviews and availability in various finishes, emphasizing safety and functionality. Piccalio primarily targets parents and caregivers seeking safe and practical solutions for involving children in kitchen activities.
+                          - generic [ref=f309e276]: Track Topic
+                  - link "Silonn 480 Volume +7000% Growth Environmental protection brand focused on providing safe water and sanitation solutions. Silonn is also known for being a leading merchant of ice makers and related products, offering reliable and efficient appliances for both residential and commercial use. The brand primarily targets environmentally conscious consumers and businesses seeking sustainable water and ice solutions. Track Topic" [ref=f309e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/silonn
+                    - link "Silonn 480 Volume +7000% Growth Environmental protection brand focused on providing safe water and sanitation solutions. Silonn is also known for being a leading merchant of ice makers and related products, offering reliable and efficient appliances for both residential and commercial use. The brand primarily targets environmentally conscious consumers and businesses seeking sustainable water and ice solutions. Track Topic" [ref=f309e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/silonn
+                      - generic [ref=f309e280]:
+                        - generic [ref=f309e281]:
+                          - generic [ref=f309e283]: Silonn
+                          - generic [ref=f309e286]:
+                            - generic [ref=f309e287]:
+                              - generic [ref=f309e288]: "480"
+                              - generic [ref=f309e289]: Volume
+                            - generic [ref=f309e290]:
+                              - generic [ref=f309e291]: +7000%
+                              - generic [ref=f309e292]: Growth
+                        - generic [ref=f309e296]:
+                          - generic [ref=f309e297]: Environmental protection brand focused on providing safe water and sanitation solutions. Silonn is also known for being a leading merchant of ice makers and related products, offering reliable and efficient appliances for both residential and commercial use. The brand primarily targets environmentally conscious consumers and businesses seeking sustainable water and ice solutions.
+                          - generic [ref=f309e301]: Track Topic
+                  - link "Ecos cleaning 2.9K Volume +5300% Growth Cleaning products built with safer, plant-derived ingredients designed to provide a powerful clean while reducing environmental impact. Ecos cleaning products differentiate themselves by being eco-conscious and environmentally friendly, aiming to minimize the ecological footprint of household cleaning. These products are targeted at environmentally conscious consumers who prioritize sustainability and the use of non-toxic cleaning solutions in their homes. Track Topic" [ref=f309e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ecos-cleaning
+                    - link "Ecos cleaning 2.9K Volume +5300% Growth Cleaning products built with safer, plant-derived ingredients designed to provide a powerful clean while reducing environmental impact. Ecos cleaning products differentiate themselves by being eco-conscious and environmentally friendly, aiming to minimize the ecological footprint of household cleaning. These products are targeted at environmentally conscious consumers who prioritize sustainability and the use of non-toxic cleaning solutions in their homes. Track Topic" [ref=f309e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ecos-cleaning
+                      - generic [ref=f309e305]:
+                        - generic [ref=f309e306]:
+                          - generic [ref=f309e308]: Ecos cleaning
+                          - generic [ref=f309e311]:
+                            - generic [ref=f309e312]:
+                              - generic [ref=f309e313]: 2.9K
+                              - generic [ref=f309e314]: Volume
+                            - generic [ref=f309e315]:
+                              - generic [ref=f309e316]: +5300%
+                              - generic [ref=f309e317]: Growth
+                        - generic [ref=f309e321]:
+                          - generic [ref=f309e322]: Cleaning products built with safer, plant-derived ingredients designed to provide a powerful clean while reducing environmental impact. Ecos cleaning products differentiate themselves by being eco-conscious and environmentally friendly, aiming to minimize the ecological footprint of household cleaning. These products are targeted at environmentally conscious consumers who prioritize sustainability and the use of non-toxic cleaning solutions in their homes.
+                          - generic [ref=f309e326]: Track Topic
+                  - link "The Bot Company 2.9K Volume +4900% Growth Bot.co is a platform that enables businesses to create automated conversational agents for customer engagement, support, and workflow assistance. It differentiates itself by offering tools that allow companies to design, deploy, and manage AI-powered chat experiences without requiring extensive technical expertise. Its target audience includes customer support teams, sales organizations, and businesses seeking scalable, automated interaction channels. Track Topic" [ref=f309e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-bot-company
+                    - link "The Bot Company 2.9K Volume +4900% Growth Bot.co is a platform that enables businesses to create automated conversational agents for customer engagement, support, and workflow assistance. It differentiates itself by offering tools that allow companies to design, deploy, and manage AI-powered chat experiences without requiring extensive technical expertise. Its target audience includes customer support teams, sales organizations, and businesses seeking scalable, automated interaction channels. Track Topic" [ref=f309e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-bot-company
+                      - generic [ref=f309e330]:
+                        - generic [ref=f309e331]:
+                          - generic [ref=f309e333]: The Bot Company
+                          - generic [ref=f309e336]:
+                            - generic [ref=f309e337]:
+                              - generic [ref=f309e338]: 2.9K
+                              - generic [ref=f309e339]: Volume
+                            - generic [ref=f309e340]:
+                              - generic [ref=f309e341]: +4900%
+                              - generic [ref=f309e342]: Growth
+                        - generic [ref=f309e346]:
+                          - generic [ref=f309e347]: Bot.co is a platform that enables businesses to create automated conversational agents for customer engagement, support, and workflow assistance. It differentiates itself by offering tools that allow companies to design, deploy, and manage AI-powered chat experiences without requiring extensive technical expertise. Its target audience includes customer support teams, sales organizations, and businesses seeking scalable, automated interaction channels.
+                          - generic [ref=f309e351]: Track Topic
+                  - link "Molly's suds 33.1K Volume +3000% Growth Molly's Suds is a company specializing in eco-friendly laundry and household cleaning products formulated with natural ingredients. Founded by a pediatric nurse and mother, the brand offers items such as laundry powders, liquid detergents, and stain removers, all free from harsh chemicals like synthetic fragrances, dyes, and phosphates, aiming to provide effective cleaning while ensuring safety for both users and the environment. Their products are particularly suitable for individuals with sensitive skin or those seeking non-toxic, sustainable cleaning alternatives Track Topic" [ref=f309e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mollys-suds-8Li6GBRE
+                    - link "Molly's suds 33.1K Volume +3000% Growth Molly's Suds is a company specializing in eco-friendly laundry and household cleaning products formulated with natural ingredients. Founded by a pediatric nurse and mother, the brand offers items such as laundry powders, liquid detergents, and stain removers, all free from harsh chemicals like synthetic fragrances, dyes, and phosphates, aiming to provide effective cleaning while ensuring safety for both users and the environment. Their products are particularly suitable for individuals with sensitive skin or those seeking non-toxic, sustainable cleaning alternatives Track Topic" [ref=f309e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mollys-suds-8Li6GBRE
+                      - generic [ref=f309e355]:
+                        - generic [ref=f309e356]:
+                          - generic [ref=f309e358]: Molly's suds
+                          - generic [ref=f309e361]:
+                            - generic [ref=f309e362]:
+                              - generic [ref=f309e363]: 33.1K
+                              - generic [ref=f309e364]: Volume
+                            - generic [ref=f309e365]:
+                              - generic [ref=f309e366]: +3000%
+                              - generic [ref=f309e367]: Growth
+                        - generic [ref=f309e371]:
+                          - generic [ref=f309e372]: Molly's Suds is a company specializing in eco-friendly laundry and household cleaning products formulated with natural ingredients. Founded by a pediatric nurse and mother, the brand offers items such as laundry powders, liquid detergents, and stain removers, all free from harsh chemicals like synthetic fragrances, dyes, and phosphates, aiming to provide effective cleaning while ensuring safety for both users and the environment. Their products are particularly suitable for individuals with sensitive skin or those seeking non-toxic, sustainable cleaning alternatives
+                          - generic [ref=f309e376]: Track Topic
+                  - link "koolmore 1.9K Volume +2900% Growth Company specializing in commercial refrigeration equipment and kitchen appliances, founded by friends from the food industry in Brooklyn, New York. Koolmore differentiates itself by offering a wide range of products and services, including warranty registration, service appointments, and dealer opportunities, catering specifically to the food and beverage industry. The primary target demographic includes businesses in the food and beverage sector seeking reliable and high-quality commercial kitchen solutions. Track Topic" [ref=f309e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/koolmore
+                    - link "koolmore 1.9K Volume +2900% Growth Company specializing in commercial refrigeration equipment and kitchen appliances, founded by friends from the food industry in Brooklyn, New York. Koolmore differentiates itself by offering a wide range of products and services, including warranty registration, service appointments, and dealer opportunities, catering specifically to the food and beverage industry. The primary target demographic includes businesses in the food and beverage sector seeking reliable and high-quality commercial kitchen solutions. Track Topic" [ref=f309e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/koolmore
+                      - generic [ref=f309e380]:
+                        - generic [ref=f309e381]:
+                          - generic [ref=f309e383]: koolmore
+                          - generic [ref=f309e386]:
+                            - generic [ref=f309e387]:
+                              - generic [ref=f309e388]: 1.9K
+                              - generic [ref=f309e389]: Volume
+                            - generic [ref=f309e390]:
+                              - generic [ref=f309e391]: +2900%
+                              - generic [ref=f309e392]: Growth
+                        - generic [ref=f309e396]:
+                          - generic [ref=f309e397]: Company specializing in commercial refrigeration equipment and kitchen appliances, founded by friends from the food industry in Brooklyn, New York. Koolmore differentiates itself by offering a wide range of products and services, including warranty registration, service appointments, and dealer opportunities, catering specifically to the food and beverage industry. The primary target demographic includes businesses in the food and beverage sector seeking reliable and high-quality commercial kitchen solutions.
+                          - generic [ref=f309e401]: Track Topic
+                  - link "rovsun 5.4K Volume +2700% Growth Brand that offers a variety of home appliances, including air conditioners, ice makers, and other related products. ROVSUN focuses on providing versatile and energy-efficient solutions, with products like WiFi-enabled mini split air conditioners and commercial ice makers. The brand primarily targets homeowners and small businesses seeking reliable and cost-effective appliances. Track Topic" [ref=f309e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rovsun
+                    - link "rovsun 5.4K Volume +2700% Growth Brand that offers a variety of home appliances, including air conditioners, ice makers, and other related products. ROVSUN focuses on providing versatile and energy-efficient solutions, with products like WiFi-enabled mini split air conditioners and commercial ice makers. The brand primarily targets homeowners and small businesses seeking reliable and cost-effective appliances. Track Topic" [ref=f309e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rovsun
+                      - generic [ref=f309e405]:
+                        - generic [ref=f309e406]:
+                          - generic [ref=f309e408]: rovsun
+                          - generic [ref=f309e411]:
+                            - generic [ref=f309e412]:
+                              - generic [ref=f309e413]: 5.4K
+                              - generic [ref=f309e414]: Volume
+                            - generic [ref=f309e415]:
+                              - generic [ref=f309e416]: +2700%
+                              - generic [ref=f309e417]: Growth
+                        - generic [ref=f309e421]:
+                          - generic [ref=f309e422]: Brand that offers a variety of home appliances, including air conditioners, ice makers, and other related products. ROVSUN focuses on providing versatile and energy-efficient solutions, with products like WiFi-enabled mini split air conditioners and commercial ice makers. The brand primarily targets homeowners and small businesses seeking reliable and cost-effective appliances.
+                          - generic [ref=f309e426]: Track Topic
+                  - link "Blueland laundry 720 Volume +2600% Growth Eco-friendly laundry products designed to reduce plastic waste and promote sustainability. Blueland's offerings include plastic-free laundry detergent tablets and wool dryer balls, which differentiate them by focusing on reducing environmental impact through sustainable packaging and ingredients. These products are targeted at environmentally conscious consumers seeking sustainable alternatives to traditional laundry products. Track Topic" [ref=f309e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blueland-laundry-iymWoAzC
+                    - link "Blueland laundry 720 Volume +2600% Growth Eco-friendly laundry products designed to reduce plastic waste and promote sustainability. Blueland's offerings include plastic-free laundry detergent tablets and wool dryer balls, which differentiate them by focusing on reducing environmental impact through sustainable packaging and ingredients. These products are targeted at environmentally conscious consumers seeking sustainable alternatives to traditional laundry products. Track Topic" [ref=f309e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blueland-laundry-iymWoAzC
+                      - generic [ref=f309e430]:
+                        - generic [ref=f309e431]:
+                          - generic [ref=f309e433]: Blueland laundry
+                          - generic [ref=f309e436]:
+                            - generic [ref=f309e437]:
+                              - generic [ref=f309e438]: "720"
+                              - generic [ref=f309e439]: Volume
+                            - generic [ref=f309e440]:
+                              - generic [ref=f309e441]: +2600%
+                              - generic [ref=f309e442]: Growth
+                        - generic [ref=f309e446]:
+                          - generic [ref=f309e447]: Eco-friendly laundry products designed to reduce plastic waste and promote sustainability. Blueland's offerings include plastic-free laundry detergent tablets and wool dryer balls, which differentiate them by focusing on reducing environmental impact through sustainable packaging and ingredients. These products are targeted at environmentally conscious consumers seeking sustainable alternatives to traditional laundry products.
+                          - generic [ref=f309e451]: Track Topic
+                  - link "Dirty Labs 12.1K Volume +2400% Growth A company focused on revolutionizing the cleaning industry by making traditional petrochemical-based cleaning products obsolete. They use cutting-edge science and biobased, biorenewable ingredients to create cleaning products that are effective, safe, and environmentally friendly, promoting 'clean-cleaning' without compromising on performance or the health of the planet. Dirty Labs primarily targets environmentally conscious consumers who seek effective cleaning solutions that are safe for both their families and the environment. Track Topic" [ref=f309e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dirty-labs
+                    - link "Dirty Labs 12.1K Volume +2400% Growth A company focused on revolutionizing the cleaning industry by making traditional petrochemical-based cleaning products obsolete. They use cutting-edge science and biobased, biorenewable ingredients to create cleaning products that are effective, safe, and environmentally friendly, promoting 'clean-cleaning' without compromising on performance or the health of the planet. Dirty Labs primarily targets environmentally conscious consumers who seek effective cleaning solutions that are safe for both their families and the environment. Track Topic" [ref=f309e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dirty-labs
+                      - generic [ref=f309e455]:
+                        - generic [ref=f309e456]:
+                          - generic [ref=f309e458]: Dirty Labs
+                          - generic [ref=f309e461]:
+                            - generic [ref=f309e462]:
+                              - generic [ref=f309e463]: 12.1K
+                              - generic [ref=f309e464]: Volume
+                            - generic [ref=f309e465]:
+                              - generic [ref=f309e466]: +2400%
+                              - generic [ref=f309e467]: Growth
+                        - generic [ref=f309e471]:
+                          - generic [ref=f309e472]: A company focused on revolutionizing the cleaning industry by making traditional petrochemical-based cleaning products obsolete. They use cutting-edge science and biobased, biorenewable ingredients to create cleaning products that are effective, safe, and environmentally friendly, promoting 'clean-cleaning' without compromising on performance or the health of the planet. Dirty Labs primarily targets environmentally conscious consumers who seek effective cleaning solutions that are safe for both their families and the environment.
+                          - generic [ref=f309e476]: Track Topic
+                  - link "Latitude Run 6.6K Volume +1800% Growth Latitude Run is a brand name used by Wayfair for a variety of furniture pieces it sells. The brand is known for offering furniture with a modern and contemporary design, catering to diverse aesthetic preferences and providing stylish, functional pieces for home and office use. Latitude Run primarily targets consumers looking for affordable, trendy furniture solutions that fit into modern living spaces. Track Topic" [ref=f309e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/latitude-run
+                    - link "Latitude Run 6.6K Volume +1800% Growth Latitude Run is a brand name used by Wayfair for a variety of furniture pieces it sells. The brand is known for offering furniture with a modern and contemporary design, catering to diverse aesthetic preferences and providing stylish, functional pieces for home and office use. Latitude Run primarily targets consumers looking for affordable, trendy furniture solutions that fit into modern living spaces. Track Topic" [ref=f309e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/latitude-run
+                      - generic [ref=f309e480]:
+                        - generic [ref=f309e481]:
+                          - generic [ref=f309e483]: Latitude Run
+                          - generic [ref=f309e486]:
+                            - generic [ref=f309e487]:
+                              - generic [ref=f309e488]: 6.6K
+                              - generic [ref=f309e489]: Volume
+                            - generic [ref=f309e490]:
+                              - generic [ref=f309e491]: +1800%
+                              - generic [ref=f309e492]: Growth
+                        - generic [ref=f309e496]:
+                          - generic [ref=f309e497]: Latitude Run is a brand name used by Wayfair for a variety of furniture pieces it sells. The brand is known for offering furniture with a modern and contemporary design, catering to diverse aesthetic preferences and providing stylish, functional pieces for home and office use. Latitude Run primarily targets consumers looking for affordable, trendy furniture solutions that fit into modern living spaces.
+                          - generic [ref=f309e501]: Track Topic
+                  - link "Neo chair 1.6K Volume +1650% Growth The Neo chair is a line of office and gaming chairs designed to provide ergonomic support and comfort. It includes high-end models like the 9to5 Seating Neo 300 LB Mesh Mid-Back Office Task Chair, which offers advanced features and durability, as well as more affordable options like the Neo Chair Office Computer Desk Chair Gaming-Ergonomic Mid Back Cushion Lumbar Support. These chairs are targeted at professionals and gamers who seek ergonomic solutions for long hours of sitting. Track Topic" [ref=f309e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/neo-chair
+                    - link "Neo chair 1.6K Volume +1650% Growth The Neo chair is a line of office and gaming chairs designed to provide ergonomic support and comfort. It includes high-end models like the 9to5 Seating Neo 300 LB Mesh Mid-Back Office Task Chair, which offers advanced features and durability, as well as more affordable options like the Neo Chair Office Computer Desk Chair Gaming-Ergonomic Mid Back Cushion Lumbar Support. These chairs are targeted at professionals and gamers who seek ergonomic solutions for long hours of sitting. Track Topic" [ref=f309e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/neo-chair
+                      - generic [ref=f309e505]:
+                        - generic [ref=f309e506]:
+                          - generic [ref=f309e508]: Neo chair
+                          - generic [ref=f309e511]:
+                            - generic [ref=f309e512]:
+                              - generic [ref=f309e513]: 1.6K
+                              - generic [ref=f309e514]: Volume
+                            - generic [ref=f309e515]:
+                              - generic [ref=f309e516]: +1650%
+                              - generic [ref=f309e517]: Growth
+                        - generic [ref=f309e521]:
+                          - generic [ref=f309e522]: The Neo chair is a line of office and gaming chairs designed to provide ergonomic support and comfort. It includes high-end models like the 9to5 Seating Neo 300 LB Mesh Mid-Back Office Task Chair, which offers advanced features and durability, as well as more affordable options like the Neo Chair Office Computer Desk Chair Gaming-Ergonomic Mid Back Cushion Lumbar Support. These chairs are targeted at professionals and gamers who seek ergonomic solutions for long hours of sitting.
+                          - generic [ref=f309e526]: Track Topic
+                  - link "Ostrichpillow 18.1K Volume +1467% Growth The brand offers innovative travel and relaxation products, including uniquely designed pillows and accessories aimed at enhancing comfort and rest in various environments. It differentiates itself with its distinctive designs that cater to the needs of travelers and individuals seeking relaxation solutions. The target demographic includes frequent travelers, office workers, and anyone looking for portable and effective relaxation aids. Track Topic" [ref=f309e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ostrichpillow-5cYPMuMp
+                    - link "Ostrichpillow 18.1K Volume +1467% Growth The brand offers innovative travel and relaxation products, including uniquely designed pillows and accessories aimed at enhancing comfort and rest in various environments. It differentiates itself with its distinctive designs that cater to the needs of travelers and individuals seeking relaxation solutions. The target demographic includes frequent travelers, office workers, and anyone looking for portable and effective relaxation aids. Track Topic" [ref=f309e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ostrichpillow-5cYPMuMp
+                      - generic [ref=f309e530]:
+                        - generic [ref=f309e531]:
+                          - generic [ref=f309e533]: Ostrichpillow
+                          - generic [ref=f309e536]:
+                            - generic [ref=f309e537]:
+                              - generic [ref=f309e538]: 18.1K
+                              - generic [ref=f309e539]: Volume
+                            - generic [ref=f309e540]:
+                              - generic [ref=f309e541]: +1467%
+                              - generic [ref=f309e542]: Growth
+                        - generic [ref=f309e546]:
+                          - generic [ref=f309e547]: The brand offers innovative travel and relaxation products, including uniquely designed pillows and accessories aimed at enhancing comfort and rest in various environments. It differentiates itself with its distinctive designs that cater to the needs of travelers and individuals seeking relaxation solutions. The target demographic includes frequent travelers, office workers, and anyone looking for portable and effective relaxation aids.
+                          - generic [ref=f309e551]: Track Topic
+                  - link "Piglet in Bed 60.5K Volume +1350% Growth Brand specializing in comfortable and high-quality bedding and loungewear. Piglet in Bed differentiates itself by emphasizing sincere comfort in both its products and shopping experience, offering free delivery on orders over $60, a rewards program, and easy 90-day returns. The brand primarily targets individuals seeking premium, cozy home textiles and loungewear. Track Topic" [ref=f309e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/piglet-in-bed
+                    - link "Piglet in Bed 60.5K Volume +1350% Growth Brand specializing in comfortable and high-quality bedding and loungewear. Piglet in Bed differentiates itself by emphasizing sincere comfort in both its products and shopping experience, offering free delivery on orders over $60, a rewards program, and easy 90-day returns. The brand primarily targets individuals seeking premium, cozy home textiles and loungewear. Track Topic" [ref=f309e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/piglet-in-bed
+                      - generic [ref=f309e555]:
+                        - generic [ref=f309e556]:
+                          - generic [ref=f309e558]: Piglet in Bed
+                          - generic [ref=f309e561]:
+                            - generic [ref=f309e562]:
+                              - generic [ref=f309e563]: 60.5K
+                              - generic [ref=f309e564]: Volume
+                            - generic [ref=f309e565]:
+                              - generic [ref=f309e566]: +1350%
+                              - generic [ref=f309e567]: Growth
+                        - generic [ref=f309e571]:
+                          - generic [ref=f309e572]: Brand specializing in comfortable and high-quality bedding and loungewear. Piglet in Bed differentiates itself by emphasizing sincere comfort in both its products and shopping experience, offering free delivery on orders over $60, a rewards program, and easy 90-day returns. The brand primarily targets individuals seeking premium, cozy home textiles and loungewear.
+                          - generic [ref=f309e576]: Track Topic
+                  - link "Cozey 74K Volume +1333% Growth An online furniture company specializing in customizable modular sofas, offering a wide selection of styles and fabrics. Cozey differentiates itself by emphasizing simplicity, convenience, and customization, along with a satisfaction guarantee to ensure customer assurance. The company primarily targets individuals seeking a seamless and enjoyable furniture shopping experience with a focus on personalization. Track Topic" [ref=f309e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cozey
+                    - link "Cozey 74K Volume +1333% Growth An online furniture company specializing in customizable modular sofas, offering a wide selection of styles and fabrics. Cozey differentiates itself by emphasizing simplicity, convenience, and customization, along with a satisfaction guarantee to ensure customer assurance. The company primarily targets individuals seeking a seamless and enjoyable furniture shopping experience with a focus on personalization. Track Topic" [ref=f309e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cozey
+                      - generic [ref=f309e580]:
+                        - generic [ref=f309e581]:
+                          - generic [ref=f309e583]: Cozey
+                          - generic [ref=f309e586]:
+                            - generic [ref=f309e587]:
+                              - generic [ref=f309e588]: 74K
+                              - generic [ref=f309e589]: Volume
+                            - generic [ref=f309e590]:
+                              - generic [ref=f309e591]: +1333%
+                              - generic [ref=f309e592]: Growth
+                        - generic [ref=f309e596]:
+                          - generic [ref=f309e597]: An online furniture company specializing in customizable modular sofas, offering a wide selection of styles and fabrics. Cozey differentiates itself by emphasizing simplicity, convenience, and customization, along with a satisfaction guarantee to ensure customer assurance. The company primarily targets individuals seeking a seamless and enjoyable furniture shopping experience with a focus on personalization.
+                          - generic [ref=f309e601]: Track Topic
+                  - link "euhomy 6.6K Volume +1320% Growth Euhomy is a brand that offers a range of portable and compact refrigeration solutions, including car refrigerators, countertop ice makers, and beverage coolers. The brand differentiates itself by providing high-quality, energy-efficient products that are designed for convenience and ease of use, making them suitable for both home and travel purposes. Euhomy's products are primarily targeted at individuals seeking reliable and portable refrigeration options for various settings, including homes, offices, and outdoor activities. Track Topic" [ref=f309e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/euhomy
+                    - link "euhomy 6.6K Volume +1320% Growth Euhomy is a brand that offers a range of portable and compact refrigeration solutions, including car refrigerators, countertop ice makers, and beverage coolers. The brand differentiates itself by providing high-quality, energy-efficient products that are designed for convenience and ease of use, making them suitable for both home and travel purposes. Euhomy's products are primarily targeted at individuals seeking reliable and portable refrigeration options for various settings, including homes, offices, and outdoor activities. Track Topic" [ref=f309e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/euhomy
+                      - generic [ref=f309e605]:
+                        - generic [ref=f309e606]:
+                          - generic [ref=f309e608]: euhomy
+                          - generic [ref=f309e611]:
+                            - generic [ref=f309e612]:
+                              - generic [ref=f309e613]: 6.6K
+                              - generic [ref=f309e614]: Volume
+                            - generic [ref=f309e615]:
+                              - generic [ref=f309e616]: +1320%
+                              - generic [ref=f309e617]: Growth
+                        - generic [ref=f309e621]:
+                          - generic [ref=f309e622]: Euhomy is a brand that offers a range of portable and compact refrigeration solutions, including car refrigerators, countertop ice makers, and beverage coolers. The brand differentiates itself by providing high-quality, energy-efficient products that are designed for convenience and ease of use, making them suitable for both home and travel purposes. Euhomy's products are primarily targeted at individuals seeking reliable and portable refrigeration options for various settings, including homes, offices, and outdoor activities.
+                          - generic [ref=f309e626]: Track Topic
+                  - link "levoit 60.5K Volume +1233% Growth A brand specializing in home appliances, particularly air purifiers and humidifiers, aimed at improving indoor air quality. Known for modern designs, user-friendly features, and effective performance, the brand offers products that are both affordable and efficient. Levoit primarily targets consumers looking to enhance their home environment with reliable and cost-effective air quality solutions. Track Topic" [ref=f309e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/levoit
+                    - link "levoit 60.5K Volume +1233% Growth A brand specializing in home appliances, particularly air purifiers and humidifiers, aimed at improving indoor air quality. Known for modern designs, user-friendly features, and effective performance, the brand offers products that are both affordable and efficient. Levoit primarily targets consumers looking to enhance their home environment with reliable and cost-effective air quality solutions. Track Topic" [ref=f309e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/levoit
+                      - generic [ref=f309e630]:
+                        - generic [ref=f309e631]:
+                          - generic [ref=f309e633]: levoit
+                          - generic [ref=f309e636]:
+                            - generic [ref=f309e637]:
+                              - generic [ref=f309e638]: 60.5K
+                              - generic [ref=f309e639]: Volume
+                            - generic [ref=f309e640]:
+                              - generic [ref=f309e641]: +1233%
+                              - generic [ref=f309e642]: Growth
+                        - generic [ref=f309e646]:
+                          - generic [ref=f309e647]: A brand specializing in home appliances, particularly air purifiers and humidifiers, aimed at improving indoor air quality. Known for modern designs, user-friendly features, and effective performance, the brand offers products that are both affordable and efficient. Levoit primarily targets consumers looking to enhance their home environment with reliable and cost-effective air quality solutions.
+                          - generic [ref=f309e651]: Track Topic
+                  - link "Cymbiotika 90.5K Volume +1160% Growth A company based in San Diego, California, specializing in vitamins and supplements. It offers products designed to improve energy levels, mental focus, physical stamina, and overall health, differentiating itself by providing cutting-edge, pure products. The target demographic includes individuals seeking to enhance their overall well-being and unlock their full potential. Track Topic" [ref=f309e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cymbiotika
+                    - link "Cymbiotika 90.5K Volume +1160% Growth A company based in San Diego, California, specializing in vitamins and supplements. It offers products designed to improve energy levels, mental focus, physical stamina, and overall health, differentiating itself by providing cutting-edge, pure products. The target demographic includes individuals seeking to enhance their overall well-being and unlock their full potential. Track Topic" [ref=f309e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cymbiotika
+                      - generic [ref=f309e655]:
+                        - generic [ref=f309e656]:
+                          - generic [ref=f309e658]: Cymbiotika
+                          - generic [ref=f309e661]:
+                            - generic [ref=f309e662]:
+                              - generic [ref=f309e663]: 90.5K
+                              - generic [ref=f309e664]: Volume
+                            - generic [ref=f309e665]:
+                              - generic [ref=f309e666]: +1160%
+                              - generic [ref=f309e667]: Growth
+                        - generic [ref=f309e671]:
+                          - generic [ref=f309e672]: A company based in San Diego, California, specializing in vitamins and supplements. It offers products designed to improve energy levels, mental focus, physical stamina, and overall health, differentiating itself by providing cutting-edge, pure products. The target demographic includes individuals seeking to enhance their overall well-being and unlock their full potential.
+                          - generic [ref=f309e676]: Track Topic
+                  - link "bedsure 18.1K Volume +1150% Growth Bedsure is an internet-first brand established in 2016, specializing in a wide range of bedding products. The company offers items such as mattresses, pillows, blankets, duvets, quilts, sheets, and even pet mattresses, distinguishing itself with a rapid growth rate and extensive product catalog. Bedsure primarily targets consumers looking for affordable and diverse bedding solutions available online. Track Topic" [ref=f309e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bedsure
+                    - link "bedsure 18.1K Volume +1150% Growth Bedsure is an internet-first brand established in 2016, specializing in a wide range of bedding products. The company offers items such as mattresses, pillows, blankets, duvets, quilts, sheets, and even pet mattresses, distinguishing itself with a rapid growth rate and extensive product catalog. Bedsure primarily targets consumers looking for affordable and diverse bedding solutions available online. Track Topic" [ref=f309e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bedsure
+                      - generic [ref=f309e680]:
+                        - generic [ref=f309e681]:
+                          - generic [ref=f309e683]: bedsure
+                          - generic [ref=f309e686]:
+                            - generic [ref=f309e687]:
+                              - generic [ref=f309e688]: 18.1K
+                              - generic [ref=f309e689]: Volume
+                            - generic [ref=f309e690]:
+                              - generic [ref=f309e691]: +1150%
+                              - generic [ref=f309e692]: Growth
+                        - generic [ref=f309e696]:
+                          - generic [ref=f309e697]: Bedsure is an internet-first brand established in 2016, specializing in a wide range of bedding products. The company offers items such as mattresses, pillows, blankets, duvets, quilts, sheets, and even pet mattresses, distinguishing itself with a rapid growth rate and extensive product catalog. Bedsure primarily targets consumers looking for affordable and diverse bedding solutions available online.
+                          - generic [ref=f309e701]: Track Topic
+                  - link "Litter-Robot 165K Volume +1125% Growth Self-cleaning, automated litter box designed for cats, incorporating smart technology and odor control features. It differentiates itself by offering convenience and hygiene benefits, particularly for multi-cat households, though it is relatively expensive. The Litter-Robot is ideal for cat owners seeking a low-maintenance, high-tech solution to managing cat waste. Track Topic" [ref=f309e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/litter-robot
+                    - link "Litter-Robot 165K Volume +1125% Growth Self-cleaning, automated litter box designed for cats, incorporating smart technology and odor control features. It differentiates itself by offering convenience and hygiene benefits, particularly for multi-cat households, though it is relatively expensive. The Litter-Robot is ideal for cat owners seeking a low-maintenance, high-tech solution to managing cat waste. Track Topic" [ref=f309e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/litter-robot
+                      - generic [ref=f309e705]:
+                        - generic [ref=f309e706]:
+                          - generic [ref=f309e708]: Litter-Robot
+                          - generic [ref=f309e711]:
+                            - generic [ref=f309e712]:
+                              - generic [ref=f309e713]: 165K
+                              - generic [ref=f309e714]: Volume
+                            - generic [ref=f309e715]:
+                              - generic [ref=f309e716]: +1125%
+                              - generic [ref=f309e717]: Growth
+                        - generic [ref=f309e721]:
+                          - generic [ref=f309e722]: Self-cleaning, automated litter box designed for cats, incorporating smart technology and odor control features. It differentiates itself by offering convenience and hygiene benefits, particularly for multi-cat households, though it is relatively expensive. The Litter-Robot is ideal for cat owners seeking a low-maintenance, high-tech solution to managing cat waste.
+                          - generic [ref=f309e726]: Track Topic
+                  - link "costway 90.5K Volume +1050% Growth Costway is a prominent retailer that has been in operation for over ten years, offering a wide range of products across various categories. The company differentiates itself by focusing on managing customer expectations and providing a diverse selection of items, which has helped it grow to serve over 10 million customers per month in North America and Europe. Costway primarily targets consumers looking for affordable and diverse product options in home goods, electronics, and lifestyle categories. Track Topic" [ref=f309e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/costway
+                    - link "costway 90.5K Volume +1050% Growth Costway is a prominent retailer that has been in operation for over ten years, offering a wide range of products across various categories. The company differentiates itself by focusing on managing customer expectations and providing a diverse selection of items, which has helped it grow to serve over 10 million customers per month in North America and Europe. Costway primarily targets consumers looking for affordable and diverse product options in home goods, electronics, and lifestyle categories. Track Topic" [ref=f309e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/costway
+                      - generic [ref=f309e730]:
+                        - generic [ref=f309e731]:
+                          - generic [ref=f309e733]: costway
+                          - generic [ref=f309e736]:
+                            - generic [ref=f309e737]:
+                              - generic [ref=f309e738]: 90.5K
+                              - generic [ref=f309e739]: Volume
+                            - generic [ref=f309e740]:
+                              - generic [ref=f309e741]: +1050%
+                              - generic [ref=f309e742]: Growth
+                        - generic [ref=f309e746]:
+                          - generic [ref=f309e747]: Costway is a prominent retailer that has been in operation for over ten years, offering a wide range of products across various categories. The company differentiates itself by focusing on managing customer expectations and providing a diverse selection of items, which has helped it grow to serve over 10 million customers per month in North America and Europe. Costway primarily targets consumers looking for affordable and diverse product options in home goods, electronics, and lifestyle categories.
+                          - generic [ref=f309e751]: Track Topic
+                  - link "Dreame 550K Volume +983% Growth Dreame Technology Co., Ltd. is a company specializing in the production of smart home cleaning appliances, such as vacuum cleaners. The company differentiates itself through its advanced technology and strong backing from investors like Xiaomi, Yunfeng Capital, and Shunwei Capital, which has enabled it to expand its market presence globally. Dreame's products are primarily targeted at consumers seeking innovative and efficient home cleaning solutions. Track Topic" [ref=f309e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dreame
+                    - link "Dreame 550K Volume +983% Growth Dreame Technology Co., Ltd. is a company specializing in the production of smart home cleaning appliances, such as vacuum cleaners. The company differentiates itself through its advanced technology and strong backing from investors like Xiaomi, Yunfeng Capital, and Shunwei Capital, which has enabled it to expand its market presence globally. Dreame's products are primarily targeted at consumers seeking innovative and efficient home cleaning solutions. Track Topic" [ref=f309e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dreame
+                      - generic [ref=f309e755]:
+                        - generic [ref=f309e756]:
+                          - generic [ref=f309e758]: Dreame
+                          - generic [ref=f309e761]:
+                            - generic [ref=f309e762]:
+                              - generic [ref=f309e763]: 550K
+                              - generic [ref=f309e764]: Volume
+                            - generic [ref=f309e765]:
+                              - generic [ref=f309e766]: +983%
+                              - generic [ref=f309e767]: Growth
+                        - generic [ref=f309e771]:
+                          - generic [ref=f309e772]: Dreame Technology Co., Ltd. is a company specializing in the production of smart home cleaning appliances, such as vacuum cleaners. The company differentiates itself through its advanced technology and strong backing from investors like Xiaomi, Yunfeng Capital, and Shunwei Capital, which has enabled it to expand its market presence globally. Dreame's products are primarily targeted at consumers seeking innovative and efficient home cleaning solutions.
+                          - generic [ref=f309e776]: Track Topic
+                  - link "Kitchen Ventures 70 Volume +975% Growth Company that develops and launches chef-centric and influencer-based brands, focusing on food delivery and takeaway services. Kitchen Ventures partners with renowned chefs to create unique culinary experiences, allowing customers to enjoy restaurant-quality meals at home. The target demographic includes food enthusiasts and individuals seeking high-quality, chef-prepared meals delivered to their doorstep. Track Topic" [ref=f309e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kitchen-ventures
+                    - link "Kitchen Ventures 70 Volume +975% Growth Company that develops and launches chef-centric and influencer-based brands, focusing on food delivery and takeaway services. Kitchen Ventures partners with renowned chefs to create unique culinary experiences, allowing customers to enjoy restaurant-quality meals at home. The target demographic includes food enthusiasts and individuals seeking high-quality, chef-prepared meals delivered to their doorstep. Track Topic" [ref=f309e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kitchen-ventures
+                      - generic [ref=f309e780]:
+                        - generic [ref=f309e781]:
+                          - generic [ref=f309e783]: Kitchen Ventures
+                          - generic [ref=f309e786]:
+                            - generic [ref=f309e787]:
+                              - generic [ref=f309e788]: "70"
+                              - generic [ref=f309e789]: Volume
+                            - generic [ref=f309e790]:
+                              - generic [ref=f309e791]: +975%
+                              - generic [ref=f309e792]: Growth
+                        - generic [ref=f309e796]:
+                          - generic [ref=f309e797]: Company that develops and launches chef-centric and influencer-based brands, focusing on food delivery and takeaway services. Kitchen Ventures partners with renowned chefs to create unique culinary experiences, allowing customers to enjoy restaurant-quality meals at home. The target demographic includes food enthusiasts and individuals seeking high-quality, chef-prepared meals delivered to their doorstep.
+                          - generic [ref=f309e801]: Track Topic
+                  - link "Reel paper 3.6K Volume +900% Growth Reel Paper is a brand that offers eco-friendly toilet paper made from bamboo, a sustainable and renewable resource. The product is 3-ply for extra strength and softness, septic safe, and comes in zero plastic packaging, differentiating it from traditional tree-based toilet paper. Reel Paper primarily targets environmentally conscious consumers seeking high-quality, sustainable alternatives for their household needs. Track Topic" [ref=f309e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reel-paper
+                    - link "Reel paper 3.6K Volume +900% Growth Reel Paper is a brand that offers eco-friendly toilet paper made from bamboo, a sustainable and renewable resource. The product is 3-ply for extra strength and softness, septic safe, and comes in zero plastic packaging, differentiating it from traditional tree-based toilet paper. Reel Paper primarily targets environmentally conscious consumers seeking high-quality, sustainable alternatives for their household needs. Track Topic" [ref=f309e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reel-paper
+                      - generic [ref=f309e805]:
+                        - generic [ref=f309e806]:
+                          - generic [ref=f309e808]: Reel paper
+                          - generic [ref=f309e811]:
+                            - generic [ref=f309e812]:
+                              - generic [ref=f309e813]: 3.6K
+                              - generic [ref=f309e814]: Volume
+                            - generic [ref=f309e815]:
+                              - generic [ref=f309e816]: +900%
+                              - generic [ref=f309e817]: Growth
+                        - generic [ref=f309e821]:
+                          - generic [ref=f309e822]: Reel Paper is a brand that offers eco-friendly toilet paper made from bamboo, a sustainable and renewable resource. The product is 3-ply for extra strength and softness, septic safe, and comes in zero plastic packaging, differentiating it from traditional tree-based toilet paper. Reel Paper primarily targets environmentally conscious consumers seeking high-quality, sustainable alternatives for their household needs.
+                          - generic [ref=f309e826]: Track Topic
+                  - link "Synthetic images 590 Volume +900% Growth Artificially generated images created using computer algorithms, including methods like computer graphics, Generative Adversarial Networks (GANs), procedural generation, and data augmentation. These images are utilized in various fields such as entertainment, research, and machine learning, providing value by enabling the creation of realistic visuals without the need for physical photography or manual design. Synthetic images are particularly beneficial for industries requiring large datasets for training machine learning models, as well as for creative professionals in digital media and entertainment. Track Topic" [ref=f309e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/synthetic-images
+                    - link "Synthetic images 590 Volume +900% Growth Artificially generated images created using computer algorithms, including methods like computer graphics, Generative Adversarial Networks (GANs), procedural generation, and data augmentation. These images are utilized in various fields such as entertainment, research, and machine learning, providing value by enabling the creation of realistic visuals without the need for physical photography or manual design. Synthetic images are particularly beneficial for industries requiring large datasets for training machine learning models, as well as for creative professionals in digital media and entertainment. Track Topic" [ref=f309e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/synthetic-images
+                      - generic [ref=f309e830]:
+                        - generic [ref=f309e831]:
+                          - generic [ref=f309e833]: Synthetic images
+                          - generic [ref=f309e836]:
+                            - generic [ref=f309e837]:
+                              - generic [ref=f309e838]: "590"
+                              - generic [ref=f309e839]: Volume
+                            - generic [ref=f309e840]:
+                              - generic [ref=f309e841]: +900%
+                              - generic [ref=f309e842]: Growth
+                        - generic [ref=f309e846]:
+                          - generic [ref=f309e847]: Artificially generated images created using computer algorithms, including methods like computer graphics, Generative Adversarial Networks (GANs), procedural generation, and data augmentation. These images are utilized in various fields such as entertainment, research, and machine learning, providing value by enabling the creation of realistic visuals without the need for physical photography or manual design. Synthetic images are particularly beneficial for industries requiring large datasets for training machine learning models, as well as for creative professionals in digital media and entertainment.
+                          - generic [ref=f309e851]: Track Topic
+                  - link "Cozy Earth 135K Volume +840% Growth Company based in Riverton, Utah, specializing in high-quality bedding and clothing items. Their products, including sheets, comforters, and various clothing items, are designed to offer exceptional softness and help regulate body temperature for enhanced comfort, using bamboo viscose known for its moisture-wicking properties. Cozy Earth primarily targets consumers seeking luxurious, comfortable, and eco-friendly bedding and clothing solutions. Track Topic" [ref=f309e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cozy-earth
+                    - link "Cozy Earth 135K Volume +840% Growth Company based in Riverton, Utah, specializing in high-quality bedding and clothing items. Their products, including sheets, comforters, and various clothing items, are designed to offer exceptional softness and help regulate body temperature for enhanced comfort, using bamboo viscose known for its moisture-wicking properties. Cozy Earth primarily targets consumers seeking luxurious, comfortable, and eco-friendly bedding and clothing solutions. Track Topic" [ref=f309e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cozy-earth
+                      - generic [ref=f309e855]:
+                        - generic [ref=f309e856]:
+                          - generic [ref=f309e858]: Cozy Earth
+                          - generic [ref=f309e861]:
+                            - generic [ref=f309e862]:
+                              - generic [ref=f309e863]: 135K
+                              - generic [ref=f309e864]: Volume
+                            - generic [ref=f309e865]:
+                              - generic [ref=f309e866]: +840%
+                              - generic [ref=f309e867]: Growth
+                        - generic [ref=f309e871]:
+                          - generic [ref=f309e872]: Company based in Riverton, Utah, specializing in high-quality bedding and clothing items. Their products, including sheets, comforters, and various clothing items, are designed to offer exceptional softness and help regulate body temperature for enhanced comfort, using bamboo viscose known for its moisture-wicking properties. Cozy Earth primarily targets consumers seeking luxurious, comfortable, and eco-friendly bedding and clothing solutions.
+                          - generic [ref=f309e876]: Track Topic
+                  - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f309e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                    - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f309e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                      - generic [ref=f309e880]:
+                        - generic [ref=f309e881]:
+                          - generic [ref=f309e883]: LTK
+                          - generic [ref=f309e886]:
+                            - generic [ref=f309e887]:
+                              - generic [ref=f309e888]: 165K
+                              - generic [ref=f309e889]: Volume
+                            - generic [ref=f309e890]:
+                              - generic [ref=f309e891]: +756%
+                              - generic [ref=f309e892]: Growth
+                        - generic [ref=f309e896]:
+                          - generic [ref=f309e897]: Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content.
+                          - generic [ref=f309e901]: Track Topic
+                  - link "Fable pets 2.4K Volume +700% Growth A company founded in 2018 that designs and sells pet products aimed at solving real-world problems and ensuring the safety of animals. Their product range includes dog leashes, dog crates, and dog enrichment toys, with an emphasis on thoughtful product design and pet well-being. Fable Pets primarily targets pet owners who prioritize safety, functionality, and innovative design in pet care products. Track Topic" [ref=f309e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fable-pets
+                    - link "Fable pets 2.4K Volume +700% Growth A company founded in 2018 that designs and sells pet products aimed at solving real-world problems and ensuring the safety of animals. Their product range includes dog leashes, dog crates, and dog enrichment toys, with an emphasis on thoughtful product design and pet well-being. Fable Pets primarily targets pet owners who prioritize safety, functionality, and innovative design in pet care products. Track Topic" [ref=f309e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fable-pets
+                      - generic [ref=f309e905]:
+                        - generic [ref=f309e906]:
+                          - generic [ref=f309e908]: Fable pets
+                          - generic [ref=f309e911]:
+                            - generic [ref=f309e912]:
+                              - generic [ref=f309e913]: 2.4K
+                              - generic [ref=f309e914]: Volume
+                            - generic [ref=f309e915]:
+                              - generic [ref=f309e916]: +700%
+                              - generic [ref=f309e917]: Growth
+                        - generic [ref=f309e921]:
+                          - generic [ref=f309e922]: A company founded in 2018 that designs and sells pet products aimed at solving real-world problems and ensuring the safety of animals. Their product range includes dog leashes, dog crates, and dog enrichment toys, with an emphasis on thoughtful product design and pet well-being. Fable Pets primarily targets pet owners who prioritize safety, functionality, and innovative design in pet care products.
+                          - generic [ref=f309e926]: Track Topic
+                  - link "Koala eco 33.1K Volume +688% Growth A company that produces cleaning and household supplies with a focus on safe, powerful, plant-based products. Koala Eco differentiates itself by using natural and sustainable ingredients, promoting wellbeing through a connection to nature, and emphasizing sustainability in its design and operations, including the use of 100% recycled materials. The target demographic includes environmentally conscious consumers seeking effective and eco-friendly cleaning solutions. Track Topic" [ref=f309e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/koala-eco
+                    - link "Koala eco 33.1K Volume +688% Growth A company that produces cleaning and household supplies with a focus on safe, powerful, plant-based products. Koala Eco differentiates itself by using natural and sustainable ingredients, promoting wellbeing through a connection to nature, and emphasizing sustainability in its design and operations, including the use of 100% recycled materials. The target demographic includes environmentally conscious consumers seeking effective and eco-friendly cleaning solutions. Track Topic" [ref=f309e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/koala-eco
+                      - generic [ref=f309e930]:
+                        - generic [ref=f309e931]:
+                          - generic [ref=f309e933]: Koala eco
+                          - generic [ref=f309e936]:
+                            - generic [ref=f309e937]:
+                              - generic [ref=f309e938]: 33.1K
+                              - generic [ref=f309e939]: Volume
+                            - generic [ref=f309e940]:
+                              - generic [ref=f309e941]: +688%
+                              - generic [ref=f309e942]: Growth
+                        - generic [ref=f309e946]:
+                          - generic [ref=f309e947]: A company that produces cleaning and household supplies with a focus on safe, powerful, plant-based products. Koala Eco differentiates itself by using natural and sustainable ingredients, promoting wellbeing through a connection to nature, and emphasizing sustainability in its design and operations, including the use of 100% recycled materials. The target demographic includes environmentally conscious consumers seeking effective and eco-friendly cleaning solutions.
+                          - generic [ref=f309e951]: Track Topic
+                  - link "FlexiSpot 201K Volume +675% Growth Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments. Track Topic" [ref=f309e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/flexispot
+                    - link "FlexiSpot 201K Volume +675% Growth Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments. Track Topic" [ref=f309e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/flexispot
+                      - generic [ref=f309e955]:
+                        - generic [ref=f309e956]:
+                          - generic [ref=f309e958]: FlexiSpot
+                          - generic [ref=f309e961]:
+                            - generic [ref=f309e962]:
+                              - generic [ref=f309e963]: 201K
+                              - generic [ref=f309e964]: Volume
+                            - generic [ref=f309e965]:
+                              - generic [ref=f309e966]: +675%
+                              - generic [ref=f309e967]: Growth
+                        - generic [ref=f309e971]:
+                          - generic [ref=f309e972]: Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments.
+                          - generic [ref=f309e976]: Track Topic
+                  - link "Airdoctor 12.1K Volume +660% Growth Company focused on providing professional air purification technology aimed at improving air quality. It differentiates itself by offering scientifically proven, approachable, and affordable air purification solutions to enhance health and wellness. The target demographic includes individuals and families seeking to improve their indoor air quality for better health and overall quality of life. Track Topic" [ref=f309e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/airdoctor
+                    - link "Airdoctor 12.1K Volume +660% Growth Company focused on providing professional air purification technology aimed at improving air quality. It differentiates itself by offering scientifically proven, approachable, and affordable air purification solutions to enhance health and wellness. The target demographic includes individuals and families seeking to improve their indoor air quality for better health and overall quality of life. Track Topic" [ref=f309e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/airdoctor
+                      - generic [ref=f309e980]:
+                        - generic [ref=f309e981]:
+                          - generic [ref=f309e983]: Airdoctor
+                          - generic [ref=f309e986]:
+                            - generic [ref=f309e987]:
+                              - generic [ref=f309e988]: 12.1K
+                              - generic [ref=f309e989]: Volume
+                            - generic [ref=f309e990]:
+                              - generic [ref=f309e991]: +660%
+                              - generic [ref=f309e992]: Growth
+                        - generic [ref=f309e996]:
+                          - generic [ref=f309e997]: Company focused on providing professional air purification technology aimed at improving air quality. It differentiates itself by offering scientifically proven, approachable, and affordable air purification solutions to enhance health and wellness. The target demographic includes individuals and families seeking to improve their indoor air quality for better health and overall quality of life.
+                          - generic [ref=f309e1001]: Track Topic
+                - generic [ref=f309e1003]:
+                  - generic [ref=f309e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f309e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f309e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f309e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/home-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f309e1008]
+              - contentinfo [ref=f309e1010]:
+                - paragraph [ref=f309e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f308e39]:
+          - list "유용한 링크" [ref=f308e41]:
+            - listitem [ref=f308e42]:
+              - link "쿠키 설정" [ref=f308e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f308e44]:
+              - link "법률 정보" [ref=f308e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f308e46]:
+              - link "문의하기" [ref=f308e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f308e48] [cursor=pointer]
+        - contentinfo [ref=f308e53]:
+          - generic [ref=f308e54]:
+            - generic [ref=f308e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f308e56]
+              - paragraph [ref=f308e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f308e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f308e59]:
+              - generic [ref=f308e60]:
+                - paragraph [ref=f308e61]: Semrush
+                - list [ref=f308e62]:
+                  - listitem [ref=f308e63]:
+                    - link "Semrush One" [ref=f308e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f308e65]:
+                    - link "기능" [ref=f308e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f308e67]:
+                    - link "가격" [ref=f308e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f308e69]:
+                    - link "Semrush 비교" [ref=f308e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f308e71]:
+                    - link "성공사례" [ref=f308e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f308e73]:
+                    - link "통계 자료 및 수치" [ref=f308e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f308e75]:
+                    - link "제휴 프로그램" [ref=f308e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f308e77]:
+                - paragraph [ref=f308e78]: 추가 도구
+                - list [ref=f308e79]:
+                  - listitem [ref=f308e80]:
+                    - link "엔터프라이즈 SEO" [ref=f308e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f308e82]:
+                    - link "엔터프라이즈 AIO" [ref=f308e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f308e84]:
+                    - link "엔터프라이즈 SI" [ref=f308e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f308e86]:
+                    - link "Insights24" [ref=f308e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f308e88]:
+                    - link "Mfour" [ref=f308e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f308e90]:
+                    - link "App Center" [ref=f308e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f308e92]:
+                    - link "상위 웹사이트" [ref=f308e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f308e94]:
+                    - link "무료 도구" [ref=f308e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f308e96]:
+                    - link "Sensor" [ref=f308e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f308e98]:
+                - paragraph [ref=f308e99]: 회사
+                - list [ref=f308e100]:
+                  - listitem [ref=f308e101]:
+                    - link "회사 정보" [ref=f308e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f308e103]:
+                    - link "뉴스" [ref=f308e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f308e105]:
+                    - link "지원 가능 직무" [ref=f308e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f308e107]:
+                    - link "파트너" [ref=f308e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f308e109]:
+                    - link "Semrush Select" [ref=f308e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f308e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f308e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f308e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f308e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f308e115]:
+                    - link "문의하기" [ref=f308e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f308e117]:
+                - generic [ref=f308e118]:
+                  - paragraph [ref=f308e119]: 지원
+                  - list [ref=f308e120]:
+                    - listitem [ref=f308e121]:
+                      - link "지식 베이스" [ref=f308e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f308e123]:
+                      - link "아카데미" [ref=f308e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f308e125]:
+                      - link "Semrush API" [ref=f308e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f308e127]:
+                  - paragraph [ref=f308e128]: 업계 뉴스
+                  - list [ref=f308e129]:
+                    - listitem [ref=f308e130]:
+                      - link "Semrush 블로그" [ref=f308e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f308e132]:
+                      - link "웨비나" [ref=f308e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f308e134]:
+                      - link "앰배서더 프로그램" [ref=f308e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f308e136]:
+              - list [ref=f308e137]:
+                - listitem [ref=f308e138]:
+                  - link "Semrush linkedin" [ref=f308e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f308e140]:
+                  - link "Semrush instagram" [ref=f308e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f308e142]:
+                  - link "Semrush tiktok" [ref=f308e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f308e144]:
+                  - link "Semrush youtube" [ref=f308e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f308e146]:
+                  - link "Semrush facebook" [ref=f308e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f308e148]:
+                  - link "Semrush twitter" [ref=f308e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f308e150]:
+                - link "Adobe" [ref=f308e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f308e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f308e154]:
+              - listitem [ref=f308e155]:
+                - link "개인정보처리방침" [ref=f308e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f308e157]:
+                - link "서비스 약관" [ref=f308e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f308e159]:
+                - link "쿠키 설정" [ref=f308e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f308e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f308e164]:
+    
+  - button "Open Intercom Messenger" [ref=f308e165] [cursor=pointer]:
+    - img [ref=f308e167]
+    - generic:
+      - img

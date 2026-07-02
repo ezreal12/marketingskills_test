@@ -1,0 +1,365 @@
+- generic [ref=f1599e1]:
+  - generic [ref=f1599e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1599e4]
+    - generic [ref=f1599e5]:
+      - main [ref=f1599e6]:
+        - generic [ref=f1599e8]:
+          - generic [ref=f1599e10]:
+            - generic [ref=f1599e11]:
+              - link "Go to Semrush home" [ref=f1599e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1599e13]
+              - navigation [ref=f1599e15]:
+                - link "My apps" [ref=f1599e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1599e18]: My apps
+                - link "Store" [ref=f1599e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1599e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1599e22]:
+              - link "Exploding Topics" [ref=f1599e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1599e25]: Exploding Topics
+            - generic [ref=f1599e26]:
+              - link "User manual" [ref=f1599e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1599e28]:
+                  - img
+                  - generic [ref=f1599e29]: User manual
+              - button "Send feedback" [ref=f1599e30] [cursor=pointer]:
+                - generic [ref=f1599e31]:
+                  - img
+                  - generic [ref=f1599e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1599e33] [cursor=pointer]:
+                - img [ref=f1599e35]
+          - iframe [active] [ref=f1599e38]:
+            - generic [ref=f1600e2631]:
+              - generic [ref=f1600e2632]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1600e2633]:
+                  - link [ref=f1600e2634] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1600e2635]
+                  - link "Dashboard" [ref=f1600e2653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1600e2655]
+                    - generic [ref=f1600e2659]: Dashboard
+                  - link "Trend Tracking" [ref=f1600e2660] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1600e2662]
+                    - generic [ref=f1600e2670]: Trend Tracking
+                  - link "Trends Database" [ref=f1600e2671] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1600e2673]
+                    - generic [ref=f1600e2678]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1600e2679] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1600e2681]
+                    - generic [ref=f1600e2685]: TikTok Insights
+                    - generic [ref=f1600e2686]: BETA
+                  - link "Trend Analysis" [ref=f1600e2687] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1600e2689]
+                    - generic [ref=f1600e2693]: Trend Analysis
+                  - link "Trending Startups" [ref=f1600e2694] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1600e2696]
+                    - generic [ref=f1600e2699]: Trending Startups
+                  - link "Trending Products" [ref=f1600e2700] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1600e2702]
+                    - generic [ref=f1600e2709]: Trending Products
+                  - link "Meta Trends" [ref=f1600e2710] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1600e2712]
+                    - generic [ref=f1600e2716]: Meta Trends
+                    - img [ref=f1600e2717]
+                  - link "Reports Library" [ref=f1600e2719] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1600e2721]
+                    - generic [ref=f1600e2728]: Reports Library
+                  - link "API Access" [ref=f1600e2729] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1600e2731]
+                    - generic [ref=f1600e2735]: API Access
+              - generic [ref=f1600e2736]:
+                - generic [ref=f1600e2737]:
+                  - link "All Meta Trends" [ref=f1600e2738] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                  - generic [ref=f1600e2739]: /
+                  - generic [ref=f1600e2740]: DevOps Spinoffs
+                - generic [ref=f1600e2741]:
+                  - text: DevOps Spinoffs
+                  - generic [ref=f1600e2742]:
+                    - generic [ref=f1600e2747]:
+                      - generic [ref=f1600e2748]: Inner Ring
+                      - img [ref=f1600e2750]
+                    - generic [ref=f1600e2753]:
+                      - generic [ref=f1600e2754]: Outer Ring
+                      - img [ref=f1600e2756]
+                - generic [ref=f1600e2758]:
+                  - generic [ref=f1600e2759]:
+                    - generic [ref=f1600e2760]:
+                      - generic [ref=f1600e2762]: Background & Analysis
+                      - generic [ref=f1600e2763]:
+                        - paragraph [ref=f1600e2764]: Elite DevOps performers deploy code 208x more frequently than low performers.
+                        - paragraph [ref=f1600e2765]: And, DevOps-enabled companies are almost twice as likely to be able to quickly resolve security vulnerabilities.
+                        - paragraph [ref=f1600e2766]: With these efficiency gains in mind, other sectors are seeking to apply the coordination and collaboration of DevOps processes for purposes beyond software development.
+                        - paragraph [ref=f1600e2767]: In fact, 51% of organizations that have implemented DevOps also look to apply it to other new and existing scenarios.
+                        - paragraph [ref=f1600e2768]: For example, 82% of enterprises have a FinOps team.
+                        - paragraph [ref=f1600e2769]: And, Gartner predicts that 75% of the highest-growth companies will be utilizing a RevOps team by 2025.
+                      - button "Read More" [ref=f1600e2770] [cursor=pointer]:
+                        - generic [ref=f1600e2771]: Read More
+                        - img [ref=f1600e2773]
+                    - generic [ref=f1600e2776]:
+                      - generic [ref=f1600e2778]: Related Meta Trends
+                      - generic [ref=f1600e2779]:
+                        - generic [ref=f1600e2780]:
+                          - link "API-first Software" [ref=f1600e2781] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/API-first-Software
+                            - heading "API-first Software" [level=4] [ref=f1600e2782]
+                          - link "View Trend" [ref=f1600e2783] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/API-first-Software
+                            - generic [ref=f1600e2784]: View Trend
+                            - img [ref=f1600e2785]
+                        - generic [ref=f1600e2787]:
+                          - link "Headless CMS" [ref=f1600e2788] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/headless-cms
+                            - heading "Headless CMS" [level=4] [ref=f1600e2789]
+                          - link "View Trend" [ref=f1600e2790] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/headless-cms
+                            - generic [ref=f1600e2791]: View Trend
+                            - img [ref=f1600e2792]
+                        - generic [ref=f1600e2794]:
+                          - link "Cybersecurity Stack" [ref=f1600e2795] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/cybersecurity-stack
+                            - heading "Cybersecurity Stack" [level=4] [ref=f1600e2796]
+                          - link "View Trend" [ref=f1600e2797] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/cybersecurity-stack
+                            - generic [ref=f1600e2798]: View Trend
+                            - img [ref=f1600e2799]
+                        - generic [ref=f1600e2801]:
+                          - link "SaaS Management Platforms" [ref=f1600e2802] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/saas-management-platforms
+                            - heading "SaaS Management Platforms" [level=4] [ref=f1600e2803]
+                          - link "View Trend" [ref=f1600e2804] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/saas-management-platforms
+                            - generic [ref=f1600e2805]: View Trend
+                            - img [ref=f1600e2806]
+                        - generic [ref=f1600e2808]:
+                          - link "MLOps Toolchain" [ref=f1600e2809] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/MLOps-Toolchain
+                            - heading "MLOps Toolchain" [level=4] [ref=f1600e2810]
+                          - link "View Trend" [ref=f1600e2811] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/MLOps-Toolchain
+                            - generic [ref=f1600e2812]: View Trend
+                            - img [ref=f1600e2813]
+                        - generic [ref=f1600e2815]:
+                          - link "Workflow Automation Tools" [ref=f1600e2816] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Workflow-Automation-Tools
+                            - heading "Workflow Automation Tools" [level=4] [ref=f1600e2817]
+                          - link "View Trend" [ref=f1600e2818] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Workflow-Automation-Tools
+                            - generic [ref=f1600e2819]: View Trend
+                            - img [ref=f1600e2820]
+                        - generic [ref=f1600e2822]:
+                          - link "Climate FinTech" [ref=f1600e2823] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/climate-fintech
+                            - heading "Climate FinTech" [level=4] [ref=f1600e2824]
+                          - link "View Trend" [ref=f1600e2825] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/climate-fintech
+                            - generic [ref=f1600e2826]: View Trend
+                            - img [ref=f1600e2827]
+                  - generic [ref=f1600e2831]:
+                    - img
+                    - generic [ref=f1600e2832]:
+                      - generic [ref=f1600e2833]: DevOps Spinoffs
+                      - generic [ref=f1600e2834]:
+                        - generic [ref=f1600e2836] [cursor=pointer]: RevOps
+                        - generic [ref=f1600e2838] [cursor=pointer]: Finops
+                        - generic [ref=f1600e2840] [cursor=pointer]: Secops
+                        - generic [ref=f1600e2842] [cursor=pointer]: Mlops
+                        - generic [ref=f1600e2844] [cursor=pointer]: AIOps
+                        - generic [ref=f1600e2846] [cursor=pointer]: DevSecOps
+                        - generic [ref=f1600e2848] [cursor=pointer]: DataOps
+                      - generic [ref=f1600e2849]:
+                        - generic [ref=f1600e2851] [cursor=pointer]: Data observability
+                        - generic [ref=f1600e2853] [cursor=pointer]: Cast AI
+                        - generic [ref=f1600e2855] [cursor=pointer]: Vertex ai
+                        - generic [ref=f1600e2857] [cursor=pointer]: Databricks
+                        - generic [ref=f1600e2859] [cursor=pointer]: MLflow
+                        - generic [ref=f1600e2861] [cursor=pointer]: Finout
+                        - generic [ref=f1600e2863] [cursor=pointer]: Grafana
+                        - generic [ref=f1600e2865] [cursor=pointer]: Dataiku
+              - contentinfo [ref=f1600e2866]:
+                - paragraph [ref=f1600e2867]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1599e39]:
+          - list "유용한 링크" [ref=f1599e41]:
+            - listitem [ref=f1599e42]:
+              - link "쿠키 설정" [ref=f1599e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1599e44]:
+              - link "법률 정보" [ref=f1599e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1599e46]:
+              - link "문의하기" [ref=f1599e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1599e48] [cursor=pointer]
+        - contentinfo [ref=f1599e53]:
+          - generic [ref=f1599e54]:
+            - generic [ref=f1599e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1599e56]
+              - paragraph [ref=f1599e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1599e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1599e59]:
+              - generic [ref=f1599e60]:
+                - paragraph [ref=f1599e61]: Semrush
+                - list [ref=f1599e62]:
+                  - listitem [ref=f1599e63]:
+                    - link "Semrush One" [ref=f1599e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1599e65]:
+                    - link "기능" [ref=f1599e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1599e67]:
+                    - link "가격" [ref=f1599e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1599e69]:
+                    - link "Semrush 비교" [ref=f1599e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1599e71]:
+                    - link "성공사례" [ref=f1599e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1599e73]:
+                    - link "통계 자료 및 수치" [ref=f1599e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1599e75]:
+                    - link "제휴 프로그램" [ref=f1599e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1599e77]:
+                - paragraph [ref=f1599e78]: 추가 도구
+                - list [ref=f1599e79]:
+                  - listitem [ref=f1599e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1599e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1599e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1599e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1599e84]:
+                    - link "엔터프라이즈 SI" [ref=f1599e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1599e86]:
+                    - link "Insights24" [ref=f1599e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1599e88]:
+                    - link "Mfour" [ref=f1599e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1599e90]:
+                    - link "App Center" [ref=f1599e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1599e92]:
+                    - link "상위 웹사이트" [ref=f1599e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1599e94]:
+                    - link "무료 도구" [ref=f1599e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1599e96]:
+                    - link "Sensor" [ref=f1599e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1599e98]:
+                - paragraph [ref=f1599e99]: 회사
+                - list [ref=f1599e100]:
+                  - listitem [ref=f1599e101]:
+                    - link "회사 정보" [ref=f1599e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1599e103]:
+                    - link "뉴스" [ref=f1599e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1599e105]:
+                    - link "지원 가능 직무" [ref=f1599e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1599e107]:
+                    - link "파트너" [ref=f1599e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1599e109]:
+                    - link "Semrush Select" [ref=f1599e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1599e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1599e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1599e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1599e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1599e115]:
+                    - link "문의하기" [ref=f1599e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1599e117]:
+                - generic [ref=f1599e118]:
+                  - paragraph [ref=f1599e119]: 지원
+                  - list [ref=f1599e120]:
+                    - listitem [ref=f1599e121]:
+                      - link "지식 베이스" [ref=f1599e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1599e123]:
+                      - link "아카데미" [ref=f1599e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1599e125]:
+                      - link "Semrush API" [ref=f1599e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1599e127]:
+                  - paragraph [ref=f1599e128]: 업계 뉴스
+                  - list [ref=f1599e129]:
+                    - listitem [ref=f1599e130]:
+                      - link "Semrush 블로그" [ref=f1599e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1599e132]:
+                      - link "웨비나" [ref=f1599e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1599e134]:
+                      - link "앰배서더 프로그램" [ref=f1599e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1599e136]:
+              - list [ref=f1599e137]:
+                - listitem [ref=f1599e138]:
+                  - link "Semrush linkedin" [ref=f1599e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1599e140]:
+                  - link "Semrush instagram" [ref=f1599e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1599e142]:
+                  - link "Semrush tiktok" [ref=f1599e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1599e144]:
+                  - link "Semrush youtube" [ref=f1599e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1599e146]:
+                  - link "Semrush facebook" [ref=f1599e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1599e148]:
+                  - link "Semrush twitter" [ref=f1599e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1599e150]:
+                - link "Adobe" [ref=f1599e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1599e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1599e154]:
+              - listitem [ref=f1599e155]:
+                - link "개인정보처리방침" [ref=f1599e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1599e157]:
+                - link "서비스 약관" [ref=f1599e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1599e159]:
+                - link "쿠키 설정" [ref=f1599e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1599e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1599e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1599e165] [cursor=pointer]:
+    - img [ref=f1599e167]
+    - generic:
+      - img

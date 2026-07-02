@@ -1,0 +1,781 @@
+- generic [active] [ref=f89e1]:
+  - generic [ref=f89e2]:
+    - main [ref=f89e3]:
+      - generic [ref=f89e8]:
+        - navigation [ref=f89e12]:
+          - link [ref=f89e13] [cursor=pointer]:
+            - /url: /
+            - img [ref=f89e14]
+          - list [ref=f89e22]:
+            - listitem [ref=f89e23]:
+              - link "Audience Research" [ref=f89e24] [cursor=pointer]:
+                - /url: /product/audience/new
+                - img [ref=f89e25]
+                - text: Audience Research
+            - listitem [ref=f89e27]:
+              - link "Lists" [ref=f89e28] [cursor=pointer]:
+                - /url: /product/lists
+                - img [ref=f89e29]
+                - text: Lists
+            - listitem [ref=f89e31]:
+              - link "Projects" [ref=f89e32] [cursor=pointer]:
+                - /url: /product/projects
+                - img [ref=f89e33]
+                - text: Projects
+            - listitem [ref=f89e35]:
+              - link "Help Hub" [ref=f89e36] [cursor=pointer]:
+                - /url: /product/hub
+                - img [ref=f89e37]
+                - text: Help Hub
+          - generic [ref=f89e42] [cursor=pointer]: S
+        - generic [ref=f89e45]:
+          - generic [ref=f89e48]:
+            - generic [ref=f89e49]:
+              - heading "Audience Research" [level=2] [ref=f89e50]
+              - button "Canadian enterprise IT network security professionals" [ref=f89e140] [cursor=pointer]:
+                - text: Canadian enterprise IT network security professionals
+                - img [ref=f89e55]
+            - link "Create New Report" [ref=f89e58] [cursor=pointer]:
+              - /url: /product/audience/new
+          - tablist [ref=f89e143]:
+            - listitem [ref=f89e144]:
+              - link "Overview" [ref=f89e145] [cursor=pointer]:
+                - /url: /product/report/551634c45962/overview
+                - generic [ref=f89e146]: Overview
+            - listitem [ref=f89e147]:
+              - generic [ref=f89e148] [cursor=pointer]: Demographics
+            - listitem [ref=f89e149]:
+              - generic [ref=f89e150] [cursor=pointer]: Platforms
+            - listitem [ref=f89e151]:
+              - generic [ref=f89e152] [cursor=pointer]: Websites
+            - listitem [ref=f89e153]:
+              - generic [ref=f89e154] [cursor=pointer]: YouTube & Podcasts
+            - listitem [ref=f89e155]:
+              - generic [ref=f89e156] [cursor=pointer]: Keywords & Prompts
+            - listitem [ref=f89e157]:
+              - generic [ref=f89e158] [cursor=pointer]: Social Accounts
+            - listitem [ref=f89e159]:
+              - link "Take Action" [ref=f89e160] [cursor=pointer]:
+                - /url: /product/report/551634c45962/take-action
+                - generic [ref=f89e161]: Take Action
+          - generic [ref=f89e166]:
+            - heading "Hidden Gem Websites" [level=2] [ref=f89e168]
+            - link "Export .csv" [ref=f89e170] [cursor=pointer]:
+              - /url: blob:https://sparktoro.com/70f216eb-6bb1-4108-9951-08e3d46c4cb9
+            - generic [ref=f89e172]:
+              - button "" [ref=f89e174] [cursor=pointer]:
+                - generic [ref=f89e175]: 
+                - text: 
+              - generic [ref=f89e176]:
+                - generic:
+                  - img [ref=f89e177]:
+                    - generic [ref=f89e178]: Affinity
+                    - generic [ref=f89e179]: "0"
+                    - generic [ref=f89e180]: "10"
+                    - generic [ref=f89e181]: "20"
+                    - generic [ref=f89e182]: "30"
+                    - generic [ref=f89e183]: "40"
+                    - generic [ref=f89e184]: "50"
+                    - generic [ref=f89e185]: "60"
+                    - generic [ref=f89e186]: "70"
+                    - generic [ref=f89e187]: "80"
+                    - generic [ref=f89e188]: "90"
+                    - generic [ref=f89e189]: 12/2024
+                    - generic [ref=f89e190]: 02/2025
+                    - generic [ref=f89e191]: 04/2025
+                    - generic [ref=f89e192]: 06/2025
+                    - generic [ref=f89e193]: 08/2025
+                    - generic [ref=f89e194]: 10/2025
+                    - generic [ref=f89e195]: 12/2025
+                    - generic [ref=f89e196]: 02/2026
+                    - generic [ref=f89e197]: 04/2026
+                    - generic [ref=f89e214]: Audience Affinity from Nov 2024 to Apr 2026
+                  - generic:
+                    - img
+                - generic [ref=f89e215]:
+                  - generic [ref=f89e217]:
+                    - generic [ref=f89e219]: cybermagazine.com
+                    - generic [ref=f89e220]: "Audience Affinity: 89/100"
+                    - img [ref=f89e222] [cursor=pointer]
+                  - generic [ref=f89e224]:
+                    - generic [ref=f89e226]: wiz.io
+                    - generic [ref=f89e227]: "Audience Affinity: 12/100"
+                    - img [ref=f89e229] [cursor=pointer]
+                  - generic [ref=f89e231]:
+                    - generic [ref=f89e233]: infosecwriteups.com
+                    - generic [ref=f89e234]: "Audience Affinity: 10/100"
+                    - img [ref=f89e236] [cursor=pointer]
+                  - generic [ref=f89e238]:
+                    - generic [ref=f89e240]: phoenixnap.com
+                    - generic [ref=f89e241]: "Audience Affinity: 8/100"
+                    - img [ref=f89e243] [cursor=pointer]
+                  - generic [ref=f89e245]:
+                    - generic [ref=f89e247]: socradar.io
+                    - generic [ref=f89e248]: "Audience Affinity: 7/100"
+                    - img [ref=f89e250] [cursor=pointer]
+                  - generic [ref=f89e252]:
+                    - generic [ref=f89e254]: cybersecuritydive.com
+                    - generic [ref=f89e255]: "Audience Affinity: 7/100"
+                    - img [ref=f89e257] [cursor=pointer]
+                  - generic [ref=f89e259]:
+                    - generic [ref=f89e261]: ine.com
+                    - generic [ref=f89e262]: "Audience Affinity: 7/100"
+                    - img [ref=f89e264] [cursor=pointer]
+                  - generic [ref=f89e266]:
+                    - generic [ref=f89e268]: tcm-sec.com
+                    - generic [ref=f89e269]: "Audience Affinity: 6/100"
+                    - img [ref=f89e271] [cursor=pointer]
+            - generic [ref=f89e272]:
+              - generic [ref=f89e273]:
+                - generic [ref=f89e274]: "Compare Affinity to:"
+                - button "Mar 2026" [ref=f89e275] [cursor=pointer]
+              - button "Add to List" [ref=f89e277] [cursor=pointer]
+              - button "Add To Graph" [ref=f89e279] [cursor=pointer]
+            - generic [ref=f89e282]:
+              - generic [ref=f89e283]:
+                - generic [ref=f89e284]:
+                  - checkbox [ref=f89e287] [cursor=pointer]
+                  - generic [ref=f89e289]: Select All
+                - generic [ref=f89e291]:
+                  - generic [ref=f89e293]:
+                    - img [ref=f89e295] [cursor=pointer]
+                    - text: Affinity
+                    - img [ref=f89e300]
+                  - generic [ref=f89e304]:
+                    - img [ref=f89e306] [cursor=pointer]
+                    - text: Traffic
+                    - img [ref=f89e311]
+                  - generic [ref=f89e315]:
+                    - img [ref=f89e317] [cursor=pointer]
+                    - text: Domain Authority
+                    - img [ref=f89e322]
+                  - generic [ref=f89e326]:
+                    - img [ref=f89e328] [cursor=pointer]
+                    - text: Change in Affinity
+                    - text: from 2026-03
+              - generic [ref=f89e333]:
+                - generic [ref=f89e334]:
+                  - checkbox [ref=f89e337] [cursor=pointer]
+                  - generic [ref=f89e342]:
+                    - link [ref=f89e344] [cursor=pointer]:
+                      - /url: https://cybermagazine.com
+                      - img [ref=f89e346]
+                    - link "Cybermagazine.com" [ref=f89e348] [cursor=pointer]:
+                      - /url: https://cybermagazine.com
+                    - generic [ref=f89e350]:
+                      - text: The No.1 Magazine, Website, Newsletter & Webinar service covering Cybersecurity, Network S
+                      - link "..." [ref=f89e351] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e353]:
+                  - generic [ref=f89e354]:
+                    - generic [ref=f89e355]: 89/100
+                    - generic [ref=f89e358] [cursor=pointer]: View History
+                  - generic [ref=f89e361]: 28K/Month
+                  - generic [ref=f89e364]: 47/100
+                  - generic [ref=f89e366]: +3.7%
+              - generic [ref=f89e368]:
+                - generic [ref=f89e369]:
+                  - checkbox [ref=f89e372] [cursor=pointer]
+                  - generic [ref=f89e377]:
+                    - link [ref=f89e379] [cursor=pointer]:
+                      - /url: https://wiz.io
+                      - img [ref=f89e381]
+                    - link "Wiz.io" [ref=f89e383] [cursor=pointer]:
+                      - /url: https://wiz.io
+                    - generic [ref=f89e384]: Together, we'll reinvent ASPM and code-to-cloud remediation.
+                - generic [ref=f89e386]:
+                  - generic [ref=f89e387]:
+                    - generic [ref=f89e388]: 12/100
+                    - generic [ref=f89e391] [cursor=pointer]: View History
+                  - generic [ref=f89e394]: 663K/Month
+                  - generic [ref=f89e397]: 59/100
+                  - generic [ref=f89e399]: +13.7%
+              - generic [ref=f89e401]:
+                - generic [ref=f89e402]:
+                  - checkbox [ref=f89e405] [cursor=pointer]
+                  - generic [ref=f89e410]:
+                    - link [ref=f89e412] [cursor=pointer]:
+                      - /url: https://infosecwriteups.com
+                      - img [ref=f89e414]
+                    - link "Infosecwriteups.com" [ref=f89e416] [cursor=pointer]:
+                      - /url: https://infosecwriteups.com
+                    - generic [ref=f89e418]:
+                      - text: A collection of write-ups from the best hackers in the world on topics ranging from bug bo
+                      - link "..." [ref=f89e419] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e421]:
+                  - generic [ref=f89e422]:
+                    - generic [ref=f89e423]: 10/100
+                    - generic [ref=f89e426] [cursor=pointer]: View History
+                  - generic [ref=f89e429]: 478K/Month
+                  - generic [ref=f89e432]: 60/100
+                  - generic [ref=f89e434]: "-0.9%"
+              - generic [ref=f89e436]:
+                - generic [ref=f89e437]:
+                  - checkbox [ref=f89e440] [cursor=pointer]
+                  - generic [ref=f89e445]:
+                    - link [ref=f89e447] [cursor=pointer]:
+                      - /url: https://phoenixnap.com
+                      - img [ref=f89e449]
+                    - link "Phoenixnap.com" [ref=f89e451] [cursor=pointer]:
+                      - /url: https://phoenixnap.com
+                    - generic [ref=f89e453]:
+                      - text: phoenixNAP Data Center is a Leading Global IT Services Provider. Let Our Experts Assist Wi
+                      - link "..." [ref=f89e454] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e456]:
+                  - generic [ref=f89e457]:
+                    - generic [ref=f89e458]: 8/100
+                    - generic [ref=f89e461] [cursor=pointer]: View History
+                  - generic [ref=f89e464]: 629K/Month
+                  - generic [ref=f89e467]: 57/100
+                  - generic [ref=f89e469]: "-27%"
+              - generic [ref=f89e471]:
+                - generic [ref=f89e472]:
+                  - checkbox [ref=f89e475] [cursor=pointer]
+                  - generic [ref=f89e480]:
+                    - link [ref=f89e482] [cursor=pointer]:
+                      - /url: https://socradar.io
+                      - img [ref=f89e484]
+                    - link "Socradar.io" [ref=f89e486] [cursor=pointer]:
+                      - /url: https://socradar.io
+                    - generic [ref=f89e488]:
+                      - text: SOCRadar delivers extended threat intelligence and real-time cyber threat protection to he
+                      - link "..." [ref=f89e489] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e491]:
+                  - generic [ref=f89e492]:
+                    - generic [ref=f89e493]: 7/100
+                    - generic [ref=f89e496] [cursor=pointer]: View History
+                  - generic [ref=f89e499]: 244K/Month
+                  - generic [ref=f89e502]: 50/100
+                  - generic [ref=f89e504]: "-13.7%"
+              - generic [ref=f89e506]:
+                - generic [ref=f89e507]:
+                  - checkbox [ref=f89e510] [cursor=pointer]
+                  - generic [ref=f89e515]:
+                    - link [ref=f89e517] [cursor=pointer]:
+                      - /url: https://cybersecuritydive.com
+                      - img [ref=f89e519]
+                    - link "Cybersecuritydive.com" [ref=f89e521] [cursor=pointer]:
+                      - /url: https://cybersecuritydive.com
+                    - generic [ref=f89e523]:
+                      - text: Cybersecurity Dive provides in-depth journalism and insight into the most impactful news a
+                      - link "..." [ref=f89e524] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e526]:
+                  - generic [ref=f89e527]:
+                    - generic [ref=f89e528]: 7/100
+                    - generic [ref=f89e531] [cursor=pointer]: View History
+                  - generic [ref=f89e534]: 64K/Month
+                  - generic [ref=f89e537]: 56/100
+                  - generic [ref=f89e539]: +18.3%
+              - generic [ref=f89e541]:
+                - generic [ref=f89e542]:
+                  - checkbox [ref=f89e545] [cursor=pointer]
+                  - generic [ref=f89e550]:
+                    - link [ref=f89e552] [cursor=pointer]:
+                      - /url: https://ine.com
+                    - link "Ine.com" [ref=f89e556] [cursor=pointer]:
+                      - /url: https://ine.com
+                    - generic [ref=f89e558]:
+                      - text: INE is the trusted global leader in online IT training for networking, cyber security, clo
+                      - link "..." [ref=f89e559] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e561]:
+                  - generic [ref=f89e562]:
+                    - generic [ref=f89e563]: 7/100
+                    - generic [ref=f89e566] [cursor=pointer]: View History
+                  - generic [ref=f89e569]: 340K/Month
+                  - generic [ref=f89e572]: 52/100
+                  - generic [ref=f89e574]: +18.4%
+              - generic [ref=f89e576]:
+                - generic [ref=f89e577]:
+                  - checkbox [ref=f89e580] [cursor=pointer]
+                  - generic [ref=f89e585]:
+                    - link [ref=f89e587] [cursor=pointer]:
+                      - /url: https://tcm-sec.com
+                    - link "Tcm-sec.com" [ref=f89e591] [cursor=pointer]:
+                      - /url: https://tcm-sec.com
+                    - generic [ref=f89e593]:
+                      - text: TCM Security helps companies secure their data, systems, and networks with penetration tes
+                      - link "..." [ref=f89e594] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e596]:
+                  - generic [ref=f89e597]:
+                    - generic [ref=f89e598]: 6/100
+                    - generic [ref=f89e601] [cursor=pointer]: View History
+                  - generic [ref=f89e604]: 263K/Month
+                  - generic [ref=f89e607]: 35/100
+                  - generic [ref=f89e609]: +24.3%
+              - generic [ref=f89e611]:
+                - generic [ref=f89e612]:
+                  - checkbox [ref=f89e615] [cursor=pointer]
+                  - generic [ref=f89e620]:
+                    - link [ref=f89e622] [cursor=pointer]:
+                      - /url: https://dbta.com
+                    - link "Dbta.com" [ref=f89e626] [cursor=pointer]:
+                      - /url: https://dbta.com
+                    - generic [ref=f89e628]:
+                      - text: Database Trends and Applications delivers news and analysis on big data, data science, ana
+                      - link "..." [ref=f89e629] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e631]:
+                  - generic [ref=f89e632]:
+                    - generic [ref=f89e633]: 6/100
+                    - generic [ref=f89e636] [cursor=pointer]: View History
+                  - generic [ref=f89e639]: 10K/Month
+                  - generic [ref=f89e642]: 55/100
+                  - generic [ref=f89e644]: "-0.7%"
+              - generic [ref=f89e646]:
+                - generic [ref=f89e647]:
+                  - checkbox [ref=f89e650] [cursor=pointer]
+                  - generic [ref=f89e655]:
+                    - link [ref=f89e657] [cursor=pointer]:
+                      - /url: https://any.run
+                    - link "Any.run" [ref=f89e661] [cursor=pointer]:
+                      - /url: https://any.run
+                    - generic [ref=f89e663]:
+                      - text: Cloud-based malware analysis service. Take your information security to the next level. An
+                      - link "..." [ref=f89e664] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e666]:
+                  - generic [ref=f89e667]:
+                    - generic [ref=f89e668]: 6/100
+                    - generic [ref=f89e671] [cursor=pointer]: View History
+                  - generic [ref=f89e674]: 858K/Month
+                  - generic [ref=f89e677]: 55/100
+                  - generic [ref=f89e679]: "-12.9%"
+              - generic [ref=f89e681]:
+                - generic [ref=f89e682]:
+                  - checkbox [ref=f89e685] [cursor=pointer]
+                  - generic [ref=f89e690]:
+                    - link [ref=f89e692] [cursor=pointer]:
+                      - /url: https://pentest-tools.com
+                    - link "Pentest-tools.com" [ref=f89e696] [cursor=pointer]:
+                      - /url: https://pentest-tools.com
+                    - generic [ref=f89e698]:
+                      - text: Detect and validate vulnerabilities with actual exploits, prioritize real risk, and genera
+                      - link "..." [ref=f89e699] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e701]:
+                  - generic [ref=f89e702]:
+                    - generic [ref=f89e703]: 5/100
+                    - generic [ref=f89e706] [cursor=pointer]: View History
+                  - generic [ref=f89e709]: 519K/Month
+                  - generic [ref=f89e712]: 48/100
+                  - generic [ref=f89e714]: "-19.2%"
+              - generic [ref=f89e716]:
+                - generic [ref=f89e717]:
+                  - checkbox [ref=f89e720] [cursor=pointer]
+                  - generic [ref=f89e725]:
+                    - link [ref=f89e727] [cursor=pointer]:
+                      - /url: https://invicti.com
+                    - link "Invicti.com" [ref=f89e731] [cursor=pointer]:
+                      - /url: https://invicti.com
+                    - generic [ref=f89e733]:
+                      - text: Accurate and automated application security testing that scales like no other solution. Se
+                      - link "..." [ref=f89e734] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e736]:
+                  - generic [ref=f89e737]:
+                    - generic [ref=f89e738]: 5/100
+                    - generic [ref=f89e741] [cursor=pointer]: View History
+                  - generic [ref=f89e744]: 182K/Month
+                  - generic [ref=f89e747]: 49/100
+                  - generic [ref=f89e749]: +2%
+              - generic [ref=f89e751]:
+                - generic [ref=f89e752]:
+                  - checkbox [ref=f89e755] [cursor=pointer]
+                  - generic [ref=f89e760]:
+                    - link [ref=f89e762] [cursor=pointer]:
+                      - /url: https://blocksandfiles.com
+                    - link "Blocksandfiles.com" [ref=f89e766] [cursor=pointer]:
+                      - /url: https://blocksandfiles.com
+                    - generic [ref=f89e768]:
+                      - text: All the latest from storage experts, technologists, vendors, financial analysts, and more
+                      - link "..." [ref=f89e769] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e771]:
+                  - generic [ref=f89e772]:
+                    - generic [ref=f89e773]: 5/100
+                    - generic [ref=f89e776] [cursor=pointer]: View History
+                  - generic [ref=f89e779]: 26K/Month
+                  - generic [ref=f89e782]: 56/100
+                  - generic [ref=f89e784]: +0.1%
+              - generic [ref=f89e786]:
+                - generic [ref=f89e787]:
+                  - checkbox [ref=f89e790] [cursor=pointer]
+                  - generic [ref=f89e795]:
+                    - link [ref=f89e797] [cursor=pointer]:
+                      - /url: https://fintechfutures.com
+                    - link "Fintechfutures.com" [ref=f89e801] [cursor=pointer]:
+                      - /url: https://fintechfutures.com
+                    - generic [ref=f89e803]:
+                      - text: FinTech Futures delivers trusted global fintech news, insights, and analysis. Stay ahead w
+                      - link "..." [ref=f89e804] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e806]:
+                  - generic [ref=f89e807]:
+                    - generic [ref=f89e808]: 5/100
+                    - generic [ref=f89e811] [cursor=pointer]: View History
+                  - generic [ref=f89e814]: 79K/Month
+                  - generic [ref=f89e817]: 53/100
+                  - generic [ref=f89e819]: "-0.7%"
+              - generic [ref=f89e821]:
+                - generic [ref=f89e822]:
+                  - checkbox [ref=f89e825] [cursor=pointer]
+                  - generic [ref=f89e830]:
+                    - link [ref=f89e832] [cursor=pointer]:
+                      - /url: https://commvault.com
+                    - link "Commvault.com" [ref=f89e836] [cursor=pointer]:
+                      - /url: https://commvault.com
+                    - generic [ref=f89e838]:
+                      - text: Protect AWS and Google Cloud workloads with immutable backups and rapid recovery. Protecte
+                      - link "..." [ref=f89e839] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e841]:
+                  - generic [ref=f89e842]:
+                    - generic [ref=f89e843]: 4/100
+                    - generic [ref=f89e846] [cursor=pointer]: View History
+                  - generic [ref=f89e849]: 144K/Month
+                  - generic [ref=f89e852]: 60/100
+                  - generic [ref=f89e854]: "-0.8%"
+              - generic [ref=f89e856]:
+                - generic [ref=f89e857]:
+                  - checkbox [ref=f89e860] [cursor=pointer]
+                  - generic [ref=f89e865]:
+                    - link [ref=f89e867] [cursor=pointer]:
+                      - /url: https://thestack.technology
+                    - link "Thestack.technology" [ref=f89e871] [cursor=pointer]:
+                      - /url: https://thestack.technology
+                    - generic [ref=f89e873]:
+                      - text: Interviews, insight and intelligence for digital leaders. Subscribe today to the best kept
+                      - link "..." [ref=f89e874] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e876]:
+                  - generic [ref=f89e877]:
+                    - generic [ref=f89e878]: 4/100
+                    - generic [ref=f89e881] [cursor=pointer]: View History
+                  - generic [ref=f89e884]: 16K/Month
+                  - generic [ref=f89e887]: 51/100
+                  - generic [ref=f89e889]: +0.2%
+              - generic [ref=f89e891]:
+                - generic [ref=f89e892]:
+                  - checkbox [ref=f89e895] [cursor=pointer]
+                  - generic [ref=f89e900]:
+                    - link [ref=f89e902] [cursor=pointer]:
+                      - /url: https://virtualizationhowto.com
+                    - link "Virtualizationhowto.com" [ref=f89e906] [cursor=pointer]:
+                      - /url: https://virtualizationhowto.com
+                    - generic [ref=f89e908]:
+                      - text: Exploring virtualization networking cloud enterprise architecture cloud with simple soluti
+                      - link "..." [ref=f89e909] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e911]:
+                  - generic [ref=f89e912]:
+                    - generic [ref=f89e913]: 4/100
+                    - generic [ref=f89e916] [cursor=pointer]: View History
+                  - generic [ref=f89e919]: 130K/Month
+                  - generic [ref=f89e922]: 44/100
+                  - generic [ref=f89e924]: +1.8%
+              - generic [ref=f89e926]:
+                - generic [ref=f89e927]:
+                  - checkbox [ref=f89e930] [cursor=pointer]
+                  - generic [ref=f89e935]:
+                    - link [ref=f89e937] [cursor=pointer]:
+                      - /url: https://arcticwolf.com
+                    - link "Arcticwolf.com" [ref=f89e941] [cursor=pointer]:
+                      - /url: https://arcticwolf.com
+                    - generic [ref=f89e943]:
+                      - text: Organizations choose Arctic Wolf to turn cyber risk into business resilience through moder
+                      - link "..." [ref=f89e944] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e946]:
+                  - generic [ref=f89e947]:
+                    - generic [ref=f89e948]: 4/100
+                    - generic [ref=f89e951] [cursor=pointer]: View History
+                  - generic [ref=f89e954]: 240K/Month
+                  - generic [ref=f89e957]: 54/100
+                  - generic [ref=f89e959]: "-35.5%"
+              - generic [ref=f89e961]:
+                - generic [ref=f89e962]:
+                  - checkbox [ref=f89e965] [cursor=pointer]
+                  - generic [ref=f89e970]:
+                    - link [ref=f89e972] [cursor=pointer]:
+                      - /url: https://govconwire.com
+                    - link "Govconwire.com" [ref=f89e976] [cursor=pointer]:
+                      - /url: https://govconwire.com
+                    - generic [ref=f89e978]:
+                      - text: The premier source of breaking business news for the government contracting industry, to-t
+                      - link "..." [ref=f89e979] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e981]:
+                  - generic [ref=f89e982]:
+                    - generic [ref=f89e983]: 4/100
+                    - generic [ref=f89e986] [cursor=pointer]: View History
+                  - generic [ref=f89e989]: 24K/Month
+                  - generic [ref=f89e992]: 55/100
+                  - generic [ref=f89e994]: +13.8%
+              - generic [ref=f89e996]:
+                - generic [ref=f89e997]:
+                  - checkbox [ref=f89e1000] [cursor=pointer]
+                  - generic [ref=f89e1005]:
+                    - link [ref=f89e1007] [cursor=pointer]:
+                      - /url: https://thefastmode.com
+                    - link "Thefastmode.com" [ref=f89e1011] [cursor=pointer]:
+                      - /url: https://thefastmode.com
+                    - generic [ref=f89e1013]:
+                      - text: The Fast Mode is a leading independent research & publishing company, providing breaking n
+                      - link "..." [ref=f89e1014] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1016]:
+                  - generic [ref=f89e1017]:
+                    - generic [ref=f89e1018]: 4/100
+                    - generic [ref=f89e1021] [cursor=pointer]: View History
+                  - generic [ref=f89e1024]: 20K/Month
+                  - generic [ref=f89e1027]: 53/100
+                  - generic [ref=f89e1029]: +84.2%
+              - generic [ref=f89e1031]:
+                - generic [ref=f89e1032]:
+                  - checkbox [ref=f89e1035] [cursor=pointer]
+                  - generic [ref=f89e1040]:
+                    - link [ref=f89e1042] [cursor=pointer]:
+                      - /url: https://channelpronetwork.com
+                    - link "Channelpronetwork.com" [ref=f89e1046] [cursor=pointer]:
+                      - /url: https://channelpronetwork.com
+                    - generic [ref=f89e1048]:
+                      - text: Empowering IT channel partners with the resources, insights and connections that drive MSP
+                      - link "..." [ref=f89e1049] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1051]:
+                  - generic [ref=f89e1052]:
+                    - generic [ref=f89e1053]: 4/100
+                    - generic [ref=f89e1056] [cursor=pointer]: View History
+                  - generic [ref=f89e1059]: 6K/Month
+                  - generic [ref=f89e1062]: 52/100
+                  - generic [ref=f89e1064]: +10.5%
+              - generic [ref=f89e1066]:
+                - generic [ref=f89e1067]:
+                  - checkbox [ref=f89e1070] [cursor=pointer]
+                  - generic [ref=f89e1075]:
+                    - link [ref=f89e1077] [cursor=pointer]:
+                      - /url: https://channelinsider.com
+                    - link "Channelinsider.com" [ref=f89e1081] [cursor=pointer]:
+                      - /url: https://channelinsider.com
+                    - generic [ref=f89e1083]:
+                      - text: Channel Insider is the source discussing IT topics from manufacturers, distributors, solut
+                      - link "..." [ref=f89e1084] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1086]:
+                  - generic [ref=f89e1087]:
+                    - generic [ref=f89e1088]: 4/100
+                    - generic [ref=f89e1091] [cursor=pointer]: View History
+                  - generic [ref=f89e1094]: 10K/Month
+                  - generic [ref=f89e1097]: 54/100
+                  - generic [ref=f89e1099]: +13.8%
+              - generic [ref=f89e1101]:
+                - generic [ref=f89e1102]:
+                  - checkbox [ref=f89e1105] [cursor=pointer]
+                  - generic [ref=f89e1110]:
+                    - link [ref=f89e1112] [cursor=pointer]:
+                      - /url: https://futurumgroup.com
+                    - link "Futurumgroup.com" [ref=f89e1116] [cursor=pointer]:
+                      - /url: https://futurumgroup.com
+                    - generic [ref=f89e1118]:
+                      - text: Futurum is where insight meets AI. The world's most recognized technology companies rely o
+                      - link "..." [ref=f89e1119] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1121]:
+                  - generic [ref=f89e1122]:
+                    - generic [ref=f89e1123]: 4/100
+                    - generic [ref=f89e1126] [cursor=pointer]: View History
+                  - generic [ref=f89e1129]: 32K/Month
+                  - generic [ref=f89e1132]: 52/100
+                  - generic [ref=f89e1134]: "-3.3%"
+              - generic [ref=f89e1136]:
+                - generic [ref=f89e1137]:
+                  - checkbox [ref=f89e1140] [cursor=pointer]
+                  - generic [ref=f89e1145]:
+                    - link [ref=f89e1147] [cursor=pointer]:
+                      - /url: https://unite.ai
+                    - link "Unite.ai" [ref=f89e1151] [cursor=pointer]:
+                      - /url: https://unite.ai
+                    - generic [ref=f89e1152]: AI, Robotics & Cybersecurity News
+                - generic [ref=f89e1154]:
+                  - generic [ref=f89e1155]:
+                    - generic [ref=f89e1156]: 3/100
+                    - generic [ref=f89e1159] [cursor=pointer]: View History
+                  - generic [ref=f89e1162]: 259K/Month
+                  - generic [ref=f89e1165]: 57/100
+                  - generic [ref=f89e1167]: +0.8%
+              - generic [ref=f89e1169]:
+                - generic [ref=f89e1170]:
+                  - checkbox [ref=f89e1173] [cursor=pointer]
+                  - generic [ref=f89e1178]:
+                    - link [ref=f89e1180] [cursor=pointer]:
+                      - /url: https://verifiedmarketresearch.com
+                    - link "Verifiedmarketresearch.com" [ref=f89e1184] [cursor=pointer]:
+                      - /url: https://verifiedmarketresearch.com
+                    - generic [ref=f89e1186]:
+                      - text: Verified Market Research Reports & its Analysis based on trending Market Insights which in
+                      - link "..." [ref=f89e1187] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1189]:
+                  - generic [ref=f89e1190]:
+                    - generic [ref=f89e1191]: 3/100
+                    - generic [ref=f89e1194] [cursor=pointer]: View History
+                  - generic [ref=f89e1197]: 34K/Month
+                  - generic [ref=f89e1200]: 57/100
+                  - generic [ref=f89e1202]: +1.5%
+              - generic [ref=f89e1204]:
+                - generic [ref=f89e1205]:
+                  - checkbox [ref=f89e1208] [cursor=pointer]
+                  - generic [ref=f89e1213]:
+                    - link [ref=f89e1215] [cursor=pointer]:
+                      - /url: https://cohesity.com
+                    - link "Cohesity.com" [ref=f89e1219] [cursor=pointer]:
+                      - /url: https://cohesity.com
+                    - generic [ref=f89e1221]:
+                      - text: Cohesity gives you both data security and data management. Defend against ransomware with
+                      - link "..." [ref=f89e1222] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1224]:
+                  - generic [ref=f89e1225]:
+                    - generic [ref=f89e1226]: 3/100
+                    - generic [ref=f89e1229] [cursor=pointer]: View History
+                  - generic [ref=f89e1232]: 114K/Month
+                  - generic [ref=f89e1235]: 56/100
+                  - generic [ref=f89e1237]: +0.5%
+              - generic [ref=f89e1239]:
+                - generic [ref=f89e1240]:
+                  - checkbox [ref=f89e1243] [cursor=pointer]
+                  - generic [ref=f89e1248]:
+                    - link [ref=f89e1250] [cursor=pointer]:
+                      - /url: https://executivebiz.com
+                    - link "Executivebiz.com" [ref=f89e1254] [cursor=pointer]:
+                      - /url: https://executivebiz.com
+                    - generic [ref=f89e1256]:
+                      - text: ExecutiveBiz is the leading government contracting news provider, from cybersecurity, tech
+                      - link "..." [ref=f89e1257] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1259]:
+                  - generic [ref=f89e1260]:
+                    - generic [ref=f89e1261]: 3/100
+                    - generic [ref=f89e1264] [cursor=pointer]: View History
+                  - generic [ref=f89e1267]: 8K/Month
+                  - generic [ref=f89e1270]: 60/100
+                  - generic [ref=f89e1272]: +1.6%
+              - generic [ref=f89e1274]:
+                - generic [ref=f89e1275]:
+                  - checkbox [ref=f89e1278] [cursor=pointer]
+                  - generic [ref=f89e1283]:
+                    - link [ref=f89e1285] [cursor=pointer]:
+                      - /url: https://giac.org
+                    - link "Giac.org" [ref=f89e1289] [cursor=pointer]:
+                      - /url: https://giac.org
+                    - generic [ref=f89e1291]:
+                      - text: GIAC Certifications develops and administers premier, professional information security ce
+                      - link "..." [ref=f89e1292] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1294]:
+                  - generic [ref=f89e1295]:
+                    - generic [ref=f89e1296]: 3/100
+                    - generic [ref=f89e1299] [cursor=pointer]: View History
+                  - generic [ref=f89e1302]: 150K/Month
+                  - generic [ref=f89e1305]: 58/100
+                  - generic [ref=f89e1307]: +78.1%
+              - generic [ref=f89e1309]:
+                - generic [ref=f89e1310]:
+                  - checkbox [ref=f89e1313] [cursor=pointer]
+                  - generic [ref=f89e1318]:
+                    - link [ref=f89e1320] [cursor=pointer]:
+                      - /url: https://dqindia.com
+                    - link "Dqindia.com" [ref=f89e1324] [cursor=pointer]:
+                      - /url: https://dqindia.com
+                    - generic [ref=f89e1326]:
+                      - text: DATAQUEST, referred to as the Bible of Indian IT, and oldest publication in the Indian IT
+                      - link "..." [ref=f89e1327] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1329]:
+                  - generic [ref=f89e1330]:
+                    - generic [ref=f89e1331]: 3/100
+                    - generic [ref=f89e1334] [cursor=pointer]: View History
+                  - generic [ref=f89e1337]: 12K/Month
+                  - generic [ref=f89e1340]: 56/100
+                  - generic [ref=f89e1342]: +0.2%
+              - generic [ref=f89e1344]:
+                - generic [ref=f89e1345]:
+                  - checkbox [ref=f89e1348] [cursor=pointer]
+                  - generic [ref=f89e1353]:
+                    - link [ref=f89e1355] [cursor=pointer]:
+                      - /url: https://gitconnected.com
+                    - link "Gitconnected.com" [ref=f89e1359] [cursor=pointer]:
+                      - /url: https://gitconnected.com
+                    - generic [ref=f89e1361]:
+                      - text: Join 53,933 developers who use gitconnected to grow their developer career. Single source
+                      - link "..." [ref=f89e1362] [cursor=pointer]:
+                        - /url: "#"
+                - generic [ref=f89e1364]:
+                  - generic [ref=f89e1365]:
+                    - generic [ref=f89e1366]: 3/100
+                    - generic [ref=f89e1369] [cursor=pointer]: View History
+                  - generic [ref=f89e1372]: 936K/Month
+                  - generic [ref=f89e1375]: 56/100
+                  - generic [ref=f89e1377]: +121.1%
+    - generic [ref=f89e90]:
+      - img "SparkToro Logo" [ref=f89e94]
+      - generic [ref=f89e95]:
+        - generic [ref=f89e96]:
+          - generic [ref=f89e97]: Get in touch with SparkToro
+          - paragraph [ref=f89e98]: "Got questions, want to collaborate, or have feedback? Drop us a line:"
+          - generic [ref=f89e99]: support@sparktoro.com
+        - generic [ref=f89e101]:
+          - list [ref=f89e103]:
+            - listitem [ref=f89e104]:
+              - link "Support" [ref=f89e105] [cursor=pointer]:
+                - /url: /support/
+            - listitem [ref=f89e106]:
+              - link "Resources" [ref=f89e107] [cursor=pointer]:
+                - /url: /resources
+            - listitem [ref=f89e108]:
+              - link "Blog" [ref=f89e109] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=f89e110]:
+              - link "RSS" [ref=f89e111] [cursor=pointer]:
+                - /url: https://sparktoro.com/blog/feed/
+          - list [ref=f89e113]:
+            - listitem [ref=f89e114]:
+              - link "Privacy Policy" [ref=f89e115] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=f89e116]:
+              - link "Terms of Service" [ref=f89e117] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=f89e118]:
+              - link "Do Not Sell My Personal Information" [ref=f89e119] [cursor=pointer]:
+                - /url: /policies/do-not-sell
+            - listitem [ref=f89e120]:
+              - link "CA Privacy Rights" [ref=f89e121] [cursor=pointer]:
+                - /url: /policies/privacy#california-privacy-rights
+          - list [ref=f89e123]:
+            - listitem [ref=f89e124]: Follow Us
+            - listitem [ref=f89e125]:
+              - link "LinkedIn" [ref=f89e126] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sparktoro
+            - listitem [ref=f89e127]:
+              - link "Threads" [ref=f89e128] [cursor=pointer]:
+                - /url: https://www.threads.net/@sparktorohq
+            - listitem [ref=f89e129]:
+              - link "Instagram" [ref=f89e130] [cursor=pointer]:
+                - /url: https://instagram.com/sparktorohq
+            - listitem [ref=f89e131]:
+              - link "Facebook" [ref=f89e132] [cursor=pointer]:
+                - /url: https://facebook.com/sparktoro
+            - listitem [ref=f89e133]:
+              - link "Twitter" [ref=f89e134] [cursor=pointer]:
+                - /url: https://twitter.com/sparktoro
+            - listitem [ref=f89e135]:
+              - link "Mastodon" [ref=f89e136] [cursor=pointer]:
+                - /url: https://mastodon.social/@SparkToro
+      - paragraph [ref=f89e139]: © 2026 SparkToro. All rights reserved.
+  - img [ref=f89e1378]

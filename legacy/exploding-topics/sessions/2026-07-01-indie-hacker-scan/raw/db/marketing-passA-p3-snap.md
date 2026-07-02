@@ -1,0 +1,820 @@
+- generic [active] [ref=f968e1]:
+  - generic [ref=f968e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f968e4]
+    - generic [ref=f968e5]:
+      - main [ref=f968e6]:
+        - generic [ref=f968e8]:
+          - generic [ref=f968e10]:
+            - generic [ref=f968e11]:
+              - link "Go to Semrush home" [ref=f968e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f968e13]
+              - navigation [ref=f968e15]:
+                - link "My apps" [ref=f968e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f968e18]: My apps
+                - link "Store" [ref=f968e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f968e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f968e22]:
+              - link "Exploding Topics" [ref=f968e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f968e25]: Exploding Topics
+            - generic [ref=f968e26]:
+              - link "User manual" [ref=f968e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f968e28]:
+                  - img
+                  - generic [ref=f968e29]: User manual
+              - button "Send feedback" [ref=f968e30] [cursor=pointer]:
+                - generic [ref=f968e31]:
+                  - img
+                  - generic [ref=f968e32]: Send feedback
+              - button "Open the app settings menu" [ref=f968e33] [cursor=pointer]:
+                - img [ref=f968e35]
+          - iframe [ref=f968e38]:
+            - generic [ref=f969e81]:
+              - generic [ref=f969e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f969e83]:
+                  - link [ref=f969e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f969e85]
+                  - link "Dashboard" [ref=f969e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f969e105]
+                    - generic [ref=f969e109]: Dashboard
+                  - link "Trend Tracking" [ref=f969e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f969e112]
+                    - generic [ref=f969e120]: Trend Tracking
+                  - link "Trends Database" [ref=f969e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f969e123]
+                    - generic [ref=f969e128]: Trends Database
+                    - img [ref=f969e129]
+                  - link "TikTok Insights BETA" [ref=f969e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f969e133]
+                    - generic [ref=f969e137]: TikTok Insights
+                    - generic [ref=f969e138]: BETA
+                  - link "Trend Analysis" [ref=f969e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f969e141]
+                    - generic [ref=f969e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f969e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f969e148]
+                    - generic [ref=f969e151]: Trending Startups
+                  - link "Trending Products" [ref=f969e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f969e154]
+                    - generic [ref=f969e161]: Trending Products
+                  - link "Meta Trends" [ref=f969e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f969e164]
+                    - generic [ref=f969e168]: Meta Trends
+                  - link "Reports Library" [ref=f969e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f969e171]
+                    - generic [ref=f969e178]: Reports Library
+                  - link "API Access" [ref=f969e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f969e181]
+                    - generic [ref=f969e185]: API Access
+              - generic [ref=f969e186]:
+                - generic [ref=f969e187]:
+                  - link "Database" [ref=f969e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f969e189]: /
+                  - generic [ref=f969e190]: Marketing
+                - generic [ref=f969e191]:
+                  - generic [ref=f969e192]: Marketing Topics
+                  - button "Export Trend Data to CSV" [ref=f969e194] [cursor=pointer]:
+                    - img [ref=f969e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f969e199]:
+                  - generic [ref=f969e200]:
+                    - generic [ref=f969e201]: Sort By
+                    - generic [ref=f969e206] [cursor=pointer]:
+                      - generic [ref=f969e207]: Growth
+                      - img [ref=f969e208]
+                  - generic [ref=f969e210]:
+                    - generic [ref=f969e211]: Timeframe
+                    - generic [ref=f969e216] [cursor=pointer]:
+                      - generic [ref=f969e217]: 5 years
+                      - img [ref=f969e218]
+                  - generic [ref=f969e220]:
+                    - generic [ref=f969e221]: Growth
+                    - generic [ref=f969e226] [cursor=pointer]:
+                      - generic [ref=f969e227]: exploding
+                      - img [ref=f969e228]
+                  - generic [ref=f969e230]:
+                    - generic [ref=f969e231]: Type
+                    - generic [ref=f969e236] [cursor=pointer]:
+                      - generic [ref=f969e237]: brands
+                      - img [ref=f969e238]
+                  - generic [ref=f969e240]:
+                    - generic [ref=f969e241]: Volatility
+                    - generic [ref=f969e246] [cursor=pointer]:
+                      - generic [ref=f969e247]: Volatile + Stable
+                      - img [ref=f969e248]
+                - generic [ref=f969e251]:
+                  - link "Metricool 368K Volume +1038% Growth Digital marketing tool designed to help users analyze, manage, and monitor the success of their digital content across various platforms. It offers features such as social media management, analytics, content planning, competitor analysis, reporting, and ad management, differentiating itself with a user-friendly interface and comprehensive insights. Metricool is primarily targeted at businesses and individuals looking to enhance their online presence and optimize their digital marketing strategies. Track Topic" [ref=f969e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/metricool
+                    - link "Metricool 368K Volume +1038% Growth Digital marketing tool designed to help users analyze, manage, and monitor the success of their digital content across various platforms. It offers features such as social media management, analytics, content planning, competitor analysis, reporting, and ad management, differentiating itself with a user-friendly interface and comprehensive insights. Metricool is primarily targeted at businesses and individuals looking to enhance their online presence and optimize their digital marketing strategies. Track Topic" [ref=f969e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/metricool
+                      - generic [ref=f969e255]:
+                        - generic [ref=f969e256]:
+                          - generic [ref=f969e258]: Metricool
+                          - generic [ref=f969e261]:
+                            - generic [ref=f969e262]:
+                              - generic [ref=f969e263]: 368K
+                              - generic [ref=f969e264]: Volume
+                            - generic [ref=f969e265]:
+                              - generic [ref=f969e266]: +1038%
+                              - generic [ref=f969e267]: Growth
+                        - generic [ref=f969e271]:
+                          - generic [ref=f969e272]: Digital marketing tool designed to help users analyze, manage, and monitor the success of their digital content across various platforms. It offers features such as social media management, analytics, content planning, competitor analysis, reporting, and ad management, differentiating itself with a user-friendly interface and comprehensive insights. Metricool is primarily targeted at businesses and individuals looking to enhance their online presence and optimize their digital marketing strategies.
+                          - generic [ref=f969e276]: Track Topic
+                  - link "6sense 110K Volume +1000% Growth 6sense is an account engagement platform designed to help businesses predict customer behavior and improve sales and marketing performance. It uses AI-driven analytics and intent data to identify in-market buyers, optimize marketing efforts, and enhance lead generation by predicting which prospects are most likely to convert. 6sense primarily targets B2B companies aiming to streamline their sales processes and improve revenue generation through data-driven insights. Track Topic" [ref=f969e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/6sense
+                    - link "6sense 110K Volume +1000% Growth 6sense is an account engagement platform designed to help businesses predict customer behavior and improve sales and marketing performance. It uses AI-driven analytics and intent data to identify in-market buyers, optimize marketing efforts, and enhance lead generation by predicting which prospects are most likely to convert. 6sense primarily targets B2B companies aiming to streamline their sales processes and improve revenue generation through data-driven insights. Track Topic" [ref=f969e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/6sense
+                      - generic [ref=f969e280]:
+                        - generic [ref=f969e281]:
+                          - generic [ref=f969e283]: 6sense
+                          - generic [ref=f969e286]:
+                            - generic [ref=f969e287]:
+                              - generic [ref=f969e288]: 110K
+                              - generic [ref=f969e289]: Volume
+                            - generic [ref=f969e290]:
+                              - generic [ref=f969e291]: +1000%
+                              - generic [ref=f969e292]: Growth
+                        - generic [ref=f969e296]:
+                          - generic [ref=f969e297]: 6sense is an account engagement platform designed to help businesses predict customer behavior and improve sales and marketing performance. It uses AI-driven analytics and intent data to identify in-market buyers, optimize marketing efforts, and enhance lead generation by predicting which prospects are most likely to convert. 6sense primarily targets B2B companies aiming to streamline their sales processes and improve revenue generation through data-driven insights.
+                          - generic [ref=f969e301]: Track Topic
+                  - link "topmate 40.5K Volume +975% Growth Platform that empowers experts by providing tools for personalized and meaningful 1:1 interactions. It allows experts to monetize their knowledge and time investment by offering guidance and wisdom to others, combining functionalities such as scheduling, landing pages, and payment collection. Topmate is primarily targeted at solopreneurs and professionals seeking to offer their expertise in a structured and profitable manner. Track Topic" [ref=f969e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/topmate
+                    - link "topmate 40.5K Volume +975% Growth Platform that empowers experts by providing tools for personalized and meaningful 1:1 interactions. It allows experts to monetize their knowledge and time investment by offering guidance and wisdom to others, combining functionalities such as scheduling, landing pages, and payment collection. Topmate is primarily targeted at solopreneurs and professionals seeking to offer their expertise in a structured and profitable manner. Track Topic" [ref=f969e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/topmate
+                      - generic [ref=f969e305]:
+                        - generic [ref=f969e306]:
+                          - generic [ref=f969e308]: topmate
+                          - generic [ref=f969e311]:
+                            - generic [ref=f969e312]:
+                              - generic [ref=f969e313]: 40.5K
+                              - generic [ref=f969e314]: Volume
+                            - generic [ref=f969e315]:
+                              - generic [ref=f969e316]: +975%
+                              - generic [ref=f969e317]: Growth
+                        - generic [ref=f969e321]:
+                          - generic [ref=f969e322]: Platform that empowers experts by providing tools for personalized and meaningful 1:1 interactions. It allows experts to monetize their knowledge and time investment by offering guidance and wisdom to others, combining functionalities such as scheduling, landing pages, and payment collection. Topmate is primarily targeted at solopreneurs and professionals seeking to offer their expertise in a structured and profitable manner.
+                          - generic [ref=f969e326]: Track Topic
+                  - link "aroma360 18.1K Volume +950% Growth Company that offers a range of scent diffusers designed to enhance the ambiance of spaces through the use of scents. Aroma360 differentiates itself by providing well-reviewed products in various styles and price points, catering to different aesthetic preferences and budgets. The target demographic includes homeowners, businesses, and hospitality venues seeking to improve their environments with high-quality scent solutions. Track Topic" [ref=f969e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/aroma360
+                    - link "aroma360 18.1K Volume +950% Growth Company that offers a range of scent diffusers designed to enhance the ambiance of spaces through the use of scents. Aroma360 differentiates itself by providing well-reviewed products in various styles and price points, catering to different aesthetic preferences and budgets. The target demographic includes homeowners, businesses, and hospitality venues seeking to improve their environments with high-quality scent solutions. Track Topic" [ref=f969e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/aroma360
+                      - generic [ref=f969e330]:
+                        - generic [ref=f969e331]:
+                          - generic [ref=f969e333]: aroma360
+                          - generic [ref=f969e336]:
+                            - generic [ref=f969e337]:
+                              - generic [ref=f969e338]: 18.1K
+                              - generic [ref=f969e339]: Volume
+                            - generic [ref=f969e340]:
+                              - generic [ref=f969e341]: +950%
+                              - generic [ref=f969e342]: Growth
+                        - generic [ref=f969e346]:
+                          - generic [ref=f969e347]: Company that offers a range of scent diffusers designed to enhance the ambiance of spaces through the use of scents. Aroma360 differentiates itself by providing well-reviewed products in various styles and price points, catering to different aesthetic preferences and budgets. The target demographic includes homeowners, businesses, and hospitality venues seeking to improve their environments with high-quality scent solutions.
+                          - generic [ref=f969e351]: Track Topic
+                  - link "Aha Ideas 390 Volume +900% Growth Component of the Aha! suite of product management software that focuses on idea management. It allows teams to collect, organize, and prioritize feedback and suggestions from various stakeholders to make informed decisions about product development. Aha Ideas is particularly useful for product managers and development teams seeking to streamline their idea management process and enhance collaboration with stakeholders. Track Topic" [ref=f969e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/aha-ideas
+                    - link "Aha Ideas 390 Volume +900% Growth Component of the Aha! suite of product management software that focuses on idea management. It allows teams to collect, organize, and prioritize feedback and suggestions from various stakeholders to make informed decisions about product development. Aha Ideas is particularly useful for product managers and development teams seeking to streamline their idea management process and enhance collaboration with stakeholders. Track Topic" [ref=f969e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/aha-ideas
+                      - generic [ref=f969e355]:
+                        - generic [ref=f969e356]:
+                          - generic [ref=f969e358]: Aha Ideas
+                          - generic [ref=f969e361]:
+                            - generic [ref=f969e362]:
+                              - generic [ref=f969e363]: "390"
+                              - generic [ref=f969e364]: Volume
+                            - generic [ref=f969e365]:
+                              - generic [ref=f969e366]: +900%
+                              - generic [ref=f969e367]: Growth
+                        - generic [ref=f969e371]:
+                          - generic [ref=f969e372]: Component of the Aha! suite of product management software that focuses on idea management. It allows teams to collect, organize, and prioritize feedback and suggestions from various stakeholders to make informed decisions about product development. Aha Ideas is particularly useful for product managers and development teams seeking to streamline their idea management process and enhance collaboration with stakeholders.
+                          - generic [ref=f969e376]: Track Topic
+                  - link "PartnerStack 22.2K Volume +900% Growth PartnerStack is a software company that specializes in managing and scaling Channel Partner Programs for SaaS companies. It differentiates itself by being connected to the largest B2B SaaS Network in the world, providing access to a robust network of B2B partners, which enhances the reach and effectiveness of partner programs. The primary target demographic for PartnerStack includes SaaS companies looking to expand their market reach through effective partner program management. Track Topic" [ref=f969e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/partnerstack
+                    - link "PartnerStack 22.2K Volume +900% Growth PartnerStack is a software company that specializes in managing and scaling Channel Partner Programs for SaaS companies. It differentiates itself by being connected to the largest B2B SaaS Network in the world, providing access to a robust network of B2B partners, which enhances the reach and effectiveness of partner programs. The primary target demographic for PartnerStack includes SaaS companies looking to expand their market reach through effective partner program management. Track Topic" [ref=f969e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/partnerstack
+                      - generic [ref=f969e380]:
+                        - generic [ref=f969e381]:
+                          - generic [ref=f969e383]: PartnerStack
+                          - generic [ref=f969e386]:
+                            - generic [ref=f969e387]:
+                              - generic [ref=f969e388]: 22.2K
+                              - generic [ref=f969e389]: Volume
+                            - generic [ref=f969e390]:
+                              - generic [ref=f969e391]: +900%
+                              - generic [ref=f969e392]: Growth
+                        - generic [ref=f969e396]:
+                          - generic [ref=f969e397]: PartnerStack is a software company that specializes in managing and scaling Channel Partner Programs for SaaS companies. It differentiates itself by being connected to the largest B2B SaaS Network in the world, providing access to a robust network of B2B partners, which enhances the reach and effectiveness of partner programs. The primary target demographic for PartnerStack includes SaaS companies looking to expand their market reach through effective partner program management.
+                          - generic [ref=f969e401]: Track Topic
+                  - link "Product Hunt 201K Volume +875% Growth Platform where users can share and discover new products, including tech innovations, apps, and hardware projects. It is community-driven, allowing users to upvote and comment on products, helping to highlight the most interesting and innovative ones, thus providing visibility to emerging products and startups. Product Hunt primarily targets tech enthusiasts, early adopters, and entrepreneurs looking to stay updated on the latest product trends and innovations. Track Topic" [ref=f969e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/product-hunt
+                    - link "Product Hunt 201K Volume +875% Growth Platform where users can share and discover new products, including tech innovations, apps, and hardware projects. It is community-driven, allowing users to upvote and comment on products, helping to highlight the most interesting and innovative ones, thus providing visibility to emerging products and startups. Product Hunt primarily targets tech enthusiasts, early adopters, and entrepreneurs looking to stay updated on the latest product trends and innovations. Track Topic" [ref=f969e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/product-hunt
+                      - generic [ref=f969e405]:
+                        - generic [ref=f969e406]:
+                          - generic [ref=f969e408]: Product Hunt
+                          - generic [ref=f969e411]:
+                            - generic [ref=f969e412]:
+                              - generic [ref=f969e413]: 201K
+                              - generic [ref=f969e414]: Volume
+                            - generic [ref=f969e415]:
+                              - generic [ref=f969e416]: +875%
+                              - generic [ref=f969e417]: Growth
+                        - generic [ref=f969e421]:
+                          - generic [ref=f969e422]: Platform where users can share and discover new products, including tech innovations, apps, and hardware projects. It is community-driven, allowing users to upvote and comment on products, helping to highlight the most interesting and innovative ones, thus providing visibility to emerging products and startups. Product Hunt primarily targets tech enthusiasts, early adopters, and entrepreneurs looking to stay updated on the latest product trends and innovations.
+                          - generic [ref=f969e426]: Track Topic
+                  - link "Botpress 60.5K Volume +850% Growth Botpress is a software platform designed to create, deploy, and manage conversational AI chatbots. It offers tools for building custom chatbots with natural language understanding and integrations, focusing on scalability and usability for developers and non-developers alike. Botpress primarily serves businesses and organizations looking to enhance customer interactions, automate processes, and improve operational efficiency through AI-driven communication. Track Topic" [ref=f969e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/botpress
+                    - link "Botpress 60.5K Volume +850% Growth Botpress is a software platform designed to create, deploy, and manage conversational AI chatbots. It offers tools for building custom chatbots with natural language understanding and integrations, focusing on scalability and usability for developers and non-developers alike. Botpress primarily serves businesses and organizations looking to enhance customer interactions, automate processes, and improve operational efficiency through AI-driven communication. Track Topic" [ref=f969e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/botpress
+                      - generic [ref=f969e430]:
+                        - generic [ref=f969e431]:
+                          - generic [ref=f969e433]: Botpress
+                          - generic [ref=f969e436]:
+                            - generic [ref=f969e437]:
+                              - generic [ref=f969e438]: 60.5K
+                              - generic [ref=f969e439]: Volume
+                            - generic [ref=f969e440]:
+                              - generic [ref=f969e441]: +850%
+                              - generic [ref=f969e442]: Growth
+                        - generic [ref=f969e446]:
+                          - generic [ref=f969e447]: Botpress is a software platform designed to create, deploy, and manage conversational AI chatbots. It offers tools for building custom chatbots with natural language understanding and integrations, focusing on scalability and usability for developers and non-developers alike. Botpress primarily serves businesses and organizations looking to enhance customer interactions, automate processes, and improve operational efficiency through AI-driven communication.
+                          - generic [ref=f969e451]: Track Topic
+                  - link "mailerlite 246K Volume +825% Growth Email marketing service provider offering tools for creating and sending targeted email campaigns. MailerLite differentiates itself with an AI-powered drag-and-drop editor and support for transactional emails, enhancing user experience and efficiency. The service is aimed at businesses and marketers looking to optimize their email marketing strategies. Track Topic" [ref=f969e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mailerlite
+                    - link "mailerlite 246K Volume +825% Growth Email marketing service provider offering tools for creating and sending targeted email campaigns. MailerLite differentiates itself with an AI-powered drag-and-drop editor and support for transactional emails, enhancing user experience and efficiency. The service is aimed at businesses and marketers looking to optimize their email marketing strategies. Track Topic" [ref=f969e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mailerlite
+                      - generic [ref=f969e455]:
+                        - generic [ref=f969e456]:
+                          - generic [ref=f969e458]: mailerlite
+                          - generic [ref=f969e461]:
+                            - generic [ref=f969e462]:
+                              - generic [ref=f969e463]: 246K
+                              - generic [ref=f969e464]: Volume
+                            - generic [ref=f969e465]:
+                              - generic [ref=f969e466]: +825%
+                              - generic [ref=f969e467]: Growth
+                        - generic [ref=f969e471]:
+                          - generic [ref=f969e472]: Email marketing service provider offering tools for creating and sending targeted email campaigns. MailerLite differentiates itself with an AI-powered drag-and-drop editor and support for transactional emails, enhancing user experience and efficiency. The service is aimed at businesses and marketers looking to optimize their email marketing strategies.
+                          - generic [ref=f969e476]: Track Topic
+                  - link "Clipchamp 1.22M Volume +822% Growth Online video editing tool developed by the Australian company Clipchamp Pty Ltd, now owned by Microsoft. It allows users to import, edit, and export audiovisual material directly in an Internet browser window, offering both free and premium features. Clipchamp is suitable for content creators, marketers, and individuals seeking an accessible and versatile video editing solution. Track Topic" [ref=f969e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clipchamp
+                    - link "Clipchamp 1.22M Volume +822% Growth Online video editing tool developed by the Australian company Clipchamp Pty Ltd, now owned by Microsoft. It allows users to import, edit, and export audiovisual material directly in an Internet browser window, offering both free and premium features. Clipchamp is suitable for content creators, marketers, and individuals seeking an accessible and versatile video editing solution. Track Topic" [ref=f969e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clipchamp
+                      - generic [ref=f969e480]:
+                        - generic [ref=f969e481]:
+                          - generic [ref=f969e483]: Clipchamp
+                          - generic [ref=f969e486]:
+                            - generic [ref=f969e487]:
+                              - generic [ref=f969e488]: 1.22M
+                              - generic [ref=f969e489]: Volume
+                            - generic [ref=f969e490]:
+                              - generic [ref=f969e491]: +822%
+                              - generic [ref=f969e492]: Growth
+                        - generic [ref=f969e496]:
+                          - generic [ref=f969e497]: Online video editing tool developed by the Australian company Clipchamp Pty Ltd, now owned by Microsoft. It allows users to import, edit, and export audiovisual material directly in an Internet browser window, offering both free and premium features. Clipchamp is suitable for content creators, marketers, and individuals seeking an accessible and versatile video editing solution.
+                          - generic [ref=f969e501]: Track Topic
+                  - link "Make automation 12.1K Volume +800% Growth Make is a no-code automation platform that enables users to connect applications and design workflows to streamline business processes. It offers a visual interface for building automations, supports integration with over 2,000 apps, and provides AI capabilities to enhance workflow efficiency. This platform is particularly beneficial for businesses and individuals seeking to automate tasks without extensive coding knowledge, aiming to improve productivity and operational efficiency. Track Topic" [ref=f969e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/make-automation-ChxiKkwW
+                    - link "Make automation 12.1K Volume +800% Growth Make is a no-code automation platform that enables users to connect applications and design workflows to streamline business processes. It offers a visual interface for building automations, supports integration with over 2,000 apps, and provides AI capabilities to enhance workflow efficiency. This platform is particularly beneficial for businesses and individuals seeking to automate tasks without extensive coding knowledge, aiming to improve productivity and operational efficiency. Track Topic" [ref=f969e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/make-automation-ChxiKkwW
+                      - generic [ref=f969e505]:
+                        - generic [ref=f969e506]:
+                          - generic [ref=f969e508]: Make automation
+                          - generic [ref=f969e511]:
+                            - generic [ref=f969e512]:
+                              - generic [ref=f969e513]: 12.1K
+                              - generic [ref=f969e514]: Volume
+                            - generic [ref=f969e515]:
+                              - generic [ref=f969e516]: +800%
+                              - generic [ref=f969e517]: Growth
+                        - generic [ref=f969e521]:
+                          - generic [ref=f969e522]: Make is a no-code automation platform that enables users to connect applications and design workflows to streamline business processes. It offers a visual interface for building automations, supports integration with over 2,000 apps, and provides AI capabilities to enhance workflow efficiency. This platform is particularly beneficial for businesses and individuals seeking to automate tasks without extensive coding knowledge, aiming to improve productivity and operational efficiency.
+                          - generic [ref=f969e526]: Track Topic
+                  - link "StackAdapt 22.2K Volume +786% Growth Software company based in Toronto, Ontario, specializing in programmatic advertising. The company offers a self-serve programmatic advertising platform that helps marketers execute data-driven campaigns across various digital channels, distinguishing itself with its user-friendly interface and advanced targeting capabilities. StackAdapt primarily serves digital marketers in North America looking to optimize their advertising strategies. Track Topic" [ref=f969e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stackadapt
+                    - link "StackAdapt 22.2K Volume +786% Growth Software company based in Toronto, Ontario, specializing in programmatic advertising. The company offers a self-serve programmatic advertising platform that helps marketers execute data-driven campaigns across various digital channels, distinguishing itself with its user-friendly interface and advanced targeting capabilities. StackAdapt primarily serves digital marketers in North America looking to optimize their advertising strategies. Track Topic" [ref=f969e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stackadapt
+                      - generic [ref=f969e530]:
+                        - generic [ref=f969e531]:
+                          - generic [ref=f969e533]: StackAdapt
+                          - generic [ref=f969e536]:
+                            - generic [ref=f969e537]:
+                              - generic [ref=f969e538]: 22.2K
+                              - generic [ref=f969e539]: Volume
+                            - generic [ref=f969e540]:
+                              - generic [ref=f969e541]: +786%
+                              - generic [ref=f969e542]: Growth
+                        - generic [ref=f969e546]:
+                          - generic [ref=f969e547]: Software company based in Toronto, Ontario, specializing in programmatic advertising. The company offers a self-serve programmatic advertising platform that helps marketers execute data-driven campaigns across various digital channels, distinguishing itself with its user-friendly interface and advanced targeting capabilities. StackAdapt primarily serves digital marketers in North America looking to optimize their advertising strategies.
+                          - generic [ref=f969e551]: Track Topic
+                  - link "Titan digital 390 Volume +780% Growth Digital marketing agency located in Murfreesboro, TN, offering a range of services including website design, SEO, social media management, print, and video production. Titan Digital differentiates itself by providing comprehensive digital marketing solutions tailored to enhance online presence and drive business growth. The agency primarily targets small to medium-sized businesses seeking to improve their digital footprint and marketing effectiveness. Track Topic" [ref=f969e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/titan-digital
+                    - link "Titan digital 390 Volume +780% Growth Digital marketing agency located in Murfreesboro, TN, offering a range of services including website design, SEO, social media management, print, and video production. Titan Digital differentiates itself by providing comprehensive digital marketing solutions tailored to enhance online presence and drive business growth. The agency primarily targets small to medium-sized businesses seeking to improve their digital footprint and marketing effectiveness. Track Topic" [ref=f969e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/titan-digital
+                      - generic [ref=f969e555]:
+                        - generic [ref=f969e556]:
+                          - generic [ref=f969e558]: Titan digital
+                          - generic [ref=f969e561]:
+                            - generic [ref=f969e562]:
+                              - generic [ref=f969e563]: "390"
+                              - generic [ref=f969e564]: Volume
+                            - generic [ref=f969e565]:
+                              - generic [ref=f969e566]: +780%
+                              - generic [ref=f969e567]: Growth
+                        - generic [ref=f969e571]:
+                          - generic [ref=f969e572]: Digital marketing agency located in Murfreesboro, TN, offering a range of services including website design, SEO, social media management, print, and video production. Titan Digital differentiates itself by providing comprehensive digital marketing solutions tailored to enhance online presence and drive business growth. The agency primarily targets small to medium-sized businesses seeking to improve their digital footprint and marketing effectiveness.
+                          - generic [ref=f969e576]: Track Topic
+                  - link "Storyblok 33.1K Volume +770% Growth Headless content management system (CMS) that empowers developers and content teams to create better content experiences across any digital channel. It allows for the separation of content from its presentation, enabling more flexibility and control over how content is delivered and displayed, which facilitates collaboration and innovation. Storyblok is particularly beneficial for developers and marketers looking to streamline content management and accelerate the delivery of digital experiences. Track Topic" [ref=f969e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/storyblok
+                    - link "Storyblok 33.1K Volume +770% Growth Headless content management system (CMS) that empowers developers and content teams to create better content experiences across any digital channel. It allows for the separation of content from its presentation, enabling more flexibility and control over how content is delivered and displayed, which facilitates collaboration and innovation. Storyblok is particularly beneficial for developers and marketers looking to streamline content management and accelerate the delivery of digital experiences. Track Topic" [ref=f969e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/storyblok
+                      - generic [ref=f969e580]:
+                        - generic [ref=f969e581]:
+                          - generic [ref=f969e583]: Storyblok
+                          - generic [ref=f969e586]:
+                            - generic [ref=f969e587]:
+                              - generic [ref=f969e588]: 33.1K
+                              - generic [ref=f969e589]: Volume
+                            - generic [ref=f969e590]:
+                              - generic [ref=f969e591]: +770%
+                              - generic [ref=f969e592]: Growth
+                        - generic [ref=f969e596]:
+                          - generic [ref=f969e597]: Headless content management system (CMS) that empowers developers and content teams to create better content experiences across any digital channel. It allows for the separation of content from its presentation, enabling more flexibility and control over how content is delivered and displayed, which facilitates collaboration and innovation. Storyblok is particularly beneficial for developers and marketers looking to streamline content management and accelerate the delivery of digital experiences.
+                          - generic [ref=f969e601]: Track Topic
+                  - link "applovin 74K Volume +760% Growth A company that focuses on growing the mobile app ecosystem by providing tools for mobile app developers to automate and optimize the marketing and monetization of their applications. Applovin's software solutions help developers grow their businesses effectively by offering advanced analytics, user acquisition strategies, and monetization options. The primary target demographic for Applovin includes mobile app developers and businesses seeking to enhance their app's market reach and revenue potential. Track Topic" [ref=f969e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/applovin
+                    - link "applovin 74K Volume +760% Growth A company that focuses on growing the mobile app ecosystem by providing tools for mobile app developers to automate and optimize the marketing and monetization of their applications. Applovin's software solutions help developers grow their businesses effectively by offering advanced analytics, user acquisition strategies, and monetization options. The primary target demographic for Applovin includes mobile app developers and businesses seeking to enhance their app's market reach and revenue potential. Track Topic" [ref=f969e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/applovin
+                      - generic [ref=f969e605]:
+                        - generic [ref=f969e606]:
+                          - generic [ref=f969e608]: applovin
+                          - generic [ref=f969e611]:
+                            - generic [ref=f969e612]:
+                              - generic [ref=f969e613]: 74K
+                              - generic [ref=f969e614]: Volume
+                            - generic [ref=f969e615]:
+                              - generic [ref=f969e616]: +760%
+                              - generic [ref=f969e617]: Growth
+                        - generic [ref=f969e621]:
+                          - generic [ref=f969e622]: A company that focuses on growing the mobile app ecosystem by providing tools for mobile app developers to automate and optimize the marketing and monetization of their applications. Applovin's software solutions help developers grow their businesses effectively by offering advanced analytics, user acquisition strategies, and monetization options. The primary target demographic for Applovin includes mobile app developers and businesses seeking to enhance their app's market reach and revenue potential.
+                          - generic [ref=f969e626]: Track Topic
+                  - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f969e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                    - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f969e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                      - generic [ref=f969e630]:
+                        - generic [ref=f969e631]:
+                          - generic [ref=f969e633]: LTK
+                          - generic [ref=f969e636]:
+                            - generic [ref=f969e637]:
+                              - generic [ref=f969e638]: 165K
+                              - generic [ref=f969e639]: Volume
+                            - generic [ref=f969e640]:
+                              - generic [ref=f969e641]: +756%
+                              - generic [ref=f969e642]: Growth
+                        - generic [ref=f969e646]:
+                          - generic [ref=f969e647]: Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content.
+                          - generic [ref=f969e651]: Track Topic
+                  - link "Obviously AI 1.6K Volume +750% Growth Tool designed to build AI models quickly and easily without the need for coding. It allows users to create and deploy custom machine learning models automatically with minimal effort, making it accessible for those who may not have extensive technical expertise. Obviously AI is particularly beneficial for business professionals and analysts who need to leverage AI capabilities without a deep understanding of data science or programming. Track Topic" [ref=f969e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/obviously-ai
+                    - link "Obviously AI 1.6K Volume +750% Growth Tool designed to build AI models quickly and easily without the need for coding. It allows users to create and deploy custom machine learning models automatically with minimal effort, making it accessible for those who may not have extensive technical expertise. Obviously AI is particularly beneficial for business professionals and analysts who need to leverage AI capabilities without a deep understanding of data science or programming. Track Topic" [ref=f969e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/obviously-ai
+                      - generic [ref=f969e655]:
+                        - generic [ref=f969e656]:
+                          - generic [ref=f969e658]: Obviously AI
+                          - generic [ref=f969e661]:
+                            - generic [ref=f969e662]:
+                              - generic [ref=f969e663]: 1.6K
+                              - generic [ref=f969e664]: Volume
+                            - generic [ref=f969e665]:
+                              - generic [ref=f969e666]: +750%
+                              - generic [ref=f969e667]: Growth
+                        - generic [ref=f969e671]:
+                          - generic [ref=f969e672]: Tool designed to build AI models quickly and easily without the need for coding. It allows users to create and deploy custom machine learning models automatically with minimal effort, making it accessible for those who may not have extensive technical expertise. Obviously AI is particularly beneficial for business professionals and analysts who need to leverage AI capabilities without a deep understanding of data science or programming.
+                          - generic [ref=f969e676]: Track Topic
+                  - link "Optisigns 22.2K Volume +750% Growth Cloud-based digital signage software that enables users to create and manage dynamic content for their business on any screen or TV. OptiSigns stands out by offering an intuitive interface and a wide range of customizable templates, making it easy for businesses to display engaging content without extensive technical knowledge. This software is particularly beneficial for businesses of all sizes looking to enhance their visual communication and marketing efforts through digital signage. Track Topic" [ref=f969e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/optisigns
+                    - link "Optisigns 22.2K Volume +750% Growth Cloud-based digital signage software that enables users to create and manage dynamic content for their business on any screen or TV. OptiSigns stands out by offering an intuitive interface and a wide range of customizable templates, making it easy for businesses to display engaging content without extensive technical knowledge. This software is particularly beneficial for businesses of all sizes looking to enhance their visual communication and marketing efforts through digital signage. Track Topic" [ref=f969e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/optisigns
+                      - generic [ref=f969e680]:
+                        - generic [ref=f969e681]:
+                          - generic [ref=f969e683]: Optisigns
+                          - generic [ref=f969e686]:
+                            - generic [ref=f969e687]:
+                              - generic [ref=f969e688]: 22.2K
+                              - generic [ref=f969e689]: Volume
+                            - generic [ref=f969e690]:
+                              - generic [ref=f969e691]: +750%
+                              - generic [ref=f969e692]: Growth
+                        - generic [ref=f969e696]:
+                          - generic [ref=f969e697]: Cloud-based digital signage software that enables users to create and manage dynamic content for their business on any screen or TV. OptiSigns stands out by offering an intuitive interface and a wide range of customizable templates, making it easy for businesses to display engaging content without extensive technical knowledge. This software is particularly beneficial for businesses of all sizes looking to enhance their visual communication and marketing efforts through digital signage.
+                          - generic [ref=f969e701]: Track Topic
+                  - link "Raindrop.io 12.1K Volume +733% Growth Versatile bookmarking service that allows users to save and organize various types of content they come across while browsing the internet. The platform offers features such as categorizing bookmarks into collections, adding tags, and using a powerful search function to find saved items quickly, along with collaboration options for sharing collections. It is particularly beneficial for individuals and teams who need an efficient way to manage and access saved content across different devices. Track Topic" [ref=f969e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/raindropio
+                    - link "Raindrop.io 12.1K Volume +733% Growth Versatile bookmarking service that allows users to save and organize various types of content they come across while browsing the internet. The platform offers features such as categorizing bookmarks into collections, adding tags, and using a powerful search function to find saved items quickly, along with collaboration options for sharing collections. It is particularly beneficial for individuals and teams who need an efficient way to manage and access saved content across different devices. Track Topic" [ref=f969e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/raindropio
+                      - generic [ref=f969e705]:
+                        - generic [ref=f969e706]:
+                          - generic [ref=f969e708]: Raindrop.io
+                          - generic [ref=f969e711]:
+                            - generic [ref=f969e712]:
+                              - generic [ref=f969e713]: 12.1K
+                              - generic [ref=f969e714]: Volume
+                            - generic [ref=f969e715]:
+                              - generic [ref=f969e716]: +733%
+                              - generic [ref=f969e717]: Growth
+                        - generic [ref=f969e721]:
+                          - generic [ref=f969e722]: Versatile bookmarking service that allows users to save and organize various types of content they come across while browsing the internet. The platform offers features such as categorizing bookmarks into collections, adding tags, and using a powerful search function to find saved items quickly, along with collaboration options for sharing collections. It is particularly beneficial for individuals and teams who need an efficient way to manage and access saved content across different devices.
+                          - generic [ref=f969e726]: Track Topic
+                  - link "Branch Technology 1K Volume +729% Growth Branch Technology is a company that utilizes patented 3D-printed fabrication technology, combining additive manufacturing, prefabrication, and digital technology at a construction scale. Their digital fabrication process enables architects, designers, and innovators to create complex design structures that were previously considered impossible with traditional construction methods. Branch Technology primarily serves architects, designers, and construction professionals seeking innovative and efficient solutions for complex architectural projects. Track Topic" [ref=f969e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/branch-technology
+                    - link "Branch Technology 1K Volume +729% Growth Branch Technology is a company that utilizes patented 3D-printed fabrication technology, combining additive manufacturing, prefabrication, and digital technology at a construction scale. Their digital fabrication process enables architects, designers, and innovators to create complex design structures that were previously considered impossible with traditional construction methods. Branch Technology primarily serves architects, designers, and construction professionals seeking innovative and efficient solutions for complex architectural projects. Track Topic" [ref=f969e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/branch-technology
+                      - generic [ref=f969e730]:
+                        - generic [ref=f969e731]:
+                          - generic [ref=f969e733]: Branch Technology
+                          - generic [ref=f969e736]:
+                            - generic [ref=f969e737]:
+                              - generic [ref=f969e738]: 1K
+                              - generic [ref=f969e739]: Volume
+                            - generic [ref=f969e740]:
+                              - generic [ref=f969e741]: +729%
+                              - generic [ref=f969e742]: Growth
+                        - generic [ref=f969e746]:
+                          - generic [ref=f969e747]: Branch Technology is a company that utilizes patented 3D-printed fabrication technology, combining additive manufacturing, prefabrication, and digital technology at a construction scale. Their digital fabrication process enables architects, designers, and innovators to create complex design structures that were previously considered impossible with traditional construction methods. Branch Technology primarily serves architects, designers, and construction professionals seeking innovative and efficient solutions for complex architectural projects.
+                          - generic [ref=f969e751]: Track Topic
+                  - link "Fillout 1.05K Volume +713% Growth Tool for creating powerful forms, surveys, and quizzes, enabling users to design interactive content. Fillout allows for seamless integration and storage of responses directly in the desired location, differentiating itself with its user-friendly interface and customization options. It is particularly useful for businesses, educators, and researchers who need to collect and analyze data efficiently. Track Topic" [ref=f969e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fillout
+                    - link "Fillout 1.05K Volume +713% Growth Tool for creating powerful forms, surveys, and quizzes, enabling users to design interactive content. Fillout allows for seamless integration and storage of responses directly in the desired location, differentiating itself with its user-friendly interface and customization options. It is particularly useful for businesses, educators, and researchers who need to collect and analyze data efficiently. Track Topic" [ref=f969e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fillout
+                      - generic [ref=f969e755]:
+                        - generic [ref=f969e756]:
+                          - generic [ref=f969e758]: Fillout
+                          - generic [ref=f969e761]:
+                            - generic [ref=f969e762]:
+                              - generic [ref=f969e763]: 1.05K
+                              - generic [ref=f969e764]: Volume
+                            - generic [ref=f969e765]:
+                              - generic [ref=f969e766]: +713%
+                              - generic [ref=f969e767]: Growth
+                        - generic [ref=f969e771]:
+                          - generic [ref=f969e772]: Tool for creating powerful forms, surveys, and quizzes, enabling users to design interactive content. Fillout allows for seamless integration and storage of responses directly in the desired location, differentiating itself with its user-friendly interface and customization options. It is particularly useful for businesses, educators, and researchers who need to collect and analyze data efficiently.
+                          - generic [ref=f969e776]: Track Topic
+                  - link "CreatorIQ 18.1K Volume +700% Growth A comprehensive creator marketing platform designed to help brands scale beyond traditional influencer marketing. It offers tools for influencer discovery, campaign management, analytics, content management, compliance, and integration capabilities, providing a seamless workflow for marketing teams. CreatorIQ is primarily targeted at brands and marketing teams looking to enhance their influencer marketing strategies and optimize campaign performance. Track Topic" [ref=f969e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/creatoriq
+                    - link "CreatorIQ 18.1K Volume +700% Growth A comprehensive creator marketing platform designed to help brands scale beyond traditional influencer marketing. It offers tools for influencer discovery, campaign management, analytics, content management, compliance, and integration capabilities, providing a seamless workflow for marketing teams. CreatorIQ is primarily targeted at brands and marketing teams looking to enhance their influencer marketing strategies and optimize campaign performance. Track Topic" [ref=f969e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/creatoriq
+                      - generic [ref=f969e780]:
+                        - generic [ref=f969e781]:
+                          - generic [ref=f969e783]: CreatorIQ
+                          - generic [ref=f969e786]:
+                            - generic [ref=f969e787]:
+                              - generic [ref=f969e788]: 18.1K
+                              - generic [ref=f969e789]: Volume
+                            - generic [ref=f969e790]:
+                              - generic [ref=f969e791]: +700%
+                              - generic [ref=f969e792]: Growth
+                        - generic [ref=f969e796]:
+                          - generic [ref=f969e797]: A comprehensive creator marketing platform designed to help brands scale beyond traditional influencer marketing. It offers tools for influencer discovery, campaign management, analytics, content management, compliance, and integration capabilities, providing a seamless workflow for marketing teams. CreatorIQ is primarily targeted at brands and marketing teams looking to enhance their influencer marketing strategies and optimize campaign performance.
+                          - generic [ref=f969e801]: Track Topic
+                  - link "Lemlist 90.5K Volume +700% Growth Sales automation tool designed to help users find leads with verified emails, write and personalize messages at scale, and combine email, LinkedIn, and phone calls to acquire customers. The platform ensures high email deliverability and response rates, differentiating itself with its focus on personalization and multi-channel outreach. Lemlist is primarily targeted at sales teams and marketers looking to enhance their lead generation and customer acquisition efforts. Track Topic" [ref=f969e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lemlist
+                    - link "Lemlist 90.5K Volume +700% Growth Sales automation tool designed to help users find leads with verified emails, write and personalize messages at scale, and combine email, LinkedIn, and phone calls to acquire customers. The platform ensures high email deliverability and response rates, differentiating itself with its focus on personalization and multi-channel outreach. Lemlist is primarily targeted at sales teams and marketers looking to enhance their lead generation and customer acquisition efforts. Track Topic" [ref=f969e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lemlist
+                      - generic [ref=f969e805]:
+                        - generic [ref=f969e806]:
+                          - generic [ref=f969e808]: Lemlist
+                          - generic [ref=f969e811]:
+                            - generic [ref=f969e812]:
+                              - generic [ref=f969e813]: 90.5K
+                              - generic [ref=f969e814]: Volume
+                            - generic [ref=f969e815]:
+                              - generic [ref=f969e816]: +700%
+                              - generic [ref=f969e817]: Growth
+                        - generic [ref=f969e821]:
+                          - generic [ref=f969e822]: Sales automation tool designed to help users find leads with verified emails, write and personalize messages at scale, and combine email, LinkedIn, and phone calls to acquire customers. The platform ensures high email deliverability and response rates, differentiating itself with its focus on personalization and multi-channel outreach. Lemlist is primarily targeted at sales teams and marketers looking to enhance their lead generation and customer acquisition efforts.
+                          - generic [ref=f969e826]: Track Topic
+                  - link "lineleap 9.9K Volume +700% Growth Mobile application that enables customers to purchase line-skip passes, drinks, cover charges, and event tickets at numerous nightlife venues across the United States. LineLeap differentiates itself by offering a convenient, all-in-one platform for accessing these services directly from users' phones, while also providing venues with tools to generate new revenue streams and market to their customers. The app primarily targets nightlife enthusiasts and venue operators looking to enhance their customer experience and operational efficiency. Track Topic" [ref=f969e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lineleap
+                    - link "lineleap 9.9K Volume +700% Growth Mobile application that enables customers to purchase line-skip passes, drinks, cover charges, and event tickets at numerous nightlife venues across the United States. LineLeap differentiates itself by offering a convenient, all-in-one platform for accessing these services directly from users' phones, while also providing venues with tools to generate new revenue streams and market to their customers. The app primarily targets nightlife enthusiasts and venue operators looking to enhance their customer experience and operational efficiency. Track Topic" [ref=f969e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lineleap
+                      - generic [ref=f969e830]:
+                        - generic [ref=f969e831]:
+                          - generic [ref=f969e833]: lineleap
+                          - generic [ref=f969e836]:
+                            - generic [ref=f969e837]:
+                              - generic [ref=f969e838]: 9.9K
+                              - generic [ref=f969e839]: Volume
+                            - generic [ref=f969e840]:
+                              - generic [ref=f969e841]: +700%
+                              - generic [ref=f969e842]: Growth
+                        - generic [ref=f969e846]:
+                          - generic [ref=f969e847]: Mobile application that enables customers to purchase line-skip passes, drinks, cover charges, and event tickets at numerous nightlife venues across the United States. LineLeap differentiates itself by offering a convenient, all-in-one platform for accessing these services directly from users' phones, while also providing venues with tools to generate new revenue streams and market to their customers. The app primarily targets nightlife enthusiasts and venue operators looking to enhance their customer experience and operational efficiency.
+                          - generic [ref=f969e851]: Track Topic
+                  - link "Systeme.io 110K Volume +683% Growth All-in-one marketing platform designed to help businesses manage their online presence and operations. It offers features such as workflow management, tagging, A/B testing, one-click upsell, custom domains, and a contact database, differentiating itself with a drag-and-drop interface for creating web pages using predefined templates. The platform is targeted at businesses looking to streamline their processes by consolidating essential tools into a single platform. Track Topic" [ref=f969e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/systemeio
+                    - link "Systeme.io 110K Volume +683% Growth All-in-one marketing platform designed to help businesses manage their online presence and operations. It offers features such as workflow management, tagging, A/B testing, one-click upsell, custom domains, and a contact database, differentiating itself with a drag-and-drop interface for creating web pages using predefined templates. The platform is targeted at businesses looking to streamline their processes by consolidating essential tools into a single platform. Track Topic" [ref=f969e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/systemeio
+                      - generic [ref=f969e855]:
+                        - generic [ref=f969e856]:
+                          - generic [ref=f969e858]: Systeme.io
+                          - generic [ref=f969e861]:
+                            - generic [ref=f969e862]:
+                              - generic [ref=f969e863]: 110K
+                              - generic [ref=f969e864]: Volume
+                            - generic [ref=f969e865]:
+                              - generic [ref=f969e866]: +683%
+                              - generic [ref=f969e867]: Growth
+                        - generic [ref=f969e871]:
+                          - generic [ref=f969e872]: All-in-one marketing platform designed to help businesses manage their online presence and operations. It offers features such as workflow management, tagging, A/B testing, one-click upsell, custom domains, and a contact database, differentiating itself with a drag-and-drop interface for creating web pages using predefined templates. The platform is targeted at businesses looking to streamline their processes by consolidating essential tools into a single platform.
+                          - generic [ref=f969e876]: Track Topic
+                  - link "SocialBee 18.1K Volume +667% Growth Social media management tool designed to streamline the posting process, prepare schedules, and publish posts across various platforms efficiently. It helps users increase the efficiency and volume of their social media posts by allowing them to add posts directly into a schedule, offering features like content categorization and recycling. SocialBee is primarily targeted at businesses, marketers, and social media managers looking to optimize their social media presence and engagement. Track Topic" [ref=f969e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/socialbee
+                    - link "SocialBee 18.1K Volume +667% Growth Social media management tool designed to streamline the posting process, prepare schedules, and publish posts across various platforms efficiently. It helps users increase the efficiency and volume of their social media posts by allowing them to add posts directly into a schedule, offering features like content categorization and recycling. SocialBee is primarily targeted at businesses, marketers, and social media managers looking to optimize their social media presence and engagement. Track Topic" [ref=f969e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/socialbee
+                      - generic [ref=f969e880]:
+                        - generic [ref=f969e881]:
+                          - generic [ref=f969e883]: SocialBee
+                          - generic [ref=f969e886]:
+                            - generic [ref=f969e887]:
+                              - generic [ref=f969e888]: 18.1K
+                              - generic [ref=f969e889]: Volume
+                            - generic [ref=f969e890]:
+                              - generic [ref=f969e891]: +667%
+                              - generic [ref=f969e892]: Growth
+                        - generic [ref=f969e896]:
+                          - generic [ref=f969e897]: Social media management tool designed to streamline the posting process, prepare schedules, and publish posts across various platforms efficiently. It helps users increase the efficiency and volume of their social media posts by allowing them to add posts directly into a schedule, offering features like content categorization and recycling. SocialBee is primarily targeted at businesses, marketers, and social media managers looking to optimize their social media presence and engagement.
+                          - generic [ref=f969e901]: Track Topic
+                  - link "Influencers club 3.6K Volume +660% Growth Tool designed to filter out invalid emails, bots, and traps, helping users to connect with the right creators. Influencers Club provides flexibility and versatility, making it a valuable resource for ensuring accurate and effective outreach. It is primarily used by small to medium-sized companies and professionals seeking to enhance their marketing and networking efforts. Track Topic" [ref=f969e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/influencers-club
+                    - link "Influencers club 3.6K Volume +660% Growth Tool designed to filter out invalid emails, bots, and traps, helping users to connect with the right creators. Influencers Club provides flexibility and versatility, making it a valuable resource for ensuring accurate and effective outreach. It is primarily used by small to medium-sized companies and professionals seeking to enhance their marketing and networking efforts. Track Topic" [ref=f969e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/influencers-club
+                      - generic [ref=f969e905]:
+                        - generic [ref=f969e906]:
+                          - generic [ref=f969e908]: Influencers club
+                          - generic [ref=f969e911]:
+                            - generic [ref=f969e912]:
+                              - generic [ref=f969e913]: 3.6K
+                              - generic [ref=f969e914]: Volume
+                            - generic [ref=f969e915]:
+                              - generic [ref=f969e916]: +660%
+                              - generic [ref=f969e917]: Growth
+                        - generic [ref=f969e921]:
+                          - generic [ref=f969e922]: Tool designed to filter out invalid emails, bots, and traps, helping users to connect with the right creators. Influencers Club provides flexibility and versatility, making it a valuable resource for ensuring accurate and effective outreach. It is primarily used by small to medium-sized companies and professionals seeking to enhance their marketing and networking efforts.
+                          - generic [ref=f969e926]: Track Topic
+                  - link "Tribe platform 170 Volume +660% Growth Community-building tool that connects brands and agencies with social media influencers and creators. It allows for the creation of a stand-alone community website or integration into existing products, enabling users to engage through various interactive features such as asking questions, following, starting discussions, commenting, sharing content, and upvoting. The Tribe platform is primarily targeted at brands, agencies, and social media influencers looking to foster engagement and build a dedicated community around their content. Track Topic" [ref=f969e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tribe-platform
+                    - link "Tribe platform 170 Volume +660% Growth Community-building tool that connects brands and agencies with social media influencers and creators. It allows for the creation of a stand-alone community website or integration into existing products, enabling users to engage through various interactive features such as asking questions, following, starting discussions, commenting, sharing content, and upvoting. The Tribe platform is primarily targeted at brands, agencies, and social media influencers looking to foster engagement and build a dedicated community around their content. Track Topic" [ref=f969e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tribe-platform
+                      - generic [ref=f969e930]:
+                        - generic [ref=f969e931]:
+                          - generic [ref=f969e933]: Tribe platform
+                          - generic [ref=f969e936]:
+                            - generic [ref=f969e937]:
+                              - generic [ref=f969e938]: "170"
+                              - generic [ref=f969e939]: Volume
+                            - generic [ref=f969e940]:
+                              - generic [ref=f969e941]: +660%
+                              - generic [ref=f969e942]: Growth
+                        - generic [ref=f969e946]:
+                          - generic [ref=f969e947]: Community-building tool that connects brands and agencies with social media influencers and creators. It allows for the creation of a stand-alone community website or integration into existing products, enabling users to engage through various interactive features such as asking questions, following, starting discussions, commenting, sharing content, and upvoting. The Tribe platform is primarily targeted at brands, agencies, and social media influencers looking to foster engagement and build a dedicated community around their content.
+                          - generic [ref=f969e951]: Track Topic
+                  - link "Yotpo 22.2K Volume +660% Growth Yotpo is an eCommerce marketing platform designed to help businesses generate reviews, loyalty programs, and referrals to enhance customer engagement and growth. It offers a comprehensive suite of tools that include user-generated content, SMS marketing, and analytics to drive customer loyalty and increase conversion rates. Yotpo is primarily targeted at online retailers and brands seeking to leverage customer feedback and loyalty programs to boost their marketing efforts and customer retention. Track Topic" [ref=f969e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yotpo
+                    - link "Yotpo 22.2K Volume +660% Growth Yotpo is an eCommerce marketing platform designed to help businesses generate reviews, loyalty programs, and referrals to enhance customer engagement and growth. It offers a comprehensive suite of tools that include user-generated content, SMS marketing, and analytics to drive customer loyalty and increase conversion rates. Yotpo is primarily targeted at online retailers and brands seeking to leverage customer feedback and loyalty programs to boost their marketing efforts and customer retention. Track Topic" [ref=f969e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yotpo
+                      - generic [ref=f969e955]:
+                        - generic [ref=f969e956]:
+                          - generic [ref=f969e958]: Yotpo
+                          - generic [ref=f969e961]:
+                            - generic [ref=f969e962]:
+                              - generic [ref=f969e963]: 22.2K
+                              - generic [ref=f969e964]: Volume
+                            - generic [ref=f969e965]:
+                              - generic [ref=f969e966]: +660%
+                              - generic [ref=f969e967]: Growth
+                        - generic [ref=f969e971]:
+                          - generic [ref=f969e972]: Yotpo is an eCommerce marketing platform designed to help businesses generate reviews, loyalty programs, and referrals to enhance customer engagement and growth. It offers a comprehensive suite of tools that include user-generated content, SMS marketing, and analytics to drive customer loyalty and increase conversion rates. Yotpo is primarily targeted at online retailers and brands seeking to leverage customer feedback and loyalty programs to boost their marketing efforts and customer retention.
+                          - generic [ref=f969e976]: Track Topic
+                  - link "Klaviyo 301K Volume +636% Growth Marketing automation platform designed to assist businesses with eCommerce SMS and email marketing. It enables businesses to acquire, retain, and grow their customer base by automating the process of sending marketing emails and SMS messages, offering tools and playbooks for enhanced control and ownership over marketing efforts. Klaviyo primarily targets eCommerce businesses and creators looking to optimize their marketing strategies and improve customer engagement. Track Topic" [ref=f969e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/klaviyo
+                    - link "Klaviyo 301K Volume +636% Growth Marketing automation platform designed to assist businesses with eCommerce SMS and email marketing. It enables businesses to acquire, retain, and grow their customer base by automating the process of sending marketing emails and SMS messages, offering tools and playbooks for enhanced control and ownership over marketing efforts. Klaviyo primarily targets eCommerce businesses and creators looking to optimize their marketing strategies and improve customer engagement. Track Topic" [ref=f969e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/klaviyo
+                      - generic [ref=f969e980]:
+                        - generic [ref=f969e981]:
+                          - generic [ref=f969e983]: Klaviyo
+                          - generic [ref=f969e986]:
+                            - generic [ref=f969e987]:
+                              - generic [ref=f969e988]: 301K
+                              - generic [ref=f969e989]: Volume
+                            - generic [ref=f969e990]:
+                              - generic [ref=f969e991]: +636%
+                              - generic [ref=f969e992]: Growth
+                        - generic [ref=f969e996]:
+                          - generic [ref=f969e997]: Marketing automation platform designed to assist businesses with eCommerce SMS and email marketing. It enables businesses to acquire, retain, and grow their customer base by automating the process of sending marketing emails and SMS messages, offering tools and playbooks for enhanced control and ownership over marketing efforts. Klaviyo primarily targets eCommerce businesses and creators looking to optimize their marketing strategies and improve customer engagement.
+                          - generic [ref=f969e1001]: Track Topic
+                - generic [ref=f969e1003]:
+                  - link [ref=f969e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f969e1005]
+                  - link "1" [ref=f969e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-exploding-topics-by-growth?brands=true
+                  - link "2" [ref=f969e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-exploding-topics-by-growth?page=2&brands=true
+                  - generic [ref=f969e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f969e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-exploding-topics-by-growth?page=4&brands=true
+                  - link "5" [ref=f969e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-exploding-topics-by-growth?page=5&brands=true
+                  - link [ref=f969e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-exploding-topics-by-growth?page=4&brands=true
+                    - img [ref=f969e1013]
+              - contentinfo [ref=f969e1015]:
+                - paragraph [ref=f969e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f968e39]:
+          - list "유용한 링크" [ref=f968e41]:
+            - listitem [ref=f968e42]:
+              - link "쿠키 설정" [ref=f968e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f968e44]:
+              - link "법률 정보" [ref=f968e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f968e46]:
+              - link "문의하기" [ref=f968e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f968e48] [cursor=pointer]
+        - contentinfo [ref=f968e53]:
+          - generic [ref=f968e54]:
+            - generic [ref=f968e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f968e56]
+              - paragraph [ref=f968e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f968e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f968e59]:
+              - generic [ref=f968e60]:
+                - paragraph [ref=f968e61]: Semrush
+                - list [ref=f968e62]:
+                  - listitem [ref=f968e63]:
+                    - link "Semrush One" [ref=f968e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f968e65]:
+                    - link "기능" [ref=f968e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f968e67]:
+                    - link "가격" [ref=f968e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f968e69]:
+                    - link "Semrush 비교" [ref=f968e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f968e71]:
+                    - link "성공사례" [ref=f968e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f968e73]:
+                    - link "통계 자료 및 수치" [ref=f968e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f968e75]:
+                    - link "제휴 프로그램" [ref=f968e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f968e77]:
+                - paragraph [ref=f968e78]: 추가 도구
+                - list [ref=f968e79]:
+                  - listitem [ref=f968e80]:
+                    - link "엔터프라이즈 SEO" [ref=f968e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f968e82]:
+                    - link "엔터프라이즈 AIO" [ref=f968e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f968e84]:
+                    - link "엔터프라이즈 SI" [ref=f968e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f968e86]:
+                    - link "Insights24" [ref=f968e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f968e88]:
+                    - link "Mfour" [ref=f968e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f968e90]:
+                    - link "App Center" [ref=f968e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f968e92]:
+                    - link "상위 웹사이트" [ref=f968e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f968e94]:
+                    - link "무료 도구" [ref=f968e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f968e96]:
+                    - link "Sensor" [ref=f968e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f968e98]:
+                - paragraph [ref=f968e99]: 회사
+                - list [ref=f968e100]:
+                  - listitem [ref=f968e101]:
+                    - link "회사 정보" [ref=f968e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f968e103]:
+                    - link "뉴스" [ref=f968e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f968e105]:
+                    - link "지원 가능 직무" [ref=f968e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f968e107]:
+                    - link "파트너" [ref=f968e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f968e109]:
+                    - link "Semrush Select" [ref=f968e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f968e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f968e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f968e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f968e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f968e115]:
+                    - link "문의하기" [ref=f968e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f968e117]:
+                - generic [ref=f968e118]:
+                  - paragraph [ref=f968e119]: 지원
+                  - list [ref=f968e120]:
+                    - listitem [ref=f968e121]:
+                      - link "지식 베이스" [ref=f968e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f968e123]:
+                      - link "아카데미" [ref=f968e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f968e125]:
+                      - link "Semrush API" [ref=f968e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f968e127]:
+                  - paragraph [ref=f968e128]: 업계 뉴스
+                  - list [ref=f968e129]:
+                    - listitem [ref=f968e130]:
+                      - link "Semrush 블로그" [ref=f968e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f968e132]:
+                      - link "웨비나" [ref=f968e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f968e134]:
+                      - link "앰배서더 프로그램" [ref=f968e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f968e136]:
+              - list [ref=f968e137]:
+                - listitem [ref=f968e138]:
+                  - link "Semrush linkedin" [ref=f968e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f968e140]:
+                  - link "Semrush instagram" [ref=f968e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f968e142]:
+                  - link "Semrush tiktok" [ref=f968e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f968e144]:
+                  - link "Semrush youtube" [ref=f968e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f968e146]:
+                  - link "Semrush facebook" [ref=f968e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f968e148]:
+                  - link "Semrush twitter" [ref=f968e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f968e150]:
+                - link "Adobe" [ref=f968e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f968e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f968e154]:
+              - listitem [ref=f968e155]:
+                - link "개인정보처리방침" [ref=f968e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f968e157]:
+                - link "서비스 약관" [ref=f968e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f968e159]:
+                - link "쿠키 설정" [ref=f968e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f968e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f968e164]:
+    
+  - button "Open Intercom Messenger" [ref=f968e165] [cursor=pointer]:
+    - img [ref=f968e167]
+    - generic:
+      - img

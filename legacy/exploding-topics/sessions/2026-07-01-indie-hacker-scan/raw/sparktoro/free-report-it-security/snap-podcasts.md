@@ -1,0 +1,928 @@
+- generic [active] [ref=f88e1]:
+  - generic [ref=f88e2]:
+    - main [ref=f88e3]:
+      - generic [ref=f88e8]:
+        - navigation [ref=f88e12]:
+          - link [ref=f88e13] [cursor=pointer]:
+            - /url: /
+            - img [ref=f88e14]
+          - list [ref=f88e22]:
+            - listitem [ref=f88e23]:
+              - link "Audience Research" [ref=f88e24] [cursor=pointer]:
+                - /url: /product/audience/new
+                - img [ref=f88e25]
+                - text: Audience Research
+            - listitem [ref=f88e27]:
+              - link "Lists" [ref=f88e28] [cursor=pointer]:
+                - /url: /product/lists
+                - img [ref=f88e29]
+                - text: Lists
+            - listitem [ref=f88e31]:
+              - link "Projects" [ref=f88e32] [cursor=pointer]:
+                - /url: /product/projects
+                - img [ref=f88e33]
+                - text: Projects
+            - listitem [ref=f88e35]:
+              - link "Help Hub" [ref=f88e36] [cursor=pointer]:
+                - /url: /product/hub
+                - img [ref=f88e37]
+                - text: Help Hub
+          - generic [ref=f88e42] [cursor=pointer]: S
+        - generic [ref=f88e45]:
+          - generic [ref=f88e48]:
+            - generic [ref=f88e49]:
+              - heading "Audience Research" [level=2] [ref=f88e50]
+              - button "Canadian enterprise IT network security professionals" [ref=f88e140] [cursor=pointer]:
+                - text: Canadian enterprise IT network security professionals
+                - img [ref=f88e55]
+            - link "Create New Report" [ref=f88e58] [cursor=pointer]:
+              - /url: /product/audience/new
+          - tablist [ref=f88e143]:
+            - listitem [ref=f88e144]:
+              - link "Overview" [ref=f88e145] [cursor=pointer]:
+                - /url: /product/report/551634c45962/overview
+                - generic [ref=f88e146]: Overview
+            - listitem [ref=f88e147]:
+              - generic [ref=f88e148] [cursor=pointer]: Demographics
+            - listitem [ref=f88e149]:
+              - generic [ref=f88e150] [cursor=pointer]: Platforms
+            - listitem [ref=f88e151]:
+              - generic [ref=f88e152] [cursor=pointer]: Websites
+            - listitem [ref=f88e153]:
+              - generic [ref=f88e154] [cursor=pointer]: YouTube & Podcasts
+            - listitem [ref=f88e155]:
+              - generic [ref=f88e156] [cursor=pointer]: Keywords & Prompts
+            - listitem [ref=f88e157]:
+              - generic [ref=f88e158] [cursor=pointer]: Social Accounts
+            - listitem [ref=f88e159]:
+              - link "Take Action" [ref=f88e160] [cursor=pointer]:
+                - /url: /product/report/551634c45962/take-action
+                - generic [ref=f88e161]: Take Action
+          - generic [ref=f88e166]:
+            - heading "Podcasts" [level=2] [ref=f88e168]
+            - generic [ref=f88e169]:
+              - button "Add to List" [ref=f88e171] [cursor=pointer]
+              - link "Export .csv" [ref=f88e172] [cursor=pointer]:
+                - /url: blob:https://sparktoro.com/a3578148-419e-46f1-a0a7-15084e865f03
+            - generic [ref=f88e173]:
+              - generic [ref=f88e174]:
+                - button "" [ref=f88e176] [cursor=pointer]:
+                  - generic [ref=f88e177]: 
+                  - text: 
+                - generic [ref=f88e178]:
+                  - button "Chart Customizations" [ref=f88e181] [cursor=pointer]
+                  - generic:
+                    - img [ref=f88e182]:
+                      - generic [ref=f88e183]:
+                        - generic [ref=f88e184]: 86/100
+                        - link [ref=f88e185] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/cyberwire-daily/id1071831261?uo=4
+                      - generic [ref=f88e187]: CyberWireDaily
+                      - generic [ref=f88e188]:
+                        - generic [ref=f88e189]: 83/100
+                        - link [ref=f88e190] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/brilliance-security-magazine-podcast/id1496716495?uo=4
+                      - generic [ref=f88e192]: BrillianceSecurity...
+                      - generic [ref=f88e193]:
+                        - generic [ref=f88e194]: 81/100
+                        - link [ref=f88e195] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/the-other-side-of-the-firewall/id1542479181?uo=4
+                      - generic [ref=f88e197]: The OtherSide Of The...
+                      - generic [ref=f88e198]:
+                        - generic [ref=f88e199]: 81/100
+                        - link [ref=f88e200] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/redefining-cybersecurity/id1610842092?uo=4
+                      - generic [ref=f88e202]: RedefiningCyberSecurity
+                      - generic [ref=f88e203]:
+                        - generic [ref=f88e204]: 78/100
+                        - link [ref=f88e205] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/kbkast/id1371418084?uo=4
+                      - generic [ref=f88e207]: KBKAST
+                      - generic [ref=f88e208]:
+                        - generic [ref=f88e209]: 77/100
+                        - link [ref=f88e210] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/vistas/id1552495351?uo=4
+                      - generic [ref=f88e212]: Vistas
+                      - generic [ref=f88e213]:
+                        - generic [ref=f88e214]: 76/100
+                        - link [ref=f88e215] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/cyber-insiders/id1540640713?uo=4
+                      - generic [ref=f88e217]: CyberInsiders
+                      - generic [ref=f88e218]:
+                        - generic [ref=f88e219]: 76/100
+                        - link [ref=f88e220] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/the-itspmagazine-podcast/id1268444163?uo=4
+                      - generic [ref=f88e222]: TheITSPmagazine...
+                      - generic [ref=f88e223]:
+                        - generic [ref=f88e224]: 76/100
+                        - link [ref=f88e225] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/cyber-security-and-more-with-bob-g/id1511579697?uo=4
+                      - generic [ref=f88e227]: CyberSecurity and...
+                      - generic [ref=f88e228]:
+                        - generic [ref=f88e229]: 76/100
+                        - link [ref=f88e230] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/cybersecurity-where-you-are-video/id1556737248?uo=4
+                      - generic [ref=f88e232]: CybersecurityWhere You Ar...
+                      - generic [ref=f88e233]: Audience Affinity(highest to lowest)
+                      - generic [ref=f88e234]: Reviews
+                      - generic [ref=f88e235]: "0"
+                      - generic [ref=f88e236]: "100"
+                      - generic [ref=f88e237]: "200"
+                      - generic [ref=f88e238]: "300"
+                      - generic [ref=f88e239]: "400"
+                      - generic [ref=f88e240]: "500"
+                      - generic [ref=f88e241]: "600"
+                      - generic [ref=f88e242]: "700"
+                      - generic [ref=f88e243]: "800"
+                      - generic [ref=f88e244]: "900"
+                      - generic [ref=f88e245]: 1K
+                      - generic: CyberWire Daily
+                      - generic: Brilliance Security Magazine Podcast
+                      - generic: The Other Side Of The Firewall
+                      - generic: Redefining CyberSecurity
+                      - generic: KBKAST
+                      - generic: Vistas
+                      - generic: Cyber Insiders
+                      - generic: The ITSPmagazine Podcast
+                      - generic: Cyber Security and More with Bob G
+                      - generic: Cybersecurity Where You Are (video)
+                      - generic [ref=f88e246]:
+                        - generic [ref=f88e247]: "982"
+                        - generic [ref=f88e248]: "1"
+                        - generic [ref=f88e249]: "8"
+                        - generic [ref=f88e250]: "3"
+                        - generic [ref=f88e251]: "5"
+                        - generic [ref=f88e252]: N/A
+                        - generic [ref=f88e253]: "1"
+                        - generic [ref=f88e254]: "31"
+                        - generic [ref=f88e255]: "1"
+                        - generic [ref=f88e256]: "13"
+                      - generic [ref=f88e257]: Use of Podcasts byCanadian enterprise IT network security professionals
+                    - generic:
+                      - img
+              - button "Add To Graph" [ref=f88e261] [cursor=pointer]
+              - generic [ref=f88e263]:
+                - generic [ref=f88e264]:
+                  - generic [ref=f88e265]:
+                    - checkbox [ref=f88e268] [cursor=pointer]
+                    - generic [ref=f88e270]: Select All
+                  - generic [ref=f88e272]:
+                    - generic [ref=f88e274]:
+                      - img [ref=f88e276] [cursor=pointer]
+                      - text: Affinity
+                      - img [ref=f88e281]
+                    - generic [ref=f88e285]:
+                      - img [ref=f88e287] [cursor=pointer]
+                      - text: "# of Episodes"
+                      - img [ref=f88e292]
+                    - generic [ref=f88e296]:
+                      - img [ref=f88e298] [cursor=pointer]
+                      - text: Last Podcast
+                      - img [ref=f88e303]
+                - generic [ref=f88e307]:
+                  - generic [ref=f88e308]:
+                    - checkbox [ref=f88e311] [cursor=pointer]
+                    - generic [ref=f88e316]:
+                      - img "CyberWire Daily" [ref=f88e319]
+                      - generic [ref=f88e320]:
+                        - link "CyberWire Daily" [ref=f88e323] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/cyberwire-daily/id1071831261?uo=4
+                        - generic [ref=f88e325]:
+                          - text: The daily cybersecurity news and analysis industry leaders depend on. Published each weekday, the program also includes interviews with a wide spectru
+                          - link "..." [ref=f88e326] [cursor=pointer]:
+                            - /url: "#"
+                  - generic [ref=f88e328]:
+                    - generic [ref=f88e330]: 86/100
+                    - generic [ref=f88e332]: 2,000
+                    - generic [ref=f88e334]: May 9, '26
+                - generic [ref=f88e336]:
+                  - generic [ref=f88e337]:
+                    - checkbox [ref=f88e340] [cursor=pointer]
+                    - generic [ref=f88e345]:
+                      - img "Cybersecurity Headlines" [ref=f88e348]
+                      - generic [ref=f88e349]:
+                        - link "Cybersecurity Headlines" [ref=f88e352] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/cybersecurity-headlines/id1527478719?uo=4
+                        - generic [ref=f88e353]: Daily stories from the world of information security. To delve into any daily story, head to CISOseries.com.
+                  - generic [ref=f88e355]:
+                    - generic [ref=f88e357]: 84/100
+                    - generic [ref=f88e359]: 1,716
+                    - generic [ref=f88e361]: Apr 21, '26
+                - generic [ref=f88e363]:
+                  - generic [ref=f88e364]:
+                    - checkbox [ref=f88e367] [cursor=pointer]
+                    - generic [ref=f88e372]:
+                      - img "Brilliance Security Magazine Podcast" [ref=f88e375]
+                      - generic [ref=f88e376]:
+                        - link "Brilliance Security Magazine Podcast" [ref=f88e379] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/brilliance-security-magazine-podcast/id1496716495?uo=4
+                        - generic [ref=f88e380]: Illuminating the intersection of physical and cyber security with interviews, product reviews, and security-related news and information.
+                  - generic [ref=f88e382]:
+                    - generic [ref=f88e384]: 83/100
+                    - generic [ref=f88e386]: "114"
+                    - generic [ref=f88e388]: Apr 27, '26
+                - generic [ref=f88e390]:
+                  - generic [ref=f88e391]:
+                    - checkbox [ref=f88e394] [cursor=pointer]
+                    - generic [ref=f88e399]:
+                      - img "The Other Side Of The Firewall" [ref=f88e402]
+                      - generic [ref=f88e403]:
+                        - link "The Other Side Of The Firewall" [ref=f88e406] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/the-other-side-of-the-firewall/id1542479181?uo=4
+                        - generic [ref=f88e408]:
+                          - text: Dive into the heart of cybersecurity with "The Other Side of the Firewall & Ask A CISSP" podcasts, where the spotlight shines on diversity and excelle
+                          - link "..." [ref=f88e409] [cursor=pointer]:
+                            - /url: "#"
+                  - generic [ref=f88e411]:
+                    - generic [ref=f88e413]: 81/100
+                    - generic [ref=f88e415]: "910"
+                    - generic [ref=f88e417]: May 5, '26
+                - generic [ref=f88e419]:
+                  - generic [ref=f88e420]:
+                    - checkbox [ref=f88e423] [cursor=pointer]
+                    - generic [ref=f88e428]:
+                      - img "Redefining CyberSecurity" [ref=f88e431]
+                      - generic [ref=f88e432]:
+                        - link "Redefining CyberSecurity" [ref=f88e435] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/redefining-cybersecurity/id1610842092?uo=4
+                        - generic [ref=f88e437]:
+                          - text: Redefining CyberSecurity Podcast Hosted by Sean Martin, CISSP Have you ever thought that we are selling cybersecurity insincerely, buying it indiscri
+                          - link "..." [ref=f88e438] [cursor=pointer]:
+                            - /url: "#"
+                  - generic [ref=f88e440]:
+                    - generic [ref=f88e442]: 81/100
+                    - generic [ref=f88e444]: "600"
+                    - generic [ref=f88e446]: Jun 1, '26
+                - generic [ref=f88e448]:
+                  - generic [ref=f88e449]:
+                    - checkbox [ref=f88e452] [cursor=pointer]
+                    - generic [ref=f88e457]:
+                      - img "MSP 1337 | Cybersecurity Education & Security Guidance" [ref=f88e460]
+                      - generic [ref=f88e461]:
+                        - link "MSP 1337 | Cybersecurity Education & Security Guidance" [ref=f88e464] [cursor=pointer]:
+                          - /url: https://podcasts.apple.com/us/podcast/msp-1337-cybersecurity-education-security-guidance/id1538354075?uo=4
+                        - generic [ref=f88e466]:
+                          - text: Educational sound bytes to help MSPs and their clients navigate Cyber Security. Cybersecurity maturity is a journey, don't go it alone. Interviews and
+                          - link "..." [ref=f88e467] [cursor=pointer]:
+                            - /url: "#"
+                  - generic [ref=f88e469]:
+                    - generic [ref=f88e471]: 79/100
+                    - generic [ref=f88e473]: "289"
+                    - generic [ref=f88e475]: May 5, '26
+                - generic [ref=f88e477]:
+                  - generic [ref=f88e478]:
+                    - checkbox [ref=f88e481] [cursor=pointer]
+                    - generic [ref=f88e490]:
+                      - link "KBKAST" [ref=f88e493] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/kbkast/id1371418084?uo=4
+                      - generic [ref=f88e495]:
+                        - text: Unlike every other security podcast, we don’t get stuck down in the technical weeds. Our remit is to speak with experts around the globe at the strate
+                        - link "..." [ref=f88e496] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e498]:
+                    - generic [ref=f88e500]: 78/100
+                    - generic [ref=f88e502]: "407"
+                    - generic [ref=f88e504]: Apr 29, '26
+                - generic [ref=f88e506]:
+                  - generic [ref=f88e507]:
+                    - checkbox [ref=f88e510] [cursor=pointer]
+                    - generic [ref=f88e519]:
+                      - link "Vistas" [ref=f88e522] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/vistas/id1552495351?uo=4
+                      - generic [ref=f88e523]: News, views, and insights into the cybersecurity realm produced by Greg Johnson, CEO of Webcheck Security. www.webchecksecurity.com
+                  - generic [ref=f88e525]:
+                    - generic [ref=f88e527]: 77/100
+                    - generic [ref=f88e529]: "45"
+                    - generic [ref=f88e531]: Apr 7, '26
+                - generic [ref=f88e533]:
+                  - generic [ref=f88e534]:
+                    - checkbox [ref=f88e537] [cursor=pointer]
+                    - generic [ref=f88e546]:
+                      - link "Security Squawk - The Business of Cybersecurity" [ref=f88e549] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/security-squawk-the-business-of-cybersecurity/id1544342775?uo=4
+                      - generic [ref=f88e550]: Security Squawk is a business podcast dedicated to helping business people fight the war against cyber criminals.
+                  - generic [ref=f88e552]:
+                    - generic [ref=f88e554]: 77/100
+                    - generic [ref=f88e556]: "271"
+                    - generic [ref=f88e558]: May 5, '26
+                - generic [ref=f88e560]:
+                  - generic [ref=f88e561]:
+                    - checkbox [ref=f88e564] [cursor=pointer]
+                    - generic [ref=f88e573]:
+                      - link "Cyber Insiders" [ref=f88e576] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cyber-insiders/id1540640713?uo=4
+                      - generic [ref=f88e578]:
+                        - text: Join non-profit Cyber Center of Excellence for Cyber Insiders – where cybersecurity is everyone's business. This series featuring leaders from industr
+                        - link "..." [ref=f88e579] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e581]:
+                    - generic [ref=f88e583]: 76/100
+                    - generic [ref=f88e585]: "62"
+                    - generic [ref=f88e587]: Jun 3, '26
+                - generic [ref=f88e589]:
+                  - generic [ref=f88e590]:
+                    - checkbox [ref=f88e593] [cursor=pointer]
+                    - generic [ref=f88e602]:
+                      - link "The ITSPmagazine Podcast" [ref=f88e605] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/the-itspmagazine-podcast/id1268444163?uo=4
+                      - generic [ref=f88e607]:
+                        - text: Broadcasting Ideas and Connecting Minds at the Intersection of Cybersecurity, Technology and Society. Founded by Sean Martin and Marco Ciappelli in 20
+                        - link "..." [ref=f88e608] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e610]:
+                    - generic [ref=f88e612]: 76/100
+                    - generic [ref=f88e614]: 2,033
+                    - generic [ref=f88e616]: Jun 1, '26
+                - generic [ref=f88e618]:
+                  - generic [ref=f88e619]:
+                    - checkbox [ref=f88e622] [cursor=pointer]
+                    - generic [ref=f88e631]:
+                      - link "Cyber Security and More with Bob G" [ref=f88e634] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cyber-security-and-more-with-bob-g/id1511579697?uo=4
+                      - generic [ref=f88e635]: Cyber Security news, tips, updates, and other things that peak my interest.
+                  - generic [ref=f88e637]:
+                    - generic [ref=f88e639]: 76/100
+                    - generic [ref=f88e641]: 1,230
+                    - generic [ref=f88e643]: May 27, '26
+                - generic [ref=f88e645]:
+                  - generic [ref=f88e646]:
+                    - checkbox [ref=f88e649] [cursor=pointer]
+                    - generic [ref=f88e658]:
+                      - link "Cybersecurity Where You Are (video)" [ref=f88e661] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cybersecurity-where-you-are-video/id1556737248?uo=4
+                      - generic [ref=f88e663]:
+                        - text: Welcome to video version of “Cybersecurity Where You Are,” the podcast of the Center for Internet Security® (CIS®). Cybersecurity affects us all — whe
+                        - link "..." [ref=f88e664] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e666]:
+                    - generic [ref=f88e668]: 76/100
+                    - generic [ref=f88e670]: "190"
+                    - generic [ref=f88e672]: Jun 3, '26
+                - generic [ref=f88e674]:
+                  - generic [ref=f88e675]:
+                    - checkbox [ref=f88e678] [cursor=pointer]
+                    - generic [ref=f88e687]:
+                      - link "Secure AF - A Cybersecurity Podcast" [ref=f88e690] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/secure-af-a-cybersecurity-podcast/id1483121696?uo=4
+                      - generic [ref=f88e692]:
+                        - text: Think like a hacker. Defend like a pro.Welcome to the Secure AF Cybersecurity Podcast — your tactical edge in the ever-evolving cyber battlefield. Hos
+                        - link "..." [ref=f88e693] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e695]:
+                    - generic [ref=f88e697]: 75/100
+                    - generic [ref=f88e699]: "152"
+                    - generic [ref=f88e701]: Apr 21, '26
+                - generic [ref=f88e703]:
+                  - generic [ref=f88e704]:
+                    - checkbox [ref=f88e707] [cursor=pointer]
+                    - generic [ref=f88e716]:
+                      - link "Security Weekly Podcast Network (Video)" [ref=f88e719] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/security-weekly-podcast-network-video/id121896233?uo=4
+                      - generic [ref=f88e721]:
+                        - text: Welcome to the Security Weekly Podcast Network, your all-in-one source for the latest in cybersecurity! This feed features a diverse lineup of shows,
+                        - link "..." [ref=f88e722] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e724]:
+                    - generic [ref=f88e726]: 75/100
+                    - generic [ref=f88e728]: 2,000
+                    - generic [ref=f88e730]: May 1, '26
+                - generic [ref=f88e732]:
+                  - generic [ref=f88e733]:
+                    - checkbox [ref=f88e736] [cursor=pointer]
+                    - generic [ref=f88e745]:
+                      - link "CDW Canada Tech Talks" [ref=f88e748] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cdw-canada-tech-talks/id1516369475?uo=4
+                      - generic [ref=f88e750]:
+                        - text: "CDW Canada Tech Talks: Discussing the Latest Technology Innovations Experts from CDW and our partners tackle hot topics including generative AI, FinO"
+                        - link "..." [ref=f88e751] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e753]:
+                    - generic [ref=f88e755]: 75/100
+                    - generic [ref=f88e757]: "60"
+                    - generic [ref=f88e759]: May 5, '26
+                - generic [ref=f88e761]:
+                  - generic [ref=f88e762]:
+                    - checkbox [ref=f88e765] [cursor=pointer]
+                    - generic [ref=f88e774]:
+                      - link "Security Weekly News (Video)" [ref=f88e777] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/security-weekly-news-video/id1111787861?uo=4
+                      - generic [ref=f88e779]:
+                        - text: Concise, bi-weekly reviews of the most significant security stories, including malware, threats, government actions, and other cybersecurity topics. H
+                        - link "..." [ref=f88e780] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e782]:
+                    - generic [ref=f88e784]: 75/100
+                    - generic [ref=f88e786]: "811"
+                    - generic [ref=f88e788]: Jun 2, '26
+                - generic [ref=f88e790]:
+                  - generic [ref=f88e791]:
+                    - checkbox [ref=f88e794] [cursor=pointer]
+                    - generic [ref=f88e803]:
+                      - link "DailyCyber The Truth About Cyber Security with Brandon Krieger" [ref=f88e806] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/dailycyber-the-truth-about-cyber-security-with/id1487733097?uo=4
+                      - generic [ref=f88e808]:
+                        - text: The DailyCyber Podcast and New Live Stream every Tuesday evening at 5:00 pm EDT is focused on providing the truth into the Cyber Security industry. Di
+                        - link "..." [ref=f88e809] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e811]:
+                    - generic [ref=f88e813]: 75/100
+                    - generic [ref=f88e815]: "91"
+                    - generic [ref=f88e817]: May 23, '26
+                - generic [ref=f88e819]:
+                  - generic [ref=f88e820]:
+                    - checkbox [ref=f88e823] [cursor=pointer]
+                    - generic [ref=f88e832]:
+                      - link "Security Weekly Podcast Network (Audio)" [ref=f88e835] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/security-weekly-podcast-network-audio/id91472687?uo=4
+                      - generic [ref=f88e837]:
+                        - text: Welcome to the Security Weekly Podcast Network, your all-in-one source for the latest in cybersecurity! This feed features a diverse lineup of shows,
+                        - link "..." [ref=f88e838] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e840]:
+                    - generic [ref=f88e842]: 75/100
+                    - generic [ref=f88e844]: 1,000
+                    - generic [ref=f88e846]: Apr 21, '26
+                - generic [ref=f88e848]:
+                  - generic [ref=f88e849]:
+                    - checkbox [ref=f88e852] [cursor=pointer]
+                    - generic [ref=f88e861]:
+                      - link "Security Confidential" [ref=f88e864] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/security-confidential/id1454036146?uo=4
+                      - generic [ref=f88e866]:
+                        - text: Security Confidential provides weekly interviews and insights into the world of cybersecurity. Produced entirely in-house by MSSP & global risk manage
+                        - link "..." [ref=f88e867] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e869]:
+                    - generic [ref=f88e871]: 75/100
+                    - generic [ref=f88e873]: "244"
+                    - generic [ref=f88e875]: Apr 15, '26
+                - generic [ref=f88e877]:
+                  - generic [ref=f88e878]:
+                    - checkbox [ref=f88e881] [cursor=pointer]
+                    - generic [ref=f88e890]:
+                      - link "SecurityWeek Podcast Series - Cybersecurity Insights" [ref=f88e893] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/securityweek-podcast-series-cybersecurity-insights/id606535230?uo=4
+                      - generic [ref=f88e894]: SecurityWeek podcast series. Hear from cybersecurity industry experts and visionaries. Easy listening, great insights..
+                  - generic [ref=f88e896]:
+                    - generic [ref=f88e898]: 75/100
+                    - generic [ref=f88e900]: "22"
+                    - generic [ref=f88e902]: May 6, '26
+                - generic [ref=f88e904]:
+                  - generic [ref=f88e905]:
+                    - checkbox [ref=f88e908] [cursor=pointer]
+                    - generic [ref=f88e917]:
+                      - link "Cloud Security Podcast" [ref=f88e920] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cloud-security-podcast/id1489678590?uo=4
+                      - generic [ref=f88e922]:
+                        - text: Learn Cloud Security in Public Cloud and for AI systems, the unbiased way from CyberSecurity Experts solving challenges at Cloud Scale. We are honest
+                        - link "..." [ref=f88e923] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e925]:
+                    - generic [ref=f88e927]: 75/100
+                    - generic [ref=f88e929]: "347"
+                    - generic [ref=f88e931]: Apr 29, '26
+                - generic [ref=f88e933]:
+                  - generic [ref=f88e934]:
+                    - checkbox [ref=f88e937] [cursor=pointer]
+                    - generic [ref=f88e946]:
+                      - link "CyberHub Podcast" [ref=f88e949] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cyberhub-podcast/id1511071564?uo=4
+                      - generic [ref=f88e951]:
+                        - text: The Hub of the Infosec Community. A daily podcast with host and CISO James Azar delivering the latest cybersecurity headlines without the FUD and add
+                        - link "..." [ref=f88e952] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e954]:
+                    - generic [ref=f88e956]: 75/100
+                    - generic [ref=f88e958]: 300+
+                    - generic [ref=f88e960]: May 7, '26
+                - generic [ref=f88e962]:
+                  - generic [ref=f88e963]:
+                    - checkbox [ref=f88e966] [cursor=pointer]
+                    - generic [ref=f88e975]:
+                      - link "Enterprise Security Weekly (Video)" [ref=f88e978] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/enterprise-security-weekly-video/id1111782605?uo=4
+                      - generic [ref=f88e980]:
+                        - text: News, analysis, and insights into enterprise security. We put security vendors under the microscope, and explore the latest trends that can help defen
+                        - link "..." [ref=f88e981] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e983]:
+                    - generic [ref=f88e985]: 75/100
+                    - generic [ref=f88e987]: 1,139
+                    - generic [ref=f88e989]: Apr 27, '26
+                - generic [ref=f88e991]:
+                  - generic [ref=f88e992]:
+                    - checkbox [ref=f88e995] [cursor=pointer]
+                    - generic [ref=f88e1004]:
+                      - link "The Security Strategist" [ref=f88e1007] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/the-security-strategist/id1506612863?uo=4
+                      - generic [ref=f88e1009]:
+                        - text: With cyber attacks more common than ever before and each attack becoming increasingly sophisticated, security teams need to be one step ahead of cyber
+                        - link "..." [ref=f88e1010] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1012]:
+                    - generic [ref=f88e1014]: 74/100
+                    - generic [ref=f88e1016]: "221"
+                    - generic [ref=f88e1018]: May 8, '26
+                - generic [ref=f88e1020]:
+                  - generic [ref=f88e1021]:
+                    - checkbox [ref=f88e1024] [cursor=pointer]
+                    - generic [ref=f88e1033]:
+                      - link "Cloud Security Today" [ref=f88e1036] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cloud-security-today/id1557790941?uo=4
+                      - generic [ref=f88e1038]:
+                        - text: The Cloud Security Today podcast features expert commentary and personal stories on the “how” side of cybersecurity. This is not a news program but ra
+                        - link "..." [ref=f88e1039] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1041]:
+                    - generic [ref=f88e1043]: 74/100
+                    - generic [ref=f88e1045]: "60"
+                    - generic [ref=f88e1047]: May 10, '26
+                - generic [ref=f88e1049]:
+                  - generic [ref=f88e1050]:
+                    - checkbox [ref=f88e1053] [cursor=pointer]
+                    - generic [ref=f88e1062]:
+                      - link "Smashing Security" [ref=f88e1065] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/smashing-security/id1195001633?uo=4
+                      - generic [ref=f88e1067]:
+                        - text: Stories from the world of hacking, cybersecurity, and rogue AI.Smashing Security isn’t your typical tech podcast. Hosted by cybersecurity veteran Grah
+                        - link "..." [ref=f88e1068] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1070]:
+                    - generic [ref=f88e1072]: 74/100
+                    - generic [ref=f88e1074]: "477"
+                    - generic [ref=f88e1076]: Apr 29, '26
+                - generic [ref=f88e1078]:
+                  - generic [ref=f88e1079]:
+                    - checkbox [ref=f88e1082] [cursor=pointer]
+                    - generic [ref=f88e1091]:
+                      - link "Secure Insights" [ref=f88e1094] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/secure-insights/id1592833134?uo=4
+                      - generic [ref=f88e1096]:
+                        - text: Get. Set. Secured. In this ever-changing digital world, here is the ultimate podcast channel "Secure Insights" by Sennovate where relevant cybersecu
+                        - link "..." [ref=f88e1097] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1099]:
+                    - generic [ref=f88e1101]: 74/100
+                    - generic [ref=f88e1103]: "36"
+                    - generic [ref=f88e1105]: May 5, '26
+                - generic [ref=f88e1107]:
+                  - generic [ref=f88e1108]:
+                    - checkbox [ref=f88e1111] [cursor=pointer]
+                    - generic [ref=f88e1120]:
+                      - link "Enterprise Security Weekly (Audio)" [ref=f88e1123] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/enterprise-security-weekly-audio/id1112175960?uo=4
+                      - generic [ref=f88e1125]:
+                        - text: News, analysis, and insights into enterprise security. We put security vendors under the microscope, and explore the latest trends that can help defen
+                        - link "..." [ref=f88e1126] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1128]:
+                    - generic [ref=f88e1130]: 74/100
+                    - generic [ref=f88e1132]: "479"
+                    - generic [ref=f88e1134]: Jun 1, '26
+                - generic [ref=f88e1136]:
+                  - generic [ref=f88e1137]:
+                    - checkbox [ref=f88e1140] [cursor=pointer]
+                    - generic [ref=f88e1149]:
+                      - link "CyberSound™" [ref=f88e1152] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cybersound/id1579714432?uo=4
+                      - generic [ref=f88e1154]:
+                        - text: CyberSound™ is a podcast built by and for business owners and professionals. Tune in as our cybersecurity experts cover the latest news regarding IT s
+                        - link "..." [ref=f88e1155] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1157]:
+                    - generic [ref=f88e1159]: 73/100
+                    - generic [ref=f88e1161]: "148"
+                    - generic [ref=f88e1163]: Jun 2, '26
+                - generic [ref=f88e1165]:
+                  - generic [ref=f88e1166]:
+                    - checkbox [ref=f88e1169] [cursor=pointer]
+                    - generic [ref=f88e1178]:
+                      - link "Lock it Down Podcast" [ref=f88e1181] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/lock-it-down-podcast/id478289188?uo=4
+                      - generic [ref=f88e1183]:
+                        - text: Welcome to The Security Podcasts from Security, where security and risk professionals can stay up to date on the latest issues affecting the enterp
+                        - link "..." [ref=f88e1184] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1186]:
+                    - generic [ref=f88e1188]: 73/100
+                    - generic [ref=f88e1190]: "130"
+                    - generic [ref=f88e1192]: Apr 21, '26
+                - generic [ref=f88e1194]:
+                  - generic [ref=f88e1195]:
+                    - checkbox [ref=f88e1198] [cursor=pointer]
+                    - generic [ref=f88e1207]:
+                      - link "Defensive Security Podcast - Malware, Hacking, Cyber Security & Infosec" [ref=f88e1210] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/defensive-security-podcast-malware-hacking-cyber-security/id585914973?uo=4
+                      - generic [ref=f88e1212]:
+                        - text: Defensive Security is a weekly information security podcast which reviews recent high profile cyber security breaches, data breaches, malware infecti
+                        - link "..." [ref=f88e1213] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1215]:
+                    - generic [ref=f88e1217]: 73/100
+                    - generic [ref=f88e1219]: "200"
+                    - generic [ref=f88e1221]: Jun 4, '26
+                - generic [ref=f88e1223]:
+                  - generic [ref=f88e1224]:
+                    - checkbox [ref=f88e1227] [cursor=pointer]
+                    - generic [ref=f88e1236]:
+                      - link "Secure Talk Podcast" [ref=f88e1239] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/secure-talk-podcast/id1354145110?uo=4
+                      - generic [ref=f88e1241]:
+                        - text: Secure Talk reviews the latest threats, tips, and trends on security, innovation, and compliance. Host Justin Beals interviews leading privacy, secu
+                        - link "..." [ref=f88e1242] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1244]:
+                    - generic [ref=f88e1246]: 73/100
+                    - generic [ref=f88e1248]: "254"
+                    - generic [ref=f88e1250]: Jun 2, '26
+                - generic [ref=f88e1252]:
+                  - generic [ref=f88e1253]:
+                    - checkbox [ref=f88e1256] [cursor=pointer]
+                    - generic [ref=f88e1265]:
+                      - link "The Defender's Journal" [ref=f88e1268] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/the-defenders-journal/id1554064529?uo=4
+                      - generic [ref=f88e1270]:
+                        - text: Welcome to The Defender's Journal (our next step up from The Tech Stack), where we delve into the lives and minds of leading professionals in the cybe
+                        - link "..." [ref=f88e1271] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1273]:
+                    - generic [ref=f88e1275]: 73/100
+                    - generic [ref=f88e1277]: "72"
+                    - generic [ref=f88e1279]: Apr 8, '26
+                - generic [ref=f88e1281]:
+                  - generic [ref=f88e1282]:
+                    - checkbox [ref=f88e1285] [cursor=pointer]
+                    - generic [ref=f88e1294]:
+                      - link "Security Weekly News (Audio)" [ref=f88e1297] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/security-weekly-news-audio/id1111792719?uo=4
+                      - generic [ref=f88e1299]:
+                        - text: Concise, bi-weekly reviews of the most significant security stories, including malware, threats, government actions, and other cybersecurity topics. H
+                        - link "..." [ref=f88e1300] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1302]:
+                    - generic [ref=f88e1304]: 73/100
+                    - generic [ref=f88e1306]: "808"
+                    - generic [ref=f88e1308]: Jun 2, '26
+                - generic [ref=f88e1310]:
+                  - generic [ref=f88e1311]:
+                    - checkbox [ref=f88e1314] [cursor=pointer]
+                    - generic [ref=f88e1323]:
+                      - link "The Cybersecurity Defenders Podcast" [ref=f88e1326] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/the-cybersecurity-defenders-podcast/id1649981740?uo=4
+                      - generic [ref=f88e1328]:
+                        - text: "An accessible but technical podcast about cybersecurity and the people who keep the internet safe. The podcast is built as a series of segments: we wi"
+                        - link "..." [ref=f88e1329] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1331]:
+                    - generic [ref=f88e1333]: 73/100
+                    - generic [ref=f88e1335]: "321"
+                    - generic [ref=f88e1337]: May 8, '26
+                - generic [ref=f88e1339]:
+                  - generic [ref=f88e1340]:
+                    - checkbox [ref=f88e1343] [cursor=pointer]
+                    - generic [ref=f88e1352]:
+                      - link "Cyber Security Happy Hour Podcast" [ref=f88e1355] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cyber-security-happy-hour-podcast/id1515379723?uo=4
+                      - generic [ref=f88e1357]:
+                        - text: Welcome to the Cyber Security Happy Hour Podcast. This podcast is dedicated to discussing a variety of topics in all things Cyber Security.. Eac
+                        - link "..." [ref=f88e1358] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1360]:
+                    - generic [ref=f88e1362]: 72/100
+                    - generic [ref=f88e1364]: "46"
+                    - generic [ref=f88e1366]: Apr 13, '26
+                - generic [ref=f88e1368]:
+                  - generic [ref=f88e1369]:
+                    - checkbox [ref=f88e1372] [cursor=pointer]
+                    - generic [ref=f88e1381]:
+                      - 'link "ShadowTalk: Powered by ReliaQuest" [ref=f88e1384] [cursor=pointer]':
+                        - /url: https://podcasts.apple.com/us/podcast/shadowtalk-powered-by-reliaquest/id1326304686?uo=4
+                      - generic [ref=f88e1386]:
+                        - text: Want to hear what industry experts really think about the cyber threats they face? ShadowTalk is a weekly cybersecurity podcast, made by practitioners
+                        - link "..." [ref=f88e1387] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1389]:
+                    - generic [ref=f88e1391]: 72/100
+                    - generic [ref=f88e1393]: "472"
+                    - generic [ref=f88e1395]: May 6, '26
+                - generic [ref=f88e1397]:
+                  - generic [ref=f88e1398]:
+                    - checkbox [ref=f88e1401] [cursor=pointer]
+                    - generic [ref=f88e1410]:
+                      - link "Cybersecurity Advisors Network" [ref=f88e1413] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/cybersecurity-advisors-network/id1559444241?uo=4
+                      - generic [ref=f88e1415]:
+                        - text: The Cybersecurity Advisors Network (CyAN) connects cybersecurity experts from around the world to provide benefits and peer interactions in a siloed i
+                        - link "..." [ref=f88e1416] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1418]:
+                    - generic [ref=f88e1420]: 72/100
+                    - generic [ref=f88e1422]: "88"
+                    - generic [ref=f88e1424]: Apr 6, '26
+                - generic [ref=f88e1426]:
+                  - generic [ref=f88e1427]:
+                    - checkbox [ref=f88e1430] [cursor=pointer]
+                    - generic [ref=f88e1439]:
+                      - link "Chattinn Cyber" [ref=f88e1442] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/chattinn-cyber/id1509716655?uo=4
+                      - generic [ref=f88e1444]:
+                        - text: Is a podcast that focuses on how companies can quantify and qualify the cost of a data breach. Chattinn Cyber features some of the most well respected
+                        - link "..." [ref=f88e1445] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1447]:
+                    - generic [ref=f88e1449]: 72/100
+                    - generic [ref=f88e1451]: "90"
+                    - generic [ref=f88e1453]: Apr 21, '26
+                - generic [ref=f88e1455]:
+                  - generic [ref=f88e1456]:
+                    - checkbox [ref=f88e1459] [cursor=pointer]
+                    - generic [ref=f88e1468]:
+                      - link "The Circuit Magazine Podcast" [ref=f88e1471] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/the-circuit-magazine-podcast/id1548210056?uo=4
+                      - generic [ref=f88e1473]:
+                        - text: "The Circuit is the number #1 source of information on protection matters and is the industry-leading magazine for all security professionals who want"
+                        - link "..." [ref=f88e1474] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1476]:
+                    - generic [ref=f88e1478]: 72/100
+                    - generic [ref=f88e1480]: "130"
+                    - generic [ref=f88e1482]: May 2, '26
+                - generic [ref=f88e1484]:
+                  - generic [ref=f88e1485]:
+                    - checkbox [ref=f88e1488] [cursor=pointer]
+                    - generic [ref=f88e1497]:
+                      - link "TechSperience Solutions" [ref=f88e1500] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/techsperience-solutions/id1473821191?uo=4
+                      - generic [ref=f88e1502]:
+                        - text: The world of technology is complex. Each episode of TechSperience will uncover helpful technology, cybersecurity, cloud, and workplace transformation
+                        - link "..." [ref=f88e1503] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1505]:
+                    - generic [ref=f88e1507]: 71/100
+                    - generic [ref=f88e1509]: "166"
+                    - generic [ref=f88e1511]: Apr 29, '26
+                - generic [ref=f88e1513]:
+                  - generic [ref=f88e1514]:
+                    - checkbox [ref=f88e1517] [cursor=pointer]
+                    - generic [ref=f88e1526]:
+                      - link "WE'RE IN!" [ref=f88e1529] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/were-in/id1576267010?uo=4
+                      - generic [ref=f88e1531]:
+                        - text: On WE’RE IN!, you'll hear from the newsmakers and innovators who are making waves and driving the cyber security industry forward. We talk to them abo
+                        - link "..." [ref=f88e1532] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1534]:
+                    - generic [ref=f88e1536]: 71/100
+                    - generic [ref=f88e1538]: "77"
+                    - generic [ref=f88e1540]: May 26, '26
+                - generic [ref=f88e1542]:
+                  - generic [ref=f88e1543]:
+                    - checkbox [ref=f88e1546] [cursor=pointer]
+                    - generic [ref=f88e1555]:
+                      - link "Infosec Decoded" [ref=f88e1558] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/infosec-decoded/id1553663505?uo=4
+                      - generic [ref=f88e1559]: A twice-weekly podcast of security news and commentary with Sam Bowne, Elizabeth Biddlecome, Kaitlyn Handelman, Irvin Lemus, and Alan Wennersten.
+                  - generic [ref=f88e1561]:
+                    - generic [ref=f88e1563]: 71/100
+                    - generic [ref=f88e1565]: "534"
+                    - generic [ref=f88e1567]: Jun 2, '26
+                - generic [ref=f88e1569]:
+                  - generic [ref=f88e1570]:
+                    - checkbox [ref=f88e1573] [cursor=pointer]
+                    - generic [ref=f88e1582]:
+                      - 'link "PEBCAK Podcast: Information Security News by Some All Around Good People" [ref=f88e1585] [cursor=pointer]':
+                        - /url: https://podcasts.apple.com/us/podcast/pebcak-podcast-information-security-news-by-some-all/id1560278415?uo=4
+                      - generic [ref=f88e1587]:
+                        - text: Weekly Information Security News. Stay up to date on what’s going on in the InfoSec world in about 40 minutes. Join us for InfoSec news and stay for s
+                        - link "..." [ref=f88e1588] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1590]:
+                    - generic [ref=f88e1592]: 71/100
+                    - generic [ref=f88e1594]: "268"
+                    - generic [ref=f88e1596]: Apr 20, '26
+                - generic [ref=f88e1598]:
+                  - generic [ref=f88e1599]:
+                    - checkbox [ref=f88e1602] [cursor=pointer]
+                    - generic [ref=f88e1611]:
+                      - link "Security Now (Video)" [ref=f88e1614] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/security-now-video/id593053325?uo=4
+                      - generic [ref=f88e1616]:
+                        - text: Cybersecurity guru Steve Gibson joins Leo Laporte every Tuesday. Steve and Leo break down the latest cybercrime and hacking stories, offering a deep u
+                        - link "..." [ref=f88e1617] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1619]:
+                    - generic [ref=f88e1621]: 71/100
+                    - generic [ref=f88e1623]: "11"
+                    - generic [ref=f88e1625]: Apr 15, '26
+                - generic [ref=f88e1627]:
+                  - generic [ref=f88e1628]:
+                    - checkbox [ref=f88e1631] [cursor=pointer]
+                    - generic [ref=f88e1640]:
+                      - link "Down the Security Rabbithole Podcast (DtSR)" [ref=f88e1643] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/down-the-security-rabbithole-podcast-dtsr/id466659176?uo=4
+                      - generic [ref=f88e1645]:
+                        - text: This is Cybersecurity's premier podcast. Running strong since 2011 Rafal Los, James Jardine, and Jim Tiller bring a no-nonsense, non-commercial approa
+                        - link "..." [ref=f88e1646] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1648]:
+                    - generic [ref=f88e1650]: 71/100
+                    - generic [ref=f88e1652]: "741"
+                    - generic [ref=f88e1654]: May 5, '26
+                - generic [ref=f88e1656]:
+                  - generic [ref=f88e1657]:
+                    - checkbox [ref=f88e1660] [cursor=pointer]
+                    - generic [ref=f88e1669]:
+                      - link "Security Today Podcast" [ref=f88e1672] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/security-today-podcast/id1473034400?uo=4
+                      - generic [ref=f88e1674]:
+                        - text: Security Today is a podcast centered around physical security and the security industry. From articles to philosophies to trending topics, Baer leads
+                        - link "..." [ref=f88e1675] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1677]:
+                    - generic [ref=f88e1679]: 71/100
+                    - generic [ref=f88e1681]: "122"
+                    - generic [ref=f88e1683]: Apr 15, '26
+                - generic [ref=f88e1685]:
+                  - generic [ref=f88e1686]:
+                    - checkbox [ref=f88e1689] [cursor=pointer]
+                    - generic [ref=f88e1698]:
+                      - link "Simplifying Cyber" [ref=f88e1701] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/simplifying-cyber/id1528384772?uo=4
+                      - generic [ref=f88e1703]:
+                        - text: This show features an interactive discussion, expert hosts, and guests focused on solving cyber security and privacy challenges in innovative and crea
+                        - link "..." [ref=f88e1704] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1706]:
+                    - generic [ref=f88e1708]: 71/100
+                    - generic [ref=f88e1710]: "49"
+                    - generic [ref=f88e1712]: Apr 16, '26
+                - generic [ref=f88e1714]:
+                  - generic [ref=f88e1715]:
+                    - checkbox [ref=f88e1718] [cursor=pointer]
+                    - generic [ref=f88e1727]:
+                      - link "State of Cybercrime" [ref=f88e1730] [cursor=pointer]:
+                        - /url: https://podcasts.apple.com/us/podcast/state-of-cybercrime/id1101894776?uo=4
+                      - generic [ref=f88e1732]:
+                        - text: Join us for State of Cybercrime, where experts discuss the latest trends and developments in the world of cybercrime and provide insights into how org
+                        - link "..." [ref=f88e1733] [cursor=pointer]:
+                          - /url: "#"
+                  - generic [ref=f88e1735]:
+                    - generic [ref=f88e1737]: 71/100
+                    - generic [ref=f88e1739]: "209"
+                    - generic [ref=f88e1741]: May 19, '26
+    - generic [ref=f88e90]:
+      - img "SparkToro Logo" [ref=f88e94]
+      - generic [ref=f88e95]:
+        - generic [ref=f88e96]:
+          - generic [ref=f88e97]: Get in touch with SparkToro
+          - paragraph [ref=f88e98]: "Got questions, want to collaborate, or have feedback? Drop us a line:"
+          - generic [ref=f88e99]: support@sparktoro.com
+        - generic [ref=f88e101]:
+          - list [ref=f88e103]:
+            - listitem [ref=f88e104]:
+              - link "Support" [ref=f88e105] [cursor=pointer]:
+                - /url: /support/
+            - listitem [ref=f88e106]:
+              - link "Resources" [ref=f88e107] [cursor=pointer]:
+                - /url: /resources
+            - listitem [ref=f88e108]:
+              - link "Blog" [ref=f88e109] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=f88e110]:
+              - link "RSS" [ref=f88e111] [cursor=pointer]:
+                - /url: https://sparktoro.com/blog/feed/
+          - list [ref=f88e113]:
+            - listitem [ref=f88e114]:
+              - link "Privacy Policy" [ref=f88e115] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=f88e116]:
+              - link "Terms of Service" [ref=f88e117] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=f88e118]:
+              - link "Do Not Sell My Personal Information" [ref=f88e119] [cursor=pointer]:
+                - /url: /policies/do-not-sell
+            - listitem [ref=f88e120]:
+              - link "CA Privacy Rights" [ref=f88e121] [cursor=pointer]:
+                - /url: /policies/privacy#california-privacy-rights
+          - list [ref=f88e123]:
+            - listitem [ref=f88e124]: Follow Us
+            - listitem [ref=f88e125]:
+              - link "LinkedIn" [ref=f88e126] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sparktoro
+            - listitem [ref=f88e127]:
+              - link "Threads" [ref=f88e128] [cursor=pointer]:
+                - /url: https://www.threads.net/@sparktorohq
+            - listitem [ref=f88e129]:
+              - link "Instagram" [ref=f88e130] [cursor=pointer]:
+                - /url: https://instagram.com/sparktorohq
+            - listitem [ref=f88e131]:
+              - link "Facebook" [ref=f88e132] [cursor=pointer]:
+                - /url: https://facebook.com/sparktoro
+            - listitem [ref=f88e133]:
+              - link "Twitter" [ref=f88e134] [cursor=pointer]:
+                - /url: https://twitter.com/sparktoro
+            - listitem [ref=f88e135]:
+              - link "Mastodon" [ref=f88e136] [cursor=pointer]:
+                - /url: https://mastodon.social/@SparkToro
+      - paragraph [ref=f88e139]: © 2026 SparkToro. All rights reserved.
+  - img [ref=f88e1742]

@@ -1,0 +1,258 @@
+- generic [active] [ref=f1211e1]:
+  - generic [ref=f1211e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1211e4]
+    - generic [ref=f1211e5]:
+      - main [ref=f1211e6]:
+        - generic [ref=f1211e8]:
+          - generic [ref=f1211e10]:
+            - generic [ref=f1211e11]:
+              - link "Go to Semrush home" [ref=f1211e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1211e13]
+              - navigation [ref=f1211e15]:
+                - link "My apps" [ref=f1211e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1211e18]: My apps
+                - link "Store" [ref=f1211e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1211e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1211e22]:
+              - link "Exploding Topics" [ref=f1211e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1211e25]: Exploding Topics
+            - generic [ref=f1211e26]:
+              - link "User manual" [ref=f1211e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1211e28]:
+                  - img
+                  - generic [ref=f1211e29]: User manual
+              - button "Send feedback" [ref=f1211e30] [cursor=pointer]:
+                - generic [ref=f1211e31]:
+                  - img
+                  - generic [ref=f1211e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1211e33] [cursor=pointer]:
+                - img [ref=f1211e35]
+          - iframe [ref=f1211e38]:
+            - generic [ref=f1212e81]:
+              - generic:
+                - img "grid-line"
+              - banner [ref=f1212e82]:
+                - link [ref=f1212e86] [cursor=pointer]:
+                  - /url: https://semrush.com/app/exploding-topics/
+                  - img [ref=f1212e87]
+              - generic [ref=f1212e105]:
+                - generic [ref=f1212e106]:
+                  - heading "This Page Does Not Exist." [level=2] [ref=f1212e107]
+                  - paragraph [ref=f1212e108]: "No worries: here’s a random trend from our database to check out."
+                - generic [ref=f1212e109]:
+                  - generic [ref=f1212e110]:
+                    - generic [ref=f1212e111] [cursor=pointer]:
+                      - img [ref=f1212e112]
+                      - generic [ref=f1212e114]: see another random trend
+                    - link "browse all topics" [ref=f1212e115] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/
+                      - generic [ref=f1212e116]: browse all topics
+                  - link "Tandem bank A digital bank based in the United Kingdom, founded in 2013, offering a range of financial products and services, including savings accounts, mortgages, and credit cards. It aims to provide a user-friendly banking experience through its mobile app, which allows customers to manage their finances on the go, and focuses on helping customers save money and make better financial decisions through features like automatic savings and spending insights. Tandem Bank primarily targets tech-savvy individuals looking for convenient and efficient banking solutions. 12.1K Volume +267% Growth exploding" [ref=f1212e119] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tandem-bank
+                    - generic [ref=f1212e120]:
+                      - generic [ref=f1212e122]:
+                        - generic [ref=f1212e123]:
+                          - generic [ref=f1212e125]: Tandem bank
+                          - generic [ref=f1212e126]: A digital bank based in the United Kingdom, founded in 2013, offering a range of financial products and services, including savings accounts, mortgages, and credit cards. It aims to provide a user-friendly banking experience through its mobile app, which allows customers to manage their finances on the go, and focuses on helping customers save money and make better financial decisions through features like automatic savings and spending insights. Tandem Bank primarily targets tech-savvy individuals looking for convenient and efficient banking solutions.
+                        - generic [ref=f1212e129]:
+                          - generic [ref=f1212e130]:
+                            - generic [ref=f1212e131]: 12.1K
+                            - generic [ref=f1212e132]:
+                              - text: Volume
+                              - img [ref=f1212e133]
+                          - generic [ref=f1212e135]:
+                            - generic [ref=f1212e136]: +267%
+                            - generic [ref=f1212e137]:
+                              - text: Growth
+                              - img [ref=f1212e138]
+                      - generic [ref=f1212e146]: exploding
+              - contentinfo [ref=f1212e147]:
+                - generic [ref=f1212e149]:
+                  - link [ref=f1212e151] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/
+                    - img [ref=f1212e152]
+                  - generic [ref=f1212e169]:
+                    - heading "Company" [level=6] [ref=f1212e170]
+                    - list [ref=f1212e171]:
+                      - listitem [ref=f1212e172]:
+                        - link "Home" [ref=f1212e173] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/
+                  - generic [ref=f1212e174]:
+                    - heading "Connect" [level=6] [ref=f1212e175]
+                    - paragraph [ref=f1212e176]:
+                      - text: 548 Market St. Suite 95149
+                      - text: San Francisco, California
+      - generic:
+        - generic [ref=f1211e39]:
+          - list "유용한 링크" [ref=f1211e41]:
+            - listitem [ref=f1211e42]:
+              - link "쿠키 설정" [ref=f1211e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1211e44]:
+              - link "법률 정보" [ref=f1211e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1211e46]:
+              - link "문의하기" [ref=f1211e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1211e48] [cursor=pointer]
+        - contentinfo [ref=f1211e53]:
+          - generic [ref=f1211e54]:
+            - generic [ref=f1211e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1211e56]
+              - paragraph [ref=f1211e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1211e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1211e59]:
+              - generic [ref=f1211e60]:
+                - paragraph [ref=f1211e61]: Semrush
+                - list [ref=f1211e62]:
+                  - listitem [ref=f1211e63]:
+                    - link "Semrush One" [ref=f1211e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1211e65]:
+                    - link "기능" [ref=f1211e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1211e67]:
+                    - link "가격" [ref=f1211e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1211e69]:
+                    - link "Semrush 비교" [ref=f1211e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1211e71]:
+                    - link "성공사례" [ref=f1211e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1211e73]:
+                    - link "통계 자료 및 수치" [ref=f1211e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1211e75]:
+                    - link "제휴 프로그램" [ref=f1211e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1211e77]:
+                - paragraph [ref=f1211e78]: 추가 도구
+                - list [ref=f1211e79]:
+                  - listitem [ref=f1211e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1211e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1211e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1211e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1211e84]:
+                    - link "엔터프라이즈 SI" [ref=f1211e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1211e86]:
+                    - link "Insights24" [ref=f1211e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1211e88]:
+                    - link "Mfour" [ref=f1211e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1211e90]:
+                    - link "App Center" [ref=f1211e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1211e92]:
+                    - link "상위 웹사이트" [ref=f1211e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1211e94]:
+                    - link "무료 도구" [ref=f1211e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1211e96]:
+                    - link "Sensor" [ref=f1211e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1211e98]:
+                - paragraph [ref=f1211e99]: 회사
+                - list [ref=f1211e100]:
+                  - listitem [ref=f1211e101]:
+                    - link "회사 정보" [ref=f1211e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1211e103]:
+                    - link "뉴스" [ref=f1211e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1211e105]:
+                    - link "지원 가능 직무" [ref=f1211e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1211e107]:
+                    - link "파트너" [ref=f1211e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1211e109]:
+                    - link "Semrush Select" [ref=f1211e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1211e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1211e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1211e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1211e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1211e115]:
+                    - link "문의하기" [ref=f1211e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1211e117]:
+                - generic [ref=f1211e118]:
+                  - paragraph [ref=f1211e119]: 지원
+                  - list [ref=f1211e120]:
+                    - listitem [ref=f1211e121]:
+                      - link "지식 베이스" [ref=f1211e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1211e123]:
+                      - link "아카데미" [ref=f1211e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1211e125]:
+                      - link "Semrush API" [ref=f1211e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1211e127]:
+                  - paragraph [ref=f1211e128]: 업계 뉴스
+                  - list [ref=f1211e129]:
+                    - listitem [ref=f1211e130]:
+                      - link "Semrush 블로그" [ref=f1211e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1211e132]:
+                      - link "웨비나" [ref=f1211e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1211e134]:
+                      - link "앰배서더 프로그램" [ref=f1211e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1211e136]:
+              - list [ref=f1211e137]:
+                - listitem [ref=f1211e138]:
+                  - link "Semrush linkedin" [ref=f1211e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1211e140]:
+                  - link "Semrush instagram" [ref=f1211e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1211e142]:
+                  - link "Semrush tiktok" [ref=f1211e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1211e144]:
+                  - link "Semrush youtube" [ref=f1211e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1211e146]:
+                  - link "Semrush facebook" [ref=f1211e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1211e148]:
+                  - link "Semrush twitter" [ref=f1211e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1211e150]:
+                - link "Adobe" [ref=f1211e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1211e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1211e154]:
+              - listitem [ref=f1211e155]:
+                - link "개인정보처리방침" [ref=f1211e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1211e157]:
+                - link "서비스 약관" [ref=f1211e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1211e159]:
+                - link "쿠키 설정" [ref=f1211e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1211e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1211e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1211e165] [cursor=pointer]:
+    - img [ref=f1211e167]
+    - generic:
+      - img

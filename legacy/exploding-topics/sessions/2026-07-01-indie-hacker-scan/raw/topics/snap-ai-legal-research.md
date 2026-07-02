@@ -1,0 +1,518 @@
+- generic [active] [ref=f2156e1]:
+  - generic [ref=f2156e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2156e4]
+    - generic [ref=f2156e5]:
+      - main [ref=f2156e6]:
+        - generic [ref=f2156e8]:
+          - generic [ref=f2156e10]:
+            - generic [ref=f2156e11]:
+              - link "Go to Semrush home" [ref=f2156e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2156e13]
+              - navigation [ref=f2156e15]:
+                - link "My apps" [ref=f2156e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2156e18]: My apps
+                - link "Store" [ref=f2156e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2156e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2156e22]:
+              - link "Exploding Topics" [ref=f2156e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2156e25]: Exploding Topics
+            - generic [ref=f2156e26]:
+              - link "User manual" [ref=f2156e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2156e28]:
+                  - img
+                  - generic [ref=f2156e29]: User manual
+              - button "Send feedback" [ref=f2156e30] [cursor=pointer]:
+                - generic [ref=f2156e31]:
+                  - img
+                  - generic [ref=f2156e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2156e33] [cursor=pointer]:
+                - img [ref=f2156e35]
+          - iframe [ref=f2156e38]:
+            - generic [ref=f2157e81]:
+              - generic [ref=f2157e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2157e83]:
+                  - link [ref=f2157e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2157e85]
+                  - link "Dashboard" [ref=f2157e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2157e105]
+                    - generic [ref=f2157e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2157e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2157e112]
+                    - generic [ref=f2157e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2157e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2157e123]
+                    - generic [ref=f2157e128]: Trends Database
+                    - img [ref=f2157e129]
+                  - link "TikTok Insights BETA" [ref=f2157e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2157e133]
+                    - generic [ref=f2157e137]: TikTok Insights
+                    - generic [ref=f2157e138]: BETA
+                  - link "Trend Analysis" [ref=f2157e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2157e141]
+                    - generic [ref=f2157e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2157e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2157e148]
+                    - generic [ref=f2157e151]: Trending Startups
+                  - link "Trending Products" [ref=f2157e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2157e154]
+                    - generic [ref=f2157e161]: Trending Products
+                  - link "Meta Trends" [ref=f2157e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2157e164]
+                    - generic [ref=f2157e168]: Meta Trends
+                  - link "Reports Library" [ref=f2157e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2157e171]
+                    - generic [ref=f2157e178]: Reports Library
+                  - link "API Access" [ref=f2157e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2157e181]
+                    - generic [ref=f2157e185]: API Access
+              - generic [ref=f2157e187]:
+                - generic [ref=f2157e189]:
+                  - heading "Ai legal research" [level=1] [ref=f2157e191]
+                  - generic [ref=f2157e192]:
+                    - button "Export To CSV" [ref=f2157e194] [cursor=pointer]:
+                      - img [ref=f2157e195]
+                      - text: Export To CSV
+                    - generic [ref=f2157e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2157e202]:
+                  - generic [ref=f2157e205]:
+                    - generic [ref=f2157e206]:
+                      - button "5 years" [ref=f2157e209] [cursor=pointer]:
+                        - generic [ref=f2157e210]: 5 years
+                        - img [ref=f2157e211]
+                      - generic [ref=f2157e214]:
+                        - generic [ref=f2157e215] [cursor=pointer]:
+                          - paragraph [ref=f2157e216]:
+                            - img [ref=f2157e217]
+                          - paragraph [ref=f2157e219]: Forecast
+                          - generic [ref=f2157e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2157e224]
+                    - generic [ref=f2157e228]:
+                      - generic [ref=f2157e229]:
+                        - generic [ref=f2157e230]: 1.3K
+                        - generic [ref=f2157e231]:
+                          - text: Volume
+                          - img [ref=f2157e232]
+                      - generic [ref=f2157e234]:
+                        - generic [ref=f2157e235]: +7300%
+                        - generic [ref=f2157e236]:
+                          - text: Growth
+                          - img [ref=f2157e237]
+                  - generic [ref=f2157e243]:
+                    - generic [ref=f2157e244]:
+                      - text: About the Topic
+                      - img [ref=f2157e247]
+                    - paragraph [ref=f2157e251]: AI legal research utilizes artificial intelligence technologies to streamline and enhance the process of legal research by automating the search through legal documents, case law, statutes, and other resources. These AI tools offer legal professionals faster and more accurate results, predictive analytics, and drafting assistance, distinguishing themselves by improving efficiency and accuracy in legal research tasks. The primary beneficiaries of AI legal research are legal professionals, including lawyers and paralegals, who seek to optimize their research processes and improve the quality of their legal work.
+                  - generic [ref=f2157e252]:
+                    - generic [ref=f2157e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2157e254]
+                    - generic [ref=f2157e257]:
+                      - img [ref=f2157e260]
+                      - img [ref=f2157e268]
+                      - img [ref=f2157e275]
+                      - img [ref=f2157e282]
+                      - img [ref=f2157e290]
+                      - img [ref=f2157e298]
+                      - img [ref=f2157e305]
+                      - img [ref=f2157e313]
+                    - generic [ref=f2157e318]:
+                      - button [ref=f2157e319] [cursor=pointer]:
+                        - img [ref=f2157e320]
+                      - generic [ref=f2157e324]:
+                        - generic:
+                          - img [ref=f2157e327]
+                          - img [ref=f2157e331]
+                          - img [ref=f2157e334]
+                          - img [ref=f2157e337]
+                          - img [ref=f2157e341]
+                          - img [ref=f2157e345]
+                          - img [ref=f2157e348]
+                          - img [ref=f2157e352]
+                  - generic [ref=f2157e354]:
+                    - generic [ref=f2157e355]: Key Indicators
+                    - generic [ref=f2157e357]:
+                      - generic [ref=f2157e358]:
+                        - heading "Growth" [level=6] [ref=f2157e359]:
+                          - text: Growth
+                          - img [ref=f2157e362]
+                        - list [ref=f2157e364]:
+                          - listitem [ref=f2157e365]:
+                            - generic [ref=f2157e366]: Exploding
+                          - listitem [ref=f2157e367]:
+                            - generic [ref=f2157e368]: Regular
+                          - listitem [ref=f2157e369]:
+                            - generic [ref=f2157e370]: Peaked
+                      - generic [ref=f2157e371]:
+                        - heading "Speed" [level=6] [ref=f2157e372]:
+                          - text: Speed
+                          - img [ref=f2157e375]
+                        - list [ref=f2157e377]:
+                          - listitem [ref=f2157e378]:
+                            - generic [ref=f2157e379]: Exponential
+                          - listitem [ref=f2157e380]:
+                            - generic [ref=f2157e381]: Constant
+                          - listitem [ref=f2157e382]:
+                            - generic [ref=f2157e383]: Stationary
+                      - generic [ref=f2157e384]:
+                        - heading "Seasonality" [level=6] [ref=f2157e385]:
+                          - text: Seasonality
+                          - img [ref=f2157e388]
+                        - list [ref=f2157e390]:
+                          - listitem [ref=f2157e391]:
+                            - generic [ref=f2157e392]: High
+                          - listitem [ref=f2157e393]:
+                            - generic [ref=f2157e394]: Medium
+                          - listitem [ref=f2157e395]:
+                            - generic [ref=f2157e396]: Low
+                      - generic [ref=f2157e397]:
+                        - heading "Volatility" [level=6] [ref=f2157e398]:
+                          - text: Volatility
+                          - img [ref=f2157e401]
+                        - list [ref=f2157e403]:
+                          - listitem [ref=f2157e404]:
+                            - generic [ref=f2157e405]: High
+                          - listitem [ref=f2157e406]:
+                            - generic [ref=f2157e407]: Average
+                          - listitem [ref=f2157e408]:
+                            - generic [ref=f2157e409]: Low
+                      - generic [ref=f2157e410]:
+                        - heading "Sentiment" [level=6] [ref=f2157e411]:
+                          - text: Sentiment
+                          - img [ref=f2157e414]
+                        - list [ref=f2157e416]:
+                          - listitem [ref=f2157e417]:
+                            - generic [ref=f2157e418]: Positive
+                          - listitem [ref=f2157e419]:
+                            - generic [ref=f2157e420]: Neutral
+                          - listitem [ref=f2157e421]:
+                            - generic [ref=f2157e422]: Negative
+                      - generic [ref=f2157e423]:
+                        - heading "Forecast" [level=6] [ref=f2157e424]:
+                          - text: Forecast
+                          - img [ref=f2157e427]
+                        - list [ref=f2157e429]:
+                          - listitem [ref=f2157e430]:
+                            - generic [ref=f2157e431]: Growing
+                          - listitem [ref=f2157e432]:
+                            - generic [ref=f2157e433]: Stationary
+                          - listitem [ref=f2157e434]:
+                            - generic [ref=f2157e435]: Declining
+                  - generic [ref=f2157e436]:
+                    - generic [ref=f2157e437]: Categories
+                    - generic [ref=f2157e439]:
+                      - link "Technology" [ref=f2157e440] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/technology-topics
+                      - link "software" [ref=f2157e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/software-topics
+                      - link "Artificial Intelligence" [ref=f2157e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/ai-topics
+                      - link "Automation" [ref=f2157e443] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/automation-topics
+                  - generic [ref=f2157e444]:
+                    - generic [ref=f2157e445]: Related Topics
+                    - link "Westlaw ai +6400% 2.9K" [ref=f2157e449] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/westlaw-ai
+                      - generic [ref=f2157e450]:
+                        - generic [ref=f2157e451]: Westlaw ai
+                        - generic [ref=f2157e456]:
+                          - generic [ref=f2157e458]: +6400%
+                          - generic [ref=f2157e460]: 2.9K
+                    - link "AI Lawyer +2500% 49.5K" [ref=f2157e464] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-lawyer
+                      - generic [ref=f2157e465]:
+                        - generic [ref=f2157e466]: AI Lawyer
+                        - generic [ref=f2157e471]:
+                          - generic [ref=f2157e473]: +2500%
+                          - generic [ref=f2157e475]: 49.5K
+                    - link "Legal technology +1850% 14.8K" [ref=f2157e479] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/legal-technology
+                      - generic [ref=f2157e480]:
+                        - generic [ref=f2157e481]: Legal technology
+                        - generic [ref=f2157e486]:
+                          - generic [ref=f2157e488]: +1850%
+                          - generic [ref=f2157e490]: 14.8K
+                    - link "Legal ai +5000% 49.5K" [ref=f2157e494] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/legal-ai
+                      - generic [ref=f2157e495]:
+                        - generic [ref=f2157e496]: Legal ai
+                        - generic [ref=f2157e501]:
+                          - generic [ref=f2157e503]: +5000%
+                          - generic [ref=f2157e505]: 49.5K
+                    - link "Unicourt +231% 6.6K" [ref=f2157e509] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unicourt
+                      - generic [ref=f2157e510]:
+                        - generic [ref=f2157e511]: Unicourt
+                        - generic [ref=f2157e516]:
+                          - generic [ref=f2157e518]: +231%
+                          - generic [ref=f2157e520]: 6.6K
+                  - generic [ref=f2157e522]:
+                    - generic [ref=f2157e524]:
+                      - img [ref=f2157e526]
+                      - generic [ref=f2157e531]: Related Trends
+                    - generic [ref=f2157e534]:
+                      - generic [ref=f2157e535]:
+                        - link "best ai for legal research +50%" [ref=f2157e536] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20ai%20for%20legal%20research&geo=ALL
+                          - generic [ref=f2157e537]:
+                            - generic [ref=f2157e538]: best ai for legal research
+                            - generic [ref=f2157e546]: +50%
+                        - link "using ai for legal research +33%" [ref=f2157e547] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=using%20ai%20for%20legal%20research&geo=ALL
+                          - generic [ref=f2157e548]:
+                            - generic [ref=f2157e549]: using ai for legal research
+                            - generic [ref=f2157e557]: +33%
+                        - link "perplexity ai for legal research +900%" [ref=f2157e558] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=perplexity%20ai%20for%20legal%20research&geo=ALL
+                          - generic [ref=f2157e559]:
+                            - generic [ref=f2157e560]: perplexity ai for legal research
+                            - generic [ref=f2157e568]: +900%
+                        - link "ai legal research assistant +100%" [ref=f2157e569] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20legal%20research%20assistant&geo=ALL
+                          - generic [ref=f2157e570]:
+                            - generic [ref=f2157e571]: ai legal research assistant
+                            - generic [ref=f2157e579]: +100%
+                        - link "ai legal representation +900%" [ref=f2157e580] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20legal%20representation&geo=ALL
+                          - generic [ref=f2157e581]:
+                            - generic [ref=f2157e582]: ai legal representation
+                            - generic [ref=f2157e590]: +900%
+                        - link "claude ai legal research +900%" [ref=f2157e591] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=claude%20ai%20legal%20research&geo=ALL
+                          - generic [ref=f2157e592]:
+                            - generic [ref=f2157e593]: claude ai legal research
+                            - generic [ref=f2157e601]: +900%
+                        - link "legal research ai cetient +2900%" [ref=f2157e602] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=legal%20research%20ai%20cetient&geo=ALL
+                          - generic [ref=f2157e603]:
+                            - generic [ref=f2157e604]: legal research ai cetient
+                            - generic [ref=f2157e612]: +2900%
+                        - link "ai is changing legal research writing and practice +900%" [ref=f2157e613] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20is%20changing%20legal%20research%20writing%20and%20practice&geo=ALL
+                          - generic [ref=f2157e614]:
+                            - generic [ref=f2157e615]: ai is changing legal research writing and practice
+                            - generic [ref=f2157e623]: +900%
+                        - link "law ai winter research fellowship +1900%" [ref=f2157e624] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=law%20ai%20winter%20research%20fellowship&geo=ALL
+                          - generic [ref=f2157e625]:
+                            - generic [ref=f2157e626]: law ai winter research fellowship
+                            - generic [ref=f2157e634]: +1900%
+                        - link "best ai legal research +900%" [ref=f2157e635] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20ai%20legal%20research&geo=ALL
+                          - generic [ref=f2157e636]:
+                            - generic [ref=f2157e637]: best ai legal research
+                            - generic [ref=f2157e645]: +900%
+                        - link "best ai for legal research in india +4900%" [ref=f2157e646] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20ai%20for%20legal%20research%20in%20india&geo=ALL
+                          - generic [ref=f2157e647]:
+                            - generic [ref=f2157e648]: best ai for legal research in india
+                            - generic [ref=f2157e656]: +4900%
+                        - link "best ai for legal research and writing +3900%" [ref=f2157e657] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20ai%20for%20legal%20research%20and%20writing&geo=ALL
+                          - generic [ref=f2157e658]:
+                            - generic [ref=f2157e659]: best ai for legal research and writing
+                            - generic [ref=f2157e667]: +3900%
+                        - link "best ai for legal research reddit +900%" [ref=f2157e668] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20ai%20for%20legal%20research%20reddit&geo=ALL
+                          - generic [ref=f2157e669]:
+                            - generic [ref=f2157e670]: best ai for legal research reddit
+                            - generic [ref=f2157e678]: +900%
+                        - link "legal research examples +85%" [ref=f2157e679] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=legal%20research%20examples&geo=ALL
+                          - generic [ref=f2157e680]:
+                            - generic [ref=f2157e681]: legal research examples
+                            - generic [ref=f2157e689]: +85%
+                      - generic [ref=f2157e690]:
+                        - generic [ref=f2157e691]: Page 1 of 5
+                        - generic [ref=f2157e692] [cursor=pointer]:
+                          - generic [ref=f2157e693]: Next
+                          - img [ref=f2157e694]
+              - contentinfo [ref=f2157e696]:
+                - paragraph [ref=f2157e697]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2156e39]:
+          - list "유용한 링크" [ref=f2156e41]:
+            - listitem [ref=f2156e42]:
+              - link "쿠키 설정" [ref=f2156e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2156e44]:
+              - link "법률 정보" [ref=f2156e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2156e46]:
+              - link "문의하기" [ref=f2156e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2156e48] [cursor=pointer]
+        - contentinfo [ref=f2156e53]:
+          - generic [ref=f2156e54]:
+            - generic [ref=f2156e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2156e56]
+              - paragraph [ref=f2156e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2156e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2156e59]:
+              - generic [ref=f2156e60]:
+                - paragraph [ref=f2156e61]: Semrush
+                - list [ref=f2156e62]:
+                  - listitem [ref=f2156e63]:
+                    - link "Semrush One" [ref=f2156e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2156e65]:
+                    - link "기능" [ref=f2156e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2156e67]:
+                    - link "가격" [ref=f2156e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2156e69]:
+                    - link "Semrush 비교" [ref=f2156e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2156e71]:
+                    - link "성공사례" [ref=f2156e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2156e73]:
+                    - link "통계 자료 및 수치" [ref=f2156e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2156e75]:
+                    - link "제휴 프로그램" [ref=f2156e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2156e77]:
+                - paragraph [ref=f2156e78]: 추가 도구
+                - list [ref=f2156e79]:
+                  - listitem [ref=f2156e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2156e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2156e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2156e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2156e84]:
+                    - link "엔터프라이즈 SI" [ref=f2156e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2156e86]:
+                    - link "Insights24" [ref=f2156e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2156e88]:
+                    - link "Mfour" [ref=f2156e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2156e90]:
+                    - link "App Center" [ref=f2156e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2156e92]:
+                    - link "상위 웹사이트" [ref=f2156e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2156e94]:
+                    - link "무료 도구" [ref=f2156e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2156e96]:
+                    - link "Sensor" [ref=f2156e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2156e98]:
+                - paragraph [ref=f2156e99]: 회사
+                - list [ref=f2156e100]:
+                  - listitem [ref=f2156e101]:
+                    - link "회사 정보" [ref=f2156e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2156e103]:
+                    - link "뉴스" [ref=f2156e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2156e105]:
+                    - link "지원 가능 직무" [ref=f2156e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2156e107]:
+                    - link "파트너" [ref=f2156e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2156e109]:
+                    - link "Semrush Select" [ref=f2156e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2156e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2156e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2156e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2156e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2156e115]:
+                    - link "문의하기" [ref=f2156e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2156e117]:
+                - generic [ref=f2156e118]:
+                  - paragraph [ref=f2156e119]: 지원
+                  - list [ref=f2156e120]:
+                    - listitem [ref=f2156e121]:
+                      - link "지식 베이스" [ref=f2156e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2156e123]:
+                      - link "아카데미" [ref=f2156e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2156e125]:
+                      - link "Semrush API" [ref=f2156e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2156e127]:
+                  - paragraph [ref=f2156e128]: 업계 뉴스
+                  - list [ref=f2156e129]:
+                    - listitem [ref=f2156e130]:
+                      - link "Semrush 블로그" [ref=f2156e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2156e132]:
+                      - link "웨비나" [ref=f2156e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2156e134]:
+                      - link "앰배서더 프로그램" [ref=f2156e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2156e136]:
+              - list [ref=f2156e137]:
+                - listitem [ref=f2156e138]:
+                  - link "Semrush linkedin" [ref=f2156e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2156e140]:
+                  - link "Semrush instagram" [ref=f2156e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2156e142]:
+                  - link "Semrush tiktok" [ref=f2156e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2156e144]:
+                  - link "Semrush youtube" [ref=f2156e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2156e146]:
+                  - link "Semrush facebook" [ref=f2156e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2156e148]:
+                  - link "Semrush twitter" [ref=f2156e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2156e150]:
+                - link "Adobe" [ref=f2156e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2156e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2156e154]:
+              - listitem [ref=f2156e155]:
+                - link "개인정보처리방침" [ref=f2156e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2156e157]:
+                - link "서비스 약관" [ref=f2156e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2156e159]:
+                - link "쿠키 설정" [ref=f2156e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2156e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2156e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2156e165] [cursor=pointer]:
+    - img [ref=f2156e167]
+    - generic:
+      - img

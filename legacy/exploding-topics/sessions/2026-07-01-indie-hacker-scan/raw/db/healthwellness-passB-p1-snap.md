@@ -1,0 +1,813 @@
+- generic [active] [ref=f286e1]:
+  - generic [ref=f286e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f286e4]
+    - generic [ref=f286e5]:
+      - main [ref=f286e6]:
+        - generic [ref=f286e8]:
+          - generic [ref=f286e10]:
+            - generic [ref=f286e11]:
+              - link "Go to Semrush home" [ref=f286e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f286e13]
+              - navigation [ref=f286e15]:
+                - link "My apps" [ref=f286e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f286e18]: My apps
+                - link "Store" [ref=f286e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f286e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f286e22]:
+              - link "Exploding Topics" [ref=f286e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f286e25]: Exploding Topics
+            - generic [ref=f286e26]:
+              - link "User manual" [ref=f286e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f286e28]:
+                  - img
+                  - generic [ref=f286e29]: User manual
+              - button "Send feedback" [ref=f286e30] [cursor=pointer]:
+                - generic [ref=f286e31]:
+                  - img
+                  - generic [ref=f286e32]: Send feedback
+              - button "Open the app settings menu" [ref=f286e33] [cursor=pointer]:
+                - img [ref=f286e35]
+          - iframe [ref=f286e38]:
+            - generic [ref=f287e81]:
+              - generic [ref=f287e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f287e83]:
+                  - link [ref=f287e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f287e85]
+                  - link "Dashboard" [ref=f287e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f287e105]
+                    - generic [ref=f287e109]: Dashboard
+                  - link "Trend Tracking" [ref=f287e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f287e112]
+                    - generic [ref=f287e120]: Trend Tracking
+                  - link "Trends Database" [ref=f287e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f287e123]
+                    - generic [ref=f287e128]: Trends Database
+                    - img [ref=f287e129]
+                  - link "TikTok Insights BETA" [ref=f287e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f287e133]
+                    - generic [ref=f287e137]: TikTok Insights
+                    - generic [ref=f287e138]: BETA
+                  - link "Trend Analysis" [ref=f287e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f287e141]
+                    - generic [ref=f287e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f287e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f287e148]
+                    - generic [ref=f287e151]: Trending Startups
+                  - link "Trending Products" [ref=f287e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f287e154]
+                    - generic [ref=f287e161]: Trending Products
+                  - link "Meta Trends" [ref=f287e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f287e164]
+                    - generic [ref=f287e168]: Meta Trends
+                  - link "Reports Library" [ref=f287e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f287e171]
+                    - generic [ref=f287e178]: Reports Library
+                  - link "API Access" [ref=f287e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f287e181]
+                    - generic [ref=f287e185]: API Access
+              - generic [ref=f287e186]:
+                - generic [ref=f287e187]:
+                  - link "Database" [ref=f287e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f287e189]: /
+                  - generic [ref=f287e190]: Health & Wellness
+                - generic [ref=f287e191]:
+                  - generic [ref=f287e192]: Health & Wellness Topics
+                  - button "Export Trend Data to CSV" [ref=f287e194] [cursor=pointer]:
+                    - img [ref=f287e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f287e199]:
+                  - generic [ref=f287e200]:
+                    - generic [ref=f287e201]: Sort By
+                    - generic [ref=f287e206] [cursor=pointer]:
+                      - generic [ref=f287e207]: Discovered Date
+                      - img [ref=f287e208]
+                  - generic [ref=f287e210]:
+                    - generic [ref=f287e211]: Timeframe
+                    - generic [ref=f287e216] [cursor=pointer]:
+                      - generic [ref=f287e217]: 5 years
+                      - img [ref=f287e218]
+                  - generic [ref=f287e220]:
+                    - generic [ref=f287e221]: Growth
+                    - generic [ref=f287e226] [cursor=pointer]:
+                      - generic [ref=f287e227]: regular
+                      - img [ref=f287e228]
+                  - generic [ref=f287e230]:
+                    - generic [ref=f287e231]: Type
+                    - generic [ref=f287e236] [cursor=pointer]:
+                      - generic [ref=f287e237]: non-brands
+                      - img [ref=f287e238]
+                  - generic [ref=f287e240]:
+                    - generic [ref=f287e241]: Volatility
+                    - generic [ref=f287e246] [cursor=pointer]:
+                      - generic [ref=f287e247]: Volatile + Stable
+                      - img [ref=f287e248]
+                - generic [ref=f287e251]:
+                  - link "Japanese interval walking 2.9K Volume +2700% Growth This exercise technique involves alternating between fast and slow walking intervals to enhance cardiovascular fitness and endurance. Developed by researchers at Shinshu University, it aims to improve aerobic capacity and overall health by incorporating bursts of high-intensity activity with periods of lower intensity. The method is particularly beneficial for individuals seeking an effective and accessible way to improve their fitness levels without the need for specialized equipment. Track Topic" [ref=f287e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/japanese-interval-walking
+                    - link "Japanese interval walking 2.9K Volume +2700% Growth This exercise technique involves alternating between fast and slow walking intervals to enhance cardiovascular fitness and endurance. Developed by researchers at Shinshu University, it aims to improve aerobic capacity and overall health by incorporating bursts of high-intensity activity with periods of lower intensity. The method is particularly beneficial for individuals seeking an effective and accessible way to improve their fitness levels without the need for specialized equipment. Track Topic" [ref=f287e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/japanese-interval-walking
+                      - generic [ref=f287e255]:
+                        - generic [ref=f287e256]:
+                          - generic [ref=f287e258]: Japanese interval walking
+                          - generic [ref=f287e261]:
+                            - generic [ref=f287e262]:
+                              - generic [ref=f287e263]: 2.9K
+                              - generic [ref=f287e264]: Volume
+                            - generic [ref=f287e265]:
+                              - generic [ref=f287e266]: +2700%
+                              - generic [ref=f287e267]: Growth
+                        - generic [ref=f287e271]:
+                          - generic [ref=f287e272]: This exercise technique involves alternating between fast and slow walking intervals to enhance cardiovascular fitness and endurance. Developed by researchers at Shinshu University, it aims to improve aerobic capacity and overall health by incorporating bursts of high-intensity activity with periods of lower intensity. The method is particularly beneficial for individuals seeking an effective and accessible way to improve their fitness levels without the need for specialized equipment.
+                          - generic [ref=f287e276]: Track Topic
+                  - link "Ai visibility tool 2.9K Volume +3300% Growth Platforms or software designed to assist organizations in monitoring, managing, and optimizing the use of AI technologies. These tools provide features such as performance tracking, compliance monitoring, and transparency enhancement, differentiating themselves by offering insights into AI operations and ensuring alignment with organizational goals. AI visibility tools are primarily targeted at businesses and organizations that utilize AI technologies and seek to enhance their operational efficiency and compliance with industry standards. Track Topic" [ref=f287e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-visibility-tool
+                    - link "Ai visibility tool 2.9K Volume +3300% Growth Platforms or software designed to assist organizations in monitoring, managing, and optimizing the use of AI technologies. These tools provide features such as performance tracking, compliance monitoring, and transparency enhancement, differentiating themselves by offering insights into AI operations and ensuring alignment with organizational goals. AI visibility tools are primarily targeted at businesses and organizations that utilize AI technologies and seek to enhance their operational efficiency and compliance with industry standards. Track Topic" [ref=f287e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-visibility-tool
+                      - generic [ref=f287e280]:
+                        - generic [ref=f287e281]:
+                          - generic [ref=f287e283]: Ai visibility tool
+                          - generic [ref=f287e286]:
+                            - generic [ref=f287e287]:
+                              - generic [ref=f287e288]: 2.9K
+                              - generic [ref=f287e289]: Volume
+                            - generic [ref=f287e290]:
+                              - generic [ref=f287e291]: +3300%
+                              - generic [ref=f287e292]: Growth
+                        - generic [ref=f287e296]:
+                          - generic [ref=f287e297]: Platforms or software designed to assist organizations in monitoring, managing, and optimizing the use of AI technologies. These tools provide features such as performance tracking, compliance monitoring, and transparency enhancement, differentiating themselves by offering insights into AI operations and ensuring alignment with organizational goals. AI visibility tools are primarily targeted at businesses and organizations that utilize AI technologies and seek to enhance their operational efficiency and compliance with industry standards.
+                          - generic [ref=f287e301]: Track Topic
+                  - link "Therapeutic plasma exchange 4.4K Volume +1400% Growth This medical procedure involves the removal of plasma from the blood and its replacement with a substitute fluid to eliminate harmful substances. It is primarily utilized in the treatment of autoimmune diseases, neurological disorders, and specific blood disorders, offering a therapeutic approach to managing these conditions. The procedure is particularly beneficial for patients suffering from conditions where the removal of pathogenic substances from the plasma can lead to clinical improvement. Track Topic" [ref=f287e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/therapeutic-plasma-exchange
+                    - link "Therapeutic plasma exchange 4.4K Volume +1400% Growth This medical procedure involves the removal of plasma from the blood and its replacement with a substitute fluid to eliminate harmful substances. It is primarily utilized in the treatment of autoimmune diseases, neurological disorders, and specific blood disorders, offering a therapeutic approach to managing these conditions. The procedure is particularly beneficial for patients suffering from conditions where the removal of pathogenic substances from the plasma can lead to clinical improvement. Track Topic" [ref=f287e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/therapeutic-plasma-exchange
+                      - generic [ref=f287e305]:
+                        - generic [ref=f287e306]:
+                          - generic [ref=f287e308]: Therapeutic plasma exchange
+                          - generic [ref=f287e311]:
+                            - generic [ref=f287e312]:
+                              - generic [ref=f287e313]: 4.4K
+                              - generic [ref=f287e314]: Volume
+                            - generic [ref=f287e315]:
+                              - generic [ref=f287e316]: +1400%
+                              - generic [ref=f287e317]: Growth
+                        - generic [ref=f287e321]:
+                          - generic [ref=f287e322]: This medical procedure involves the removal of plasma from the blood and its replacement with a substitute fluid to eliminate harmful substances. It is primarily utilized in the treatment of autoimmune diseases, neurological disorders, and specific blood disorders, offering a therapeutic approach to managing these conditions. The procedure is particularly beneficial for patients suffering from conditions where the removal of pathogenic substances from the plasma can lead to clinical improvement.
+                          - generic [ref=f287e326]: Track Topic
+                  - link "Longevity doctor 1.9K Volume +2400% Growth A longevity doctor specializes in extending human lifespan and improving overall health through preventive medicine, lifestyle changes, and advanced medical interventions. This field focuses on delaying the onset of age-related diseases and enhancing quality of life by integrating nutrition, exercise, and cutting-edge medical research. Longevity doctors primarily cater to individuals seeking to optimize their health and extend their lifespan through personalized medical strategies. Track Topic" [ref=f287e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/longevity-doctor
+                    - link "Longevity doctor 1.9K Volume +2400% Growth A longevity doctor specializes in extending human lifespan and improving overall health through preventive medicine, lifestyle changes, and advanced medical interventions. This field focuses on delaying the onset of age-related diseases and enhancing quality of life by integrating nutrition, exercise, and cutting-edge medical research. Longevity doctors primarily cater to individuals seeking to optimize their health and extend their lifespan through personalized medical strategies. Track Topic" [ref=f287e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/longevity-doctor
+                      - generic [ref=f287e330]:
+                        - generic [ref=f287e331]:
+                          - generic [ref=f287e333]: Longevity doctor
+                          - generic [ref=f287e336]:
+                            - generic [ref=f287e337]:
+                              - generic [ref=f287e338]: 1.9K
+                              - generic [ref=f287e339]: Volume
+                            - generic [ref=f287e340]:
+                              - generic [ref=f287e341]: +2400%
+                              - generic [ref=f287e342]: Growth
+                        - generic [ref=f287e346]:
+                          - generic [ref=f287e347]: A longevity doctor specializes in extending human lifespan and improving overall health through preventive medicine, lifestyle changes, and advanced medical interventions. This field focuses on delaying the onset of age-related diseases and enhancing quality of life by integrating nutrition, exercise, and cutting-edge medical research. Longevity doctors primarily cater to individuals seeking to optimize their health and extend their lifespan through personalized medical strategies.
+                          - generic [ref=f287e351]: Track Topic
+                  - link "Physical ai 33.1K Volume +8500% Growth The integration of artificial intelligence with robotics and other physical systems aims to create intelligent systems capable of interacting with and performing tasks in the physical world. This convergence of AI and robotics focuses on developing autonomous systems that can operate in dynamic environments, enhancing their ability to perform complex tasks. Physical AI primarily benefits industries seeking automation solutions, such as manufacturing, logistics, and healthcare, where intelligent systems can improve efficiency and safety. Track Topic" [ref=f287e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/physical-ai
+                    - link "Physical ai 33.1K Volume +8500% Growth The integration of artificial intelligence with robotics and other physical systems aims to create intelligent systems capable of interacting with and performing tasks in the physical world. This convergence of AI and robotics focuses on developing autonomous systems that can operate in dynamic environments, enhancing their ability to perform complex tasks. Physical AI primarily benefits industries seeking automation solutions, such as manufacturing, logistics, and healthcare, where intelligent systems can improve efficiency and safety. Track Topic" [ref=f287e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/physical-ai
+                      - generic [ref=f287e355]:
+                        - generic [ref=f287e356]:
+                          - generic [ref=f287e358]: Physical ai
+                          - generic [ref=f287e361]:
+                            - generic [ref=f287e362]:
+                              - generic [ref=f287e363]: 33.1K
+                              - generic [ref=f287e364]: Volume
+                            - generic [ref=f287e365]:
+                              - generic [ref=f287e366]: +8500%
+                              - generic [ref=f287e367]: Growth
+                        - generic [ref=f287e371]:
+                          - generic [ref=f287e372]: The integration of artificial intelligence with robotics and other physical systems aims to create intelligent systems capable of interacting with and performing tasks in the physical world. This convergence of AI and robotics focuses on developing autonomous systems that can operate in dynamic environments, enhancing their ability to perform complex tasks. Physical AI primarily benefits industries seeking automation solutions, such as manufacturing, logistics, and healthcare, where intelligent systems can improve efficiency and safety.
+                          - generic [ref=f287e376]: Track Topic
+                  - link "Ai companion 40.5K Volume +8300% Growth Digital entities designed to interact with humans in a conversational manner. They can take the form of chatbots, virtual assistants, or more advanced AI systems that simulate human-like interactions, providing companionship, assisting with tasks, and offering customer support. These companions are used by individuals seeking interaction, businesses for customer service, and anyone in need of assistance with digital tasks. Track Topic" [ref=f287e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-companion
+                    - link "Ai companion 40.5K Volume +8300% Growth Digital entities designed to interact with humans in a conversational manner. They can take the form of chatbots, virtual assistants, or more advanced AI systems that simulate human-like interactions, providing companionship, assisting with tasks, and offering customer support. These companions are used by individuals seeking interaction, businesses for customer service, and anyone in need of assistance with digital tasks. Track Topic" [ref=f287e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-companion
+                      - generic [ref=f287e380]:
+                        - generic [ref=f287e381]:
+                          - generic [ref=f287e383]: Ai companion
+                          - generic [ref=f287e386]:
+                            - generic [ref=f287e387]:
+                              - generic [ref=f287e388]: 40.5K
+                              - generic [ref=f287e389]: Volume
+                            - generic [ref=f287e390]:
+                              - generic [ref=f287e391]: +8300%
+                              - generic [ref=f287e392]: Growth
+                        - generic [ref=f287e396]:
+                          - generic [ref=f287e397]: Digital entities designed to interact with humans in a conversational manner. They can take the form of chatbots, virtual assistants, or more advanced AI systems that simulate human-like interactions, providing companionship, assisting with tasks, and offering customer support. These companions are used by individuals seeking interaction, businesses for customer service, and anyone in need of assistance with digital tasks.
+                          - generic [ref=f287e401]: Track Topic
+                  - link "Tallow body lotion 590 Volume +99X+ Growth Skincare product derived from rendered animal fat, known for its moisturizing properties and vitamin-rich composition. Tallow body lotion is often included in natural skincare lines due to its ability to deeply nourish and hydrate the skin, making it a popular choice for those seeking natural alternatives. It is particularly beneficial for individuals with dry or sensitive skin who require intensive moisture and skin barrier support. Track Topic" [ref=f287e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-lotion
+                    - link "Tallow body lotion 590 Volume +99X+ Growth Skincare product derived from rendered animal fat, known for its moisturizing properties and vitamin-rich composition. Tallow body lotion is often included in natural skincare lines due to its ability to deeply nourish and hydrate the skin, making it a popular choice for those seeking natural alternatives. It is particularly beneficial for individuals with dry or sensitive skin who require intensive moisture and skin barrier support. Track Topic" [ref=f287e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-lotion
+                      - generic [ref=f287e405]:
+                        - generic [ref=f287e406]:
+                          - generic [ref=f287e408]: Tallow body lotion
+                          - generic [ref=f287e411]:
+                            - generic [ref=f287e412]:
+                              - generic [ref=f287e413]: "590"
+                              - generic [ref=f287e414]: Volume
+                            - generic [ref=f287e415]:
+                              - generic [ref=f287e416]: +99X+
+                              - generic [ref=f287e417]: Growth
+                        - generic [ref=f287e421]:
+                          - generic [ref=f287e422]: Skincare product derived from rendered animal fat, known for its moisturizing properties and vitamin-rich composition. Tallow body lotion is often included in natural skincare lines due to its ability to deeply nourish and hydrate the skin, making it a popular choice for those seeking natural alternatives. It is particularly beneficial for individuals with dry or sensitive skin who require intensive moisture and skin barrier support.
+                          - generic [ref=f287e426]: Track Topic
+                  - link "Tallow body wash 720 Volume +9400% Growth This type of cleanser incorporates rendered animal fat, known as tallow, as a key ingredient. It is appreciated for its moisturizing and skin-softening qualities, providing a creamy lather and being rich in vitamins that support skin health. Tallow body wash is typically preferred by individuals seeking natural or traditional skincare solutions. Track Topic" [ref=f287e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-wash
+                    - link "Tallow body wash 720 Volume +9400% Growth This type of cleanser incorporates rendered animal fat, known as tallow, as a key ingredient. It is appreciated for its moisturizing and skin-softening qualities, providing a creamy lather and being rich in vitamins that support skin health. Tallow body wash is typically preferred by individuals seeking natural or traditional skincare solutions. Track Topic" [ref=f287e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-wash
+                      - generic [ref=f287e430]:
+                        - generic [ref=f287e431]:
+                          - generic [ref=f287e433]: Tallow body wash
+                          - generic [ref=f287e436]:
+                            - generic [ref=f287e437]:
+                              - generic [ref=f287e438]: "720"
+                              - generic [ref=f287e439]: Volume
+                            - generic [ref=f287e440]:
+                              - generic [ref=f287e441]: +9400%
+                              - generic [ref=f287e442]: Growth
+                        - generic [ref=f287e446]:
+                          - generic [ref=f287e447]: This type of cleanser incorporates rendered animal fat, known as tallow, as a key ingredient. It is appreciated for its moisturizing and skin-softening qualities, providing a creamy lather and being rich in vitamins that support skin health. Tallow body wash is typically preferred by individuals seeking natural or traditional skincare solutions.
+                          - generic [ref=f287e451]: Track Topic
+                  - link "Non toxic skillet 49.5K Volume +5000% Growth Cookware designed to be free from harmful chemicals, ensuring safer food preparation. These skillets are typically made from materials such as stainless steel, cast iron, and enameled cast iron, which do not contain substances like PFAS. They are ideal for health-conscious individuals seeking to minimize exposure to potentially toxic materials in their cooking utensils. Track Topic" [ref=f287e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-skillet
+                    - link "Non toxic skillet 49.5K Volume +5000% Growth Cookware designed to be free from harmful chemicals, ensuring safer food preparation. These skillets are typically made from materials such as stainless steel, cast iron, and enameled cast iron, which do not contain substances like PFAS. They are ideal for health-conscious individuals seeking to minimize exposure to potentially toxic materials in their cooking utensils. Track Topic" [ref=f287e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-skillet
+                      - generic [ref=f287e455]:
+                        - generic [ref=f287e456]:
+                          - generic [ref=f287e458]: Non toxic skillet
+                          - generic [ref=f287e461]:
+                            - generic [ref=f287e462]:
+                              - generic [ref=f287e463]: 49.5K
+                              - generic [ref=f287e464]: Volume
+                            - generic [ref=f287e465]:
+                              - generic [ref=f287e466]: +5000%
+                              - generic [ref=f287e467]: Growth
+                        - generic [ref=f287e471]:
+                          - generic [ref=f287e472]: Cookware designed to be free from harmful chemicals, ensuring safer food preparation. These skillets are typically made from materials such as stainless steel, cast iron, and enameled cast iron, which do not contain substances like PFAS. They are ideal for health-conscious individuals seeking to minimize exposure to potentially toxic materials in their cooking utensils.
+                          - generic [ref=f287e476]: Track Topic
+                  - link "Vitamin C Cream 40.5K Volume +228% Growth Skincare product that typically contains vitamin C as a key ingredient, known for its antioxidant properties. It is used to brighten the skin, reduce the appearance of fine lines and wrinkles, and improve overall skin tone and texture, often boosting collagen production and protecting against sun damage. These creams are popular among individuals seeking to reduce hyperpigmentation and enhance skin radiance. Track Topic" [ref=f287e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vitamin-c-cream
+                    - link "Vitamin C Cream 40.5K Volume +228% Growth Skincare product that typically contains vitamin C as a key ingredient, known for its antioxidant properties. It is used to brighten the skin, reduce the appearance of fine lines and wrinkles, and improve overall skin tone and texture, often boosting collagen production and protecting against sun damage. These creams are popular among individuals seeking to reduce hyperpigmentation and enhance skin radiance. Track Topic" [ref=f287e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vitamin-c-cream
+                      - generic [ref=f287e480]:
+                        - generic [ref=f287e481]:
+                          - generic [ref=f287e483]: Vitamin C Cream
+                          - generic [ref=f287e486]:
+                            - generic [ref=f287e487]:
+                              - generic [ref=f287e488]: 40.5K
+                              - generic [ref=f287e489]: Volume
+                            - generic [ref=f287e490]:
+                              - generic [ref=f287e491]: +228%
+                              - generic [ref=f287e492]: Growth
+                        - generic [ref=f287e496]:
+                          - generic [ref=f287e497]: Skincare product that typically contains vitamin C as a key ingredient, known for its antioxidant properties. It is used to brighten the skin, reduce the appearance of fine lines and wrinkles, and improve overall skin tone and texture, often boosting collagen production and protecting against sun damage. These creams are popular among individuals seeking to reduce hyperpigmentation and enhance skin radiance.
+                          - generic [ref=f287e501]: Track Topic
+                  - link "Ingredient Transparency 170 Volume +6200% Growth Ingredient transparency is the practice of clearly disclosing all components used in a product. It involves providing detailed, accurate ingredient lists and sourcing information to help consumers make informed decisions, distinguishing itself by prioritizing openness and traceability throughout the supply chain. Ingredient transparency primarily appeals to consumers who value authenticity, safety, and accountability in the products they purchase. Track Topic" [ref=f287e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ingredient-transparency
+                    - link "Ingredient Transparency 170 Volume +6200% Growth Ingredient transparency is the practice of clearly disclosing all components used in a product. It involves providing detailed, accurate ingredient lists and sourcing information to help consumers make informed decisions, distinguishing itself by prioritizing openness and traceability throughout the supply chain. Ingredient transparency primarily appeals to consumers who value authenticity, safety, and accountability in the products they purchase. Track Topic" [ref=f287e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ingredient-transparency
+                      - generic [ref=f287e505]:
+                        - generic [ref=f287e506]:
+                          - generic [ref=f287e508]: Ingredient Transparency
+                          - generic [ref=f287e511]:
+                            - generic [ref=f287e512]:
+                              - generic [ref=f287e513]: "170"
+                              - generic [ref=f287e514]: Volume
+                            - generic [ref=f287e515]:
+                              - generic [ref=f287e516]: +6200%
+                              - generic [ref=f287e517]: Growth
+                        - generic [ref=f287e521]:
+                          - generic [ref=f287e522]: Ingredient transparency is the practice of clearly disclosing all components used in a product. It involves providing detailed, accurate ingredient lists and sourcing information to help consumers make informed decisions, distinguishing itself by prioritizing openness and traceability throughout the supply chain. Ingredient transparency primarily appeals to consumers who value authenticity, safety, and accountability in the products they purchase.
+                          - generic [ref=f287e526]: Track Topic
+                  - link "Depuffing wand 1.9K Volume +8200% Growth A beauty tool designed to alleviate under-eye puffiness and dark circles through the application of cold and heat treatments. It enhances skin radiance by stimulating circulation and reducing swelling, offering a non-invasive solution for a refreshed appearance. This tool is primarily targeted at individuals seeking to improve the appearance of their under-eye area, often appealing to those with concerns about tired or aged-looking eyes. Track Topic" [ref=f287e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/depuffing-wand
+                    - link "Depuffing wand 1.9K Volume +8200% Growth A beauty tool designed to alleviate under-eye puffiness and dark circles through the application of cold and heat treatments. It enhances skin radiance by stimulating circulation and reducing swelling, offering a non-invasive solution for a refreshed appearance. This tool is primarily targeted at individuals seeking to improve the appearance of their under-eye area, often appealing to those with concerns about tired or aged-looking eyes. Track Topic" [ref=f287e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/depuffing-wand
+                      - generic [ref=f287e530]:
+                        - generic [ref=f287e531]:
+                          - generic [ref=f287e533]: Depuffing wand
+                          - generic [ref=f287e536]:
+                            - generic [ref=f287e537]:
+                              - generic [ref=f287e538]: 1.9K
+                              - generic [ref=f287e539]: Volume
+                            - generic [ref=f287e540]:
+                              - generic [ref=f287e541]: +8200%
+                              - generic [ref=f287e542]: Growth
+                        - generic [ref=f287e546]:
+                          - generic [ref=f287e547]: A beauty tool designed to alleviate under-eye puffiness and dark circles through the application of cold and heat treatments. It enhances skin radiance by stimulating circulation and reducing swelling, offering a non-invasive solution for a refreshed appearance. This tool is primarily targeted at individuals seeking to improve the appearance of their under-eye area, often appealing to those with concerns about tired or aged-looking eyes.
+                          - generic [ref=f287e551]: Track Topic
+                  - link "Hair Steamer 40.5K Volume +235% Growth A device designed to hydrate and condition hair by using steam to open hair cuticles, allowing for better moisture and nutrient absorption. This tool enhances the effectiveness of hair treatments, making it a valuable addition to hair care routines for improved hair health and manageability. Hair steamers are particularly beneficial for individuals with dry, damaged, or curly hair seeking enhanced hydration and treatment penetration. Track Topic" [ref=f287e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hair-steamer
+                    - link "Hair Steamer 40.5K Volume +235% Growth A device designed to hydrate and condition hair by using steam to open hair cuticles, allowing for better moisture and nutrient absorption. This tool enhances the effectiveness of hair treatments, making it a valuable addition to hair care routines for improved hair health and manageability. Hair steamers are particularly beneficial for individuals with dry, damaged, or curly hair seeking enhanced hydration and treatment penetration. Track Topic" [ref=f287e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hair-steamer
+                      - generic [ref=f287e555]:
+                        - generic [ref=f287e556]:
+                          - generic [ref=f287e558]: Hair Steamer
+                          - generic [ref=f287e561]:
+                            - generic [ref=f287e562]:
+                              - generic [ref=f287e563]: 40.5K
+                              - generic [ref=f287e564]: Volume
+                            - generic [ref=f287e565]:
+                              - generic [ref=f287e566]: +235%
+                              - generic [ref=f287e567]: Growth
+                        - generic [ref=f287e571]:
+                          - generic [ref=f287e572]: A device designed to hydrate and condition hair by using steam to open hair cuticles, allowing for better moisture and nutrient absorption. This tool enhances the effectiveness of hair treatments, making it a valuable addition to hair care routines for improved hair health and manageability. Hair steamers are particularly beneficial for individuals with dry, damaged, or curly hair seeking enhanced hydration and treatment penetration.
+                          - generic [ref=f287e576]: Track Topic
+                  - link "Persimmon soap 49.5K Volume +7300% Growth This soap is recognized for its ability to neutralize body odors, particularly targeting compounds like 2-nonenal. It often incorporates additional ingredients such as green tea extract and vitamin E, which provide extra skin benefits and enhance its deodorizing effectiveness. The product is especially beneficial for individuals seeking a natural solution to body odor and those interested in skincare products with added health benefits. Track Topic" [ref=f287e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/persimmon-soap-C8PW9Lwx
+                    - link "Persimmon soap 49.5K Volume +7300% Growth This soap is recognized for its ability to neutralize body odors, particularly targeting compounds like 2-nonenal. It often incorporates additional ingredients such as green tea extract and vitamin E, which provide extra skin benefits and enhance its deodorizing effectiveness. The product is especially beneficial for individuals seeking a natural solution to body odor and those interested in skincare products with added health benefits. Track Topic" [ref=f287e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/persimmon-soap-C8PW9Lwx
+                      - generic [ref=f287e580]:
+                        - generic [ref=f287e581]:
+                          - generic [ref=f287e583]: Persimmon soap
+                          - generic [ref=f287e586]:
+                            - generic [ref=f287e587]:
+                              - generic [ref=f287e588]: 49.5K
+                              - generic [ref=f287e589]: Volume
+                            - generic [ref=f287e590]:
+                              - generic [ref=f287e591]: +7300%
+                              - generic [ref=f287e592]: Growth
+                        - generic [ref=f287e596]:
+                          - generic [ref=f287e597]: This soap is recognized for its ability to neutralize body odors, particularly targeting compounds like 2-nonenal. It often incorporates additional ingredients such as green tea extract and vitamin E, which provide extra skin benefits and enhance its deodorizing effectiveness. The product is especially beneficial for individuals seeking a natural solution to body odor and those interested in skincare products with added health benefits.
+                          - generic [ref=f287e601]: Track Topic
+                  - link "Tretinoin cream 673K Volume +172% Growth This medication is commonly used in dermatology as a topical retinoid derived from vitamin A, primarily for treating acne and sun-damaged skin. It promotes cell turnover, helping to clear clogged pores and reduce the appearance of fine lines and wrinkles, while also improving skin texture and tone. The cream is typically recommended for individuals with acne-prone or aging skin, but it requires careful use due to potential side effects like skin irritation and increased sensitivity to sunlight. Track Topic" [ref=f287e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tretinoin-cream
+                    - link "Tretinoin cream 673K Volume +172% Growth This medication is commonly used in dermatology as a topical retinoid derived from vitamin A, primarily for treating acne and sun-damaged skin. It promotes cell turnover, helping to clear clogged pores and reduce the appearance of fine lines and wrinkles, while also improving skin texture and tone. The cream is typically recommended for individuals with acne-prone or aging skin, but it requires careful use due to potential side effects like skin irritation and increased sensitivity to sunlight. Track Topic" [ref=f287e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tretinoin-cream
+                      - generic [ref=f287e605]:
+                        - generic [ref=f287e606]:
+                          - generic [ref=f287e608]: Tretinoin cream
+                          - generic [ref=f287e611]:
+                            - generic [ref=f287e612]:
+                              - generic [ref=f287e613]: 673K
+                              - generic [ref=f287e614]: Volume
+                            - generic [ref=f287e615]:
+                              - generic [ref=f287e616]: +172%
+                              - generic [ref=f287e617]: Growth
+                        - generic [ref=f287e621]:
+                          - generic [ref=f287e622]: This medication is commonly used in dermatology as a topical retinoid derived from vitamin A, primarily for treating acne and sun-damaged skin. It promotes cell turnover, helping to clear clogged pores and reduce the appearance of fine lines and wrinkles, while also improving skin texture and tone. The cream is typically recommended for individuals with acne-prone or aging skin, but it requires careful use due to potential side effects like skin irritation and increased sensitivity to sunlight.
+                          - generic [ref=f287e626]: Track Topic
+                  - link "Longevity mix 5.4K Volume +6900% Growth This nutritional drink is formulated to aid in stress relief, sleep, focus, muscle performance, resilience, and recovery by delivering essential nutrients in a convenient and palatable form. It differentiates itself by combining a variety of health benefits into a single beverage, making it a versatile option for those seeking comprehensive wellness support. The Longevity Mix is targeted at individuals looking to enhance their overall health and well-being, particularly those with active lifestyles or specific health goals. Track Topic" [ref=f287e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/longevity-mix-LL6SFACw
+                    - link "Longevity mix 5.4K Volume +6900% Growth This nutritional drink is formulated to aid in stress relief, sleep, focus, muscle performance, resilience, and recovery by delivering essential nutrients in a convenient and palatable form. It differentiates itself by combining a variety of health benefits into a single beverage, making it a versatile option for those seeking comprehensive wellness support. The Longevity Mix is targeted at individuals looking to enhance their overall health and well-being, particularly those with active lifestyles or specific health goals. Track Topic" [ref=f287e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/longevity-mix-LL6SFACw
+                      - generic [ref=f287e630]:
+                        - generic [ref=f287e631]:
+                          - generic [ref=f287e633]: Longevity mix
+                          - generic [ref=f287e636]:
+                            - generic [ref=f287e637]:
+                              - generic [ref=f287e638]: 5.4K
+                              - generic [ref=f287e639]: Volume
+                            - generic [ref=f287e640]:
+                              - generic [ref=f287e641]: +6900%
+                              - generic [ref=f287e642]: Growth
+                        - generic [ref=f287e646]:
+                          - generic [ref=f287e647]: This nutritional drink is formulated to aid in stress relief, sleep, focus, muscle performance, resilience, and recovery by delivering essential nutrients in a convenient and palatable form. It differentiates itself by combining a variety of health benefits into a single beverage, making it a versatile option for those seeking comprehensive wellness support. The Longevity Mix is targeted at individuals looking to enhance their overall health and well-being, particularly those with active lifestyles or specific health goals.
+                          - generic [ref=f287e651]: Track Topic
+                  - link "Fruit riot 165K Volume +5200% Growth This is a snack product consisting of frozen fruits coated in a sour candy-coating, marketed as a low-calorie treat. It differentiates itself by combining the natural sweetness of fruits with a tangy candy layer, offering a unique taste experience while being mindful of calorie intake. The target demographic includes health-conscious individuals and those seeking a flavorful yet low-calorie snack option. Track Topic" [ref=f287e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fruit-riot-7Db8hSNW
+                    - link "Fruit riot 165K Volume +5200% Growth This is a snack product consisting of frozen fruits coated in a sour candy-coating, marketed as a low-calorie treat. It differentiates itself by combining the natural sweetness of fruits with a tangy candy layer, offering a unique taste experience while being mindful of calorie intake. The target demographic includes health-conscious individuals and those seeking a flavorful yet low-calorie snack option. Track Topic" [ref=f287e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fruit-riot-7Db8hSNW
+                      - generic [ref=f287e655]:
+                        - generic [ref=f287e656]:
+                          - generic [ref=f287e658]: Fruit riot
+                          - generic [ref=f287e661]:
+                            - generic [ref=f287e662]:
+                              - generic [ref=f287e663]: 165K
+                              - generic [ref=f287e664]: Volume
+                            - generic [ref=f287e665]:
+                              - generic [ref=f287e666]: +5200%
+                              - generic [ref=f287e667]: Growth
+                        - generic [ref=f287e671]:
+                          - generic [ref=f287e672]: This is a snack product consisting of frozen fruits coated in a sour candy-coating, marketed as a low-calorie treat. It differentiates itself by combining the natural sweetness of fruits with a tangy candy layer, offering a unique taste experience while being mindful of calorie intake. The target demographic includes health-conscious individuals and those seeking a flavorful yet low-calorie snack option.
+                          - generic [ref=f287e676]: Track Topic
+                  - link "Airplane foot hammock 9.9K Volume +6600% Growth A travel accessory designed to enhance comfort during flights by allowing passengers to elevate their feet and legs. This product attaches to the tray table of the seat in front, helping to improve circulation and reduce swelling during long periods of sitting. It is particularly beneficial for frequent flyers and individuals seeking additional comfort on long-haul flights. Track Topic" [ref=f287e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/airplane-foot-hammock-miuWcjxg
+                    - link "Airplane foot hammock 9.9K Volume +6600% Growth A travel accessory designed to enhance comfort during flights by allowing passengers to elevate their feet and legs. This product attaches to the tray table of the seat in front, helping to improve circulation and reduce swelling during long periods of sitting. It is particularly beneficial for frequent flyers and individuals seeking additional comfort on long-haul flights. Track Topic" [ref=f287e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/airplane-foot-hammock-miuWcjxg
+                      - generic [ref=f287e680]:
+                        - generic [ref=f287e681]:
+                          - generic [ref=f287e683]: Airplane foot hammock
+                          - generic [ref=f287e686]:
+                            - generic [ref=f287e687]:
+                              - generic [ref=f287e688]: 9.9K
+                              - generic [ref=f287e689]: Volume
+                            - generic [ref=f287e690]:
+                              - generic [ref=f287e691]: +6600%
+                              - generic [ref=f287e692]: Growth
+                        - generic [ref=f287e696]:
+                          - generic [ref=f287e697]: A travel accessory designed to enhance comfort during flights by allowing passengers to elevate their feet and legs. This product attaches to the tray table of the seat in front, helping to improve circulation and reduce swelling during long periods of sitting. It is particularly beneficial for frequent flyers and individuals seeking additional comfort on long-haul flights.
+                          - generic [ref=f287e701]: Track Topic
+                  - link "Ai calorie counter 4.4K Volume +7500% Growth This application assists users in monitoring their caloric intake by estimating the nutritional content of food, often utilizing features such as food photography to provide estimates of calories and macronutrients. It differentiates itself by leveraging artificial intelligence to offer more accurate and convenient tracking compared to traditional methods. The AI calorie counter is particularly beneficial for individuals seeking to manage their diet, including those aiming for weight loss, fitness enthusiasts, and health-conscious users. Track Topic" [ref=f287e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-calorie-counter-wMrY4rZi
+                    - link "Ai calorie counter 4.4K Volume +7500% Growth This application assists users in monitoring their caloric intake by estimating the nutritional content of food, often utilizing features such as food photography to provide estimates of calories and macronutrients. It differentiates itself by leveraging artificial intelligence to offer more accurate and convenient tracking compared to traditional methods. The AI calorie counter is particularly beneficial for individuals seeking to manage their diet, including those aiming for weight loss, fitness enthusiasts, and health-conscious users. Track Topic" [ref=f287e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-calorie-counter-wMrY4rZi
+                      - generic [ref=f287e705]:
+                        - generic [ref=f287e706]:
+                          - generic [ref=f287e708]: Ai calorie counter
+                          - generic [ref=f287e711]:
+                            - generic [ref=f287e712]:
+                              - generic [ref=f287e713]: 4.4K
+                              - generic [ref=f287e714]: Volume
+                            - generic [ref=f287e715]:
+                              - generic [ref=f287e716]: +7500%
+                              - generic [ref=f287e717]: Growth
+                        - generic [ref=f287e721]:
+                          - generic [ref=f287e722]: This application assists users in monitoring their caloric intake by estimating the nutritional content of food, often utilizing features such as food photography to provide estimates of calories and macronutrients. It differentiates itself by leveraging artificial intelligence to offer more accurate and convenient tracking compared to traditional methods. The AI calorie counter is particularly beneficial for individuals seeking to manage their diet, including those aiming for weight loss, fitness enthusiasts, and health-conscious users.
+                          - generic [ref=f287e726]: Track Topic
+                  - link "Pistachio body butter 390 Volume +6100% Growth Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine. Track Topic" [ref=f287e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pistachio-body-butter-yBzYbnvS
+                    - link "Pistachio body butter 390 Volume +6100% Growth Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine. Track Topic" [ref=f287e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pistachio-body-butter-yBzYbnvS
+                      - generic [ref=f287e730]:
+                        - generic [ref=f287e731]:
+                          - generic [ref=f287e733]: Pistachio body butter
+                          - generic [ref=f287e736]:
+                            - generic [ref=f287e737]:
+                              - generic [ref=f287e738]: "390"
+                              - generic [ref=f287e739]: Volume
+                            - generic [ref=f287e740]:
+                              - generic [ref=f287e741]: +6100%
+                              - generic [ref=f287e742]: Growth
+                        - generic [ref=f287e746]:
+                          - generic [ref=f287e747]: Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine.
+                          - generic [ref=f287e751]: Track Topic
+                  - link "Ai bill of rights 1.3K Volume +7700% Growth A set of principles designed to ensure the ethical and fair use of artificial intelligence, focusing on preventing biases and protecting civil rights. It aims to address concerns related to discrimination and privacy, particularly in areas like the criminal justice system and federal programs. The AI Bill of Rights is relevant to policymakers, technology developers, and organizations implementing AI systems, ensuring they adhere to ethical standards and protect individual rights. Track Topic" [ref=f287e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-bill-of-rights-55mLzDjS
+                    - link "Ai bill of rights 1.3K Volume +7700% Growth A set of principles designed to ensure the ethical and fair use of artificial intelligence, focusing on preventing biases and protecting civil rights. It aims to address concerns related to discrimination and privacy, particularly in areas like the criminal justice system and federal programs. The AI Bill of Rights is relevant to policymakers, technology developers, and organizations implementing AI systems, ensuring they adhere to ethical standards and protect individual rights. Track Topic" [ref=f287e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-bill-of-rights-55mLzDjS
+                      - generic [ref=f287e755]:
+                        - generic [ref=f287e756]:
+                          - generic [ref=f287e758]: Ai bill of rights
+                          - generic [ref=f287e761]:
+                            - generic [ref=f287e762]:
+                              - generic [ref=f287e763]: 1.3K
+                              - generic [ref=f287e764]: Volume
+                            - generic [ref=f287e765]:
+                              - generic [ref=f287e766]: +7700%
+                              - generic [ref=f287e767]: Growth
+                        - generic [ref=f287e771]:
+                          - generic [ref=f287e772]: A set of principles designed to ensure the ethical and fair use of artificial intelligence, focusing on preventing biases and protecting civil rights. It aims to address concerns related to discrimination and privacy, particularly in areas like the criminal justice system and federal programs. The AI Bill of Rights is relevant to policymakers, technology developers, and organizations implementing AI systems, ensuring they adhere to ethical standards and protect individual rights.
+                          - generic [ref=f287e776]: Track Topic
+                  - link "Ai personal trainer 1.9K Volume +6800% Growth Digital platforms in 2023 that utilize artificial intelligence to deliver personalized fitness coaching. These platforms analyze users' movements to create customized workout plans, enhancing accessibility and automation in exercise routines. AI personal trainers are designed for fitness enthusiasts seeking tailored guidance, real-time feedback, and progress tracking, often integrating with wearable devices for improved accuracy. Track Topic" [ref=f287e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-personal-trainer-aRD7mmfk
+                    - link "Ai personal trainer 1.9K Volume +6800% Growth Digital platforms in 2023 that utilize artificial intelligence to deliver personalized fitness coaching. These platforms analyze users' movements to create customized workout plans, enhancing accessibility and automation in exercise routines. AI personal trainers are designed for fitness enthusiasts seeking tailored guidance, real-time feedback, and progress tracking, often integrating with wearable devices for improved accuracy. Track Topic" [ref=f287e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-personal-trainer-aRD7mmfk
+                      - generic [ref=f287e780]:
+                        - generic [ref=f287e781]:
+                          - generic [ref=f287e783]: Ai personal trainer
+                          - generic [ref=f287e786]:
+                            - generic [ref=f287e787]:
+                              - generic [ref=f287e788]: 1.9K
+                              - generic [ref=f287e789]: Volume
+                            - generic [ref=f287e790]:
+                              - generic [ref=f287e791]: +6800%
+                              - generic [ref=f287e792]: Growth
+                        - generic [ref=f287e796]:
+                          - generic [ref=f287e797]: Digital platforms in 2023 that utilize artificial intelligence to deliver personalized fitness coaching. These platforms analyze users' movements to create customized workout plans, enhancing accessibility and automation in exercise routines. AI personal trainers are designed for fitness enthusiasts seeking tailored guidance, real-time feedback, and progress tracking, often integrating with wearable devices for improved accuracy.
+                          - generic [ref=f287e801]: Track Topic
+                  - link "Red light for hair growth 9.9K Volume +7500% Growth Red light therapy is a non-invasive treatment that uses red or near-infrared light to stimulate hair growth by increasing blood flow to the scalp and stimulating hair follicles. It is used to treat hair loss conditions like androgenetic alopecia and is considered safe with minimal side effects. This therapy is primarily targeted at individuals experiencing hair thinning or loss, seeking a non-surgical solution to improve hair density and health. Track Topic" [ref=f287e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/red-light-for-hair-growth-ZFSC4pGs
+                    - link "Red light for hair growth 9.9K Volume +7500% Growth Red light therapy is a non-invasive treatment that uses red or near-infrared light to stimulate hair growth by increasing blood flow to the scalp and stimulating hair follicles. It is used to treat hair loss conditions like androgenetic alopecia and is considered safe with minimal side effects. This therapy is primarily targeted at individuals experiencing hair thinning or loss, seeking a non-surgical solution to improve hair density and health. Track Topic" [ref=f287e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/red-light-for-hair-growth-ZFSC4pGs
+                      - generic [ref=f287e805]:
+                        - generic [ref=f287e806]:
+                          - generic [ref=f287e808]: Red light for hair growth
+                          - generic [ref=f287e811]:
+                            - generic [ref=f287e812]:
+                              - generic [ref=f287e813]: 9.9K
+                              - generic [ref=f287e814]: Volume
+                            - generic [ref=f287e815]:
+                              - generic [ref=f287e816]: +7500%
+                              - generic [ref=f287e817]: Growth
+                        - generic [ref=f287e821]:
+                          - generic [ref=f287e822]: Red light therapy is a non-invasive treatment that uses red or near-infrared light to stimulate hair growth by increasing blood flow to the scalp and stimulating hair follicles. It is used to treat hair loss conditions like androgenetic alopecia and is considered safe with minimal side effects. This therapy is primarily targeted at individuals experiencing hair thinning or loss, seeking a non-surgical solution to improve hair density and health.
+                          - generic [ref=f287e826]: Track Topic
+                  - link "Exosomes facial 2.4K Volume +5100% Growth Skincare treatment utilizing exosomes derived from stem cells to enhance skin rejuvenation, improve texture, and diminish signs of aging. This facial treatment delivers growth factors and beneficial molecules directly to the skin, setting it apart by promoting cellular regeneration and repair. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health. Track Topic" [ref=f287e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/exosomes-facial-Ku7DksnR
+                    - link "Exosomes facial 2.4K Volume +5100% Growth Skincare treatment utilizing exosomes derived from stem cells to enhance skin rejuvenation, improve texture, and diminish signs of aging. This facial treatment delivers growth factors and beneficial molecules directly to the skin, setting it apart by promoting cellular regeneration and repair. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health. Track Topic" [ref=f287e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/exosomes-facial-Ku7DksnR
+                      - generic [ref=f287e830]:
+                        - generic [ref=f287e831]:
+                          - generic [ref=f287e833]: Exosomes facial
+                          - generic [ref=f287e836]:
+                            - generic [ref=f287e837]:
+                              - generic [ref=f287e838]: 2.4K
+                              - generic [ref=f287e839]: Volume
+                            - generic [ref=f287e840]:
+                              - generic [ref=f287e841]: +5100%
+                              - generic [ref=f287e842]: Growth
+                        - generic [ref=f287e846]:
+                          - generic [ref=f287e847]: Skincare treatment utilizing exosomes derived from stem cells to enhance skin rejuvenation, improve texture, and diminish signs of aging. This facial treatment delivers growth factors and beneficial molecules directly to the skin, setting it apart by promoting cellular regeneration and repair. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health.
+                          - generic [ref=f287e851]: Track Topic
+                  - link "Exosomes for hair growth 1.9K Volume +6600% Growth Exosomes are small extracellular vesicles that are being researched for their potential role in promoting hair growth by stimulating dermal papilla cells and hair follicle stem cells. This process may enhance the hair growth cycle and improve hair density and thickness, offering a novel approach to hair restoration. The primary beneficiaries of this research are individuals experiencing hair thinning or loss, seeking innovative treatments to improve hair health and appearance. Track Topic" [ref=f287e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/exosomes-for-hair-growth-4FzYQq5G
+                    - link "Exosomes for hair growth 1.9K Volume +6600% Growth Exosomes are small extracellular vesicles that are being researched for their potential role in promoting hair growth by stimulating dermal papilla cells and hair follicle stem cells. This process may enhance the hair growth cycle and improve hair density and thickness, offering a novel approach to hair restoration. The primary beneficiaries of this research are individuals experiencing hair thinning or loss, seeking innovative treatments to improve hair health and appearance. Track Topic" [ref=f287e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/exosomes-for-hair-growth-4FzYQq5G
+                      - generic [ref=f287e855]:
+                        - generic [ref=f287e856]:
+                          - generic [ref=f287e858]: Exosomes for hair growth
+                          - generic [ref=f287e861]:
+                            - generic [ref=f287e862]:
+                              - generic [ref=f287e863]: 1.9K
+                              - generic [ref=f287e864]: Volume
+                            - generic [ref=f287e865]:
+                              - generic [ref=f287e866]: +6600%
+                              - generic [ref=f287e867]: Growth
+                        - generic [ref=f287e871]:
+                          - generic [ref=f287e872]: Exosomes are small extracellular vesicles that are being researched for their potential role in promoting hair growth by stimulating dermal papilla cells and hair follicle stem cells. This process may enhance the hair growth cycle and improve hair density and thickness, offering a novel approach to hair restoration. The primary beneficiaries of this research are individuals experiencing hair thinning or loss, seeking innovative treatments to improve hair health and appearance.
+                          - generic [ref=f287e876]: Track Topic
+                  - link "Exosome skincare 2.9K Volume +5800% Growth This skincare approach utilizes exosomes, which are small vesicles that facilitate cell communication, for their regenerative and anti-aging benefits. Exosome skincare is distinguished by its ability to enhance skin texture, elasticity, and hydration, as evidenced by studies showing improved outcomes when combined with treatments like microneedling. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health. Track Topic" [ref=f287e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/exosome-skincare-QLecuNS3
+                    - link "Exosome skincare 2.9K Volume +5800% Growth This skincare approach utilizes exosomes, which are small vesicles that facilitate cell communication, for their regenerative and anti-aging benefits. Exosome skincare is distinguished by its ability to enhance skin texture, elasticity, and hydration, as evidenced by studies showing improved outcomes when combined with treatments like microneedling. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health. Track Topic" [ref=f287e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/exosome-skincare-QLecuNS3
+                      - generic [ref=f287e880]:
+                        - generic [ref=f287e881]:
+                          - generic [ref=f287e883]: Exosome skincare
+                          - generic [ref=f287e886]:
+                            - generic [ref=f287e887]:
+                              - generic [ref=f287e888]: 2.9K
+                              - generic [ref=f287e889]: Volume
+                            - generic [ref=f287e890]:
+                              - generic [ref=f287e891]: +5800%
+                              - generic [ref=f287e892]: Growth
+                        - generic [ref=f287e896]:
+                          - generic [ref=f287e897]: This skincare approach utilizes exosomes, which are small vesicles that facilitate cell communication, for their regenerative and anti-aging benefits. Exosome skincare is distinguished by its ability to enhance skin texture, elasticity, and hydration, as evidenced by studies showing improved outcomes when combined with treatments like microneedling. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health.
+                          - generic [ref=f287e901]: Track Topic
+                  - link "Plated skin science 8.1K Volume +6200% Growth This approach involves skincare treatments utilizing platelet-derived exosomes to rejuvenate skin and hair, aiming to promote a youthful appearance. It differentiates itself by focusing on the use of exosomes, which are small vesicles that can facilitate cell communication and regeneration, potentially offering advanced anti-aging benefits. The target demographic includes individuals seeking innovative and scientifically-backed skincare solutions for anti-aging and skin rejuvenation. Track Topic" [ref=f287e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plated-skin-science-NjBHg5ih
+                    - link "Plated skin science 8.1K Volume +6200% Growth This approach involves skincare treatments utilizing platelet-derived exosomes to rejuvenate skin and hair, aiming to promote a youthful appearance. It differentiates itself by focusing on the use of exosomes, which are small vesicles that can facilitate cell communication and regeneration, potentially offering advanced anti-aging benefits. The target demographic includes individuals seeking innovative and scientifically-backed skincare solutions for anti-aging and skin rejuvenation. Track Topic" [ref=f287e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plated-skin-science-NjBHg5ih
+                      - generic [ref=f287e905]:
+                        - generic [ref=f287e906]:
+                          - generic [ref=f287e908]: Plated skin science
+                          - generic [ref=f287e911]:
+                            - generic [ref=f287e912]:
+                              - generic [ref=f287e913]: 8.1K
+                              - generic [ref=f287e914]: Volume
+                            - generic [ref=f287e915]:
+                              - generic [ref=f287e916]: +6200%
+                              - generic [ref=f287e917]: Growth
+                        - generic [ref=f287e921]:
+                          - generic [ref=f287e922]: This approach involves skincare treatments utilizing platelet-derived exosomes to rejuvenate skin and hair, aiming to promote a youthful appearance. It differentiates itself by focusing on the use of exosomes, which are small vesicles that can facilitate cell communication and regeneration, potentially offering advanced anti-aging benefits. The target demographic includes individuals seeking innovative and scientifically-backed skincare solutions for anti-aging and skin rejuvenation.
+                          - generic [ref=f287e926]: Track Topic
+                  - link "Nobs toothpaste 22.2K Volume +6200% Growth Toothpaste tablets designed to gently clean teeth by removing surface stains and breaking up plaque without damaging the enamel. These tablets are distinguished by their low abrasivity, making them a suitable option for individuals seeking a gentle yet effective oral hygiene solution. Nobs toothpaste is particularly beneficial for those with sensitive teeth or individuals looking for an eco-friendly alternative to traditional toothpaste tubes. Track Topic" [ref=f287e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nobs-toothpaste-DimkDfk7
+                    - link "Nobs toothpaste 22.2K Volume +6200% Growth Toothpaste tablets designed to gently clean teeth by removing surface stains and breaking up plaque without damaging the enamel. These tablets are distinguished by their low abrasivity, making them a suitable option for individuals seeking a gentle yet effective oral hygiene solution. Nobs toothpaste is particularly beneficial for those with sensitive teeth or individuals looking for an eco-friendly alternative to traditional toothpaste tubes. Track Topic" [ref=f287e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nobs-toothpaste-DimkDfk7
+                      - generic [ref=f287e930]:
+                        - generic [ref=f287e931]:
+                          - generic [ref=f287e933]: Nobs toothpaste
+                          - generic [ref=f287e936]:
+                            - generic [ref=f287e937]:
+                              - generic [ref=f287e938]: 22.2K
+                              - generic [ref=f287e939]: Volume
+                            - generic [ref=f287e940]:
+                              - generic [ref=f287e941]: +6200%
+                              - generic [ref=f287e942]: Growth
+                        - generic [ref=f287e946]:
+                          - generic [ref=f287e947]: Toothpaste tablets designed to gently clean teeth by removing surface stains and breaking up plaque without damaging the enamel. These tablets are distinguished by their low abrasivity, making them a suitable option for individuals seeking a gentle yet effective oral hygiene solution. Nobs toothpaste is particularly beneficial for those with sensitive teeth or individuals looking for an eco-friendly alternative to traditional toothpaste tubes.
+                          - generic [ref=f287e951]: Track Topic
+                  - link "Pdrn cream 40.5K Volume +6900% Growth A skincare product that utilizes Polydeoxyribonucleotide (PDRN) to promote skin healing, enhance collagen production, and improve skin elasticity. PDRN cream is distinguished by its regenerative properties, which aid in repairing damaged skin and providing anti-aging benefits. It is primarily targeted at individuals seeking to rejuvenate their skin, reduce signs of aging, and improve overall skin health. Track Topic" [ref=f287e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pdrn-cream-qeuDSvDS
+                    - link "Pdrn cream 40.5K Volume +6900% Growth A skincare product that utilizes Polydeoxyribonucleotide (PDRN) to promote skin healing, enhance collagen production, and improve skin elasticity. PDRN cream is distinguished by its regenerative properties, which aid in repairing damaged skin and providing anti-aging benefits. It is primarily targeted at individuals seeking to rejuvenate their skin, reduce signs of aging, and improve overall skin health. Track Topic" [ref=f287e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pdrn-cream-qeuDSvDS
+                      - generic [ref=f287e955]:
+                        - generic [ref=f287e956]:
+                          - generic [ref=f287e958]: Pdrn cream
+                          - generic [ref=f287e961]:
+                            - generic [ref=f287e962]:
+                              - generic [ref=f287e963]: 40.5K
+                              - generic [ref=f287e964]: Volume
+                            - generic [ref=f287e965]:
+                              - generic [ref=f287e966]: +6900%
+                              - generic [ref=f287e967]: Growth
+                        - generic [ref=f287e971]:
+                          - generic [ref=f287e972]: A skincare product that utilizes Polydeoxyribonucleotide (PDRN) to promote skin healing, enhance collagen production, and improve skin elasticity. PDRN cream is distinguished by its regenerative properties, which aid in repairing damaged skin and providing anti-aging benefits. It is primarily targeted at individuals seeking to rejuvenate their skin, reduce signs of aging, and improve overall skin health.
+                          - generic [ref=f287e976]: Track Topic
+                  - link "Beef organ supplements for women 9.9K Volume +5700% Growth Supplements derived from beef organs are designed to provide women with essential nutrients that may enhance energy levels, immune function, skin health, brain function, and muscle performance. These supplements are distinguished by their rich nutrient content, including vitamins, minerals, and amino acids, which are naturally present in organ meats. They are primarily targeted at women seeking to improve their overall health and well-being through natural dietary supplements. Track Topic" [ref=f287e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beef-organ-supplements-for-women-k6TvpW2v
+                    - link "Beef organ supplements for women 9.9K Volume +5700% Growth Supplements derived from beef organs are designed to provide women with essential nutrients that may enhance energy levels, immune function, skin health, brain function, and muscle performance. These supplements are distinguished by their rich nutrient content, including vitamins, minerals, and amino acids, which are naturally present in organ meats. They are primarily targeted at women seeking to improve their overall health and well-being through natural dietary supplements. Track Topic" [ref=f287e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beef-organ-supplements-for-women-k6TvpW2v
+                      - generic [ref=f287e980]:
+                        - generic [ref=f287e981]:
+                          - generic [ref=f287e983]: Beef organ supplements for women
+                          - generic [ref=f287e986]:
+                            - generic [ref=f287e987]:
+                              - generic [ref=f287e988]: 9.9K
+                              - generic [ref=f287e989]: Volume
+                            - generic [ref=f287e990]:
+                              - generic [ref=f287e991]: +5700%
+                              - generic [ref=f287e992]: Growth
+                        - generic [ref=f287e996]:
+                          - generic [ref=f287e997]: Supplements derived from beef organs are designed to provide women with essential nutrients that may enhance energy levels, immune function, skin health, brain function, and muscle performance. These supplements are distinguished by their rich nutrient content, including vitamins, minerals, and amino acids, which are naturally present in organ meats. They are primarily targeted at women seeking to improve their overall health and well-being through natural dietary supplements.
+                          - generic [ref=f287e1001]: Track Topic
+                - generic [ref=f287e1003]:
+                  - generic [ref=f287e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f287e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-regular-topics-by-discovered-date?page=2&brands=false
+                  - link "3" [ref=f287e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-regular-topics-by-discovered-date?page=3&brands=false
+                  - link [ref=f287e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f287e1008]
+              - contentinfo [ref=f287e1010]:
+                - paragraph [ref=f287e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f286e39]:
+          - list "유용한 링크" [ref=f286e41]:
+            - listitem [ref=f286e42]:
+              - link "쿠키 설정" [ref=f286e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f286e44]:
+              - link "법률 정보" [ref=f286e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f286e46]:
+              - link "문의하기" [ref=f286e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f286e48] [cursor=pointer]
+        - contentinfo [ref=f286e53]:
+          - generic [ref=f286e54]:
+            - generic [ref=f286e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f286e56]
+              - paragraph [ref=f286e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f286e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f286e59]:
+              - generic [ref=f286e60]:
+                - paragraph [ref=f286e61]: Semrush
+                - list [ref=f286e62]:
+                  - listitem [ref=f286e63]:
+                    - link "Semrush One" [ref=f286e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f286e65]:
+                    - link "기능" [ref=f286e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f286e67]:
+                    - link "가격" [ref=f286e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f286e69]:
+                    - link "Semrush 비교" [ref=f286e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f286e71]:
+                    - link "성공사례" [ref=f286e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f286e73]:
+                    - link "통계 자료 및 수치" [ref=f286e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f286e75]:
+                    - link "제휴 프로그램" [ref=f286e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f286e77]:
+                - paragraph [ref=f286e78]: 추가 도구
+                - list [ref=f286e79]:
+                  - listitem [ref=f286e80]:
+                    - link "엔터프라이즈 SEO" [ref=f286e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f286e82]:
+                    - link "엔터프라이즈 AIO" [ref=f286e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f286e84]:
+                    - link "엔터프라이즈 SI" [ref=f286e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f286e86]:
+                    - link "Insights24" [ref=f286e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f286e88]:
+                    - link "Mfour" [ref=f286e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f286e90]:
+                    - link "App Center" [ref=f286e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f286e92]:
+                    - link "상위 웹사이트" [ref=f286e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f286e94]:
+                    - link "무료 도구" [ref=f286e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f286e96]:
+                    - link "Sensor" [ref=f286e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f286e98]:
+                - paragraph [ref=f286e99]: 회사
+                - list [ref=f286e100]:
+                  - listitem [ref=f286e101]:
+                    - link "회사 정보" [ref=f286e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f286e103]:
+                    - link "뉴스" [ref=f286e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f286e105]:
+                    - link "지원 가능 직무" [ref=f286e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f286e107]:
+                    - link "파트너" [ref=f286e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f286e109]:
+                    - link "Semrush Select" [ref=f286e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f286e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f286e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f286e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f286e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f286e115]:
+                    - link "문의하기" [ref=f286e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f286e117]:
+                - generic [ref=f286e118]:
+                  - paragraph [ref=f286e119]: 지원
+                  - list [ref=f286e120]:
+                    - listitem [ref=f286e121]:
+                      - link "지식 베이스" [ref=f286e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f286e123]:
+                      - link "아카데미" [ref=f286e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f286e125]:
+                      - link "Semrush API" [ref=f286e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f286e127]:
+                  - paragraph [ref=f286e128]: 업계 뉴스
+                  - list [ref=f286e129]:
+                    - listitem [ref=f286e130]:
+                      - link "Semrush 블로그" [ref=f286e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f286e132]:
+                      - link "웨비나" [ref=f286e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f286e134]:
+                      - link "앰배서더 프로그램" [ref=f286e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f286e136]:
+              - list [ref=f286e137]:
+                - listitem [ref=f286e138]:
+                  - link "Semrush linkedin" [ref=f286e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f286e140]:
+                  - link "Semrush instagram" [ref=f286e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f286e142]:
+                  - link "Semrush tiktok" [ref=f286e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f286e144]:
+                  - link "Semrush youtube" [ref=f286e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f286e146]:
+                  - link "Semrush facebook" [ref=f286e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f286e148]:
+                  - link "Semrush twitter" [ref=f286e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f286e150]:
+                - link "Adobe" [ref=f286e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f286e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f286e154]:
+              - listitem [ref=f286e155]:
+                - link "개인정보처리방침" [ref=f286e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f286e157]:
+                - link "서비스 약관" [ref=f286e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f286e159]:
+                - link "쿠키 설정" [ref=f286e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f286e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f286e164]:
+    
+  - button "Open Intercom Messenger" [ref=f286e165] [cursor=pointer]:
+    - img [ref=f286e167]
+    - generic:
+      - img

@@ -1,0 +1,590 @@
+- generic [active] [ref=f3037e1]:
+  - generic [ref=f3037e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f3037e4]
+    - generic [ref=f3037e5]:
+      - main [ref=f3037e6]:
+        - generic [ref=f3037e8]:
+          - generic [ref=f3037e10]:
+            - generic [ref=f3037e11]:
+              - link "Go to Semrush home" [ref=f3037e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f3037e13]
+              - navigation [ref=f3037e15]:
+                - link "My apps" [ref=f3037e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f3037e18]: My apps
+                - link "Store" [ref=f3037e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f3037e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f3037e22]:
+              - link "Exploding Topics" [ref=f3037e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f3037e25]: Exploding Topics
+            - generic [ref=f3037e26]:
+              - link "User manual" [ref=f3037e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f3037e28]:
+                  - img
+                  - generic [ref=f3037e29]: User manual
+              - button "Send feedback" [ref=f3037e30] [cursor=pointer]:
+                - generic [ref=f3037e31]:
+                  - img
+                  - generic [ref=f3037e32]: Send feedback
+              - button "Open the app settings menu" [ref=f3037e33] [cursor=pointer]:
+                - img [ref=f3037e35]
+          - iframe [ref=f3037e38]:
+            - generic [ref=f3038e81]:
+              - generic [ref=f3038e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f3038e83]:
+                  - link [ref=f3038e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f3038e85]
+                  - link "Dashboard" [ref=f3038e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f3038e105]
+                    - generic [ref=f3038e109]: Dashboard
+                  - link "Trend Tracking" [ref=f3038e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f3038e112]
+                    - generic [ref=f3038e120]: Trend Tracking
+                  - link "Trends Database" [ref=f3038e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f3038e123]
+                    - generic [ref=f3038e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f3038e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f3038e131]
+                    - generic [ref=f3038e135]: TikTok Insights
+                    - generic [ref=f3038e136]: BETA
+                  - link "Trend Analysis" [ref=f3038e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f3038e139]
+                    - generic [ref=f3038e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f3038e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f3038e146]
+                    - generic [ref=f3038e149]: Trending Startups
+                    - img [ref=f3038e150]
+                  - link "Trending Products" [ref=f3038e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f3038e154]
+                    - generic [ref=f3038e161]: Trending Products
+                  - link "Meta Trends" [ref=f3038e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f3038e164]
+                    - generic [ref=f3038e168]: Meta Trends
+                  - link "Reports Library" [ref=f3038e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f3038e171]
+                    - generic [ref=f3038e178]: Reports Library
+                  - link "API Access" [ref=f3038e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f3038e181]
+                    - generic [ref=f3038e185]: API Access
+              - generic [ref=f3038e186]:
+                - generic [ref=f3038e187]:
+                  - generic [ref=f3038e188]: Abridge
+                  - generic [ref=f3038e189]:
+                    - button "Export To CSV" [ref=f3038e191] [cursor=pointer]:
+                      - img [ref=f3038e192]
+                      - text: Export To CSV
+                    - generic [ref=f3038e198] [cursor=pointer]: Track Topic
+                - generic [ref=f3038e199]:
+                  - generic [ref=f3038e201]:
+                    - img [ref=f3038e204]
+                    - generic [ref=f3038e205]: Abridge is a healthcare technology company based in Pittsburgh, Pennsylvania, specializing in AI-powered clinical documentation solutions. Its platform captures and transcribes medical conversations in real-time, generating structured clinical notes that integrate seamlessly with electronic health record (EHR) systems, thereby reducing administrative burdens and enhancing documentation accuracy. Abridge primarily serves healthcare providers and institutions aiming to improve clinical efficiency and patient care through advanced AI-driven documentation tools.
+                    - generic [ref=f3038e206]:
+                      - generic [ref=f3038e207]:
+                        - heading "January 2018" [level=4] [ref=f3038e208]
+                        - paragraph [ref=f3038e209]: Founded Date
+                      - generic [ref=f3038e210]:
+                        - heading "251-500" [level=4] [ref=f3038e211]
+                        - paragraph [ref=f3038e212]: No. Employees
+                      - generic [ref=f3038e213]:
+                        - heading "$772.9M" [level=4] [ref=f3038e214]
+                        - paragraph [ref=f3038e215]: total Funding
+                      - generic [ref=f3038e216]:
+                        - heading "-" [level=4] [ref=f3038e217]
+                        - paragraph [ref=f3038e218]: Latest Round
+                      - generic [ref=f3038e219]:
+                        - heading "Pittsburgh, United States, North America" [level=4] [ref=f3038e220]
+                        - paragraph [ref=f3038e221]: Location
+                      - generic [ref=f3038e222]:
+                        - heading "www.abridge.com" [level=4] [ref=f3038e223]:
+                          - link "www.abridge.com" [ref=f3038e224] [cursor=pointer]:
+                            - /url: https://www.abridge.com/
+                            - text: www.abridge.com
+                            - img [ref=f3038e225]
+                        - paragraph [ref=f3038e228]: Website
+                      - generic [ref=f3038e229]:
+                        - heading [level=4] [ref=f3038e230]:
+                          - list [ref=f3038e231]:
+                            - listitem [ref=f3038e232]:
+                              - link [ref=f3038e233] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/company/abridgehq/
+                                - img [ref=f3038e234]
+                        - paragraph [ref=f3038e237]: Social Platforms
+                  - generic [ref=f3038e241]:
+                    - generic [ref=f3038e242]:
+                      - button "5 years" [ref=f3038e245] [cursor=pointer]:
+                        - generic [ref=f3038e246]: 5 years
+                        - img [ref=f3038e247]
+                      - generic [ref=f3038e250]:
+                        - generic [ref=f3038e251] [cursor=pointer]:
+                          - paragraph [ref=f3038e252]:
+                            - img [ref=f3038e253]
+                          - paragraph [ref=f3038e255]: Forecast
+                          - generic [ref=f3038e256]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f3038e260]
+                    - generic [ref=f3038e264]:
+                      - generic [ref=f3038e265]:
+                        - generic [ref=f3038e266]: 74K
+                        - generic [ref=f3038e267]:
+                          - text: Volume
+                          - img [ref=f3038e268]
+                      - generic [ref=f3038e270]:
+                        - generic [ref=f3038e271]: +160%
+                        - generic [ref=f3038e272]:
+                          - text: Growth
+                          - img [ref=f3038e273]
+                - generic [ref=f3038e279]:
+                  - generic [ref=f3038e281]:
+                    - generic [ref=f3038e282]:
+                      - text: Channel Breakdown
+                      - img [ref=f3038e283]
+                    - generic [ref=f3038e286]:
+                      - img [ref=f3038e289]
+                      - img [ref=f3038e297]
+                      - img [ref=f3038e304]
+                      - img [ref=f3038e311]
+                      - img [ref=f3038e319]
+                      - img [ref=f3038e327]
+                      - img [ref=f3038e334]
+                      - img [ref=f3038e342]
+                    - generic [ref=f3038e347]:
+                      - button [ref=f3038e348] [cursor=pointer]:
+                        - img [ref=f3038e349]
+                      - generic [ref=f3038e353]:
+                        - generic:
+                          - img [ref=f3038e356]
+                          - img [ref=f3038e360]
+                          - img [ref=f3038e363]
+                          - img [ref=f3038e366]
+                          - img [ref=f3038e370]
+                          - img [ref=f3038e374]
+                          - img [ref=f3038e377]
+                          - img [ref=f3038e381]
+                  - generic [ref=f3038e384]:
+                    - generic [ref=f3038e385]: Key Indicators
+                    - generic [ref=f3038e387]:
+                      - generic [ref=f3038e388]:
+                        - heading "Growth" [level=6] [ref=f3038e389]:
+                          - text: Growth
+                          - img [ref=f3038e392]
+                        - list [ref=f3038e394]:
+                          - listitem [ref=f3038e395]:
+                            - generic [ref=f3038e396]: Exploding
+                          - listitem [ref=f3038e397]:
+                            - generic [ref=f3038e398]: Regular
+                          - listitem [ref=f3038e399]:
+                            - generic [ref=f3038e400]: Peaked
+                      - generic [ref=f3038e401]:
+                        - heading "Speed" [level=6] [ref=f3038e402]:
+                          - text: Speed
+                          - img [ref=f3038e405]
+                        - list [ref=f3038e407]:
+                          - listitem [ref=f3038e408]:
+                            - generic [ref=f3038e409]: Exponential
+                          - listitem [ref=f3038e410]:
+                            - generic [ref=f3038e411]: Constant
+                          - listitem [ref=f3038e412]:
+                            - generic [ref=f3038e413]: Stationary
+                      - generic [ref=f3038e414]:
+                        - heading "Seasonality" [level=6] [ref=f3038e415]:
+                          - text: Seasonality
+                          - img [ref=f3038e418]
+                        - list [ref=f3038e420]:
+                          - listitem [ref=f3038e421]:
+                            - generic [ref=f3038e422]: High
+                          - listitem [ref=f3038e423]:
+                            - generic [ref=f3038e424]: Medium
+                          - listitem [ref=f3038e425]:
+                            - generic [ref=f3038e426]: Low
+                      - generic [ref=f3038e427]:
+                        - heading "Volatility" [level=6] [ref=f3038e428]:
+                          - text: Volatility
+                          - img [ref=f3038e431]
+                        - list [ref=f3038e433]:
+                          - listitem [ref=f3038e434]:
+                            - generic [ref=f3038e435]: High
+                          - listitem [ref=f3038e436]:
+                            - generic [ref=f3038e437]: Average
+                          - listitem [ref=f3038e438]:
+                            - generic [ref=f3038e439]: Low
+                      - generic [ref=f3038e440]:
+                        - heading "Sentiment" [level=6] [ref=f3038e441]:
+                          - text: Sentiment
+                          - img [ref=f3038e444]
+                        - list [ref=f3038e446]:
+                          - listitem [ref=f3038e447]:
+                            - generic [ref=f3038e448]: Positive
+                          - listitem [ref=f3038e449]:
+                            - generic [ref=f3038e450]: Neutral
+                          - listitem [ref=f3038e451]:
+                            - generic [ref=f3038e452]: Negative
+                      - generic [ref=f3038e453]:
+                        - heading "Forecast" [level=6] [ref=f3038e454]:
+                          - text: Forecast
+                          - img [ref=f3038e457]
+                        - list [ref=f3038e459]:
+                          - listitem [ref=f3038e460]:
+                            - generic [ref=f3038e461]: Growing
+                          - listitem [ref=f3038e462]:
+                            - generic [ref=f3038e463]: Stationary
+                          - listitem [ref=f3038e464]:
+                            - generic [ref=f3038e465]: Declining
+                  - generic [ref=f3038e467]:
+                    - generic [ref=f3038e468]: Categories
+                    - generic [ref=f3038e470]:
+                      - link "Healthcare" [ref=f3038e471] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/healthcare-trending-startups
+                      - link "Pharma" [ref=f3038e472] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/pharma-trending-startups
+                      - link "Technology" [ref=f3038e473] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "Artificial Intelligence" [ref=f3038e474] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/ai-trending-startups
+                - generic [ref=f3038e476]:
+                  - generic [ref=f3038e478]:
+                    - img [ref=f3038e480]
+                    - generic [ref=f3038e484]: Related Startups
+                  - generic [ref=f3038e485]:
+                    - generic [ref=f3038e486] [cursor=pointer]:
+                      - generic [ref=f3038e487]:
+                        - figure [ref=f3038e488]:
+                          - img [ref=f3038e489]
+                        - generic [ref=f3038e490]: Ascension
+                      - paragraph [ref=f3038e492]: Large private healthcare system in the United States, founded in 1999 as a nonprofit Catholic healthcare network. Ascension operates numerous hospitals and medical facilities across the country, providing a wide range of medical services and specialized care. The organization primarily serves patients seeking comprehensive healthcare services, including those in underserved communities.
+                      - generic [ref=f3038e496]: +38%
+                      - link [ref=f3038e497]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/ascension
+                    - generic [ref=f3038e498] [cursor=pointer]:
+                      - generic [ref=f3038e499]:
+                        - figure [ref=f3038e500]:
+                          - img [ref=f3038e501]
+                        - generic [ref=f3038e502]: Journey clinical
+                      - paragraph [ref=f3038e504]: Journey Clinical is a healthtech platform that collaborates with licensed mental health professionals to provide evidence-based psychedelic-assisted psychotherapy, focusing initially on Ketamine-Assisted Psychotherapy (KAP). By integrating medical expertise with therapeutic practices, Journey Clinical enables therapists to incorporate KAP into their private practices, aiming to enhance treatment outcomes for patients dealing with depression and anxiety. This service is particularly beneficial for therapists seeking to expand their treatment modalities and patients interested in alternative, evidence-based mental health interventions
+                      - generic [ref=f3038e508]: +1000%
+                      - link [ref=f3038e509]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/journey-clinical-sYCnQXbF
+                    - generic [ref=f3038e510] [cursor=pointer]:
+                      - generic [ref=f3038e511]:
+                        - figure [ref=f3038e512]:
+                          - img [ref=f3038e513]
+                        - generic [ref=f3038e514]: Rightway Healthcare
+                      - paragraph [ref=f3038e516]: A company that focuses on guiding consumers to make better choices throughout their healthcare journeys. Rightway Healthcare provides a supportive ecosystem that includes education, navigation, and advocacy to help members receive the best care at the lowest cost, differentiating itself with comprehensive care navigation and pharmacy benefits services. The target demographic includes individuals seeking to optimize their healthcare experiences and reduce costs through informed decision-making.
+                      - generic [ref=f3038e520]: +142%
+                      - link [ref=f3038e521]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/rightway-healthcare
+                    - generic [ref=f3038e522] [cursor=pointer]:
+                      - generic [ref=f3038e523]:
+                        - figure [ref=f3038e524]:
+                          - img [ref=f3038e525]
+                        - generic [ref=f3038e526]: Athelas
+                      - paragraph [ref=f3038e528]: Healthcare technology company that offers internet-connected smart devices and software tools for patient monitoring and healthcare management. The company differentiates itself by providing a comprehensive suite of tools that enable real-time health data collection and analysis, improving patient outcomes and streamlining healthcare processes. Athelas primarily serves healthcare providers and patients seeking advanced, technology-driven solutions for continuous health monitoring and management.
+                      - generic [ref=f3038e532]: +174%
+                      - link [ref=f3038e533]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/athelas
+                - generic [ref=f3038e534]:
+                  - generic [ref=f3038e537]:
+                    - generic [ref=f3038e538]: Related Topics
+                    - link "3d printed health +3200% 0-100" [ref=f3038e542] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-printed-health
+                      - generic [ref=f3038e543]:
+                        - generic [ref=f3038e544]: 3d printed health
+                        - generic [ref=f3038e549]:
+                          - generic [ref=f3038e551]: +3200%
+                          - generic [ref=f3038e553]: 0-100
+                    - link "Digital therapeutics +667% 1.9K" [ref=f3038e557] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/digital-therapeutics
+                      - generic [ref=f3038e558]:
+                        - generic [ref=f3038e559]: Digital therapeutics
+                        - generic [ref=f3038e564]:
+                          - generic [ref=f3038e566]: +667%
+                          - generic [ref=f3038e568]: 1.9K
+                    - link "Early is good +229% 50" [ref=f3038e572] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/early-is-good
+                      - generic [ref=f3038e573]:
+                        - generic [ref=f3038e574]: Early is good
+                        - generic [ref=f3038e579]:
+                          - generic [ref=f3038e581]: +229%
+                          - generic [ref=f3038e583]: "50"
+                    - link "Ai software +4900% 33.1K" [ref=f3038e587] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-software
+                      - generic [ref=f3038e588]:
+                        - generic [ref=f3038e589]: Ai software
+                        - generic [ref=f3038e594]:
+                          - generic [ref=f3038e596]: +4900%
+                          - generic [ref=f3038e598]: 33.1K
+                    - link "Clinical trial software +2100% 480" [ref=f3038e602] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clinical-trial-software
+                      - generic [ref=f3038e603]:
+                        - generic [ref=f3038e604]: Clinical trial software
+                        - generic [ref=f3038e609]:
+                          - generic [ref=f3038e611]: +2100%
+                          - generic [ref=f3038e613]: "480"
+                  - generic [ref=f3038e615]:
+                    - generic [ref=f3038e617]:
+                      - img [ref=f3038e619]
+                      - generic [ref=f3038e624]: Related Trends
+                    - generic [ref=f3038e627]:
+                      - generic [ref=f3038e628]:
+                        - link "abridge ai scribe +49%" [ref=f3038e629] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20ai%20scribe&geo=ALL
+                          - generic [ref=f3038e630]:
+                            - generic [ref=f3038e631]: abridge ai scribe
+                            - generic [ref=f3038e639]: +49%
+                        - link "abridge ai epic +133%" [ref=f3038e640] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20ai%20epic&geo=ALL
+                          - generic [ref=f3038e641]:
+                            - generic [ref=f3038e642]: abridge ai epic
+                            - generic [ref=f3038e650]: +133%
+                        - link "abridge ambient ai +143%" [ref=f3038e651] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20ambient%20ai&geo=ALL
+                          - generic [ref=f3038e652]:
+                            - generic [ref=f3038e653]: abridge ambient ai
+                            - generic [ref=f3038e661]: +143%
+                        - link "abridge healthcare +23%" [ref=f3038e662] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20healthcare&geo=ALL
+                          - generic [ref=f3038e663]:
+                            - generic [ref=f3038e664]: abridge healthcare
+                            - generic [ref=f3038e672]: +23%
+                        - link "abridge careers +83%" [ref=f3038e673] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20careers&geo=ALL
+                          - generic [ref=f3038e674]:
+                            - generic [ref=f3038e675]: abridge careers
+                            - generic [ref=f3038e683]: +83%
+                        - link "abridge ai careers +24%" [ref=f3038e684] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20ai%20careers&geo=ALL
+                          - generic [ref=f3038e685]:
+                            - generic [ref=f3038e686]: abridge ai careers
+                            - generic [ref=f3038e694]: +24%
+                        - link "abridge app +22%" [ref=f3038e695] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20app&geo=ALL
+                          - generic [ref=f3038e696]:
+                            - generic [ref=f3038e697]: abridge app
+                            - generic [ref=f3038e705]: +22%
+                        - link "abridge ai glassdoor +100%" [ref=f3038e706] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20ai%20glassdoor&geo=ALL
+                          - generic [ref=f3038e707]:
+                            - generic [ref=f3038e708]: abridge ai glassdoor
+                            - generic [ref=f3038e716]: +100%
+                        - link "abridge golf course +50%" [ref=f3038e717] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20golf%20course&geo=ALL
+                          - generic [ref=f3038e718]:
+                            - generic [ref=f3038e719]: abridge golf course
+                            - generic [ref=f3038e727]: +50%
+                        - link "abridge for clinicians +80%" [ref=f3038e728] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20for%20clinicians&geo=ALL
+                          - generic [ref=f3038e729]:
+                            - generic [ref=f3038e730]: abridge for clinicians
+                            - generic [ref=f3038e738]: +80%
+                        - link "abridge fireworks +900%" [ref=f3038e739] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20fireworks&geo=ALL
+                          - generic [ref=f3038e740]:
+                            - generic [ref=f3038e741]: abridge fireworks
+                            - generic [ref=f3038e749]: +900%
+                        - link "abridge epic +24%" [ref=f3038e750] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20epic&geo=ALL
+                          - generic [ref=f3038e751]:
+                            - generic [ref=f3038e752]: abridge epic
+                            - generic [ref=f3038e760]: +24%
+                        - link "abridge emr +900%" [ref=f3038e761] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20emr&geo=ALL
+                          - generic [ref=f3038e762]:
+                            - generic [ref=f3038e763]: abridge emr
+                            - generic [ref=f3038e771]: +900%
+                        - link "abridge ehr +900%" [ref=f3038e772] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=abridge%20ehr&geo=ALL
+                          - generic [ref=f3038e773]:
+                            - generic [ref=f3038e774]: abridge ehr
+                            - generic [ref=f3038e782]: +900%
+                      - generic [ref=f3038e783]:
+                        - generic [ref=f3038e784]: Page 1 of 7
+                        - generic [ref=f3038e785] [cursor=pointer]:
+                          - generic [ref=f3038e786]: Next
+                          - img [ref=f3038e787]
+              - contentinfo [ref=f3038e789]:
+                - paragraph [ref=f3038e790]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f3037e39]:
+          - list "유용한 링크" [ref=f3037e41]:
+            - listitem [ref=f3037e42]:
+              - link "쿠키 설정" [ref=f3037e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f3037e44]:
+              - link "법률 정보" [ref=f3037e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f3037e46]:
+              - link "문의하기" [ref=f3037e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f3037e48] [cursor=pointer]
+        - contentinfo [ref=f3037e53]:
+          - generic [ref=f3037e54]:
+            - generic [ref=f3037e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f3037e56]
+              - paragraph [ref=f3037e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f3037e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f3037e59]:
+              - generic [ref=f3037e60]:
+                - paragraph [ref=f3037e61]: Semrush
+                - list [ref=f3037e62]:
+                  - listitem [ref=f3037e63]:
+                    - link "Semrush One" [ref=f3037e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f3037e65]:
+                    - link "기능" [ref=f3037e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f3037e67]:
+                    - link "가격" [ref=f3037e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f3037e69]:
+                    - link "Semrush 비교" [ref=f3037e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f3037e71]:
+                    - link "성공사례" [ref=f3037e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f3037e73]:
+                    - link "통계 자료 및 수치" [ref=f3037e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f3037e75]:
+                    - link "제휴 프로그램" [ref=f3037e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f3037e77]:
+                - paragraph [ref=f3037e78]: 추가 도구
+                - list [ref=f3037e79]:
+                  - listitem [ref=f3037e80]:
+                    - link "엔터프라이즈 SEO" [ref=f3037e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3037e82]:
+                    - link "엔터프라이즈 AIO" [ref=f3037e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f3037e84]:
+                    - link "엔터프라이즈 SI" [ref=f3037e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f3037e86]:
+                    - link "Insights24" [ref=f3037e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3037e88]:
+                    - link "Mfour" [ref=f3037e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3037e90]:
+                    - link "App Center" [ref=f3037e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3037e92]:
+                    - link "상위 웹사이트" [ref=f3037e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3037e94]:
+                    - link "무료 도구" [ref=f3037e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3037e96]:
+                    - link "Sensor" [ref=f3037e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f3037e98]:
+                - paragraph [ref=f3037e99]: 회사
+                - list [ref=f3037e100]:
+                  - listitem [ref=f3037e101]:
+                    - link "회사 정보" [ref=f3037e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f3037e103]:
+                    - link "뉴스" [ref=f3037e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f3037e105]:
+                    - link "지원 가능 직무" [ref=f3037e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f3037e107]:
+                    - link "파트너" [ref=f3037e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f3037e109]:
+                    - link "Semrush Select" [ref=f3037e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f3037e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f3037e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f3037e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f3037e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f3037e115]:
+                    - link "문의하기" [ref=f3037e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f3037e117]:
+                - generic [ref=f3037e118]:
+                  - paragraph [ref=f3037e119]: 지원
+                  - list [ref=f3037e120]:
+                    - listitem [ref=f3037e121]:
+                      - link "지식 베이스" [ref=f3037e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f3037e123]:
+                      - link "아카데미" [ref=f3037e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f3037e125]:
+                      - link "Semrush API" [ref=f3037e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f3037e127]:
+                  - paragraph [ref=f3037e128]: 업계 뉴스
+                  - list [ref=f3037e129]:
+                    - listitem [ref=f3037e130]:
+                      - link "Semrush 블로그" [ref=f3037e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f3037e132]:
+                      - link "웨비나" [ref=f3037e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f3037e134]:
+                      - link "앰배서더 프로그램" [ref=f3037e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f3037e136]:
+              - list [ref=f3037e137]:
+                - listitem [ref=f3037e138]:
+                  - link "Semrush linkedin" [ref=f3037e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f3037e140]:
+                  - link "Semrush instagram" [ref=f3037e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f3037e142]:
+                  - link "Semrush tiktok" [ref=f3037e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f3037e144]:
+                  - link "Semrush youtube" [ref=f3037e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f3037e146]:
+                  - link "Semrush facebook" [ref=f3037e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f3037e148]:
+                  - link "Semrush twitter" [ref=f3037e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f3037e150]:
+                - link "Adobe" [ref=f3037e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f3037e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f3037e154]:
+              - listitem [ref=f3037e155]:
+                - link "개인정보처리방침" [ref=f3037e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f3037e157]:
+                - link "서비스 약관" [ref=f3037e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f3037e159]:
+                - link "쿠키 설정" [ref=f3037e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f3037e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f3037e164]:
+    
+  - button "Open Intercom Messenger" [ref=f3037e165] [cursor=pointer]:
+    - img [ref=f3037e167]
+    - generic:
+      - img

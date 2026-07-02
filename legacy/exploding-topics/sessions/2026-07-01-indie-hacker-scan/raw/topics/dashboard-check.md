@@ -1,0 +1,1097 @@
+- generic [active] [ref=f2322e1]:
+  - generic [ref=f2322e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2322e4]
+    - generic [ref=f2322e5]:
+      - main [ref=f2322e6]:
+        - generic [ref=f2322e8]:
+          - generic [ref=f2322e10]:
+            - generic [ref=f2322e11]:
+              - link "Go to Semrush home" [ref=f2322e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2322e13]
+              - navigation [ref=f2322e15]:
+                - link "My apps" [ref=f2322e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2322e18]: My apps
+                - link "Store" [ref=f2322e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2322e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2322e22]:
+              - link "Exploding Topics" [ref=f2322e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2322e25]: Exploding Topics
+            - generic [ref=f2322e26]:
+              - link "User manual" [ref=f2322e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2322e28]:
+                  - img
+                  - generic [ref=f2322e29]: User manual
+              - button "Send feedback" [ref=f2322e30] [cursor=pointer]:
+                - generic [ref=f2322e31]:
+                  - img
+                  - generic [ref=f2322e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2322e33] [cursor=pointer]:
+                - img [ref=f2322e35]
+          - iframe [ref=f2322e38]:
+            - generic [ref=f2323e81]:
+              - generic [ref=f2323e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2323e83]:
+                  - link [ref=f2323e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2323e85]
+                  - link "Dashboard" [ref=f2323e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2323e105]
+                    - generic [ref=f2323e109]: Dashboard
+                    - img [ref=f2323e110]
+                  - link "Trend Tracking" [ref=f2323e112] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2323e114]
+                    - generic [ref=f2323e122]: Trend Tracking
+                  - link "Trends Database" [ref=f2323e123] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2323e125]
+                    - generic [ref=f2323e130]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2323e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2323e133]
+                    - generic [ref=f2323e137]: TikTok Insights
+                    - generic [ref=f2323e138]: BETA
+                  - link "Trend Analysis" [ref=f2323e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2323e141]
+                    - generic [ref=f2323e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2323e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2323e148]
+                    - generic [ref=f2323e151]: Trending Startups
+                  - link "Trending Products" [ref=f2323e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2323e154]
+                    - generic [ref=f2323e161]: Trending Products
+                  - link "Meta Trends" [ref=f2323e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2323e164]
+                    - generic [ref=f2323e168]: Meta Trends
+                  - link "Reports Library" [ref=f2323e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2323e171]
+                    - generic [ref=f2323e178]: Reports Library
+                  - link "API Access" [ref=f2323e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2323e181]
+                    - generic [ref=f2323e185]: API Access
+              - generic [ref=f2323e186]:
+                - generic [ref=f2323e187]: Your Trend Dashboard
+                - generic [ref=f2323e188]:
+                  - generic [ref=f2323e189]:
+                    - generic [ref=f2323e191]:
+                      - generic [ref=f2323e192]:
+                        - img [ref=f2323e194]
+                        - generic [ref=f2323e199]: Recommended Trends
+                      - generic [ref=f2323e200]:
+                        - generic [ref=f2323e203] [cursor=pointer]:
+                          - generic [ref=f2323e204]: Categories
+                          - img [ref=f2323e205]
+                        - link "Browse Trends Database" [ref=f2323e207] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - generic [ref=f2323e210]:
+                      - generic [ref=f2323e211]:
+                        - link "Portable cold plunge 1.3K Volume +586% Growth + Track Topic" [ref=f2323e214] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/portable-cold-plunge
+                          - heading "Portable cold plunge" [level=3] [ref=f2323e215]
+                          - generic [ref=f2323e218]:
+                            - generic [ref=f2323e219]:
+                              - paragraph [ref=f2323e220]: 1.3K
+                              - paragraph [ref=f2323e221]: Volume
+                            - generic [ref=f2323e222]:
+                              - paragraph [ref=f2323e223]: +586%
+                              - paragraph [ref=f2323e224]: Growth
+                          - generic [ref=f2323e229]: + Track Topic
+                        - link "Plant chocolate protein p... 480 Volume +875% Growth + Track Topic" [ref=f2323e232] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/plant-chocolate-protein-powder
+                          - heading "Plant chocolate protein p..." [level=3] [ref=f2323e233]
+                          - generic [ref=f2323e236]:
+                            - generic [ref=f2323e237]:
+                              - paragraph [ref=f2323e238]: "480"
+                              - paragraph [ref=f2323e239]: Volume
+                            - generic [ref=f2323e240]:
+                              - paragraph [ref=f2323e241]: +875%
+                              - paragraph [ref=f2323e242]: Growth
+                          - generic [ref=f2323e247]: + Track Topic
+                        - link "Skin barrier cream 8.1K Volume +500% Growth + Track Topic" [ref=f2323e250] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/skin-barrier-cream
+                          - heading "Skin barrier cream" [level=3] [ref=f2323e251]
+                          - generic [ref=f2323e254]:
+                            - generic [ref=f2323e255]:
+                              - paragraph [ref=f2323e256]: 8.1K
+                              - paragraph [ref=f2323e257]: Volume
+                            - generic [ref=f2323e258]:
+                              - paragraph [ref=f2323e259]: +500%
+                              - paragraph [ref=f2323e260]: Growth
+                          - generic [ref=f2323e265]: + Track Topic
+                        - link "Slip skirt 22.2K Volume +740% Growth + Track Topic" [ref=f2323e268] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/slip-skirt-ZZKCLb56
+                          - heading "Slip skirt" [level=3] [ref=f2323e269]
+                          - generic [ref=f2323e272]:
+                            - generic [ref=f2323e273]:
+                              - paragraph [ref=f2323e274]: 22.2K
+                              - paragraph [ref=f2323e275]: Volume
+                            - generic [ref=f2323e276]:
+                              - paragraph [ref=f2323e277]: +740%
+                              - paragraph [ref=f2323e278]: Growth
+                          - generic [ref=f2323e283]: + Track Topic
+                        - link "AI Hub 33.1K Volume +589% Growth + Track Topic" [ref=f2323e286] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/ai-hub
+                          - heading "AI Hub" [level=3] [ref=f2323e287]
+                          - generic [ref=f2323e290]:
+                            - generic [ref=f2323e291]:
+                              - paragraph [ref=f2323e292]: 33.1K
+                              - paragraph [ref=f2323e293]: Volume
+                            - generic [ref=f2323e294]:
+                              - paragraph [ref=f2323e295]: +589%
+                              - paragraph [ref=f2323e296]: Growth
+                          - generic [ref=f2323e301]: + Track Topic
+                        - link "Laptop for ai 590 Volume +1200% Growth + Track Topic" [ref=f2323e304] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/laptop-for-ai
+                          - heading "Laptop for ai" [level=3] [ref=f2323e305]
+                          - generic [ref=f2323e308]:
+                            - generic [ref=f2323e309]:
+                              - paragraph [ref=f2323e310]: "590"
+                              - paragraph [ref=f2323e311]: Volume
+                            - generic [ref=f2323e312]:
+                              - paragraph [ref=f2323e313]: +1200%
+                              - paragraph [ref=f2323e314]: Growth
+                          - generic [ref=f2323e319]: + Track Topic
+                        - link "Portable sunscreen 1.9K Volume +2700% Growth + Track Topic" [ref=f2323e322] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/portable-sunscreen-fu8Xm6EZ
+                          - heading "Portable sunscreen" [level=3] [ref=f2323e323]
+                          - generic [ref=f2323e326]:
+                            - generic [ref=f2323e327]:
+                              - paragraph [ref=f2323e328]: 1.9K
+                              - paragraph [ref=f2323e329]: Volume
+                            - generic [ref=f2323e330]:
+                              - paragraph [ref=f2323e331]: +2700%
+                              - paragraph [ref=f2323e332]: Growth
+                          - generic [ref=f2323e337]: + Track Topic
+                        - link "Japanese floor mattress 40.5K Volume +479% Growth + Track Topic" [ref=f2323e340] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/japanese-floor-mattress
+                          - heading "Japanese floor mattress" [level=3] [ref=f2323e341]
+                          - generic [ref=f2323e344]:
+                            - generic [ref=f2323e345]:
+                              - paragraph [ref=f2323e346]: 40.5K
+                              - paragraph [ref=f2323e347]: Volume
+                            - generic [ref=f2323e348]:
+                              - paragraph [ref=f2323e349]: +479%
+                              - paragraph [ref=f2323e350]: Growth
+                          - generic [ref=f2323e355]: + Track Topic
+                        - link "Pilates ring 33.1K Volume +529% Growth + Track Topic" [ref=f2323e358] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/pilates-ring
+                          - heading "Pilates ring" [level=3] [ref=f2323e359]
+                          - generic [ref=f2323e362]:
+                            - generic [ref=f2323e363]:
+                              - paragraph [ref=f2323e364]: 33.1K
+                              - paragraph [ref=f2323e365]: Volume
+                            - generic [ref=f2323e366]:
+                              - paragraph [ref=f2323e367]: +529%
+                              - paragraph [ref=f2323e368]: Growth
+                          - generic [ref=f2323e373]: + Track Topic
+                        - link "zero-shot 8.1K Volume +643% Growth + Track Topic" [ref=f2323e376] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/zero-shot
+                          - heading "zero-shot" [level=3] [ref=f2323e377]
+                          - generic [ref=f2323e380]:
+                            - generic [ref=f2323e381]:
+                              - paragraph [ref=f2323e382]: 8.1K
+                              - paragraph [ref=f2323e383]: Volume
+                            - generic [ref=f2323e384]:
+                              - paragraph [ref=f2323e385]: +643%
+                              - paragraph [ref=f2323e386]: Growth
+                          - generic [ref=f2323e391]: + Track Topic
+                        - link "Ai model 110K Volume +833% Growth + Track Topic" [ref=f2323e394] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/ai-model
+                          - heading "Ai model" [level=3] [ref=f2323e395]
+                          - generic [ref=f2323e398]:
+                            - generic [ref=f2323e399]:
+                              - paragraph [ref=f2323e400]: 110K
+                              - paragraph [ref=f2323e401]: Volume
+                            - generic [ref=f2323e402]:
+                              - paragraph [ref=f2323e403]: +833%
+                              - paragraph [ref=f2323e404]: Growth
+                          - generic [ref=f2323e409]: + Track Topic
+                        - link "Ai coach 8.1K Volume +2100% Growth + Track Topic" [ref=f2323e412] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/topic/ai-coach
+                          - heading "Ai coach" [level=3] [ref=f2323e413]
+                          - generic [ref=f2323e416]:
+                            - generic [ref=f2323e417]:
+                              - paragraph [ref=f2323e418]: 8.1K
+                              - paragraph [ref=f2323e419]: Volume
+                            - generic [ref=f2323e420]:
+                              - paragraph [ref=f2323e421]: +2100%
+                              - paragraph [ref=f2323e422]: Growth
+                          - generic [ref=f2323e427]: + Track Topic
+                      - button "Previous" [ref=f2323e1468] [cursor=pointer]:
+                        - img [ref=f2323e1469]
+                      - button "Next" [ref=f2323e428] [cursor=pointer]:
+                        - img [ref=f2323e429]
+                  - generic [ref=f2323e433]:
+                    - generic [ref=f2323e435]:
+                      - generic [ref=f2323e436]:
+                        - img [ref=f2323e438]
+                        - generic [ref=f2323e446]: Topics You're Currently Tracking
+                      - generic [ref=f2323e447]:
+                        - generic [ref=f2323e450] [cursor=pointer]:
+                          - generic [ref=f2323e451]: All projects
+                          - img [ref=f2323e452]
+                        - link "View All Projects" [ref=f2323e454] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - generic [ref=f2323e456]:
+                      - heading "Add Topics To Your Project" [level=2] [ref=f2323e457]
+                      - paragraph [ref=f2323e458]: Use our growing Trends Database of 1.1M+ topics to easily find emerging trends in dozens of different industries.
+                      - button "Find Trends To Track" [ref=f2323e459] [cursor=pointer]
+                  - generic [ref=f2323e460]:
+                    - generic [ref=f2323e462]:
+                      - generic [ref=f2323e463]:
+                        - img [ref=f2323e465]
+                        - generic [ref=f2323e473]: Trending Products
+                      - link "View All Products" [ref=f2323e475] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - generic [ref=f2323e478]:
+                      - generic [ref=f2323e479]:
+                        - link "Depuffing wand $193.4k Avg. Revenue +8200% Growth + Track Topic" [ref=f2323e482] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/depuffing-wand
+                          - heading "Depuffing wand" [level=3] [ref=f2323e483]
+                          - generic [ref=f2323e484]:
+                            - img [ref=f2323e486]
+                            - generic [ref=f2323e488]:
+                              - generic [ref=f2323e489]:
+                                - paragraph [ref=f2323e490]: $193.4k
+                                - paragraph [ref=f2323e491]: Avg. Revenue
+                              - generic [ref=f2323e492]:
+                                - paragraph [ref=f2323e493]: +8200%
+                                - paragraph [ref=f2323e494]: Growth
+                          - generic [ref=f2323e499]: + Track Topic
+                        - link "Interactive pet camera $167.9k Avg. Revenue +99X+ Growth + Track Topic" [ref=f2323e502] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/interactive-pet-camera
+                          - heading "Interactive pet camera" [level=3] [ref=f2323e503]
+                          - generic [ref=f2323e504]:
+                            - img [ref=f2323e506]
+                            - generic [ref=f2323e508]:
+                              - generic [ref=f2323e509]:
+                                - paragraph [ref=f2323e510]: $167.9k
+                                - paragraph [ref=f2323e511]: Avg. Revenue
+                              - generic [ref=f2323e512]:
+                                - paragraph [ref=f2323e513]: +99X+
+                                - paragraph [ref=f2323e514]: Growth
+                          - generic [ref=f2323e519]: + Track Topic
+                        - link "AI dishwasher $55.5k Avg. Revenue +8100% Growth + Track Topic" [ref=f2323e522] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/ai-dishwasher
+                          - heading "AI dishwasher" [level=3] [ref=f2323e523]
+                          - generic [ref=f2323e524]:
+                            - img [ref=f2323e526]
+                            - generic [ref=f2323e528]:
+                              - generic [ref=f2323e529]:
+                                - paragraph [ref=f2323e530]: $55.5k
+                                - paragraph [ref=f2323e531]: Avg. Revenue
+                              - generic [ref=f2323e532]:
+                                - paragraph [ref=f2323e533]: +8100%
+                                - paragraph [ref=f2323e534]: Growth
+                          - generic [ref=f2323e539]: + Track Topic
+                        - link "AI Air Fryer $330.28 Avg. Revenue +8800% Growth + Track Topic" [ref=f2323e542] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/ai-air-fryer
+                          - heading "AI Air Fryer" [level=3] [ref=f2323e543]
+                          - generic [ref=f2323e544]:
+                            - img [ref=f2323e546]
+                            - generic [ref=f2323e548]:
+                              - generic [ref=f2323e549]:
+                                - paragraph [ref=f2323e550]: $330.28
+                                - paragraph [ref=f2323e551]: Avg. Revenue
+                              - generic [ref=f2323e552]:
+                                - paragraph [ref=f2323e553]: +8800%
+                                - paragraph [ref=f2323e554]: Growth
+                          - generic [ref=f2323e559]: + Track Topic
+                        - link "Tallow body lotion $178.4k Avg. Revenue +99X+ Growth + Track Topic" [ref=f2323e562] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/tallow-body-lotion
+                          - heading "Tallow body lotion" [level=3] [ref=f2323e563]
+                          - generic [ref=f2323e564]:
+                            - img [ref=f2323e566]
+                            - generic [ref=f2323e568]:
+                              - generic [ref=f2323e569]:
+                                - paragraph [ref=f2323e570]: $178.4k
+                                - paragraph [ref=f2323e571]: Avg. Revenue
+                              - generic [ref=f2323e572]:
+                                - paragraph [ref=f2323e573]: +99X+
+                                - paragraph [ref=f2323e574]: Growth
+                          - generic [ref=f2323e579]: + Track Topic
+                        - link "Fino hair mask $329.4k Avg. Revenue +8900% Growth + Track Topic" [ref=f2323e582] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/fino-hair-mask-Fx4SEsPQ
+                          - heading "Fino hair mask" [level=3] [ref=f2323e583]
+                          - generic [ref=f2323e584]:
+                            - img [ref=f2323e586]
+                            - generic [ref=f2323e588]:
+                              - generic [ref=f2323e589]:
+                                - paragraph [ref=f2323e590]: $329.4k
+                                - paragraph [ref=f2323e591]: Avg. Revenue
+                              - generic [ref=f2323e592]:
+                                - paragraph [ref=f2323e593]: +8900%
+                                - paragraph [ref=f2323e594]: Growth
+                          - generic [ref=f2323e599]: + Track Topic
+                        - link "Tallow body wash $239.6k Avg. Revenue +9400% Growth + Track Topic" [ref=f2323e602] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/tallow-body-wash
+                          - heading "Tallow body wash" [level=3] [ref=f2323e603]
+                          - generic [ref=f2323e604]:
+                            - img [ref=f2323e606]
+                            - generic [ref=f2323e608]:
+                              - generic [ref=f2323e609]:
+                                - paragraph [ref=f2323e610]: $239.6k
+                                - paragraph [ref=f2323e611]: Avg. Revenue
+                              - generic [ref=f2323e612]:
+                                - paragraph [ref=f2323e613]: +9400%
+                                - paragraph [ref=f2323e614]: Growth
+                          - generic [ref=f2323e619]: + Track Topic
+                        - link "Breathing training device $18.7k Avg. Revenue +8100% Growth + Track Topic" [ref=f2323e622] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/breathing-training-device
+                          - heading "Breathing training device" [level=3] [ref=f2323e623]
+                          - generic [ref=f2323e624]:
+                            - img [ref=f2323e626]
+                            - generic [ref=f2323e628]:
+                              - generic [ref=f2323e629]:
+                                - paragraph [ref=f2323e630]: $18.7k
+                                - paragraph [ref=f2323e631]: Avg. Revenue
+                              - generic [ref=f2323e632]:
+                                - paragraph [ref=f2323e633]: +8100%
+                                - paragraph [ref=f2323e634]: Growth
+                          - generic [ref=f2323e639]: + Track Topic
+                        - link "Jelly bra $785.1k Avg. Revenue +7700% Growth + Track Topic" [ref=f2323e642] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/jelly-bra
+                          - heading "Jelly bra" [level=3] [ref=f2323e643]
+                          - generic [ref=f2323e644]:
+                            - img [ref=f2323e646]
+                            - generic [ref=f2323e648]:
+                              - generic [ref=f2323e649]:
+                                - paragraph [ref=f2323e650]: $785.1k
+                                - paragraph [ref=f2323e651]: Avg. Revenue
+                              - generic [ref=f2323e652]:
+                                - paragraph [ref=f2323e653]: +7700%
+                                - paragraph [ref=f2323e654]: Growth
+                          - generic [ref=f2323e659]: + Track Topic
+                        - link "Pdrn essence $397.4k Avg. Revenue +9200% Growth + Track Topic" [ref=f2323e662] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/pdrn-essence-PWDmFEPo
+                          - heading "Pdrn essence" [level=3] [ref=f2323e663]
+                          - generic [ref=f2323e664]:
+                            - img [ref=f2323e666]
+                            - generic [ref=f2323e668]:
+                              - generic [ref=f2323e669]:
+                                - paragraph [ref=f2323e670]: $397.4k
+                                - paragraph [ref=f2323e671]: Avg. Revenue
+                              - generic [ref=f2323e672]:
+                                - paragraph [ref=f2323e673]: +9200%
+                                - paragraph [ref=f2323e674]: Growth
+                          - generic [ref=f2323e679]: + Track Topic
+                        - link "XR glasses $2.5k Avg. Revenue +9200% Growth + Track Topic" [ref=f2323e682] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/xr-glasses
+                          - heading "XR glasses" [level=3] [ref=f2323e683]
+                          - generic [ref=f2323e684]:
+                            - img [ref=f2323e686]
+                            - generic [ref=f2323e688]:
+                              - generic [ref=f2323e689]:
+                                - paragraph [ref=f2323e690]: $2.5k
+                                - paragraph [ref=f2323e691]: Avg. Revenue
+                              - generic [ref=f2323e692]:
+                                - paragraph [ref=f2323e693]: +9200%
+                                - paragraph [ref=f2323e694]: Growth
+                          - generic [ref=f2323e699]: + Track Topic
+                        - link "Nano hydroxyapatite toothpaste $472.7k Avg. Revenue +99X+ Growth + Track Topic" [ref=f2323e702] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/product/nano-hydroxyapatite-toothpaste-1-MykKNS55
+                          - heading "Nano hydroxyapatite toothpaste" [level=3] [ref=f2323e703]
+                          - generic [ref=f2323e704]:
+                            - img [ref=f2323e706]
+                            - generic [ref=f2323e708]:
+                              - generic [ref=f2323e709]:
+                                - paragraph [ref=f2323e710]: $472.7k
+                                - paragraph [ref=f2323e711]: Avg. Revenue
+                              - generic [ref=f2323e712]:
+                                - paragraph [ref=f2323e713]: +99X+
+                                - paragraph [ref=f2323e714]: Growth
+                          - generic [ref=f2323e719]: + Track Topic
+                      - button "Previous" [ref=f2323e1471] [cursor=pointer]:
+                        - img [ref=f2323e1472]
+                      - button "Next" [ref=f2323e720] [cursor=pointer]:
+                        - img [ref=f2323e721]
+                  - generic [ref=f2323e725]:
+                    - generic [ref=f2323e727]:
+                      - generic [ref=f2323e728]:
+                        - img [ref=f2323e730]
+                        - generic [ref=f2323e733]: TikTok Insights
+                      - link "View All TikTok Insights" [ref=f2323e735] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - table [ref=f2323e740] [cursor=pointer]:
+                      - rowgroup [ref=f2323e741]:
+                        - row "Topic TikTok Views Total Views TikTok Posts Total Posts" [ref=f2323e742]:
+                          - columnheader "Topic" [ref=f2323e743]
+                          - columnheader "TikTok Views" [ref=f2323e744]
+                          - columnheader "Total Views" [ref=f2323e745]:
+                            - generic [ref=f2323e746]: Total Views
+                          - columnheader "TikTok Posts" [ref=f2323e747]:
+                            - generic [ref=f2323e748]: TikTok Posts
+                          - columnheader "Total Posts" [ref=f2323e749]:
+                            - generic [ref=f2323e750]: Total Posts
+                      - rowgroup [ref=f2323e751]:
+                        - row "Beef tallow balm Beef tallow balm A skincare product derived from rendered beef fat, known for its moisturizing properties. It serves as a natural alternative to commercial lotions and creams, being rich in vitamins A, D, E, and K, and closely resembling the natural oils found in human skin. This balm is particularly favored by individuals seeking natural skincare solutions, especially those with sensitive skin or a preference for products without synthetic ingredients. Past 12 months 8.7M Past 30 days +17.6K% vs. prev 30 days Past 12 months 19 Past 30 days +50% vs. prev 30 days" [ref=f2323e752]:
+                          - cell "Beef tallow balm Beef tallow balm A skincare product derived from rendered beef fat, known for its moisturizing properties. It serves as a natural alternative to commercial lotions and creams, being rich in vitamins A, D, E, and K, and closely resembling the natural oils found in human skin. This balm is particularly favored by individuals seeking natural skincare solutions, especially those with sensitive skin or a preference for products without synthetic ingredients." [ref=f2323e753]:
+                            - generic [ref=f2323e754]:
+                              - img "Beef tallow balm" [ref=f2323e757]
+                              - generic [ref=f2323e758]:
+                                - generic [ref=f2323e759]: Beef tallow balm
+                                - generic [ref=f2323e760]: A skincare product derived from rendered beef fat, known for its moisturizing properties. It serves as a natural alternative to commercial lotions and creams, being rich in vitamins A, D, E, and K, and closely resembling the natural oils found in human skin. This balm is particularly favored by individuals seeking natural skincare solutions, especially those with sensitive skin or a preference for products without synthetic ingredients.
+                          - cell "Past 12 months" [ref=f2323e761]:
+                            - generic [ref=f2323e777]: Past 12 months
+                          - cell "8.7M Past 30 days +17.6K% vs. prev 30 days" [ref=f2323e778]:
+                            - generic [ref=f2323e779]:
+                              - generic [ref=f2323e780]: 8.7M
+                              - generic [ref=f2323e781]: Past 30 days
+                              - generic [ref=f2323e782]: +17.6K%
+                              - generic [ref=f2323e783]: vs. prev 30 days
+                          - cell "Past 12 months" [ref=f2323e784]:
+                            - generic [ref=f2323e800]: Past 12 months
+                          - cell "19 Past 30 days +50% vs. prev 30 days" [ref=f2323e801]:
+                            - generic [ref=f2323e802]:
+                              - generic [ref=f2323e803]: "19"
+                              - generic [ref=f2323e804]: Past 30 days
+                              - generic [ref=f2323e805]: +50%
+                              - generic [ref=f2323e806]: vs. prev 30 days
+                          - link [ref=f2323e807]:
+                            - /url: https://semrush.com/app/exploding-topics/product/beef-tallow-balm-yu9cQBbQ
+                        - row "Barrier moisturizer Barrier moisturizer Skincare products designed to protect and repair the skin's natural barrier. They are often used to help with conditions like dry skin, eczema, or other forms of dermatitis by locking in moisture and protecting the skin from environmental stressors. These moisturizers are beneficial for individuals with compromised skin barriers seeking to maintain skin hydration and health. Past 12 months 124.4M Past 30 days +3.9K% vs. prev 30 days Past 12 months 43 Past 30 days +54% vs. prev 30 days" [ref=f2323e808]:
+                          - cell "Barrier moisturizer Barrier moisturizer Skincare products designed to protect and repair the skin's natural barrier. They are often used to help with conditions like dry skin, eczema, or other forms of dermatitis by locking in moisture and protecting the skin from environmental stressors. These moisturizers are beneficial for individuals with compromised skin barriers seeking to maintain skin hydration and health." [ref=f2323e809]:
+                            - generic [ref=f2323e810]:
+                              - img "Barrier moisturizer" [ref=f2323e813]
+                              - generic [ref=f2323e814]:
+                                - generic [ref=f2323e815]: Barrier moisturizer
+                                - generic [ref=f2323e816]: Skincare products designed to protect and repair the skin's natural barrier. They are often used to help with conditions like dry skin, eczema, or other forms of dermatitis by locking in moisture and protecting the skin from environmental stressors. These moisturizers are beneficial for individuals with compromised skin barriers seeking to maintain skin hydration and health.
+                          - cell "Past 12 months" [ref=f2323e817]:
+                            - generic [ref=f2323e833]: Past 12 months
+                          - cell "124.4M Past 30 days +3.9K% vs. prev 30 days" [ref=f2323e834]:
+                            - generic [ref=f2323e835]:
+                              - generic [ref=f2323e836]: 124.4M
+                              - generic [ref=f2323e837]: Past 30 days
+                              - generic [ref=f2323e838]: +3.9K%
+                              - generic [ref=f2323e839]: vs. prev 30 days
+                          - cell "Past 12 months" [ref=f2323e840]:
+                            - generic [ref=f2323e856]: Past 12 months
+                          - cell "43 Past 30 days +54% vs. prev 30 days" [ref=f2323e857]:
+                            - generic [ref=f2323e858]:
+                              - generic [ref=f2323e859]: "43"
+                              - generic [ref=f2323e860]: Past 30 days
+                              - generic [ref=f2323e861]: +54%
+                              - generic [ref=f2323e862]: vs. prev 30 days
+                          - link [ref=f2323e863]:
+                            - /url: https://semrush.com/app/exploding-topics/product/barrier-moisturizer
+                        - row "B12 gummies B12 gummies B12 gummies are a dietary supplement designed to provide a convenient and palatable way to intake Vitamin B12, which is essential for energy metabolism and maintaining overall energy levels. These gummies are available in various flavors and dosages, with popular brands including Nature Made and Vitafusion, and are generally well-reviewed for their taste and effectiveness. B12 gummies are particularly beneficial for individuals who have difficulty swallowing pills or need to boost their Vitamin B12 intake due to dietary restrictions or deficiencies. Past 12 months 11.5M Past 30 days +2.8K% vs. prev 30 days Past 12 months 16 Past 30 days -45% vs. prev 30 days" [ref=f2323e864]:
+                          - cell "B12 gummies B12 gummies B12 gummies are a dietary supplement designed to provide a convenient and palatable way to intake Vitamin B12, which is essential for energy metabolism and maintaining overall energy levels. These gummies are available in various flavors and dosages, with popular brands including Nature Made and Vitafusion, and are generally well-reviewed for their taste and effectiveness. B12 gummies are particularly beneficial for individuals who have difficulty swallowing pills or need to boost their Vitamin B12 intake due to dietary restrictions or deficiencies." [ref=f2323e865]:
+                            - generic [ref=f2323e866]:
+                              - img "B12 gummies" [ref=f2323e869]
+                              - generic [ref=f2323e870]:
+                                - generic [ref=f2323e871]: B12 gummies
+                                - generic [ref=f2323e872]: B12 gummies are a dietary supplement designed to provide a convenient and palatable way to intake Vitamin B12, which is essential for energy metabolism and maintaining overall energy levels. These gummies are available in various flavors and dosages, with popular brands including Nature Made and Vitafusion, and are generally well-reviewed for their taste and effectiveness. B12 gummies are particularly beneficial for individuals who have difficulty swallowing pills or need to boost their Vitamin B12 intake due to dietary restrictions or deficiencies.
+                          - cell "Past 12 months" [ref=f2323e873]:
+                            - generic [ref=f2323e889]: Past 12 months
+                          - cell "11.5M Past 30 days +2.8K% vs. prev 30 days" [ref=f2323e890]:
+                            - generic [ref=f2323e891]:
+                              - generic [ref=f2323e892]: 11.5M
+                              - generic [ref=f2323e893]: Past 30 days
+                              - generic [ref=f2323e894]: +2.8K%
+                              - generic [ref=f2323e895]: vs. prev 30 days
+                          - cell "Past 12 months" [ref=f2323e896]:
+                            - generic [ref=f2323e912]: Past 12 months
+                          - cell "16 Past 30 days -45% vs. prev 30 days" [ref=f2323e913]:
+                            - generic [ref=f2323e914]:
+                              - generic [ref=f2323e915]: "16"
+                              - generic [ref=f2323e916]: Past 30 days
+                              - generic [ref=f2323e917]: "-45%"
+                              - generic [ref=f2323e918]: vs. prev 30 days
+                          - link [ref=f2323e919]:
+                            - /url: https://semrush.com/app/exploding-topics/product/b12-gummies
+                  - generic [ref=f2323e920]:
+                    - generic [ref=f2323e922]:
+                      - generic [ref=f2323e923]:
+                        - img [ref=f2323e925]
+                        - generic [ref=f2323e929]: Trending Startups
+                      - link "View All Startups" [ref=f2323e931] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - generic [ref=f2323e934]:
+                      - generic [ref=f2323e935]:
+                        - link "Sardine ai $170M Funding +99X+ Growth + Track Topic" [ref=f2323e938] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/sardine-ai
+                          - heading "Sardine ai" [level=3] [ref=f2323e939]
+                          - generic [ref=f2323e940]:
+                            - img [ref=f2323e942]
+                            - generic [ref=f2323e944]:
+                              - generic [ref=f2323e945]:
+                                - paragraph [ref=f2323e946]: $170M
+                                - paragraph [ref=f2323e947]: Funding
+                              - generic [ref=f2323e948]:
+                                - paragraph [ref=f2323e949]: +99X+
+                                - paragraph [ref=f2323e950]: Growth
+                          - generic [ref=f2323e955]: + Track Topic
+                        - link "Cyera $1.7B Funding +9700% Growth + Track Topic" [ref=f2323e958] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/cyera
+                          - heading "Cyera" [level=3] [ref=f2323e959]
+                          - generic [ref=f2323e960]:
+                            - img [ref=f2323e962]
+                            - generic [ref=f2323e964]:
+                              - generic [ref=f2323e965]:
+                                - paragraph [ref=f2323e966]: $1.7B
+                                - paragraph [ref=f2323e967]: Funding
+                              - generic [ref=f2323e968]:
+                                - paragraph [ref=f2323e969]: +9700%
+                                - paragraph [ref=f2323e970]: Growth
+                          - generic [ref=f2323e975]: + Track Topic
+                        - link "Partiful $20M Funding +99X+ Growth + Track Topic" [ref=f2323e978] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/partiful
+                          - heading "Partiful" [level=3] [ref=f2323e979]
+                          - generic [ref=f2323e980]:
+                            - img [ref=f2323e982]
+                            - generic [ref=f2323e984]:
+                              - generic [ref=f2323e985]:
+                                - paragraph [ref=f2323e986]: $20M
+                                - paragraph [ref=f2323e987]: Funding
+                              - generic [ref=f2323e988]:
+                                - paragraph [ref=f2323e989]: +99X+
+                                - paragraph [ref=f2323e990]: Growth
+                          - generic [ref=f2323e995]: + Track Topic
+                        - link "AIApply $547.5K Funding +99X+ Growth + Track Topic" [ref=f2323e998] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/aiapply
+                          - heading "AIApply" [level=3] [ref=f2323e999]
+                          - generic [ref=f2323e1000]:
+                            - img [ref=f2323e1002]
+                            - generic [ref=f2323e1004]:
+                              - generic [ref=f2323e1005]:
+                                - paragraph [ref=f2323e1006]: $547.5K
+                                - paragraph [ref=f2323e1007]: Funding
+                              - generic [ref=f2323e1008]:
+                                - paragraph [ref=f2323e1009]: +99X+
+                                - paragraph [ref=f2323e1010]: Growth
+                          - generic [ref=f2323e1015]: + Track Topic
+                        - link "Eulerity $2.6M Funding +99X+ Growth + Track Topic" [ref=f2323e1018] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/eulerity
+                          - heading "Eulerity" [level=3] [ref=f2323e1019]
+                          - generic [ref=f2323e1020]:
+                            - img [ref=f2323e1022]
+                            - generic [ref=f2323e1024]:
+                              - generic [ref=f2323e1025]:
+                                - paragraph [ref=f2323e1026]: $2.6M
+                                - paragraph [ref=f2323e1027]: Funding
+                              - generic [ref=f2323e1028]:
+                                - paragraph [ref=f2323e1029]: +99X+
+                                - paragraph [ref=f2323e1030]: Growth
+                          - generic [ref=f2323e1035]: + Track Topic
+                        - link "workwhile $16.5M Funding +9400% Growth + Track Topic" [ref=f2323e1038] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/workwhile
+                          - heading "workwhile" [level=3] [ref=f2323e1039]
+                          - generic [ref=f2323e1040]:
+                            - img [ref=f2323e1042]
+                            - generic [ref=f2323e1044]:
+                              - generic [ref=f2323e1045]:
+                                - paragraph [ref=f2323e1046]: $16.5M
+                                - paragraph [ref=f2323e1047]: Funding
+                              - generic [ref=f2323e1048]:
+                                - paragraph [ref=f2323e1049]: +9400%
+                                - paragraph [ref=f2323e1050]: Growth
+                          - generic [ref=f2323e1055]: + Track Topic
+                        - link "Browserbase $67.5M Funding +99X+ Growth + Track Topic" [ref=f2323e1058] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/browserbase
+                          - heading "Browserbase" [level=3] [ref=f2323e1059]
+                          - generic [ref=f2323e1060]:
+                            - img [ref=f2323e1062]
+                            - generic [ref=f2323e1064]:
+                              - generic [ref=f2323e1065]:
+                                - paragraph [ref=f2323e1066]: $67.5M
+                                - paragraph [ref=f2323e1067]: Funding
+                              - generic [ref=f2323e1068]:
+                                - paragraph [ref=f2323e1069]: +99X+
+                                - paragraph [ref=f2323e1070]: Growth
+                          - generic [ref=f2323e1075]: + Track Topic
+                        - link "Vanceai Undisclosed Funding +99X+ Growth + Track Topic" [ref=f2323e1078] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/vanceai
+                          - heading "Vanceai" [level=3] [ref=f2323e1079]
+                          - generic [ref=f2323e1080]:
+                            - img [ref=f2323e1082]
+                            - generic [ref=f2323e1084]:
+                              - generic [ref=f2323e1085]:
+                                - paragraph [ref=f2323e1086]: Undisclosed
+                                - paragraph [ref=f2323e1087]: Funding
+                              - generic [ref=f2323e1088]:
+                                - paragraph [ref=f2323e1089]: +99X+
+                                - paragraph [ref=f2323e1090]: Growth
+                          - generic [ref=f2323e1095]: + Track Topic
+                        - link "Petfolk $151M Funding +9700% Growth + Track Topic" [ref=f2323e1098] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/petfolk
+                          - heading "Petfolk" [level=3] [ref=f2323e1099]
+                          - generic [ref=f2323e1100]:
+                            - img [ref=f2323e1102]
+                            - generic [ref=f2323e1104]:
+                              - generic [ref=f2323e1105]:
+                                - paragraph [ref=f2323e1106]: $151M
+                                - paragraph [ref=f2323e1107]: Funding
+                              - generic [ref=f2323e1108]:
+                                - paragraph [ref=f2323e1109]: +9700%
+                                - paragraph [ref=f2323e1110]: Growth
+                          - generic [ref=f2323e1115]: + Track Topic
+                        - link "Nevermined $7M Funding +99X+ Growth + Track Topic" [ref=f2323e1118] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/nevermined-cfzHcZ7g
+                          - heading "Nevermined" [level=3] [ref=f2323e1119]
+                          - generic [ref=f2323e1120]:
+                            - img [ref=f2323e1122]
+                            - generic [ref=f2323e1124]:
+                              - generic [ref=f2323e1125]:
+                                - paragraph [ref=f2323e1126]: $7M
+                                - paragraph [ref=f2323e1127]: Funding
+                              - generic [ref=f2323e1128]:
+                                - paragraph [ref=f2323e1129]: +99X+
+                                - paragraph [ref=f2323e1130]: Growth
+                          - generic [ref=f2323e1135]: + Track Topic
+                        - link "Composio $29M Funding +99X+ Growth + Track Topic" [ref=f2323e1138] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/composio-d2byejT5
+                          - heading "Composio" [level=3] [ref=f2323e1139]
+                          - generic [ref=f2323e1140]:
+                            - img [ref=f2323e1142]
+                            - generic [ref=f2323e1144]:
+                              - generic [ref=f2323e1145]:
+                                - paragraph [ref=f2323e1146]: $29M
+                                - paragraph [ref=f2323e1147]: Funding
+                              - generic [ref=f2323e1148]:
+                                - paragraph [ref=f2323e1149]: +99X+
+                                - paragraph [ref=f2323e1150]: Growth
+                          - generic [ref=f2323e1155]: + Track Topic
+                        - link "Detectify AB $42M Funding +99X+ Growth + Track Topic" [ref=f2323e1158] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/startup/detectify-ab
+                          - heading "Detectify AB" [level=3] [ref=f2323e1159]
+                          - generic [ref=f2323e1160]:
+                            - img [ref=f2323e1162]
+                            - generic [ref=f2323e1164]:
+                              - generic [ref=f2323e1165]:
+                                - paragraph [ref=f2323e1166]: $42M
+                                - paragraph [ref=f2323e1167]: Funding
+                              - generic [ref=f2323e1168]:
+                                - paragraph [ref=f2323e1169]: +99X+
+                                - paragraph [ref=f2323e1170]: Growth
+                          - generic [ref=f2323e1175]: + Track Topic
+                      - button "Previous" [ref=f2323e1474] [cursor=pointer]:
+                        - img [ref=f2323e1475]
+                      - button "Next" [ref=f2323e1176] [cursor=pointer]:
+                        - img [ref=f2323e1177]
+                  - generic [ref=f2323e1181]:
+                    - generic [ref=f2323e1183]:
+                      - generic [ref=f2323e1184]:
+                        - img [ref=f2323e1186]
+                        - generic [ref=f2323e1194]: Latest Trend Reports
+                      - link "View All Reports" [ref=f2323e1196] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - generic [ref=f2323e1198]:
+                      - generic [ref=f2323e1199]:
+                        - heading "30 Jun 2026" [level=5] [ref=f2323e1200]
+                        - generic [ref=f2323e1201]:
+                          - generic [ref=f2323e1202]:
+                            - img [ref=f2323e1203]
+                            - paragraph [ref=f2323e1205]: Panthalassa
+                          - generic [ref=f2323e1206]:
+                            - img [ref=f2323e1207]
+                            - paragraph [ref=f2323e1209]: Seeq
+                          - generic [ref=f2323e1210]:
+                            - img [ref=f2323e1211]
+                            - paragraph [ref=f2323e1213]: Exosome Hair Treatment
+                          - generic [ref=f2323e1214]:
+                            - img [ref=f2323e1215]
+                            - paragraph [ref=f2323e1217]: Hojicha Powder
+                        - generic [ref=f2323e1218]:
+                          - text: Read Report
+                          - img [ref=f2323e1219]
+                        - link [ref=f2323e1221] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/reports/30-jun-2026-Gy8BH2
+                      - generic [ref=f2323e1222]:
+                        - heading "23 Jun 2026" [level=5] [ref=f2323e1223]
+                        - generic [ref=f2323e1224]:
+                          - generic [ref=f2323e1225]:
+                            - img [ref=f2323e1226]
+                            - paragraph [ref=f2323e1228]: Path Robotics
+                          - generic [ref=f2323e1229]:
+                            - img [ref=f2323e1230]
+                            - paragraph [ref=f2323e1232]: Joyburst
+                          - generic [ref=f2323e1233]:
+                            - img [ref=f2323e1234]
+                            - paragraph [ref=f2323e1236]: Nitric Oxide Gummies
+                          - generic [ref=f2323e1237]:
+                            - img [ref=f2323e1238]
+                            - paragraph [ref=f2323e1240]: Portable Sauna
+                        - generic [ref=f2323e1241]:
+                          - text: Read Report
+                          - img [ref=f2323e1242]
+                        - link [ref=f2323e1244] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/reports/23-jun-2026-MJWF6D
+                      - generic [ref=f2323e1245]:
+                        - heading "16 Jun 2026" [level=5] [ref=f2323e1246]
+                        - generic [ref=f2323e1247]:
+                          - generic [ref=f2323e1248]:
+                            - img [ref=f2323e1249]
+                            - paragraph [ref=f2323e1251]: Zeffy
+                          - generic [ref=f2323e1252]:
+                            - img [ref=f2323e1253]
+                            - paragraph [ref=f2323e1255]: InStride Health
+                          - generic [ref=f2323e1256]:
+                            - img [ref=f2323e1257]
+                            - paragraph [ref=f2323e1259]: Twister Arm Trainer
+                          - generic [ref=f2323e1260]:
+                            - img [ref=f2323e1261]
+                            - paragraph [ref=f2323e1263]: Matcha Perfume
+                        - generic [ref=f2323e1264]:
+                          - text: Read Report
+                          - img [ref=f2323e1265]
+                        - link [ref=f2323e1267] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/reports/16-jun-2026-rrgfR2
+                      - generic [ref=f2323e1268]:
+                        - heading "09 Jun 2026" [level=5] [ref=f2323e1269]
+                        - generic [ref=f2323e1270]:
+                          - generic [ref=f2323e1271]:
+                            - img [ref=f2323e1272]
+                            - paragraph [ref=f2323e1274]: Upsolve
+                          - generic [ref=f2323e1275]:
+                            - img [ref=f2323e1276]
+                            - paragraph [ref=f2323e1278]: Beyond Aero
+                          - generic [ref=f2323e1279]:
+                            - img [ref=f2323e1280]
+                            - paragraph [ref=f2323e1282]: Silicon Photonics
+                          - generic [ref=f2323e1283]:
+                            - img [ref=f2323e1284]
+                            - paragraph [ref=f2323e1286]: SS-31
+                        - generic [ref=f2323e1287]:
+                          - text: Read Report
+                          - img [ref=f2323e1288]
+                        - link [ref=f2323e1290] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/reports/9-jun-2026--HgF2WL
+                      - generic [ref=f2323e1291]:
+                        - heading "02 Jun 2026" [level=5] [ref=f2323e1292]
+                        - generic [ref=f2323e1293]:
+                          - generic [ref=f2323e1294]:
+                            - img [ref=f2323e1295]
+                            - paragraph [ref=f2323e1297]: Haraz Coffee
+                          - generic [ref=f2323e1298]:
+                            - img [ref=f2323e1299]
+                            - paragraph [ref=f2323e1301]: Phoenix Tailings
+                          - generic [ref=f2323e1302]:
+                            - img [ref=f2323e1303]
+                            - paragraph [ref=f2323e1305]: Smart Pet Water Fountain
+                          - generic [ref=f2323e1306]:
+                            - img [ref=f2323e1307]
+                            - paragraph [ref=f2323e1309]: Prompt Injection
+                        - generic [ref=f2323e1310]:
+                          - text: Read Report
+                          - img [ref=f2323e1311]
+                        - link [ref=f2323e1313] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/reports/2-jun-2026--948EjE
+                      - generic [ref=f2323e1314]:
+                        - heading "26 May 2026" [level=5] [ref=f2323e1315]
+                        - generic [ref=f2323e1316]:
+                          - generic [ref=f2323e1317]:
+                            - img [ref=f2323e1318]
+                            - paragraph [ref=f2323e1320]: Interlune
+                          - generic [ref=f2323e1321]:
+                            - img [ref=f2323e1322]
+                            - paragraph [ref=f2323e1324]: Pomelo Care
+                          - generic [ref=f2323e1325]:
+                            - img [ref=f2323e1326]
+                            - paragraph [ref=f2323e1328]: Vagus Nerve Stimulator
+                          - generic [ref=f2323e1329]:
+                            - img [ref=f2323e1330]
+                            - paragraph [ref=f2323e1332]: Coconut Cologne
+                        - generic [ref=f2323e1333]:
+                          - text: Read Report
+                          - img [ref=f2323e1334]
+                        - link [ref=f2323e1336] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/reports/26-may-2026-KJyQeb
+                      - generic [ref=f2323e1337]:
+                        - heading "19 May 2026" [level=5] [ref=f2323e1338]
+                        - generic [ref=f2323e1339]:
+                          - generic [ref=f2323e1340]:
+                            - img [ref=f2323e1341]
+                            - paragraph [ref=f2323e1343]: Fable Pets
+                          - generic [ref=f2323e1344]:
+                            - img [ref=f2323e1345]
+                            - paragraph [ref=f2323e1347]: Numbuzin
+                          - generic [ref=f2323e1348]:
+                            - img [ref=f2323e1349]
+                            - paragraph [ref=f2323e1351]: Mini Inkless Printer
+                          - generic [ref=f2323e1352]:
+                            - img [ref=f2323e1353]
+                            - paragraph [ref=f2323e1355]: Cross-Legged Desk Chair
+                        - generic [ref=f2323e1356]:
+                          - text: Read Report
+                          - img [ref=f2323e1357]
+                        - link [ref=f2323e1359] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/reports/19-may-2026-MLq3Qf
+                      - generic [ref=f2323e1360]:
+                        - heading "12 May 2026" [level=5] [ref=f2323e1361]
+                        - generic [ref=f2323e1362]:
+                          - generic [ref=f2323e1363]:
+                            - img [ref=f2323e1364]
+                            - paragraph [ref=f2323e1366]: Voltify
+                          - generic [ref=f2323e1367]:
+                            - img [ref=f2323e1368]
+                            - paragraph [ref=f2323e1370]: Observe.AI
+                          - generic [ref=f2323e1371]:
+                            - img [ref=f2323e1372]
+                            - paragraph [ref=f2323e1374]: Behind the Meter
+                          - generic [ref=f2323e1375]:
+                            - img [ref=f2323e1376]
+                            - paragraph [ref=f2323e1378]: Glass Air Fryer
+                        - generic [ref=f2323e1379]:
+                          - text: Read Report
+                          - img [ref=f2323e1380]
+                        - link [ref=f2323e1382] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/reports/12-may-2026-TYMhAp
+                  - generic [ref=f2323e1383]:
+                    - generic [ref=f2323e1385]:
+                      - generic [ref=f2323e1386]:
+                        - img [ref=f2323e1388]
+                        - generic [ref=f2323e1392]: Popular Meta Trends
+                      - link "View All Meta Trends" [ref=f2323e1394] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - generic [ref=f2323e1395]:
+                      - link "Holiday Tech Gifts View Analysis" [ref=f2323e1397] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/holiday-tech-gifts
+                        - generic [ref=f2323e1398]:
+                          - heading "Holiday Tech Gifts" [level=5] [ref=f2323e1399]
+                          - generic [ref=f2323e1400]:
+                            - text: View Analysis
+                            - img [ref=f2323e1401]
+                      - link "Futuristic Home Products View Analysis" [ref=f2323e1404] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/futuristic-home-products
+                        - generic [ref=f2323e1405]:
+                          - heading "Futuristic Home Products" [level=5] [ref=f2323e1406]
+                          - generic [ref=f2323e1407]:
+                            - text: View Analysis
+                            - img [ref=f2323e1408]
+                      - link "Next Gen Face Care View Analysis" [ref=f2323e1411] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-face-care
+                        - generic [ref=f2323e1412]:
+                          - heading "Next Gen Face Care" [level=5] [ref=f2323e1413]
+                          - generic [ref=f2323e1414]:
+                            - text: View Analysis
+                            - img [ref=f2323e1415]
+                      - link "Everything is AI View Analysis" [ref=f2323e1418] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/everything-is-ai
+                        - generic [ref=f2323e1419]:
+                          - heading "Everything is AI" [level=5] [ref=f2323e1420]
+                          - generic [ref=f2323e1421]:
+                            - text: View Analysis
+                            - img [ref=f2323e1422]
+                      - link "AI Marketing Tools View Analysis" [ref=f2323e1425] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-marketing-tools
+                        - generic [ref=f2323e1426]:
+                          - heading "AI Marketing Tools" [level=5] [ref=f2323e1427]
+                          - generic [ref=f2323e1428]:
+                            - text: View Analysis
+                            - img [ref=f2323e1429]
+                      - link "AI Infused Products View Analysis" [ref=f2323e1432] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-infused-products
+                        - generic [ref=f2323e1433]:
+                          - heading "AI Infused Products" [level=5] [ref=f2323e1434]
+                          - generic [ref=f2323e1435]:
+                            - text: View Analysis
+                            - img [ref=f2323e1436]
+                      - link "Travel eSIM View Analysis" [ref=f2323e1439] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/travel-esim
+                        - generic [ref=f2323e1440]:
+                          - heading "Travel eSIM" [level=5] [ref=f2323e1441]
+                          - generic [ref=f2323e1442]:
+                            - text: View Analysis
+                            - img [ref=f2323e1443]
+                      - link "AI Chatbots View Analysis" [ref=f2323e1446] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-chatbots
+                        - generic [ref=f2323e1447]:
+                          - heading "AI Chatbots" [level=5] [ref=f2323e1448]
+                          - generic [ref=f2323e1449]:
+                            - text: View Analysis
+                            - img [ref=f2323e1450]
+                      - link "AI Sales Tools View Analysis" [ref=f2323e1453] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-sales-tools
+                        - generic [ref=f2323e1454]:
+                          - heading "AI Sales Tools" [level=5] [ref=f2323e1455]
+                          - generic [ref=f2323e1456]:
+                            - text: View Analysis
+                            - img [ref=f2323e1457]
+                      - link "AI Transcription View Analysis" [ref=f2323e1460] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-transcription
+                        - generic [ref=f2323e1461]:
+                          - heading "AI Transcription" [level=5] [ref=f2323e1462]
+                          - generic [ref=f2323e1463]:
+                            - text: View Analysis
+                            - img [ref=f2323e1464]
+              - contentinfo [ref=f2323e1466]:
+                - paragraph [ref=f2323e1467]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2322e39]:
+          - list "유용한 링크" [ref=f2322e41]:
+            - listitem [ref=f2322e42]:
+              - link "쿠키 설정" [ref=f2322e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2322e44]:
+              - link "법률 정보" [ref=f2322e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2322e46]:
+              - link "문의하기" [ref=f2322e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2322e48] [cursor=pointer]
+        - contentinfo [ref=f2322e53]:
+          - generic [ref=f2322e54]:
+            - generic [ref=f2322e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2322e56]
+              - paragraph [ref=f2322e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2322e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2322e59]:
+              - generic [ref=f2322e60]:
+                - paragraph [ref=f2322e61]: Semrush
+                - list [ref=f2322e62]:
+                  - listitem [ref=f2322e63]:
+                    - link "Semrush One" [ref=f2322e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2322e65]:
+                    - link "기능" [ref=f2322e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2322e67]:
+                    - link "가격" [ref=f2322e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2322e69]:
+                    - link "Semrush 비교" [ref=f2322e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2322e71]:
+                    - link "성공사례" [ref=f2322e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2322e73]:
+                    - link "통계 자료 및 수치" [ref=f2322e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2322e75]:
+                    - link "제휴 프로그램" [ref=f2322e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2322e77]:
+                - paragraph [ref=f2322e78]: 추가 도구
+                - list [ref=f2322e79]:
+                  - listitem [ref=f2322e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2322e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2322e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2322e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2322e84]:
+                    - link "엔터프라이즈 SI" [ref=f2322e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2322e86]:
+                    - link "Insights24" [ref=f2322e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2322e88]:
+                    - link "Mfour" [ref=f2322e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2322e90]:
+                    - link "App Center" [ref=f2322e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2322e92]:
+                    - link "상위 웹사이트" [ref=f2322e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2322e94]:
+                    - link "무료 도구" [ref=f2322e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2322e96]:
+                    - link "Sensor" [ref=f2322e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2322e98]:
+                - paragraph [ref=f2322e99]: 회사
+                - list [ref=f2322e100]:
+                  - listitem [ref=f2322e101]:
+                    - link "회사 정보" [ref=f2322e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2322e103]:
+                    - link "뉴스" [ref=f2322e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2322e105]:
+                    - link "지원 가능 직무" [ref=f2322e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2322e107]:
+                    - link "파트너" [ref=f2322e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2322e109]:
+                    - link "Semrush Select" [ref=f2322e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2322e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2322e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2322e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2322e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2322e115]:
+                    - link "문의하기" [ref=f2322e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2322e117]:
+                - generic [ref=f2322e118]:
+                  - paragraph [ref=f2322e119]: 지원
+                  - list [ref=f2322e120]:
+                    - listitem [ref=f2322e121]:
+                      - link "지식 베이스" [ref=f2322e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2322e123]:
+                      - link "아카데미" [ref=f2322e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2322e125]:
+                      - link "Semrush API" [ref=f2322e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2322e127]:
+                  - paragraph [ref=f2322e128]: 업계 뉴스
+                  - list [ref=f2322e129]:
+                    - listitem [ref=f2322e130]:
+                      - link "Semrush 블로그" [ref=f2322e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2322e132]:
+                      - link "웨비나" [ref=f2322e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2322e134]:
+                      - link "앰배서더 프로그램" [ref=f2322e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2322e136]:
+              - list [ref=f2322e137]:
+                - listitem [ref=f2322e138]:
+                  - link "Semrush linkedin" [ref=f2322e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2322e140]:
+                  - link "Semrush instagram" [ref=f2322e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2322e142]:
+                  - link "Semrush tiktok" [ref=f2322e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2322e144]:
+                  - link "Semrush youtube" [ref=f2322e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2322e146]:
+                  - link "Semrush facebook" [ref=f2322e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2322e148]:
+                  - link "Semrush twitter" [ref=f2322e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2322e150]:
+                - link "Adobe" [ref=f2322e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2322e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2322e154]:
+              - listitem [ref=f2322e155]:
+                - link "개인정보처리방침" [ref=f2322e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2322e157]:
+                - link "서비스 약관" [ref=f2322e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2322e159]:
+                - link "쿠키 설정" [ref=f2322e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2322e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2322e164]:
+    

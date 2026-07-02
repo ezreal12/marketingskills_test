@@ -1,0 +1,330 @@
+- generic [ref=f1872e1]:
+  - generic [ref=f1872e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1872e4]
+    - generic [ref=f1872e5]:
+      - main [ref=f1872e6]:
+        - generic [ref=f1872e8]:
+          - generic [ref=f1872e10]:
+            - generic [ref=f1872e11]:
+              - link "Go to Semrush home" [ref=f1872e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1872e13]
+              - navigation [ref=f1872e15]:
+                - link "My apps" [ref=f1872e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1872e18]: My apps
+                - link "Store" [ref=f1872e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1872e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1872e22]:
+              - link "Exploding Topics" [ref=f1872e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1872e25]: Exploding Topics
+            - generic [ref=f1872e26]:
+              - link "User manual" [ref=f1872e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1872e28]:
+                  - img
+                  - generic [ref=f1872e29]: User manual
+              - button "Send feedback" [ref=f1872e30] [cursor=pointer]:
+                - generic [ref=f1872e31]:
+                  - img
+                  - generic [ref=f1872e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1872e33] [cursor=pointer]:
+                - img [ref=f1872e35]
+          - iframe [active] [ref=f1872e38]:
+            - generic [ref=f1873e2631]:
+              - generic [ref=f1873e2632]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1873e2633]:
+                  - link [ref=f1873e2634] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1873e2635]
+                  - link "Dashboard" [ref=f1873e2653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1873e2655]
+                    - generic [ref=f1873e2659]: Dashboard
+                  - link "Trend Tracking" [ref=f1873e2660] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1873e2662]
+                    - generic [ref=f1873e2670]: Trend Tracking
+                  - link "Trends Database" [ref=f1873e2671] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1873e2673]
+                    - generic [ref=f1873e2678]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1873e2679] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1873e2681]
+                    - generic [ref=f1873e2685]: TikTok Insights
+                    - generic [ref=f1873e2686]: BETA
+                  - link "Trend Analysis" [ref=f1873e2687] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1873e2689]
+                    - generic [ref=f1873e2693]: Trend Analysis
+                  - link "Trending Startups" [ref=f1873e2694] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1873e2696]
+                    - generic [ref=f1873e2699]: Trending Startups
+                  - link "Trending Products" [ref=f1873e2700] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1873e2702]
+                    - generic [ref=f1873e2709]: Trending Products
+                  - link "Meta Trends" [ref=f1873e2710] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1873e2712]
+                    - generic [ref=f1873e2716]: Meta Trends
+                    - img [ref=f1873e2717]
+                  - link "Reports Library" [ref=f1873e2719] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1873e2721]
+                    - generic [ref=f1873e2728]: Reports Library
+                  - link "API Access" [ref=f1873e2729] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1873e2731]
+                    - generic [ref=f1873e2735]: API Access
+              - generic [ref=f1873e2736]:
+                - generic [ref=f1873e2737]:
+                  - link "All Meta Trends" [ref=f1873e2738] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                  - generic [ref=f1873e2739]: /
+                  - generic [ref=f1873e2740]: Breastfeeding Tech
+                - generic [ref=f1873e2741]:
+                  - text: Breastfeeding Tech
+                  - generic [ref=f1873e2742]:
+                    - generic [ref=f1873e2747]:
+                      - generic [ref=f1873e2748]: Inner Ring
+                      - img [ref=f1873e2750]
+                    - generic [ref=f1873e2753]:
+                      - generic [ref=f1873e2754]: Outer Ring
+                      - img [ref=f1873e2756]
+                - generic [ref=f1873e2758]:
+                  - generic [ref=f1873e2759]:
+                    - generic [ref=f1873e2760]:
+                      - generic [ref=f1873e2762]: Background & Analysis
+                      - generic [ref=f1873e2763]:
+                        - paragraph [ref=f1873e2764]: The breastfeeding tech market is expanding rapidly, fueled by advancements in wearable devices and smart technology.
+                        - paragraph [ref=f1873e2765]: In 2023, global sales of breastfeeding pumps surpassed $1 billion, with tech innovations driving growth.
+                        - paragraph [ref=f1873e2766]: Wireless, hands-free breast pumps are particularly in demand, offering convenience for multitasking mothers. Products like the Elvie and Willow pumps lead this segment with their sleek, wearable designs.
+                        - paragraph [ref=f1873e2767]: Additionally, smart breastfeeding monitors and apps are emerging, providing real-time data on milk output, feeding patterns, and infant health.
+                        - paragraph [ref=f1873e2768]: The breastfeeding tech market is projected to grow at a compound annual growth rate (CAGR) of 10% through 2028, driven by both rising health consciousness and the development of smart, user-friendly products.
+                      - button "Read More" [ref=f1873e2769] [cursor=pointer]:
+                        - generic [ref=f1873e2770]: Read More
+                        - img [ref=f1873e2772]
+                    - generic [ref=f1873e2775]:
+                      - generic [ref=f1873e2777]: Related Meta Trends
+                      - generic [ref=f1873e2778]:
+                        - generic [ref=f1873e2779]:
+                          - link "Sustainable Feminine Care" [ref=f1873e2780] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Sustainable-Feminine-Care
+                            - heading "Sustainable Feminine Care" [level=4] [ref=f1873e2781]
+                          - link "View Trend" [ref=f1873e2782] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Sustainable-Feminine-Care
+                            - generic [ref=f1873e2783]: View Trend
+                            - img [ref=f1873e2784]
+                        - generic [ref=f1873e2786]:
+                          - link "DTC Self-Care Products" [ref=f1873e2787] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-Self-Care-Products
+                            - heading "DTC Self-Care Products" [level=4] [ref=f1873e2788]
+                          - link "View Trend" [ref=f1873e2789] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-Self-Care-Products
+                            - generic [ref=f1873e2790]: View Trend
+                            - img [ref=f1873e2791]
+                        - generic [ref=f1873e2793]:
+                          - link "Workflow Automation Tools" [ref=f1873e2794] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Workflow-Automation-Tools
+                            - heading "Workflow Automation Tools" [level=4] [ref=f1873e2795]
+                          - link "View Trend" [ref=f1873e2796] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Workflow-Automation-Tools
+                            - generic [ref=f1873e2797]: View Trend
+                            - img [ref=f1873e2798]
+                  - generic [ref=f1873e2802]:
+                    - img
+                    - generic [ref=f1873e2803]:
+                      - generic [ref=f1873e2804]: Breastfeeding Tech
+                      - generic [ref=f1873e2805]:
+                        - generic [ref=f1873e2807] [cursor=pointer]: Wearable breast pump
+                        - generic [ref=f1873e2809] [cursor=pointer]: Healthy horizons
+                        - generic [ref=f1873e2811] [cursor=pointer]: Zomee
+                        - generic [ref=f1873e2813] [cursor=pointer]: Lactation massager
+                        - generic [ref=f1873e2815] [cursor=pointer]: LactApp
+                        - generic [ref=f1873e2817] [cursor=pointer]: Elvie
+                      - generic [ref=f1873e2818]:
+                        - generic [ref=f1873e2820] [cursor=pointer]: Breast milk collection cups
+                        - generic [ref=f1873e2822] [cursor=pointer]: Ceres chill
+                        - generic [ref=f1873e2824] [cursor=pointer]: anti-colic
+                        - generic [ref=f1873e2826] [cursor=pointer]: Kindred Bravely
+                        - generic [ref=f1873e2828] [cursor=pointer]: Bodily
+                        - generic [ref=f1873e2830] [cursor=pointer]: Bellababy
+                        - generic [ref=f1873e2832] [cursor=pointer]: haakaa
+              - contentinfo [ref=f1873e2833]:
+                - paragraph [ref=f1873e2834]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1872e39]:
+          - list "유용한 링크" [ref=f1872e41]:
+            - listitem [ref=f1872e42]:
+              - link "쿠키 설정" [ref=f1872e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1872e44]:
+              - link "법률 정보" [ref=f1872e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1872e46]:
+              - link "문의하기" [ref=f1872e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1872e48] [cursor=pointer]
+        - contentinfo [ref=f1872e53]:
+          - generic [ref=f1872e54]:
+            - generic [ref=f1872e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1872e56]
+              - paragraph [ref=f1872e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1872e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1872e59]:
+              - generic [ref=f1872e60]:
+                - paragraph [ref=f1872e61]: Semrush
+                - list [ref=f1872e62]:
+                  - listitem [ref=f1872e63]:
+                    - link "Semrush One" [ref=f1872e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1872e65]:
+                    - link "기능" [ref=f1872e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1872e67]:
+                    - link "가격" [ref=f1872e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1872e69]:
+                    - link "Semrush 비교" [ref=f1872e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1872e71]:
+                    - link "성공사례" [ref=f1872e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1872e73]:
+                    - link "통계 자료 및 수치" [ref=f1872e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1872e75]:
+                    - link "제휴 프로그램" [ref=f1872e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1872e77]:
+                - paragraph [ref=f1872e78]: 추가 도구
+                - list [ref=f1872e79]:
+                  - listitem [ref=f1872e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1872e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1872e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1872e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1872e84]:
+                    - link "엔터프라이즈 SI" [ref=f1872e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1872e86]:
+                    - link "Insights24" [ref=f1872e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1872e88]:
+                    - link "Mfour" [ref=f1872e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1872e90]:
+                    - link "App Center" [ref=f1872e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1872e92]:
+                    - link "상위 웹사이트" [ref=f1872e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1872e94]:
+                    - link "무료 도구" [ref=f1872e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1872e96]:
+                    - link "Sensor" [ref=f1872e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1872e98]:
+                - paragraph [ref=f1872e99]: 회사
+                - list [ref=f1872e100]:
+                  - listitem [ref=f1872e101]:
+                    - link "회사 정보" [ref=f1872e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1872e103]:
+                    - link "뉴스" [ref=f1872e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1872e105]:
+                    - link "지원 가능 직무" [ref=f1872e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1872e107]:
+                    - link "파트너" [ref=f1872e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1872e109]:
+                    - link "Semrush Select" [ref=f1872e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1872e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1872e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1872e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1872e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1872e115]:
+                    - link "문의하기" [ref=f1872e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1872e117]:
+                - generic [ref=f1872e118]:
+                  - paragraph [ref=f1872e119]: 지원
+                  - list [ref=f1872e120]:
+                    - listitem [ref=f1872e121]:
+                      - link "지식 베이스" [ref=f1872e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1872e123]:
+                      - link "아카데미" [ref=f1872e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1872e125]:
+                      - link "Semrush API" [ref=f1872e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1872e127]:
+                  - paragraph [ref=f1872e128]: 업계 뉴스
+                  - list [ref=f1872e129]:
+                    - listitem [ref=f1872e130]:
+                      - link "Semrush 블로그" [ref=f1872e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1872e132]:
+                      - link "웨비나" [ref=f1872e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1872e134]:
+                      - link "앰배서더 프로그램" [ref=f1872e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1872e136]:
+              - list [ref=f1872e137]:
+                - listitem [ref=f1872e138]:
+                  - link "Semrush linkedin" [ref=f1872e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1872e140]:
+                  - link "Semrush instagram" [ref=f1872e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1872e142]:
+                  - link "Semrush tiktok" [ref=f1872e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1872e144]:
+                  - link "Semrush youtube" [ref=f1872e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1872e146]:
+                  - link "Semrush facebook" [ref=f1872e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1872e148]:
+                  - link "Semrush twitter" [ref=f1872e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1872e150]:
+                - link "Adobe" [ref=f1872e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1872e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1872e154]:
+              - listitem [ref=f1872e155]:
+                - link "개인정보처리방침" [ref=f1872e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1872e157]:
+                - link "서비스 약관" [ref=f1872e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1872e159]:
+                - link "쿠키 설정" [ref=f1872e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1872e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1872e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1872e165] [cursor=pointer]:
+    - img [ref=f1872e167]
+    - generic:
+      - img

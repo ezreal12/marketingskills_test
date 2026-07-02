@@ -1,0 +1,734 @@
+- generic [ref=f2762e1]:
+  - generic [ref=f2762e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2762e4]
+    - generic [ref=f2762e5]:
+      - main [ref=f2762e6]:
+        - generic [ref=f2762e8]:
+          - generic [ref=f2762e10]:
+            - generic [ref=f2762e11]:
+              - link "Go to Semrush home" [ref=f2762e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2762e13]
+              - navigation [ref=f2762e15]:
+                - link "My apps" [ref=f2762e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2762e18]: My apps
+                - link "Store" [ref=f2762e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2762e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2762e22]:
+              - link "Exploding Topics" [ref=f2762e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2762e25]: Exploding Topics
+            - generic [ref=f2762e26]:
+              - link "User manual" [ref=f2762e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2762e28]:
+                  - img
+                  - generic [ref=f2762e29]: User manual
+              - button "Send feedback" [ref=f2762e30] [cursor=pointer]:
+                - generic [ref=f2762e31]:
+                  - img
+                  - generic [ref=f2762e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2762e33] [cursor=pointer]:
+                - img [ref=f2762e35]
+          - iframe [active] [ref=f2762e38]:
+            - generic [ref=f2763e81]:
+              - generic [ref=f2763e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2763e83]:
+                  - link [ref=f2763e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2763e85]
+                  - link "Dashboard" [ref=f2763e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2763e105]
+                    - generic [ref=f2763e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2763e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2763e112]
+                    - generic [ref=f2763e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2763e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2763e123]
+                    - generic [ref=f2763e128]: Trends Database
+                    - img [ref=f2763e129]
+                  - link "TikTok Insights BETA" [ref=f2763e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2763e133]
+                    - generic [ref=f2763e137]: TikTok Insights
+                    - generic [ref=f2763e138]: BETA
+                  - link "Trend Analysis" [ref=f2763e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2763e141]
+                    - generic [ref=f2763e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2763e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2763e148]
+                    - generic [ref=f2763e151]: Trending Startups
+                  - link "Trending Products" [ref=f2763e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2763e154]
+                    - generic [ref=f2763e161]: Trending Products
+                  - link "Meta Trends" [ref=f2763e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2763e164]
+                    - generic [ref=f2763e168]: Meta Trends
+                  - link "Reports Library" [ref=f2763e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2763e171]
+                    - generic [ref=f2763e178]: Reports Library
+                  - link "API Access" [ref=f2763e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2763e181]
+                    - generic [ref=f2763e185]: API Access
+              - generic [ref=f2763e187]:
+                - generic [ref=f2763e188]: Trends Database
+                - generic [ref=f2763e189] [cursor=pointer]:
+                  - generic [ref=f2763e190]:
+                    - img [ref=f2763e191]
+                    - search [ref=f2763e195]:
+                      - textbox "Search Trends Database" [active] [ref=f2763e196]: speech to text
+                  - list [ref=f2763e380]:
+                    - listitem [ref=f2763e423]:
+                      - link "Vatis tech 1.3K Volume +200% Growth" [ref=f2763e424]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/vatis-tech
+                        - generic [ref=f2763e425]:
+                          - generic [ref=f2763e427]: Vatis tech
+                          - generic [ref=f2763e431]:
+                            - generic [ref=f2763e432]:
+                              - generic [ref=f2763e433]: 1.3K
+                              - generic [ref=f2763e434]: Volume
+                            - generic [ref=f2763e435]:
+                              - generic [ref=f2763e436]: +200%
+                              - generic [ref=f2763e437]: Growth
+                    - listitem [ref=f2763e441]:
+                      - link "Sonix ai 18.1K Volume +2700% Growth" [ref=f2763e442]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/sonix-ai
+                        - generic [ref=f2763e443]:
+                          - generic [ref=f2763e445]: Sonix ai
+                          - generic [ref=f2763e449]:
+                            - generic [ref=f2763e450]:
+                              - generic [ref=f2763e451]: 18.1K
+                              - generic [ref=f2763e452]: Volume
+                            - generic [ref=f2763e453]:
+                              - generic [ref=f2763e454]: +2700%
+                              - generic [ref=f2763e455]: Growth
+                    - listitem [ref=f2763e459]:
+                      - link "Assembly AI 22.2K Volume +2200% Growth" [ref=f2763e460]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/assembly-ai
+                        - generic [ref=f2763e461]:
+                          - generic [ref=f2763e463]: Assembly AI
+                          - generic [ref=f2763e467]:
+                            - generic [ref=f2763e468]:
+                              - generic [ref=f2763e469]: 22.2K
+                              - generic [ref=f2763e470]: Volume
+                            - generic [ref=f2763e471]:
+                              - generic [ref=f2763e472]: +2200%
+                              - generic [ref=f2763e473]: Growth
+                    - listitem [ref=f2763e399]:
+                      - link "Speechmatics 9.9K Volume +2100% Growth" [ref=f2763e400]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/speechmatics
+                        - generic [ref=f2763e401]:
+                          - generic [ref=f2763e403]: Speechmatics
+                          - generic [ref=f2763e407]:
+                            - generic [ref=f2763e408]:
+                              - generic [ref=f2763e409]: 9.9K
+                              - generic [ref=f2763e410]: Volume
+                            - generic [ref=f2763e411]:
+                              - generic [ref=f2763e412]: +2100%
+                              - generic [ref=f2763e413]: Growth
+                    - listitem [ref=f2763e381]:
+                      - link "Deepgram 201K Volume +4200% Growth" [ref=f2763e382]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/deepgram
+                        - generic [ref=f2763e383]:
+                          - generic [ref=f2763e385]: Deepgram
+                          - generic [ref=f2763e389]:
+                            - generic [ref=f2763e390]:
+                              - generic [ref=f2763e391]: 201K
+                              - generic [ref=f2763e392]: Volume
+                            - generic [ref=f2763e393]:
+                              - generic [ref=f2763e394]: +4200%
+                              - generic [ref=f2763e395]: Growth
+                    - listitem [ref=f2763e477]:
+                      - link "Lovo ai 22.2K Volume +3900% Growth" [ref=f2763e478]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/lovo-ai
+                        - generic [ref=f2763e479]:
+                          - generic [ref=f2763e481]: Lovo ai
+                          - generic [ref=f2763e485]:
+                            - generic [ref=f2763e486]:
+                              - generic [ref=f2763e487]: 22.2K
+                              - generic [ref=f2763e488]: Volume
+                            - generic [ref=f2763e489]:
+                              - generic [ref=f2763e490]: +3900%
+                              - generic [ref=f2763e491]: Growth
+                    - listitem [ref=f2763e495]:
+                      - link "Speech Services 14.8K Volume +380% Growth" [ref=f2763e496]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/speech-services
+                        - generic [ref=f2763e497]:
+                          - generic [ref=f2763e499]:
+                            - emphasis [ref=f2763e500]: Speech
+                            - text: Services
+                          - generic [ref=f2763e504]:
+                            - generic [ref=f2763e505]:
+                              - generic [ref=f2763e506]: 14.8K
+                              - generic [ref=f2763e507]: Volume
+                            - generic [ref=f2763e508]:
+                              - generic [ref=f2763e509]: +380%
+                              - generic [ref=f2763e510]: Growth
+                    - listitem [ref=f2763e514]:
+                      - link "Speechify 368K Volume +527% Growth" [ref=f2763e515]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/speechify-kBoYxxBJ
+                        - generic [ref=f2763e516]:
+                          - generic [ref=f2763e518]: Speechify
+                          - generic [ref=f2763e522]:
+                            - generic [ref=f2763e523]:
+                              - generic [ref=f2763e524]: 368K
+                              - generic [ref=f2763e525]: Volume
+                            - generic [ref=f2763e526]:
+                              - generic [ref=f2763e527]: +527%
+                              - generic [ref=f2763e528]: Growth
+                    - listitem [ref=f2763e532]:
+                      - link "Videate 1K Volume +5800% Growth" [ref=f2763e533]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/videate
+                        - generic [ref=f2763e534]:
+                          - generic [ref=f2763e536]: Videate
+                          - generic [ref=f2763e540]:
+                            - generic [ref=f2763e541]:
+                              - generic [ref=f2763e542]: 1K
+                              - generic [ref=f2763e543]: Volume
+                            - generic [ref=f2763e544]:
+                              - generic [ref=f2763e545]: +5800%
+                              - generic [ref=f2763e546]: Growth
+                    - listitem [ref=f2763e550]:
+                      - link "Wellcore 90.5K Volume +8600% Growth" [ref=f2763e551]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/wellcore-SRPbc5oA
+                        - generic [ref=f2763e552]:
+                          - generic [ref=f2763e554]: Wellcore
+                          - generic [ref=f2763e558]:
+                            - generic [ref=f2763e559]:
+                              - generic [ref=f2763e560]: 90.5K
+                              - generic [ref=f2763e561]: Volume
+                            - generic [ref=f2763e562]:
+                              - generic [ref=f2763e563]: +8600%
+                              - generic [ref=f2763e564]: Growth
+                    - listitem [ref=f2763e568]:
+                      - link "Translator speakers 2.9K Volume +221% Growth" [ref=f2763e569]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/translator-speakers
+                        - generic [ref=f2763e570]:
+                          - generic [ref=f2763e572]: Translator speakers
+                          - generic [ref=f2763e576]:
+                            - generic [ref=f2763e577]:
+                              - generic [ref=f2763e578]: 2.9K
+                              - generic [ref=f2763e579]: Volume
+                            - generic [ref=f2763e580]:
+                              - generic [ref=f2763e581]: +221%
+                              - generic [ref=f2763e582]: Growth
+                    - listitem [ref=f2763e586]:
+                      - link "Text to audio ai 12.1K Volume +7400% Growth" [ref=f2763e587]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/text-to-audio-ai
+                        - generic [ref=f2763e588]:
+                          - generic [ref=f2763e590]:
+                            - emphasis [ref=f2763e591]: Text
+                            - emphasis [ref=f2763e592]: to
+                            - text: audio ai
+                          - generic [ref=f2763e596]:
+                            - generic [ref=f2763e597]:
+                              - generic [ref=f2763e598]: 12.1K
+                              - generic [ref=f2763e599]: Volume
+                            - generic [ref=f2763e600]:
+                              - generic [ref=f2763e601]: +7400%
+                              - generic [ref=f2763e602]: Growth
+                    - listitem [ref=f2763e606]:
+                      - link "PlayHT 90.5K Volume +3700% Growth" [ref=f2763e607]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/playht
+                        - generic [ref=f2763e608]:
+                          - generic [ref=f2763e610]: PlayHT
+                          - generic [ref=f2763e614]:
+                            - generic [ref=f2763e615]:
+                              - generic [ref=f2763e616]: 90.5K
+                              - generic [ref=f2763e617]: Volume
+                            - generic [ref=f2763e618]:
+                              - generic [ref=f2763e619]: +3700%
+                              - generic [ref=f2763e620]: Growth
+                    - listitem [ref=f2763e624]:
+                      - link "WellSaid Labs 4.4K Volume +467% Growth" [ref=f2763e625]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/wellsaid-labs
+                        - generic [ref=f2763e626]:
+                          - generic [ref=f2763e628]: WellSaid Labs
+                          - generic [ref=f2763e632]:
+                            - generic [ref=f2763e633]:
+                              - generic [ref=f2763e634]: 4.4K
+                              - generic [ref=f2763e635]: Volume
+                            - generic [ref=f2763e636]:
+                              - generic [ref=f2763e637]: +467%
+                              - generic [ref=f2763e638]: Growth
+                    - listitem [ref=f2763e642]:
+                      - link "Ttsmaker 246K Volume +99X+ Growth" [ref=f2763e643]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                        - generic [ref=f2763e644]:
+                          - generic [ref=f2763e646]: Ttsmaker
+                          - generic [ref=f2763e650]:
+                            - generic [ref=f2763e651]:
+                              - generic [ref=f2763e652]: 246K
+                              - generic [ref=f2763e653]: Volume
+                            - generic [ref=f2763e654]:
+                              - generic [ref=f2763e655]: +99X+
+                              - generic [ref=f2763e656]: Growth
+                    - listitem [ref=f2763e660]:
+                      - link "Dubverse 8.1K Volume +2300% Growth" [ref=f2763e661]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/dubverse
+                        - generic [ref=f2763e662]:
+                          - generic [ref=f2763e664]: Dubverse
+                          - generic [ref=f2763e668]:
+                            - generic [ref=f2763e669]:
+                              - generic [ref=f2763e670]: 8.1K
+                              - generic [ref=f2763e671]: Volume
+                            - generic [ref=f2763e672]:
+                              - generic [ref=f2763e673]: +2300%
+                              - generic [ref=f2763e674]: Growth
+                    - listitem [ref=f2763e678]:
+                      - link "Fliki ai 90.5K Volume +3600% Growth" [ref=f2763e679]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/fliki-ai
+                        - generic [ref=f2763e680]:
+                          - generic [ref=f2763e682]: Fliki ai
+                          - generic [ref=f2763e686]:
+                            - generic [ref=f2763e687]:
+                              - generic [ref=f2763e688]: 90.5K
+                              - generic [ref=f2763e689]: Volume
+                            - generic [ref=f2763e690]:
+                              - generic [ref=f2763e691]: +3600%
+                              - generic [ref=f2763e692]: Growth
+                    - listitem [ref=f2763e696]:
+                      - link "Murf ai 90.5K Volume +3700% Growth" [ref=f2763e697]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/murf-ai
+                        - generic [ref=f2763e698]:
+                          - generic [ref=f2763e700]: Murf ai
+                          - generic [ref=f2763e704]:
+                            - generic [ref=f2763e705]:
+                              - generic [ref=f2763e706]: 90.5K
+                              - generic [ref=f2763e707]: Volume
+                            - generic [ref=f2763e708]:
+                              - generic [ref=f2763e709]: +3700%
+                              - generic [ref=f2763e710]: Growth
+                    - listitem [ref=f2763e714]:
+                      - link "Speechgen 8.1K Volume +8400% Growth" [ref=f2763e715]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/speechgen
+                        - generic [ref=f2763e716]:
+                          - generic [ref=f2763e718]: Speechgen
+                          - generic [ref=f2763e722]:
+                            - generic [ref=f2763e723]:
+                              - generic [ref=f2763e724]: 8.1K
+                              - generic [ref=f2763e725]: Volume
+                            - generic [ref=f2763e726]:
+                              - generic [ref=f2763e727]: +8400%
+                              - generic [ref=f2763e728]: Growth
+                    - listitem [ref=f2763e732]:
+                      - link "Speechki 260 Volume +800% Growth" [ref=f2763e733]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/speechki
+                        - generic [ref=f2763e734]:
+                          - generic [ref=f2763e736]: Speechki
+                          - generic [ref=f2763e740]:
+                            - generic [ref=f2763e741]:
+                              - generic [ref=f2763e742]: "260"
+                              - generic [ref=f2763e743]: Volume
+                            - generic [ref=f2763e744]:
+                              - generic [ref=f2763e745]: +800%
+                              - generic [ref=f2763e746]: Growth
+                    - listitem [ref=f2763e750]:
+                      - link "Resemble AI 22.2K Volume +2100% Growth" [ref=f2763e751]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/resemble-ai
+                        - generic [ref=f2763e752]:
+                          - generic [ref=f2763e754]: Resemble AI
+                          - generic [ref=f2763e758]:
+                            - generic [ref=f2763e759]:
+                              - generic [ref=f2763e760]: 22.2K
+                              - generic [ref=f2763e761]: Volume
+                            - generic [ref=f2763e762]:
+                              - generic [ref=f2763e763]: +2100%
+                              - generic [ref=f2763e764]: Growth
+                    - listitem [ref=f2763e768]:
+                      - link "Machine translation 12.1K Volume +614% Growth" [ref=f2763e769]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/machine-translation
+                        - generic [ref=f2763e770]:
+                          - generic [ref=f2763e772]: Machine translation
+                          - generic [ref=f2763e776]:
+                            - generic [ref=f2763e777]:
+                              - generic [ref=f2763e778]: 12.1K
+                              - generic [ref=f2763e779]: Volume
+                            - generic [ref=f2763e780]:
+                              - generic [ref=f2763e781]: +614%
+                              - generic [ref=f2763e782]: Growth
+                    - listitem [ref=f2763e786]:
+                      - link "Ai voice cloning 18.1K Volume +6500% Growth" [ref=f2763e787]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/ai-voice-cloning
+                        - generic [ref=f2763e788]:
+                          - generic [ref=f2763e790]: Ai voice cloning
+                          - generic [ref=f2763e794]:
+                            - generic [ref=f2763e795]:
+                              - generic [ref=f2763e796]: 18.1K
+                              - generic [ref=f2763e797]: Volume
+                            - generic [ref=f2763e798]:
+                              - generic [ref=f2763e799]: +6500%
+                              - generic [ref=f2763e800]: Growth
+                    - listitem [ref=f2763e804]:
+                      - link "Automated speech recognition 70 Volume +2300% Growth" [ref=f2763e805]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/automated-speech-recognition
+                        - generic [ref=f2763e806]:
+                          - generic [ref=f2763e808]:
+                            - text: Automated
+                            - emphasis [ref=f2763e809]: speech
+                            - text: recognition
+                          - generic [ref=f2763e813]:
+                            - generic [ref=f2763e814]:
+                              - generic [ref=f2763e815]: "70"
+                              - generic [ref=f2763e816]: Volume
+                            - generic [ref=f2763e817]:
+                              - generic [ref=f2763e818]: +2300%
+                              - generic [ref=f2763e819]: Growth
+                    - listitem [ref=f2763e823]:
+                      - link "Data labeling 9.9K Volume +1500% Growth" [ref=f2763e824]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/data-labeling
+                        - generic [ref=f2763e825]:
+                          - generic [ref=f2763e827]: Data labeling
+                          - generic [ref=f2763e831]:
+                            - generic [ref=f2763e832]:
+                              - generic [ref=f2763e833]: 9.9K
+                              - generic [ref=f2763e834]: Volume
+                            - generic [ref=f2763e835]:
+                              - generic [ref=f2763e836]: +1500%
+                              - generic [ref=f2763e837]: Growth
+                    - listitem [ref=f2763e841]:
+                      - link "Speak ai 27.1K Volume +6500% Growth" [ref=f2763e842]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/speak-ai
+                        - generic [ref=f2763e843]:
+                          - generic [ref=f2763e845]: Speak ai
+                          - generic [ref=f2763e849]:
+                            - generic [ref=f2763e850]:
+                              - generic [ref=f2763e851]: 27.1K
+                              - generic [ref=f2763e852]: Volume
+                            - generic [ref=f2763e853]:
+                              - generic [ref=f2763e854]: +6500%
+                              - generic [ref=f2763e855]: Growth
+                    - listitem [ref=f2763e859]:
+                      - link "Ai voice generator 450K Volume +3350% Growth" [ref=f2763e860]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/ai-voice-generator
+                        - generic [ref=f2763e861]:
+                          - generic [ref=f2763e863]: Ai voice generator
+                          - generic [ref=f2763e867]:
+                            - generic [ref=f2763e868]:
+                              - generic [ref=f2763e869]: 450K
+                              - generic [ref=f2763e870]: Volume
+                            - generic [ref=f2763e871]:
+                              - generic [ref=f2763e872]: +3350%
+                              - generic [ref=f2763e873]: Growth
+                    - listitem [ref=f2763e877]:
+                      - link "Label studio 33.1K Volume +1200% Growth" [ref=f2763e878]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/label-studio
+                        - generic [ref=f2763e879]:
+                          - generic [ref=f2763e881]: Label studio
+                          - generic [ref=f2763e885]:
+                            - generic [ref=f2763e886]:
+                              - generic [ref=f2763e887]: 33.1K
+                              - generic [ref=f2763e888]: Volume
+                            - generic [ref=f2763e889]:
+                              - generic [ref=f2763e890]: +1200%
+                              - generic [ref=f2763e891]: Growth
+                    - listitem [ref=f2763e895]:
+                      - link "Natural language processing 40.5K Volume +800% Growth" [ref=f2763e896]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/natural-language-processing
+                        - generic [ref=f2763e897]:
+                          - generic [ref=f2763e899]: Natural language processing
+                          - generic [ref=f2763e903]:
+                            - generic [ref=f2763e904]:
+                              - generic [ref=f2763e905]: 40.5K
+                              - generic [ref=f2763e906]: Volume
+                            - generic [ref=f2763e907]:
+                              - generic [ref=f2763e908]: +800%
+                              - generic [ref=f2763e909]: Growth
+                    - listitem [ref=f2763e913]:
+                      - link "Rubidium 49.5K Volume +77% Growth" [ref=f2763e914]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/rubidium
+                        - generic [ref=f2763e915]:
+                          - generic [ref=f2763e917]: Rubidium
+                          - generic [ref=f2763e921]:
+                            - generic [ref=f2763e922]:
+                              - generic [ref=f2763e923]: 49.5K
+                              - generic [ref=f2763e924]: Volume
+                            - generic [ref=f2763e925]:
+                              - generic [ref=f2763e926]: +77%
+                              - generic [ref=f2763e927]: Growth
+                    - listitem [ref=f2763e931]:
+                      - link "Live Transcribe 18.1K Volume +195% Growth" [ref=f2763e932]:
+                        - /url: https://semrush.com/app/exploding-topics/topic/live-transcribe
+                        - generic [ref=f2763e933]:
+                          - generic [ref=f2763e935]: Live Transcribe
+                          - generic [ref=f2763e939]:
+                            - generic [ref=f2763e940]:
+                              - generic [ref=f2763e941]: 18.1K
+                              - generic [ref=f2763e942]: Volume
+                            - generic [ref=f2763e943]:
+                              - generic [ref=f2763e944]: +195%
+                              - generic [ref=f2763e945]: Growth
+                    - listitem [ref=f2763e417]
+                    - listitem [ref=f2763e418]
+                    - listitem [ref=f2763e419]
+                    - listitem [ref=f2763e949]
+                    - listitem [ref=f2763e420]:
+                      - link "See 100+ more results" [ref=f2763e422]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=speech%20to%20text&geo=ALL
+                  - generic [ref=f2763e197]:
+                    - generic [ref=f2763e198]:
+                      - link "Business379,531" [ref=f2763e200]:
+                        - /url: https://semrush.com/app/exploding-topics/business-topics
+                        - generic [ref=f2763e201]:
+                          - img [ref=f2763e202]
+                          - generic [ref=f2763e206]: Business379,531
+                      - generic [ref=f2763e209]:
+                        - img [ref=f2763e210]
+                        - generic [ref=f2763e215]: Technology244,196
+                      - generic [ref=f2763e218]:
+                        - img [ref=f2763e219]
+                        - generic [ref=f2763e223]: Beauty125,851
+                      - generic [ref=f2763e226]:
+                        - img [ref=f2763e227]
+                        - generic [ref=f2763e230]: Health & Wellness323,064
+                      - generic [ref=f2763e233]:
+                        - img [ref=f2763e234]
+                        - generic [ref=f2763e240]: Home59,557
+                      - generic [ref=f2763e243]:
+                        - img [ref=f2763e244]
+                        - generic [ref=f2763e248]: Entertainment87,081
+                      - generic [ref=f2763e251]:
+                        - img [ref=f2763e252]
+                        - generic [ref=f2763e257]: Fashion50,612
+                      - generic [ref=f2763e260]:
+                        - img [ref=f2763e261]
+                        - generic [ref=f2763e264]: Finance68,081
+                      - generic [ref=f2763e267]:
+                        - img [ref=f2763e268]
+                        - generic [ref=f2763e273]: Food & Beverage98,738
+                      - generic [ref=f2763e276]:
+                        - img [ref=f2763e277]
+                        - generic [ref=f2763e283]: Industry159,231
+                      - generic [ref=f2763e286]:
+                        - img [ref=f2763e287]
+                        - generic [ref=f2763e292]: Lifestyle & Culture132,844
+                    - generic [ref=f2763e294]:
+                      - link "Retail136,483" [ref=f2763e295]:
+                        - /url: https://semrush.com/app/exploding-topics/retail-topics
+                        - generic [ref=f2763e296]:
+                          - img [ref=f2763e297]
+                          - generic [ref=f2763e305]: Retail136,483
+                      - link "Productivity100,633" [ref=f2763e306]:
+                        - /url: https://semrush.com/app/exploding-topics/productivity-topics
+                        - generic [ref=f2763e307]:
+                          - img [ref=f2763e308]
+                          - generic [ref=f2763e312]: Productivity100,633
+                      - link "Supply Chain & Logistics24,615" [ref=f2763e313]:
+                        - /url: https://semrush.com/app/exploding-topics/supply-chain-topics
+                        - generic [ref=f2763e314]:
+                          - img [ref=f2763e315]
+                          - generic [ref=f2763e321]: Supply Chain & Logistics24,615
+                      - link "Marketing37,916" [ref=f2763e322]:
+                        - /url: https://semrush.com/app/exploding-topics/marketing-topics
+                        - generic [ref=f2763e323]:
+                          - img [ref=f2763e324]
+                          - generic [ref=f2763e332]: Marketing37,916
+                      - link "Cybersecurity23,970" [ref=f2763e333]:
+                        - /url: https://semrush.com/app/exploding-topics/cybersecurity-topics
+                        - generic [ref=f2763e334]:
+                          - img [ref=f2763e335]
+                          - generic [ref=f2763e342]: Cybersecurity23,970
+                      - link "Human Resources14,704" [ref=f2763e343]:
+                        - /url: https://semrush.com/app/exploding-topics/hr-topics
+                        - generic [ref=f2763e344]:
+                          - img [ref=f2763e345]
+                          - generic [ref=f2763e351]: Human Resources14,704
+                      - link "Legal9,194" [ref=f2763e352]:
+                        - /url: https://semrush.com/app/exploding-topics/legal-topics
+                        - generic [ref=f2763e353]:
+                          - img [ref=f2763e354]
+                          - generic [ref=f2763e361]: Legal9,194
+                      - link "Real Estate9,845" [ref=f2763e362]:
+                        - /url: https://semrush.com/app/exploding-topics/real-estate-topics
+                        - generic [ref=f2763e363]:
+                          - img [ref=f2763e364]
+                          - generic [ref=f2763e369]: Real Estate9,845
+                      - link "Workplace22,171" [ref=f2763e370]:
+                        - /url: https://semrush.com/app/exploding-topics/workplace-topics
+                        - generic [ref=f2763e371]:
+                          - img [ref=f2763e372]
+                          - generic [ref=f2763e376]: Workplace22,171
+              - contentinfo [ref=f2763e377]:
+                - paragraph [ref=f2763e378]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2762e39]:
+          - list "유용한 링크" [ref=f2762e41]:
+            - listitem [ref=f2762e42]:
+              - link "쿠키 설정" [ref=f2762e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2762e44]:
+              - link "법률 정보" [ref=f2762e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2762e46]:
+              - link "문의하기" [ref=f2762e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2762e48] [cursor=pointer]
+        - contentinfo [ref=f2762e53]:
+          - generic [ref=f2762e54]:
+            - generic [ref=f2762e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2762e56]
+              - paragraph [ref=f2762e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2762e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2762e59]:
+              - generic [ref=f2762e60]:
+                - paragraph [ref=f2762e61]: Semrush
+                - list [ref=f2762e62]:
+                  - listitem [ref=f2762e63]:
+                    - link "Semrush One" [ref=f2762e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2762e65]:
+                    - link "기능" [ref=f2762e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2762e67]:
+                    - link "가격" [ref=f2762e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2762e69]:
+                    - link "Semrush 비교" [ref=f2762e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2762e71]:
+                    - link "성공사례" [ref=f2762e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2762e73]:
+                    - link "통계 자료 및 수치" [ref=f2762e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2762e75]:
+                    - link "제휴 프로그램" [ref=f2762e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2762e77]:
+                - paragraph [ref=f2762e78]: 추가 도구
+                - list [ref=f2762e79]:
+                  - listitem [ref=f2762e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2762e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2762e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2762e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2762e84]:
+                    - link "엔터프라이즈 SI" [ref=f2762e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2762e86]:
+                    - link "Insights24" [ref=f2762e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2762e88]:
+                    - link "Mfour" [ref=f2762e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2762e90]:
+                    - link "App Center" [ref=f2762e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2762e92]:
+                    - link "상위 웹사이트" [ref=f2762e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2762e94]:
+                    - link "무료 도구" [ref=f2762e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2762e96]:
+                    - link "Sensor" [ref=f2762e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2762e98]:
+                - paragraph [ref=f2762e99]: 회사
+                - list [ref=f2762e100]:
+                  - listitem [ref=f2762e101]:
+                    - link "회사 정보" [ref=f2762e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2762e103]:
+                    - link "뉴스" [ref=f2762e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2762e105]:
+                    - link "지원 가능 직무" [ref=f2762e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2762e107]:
+                    - link "파트너" [ref=f2762e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2762e109]:
+                    - link "Semrush Select" [ref=f2762e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2762e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2762e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2762e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2762e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2762e115]:
+                    - link "문의하기" [ref=f2762e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2762e117]:
+                - generic [ref=f2762e118]:
+                  - paragraph [ref=f2762e119]: 지원
+                  - list [ref=f2762e120]:
+                    - listitem [ref=f2762e121]:
+                      - link "지식 베이스" [ref=f2762e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2762e123]:
+                      - link "아카데미" [ref=f2762e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2762e125]:
+                      - link "Semrush API" [ref=f2762e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2762e127]:
+                  - paragraph [ref=f2762e128]: 업계 뉴스
+                  - list [ref=f2762e129]:
+                    - listitem [ref=f2762e130]:
+                      - link "Semrush 블로그" [ref=f2762e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2762e132]:
+                      - link "웨비나" [ref=f2762e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2762e134]:
+                      - link "앰배서더 프로그램" [ref=f2762e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2762e136]:
+              - list [ref=f2762e137]:
+                - listitem [ref=f2762e138]:
+                  - link "Semrush linkedin" [ref=f2762e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2762e140]:
+                  - link "Semrush instagram" [ref=f2762e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2762e142]:
+                  - link "Semrush tiktok" [ref=f2762e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2762e144]:
+                  - link "Semrush youtube" [ref=f2762e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2762e146]:
+                  - link "Semrush facebook" [ref=f2762e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2762e148]:
+                  - link "Semrush twitter" [ref=f2762e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2762e150]:
+                - link "Adobe" [ref=f2762e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2762e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2762e154]:
+              - listitem [ref=f2762e155]:
+                - link "개인정보처리방침" [ref=f2762e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2762e157]:
+                - link "서비스 약관" [ref=f2762e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2762e159]:
+                - link "쿠키 설정" [ref=f2762e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2762e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2762e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2762e165] [cursor=pointer]:
+    - img [ref=f2762e167]
+    - generic:
+      - img

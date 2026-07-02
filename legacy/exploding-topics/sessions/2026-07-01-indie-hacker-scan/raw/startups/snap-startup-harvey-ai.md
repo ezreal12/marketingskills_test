@@ -1,0 +1,556 @@
+- generic [active] [ref=f2982e1]:
+  - generic [ref=f2982e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2982e4]
+    - generic [ref=f2982e5]:
+      - main [ref=f2982e6]:
+        - generic [ref=f2982e8]:
+          - generic [ref=f2982e10]:
+            - generic [ref=f2982e11]:
+              - link "Go to Semrush home" [ref=f2982e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2982e13]
+              - navigation [ref=f2982e15]:
+                - link "My apps" [ref=f2982e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2982e18]: My apps
+                - link "Store" [ref=f2982e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2982e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2982e22]:
+              - link "Exploding Topics" [ref=f2982e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2982e25]: Exploding Topics
+            - generic [ref=f2982e26]:
+              - link "User manual" [ref=f2982e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2982e28]:
+                  - img
+                  - generic [ref=f2982e29]: User manual
+              - button "Send feedback" [ref=f2982e30] [cursor=pointer]:
+                - generic [ref=f2982e31]:
+                  - img
+                  - generic [ref=f2982e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2982e33] [cursor=pointer]:
+                - img [ref=f2982e35]
+          - iframe [ref=f2982e38]:
+            - generic [ref=f2983e81]:
+              - generic [ref=f2983e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2983e83]:
+                  - link [ref=f2983e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2983e85]
+                  - link "Dashboard" [ref=f2983e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2983e105]
+                    - generic [ref=f2983e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2983e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2983e112]
+                    - generic [ref=f2983e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2983e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2983e123]
+                    - generic [ref=f2983e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2983e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2983e131]
+                    - generic [ref=f2983e135]: TikTok Insights
+                    - generic [ref=f2983e136]: BETA
+                  - link "Trend Analysis" [ref=f2983e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2983e139]
+                    - generic [ref=f2983e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2983e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2983e146]
+                    - generic [ref=f2983e149]: Trending Startups
+                    - img [ref=f2983e150]
+                  - link "Trending Products" [ref=f2983e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2983e154]
+                    - generic [ref=f2983e161]: Trending Products
+                  - link "Meta Trends" [ref=f2983e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2983e164]
+                    - generic [ref=f2983e168]: Meta Trends
+                  - link "Reports Library" [ref=f2983e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2983e171]
+                    - generic [ref=f2983e178]: Reports Library
+                  - link "API Access" [ref=f2983e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2983e181]
+                    - generic [ref=f2983e185]: API Access
+              - generic [ref=f2983e186]:
+                - generic [ref=f2983e187]:
+                  - generic [ref=f2983e188]: Harvey AI
+                  - generic [ref=f2983e189]:
+                    - button "Export To CSV" [ref=f2983e191] [cursor=pointer]:
+                      - img [ref=f2983e192]
+                      - text: Export To CSV
+                    - generic [ref=f2983e198] [cursor=pointer]: Track Topic
+                - generic [ref=f2983e199]:
+                  - generic [ref=f2983e201]:
+                    - img [ref=f2983e204]
+                    - generic [ref=f2983e205]: Generative artificial intelligence platform specifically designed for legal professionals. Harvey AI is trained on a large language model that includes legal-specific datasets and case law materials, differentiating it from other AI platforms that use general internet data. The platform primarily benefits legal professionals seeking advanced AI tools tailored to their industry-specific needs.
+                    - generic [ref=f2983e206]:
+                      - generic [ref=f2983e207]:
+                        - heading "January 2022" [level=4] [ref=f2983e208]
+                        - paragraph [ref=f2983e209]: Founded Date
+                      - generic [ref=f2983e210]:
+                        - heading "501-1000" [level=4] [ref=f2983e211]
+                        - paragraph [ref=f2983e212]: No. Employees
+                      - generic [ref=f2983e213]:
+                        - heading "$1.1B" [level=4] [ref=f2983e214]
+                        - paragraph [ref=f2983e215]: total Funding
+                      - generic [ref=f2983e216]:
+                        - heading "-" [level=4] [ref=f2983e217]
+                        - paragraph [ref=f2983e218]: Latest Round
+                      - generic [ref=f2983e219]:
+                        - heading "San Francisco, United States, North America" [level=4] [ref=f2983e220]
+                        - paragraph [ref=f2983e221]: Location
+                      - generic [ref=f2983e222]:
+                        - heading "www.harvey.ai" [level=4] [ref=f2983e223]:
+                          - link "www.harvey.ai" [ref=f2983e224] [cursor=pointer]:
+                            - /url: https://www.harvey.ai/
+                            - text: www.harvey.ai
+                            - img [ref=f2983e225]
+                        - paragraph [ref=f2983e228]: Website
+                      - generic [ref=f2983e229]:
+                        - heading [level=4] [ref=f2983e230]:
+                          - list [ref=f2983e231]:
+                            - listitem [ref=f2983e232]:
+                              - link [ref=f2983e233] [cursor=pointer]:
+                                - /url: https://www.facebook.com/harveyaibot/
+                                - img [ref=f2983e234]
+                            - listitem [ref=f2983e236]:
+                              - link [ref=f2983e237] [cursor=pointer]:
+                                - /url: https://twitter.com/harvey__ai
+                                - img [ref=f2983e238]
+                        - paragraph [ref=f2983e241]: Social Platforms
+                  - generic [ref=f2983e245]:
+                    - generic [ref=f2983e246]:
+                      - button "5 years" [ref=f2983e249] [cursor=pointer]:
+                        - generic [ref=f2983e250]: 5 years
+                        - img [ref=f2983e251]
+                      - generic [ref=f2983e254]:
+                        - generic [ref=f2983e255] [cursor=pointer]:
+                          - paragraph [ref=f2983e256]:
+                            - img [ref=f2983e257]
+                          - paragraph [ref=f2983e259]: Forecast
+                          - generic [ref=f2983e260]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2983e264]
+                    - generic [ref=f2983e268]:
+                      - generic [ref=f2983e269]:
+                        - generic [ref=f2983e270]: 110K
+                        - generic [ref=f2983e271]:
+                          - text: Volume
+                          - img [ref=f2983e272]
+                      - generic [ref=f2983e274]:
+                        - generic [ref=f2983e275]: +4300%
+                        - generic [ref=f2983e276]:
+                          - text: Growth
+                          - img [ref=f2983e277]
+                - generic [ref=f2983e283]:
+                  - generic [ref=f2983e285]:
+                    - generic [ref=f2983e286]:
+                      - text: Channel Breakdown
+                      - img [ref=f2983e287]
+                    - generic [ref=f2983e290]:
+                      - img [ref=f2983e293]
+                      - img [ref=f2983e301]
+                      - img [ref=f2983e308]
+                      - img [ref=f2983e315]
+                      - img [ref=f2983e323]
+                      - img [ref=f2983e331]
+                      - img [ref=f2983e338]
+                      - img [ref=f2983e346]
+                    - generic [ref=f2983e351]:
+                      - button [ref=f2983e352] [cursor=pointer]:
+                        - img [ref=f2983e353]
+                      - generic [ref=f2983e357]:
+                        - generic:
+                          - img [ref=f2983e360]
+                          - img [ref=f2983e364]
+                          - img [ref=f2983e367]
+                          - img [ref=f2983e370]
+                          - img [ref=f2983e374]
+                          - img [ref=f2983e378]
+                          - img [ref=f2983e381]
+                          - img [ref=f2983e385]
+                  - generic [ref=f2983e388]:
+                    - generic [ref=f2983e389]: Key Indicators
+                    - generic [ref=f2983e391]:
+                      - generic [ref=f2983e392]:
+                        - heading "Growth" [level=6] [ref=f2983e393]:
+                          - text: Growth
+                          - img [ref=f2983e396]
+                        - list [ref=f2983e398]:
+                          - listitem [ref=f2983e399]:
+                            - generic [ref=f2983e400]: Exploding
+                          - listitem [ref=f2983e401]:
+                            - generic [ref=f2983e402]: Regular
+                          - listitem [ref=f2983e403]:
+                            - generic [ref=f2983e404]: Peaked
+                      - generic [ref=f2983e405]:
+                        - heading "Speed" [level=6] [ref=f2983e406]:
+                          - text: Speed
+                          - img [ref=f2983e409]
+                        - list [ref=f2983e411]:
+                          - listitem [ref=f2983e412]:
+                            - generic [ref=f2983e413]: Exponential
+                          - listitem [ref=f2983e414]:
+                            - generic [ref=f2983e415]: Constant
+                          - listitem [ref=f2983e416]:
+                            - generic [ref=f2983e417]: Stationary
+                      - generic [ref=f2983e418]:
+                        - heading "Seasonality" [level=6] [ref=f2983e419]:
+                          - text: Seasonality
+                          - img [ref=f2983e422]
+                        - list [ref=f2983e424]:
+                          - listitem [ref=f2983e425]:
+                            - generic [ref=f2983e426]: High
+                          - listitem [ref=f2983e427]:
+                            - generic [ref=f2983e428]: Medium
+                          - listitem [ref=f2983e429]:
+                            - generic [ref=f2983e430]: Low
+                      - generic [ref=f2983e431]:
+                        - heading "Volatility" [level=6] [ref=f2983e432]:
+                          - text: Volatility
+                          - img [ref=f2983e435]
+                        - list [ref=f2983e437]:
+                          - listitem [ref=f2983e438]:
+                            - generic [ref=f2983e439]: High
+                          - listitem [ref=f2983e440]:
+                            - generic [ref=f2983e441]: Average
+                          - listitem [ref=f2983e442]:
+                            - generic [ref=f2983e443]: Low
+                      - generic [ref=f2983e444]:
+                        - heading "Sentiment" [level=6] [ref=f2983e445]:
+                          - text: Sentiment
+                          - img [ref=f2983e448]
+                        - list [ref=f2983e450]:
+                          - listitem [ref=f2983e451]:
+                            - generic [ref=f2983e452]: Positive
+                          - listitem [ref=f2983e453]:
+                            - generic [ref=f2983e454]: Neutral
+                          - listitem [ref=f2983e455]:
+                            - generic [ref=f2983e456]: Negative
+                      - generic [ref=f2983e457]:
+                        - heading "Forecast" [level=6] [ref=f2983e458]:
+                          - text: Forecast
+                          - img [ref=f2983e461]
+                        - list [ref=f2983e463]:
+                          - listitem [ref=f2983e464]:
+                            - generic [ref=f2983e465]: Growing
+                          - listitem [ref=f2983e466]:
+                            - generic [ref=f2983e467]: Stationary
+                          - listitem [ref=f2983e468]:
+                            - generic [ref=f2983e469]: Declining
+                  - generic [ref=f2983e471]:
+                    - generic [ref=f2983e472]: Categories
+                    - generic [ref=f2983e474]:
+                      - link "Business" [ref=f2983e475] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/business-trending-startups
+                      - link "Technology" [ref=f2983e476] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "Legal" [ref=f2983e477] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/legal-trending-startups
+                      - link "Artificial Intelligence" [ref=f2983e478] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/ai-trending-startups
+                - generic [ref=f2983e480]:
+                  - generic [ref=f2983e482]:
+                    - img [ref=f2983e484]
+                    - generic [ref=f2983e488]: Related Startups
+                  - generic [ref=f2983e489]:
+                    - generic [ref=f2983e490] [cursor=pointer]:
+                      - generic [ref=f2983e491]:
+                        - figure [ref=f2983e492]:
+                          - img [ref=f2983e493]
+                        - generic [ref=f2983e494]: LegalPlace
+                      - paragraph [ref=f2983e496]: Legal services company based in Paris, France, assisting individuals and businesses with various legal and administrative tasks. They offer services such as creating companies, drafting contracts, and managing vehicle sales, designed to be simple, quick, and efficient. LegalPlace primarily serves individuals and businesses seeking streamlined legal solutions.
+                      - generic [ref=f2983e500]: +300%
+                      - link [ref=f2983e501]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/legalplace
+                    - generic [ref=f2983e502] [cursor=pointer]:
+                      - generic [ref=f2983e503]:
+                        - figure [ref=f2983e504]:
+                          - img [ref=f2983e505]
+                        - generic [ref=f2983e506]: Cloudlex
+                      - paragraph [ref=f2983e508]: A software company based in New York that specializes in providing cloud-based legal software designed exclusively for plaintiff personal injury law firms. Their platform helps law firms manage and grow their practice by offering tools for case management, from intake through closure and beyond, featuring an intuitive interface, 24/7 access, and an infrastructure-free setup, making it secure and cost-effective. The primary users of this software are plaintiff personal injury law firms seeking efficient and comprehensive case management solutions.
+                      - generic [ref=f2983e512]: +729%
+                      - link [ref=f2983e513]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/cloudlex
+                    - generic [ref=f2983e514] [cursor=pointer]:
+                      - generic [ref=f2983e515]:
+                        - figure [ref=f2983e516]:
+                          - img [ref=f2983e517]
+                        - generic [ref=f2983e518]: Legal pigeon
+                      - paragraph [ref=f2983e520]: Platform designed to assist lawyers in finding substitute attorneys for court hearings, providing a streamlined process for legal professionals. Legal Pigeon offers features such as document sharing and post-hearing reports, which enhance communication and efficiency in legal proceedings. This platform is particularly beneficial for lawyers and law firms seeking reliable and efficient solutions for managing court appearances and related tasks.
+                      - generic [ref=f2983e524]: +411%
+                      - link [ref=f2983e525]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/legal-pigeon
+                    - generic [ref=f2983e526] [cursor=pointer]:
+                      - generic [ref=f2983e527]:
+                        - figure [ref=f2983e528]:
+                          - img [ref=f2983e529]
+                        - generic [ref=f2983e530]: Clio Duo
+                      - paragraph [ref=f2983e532]: Clio is a Canadian legal technology company that offers cloud-based software solutions for law firms, focusing on practice management, client intake, billing, and document automation. Its platform integrates tools such as Clio Manage and Clio Grow, providing features like case tracking, timekeeping, secure client communication, and over 250 third-party integrations, all accessible via web and mobile applications. Clio primarily serves solo practitioners, small to mid-sized law firms, and legal departments seeking to streamline operations and enhance client service through digital transformation
+                      - generic [ref=f2983e536]: +6200%
+                      - link [ref=f2983e537]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/clio-duo
+                - generic [ref=f2983e539]:
+                  - generic [ref=f2983e541]:
+                    - img [ref=f2983e543]
+                    - generic [ref=f2983e548]: Related Trends
+                  - generic [ref=f2983e551]:
+                    - generic [ref=f2983e552]:
+                      - link "harvey ai legal +238%" [ref=f2983e553] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20legal&geo=ALL
+                        - generic [ref=f2983e554]:
+                          - generic [ref=f2983e555]: harvey ai legal
+                          - generic [ref=f2983e563]: +238%
+                      - link "harvey ai careers +309%" [ref=f2983e564] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20careers&geo=ALL
+                        - generic [ref=f2983e565]:
+                          - generic [ref=f2983e566]: harvey ai careers
+                          - generic [ref=f2983e574]: +309%
+                      - link "harvey ai valuation +82%" [ref=f2983e575] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20valuation&geo=ALL
+                        - generic [ref=f2983e576]:
+                          - generic [ref=f2983e577]: harvey ai valuation
+                          - generic [ref=f2983e585]: +82%
+                      - link "harvey ai pricing +60%" [ref=f2983e586] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20pricing&geo=ALL
+                        - generic [ref=f2983e587]:
+                          - generic [ref=f2983e588]: harvey ai pricing
+                          - generic [ref=f2983e596]: +60%
+                      - link "harvey ai login +805%" [ref=f2983e597] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20login&geo=ALL
+                        - generic [ref=f2983e598]:
+                          - generic [ref=f2983e599]: harvey ai login
+                          - generic [ref=f2983e607]: +805%
+                      - link "harvey ai tool +85%" [ref=f2983e608] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20tool&geo=ALL
+                        - generic [ref=f2983e609]:
+                          - generic [ref=f2983e610]: harvey ai tool
+                          - generic [ref=f2983e618]: +85%
+                      - link "harvey ai jobs +175%" [ref=f2983e619] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20jobs&geo=ALL
+                        - generic [ref=f2983e620]:
+                          - generic [ref=f2983e621]: harvey ai jobs
+                          - generic [ref=f2983e629]: +175%
+                      - link "harvey ai reddit +23%" [ref=f2983e630] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20reddit&geo=ALL
+                        - generic [ref=f2983e631]:
+                          - generic [ref=f2983e632]: harvey ai reddit
+                          - generic [ref=f2983e640]: +23%
+                      - link "harvey ai logo +122%" [ref=f2983e641] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20logo&geo=ALL
+                        - generic [ref=f2983e642]:
+                          - generic [ref=f2983e643]: harvey ai logo
+                          - generic [ref=f2983e651]: +122%
+                      - link "harvey ai demo +52%" [ref=f2983e652] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20demo&geo=ALL
+                        - generic [ref=f2983e653]:
+                          - generic [ref=f2983e654]: harvey ai demo
+                          - generic [ref=f2983e662]: +52%
+                      - link "harvey ai review +23%" [ref=f2983e663] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20review&geo=ALL
+                        - generic [ref=f2983e664]:
+                          - generic [ref=f2983e665]: harvey ai review
+                          - generic [ref=f2983e673]: +23%
+                      - link "harvey ai interview +75%" [ref=f2983e674] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20interview&geo=ALL
+                        - generic [ref=f2983e675]:
+                          - generic [ref=f2983e676]: harvey ai interview
+                          - generic [ref=f2983e684]: +75%
+                      - link "harvey ai vault +29%" [ref=f2983e685] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20vault&geo=ALL
+                        - generic [ref=f2983e686]:
+                          - generic [ref=f2983e687]: harvey ai vault
+                          - generic [ref=f2983e695]: +29%
+                      - link "harvey ai founder +127%" [ref=f2983e696] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harvey%20ai%20founder&geo=ALL
+                        - generic [ref=f2983e697]:
+                          - generic [ref=f2983e698]: harvey ai founder
+                          - generic [ref=f2983e706]: +127%
+                    - generic [ref=f2983e707]:
+                      - generic [ref=f2983e708]: Page 1 of 8
+                      - generic [ref=f2983e709] [cursor=pointer]:
+                        - generic [ref=f2983e710]: Next
+                        - img [ref=f2983e711]
+              - contentinfo [ref=f2983e713]:
+                - paragraph [ref=f2983e714]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2982e39]:
+          - list "유용한 링크" [ref=f2982e41]:
+            - listitem [ref=f2982e42]:
+              - link "쿠키 설정" [ref=f2982e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2982e44]:
+              - link "법률 정보" [ref=f2982e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2982e46]:
+              - link "문의하기" [ref=f2982e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2982e48] [cursor=pointer]
+        - contentinfo [ref=f2982e53]:
+          - generic [ref=f2982e54]:
+            - generic [ref=f2982e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2982e56]
+              - paragraph [ref=f2982e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2982e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2982e59]:
+              - generic [ref=f2982e60]:
+                - paragraph [ref=f2982e61]: Semrush
+                - list [ref=f2982e62]:
+                  - listitem [ref=f2982e63]:
+                    - link "Semrush One" [ref=f2982e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2982e65]:
+                    - link "기능" [ref=f2982e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2982e67]:
+                    - link "가격" [ref=f2982e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2982e69]:
+                    - link "Semrush 비교" [ref=f2982e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2982e71]:
+                    - link "성공사례" [ref=f2982e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2982e73]:
+                    - link "통계 자료 및 수치" [ref=f2982e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2982e75]:
+                    - link "제휴 프로그램" [ref=f2982e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2982e77]:
+                - paragraph [ref=f2982e78]: 추가 도구
+                - list [ref=f2982e79]:
+                  - listitem [ref=f2982e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2982e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2982e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2982e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2982e84]:
+                    - link "엔터프라이즈 SI" [ref=f2982e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2982e86]:
+                    - link "Insights24" [ref=f2982e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2982e88]:
+                    - link "Mfour" [ref=f2982e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2982e90]:
+                    - link "App Center" [ref=f2982e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2982e92]:
+                    - link "상위 웹사이트" [ref=f2982e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2982e94]:
+                    - link "무료 도구" [ref=f2982e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2982e96]:
+                    - link "Sensor" [ref=f2982e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2982e98]:
+                - paragraph [ref=f2982e99]: 회사
+                - list [ref=f2982e100]:
+                  - listitem [ref=f2982e101]:
+                    - link "회사 정보" [ref=f2982e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2982e103]:
+                    - link "뉴스" [ref=f2982e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2982e105]:
+                    - link "지원 가능 직무" [ref=f2982e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2982e107]:
+                    - link "파트너" [ref=f2982e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2982e109]:
+                    - link "Semrush Select" [ref=f2982e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2982e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2982e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2982e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2982e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2982e115]:
+                    - link "문의하기" [ref=f2982e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2982e117]:
+                - generic [ref=f2982e118]:
+                  - paragraph [ref=f2982e119]: 지원
+                  - list [ref=f2982e120]:
+                    - listitem [ref=f2982e121]:
+                      - link "지식 베이스" [ref=f2982e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2982e123]:
+                      - link "아카데미" [ref=f2982e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2982e125]:
+                      - link "Semrush API" [ref=f2982e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2982e127]:
+                  - paragraph [ref=f2982e128]: 업계 뉴스
+                  - list [ref=f2982e129]:
+                    - listitem [ref=f2982e130]:
+                      - link "Semrush 블로그" [ref=f2982e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2982e132]:
+                      - link "웨비나" [ref=f2982e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2982e134]:
+                      - link "앰배서더 프로그램" [ref=f2982e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2982e136]:
+              - list [ref=f2982e137]:
+                - listitem [ref=f2982e138]:
+                  - link "Semrush linkedin" [ref=f2982e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2982e140]:
+                  - link "Semrush instagram" [ref=f2982e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2982e142]:
+                  - link "Semrush tiktok" [ref=f2982e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2982e144]:
+                  - link "Semrush youtube" [ref=f2982e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2982e146]:
+                  - link "Semrush facebook" [ref=f2982e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2982e148]:
+                  - link "Semrush twitter" [ref=f2982e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2982e150]:
+                - link "Adobe" [ref=f2982e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2982e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2982e154]:
+              - listitem [ref=f2982e155]:
+                - link "개인정보처리방침" [ref=f2982e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2982e157]:
+                - link "서비스 약관" [ref=f2982e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2982e159]:
+                - link "쿠키 설정" [ref=f2982e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2982e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2982e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2982e165] [cursor=pointer]:
+    - img [ref=f2982e167]
+    - generic:
+      - img

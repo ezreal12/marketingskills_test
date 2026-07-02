@@ -1,0 +1,818 @@
+- generic [active] [ref=f1003e1]:
+  - generic [ref=f1003e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1003e4]
+    - generic [ref=f1003e5]:
+      - main [ref=f1003e6]:
+        - generic [ref=f1003e8]:
+          - generic [ref=f1003e10]:
+            - generic [ref=f1003e11]:
+              - link "Go to Semrush home" [ref=f1003e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1003e13]
+              - navigation [ref=f1003e15]:
+                - link "My apps" [ref=f1003e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1003e18]: My apps
+                - link "Store" [ref=f1003e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1003e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1003e22]:
+              - link "Exploding Topics" [ref=f1003e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1003e25]: Exploding Topics
+            - generic [ref=f1003e26]:
+              - link "User manual" [ref=f1003e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1003e28]:
+                  - img
+                  - generic [ref=f1003e29]: User manual
+              - button "Send feedback" [ref=f1003e30] [cursor=pointer]:
+                - generic [ref=f1003e31]:
+                  - img
+                  - generic [ref=f1003e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1003e33] [cursor=pointer]:
+                - img [ref=f1003e35]
+          - iframe [ref=f1003e38]:
+            - generic [ref=f1004e81]:
+              - generic [ref=f1004e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1004e83]:
+                  - link [ref=f1004e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1004e85]
+                  - link "Dashboard" [ref=f1004e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1004e105]
+                    - generic [ref=f1004e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1004e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1004e112]
+                    - generic [ref=f1004e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1004e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1004e123]
+                    - generic [ref=f1004e128]: Trends Database
+                    - img [ref=f1004e129]
+                  - link "TikTok Insights BETA" [ref=f1004e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1004e133]
+                    - generic [ref=f1004e137]: TikTok Insights
+                    - generic [ref=f1004e138]: BETA
+                  - link "Trend Analysis" [ref=f1004e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1004e141]
+                    - generic [ref=f1004e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1004e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1004e148]
+                    - generic [ref=f1004e151]: Trending Startups
+                  - link "Trending Products" [ref=f1004e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1004e154]
+                    - generic [ref=f1004e161]: Trending Products
+                  - link "Meta Trends" [ref=f1004e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1004e164]
+                    - generic [ref=f1004e168]: Meta Trends
+                  - link "Reports Library" [ref=f1004e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1004e171]
+                    - generic [ref=f1004e178]: Reports Library
+                  - link "API Access" [ref=f1004e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1004e181]
+                    - generic [ref=f1004e185]: API Access
+              - generic [ref=f1004e186]:
+                - generic [ref=f1004e187]:
+                  - link "Database" [ref=f1004e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1004e189]: /
+                  - generic [ref=f1004e190]: Marketing
+                - generic [ref=f1004e191]:
+                  - generic [ref=f1004e192]: Marketing Topics
+                  - button "Export Trend Data to CSV" [ref=f1004e194] [cursor=pointer]:
+                    - img [ref=f1004e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1004e199]:
+                  - generic [ref=f1004e200]:
+                    - generic [ref=f1004e201]: Sort By
+                    - generic [ref=f1004e206] [cursor=pointer]:
+                      - generic [ref=f1004e207]: Discovered Date
+                      - img [ref=f1004e208]
+                  - generic [ref=f1004e210]:
+                    - generic [ref=f1004e211]: Timeframe
+                    - generic [ref=f1004e216] [cursor=pointer]:
+                      - generic [ref=f1004e217]: 5 years
+                      - img [ref=f1004e218]
+                  - generic [ref=f1004e220]:
+                    - generic [ref=f1004e221]: Growth
+                    - generic [ref=f1004e226] [cursor=pointer]:
+                      - generic [ref=f1004e227]: regular
+                      - img [ref=f1004e228]
+                  - generic [ref=f1004e230]:
+                    - generic [ref=f1004e231]: Type
+                    - generic [ref=f1004e236] [cursor=pointer]:
+                      - generic [ref=f1004e237]: non-brands
+                      - img [ref=f1004e238]
+                  - generic [ref=f1004e240]:
+                    - generic [ref=f1004e241]: Volatility
+                    - generic [ref=f1004e246] [cursor=pointer]:
+                      - generic [ref=f1004e247]: Volatile + Stable
+                      - img [ref=f1004e248]
+                - generic [ref=f1004e251]:
+                  - link "Ai writing tool 14.8K Volume +4700% Growth Free AI writing tool designed to assist in creating blog post ideas, outlines, emails, and paragraphs based on user inputs. It includes SEO features and allows users to specify the tone of voice and audience reading level, differentiating it from other AI writing tools by its comprehensive customization options. This tool is particularly useful for content creators, marketers, and businesses looking to streamline their content generation process while maintaining quality and relevance. Track Topic" [ref=f1004e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-writing-tool
+                    - link "Ai writing tool 14.8K Volume +4700% Growth Free AI writing tool designed to assist in creating blog post ideas, outlines, emails, and paragraphs based on user inputs. It includes SEO features and allows users to specify the tone of voice and audience reading level, differentiating it from other AI writing tools by its comprehensive customization options. This tool is particularly useful for content creators, marketers, and businesses looking to streamline their content generation process while maintaining quality and relevance. Track Topic" [ref=f1004e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-writing-tool
+                      - generic [ref=f1004e255]:
+                        - generic [ref=f1004e256]:
+                          - generic [ref=f1004e258]: Ai writing tool
+                          - generic [ref=f1004e261]:
+                            - generic [ref=f1004e262]:
+                              - generic [ref=f1004e263]: 14.8K
+                              - generic [ref=f1004e264]: Volume
+                            - generic [ref=f1004e265]:
+                              - generic [ref=f1004e266]: +4700%
+                              - generic [ref=f1004e267]: Growth
+                        - generic [ref=f1004e271]:
+                          - generic [ref=f1004e272]: Free AI writing tool designed to assist in creating blog post ideas, outlines, emails, and paragraphs based on user inputs. It includes SEO features and allows users to specify the tone of voice and audience reading level, differentiating it from other AI writing tools by its comprehensive customization options. This tool is particularly useful for content creators, marketers, and businesses looking to streamline their content generation process while maintaining quality and relevance.
+                          - generic [ref=f1004e276]: Track Topic
+                  - link "Content creation studio 480 Volume +4800% Growth A facility or service that assists companies in developing and producing digital content for their clients. Content creation studios offer a range of services including video and audio production, social media copywriting, visual design, and paid media plan development, ensuring high-quality digital content to engage audiences and promote brands. These studios are essential for businesses aiming to enhance their digital presence and effectively communicate with their target audience. Track Topic" [ref=f1004e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/content-creation-studio
+                    - link "Content creation studio 480 Volume +4800% Growth A facility or service that assists companies in developing and producing digital content for their clients. Content creation studios offer a range of services including video and audio production, social media copywriting, visual design, and paid media plan development, ensuring high-quality digital content to engage audiences and promote brands. These studios are essential for businesses aiming to enhance their digital presence and effectively communicate with their target audience. Track Topic" [ref=f1004e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/content-creation-studio
+                      - generic [ref=f1004e280]:
+                        - generic [ref=f1004e281]:
+                          - generic [ref=f1004e283]: Content creation studio
+                          - generic [ref=f1004e286]:
+                            - generic [ref=f1004e287]:
+                              - generic [ref=f1004e288]: "480"
+                              - generic [ref=f1004e289]: Volume
+                            - generic [ref=f1004e290]:
+                              - generic [ref=f1004e291]: +4800%
+                              - generic [ref=f1004e292]: Growth
+                        - generic [ref=f1004e296]:
+                          - generic [ref=f1004e297]: A facility or service that assists companies in developing and producing digital content for their clients. Content creation studios offer a range of services including video and audio production, social media copywriting, visual design, and paid media plan development, ensuring high-quality digital content to engage audiences and promote brands. These studios are essential for businesses aiming to enhance their digital presence and effectively communicate with their target audience.
+                          - generic [ref=f1004e301]: Track Topic
+                  - link "Uncanny automator 1.6K Volume +263% Growth Tool designed to automate WordPress sites without requiring any coding. It allows users to create automations that connect various WordPress plugins, sites, and applications, offering billions of possible recipe combinations to streamline workflows and enhance functionality. Uncanny Automator is particularly useful for WordPress site administrators and developers looking to enhance site efficiency and user experience through automation. Track Topic" [ref=f1004e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/uncanny-automator
+                    - link "Uncanny automator 1.6K Volume +263% Growth Tool designed to automate WordPress sites without requiring any coding. It allows users to create automations that connect various WordPress plugins, sites, and applications, offering billions of possible recipe combinations to streamline workflows and enhance functionality. Uncanny Automator is particularly useful for WordPress site administrators and developers looking to enhance site efficiency and user experience through automation. Track Topic" [ref=f1004e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/uncanny-automator
+                      - generic [ref=f1004e305]:
+                        - generic [ref=f1004e306]:
+                          - generic [ref=f1004e308]: Uncanny automator
+                          - generic [ref=f1004e311]:
+                            - generic [ref=f1004e312]:
+                              - generic [ref=f1004e313]: 1.6K
+                              - generic [ref=f1004e314]: Volume
+                            - generic [ref=f1004e315]:
+                              - generic [ref=f1004e316]: +263%
+                              - generic [ref=f1004e317]: Growth
+                        - generic [ref=f1004e321]:
+                          - generic [ref=f1004e322]: Tool designed to automate WordPress sites without requiring any coding. It allows users to create automations that connect various WordPress plugins, sites, and applications, offering billions of possible recipe combinations to streamline workflows and enhance functionality. Uncanny Automator is particularly useful for WordPress site administrators and developers looking to enhance site efficiency and user experience through automation.
+                          - generic [ref=f1004e326]: Track Topic
+                  - link "Ai content 6.6K Volume +5000% Growth Content generated or enhanced by artificial intelligence, encompassing text, images, videos, audio, and personalized content. AI content is utilized in various applications such as text generation, image creation, video production, music composition, content personalization, and moderation, offering efficiency and scalability in content creation processes. This type of content is particularly beneficial for businesses, marketers, and content creators seeking to automate and optimize their content production workflows. Track Topic" [ref=f1004e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-content
+                    - link "Ai content 6.6K Volume +5000% Growth Content generated or enhanced by artificial intelligence, encompassing text, images, videos, audio, and personalized content. AI content is utilized in various applications such as text generation, image creation, video production, music composition, content personalization, and moderation, offering efficiency and scalability in content creation processes. This type of content is particularly beneficial for businesses, marketers, and content creators seeking to automate and optimize their content production workflows. Track Topic" [ref=f1004e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-content
+                      - generic [ref=f1004e330]:
+                        - generic [ref=f1004e331]:
+                          - generic [ref=f1004e333]: Ai content
+                          - generic [ref=f1004e336]:
+                            - generic [ref=f1004e337]:
+                              - generic [ref=f1004e338]: 6.6K
+                              - generic [ref=f1004e339]: Volume
+                            - generic [ref=f1004e340]:
+                              - generic [ref=f1004e341]: +5000%
+                              - generic [ref=f1004e342]: Growth
+                        - generic [ref=f1004e346]:
+                          - generic [ref=f1004e347]: Content generated or enhanced by artificial intelligence, encompassing text, images, videos, audio, and personalized content. AI content is utilized in various applications such as text generation, image creation, video production, music composition, content personalization, and moderation, offering efficiency and scalability in content creation processes. This type of content is particularly beneficial for businesses, marketers, and content creators seeking to automate and optimize their content production workflows.
+                          - generic [ref=f1004e351]: Track Topic
+                  - link "AI copywriting tool 720 Volume +291% Growth Software applications that use artificial intelligence to generate written content. These tools analyze data from various sources to create optimized content, improving search engine rankings and enhancing user experience. AI copywriting tools are beneficial for marketers, content creators, and businesses looking to streamline their content production process and improve SEO performance. Track Topic" [ref=f1004e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-copywriting-tool
+                    - link "AI copywriting tool 720 Volume +291% Growth Software applications that use artificial intelligence to generate written content. These tools analyze data from various sources to create optimized content, improving search engine rankings and enhancing user experience. AI copywriting tools are beneficial for marketers, content creators, and businesses looking to streamline their content production process and improve SEO performance. Track Topic" [ref=f1004e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-copywriting-tool
+                      - generic [ref=f1004e355]:
+                        - generic [ref=f1004e356]:
+                          - generic [ref=f1004e358]: AI copywriting tool
+                          - generic [ref=f1004e361]:
+                            - generic [ref=f1004e362]:
+                              - generic [ref=f1004e363]: "720"
+                              - generic [ref=f1004e364]: Volume
+                            - generic [ref=f1004e365]:
+                              - generic [ref=f1004e366]: +291%
+                              - generic [ref=f1004e367]: Growth
+                        - generic [ref=f1004e371]:
+                          - generic [ref=f1004e372]: Software applications that use artificial intelligence to generate written content. These tools analyze data from various sources to create optimized content, improving search engine rankings and enhancing user experience. AI copywriting tools are beneficial for marketers, content creators, and businesses looking to streamline their content production process and improve SEO performance.
+                          - generic [ref=f1004e376]: Track Topic
+                  - link "Wp rocket 33.1K Volume +38% Growth Premium caching plugin designed to improve website loading speed and SEO ranking. It offers a variety of automated features, including file optimization and lazy loading of images, to enhance website performance. WP Rocket is primarily targeted at website owners and developers seeking to optimize their site's speed and overall user experience. Track Topic" [ref=f1004e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wp-rocket
+                    - link "Wp rocket 33.1K Volume +38% Growth Premium caching plugin designed to improve website loading speed and SEO ranking. It offers a variety of automated features, including file optimization and lazy loading of images, to enhance website performance. WP Rocket is primarily targeted at website owners and developers seeking to optimize their site's speed and overall user experience. Track Topic" [ref=f1004e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wp-rocket
+                      - generic [ref=f1004e380]:
+                        - generic [ref=f1004e381]:
+                          - generic [ref=f1004e383]: Wp rocket
+                          - generic [ref=f1004e386]:
+                            - generic [ref=f1004e387]:
+                              - generic [ref=f1004e388]: 33.1K
+                              - generic [ref=f1004e389]: Volume
+                            - generic [ref=f1004e390]:
+                              - generic [ref=f1004e391]: +38%
+                              - generic [ref=f1004e392]: Growth
+                        - generic [ref=f1004e396]:
+                          - generic [ref=f1004e397]: Premium caching plugin designed to improve website loading speed and SEO ranking. It offers a variety of automated features, including file optimization and lazy loading of images, to enhance website performance. WP Rocket is primarily targeted at website owners and developers seeking to optimize their site's speed and overall user experience.
+                          - generic [ref=f1004e401]: Track Topic
+                  - link "Ephemeral content 480 Volume +500% Growth Media that is short-lived and typically disappears after a certain period, usually 24 hours. This type of content is popular on social media platforms like Snapchat, Instagram, and Facebook Stories, creating a sense of urgency and exclusivity to drive higher engagement rates. It is particularly appealing to younger audiences and social media users who enjoy sharing spontaneous, temporary updates. Track Topic" [ref=f1004e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ephemeral-content
+                    - link "Ephemeral content 480 Volume +500% Growth Media that is short-lived and typically disappears after a certain period, usually 24 hours. This type of content is popular on social media platforms like Snapchat, Instagram, and Facebook Stories, creating a sense of urgency and exclusivity to drive higher engagement rates. It is particularly appealing to younger audiences and social media users who enjoy sharing spontaneous, temporary updates. Track Topic" [ref=f1004e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ephemeral-content
+                      - generic [ref=f1004e405]:
+                        - generic [ref=f1004e406]:
+                          - generic [ref=f1004e408]: Ephemeral content
+                          - generic [ref=f1004e411]:
+                            - generic [ref=f1004e412]:
+                              - generic [ref=f1004e413]: "480"
+                              - generic [ref=f1004e414]: Volume
+                            - generic [ref=f1004e415]:
+                              - generic [ref=f1004e416]: +500%
+                              - generic [ref=f1004e417]: Growth
+                        - generic [ref=f1004e421]:
+                          - generic [ref=f1004e422]: Media that is short-lived and typically disappears after a certain period, usually 24 hours. This type of content is popular on social media platforms like Snapchat, Instagram, and Facebook Stories, creating a sense of urgency and exclusivity to drive higher engagement rates. It is particularly appealing to younger audiences and social media users who enjoy sharing spontaneous, temporary updates.
+                          - generic [ref=f1004e426]: Track Topic
+                  - link "Demand-side platform 3.6K Volume +4200% Growth Software used by advertisers to purchase digital advertising inventory in an automated manner. It facilitates real-time bidding, audience targeting, and performance tracking, often integrating with data management platforms to optimize ad campaigns. Demand-side platforms are primarily utilized by advertisers and marketing agencies seeking to enhance the efficiency and effectiveness of their digital advertising efforts. Track Topic" [ref=f1004e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/demand-side-platform
+                    - link "Demand-side platform 3.6K Volume +4200% Growth Software used by advertisers to purchase digital advertising inventory in an automated manner. It facilitates real-time bidding, audience targeting, and performance tracking, often integrating with data management platforms to optimize ad campaigns. Demand-side platforms are primarily utilized by advertisers and marketing agencies seeking to enhance the efficiency and effectiveness of their digital advertising efforts. Track Topic" [ref=f1004e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/demand-side-platform
+                      - generic [ref=f1004e430]:
+                        - generic [ref=f1004e431]:
+                          - generic [ref=f1004e433]: Demand-side platform
+                          - generic [ref=f1004e436]:
+                            - generic [ref=f1004e437]:
+                              - generic [ref=f1004e438]: 3.6K
+                              - generic [ref=f1004e439]: Volume
+                            - generic [ref=f1004e440]:
+                              - generic [ref=f1004e441]: +4200%
+                              - generic [ref=f1004e442]: Growth
+                        - generic [ref=f1004e446]:
+                          - generic [ref=f1004e447]: Software used by advertisers to purchase digital advertising inventory in an automated manner. It facilitates real-time bidding, audience targeting, and performance tracking, often integrating with data management platforms to optimize ad campaigns. Demand-side platforms are primarily utilized by advertisers and marketing agencies seeking to enhance the efficiency and effectiveness of their digital advertising efforts.
+                          - generic [ref=f1004e451]: Track Topic
+                  - link "Google discover 60.5K Volume +100% Growth Feature of the Google Search app that provides a personalized feed of content to users based on their interests, search history, and interactions with Google services. It aims to deliver relevant articles, news, and other types of content without the user having to perform a search query, using machine learning algorithms to curate content. Google Discover is particularly beneficial for users looking to stay updated with topics of interest in a dynamic and engaging manner. Track Topic" [ref=f1004e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/google-discover
+                    - link "Google discover 60.5K Volume +100% Growth Feature of the Google Search app that provides a personalized feed of content to users based on their interests, search history, and interactions with Google services. It aims to deliver relevant articles, news, and other types of content without the user having to perform a search query, using machine learning algorithms to curate content. Google Discover is particularly beneficial for users looking to stay updated with topics of interest in a dynamic and engaging manner. Track Topic" [ref=f1004e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/google-discover
+                      - generic [ref=f1004e455]:
+                        - generic [ref=f1004e456]:
+                          - generic [ref=f1004e458]: Google discover
+                          - generic [ref=f1004e461]:
+                            - generic [ref=f1004e462]:
+                              - generic [ref=f1004e463]: 60.5K
+                              - generic [ref=f1004e464]: Volume
+                            - generic [ref=f1004e465]:
+                              - generic [ref=f1004e466]: +100%
+                              - generic [ref=f1004e467]: Growth
+                        - generic [ref=f1004e471]:
+                          - generic [ref=f1004e472]: Feature of the Google Search app that provides a personalized feed of content to users based on their interests, search history, and interactions with Google services. It aims to deliver relevant articles, news, and other types of content without the user having to perform a search query, using machine learning algorithms to curate content. Google Discover is particularly beneficial for users looking to stay updated with topics of interest in a dynamic and engaging manner.
+                          - generic [ref=f1004e476]: Track Topic
+                  - link "mqls 22.2K Volume +394% Growth Marketing Qualified Leads (MQLs) are potential customers who have demonstrated interest in a company's products or services through marketing activities. These leads are considered more likely to convert into customers compared to other leads because they have engaged with marketing content, such as downloading a whitepaper or attending a webinar. MQLs are primarily targeted by marketing and sales teams aiming to nurture and convert them into paying customers. Track Topic" [ref=f1004e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mqls
+                    - link "mqls 22.2K Volume +394% Growth Marketing Qualified Leads (MQLs) are potential customers who have demonstrated interest in a company's products or services through marketing activities. These leads are considered more likely to convert into customers compared to other leads because they have engaged with marketing content, such as downloading a whitepaper or attending a webinar. MQLs are primarily targeted by marketing and sales teams aiming to nurture and convert them into paying customers. Track Topic" [ref=f1004e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mqls
+                      - generic [ref=f1004e480]:
+                        - generic [ref=f1004e481]:
+                          - generic [ref=f1004e483]: mqls
+                          - generic [ref=f1004e486]:
+                            - generic [ref=f1004e487]:
+                              - generic [ref=f1004e488]: 22.2K
+                              - generic [ref=f1004e489]: Volume
+                            - generic [ref=f1004e490]:
+                              - generic [ref=f1004e491]: +394%
+                              - generic [ref=f1004e492]: Growth
+                        - generic [ref=f1004e496]:
+                          - generic [ref=f1004e497]: Marketing Qualified Leads (MQLs) are potential customers who have demonstrated interest in a company's products or services through marketing activities. These leads are considered more likely to convert into customers compared to other leads because they have engaged with marketing content, such as downloading a whitepaper or attending a webinar. MQLs are primarily targeted by marketing and sales teams aiming to nurture and convert them into paying customers.
+                          - generic [ref=f1004e501]: Track Topic
+                  - link "Influencer search engine 70 Volume +3100% Growth A tool designed to help brands identify and connect with social media influencers across various platforms such as YouTube, Instagram, and TikTok. It provides valuable insights and data to facilitate collaborations for marketing campaigns, differentiating itself by offering advanced search filters and analytics to find the most suitable influencers. This tool is primarily targeted at e-commerce and direct-to-consumer brands looking to enhance their marketing strategies through influencer partnerships. Track Topic" [ref=f1004e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/influencer-search-engine
+                    - link "Influencer search engine 70 Volume +3100% Growth A tool designed to help brands identify and connect with social media influencers across various platforms such as YouTube, Instagram, and TikTok. It provides valuable insights and data to facilitate collaborations for marketing campaigns, differentiating itself by offering advanced search filters and analytics to find the most suitable influencers. This tool is primarily targeted at e-commerce and direct-to-consumer brands looking to enhance their marketing strategies through influencer partnerships. Track Topic" [ref=f1004e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/influencer-search-engine
+                      - generic [ref=f1004e505]:
+                        - generic [ref=f1004e506]:
+                          - generic [ref=f1004e508]: Influencer search engine
+                          - generic [ref=f1004e511]:
+                            - generic [ref=f1004e512]:
+                              - generic [ref=f1004e513]: "70"
+                              - generic [ref=f1004e514]: Volume
+                            - generic [ref=f1004e515]:
+                              - generic [ref=f1004e516]: +3100%
+                              - generic [ref=f1004e517]: Growth
+                        - generic [ref=f1004e521]:
+                          - generic [ref=f1004e522]: A tool designed to help brands identify and connect with social media influencers across various platforms such as YouTube, Instagram, and TikTok. It provides valuable insights and data to facilitate collaborations for marketing campaigns, differentiating itself by offering advanced search filters and analytics to find the most suitable influencers. This tool is primarily targeted at e-commerce and direct-to-consumer brands looking to enhance their marketing strategies through influencer partnerships.
+                          - generic [ref=f1004e526]: Track Topic
+                  - link "Greenwashing 165K Volume +244% Growth Deceptive practice where companies present themselves as more environmentally friendly than they actually are. This often involves misleading claims about the environmental benefits of products, services, or company practices, aiming to attract environmentally conscious consumers without making substantial changes. Greenwashing primarily targets consumers who are concerned about sustainability and wish to make responsible purchasing decisions. Track Topic" [ref=f1004e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/greenwashing
+                    - link "Greenwashing 165K Volume +244% Growth Deceptive practice where companies present themselves as more environmentally friendly than they actually are. This often involves misleading claims about the environmental benefits of products, services, or company practices, aiming to attract environmentally conscious consumers without making substantial changes. Greenwashing primarily targets consumers who are concerned about sustainability and wish to make responsible purchasing decisions. Track Topic" [ref=f1004e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/greenwashing
+                      - generic [ref=f1004e530]:
+                        - generic [ref=f1004e531]:
+                          - generic [ref=f1004e533]: Greenwashing
+                          - generic [ref=f1004e536]:
+                            - generic [ref=f1004e537]:
+                              - generic [ref=f1004e538]: 165K
+                              - generic [ref=f1004e539]: Volume
+                            - generic [ref=f1004e540]:
+                              - generic [ref=f1004e541]: +244%
+                              - generic [ref=f1004e542]: Growth
+                        - generic [ref=f1004e546]:
+                          - generic [ref=f1004e547]: Deceptive practice where companies present themselves as more environmentally friendly than they actually are. This often involves misleading claims about the environmental benefits of products, services, or company practices, aiming to attract environmentally conscious consumers without making substantial changes. Greenwashing primarily targets consumers who are concerned about sustainability and wish to make responsible purchasing decisions.
+                          - generic [ref=f1004e551]: Track Topic
+                  - link "gatekeeping 165K Volume +40% Growth Gatekeeping refers to the process by which information, access, or resources are controlled and filtered by a person or group. This concept is used in various contexts such as media, sociology, healthcare, online communities, and cultural industries, influencing public perception, social roles, access to opportunities, and the availability of cultural products. Gatekeeping can affect anyone seeking access to information, resources, or opportunities, and its impact can be both positive and negative, including maintaining quality and standards or leading to exclusion and bias. Track Topic" [ref=f1004e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gatekeeping
+                    - link "gatekeeping 165K Volume +40% Growth Gatekeeping refers to the process by which information, access, or resources are controlled and filtered by a person or group. This concept is used in various contexts such as media, sociology, healthcare, online communities, and cultural industries, influencing public perception, social roles, access to opportunities, and the availability of cultural products. Gatekeeping can affect anyone seeking access to information, resources, or opportunities, and its impact can be both positive and negative, including maintaining quality and standards or leading to exclusion and bias. Track Topic" [ref=f1004e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gatekeeping
+                      - generic [ref=f1004e555]:
+                        - generic [ref=f1004e556]:
+                          - generic [ref=f1004e558]: gatekeeping
+                          - generic [ref=f1004e561]:
+                            - generic [ref=f1004e562]:
+                              - generic [ref=f1004e563]: 165K
+                              - generic [ref=f1004e564]: Volume
+                            - generic [ref=f1004e565]:
+                              - generic [ref=f1004e566]: +40%
+                              - generic [ref=f1004e567]: Growth
+                        - generic [ref=f1004e571]:
+                          - generic [ref=f1004e572]: Gatekeeping refers to the process by which information, access, or resources are controlled and filtered by a person or group. This concept is used in various contexts such as media, sociology, healthcare, online communities, and cultural industries, influencing public perception, social roles, access to opportunities, and the availability of cultural products. Gatekeeping can affect anyone seeking access to information, resources, or opportunities, and its impact can be both positive and negative, including maintaining quality and standards or leading to exclusion and bias.
+                          - generic [ref=f1004e576]: Track Topic
+                  - link "Instagram caption service 10 Volume +1400% Growth Specialized offerings by freelancers or agencies that create engaging and effective captions for Instagram posts. These services help enhance social media presence by providing well-crafted content, incorporating relevant hashtags, maintaining brand consistency, and encouraging follower engagement. Instagram caption services are particularly beneficial for businesses, influencers, and individuals looking to improve their social media engagement and brand visibility. Track Topic" [ref=f1004e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/instagram-caption-service
+                    - link "Instagram caption service 10 Volume +1400% Growth Specialized offerings by freelancers or agencies that create engaging and effective captions for Instagram posts. These services help enhance social media presence by providing well-crafted content, incorporating relevant hashtags, maintaining brand consistency, and encouraging follower engagement. Instagram caption services are particularly beneficial for businesses, influencers, and individuals looking to improve their social media engagement and brand visibility. Track Topic" [ref=f1004e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/instagram-caption-service
+                      - generic [ref=f1004e580]:
+                        - generic [ref=f1004e581]:
+                          - generic [ref=f1004e583]: Instagram caption service
+                          - generic [ref=f1004e586]:
+                            - generic [ref=f1004e587]:
+                              - generic [ref=f1004e588]: "10"
+                              - generic [ref=f1004e589]: Volume
+                            - generic [ref=f1004e590]:
+                              - generic [ref=f1004e591]: +1400%
+                              - generic [ref=f1004e592]: Growth
+                        - generic [ref=f1004e596]:
+                          - generic [ref=f1004e597]: Specialized offerings by freelancers or agencies that create engaging and effective captions for Instagram posts. These services help enhance social media presence by providing well-crafted content, incorporating relevant hashtags, maintaining brand consistency, and encouraging follower engagement. Instagram caption services are particularly beneficial for businesses, influencers, and individuals looking to improve their social media engagement and brand visibility.
+                          - generic [ref=f1004e601]: Track Topic
+                  - link "Content marketer 450K Volume +137% Growth A content marketer is a person who plans, researches, creates, distributes, and analyzes content with the aim of attracting and engaging potential customers. Track Topic" [ref=f1004e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/content-marketer
+                    - link "Content marketer 450K Volume +137% Growth A content marketer is a person who plans, researches, creates, distributes, and analyzes content with the aim of attracting and engaging potential customers. Track Topic" [ref=f1004e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/content-marketer
+                      - generic [ref=f1004e605]:
+                        - generic [ref=f1004e606]:
+                          - generic [ref=f1004e608]: Content marketer
+                          - generic [ref=f1004e611]:
+                            - generic [ref=f1004e612]:
+                              - generic [ref=f1004e613]: 450K
+                              - generic [ref=f1004e614]: Volume
+                            - generic [ref=f1004e615]:
+                              - generic [ref=f1004e616]: +137%
+                              - generic [ref=f1004e617]: Growth
+                        - generic [ref=f1004e621]:
+                          - generic [ref=f1004e622]: A content marketer is a person who plans, researches, creates, distributes, and analyzes content with the aim of attracting and engaging potential customers.
+                          - generic [ref=f1004e626]: Track Topic
+                  - link "Content writing 14.8K Volume +123% Growth Creating written material for various platforms, such as websites, blogs, and social media, aimed at engaging, informing, or entertaining the audience. Content writing often incorporates SEO techniques to improve visibility in search engines and requires strong writing skills, grammar, and the ability to research and understand topics. It is essential for businesses and individuals looking to enhance their online presence and communicate effectively with their target audience. Track Topic" [ref=f1004e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/content-writing
+                    - link "Content writing 14.8K Volume +123% Growth Creating written material for various platforms, such as websites, blogs, and social media, aimed at engaging, informing, or entertaining the audience. Content writing often incorporates SEO techniques to improve visibility in search engines and requires strong writing skills, grammar, and the ability to research and understand topics. It is essential for businesses and individuals looking to enhance their online presence and communicate effectively with their target audience. Track Topic" [ref=f1004e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/content-writing
+                      - generic [ref=f1004e630]:
+                        - generic [ref=f1004e631]:
+                          - generic [ref=f1004e633]: Content writing
+                          - generic [ref=f1004e636]:
+                            - generic [ref=f1004e637]:
+                              - generic [ref=f1004e638]: 14.8K
+                              - generic [ref=f1004e639]: Volume
+                            - generic [ref=f1004e640]:
+                              - generic [ref=f1004e641]: +123%
+                              - generic [ref=f1004e642]: Growth
+                        - generic [ref=f1004e646]:
+                          - generic [ref=f1004e647]: Creating written material for various platforms, such as websites, blogs, and social media, aimed at engaging, informing, or entertaining the audience. Content writing often incorporates SEO techniques to improve visibility in search engines and requires strong writing skills, grammar, and the ability to research and understand topics. It is essential for businesses and individuals looking to enhance their online presence and communicate effectively with their target audience.
+                          - generic [ref=f1004e651]: Track Topic
+                  - link "Ux design 74K Volume +82% Growth The process of creating products that provide meaningful and relevant experiences to users. UX design involves the entire process of acquiring and integrating the product, including aspects of branding, design, usability, and function, and it differentiates itself by focusing on user satisfaction and ease of use. It primarily benefits product designers, developers, and businesses aiming to enhance user interaction and satisfaction with their products. Track Topic" [ref=f1004e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ux-design
+                    - link "Ux design 74K Volume +82% Growth The process of creating products that provide meaningful and relevant experiences to users. UX design involves the entire process of acquiring and integrating the product, including aspects of branding, design, usability, and function, and it differentiates itself by focusing on user satisfaction and ease of use. It primarily benefits product designers, developers, and businesses aiming to enhance user interaction and satisfaction with their products. Track Topic" [ref=f1004e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ux-design
+                      - generic [ref=f1004e655]:
+                        - generic [ref=f1004e656]:
+                          - generic [ref=f1004e658]: Ux design
+                          - generic [ref=f1004e661]:
+                            - generic [ref=f1004e662]:
+                              - generic [ref=f1004e663]: 74K
+                              - generic [ref=f1004e664]: Volume
+                            - generic [ref=f1004e665]:
+                              - generic [ref=f1004e666]: +82%
+                              - generic [ref=f1004e667]: Growth
+                        - generic [ref=f1004e671]:
+                          - generic [ref=f1004e672]: The process of creating products that provide meaningful and relevant experiences to users. UX design involves the entire process of acquiring and integrating the product, including aspects of branding, design, usability, and function, and it differentiates itself by focusing on user satisfaction and ease of use. It primarily benefits product designers, developers, and businesses aiming to enhance user interaction and satisfaction with their products.
+                          - generic [ref=f1004e676]: Track Topic
+                  - link "Affiliate Programs 40.5K Volume +105% Growth Affiliate program or associate program is a relationship in which a merchant pays you (the “affiliate”) for links from your site to his site. Track Topic" [ref=f1004e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/affiliate-programs
+                    - link "Affiliate Programs 40.5K Volume +105% Growth Affiliate program or associate program is a relationship in which a merchant pays you (the “affiliate”) for links from your site to his site. Track Topic" [ref=f1004e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/affiliate-programs
+                      - generic [ref=f1004e680]:
+                        - generic [ref=f1004e681]:
+                          - generic [ref=f1004e683]: Affiliate Programs
+                          - generic [ref=f1004e686]:
+                            - generic [ref=f1004e687]:
+                              - generic [ref=f1004e688]: 40.5K
+                              - generic [ref=f1004e689]: Volume
+                            - generic [ref=f1004e690]:
+                              - generic [ref=f1004e691]: +105%
+                              - generic [ref=f1004e692]: Growth
+                        - generic [ref=f1004e696]:
+                          - generic [ref=f1004e697]: Affiliate program or associate program is a relationship in which a merchant pays you (the “affiliate”) for links from your site to his site.
+                          - generic [ref=f1004e701]: Track Topic
+                  - link "The Content Champion 0-100 Volume +5200% Growth A term used in Active Agile Leadership to describe a \"sensei\" in a particular field. A content champion is someone who distills and shares essential practices for mastering a specific area. Track Topic" [ref=f1004e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-content-champion
+                    - link "The Content Champion 0-100 Volume +5200% Growth A term used in Active Agile Leadership to describe a \"sensei\" in a particular field. A content champion is someone who distills and shares essential practices for mastering a specific area. Track Topic" [ref=f1004e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-content-champion
+                      - generic [ref=f1004e705]:
+                        - generic [ref=f1004e706]:
+                          - generic [ref=f1004e708]: The Content Champion
+                          - generic [ref=f1004e711]:
+                            - generic [ref=f1004e712]:
+                              - generic [ref=f1004e713]: 0-100
+                              - generic [ref=f1004e714]: Volume
+                            - generic [ref=f1004e715]:
+                              - generic [ref=f1004e716]: +5200%
+                              - generic [ref=f1004e717]: Growth
+                        - generic [ref=f1004e721]:
+                          - generic [ref=f1004e722]: A term used in Active Agile Leadership to describe a "sensei" in a particular field. A content champion is someone who distills and shares essential practices for mastering a specific area.
+                          - generic [ref=f1004e726]: Track Topic
+                  - link "Facebook ads 450K Volume +95% Growth Ads with placement on the Facebook feed, messenger app, or sidebar that can effectively target audiences using Facebook demographics data. Track Topic" [ref=f1004e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/facebook-ads
+                    - link "Facebook ads 450K Volume +95% Growth Ads with placement on the Facebook feed, messenger app, or sidebar that can effectively target audiences using Facebook demographics data. Track Topic" [ref=f1004e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/facebook-ads
+                      - generic [ref=f1004e730]:
+                        - generic [ref=f1004e731]:
+                          - generic [ref=f1004e733]: Facebook ads
+                          - generic [ref=f1004e736]:
+                            - generic [ref=f1004e737]:
+                              - generic [ref=f1004e738]: 450K
+                              - generic [ref=f1004e739]: Volume
+                            - generic [ref=f1004e740]:
+                              - generic [ref=f1004e741]: +95%
+                              - generic [ref=f1004e742]: Growth
+                        - generic [ref=f1004e746]:
+                          - generic [ref=f1004e747]: Ads with placement on the Facebook feed, messenger app, or sidebar that can effectively target audiences using Facebook demographics data.
+                          - generic [ref=f1004e751]: Track Topic
+                  - link "Email funnels 390 Volume +457% Growth Email funnels are marketing strategies designed to guide potential customers through a series of emails with the goal of converting them into loyal customers. In 2023, these funnels focus on interactive emails, personalization, automation, AI and machine learning, mobile optimization, data privacy, and omnichannel integration to enhance engagement and conversion rates. Email funnels are particularly beneficial for businesses looking to build strong customer relationships and improve their marketing ROI. Track Topic" [ref=f1004e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/email-funnels
+                    - link "Email funnels 390 Volume +457% Growth Email funnels are marketing strategies designed to guide potential customers through a series of emails with the goal of converting them into loyal customers. In 2023, these funnels focus on interactive emails, personalization, automation, AI and machine learning, mobile optimization, data privacy, and omnichannel integration to enhance engagement and conversion rates. Email funnels are particularly beneficial for businesses looking to build strong customer relationships and improve their marketing ROI. Track Topic" [ref=f1004e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/email-funnels
+                      - generic [ref=f1004e755]:
+                        - generic [ref=f1004e756]:
+                          - generic [ref=f1004e758]: Email funnels
+                          - generic [ref=f1004e761]:
+                            - generic [ref=f1004e762]:
+                              - generic [ref=f1004e763]: "390"
+                              - generic [ref=f1004e764]: Volume
+                            - generic [ref=f1004e765]:
+                              - generic [ref=f1004e766]: +457%
+                              - generic [ref=f1004e767]: Growth
+                        - generic [ref=f1004e771]:
+                          - generic [ref=f1004e772]: Email funnels are marketing strategies designed to guide potential customers through a series of emails with the goal of converting them into loyal customers. In 2023, these funnels focus on interactive emails, personalization, automation, AI and machine learning, mobile optimization, data privacy, and omnichannel integration to enhance engagement and conversion rates. Email funnels are particularly beneficial for businesses looking to build strong customer relationships and improve their marketing ROI.
+                          - generic [ref=f1004e776]: Track Topic
+                  - link "Ab testing 33.1K Volume +77% Growth A method used to compare two versions of a webpage, app, or other user experience to determine which one performs better. A/B testing involves formulating a hypothesis, creating variants, randomly assigning users, collecting data, and analyzing the results for statistical significance, aiming to improve metrics like conversion rates, click-through rates, and user engagement. This method is particularly beneficial for digital marketers, UX designers, and product managers seeking to optimize user experiences and drive better business outcomes. Track Topic" [ref=f1004e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ab-testing
+                    - link "Ab testing 33.1K Volume +77% Growth A method used to compare two versions of a webpage, app, or other user experience to determine which one performs better. A/B testing involves formulating a hypothesis, creating variants, randomly assigning users, collecting data, and analyzing the results for statistical significance, aiming to improve metrics like conversion rates, click-through rates, and user engagement. This method is particularly beneficial for digital marketers, UX designers, and product managers seeking to optimize user experiences and drive better business outcomes. Track Topic" [ref=f1004e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ab-testing
+                      - generic [ref=f1004e780]:
+                        - generic [ref=f1004e781]:
+                          - generic [ref=f1004e783]: Ab testing
+                          - generic [ref=f1004e786]:
+                            - generic [ref=f1004e787]:
+                              - generic [ref=f1004e788]: 33.1K
+                              - generic [ref=f1004e789]: Volume
+                            - generic [ref=f1004e790]:
+                              - generic [ref=f1004e791]: +77%
+                              - generic [ref=f1004e792]: Growth
+                        - generic [ref=f1004e796]:
+                          - generic [ref=f1004e797]: A method used to compare two versions of a webpage, app, or other user experience to determine which one performs better. A/B testing involves formulating a hypothesis, creating variants, randomly assigning users, collecting data, and analyzing the results for statistical significance, aiming to improve metrics like conversion rates, click-through rates, and user engagement. This method is particularly beneficial for digital marketers, UX designers, and product managers seeking to optimize user experiences and drive better business outcomes.
+                          - generic [ref=f1004e801]: Track Topic
+                  - link "Snapchat ads 40.5K Volume +36% Growth Digital advertisements that leverage Snapchat's data and third-party data to target users based on demographics, interests, and behaviors. These ads include various formats such as Snap Ads, Story Ads, Collection Ads, Commercials, Filters, and Lenses, designed to be engaging and immersive. Snapchat ads are particularly appealing to younger audiences and brands looking to connect with a tech-savvy, mobile-first demographic. Track Topic" [ref=f1004e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/snapchat-ads
+                    - link "Snapchat ads 40.5K Volume +36% Growth Digital advertisements that leverage Snapchat's data and third-party data to target users based on demographics, interests, and behaviors. These ads include various formats such as Snap Ads, Story Ads, Collection Ads, Commercials, Filters, and Lenses, designed to be engaging and immersive. Snapchat ads are particularly appealing to younger audiences and brands looking to connect with a tech-savvy, mobile-first demographic. Track Topic" [ref=f1004e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/snapchat-ads
+                      - generic [ref=f1004e805]:
+                        - generic [ref=f1004e806]:
+                          - generic [ref=f1004e808]: Snapchat ads
+                          - generic [ref=f1004e811]:
+                            - generic [ref=f1004e812]:
+                              - generic [ref=f1004e813]: 40.5K
+                              - generic [ref=f1004e814]: Volume
+                            - generic [ref=f1004e815]:
+                              - generic [ref=f1004e816]: +36%
+                              - generic [ref=f1004e817]: Growth
+                        - generic [ref=f1004e821]:
+                          - generic [ref=f1004e822]: Digital advertisements that leverage Snapchat's data and third-party data to target users based on demographics, interests, and behaviors. These ads include various formats such as Snap Ads, Story Ads, Collection Ads, Commercials, Filters, and Lenses, designed to be engaging and immersive. Snapchat ads are particularly appealing to younger audiences and brands looking to connect with a tech-savvy, mobile-first demographic.
+                          - generic [ref=f1004e826]: Track Topic
+                  - link "Backlink 90.5K Volume +163% Growth A backlink is a hyperlink from one website to another, serving as a reference or citation. In the context of SEO (Search Engine Optimization), high-quality backlinks are essential as they can improve a website's ranking on search engines, enhance visibility in search results, and drive more traffic to the website. Backlinks are particularly valuable for website owners and digital marketers aiming to increase their site's authority and search engine performance. Track Topic" [ref=f1004e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/backlink
+                    - link "Backlink 90.5K Volume +163% Growth A backlink is a hyperlink from one website to another, serving as a reference or citation. In the context of SEO (Search Engine Optimization), high-quality backlinks are essential as they can improve a website's ranking on search engines, enhance visibility in search results, and drive more traffic to the website. Backlinks are particularly valuable for website owners and digital marketers aiming to increase their site's authority and search engine performance. Track Topic" [ref=f1004e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/backlink
+                      - generic [ref=f1004e830]:
+                        - generic [ref=f1004e831]:
+                          - generic [ref=f1004e833]: Backlink
+                          - generic [ref=f1004e836]:
+                            - generic [ref=f1004e837]:
+                              - generic [ref=f1004e838]: 90.5K
+                              - generic [ref=f1004e839]: Volume
+                            - generic [ref=f1004e840]:
+                              - generic [ref=f1004e841]: +163%
+                              - generic [ref=f1004e842]: Growth
+                        - generic [ref=f1004e846]:
+                          - generic [ref=f1004e847]: A backlink is a hyperlink from one website to another, serving as a reference or citation. In the context of SEO (Search Engine Optimization), high-quality backlinks are essential as they can improve a website's ranking on search engines, enhance visibility in search results, and drive more traffic to the website. Backlinks are particularly valuable for website owners and digital marketers aiming to increase their site's authority and search engine performance.
+                          - generic [ref=f1004e851]: Track Topic
+                  - link "Ux writing 12.1K Volume +52% Growth User Experience (UX) writing involves creating the text that appears throughout a digital product interface, such as buttons, menus, and error messages. It aims to make the user's experience as intuitive and seamless as possible by ensuring clarity, conciseness, consistency, and empathy in the text. UX writing primarily benefits digital product users by guiding them effectively and enhancing their overall interaction with the product. Track Topic" [ref=f1004e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ux-writing
+                    - link "Ux writing 12.1K Volume +52% Growth User Experience (UX) writing involves creating the text that appears throughout a digital product interface, such as buttons, menus, and error messages. It aims to make the user's experience as intuitive and seamless as possible by ensuring clarity, conciseness, consistency, and empathy in the text. UX writing primarily benefits digital product users by guiding them effectively and enhancing their overall interaction with the product. Track Topic" [ref=f1004e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ux-writing
+                      - generic [ref=f1004e855]:
+                        - generic [ref=f1004e856]:
+                          - generic [ref=f1004e858]: Ux writing
+                          - generic [ref=f1004e861]:
+                            - generic [ref=f1004e862]:
+                              - generic [ref=f1004e863]: 12.1K
+                              - generic [ref=f1004e864]: Volume
+                            - generic [ref=f1004e865]:
+                              - generic [ref=f1004e866]: +52%
+                              - generic [ref=f1004e867]: Growth
+                        - generic [ref=f1004e871]:
+                          - generic [ref=f1004e872]: User Experience (UX) writing involves creating the text that appears throughout a digital product interface, such as buttons, menus, and error messages. It aims to make the user's experience as intuitive and seamless as possible by ensuring clarity, conciseness, consistency, and empathy in the text. UX writing primarily benefits digital product users by guiding them effectively and enhancing their overall interaction with the product.
+                          - generic [ref=f1004e876]: Track Topic
+                  - link "Disruptive marketing 390 Volume +54% Growth Marketing strategy that aims to challenge and change the status quo in a market by introducing innovative products, services, or techniques. Disruptive marketing leverages new technologies, creative thinking, and unconventional methods to stand out from competitors and capture consumer interest. This approach is often used by startups and smaller companies to make a significant impact with limited resources, but it can also be employed by larger companies seeking to innovate and stay ahead of the competition. Track Topic" [ref=f1004e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/disruptive-marketing
+                    - link "Disruptive marketing 390 Volume +54% Growth Marketing strategy that aims to challenge and change the status quo in a market by introducing innovative products, services, or techniques. Disruptive marketing leverages new technologies, creative thinking, and unconventional methods to stand out from competitors and capture consumer interest. This approach is often used by startups and smaller companies to make a significant impact with limited resources, but it can also be employed by larger companies seeking to innovate and stay ahead of the competition. Track Topic" [ref=f1004e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/disruptive-marketing
+                      - generic [ref=f1004e880]:
+                        - generic [ref=f1004e881]:
+                          - generic [ref=f1004e883]: Disruptive marketing
+                          - generic [ref=f1004e886]:
+                            - generic [ref=f1004e887]:
+                              - generic [ref=f1004e888]: "390"
+                              - generic [ref=f1004e889]: Volume
+                            - generic [ref=f1004e890]:
+                              - generic [ref=f1004e891]: +54%
+                              - generic [ref=f1004e892]: Growth
+                        - generic [ref=f1004e896]:
+                          - generic [ref=f1004e897]: Marketing strategy that aims to challenge and change the status quo in a market by introducing innovative products, services, or techniques. Disruptive marketing leverages new technologies, creative thinking, and unconventional methods to stand out from competitors and capture consumer interest. This approach is often used by startups and smaller companies to make a significant impact with limited resources, but it can also be employed by larger companies seeking to innovate and stay ahead of the competition.
+                          - generic [ref=f1004e901]: Track Topic
+                  - link "Phygital 27.1K Volume +176% Growth The term describes the blending of physical and digital experiences. It is often used in retail, marketing, and customer experiences where physical and digital elements are integrated to create a seamless and enhanced experience for the user. This concept primarily benefits businesses and consumers looking for innovative and interactive ways to engage with products and services. Track Topic" [ref=f1004e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/phygital
+                    - link "Phygital 27.1K Volume +176% Growth The term describes the blending of physical and digital experiences. It is often used in retail, marketing, and customer experiences where physical and digital elements are integrated to create a seamless and enhanced experience for the user. This concept primarily benefits businesses and consumers looking for innovative and interactive ways to engage with products and services. Track Topic" [ref=f1004e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/phygital
+                      - generic [ref=f1004e905]:
+                        - generic [ref=f1004e906]:
+                          - generic [ref=f1004e908]: Phygital
+                          - generic [ref=f1004e911]:
+                            - generic [ref=f1004e912]:
+                              - generic [ref=f1004e913]: 27.1K
+                              - generic [ref=f1004e914]: Volume
+                            - generic [ref=f1004e915]:
+                              - generic [ref=f1004e916]: +176%
+                              - generic [ref=f1004e917]: Growth
+                        - generic [ref=f1004e921]:
+                          - generic [ref=f1004e922]: The term describes the blending of physical and digital experiences. It is often used in retail, marketing, and customer experiences where physical and digital elements are integrated to create a seamless and enhanced experience for the user. This concept primarily benefits businesses and consumers looking for innovative and interactive ways to engage with products and services.
+                          - generic [ref=f1004e926]: Track Topic
+                  - link "Website content writer 2.9K Volume +44% Growth A professional responsible for creating engaging, relevant, and SEO-optimized content for websites. Their duties include content creation, SEO optimization, audience engagement, research, editing, and collaboration with other team members, setting them apart by their ability to adapt writing styles to various audiences and industries. Website content writers primarily serve businesses and organizations looking to enhance their online presence and attract more visitors through high-quality content. Track Topic" [ref=f1004e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/website-content-writer
+                    - link "Website content writer 2.9K Volume +44% Growth A professional responsible for creating engaging, relevant, and SEO-optimized content for websites. Their duties include content creation, SEO optimization, audience engagement, research, editing, and collaboration with other team members, setting them apart by their ability to adapt writing styles to various audiences and industries. Website content writers primarily serve businesses and organizations looking to enhance their online presence and attract more visitors through high-quality content. Track Topic" [ref=f1004e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/website-content-writer
+                      - generic [ref=f1004e930]:
+                        - generic [ref=f1004e931]:
+                          - generic [ref=f1004e933]: Website content writer
+                          - generic [ref=f1004e936]:
+                            - generic [ref=f1004e937]:
+                              - generic [ref=f1004e938]: 2.9K
+                              - generic [ref=f1004e939]: Volume
+                            - generic [ref=f1004e940]:
+                              - generic [ref=f1004e941]: +44%
+                              - generic [ref=f1004e942]: Growth
+                        - generic [ref=f1004e946]:
+                          - generic [ref=f1004e947]: A professional responsible for creating engaging, relevant, and SEO-optimized content for websites. Their duties include content creation, SEO optimization, audience engagement, research, editing, and collaboration with other team members, setting them apart by their ability to adapt writing styles to various audiences and industries. Website content writers primarily serve businesses and organizations looking to enhance their online presence and attract more visitors through high-quality content.
+                          - generic [ref=f1004e951]: Track Topic
+                  - link "Tobacconist 135K Volume +76% Growth A retailer who specializes in selling tobacco products and related accessories. This can include items such as cigars, cigarettes, pipe tobacco, and various smoking accessories like lighters, pipes, and humidors. Tobacconists often have specialized knowledge about different types of tobacco and can provide recommendations and advice to customers. Track Topic" [ref=f1004e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tobacconist
+                    - link "Tobacconist 135K Volume +76% Growth A retailer who specializes in selling tobacco products and related accessories. This can include items such as cigars, cigarettes, pipe tobacco, and various smoking accessories like lighters, pipes, and humidors. Tobacconists often have specialized knowledge about different types of tobacco and can provide recommendations and advice to customers. Track Topic" [ref=f1004e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tobacconist
+                      - generic [ref=f1004e955]:
+                        - generic [ref=f1004e956]:
+                          - generic [ref=f1004e958]: Tobacconist
+                          - generic [ref=f1004e961]:
+                            - generic [ref=f1004e962]:
+                              - generic [ref=f1004e963]: 135K
+                              - generic [ref=f1004e964]: Volume
+                            - generic [ref=f1004e965]:
+                              - generic [ref=f1004e966]: +76%
+                              - generic [ref=f1004e967]: Growth
+                        - generic [ref=f1004e971]:
+                          - generic [ref=f1004e972]: A retailer who specializes in selling tobacco products and related accessories. This can include items such as cigars, cigarettes, pipe tobacco, and various smoking accessories like lighters, pipes, and humidors. Tobacconists often have specialized knowledge about different types of tobacco and can provide recommendations and advice to customers.
+                          - generic [ref=f1004e976]: Track Topic
+                  - link "Pop-up retail 22.2K Volume +567% Growth Temporary retail spaces that operate for a short duration, ranging from a few days to several weeks. These stores are designed to capitalize on trends, fads, or events, offering a unique and engaging shopping experience through innovative strategies. Pop-up retail primarily targets consumers looking for exclusive, limited-time products and experiences, as well as businesses aiming to create buzz and test new markets. Track Topic" [ref=f1004e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pop-up-retail
+                    - link "Pop-up retail 22.2K Volume +567% Growth Temporary retail spaces that operate for a short duration, ranging from a few days to several weeks. These stores are designed to capitalize on trends, fads, or events, offering a unique and engaging shopping experience through innovative strategies. Pop-up retail primarily targets consumers looking for exclusive, limited-time products and experiences, as well as businesses aiming to create buzz and test new markets. Track Topic" [ref=f1004e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pop-up-retail
+                      - generic [ref=f1004e980]:
+                        - generic [ref=f1004e981]:
+                          - generic [ref=f1004e983]: Pop-up retail
+                          - generic [ref=f1004e986]:
+                            - generic [ref=f1004e987]:
+                              - generic [ref=f1004e988]: 22.2K
+                              - generic [ref=f1004e989]: Volume
+                            - generic [ref=f1004e990]:
+                              - generic [ref=f1004e991]: +567%
+                              - generic [ref=f1004e992]: Growth
+                        - generic [ref=f1004e996]:
+                          - generic [ref=f1004e997]: Temporary retail spaces that operate for a short duration, ranging from a few days to several weeks. These stores are designed to capitalize on trends, fads, or events, offering a unique and engaging shopping experience through innovative strategies. Pop-up retail primarily targets consumers looking for exclusive, limited-time products and experiences, as well as businesses aiming to create buzz and test new markets.
+                          - generic [ref=f1004e1001]: Track Topic
+                - generic [ref=f1004e1003]:
+                  - link [ref=f1004e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f1004e1005]
+                  - link "1" [ref=f1004e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-regular-topics-by-discovered-date?brands=false
+                  - link "2" [ref=f1004e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-regular-topics-by-discovered-date?page=2&brands=false
+                  - generic [ref=f1004e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f1004e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-regular-topics-by-discovered-date?page=4&brands=false
+                  - link [ref=f1004e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-regular-topics-by-discovered-date?page=4&brands=false
+                    - img [ref=f1004e1012]
+              - contentinfo [ref=f1004e1014]:
+                - paragraph [ref=f1004e1015]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1003e39]:
+          - list "유용한 링크" [ref=f1003e41]:
+            - listitem [ref=f1003e42]:
+              - link "쿠키 설정" [ref=f1003e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1003e44]:
+              - link "법률 정보" [ref=f1003e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1003e46]:
+              - link "문의하기" [ref=f1003e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1003e48] [cursor=pointer]
+        - contentinfo [ref=f1003e53]:
+          - generic [ref=f1003e54]:
+            - generic [ref=f1003e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1003e56]
+              - paragraph [ref=f1003e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1003e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1003e59]:
+              - generic [ref=f1003e60]:
+                - paragraph [ref=f1003e61]: Semrush
+                - list [ref=f1003e62]:
+                  - listitem [ref=f1003e63]:
+                    - link "Semrush One" [ref=f1003e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1003e65]:
+                    - link "기능" [ref=f1003e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1003e67]:
+                    - link "가격" [ref=f1003e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1003e69]:
+                    - link "Semrush 비교" [ref=f1003e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1003e71]:
+                    - link "성공사례" [ref=f1003e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1003e73]:
+                    - link "통계 자료 및 수치" [ref=f1003e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1003e75]:
+                    - link "제휴 프로그램" [ref=f1003e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1003e77]:
+                - paragraph [ref=f1003e78]: 추가 도구
+                - list [ref=f1003e79]:
+                  - listitem [ref=f1003e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1003e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1003e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1003e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1003e84]:
+                    - link "엔터프라이즈 SI" [ref=f1003e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1003e86]:
+                    - link "Insights24" [ref=f1003e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1003e88]:
+                    - link "Mfour" [ref=f1003e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1003e90]:
+                    - link "App Center" [ref=f1003e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1003e92]:
+                    - link "상위 웹사이트" [ref=f1003e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1003e94]:
+                    - link "무료 도구" [ref=f1003e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1003e96]:
+                    - link "Sensor" [ref=f1003e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1003e98]:
+                - paragraph [ref=f1003e99]: 회사
+                - list [ref=f1003e100]:
+                  - listitem [ref=f1003e101]:
+                    - link "회사 정보" [ref=f1003e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1003e103]:
+                    - link "뉴스" [ref=f1003e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1003e105]:
+                    - link "지원 가능 직무" [ref=f1003e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1003e107]:
+                    - link "파트너" [ref=f1003e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1003e109]:
+                    - link "Semrush Select" [ref=f1003e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1003e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1003e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1003e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1003e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1003e115]:
+                    - link "문의하기" [ref=f1003e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1003e117]:
+                - generic [ref=f1003e118]:
+                  - paragraph [ref=f1003e119]: 지원
+                  - list [ref=f1003e120]:
+                    - listitem [ref=f1003e121]:
+                      - link "지식 베이스" [ref=f1003e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1003e123]:
+                      - link "아카데미" [ref=f1003e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1003e125]:
+                      - link "Semrush API" [ref=f1003e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1003e127]:
+                  - paragraph [ref=f1003e128]: 업계 뉴스
+                  - list [ref=f1003e129]:
+                    - listitem [ref=f1003e130]:
+                      - link "Semrush 블로그" [ref=f1003e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1003e132]:
+                      - link "웨비나" [ref=f1003e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1003e134]:
+                      - link "앰배서더 프로그램" [ref=f1003e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1003e136]:
+              - list [ref=f1003e137]:
+                - listitem [ref=f1003e138]:
+                  - link "Semrush linkedin" [ref=f1003e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1003e140]:
+                  - link "Semrush instagram" [ref=f1003e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1003e142]:
+                  - link "Semrush tiktok" [ref=f1003e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1003e144]:
+                  - link "Semrush youtube" [ref=f1003e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1003e146]:
+                  - link "Semrush facebook" [ref=f1003e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1003e148]:
+                  - link "Semrush twitter" [ref=f1003e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1003e150]:
+                - link "Adobe" [ref=f1003e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1003e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1003e154]:
+              - listitem [ref=f1003e155]:
+                - link "개인정보처리방침" [ref=f1003e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1003e157]:
+                - link "서비스 약관" [ref=f1003e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1003e159]:
+                - link "쿠키 설정" [ref=f1003e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1003e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1003e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1003e165] [cursor=pointer]:
+    - img [ref=f1003e167]
+    - generic:
+      - img

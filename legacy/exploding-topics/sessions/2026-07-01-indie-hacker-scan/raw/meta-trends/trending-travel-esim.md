@@ -1,0 +1,356 @@
+- generic [ref=f1807e1]:
+  - generic [ref=f1807e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1807e4]
+    - generic [ref=f1807e5]:
+      - main [ref=f1807e6]:
+        - generic [ref=f1807e8]:
+          - generic [ref=f1807e10]:
+            - generic [ref=f1807e11]:
+              - link "Go to Semrush home" [ref=f1807e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1807e13]
+              - navigation [ref=f1807e15]:
+                - link "My apps" [ref=f1807e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1807e18]: My apps
+                - link "Store" [ref=f1807e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1807e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1807e22]:
+              - link "Exploding Topics" [ref=f1807e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1807e25]: Exploding Topics
+            - generic [ref=f1807e26]:
+              - link "User manual" [ref=f1807e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1807e28]:
+                  - img
+                  - generic [ref=f1807e29]: User manual
+              - button "Send feedback" [ref=f1807e30] [cursor=pointer]:
+                - generic [ref=f1807e31]:
+                  - img
+                  - generic [ref=f1807e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1807e33] [cursor=pointer]:
+                - img [ref=f1807e35]
+          - iframe [active] [ref=f1807e38]:
+            - generic [ref=f1808e2631]:
+              - generic [ref=f1808e2632]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1808e2633]:
+                  - link [ref=f1808e2634] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1808e2635]
+                  - link "Dashboard" [ref=f1808e2653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1808e2655]
+                    - generic [ref=f1808e2659]: Dashboard
+                  - link "Trend Tracking" [ref=f1808e2660] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1808e2662]
+                    - generic [ref=f1808e2670]: Trend Tracking
+                  - link "Trends Database" [ref=f1808e2671] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1808e2673]
+                    - generic [ref=f1808e2678]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1808e2679] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1808e2681]
+                    - generic [ref=f1808e2685]: TikTok Insights
+                    - generic [ref=f1808e2686]: BETA
+                  - link "Trend Analysis" [ref=f1808e2687] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1808e2689]
+                    - generic [ref=f1808e2693]: Trend Analysis
+                  - link "Trending Startups" [ref=f1808e2694] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1808e2696]
+                    - generic [ref=f1808e2699]: Trending Startups
+                  - link "Trending Products" [ref=f1808e2700] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1808e2702]
+                    - generic [ref=f1808e2709]: Trending Products
+                  - link "Meta Trends" [ref=f1808e2710] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1808e2712]
+                    - generic [ref=f1808e2716]: Meta Trends
+                    - img [ref=f1808e2717]
+                  - link "Reports Library" [ref=f1808e2719] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1808e2721]
+                    - generic [ref=f1808e2728]: Reports Library
+                  - link "API Access" [ref=f1808e2729] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1808e2731]
+                    - generic [ref=f1808e2735]: API Access
+              - generic [ref=f1808e2736]:
+                - generic [ref=f1808e2737]:
+                  - link "All Meta Trends" [ref=f1808e2738] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                  - generic [ref=f1808e2739]: /
+                  - generic [ref=f1808e2740]: Travel eSIM
+                - generic [ref=f1808e2741]:
+                  - text: Travel eSIM
+                  - generic [ref=f1808e2742]:
+                    - generic [ref=f1808e2747]:
+                      - generic [ref=f1808e2748]: Inner Ring
+                      - img [ref=f1808e2750]
+                    - generic [ref=f1808e2753]:
+                      - generic [ref=f1808e2754]: Outer Ring
+                      - img [ref=f1808e2756]
+                - generic [ref=f1808e2758]:
+                  - generic [ref=f1808e2759]:
+                    - generic [ref=f1808e2760]:
+                      - generic [ref=f1808e2762]: Background & Analysis
+                      - generic [ref=f1808e2763]:
+                        - paragraph [ref=f1808e2764]: Travel eSIMs allow users to access local cell networks so they can easily use data while visiting another country.
+                        - paragraph [ref=f1808e2765]: This saves users the hassle of physically swapping out SIM cards, paying expensive roaming fees, or signing up for costly plans from their carrier.
+                        - paragraph [ref=f1808e2766]: Travel eSIMs are available for purchase online or via mobile apps, and they often come at an affordable price. They can be activated in a matter of minutes.
+                        - paragraph [ref=f1808e2767]: Research shows that the average mobile subscriber pays $8.57 per GB of data when their phone is roaming. Alternatively, travel eSIMs charge an average of $5.50 per GB.
+                        - paragraph [ref=f1808e2768]: 40 million individuals across the globe are predicted to use travel eSIMs in 2024. By 2028, that number is predicted to grow to 215 million.
+                        - paragraph [ref=f1808e2769]: Airalo, one of the most popular eSIM marketplaces, claims to have over 5 million users to date.
+                      - button "Read More" [ref=f1808e2770] [cursor=pointer]:
+                        - generic [ref=f1808e2771]: Read More
+                        - img [ref=f1808e2773]
+                    - generic [ref=f1808e2776]:
+                      - generic [ref=f1808e2778]: Related Meta Trends
+                      - generic [ref=f1808e2779]:
+                        - generic [ref=f1808e2780]:
+                          - link "AI Presentation Makers" [ref=f1808e2781] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-presentation-makers
+                            - heading "AI Presentation Makers" [level=4] [ref=f1808e2782]
+                          - link "View Trend" [ref=f1808e2783] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-presentation-makers
+                            - generic [ref=f1808e2784]: View Trend
+                            - img [ref=f1808e2785]
+                        - generic [ref=f1808e2787]:
+                          - link "AI-Assisted Coding" [ref=f1808e2788] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-assisted-coding
+                            - heading "AI-Assisted Coding" [level=4] [ref=f1808e2789]
+                          - link "View Trend" [ref=f1808e2790] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-assisted-coding
+                            - generic [ref=f1808e2791]: View Trend
+                            - img [ref=f1808e2792]
+                        - generic [ref=f1808e2794]:
+                          - link "API-first Software" [ref=f1808e2795] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/API-first-Software
+                            - heading "API-first Software" [level=4] [ref=f1808e2796]
+                          - link "View Trend" [ref=f1808e2797] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/API-first-Software
+                            - generic [ref=f1808e2798]: View Trend
+                            - img [ref=f1808e2799]
+                        - generic [ref=f1808e2801]:
+                          - link "Digital Nomad Products" [ref=f1808e2802] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-products
+                            - heading "Digital Nomad Products" [level=4] [ref=f1808e2803]
+                          - link "View Trend" [ref=f1808e2804] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-products
+                            - generic [ref=f1808e2805]: View Trend
+                            - img [ref=f1808e2806]
+                        - generic [ref=f1808e2808]:
+                          - link "Digital Nomad Services" [ref=f1808e2809] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-services
+                            - heading "Digital Nomad Services" [level=4] [ref=f1808e2810]
+                          - link "View Trend" [ref=f1808e2811] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-services
+                            - generic [ref=f1808e2812]: View Trend
+                            - img [ref=f1808e2813]
+                        - generic [ref=f1808e2815]:
+                          - link "Portable Everything" [ref=f1808e2816] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Portable-Everything
+                            - heading "Portable Everything" [level=4] [ref=f1808e2817]
+                          - link "View Trend" [ref=f1808e2818] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Portable-Everything
+                            - generic [ref=f1808e2819]: View Trend
+                            - img [ref=f1808e2820]
+                  - generic [ref=f1808e2824]:
+                    - img
+                    - generic [ref=f1808e2825]:
+                      - generic [ref=f1808e2826]: Travel eSIM
+                      - generic [ref=f1808e2827]:
+                        - generic [ref=f1808e2829] [cursor=pointer]: Airalo
+                        - generic [ref=f1808e2831] [cursor=pointer]: Holafly
+                        - generic [ref=f1808e2833] [cursor=pointer]: Nomad esim
+                        - generic [ref=f1808e2835] [cursor=pointer]: Etravelsim
+                        - generic [ref=f1808e2837] [cursor=pointer]: Travel esim
+                        - generic [ref=f1808e2839] [cursor=pointer]: Ubigi
+                      - generic [ref=f1808e2840]:
+                        - generic [ref=f1808e2842] [cursor=pointer]: Esimdb
+                        - generic [ref=f1808e2844] [cursor=pointer]: RedteaGO
+                        - generic [ref=f1808e2846] [cursor=pointer]: Maya esim
+                        - generic [ref=f1808e2848] [cursor=pointer]: Mobimatter
+                        - generic [ref=f1808e2850] [cursor=pointer]: AloSIM
+                        - generic [ref=f1808e2852] [cursor=pointer]: Numero eSim
+                        - generic [ref=f1808e2854] [cursor=pointer]: MOGO eSIM
+                        - generic [ref=f1808e2856] [cursor=pointer]: Instabridge
+              - contentinfo [ref=f1808e2857]:
+                - paragraph [ref=f1808e2858]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1807e39]:
+          - list "유용한 링크" [ref=f1807e41]:
+            - listitem [ref=f1807e42]:
+              - link "쿠키 설정" [ref=f1807e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1807e44]:
+              - link "법률 정보" [ref=f1807e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1807e46]:
+              - link "문의하기" [ref=f1807e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1807e48] [cursor=pointer]
+        - contentinfo [ref=f1807e53]:
+          - generic [ref=f1807e54]:
+            - generic [ref=f1807e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1807e56]
+              - paragraph [ref=f1807e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1807e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1807e59]:
+              - generic [ref=f1807e60]:
+                - paragraph [ref=f1807e61]: Semrush
+                - list [ref=f1807e62]:
+                  - listitem [ref=f1807e63]:
+                    - link "Semrush One" [ref=f1807e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1807e65]:
+                    - link "기능" [ref=f1807e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1807e67]:
+                    - link "가격" [ref=f1807e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1807e69]:
+                    - link "Semrush 비교" [ref=f1807e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1807e71]:
+                    - link "성공사례" [ref=f1807e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1807e73]:
+                    - link "통계 자료 및 수치" [ref=f1807e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1807e75]:
+                    - link "제휴 프로그램" [ref=f1807e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1807e77]:
+                - paragraph [ref=f1807e78]: 추가 도구
+                - list [ref=f1807e79]:
+                  - listitem [ref=f1807e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1807e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1807e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1807e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1807e84]:
+                    - link "엔터프라이즈 SI" [ref=f1807e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1807e86]:
+                    - link "Insights24" [ref=f1807e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1807e88]:
+                    - link "Mfour" [ref=f1807e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1807e90]:
+                    - link "App Center" [ref=f1807e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1807e92]:
+                    - link "상위 웹사이트" [ref=f1807e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1807e94]:
+                    - link "무료 도구" [ref=f1807e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1807e96]:
+                    - link "Sensor" [ref=f1807e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1807e98]:
+                - paragraph [ref=f1807e99]: 회사
+                - list [ref=f1807e100]:
+                  - listitem [ref=f1807e101]:
+                    - link "회사 정보" [ref=f1807e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1807e103]:
+                    - link "뉴스" [ref=f1807e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1807e105]:
+                    - link "지원 가능 직무" [ref=f1807e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1807e107]:
+                    - link "파트너" [ref=f1807e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1807e109]:
+                    - link "Semrush Select" [ref=f1807e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1807e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1807e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1807e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1807e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1807e115]:
+                    - link "문의하기" [ref=f1807e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1807e117]:
+                - generic [ref=f1807e118]:
+                  - paragraph [ref=f1807e119]: 지원
+                  - list [ref=f1807e120]:
+                    - listitem [ref=f1807e121]:
+                      - link "지식 베이스" [ref=f1807e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1807e123]:
+                      - link "아카데미" [ref=f1807e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1807e125]:
+                      - link "Semrush API" [ref=f1807e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1807e127]:
+                  - paragraph [ref=f1807e128]: 업계 뉴스
+                  - list [ref=f1807e129]:
+                    - listitem [ref=f1807e130]:
+                      - link "Semrush 블로그" [ref=f1807e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1807e132]:
+                      - link "웨비나" [ref=f1807e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1807e134]:
+                      - link "앰배서더 프로그램" [ref=f1807e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1807e136]:
+              - list [ref=f1807e137]:
+                - listitem [ref=f1807e138]:
+                  - link "Semrush linkedin" [ref=f1807e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1807e140]:
+                  - link "Semrush instagram" [ref=f1807e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1807e142]:
+                  - link "Semrush tiktok" [ref=f1807e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1807e144]:
+                  - link "Semrush youtube" [ref=f1807e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1807e146]:
+                  - link "Semrush facebook" [ref=f1807e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1807e148]:
+                  - link "Semrush twitter" [ref=f1807e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1807e150]:
+                - link "Adobe" [ref=f1807e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1807e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1807e154]:
+              - listitem [ref=f1807e155]:
+                - link "개인정보처리방침" [ref=f1807e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1807e157]:
+                - link "서비스 약관" [ref=f1807e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1807e159]:
+                - link "쿠키 설정" [ref=f1807e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1807e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1807e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1807e165] [cursor=pointer]:
+    - img [ref=f1807e167]
+    - generic:
+      - img

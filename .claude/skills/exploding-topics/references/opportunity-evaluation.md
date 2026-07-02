@@ -2,7 +2,7 @@
 
 Detailed rubrics referenced by `SKILL.md` sections 5–8. Exploding Topics shows **attention, competition, and capital** — it never shows **willingness-to-pay**. These rubrics turn raw ET readings into a ranked, risk-screened, demand-verified shortlist.
 
-Provenance: distilled from `market-scan/synthesis/2026-06-30-indie-opportunity-scan/deep-research-synthesis.md` (5-agent web research, 109+ searches) and `exploding-topics-skill-improvement-plan.md`. Tag every unverified assumption `⚠️ ASSUMPTION` in outputs.
+Provenance: distilled from a 5-agent web research pass (109+ searches, archived to `legacy/market-scan/synthesis/2026-06-30-indie-opportunity-scan/deep-research-synthesis.md` as of 2026-07-02) and an internal skill-improvement plan. Tag every unverified assumption `⚠️ ASSUMPTION` in outputs.
 
 ---
 

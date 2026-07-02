@@ -1,0 +1,1064 @@
+- generic [ref=f2949e1]:
+  - generic [ref=f2949e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2949e4]
+    - generic [ref=f2949e5]:
+      - main [ref=f2949e6]:
+        - generic [ref=f2949e8]:
+          - generic [ref=f2949e10]:
+            - generic [ref=f2949e11]:
+              - link "Go to Semrush home" [ref=f2949e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2949e13]
+              - navigation [ref=f2949e15]:
+                - link "My apps" [ref=f2949e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2949e18]: My apps
+                - link "Store" [ref=f2949e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2949e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2949e22]:
+              - link "Exploding Topics" [ref=f2949e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2949e25]: Exploding Topics
+            - generic [ref=f2949e26]:
+              - link "User manual" [ref=f2949e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2949e28]:
+                  - img
+                  - generic [ref=f2949e29]: User manual
+              - button "Send feedback" [ref=f2949e30] [cursor=pointer]:
+                - generic [ref=f2949e31]:
+                  - img
+                  - generic [ref=f2949e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2949e33] [cursor=pointer]:
+                - img [ref=f2949e35]
+          - iframe [active] [ref=f2949e38]:
+            - generic [ref=f2950e81]:
+              - generic [ref=f2950e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2950e83]:
+                  - link [ref=f2950e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2950e85]
+                  - link "Dashboard" [ref=f2950e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2950e105]
+                    - generic [ref=f2950e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2950e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2950e112]
+                    - generic [ref=f2950e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2950e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2950e123]
+                    - generic [ref=f2950e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2950e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2950e131]
+                    - generic [ref=f2950e135]: TikTok Insights
+                    - generic [ref=f2950e136]: BETA
+                  - link "Trend Analysis" [ref=f2950e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2950e139]
+                    - generic [ref=f2950e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2950e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2950e146]
+                    - generic [ref=f2950e149]: Trending Startups
+                    - img [ref=f2950e150]
+                  - link "Trending Products" [ref=f2950e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2950e154]
+                    - generic [ref=f2950e161]: Trending Products
+                  - link "Meta Trends" [ref=f2950e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2950e164]
+                    - generic [ref=f2950e168]: Meta Trends
+                  - link "Reports Library" [ref=f2950e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2950e171]
+                    - generic [ref=f2950e178]: Reports Library
+                  - link "API Access" [ref=f2950e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2950e181]
+                    - generic [ref=f2950e185]: API Access
+              - generic [ref=f2950e186]:
+                - generic [ref=f2950e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f2950e189] [cursor=pointer]:
+                    - img [ref=f2950e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f2950e196]:
+                  - generic [ref=f2950e197]:
+                    - generic [ref=f2950e198]: TIMEFRAME
+                    - generic [ref=f2950e200] [cursor=pointer]:
+                      - generic [ref=f2950e201]: 5 years
+                      - img [ref=f2950e202]
+                  - generic [ref=f2950e204]:
+                    - generic [ref=f2950e205]: category
+                    - generic [ref=f2950e207] [cursor=pointer]:
+                      - generic [ref=f2950e208]: All
+                      - img [ref=f2950e209]
+                  - generic [ref=f2950e211]:
+                    - generic [ref=f2950e212]: Growth
+                    - generic [ref=f2950e214] [cursor=pointer]:
+                      - generic [ref=f2950e215]: all
+                      - img [ref=f2950e216]
+                  - generic [ref=f2950e218]:
+                    - generic [ref=f2950e219]: Volume
+                    - generic [ref=f2950e221] [cursor=pointer]:
+                      - generic [ref=f2950e222]: all
+                      - img [ref=f2950e223]
+                  - generic [ref=f2950e225]:
+                    - generic [ref=f2950e226]: TOTAL FUNDING
+                    - generic [ref=f2950e228] [cursor=pointer]:
+                      - generic [ref=f2950e229]: $10M - $100M
+                      - img [ref=f2950e230]
+                  - generic [ref=f2950e232]:
+                    - generic [ref=f2950e233]: LATEST ROUND
+                    - generic [ref=f2950e235] [cursor=pointer]:
+                      - generic [ref=f2950e236]: all
+                      - img [ref=f2950e237]
+                  - generic [ref=f2950e239]:
+                    - generic [ref=f2950e240]: NO. EMPLOYEES
+                    - generic [ref=f2950e242] [cursor=pointer]:
+                      - generic [ref=f2950e243]: all
+                      - img [ref=f2950e244]
+                  - generic [ref=f2950e246]:
+                    - generic [ref=f2950e247]: LOCATION
+                    - generic [ref=f2950e249] [cursor=pointer]:
+                      - generic [ref=f2950e250]: all
+                      - img [ref=f2950e251]
+                - generic [ref=f2950e2620]:
+                  - table [ref=f2950e2621] [cursor=pointer]:
+                    - rowgroup [ref=f2950e2622]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f2950e2623]:
+                        - columnheader "Company Name" [ref=f2950e2624]:
+                          - generic [ref=f2950e2625]:
+                            - generic [ref=f2950e2627]: Company Name
+                            - img [ref=f2950e2629]
+                        - columnheader "Growth" [ref=f2950e2631]:
+                          - generic [ref=f2950e2632]:
+                            - generic [ref=f2950e2634]: Growth
+                            - img [ref=f2950e2637]
+                            - img [ref=f2950e2640]
+                        - columnheader "Volume" [ref=f2950e2642]:
+                          - generic [ref=f2950e2643]:
+                            - generic [ref=f2950e2645]: Volume
+                            - img [ref=f2950e2648]
+                            - img [ref=f2950e2651]
+                        - columnheader "Total Funding" [ref=f2950e2653]:
+                          - generic [ref=f2950e2654]:
+                            - generic [ref=f2950e2656]: Total Funding
+                            - img [ref=f2950e2658]
+                        - columnheader "Latest Round" [ref=f2950e2660]:
+                          - generic [ref=f2950e2661]:
+                            - generic [ref=f2950e2663]: Latest Round
+                            - img [ref=f2950e2665]
+                        - columnheader "No. Employees" [ref=f2950e2667]:
+                          - generic [ref=f2950e2668]:
+                            - generic [ref=f2950e2670]: No. Employees
+                            - img [ref=f2950e2672]
+                        - columnheader "Categories" [ref=f2950e2674]
+                    - rowgroup [ref=f2950e2675]:
+                      - row "3dlook AI-powered technology company specializing in mobile body scanning and visualization. 3DLOOK differentiates itself by providing accurate body measurements and virtual try-on solutions, enhancing the shopping experience and operational efficiency for apparel manufacturing, retail, and digital health & fitness industries. The primary beneficiaries of 3DLOOK's technology are businesses in the fashion and health sectors, as well as consumers seeking personalized and accurate fitting solutions. +300% 1.9K $20.6M Series A 51-100 Business Technology Fashion" [ref=f2950e2676]:
+                        - cell "3dlook AI-powered technology company specializing in mobile body scanning and visualization. 3DLOOK differentiates itself by providing accurate body measurements and virtual try-on solutions, enhancing the shopping experience and operational efficiency for apparel manufacturing, retail, and digital health & fitness industries. The primary beneficiaries of 3DLOOK's technology are businesses in the fashion and health sectors, as well as consumers seeking personalized and accurate fitting solutions." [ref=f2950e2677]:
+                          - generic [ref=f2950e2678]:
+                            - img [ref=f2950e2680]
+                            - generic [ref=f2950e2681]:
+                              - generic [ref=f2950e2682]: 3dlook
+                              - generic [ref=f2950e2683]: AI-powered technology company specializing in mobile body scanning and visualization. 3DLOOK differentiates itself by providing accurate body measurements and virtual try-on solutions, enhancing the shopping experience and operational efficiency for apparel manufacturing, retail, and digital health & fitness industries. The primary beneficiaries of 3DLOOK's technology are businesses in the fashion and health sectors, as well as consumers seeking personalized and accurate fitting solutions.
+                        - cell "+300%" [ref=f2950e2684]:
+                          - generic [ref=f2950e2686]: +300%
+                        - cell "1.9K" [ref=f2950e2689]:
+                          - generic [ref=f2950e2690]: 1.9K
+                        - cell "$20.6M" [ref=f2950e2691]:
+                          - generic [ref=f2950e2692]: $20.6M
+                        - cell "Series A" [ref=f2950e2693]:
+                          - generic [ref=f2950e2694]: Series A
+                        - cell "51-100" [ref=f2950e2695]:
+                          - generic [ref=f2950e2696]: 51-100
+                        - cell "Business Technology Fashion" [ref=f2950e2697]:
+                          - generic [ref=f2950e2698]:
+                            - text: Business
+                            - text: Technology
+                            - text: Fashion
+                          - link [ref=f2950e2699]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/3dlook
+                      - row "6am city Media company that focuses on aggregating, curating, and narrating local content to engage and activate communities. It delivers daily emails with relevant local news and events, aiming to redefine community engagement and communication by providing easily accessible and concise information. The primary audience includes local residents and community members who seek to stay informed about local happenings and events. +386% 880 $18.8M Debt Financing 101-250 Business Entertainment Media" [ref=f2950e2700]:
+                        - cell "6am city Media company that focuses on aggregating, curating, and narrating local content to engage and activate communities. It delivers daily emails with relevant local news and events, aiming to redefine community engagement and communication by providing easily accessible and concise information. The primary audience includes local residents and community members who seek to stay informed about local happenings and events." [ref=f2950e2701]:
+                          - generic [ref=f2950e2702]:
+                            - img [ref=f2950e2704]
+                            - generic [ref=f2950e2705]:
+                              - generic [ref=f2950e2706]: 6am city
+                              - generic [ref=f2950e2707]: Media company that focuses on aggregating, curating, and narrating local content to engage and activate communities. It delivers daily emails with relevant local news and events, aiming to redefine community engagement and communication by providing easily accessible and concise information. The primary audience includes local residents and community members who seek to stay informed about local happenings and events.
+                        - cell "+386%" [ref=f2950e2708]:
+                          - generic [ref=f2950e2710]: +386%
+                        - cell "880" [ref=f2950e2713]:
+                          - generic [ref=f2950e2714]: "880"
+                        - cell "$18.8M" [ref=f2950e2715]:
+                          - generic [ref=f2950e2716]: $18.8M
+                        - cell "Debt Financing" [ref=f2950e2717]:
+                          - generic [ref=f2950e2718]: Debt Financing
+                        - cell "101-250" [ref=f2950e2719]:
+                          - generic [ref=f2950e2720]: 101-250
+                        - cell "Business Entertainment Media" [ref=f2950e2721]:
+                          - generic [ref=f2950e2722]:
+                            - text: Business
+                            - text: Entertainment
+                            - text: Media
+                          - link [ref=f2950e2723]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/6am-city
+                      - row "6clicks Company providing software solutions to automate essential risk assessment processes for businesses. It offers a customizable content marketplace, white-label capabilities for advisors, and mobile applications, distinguishing itself with its comprehensive and flexible approach to risk management. The primary target audience includes businesses and advisors seeking efficient and customizable risk assessment tools. +2200% 880 $15.8M Venture Round 51-100 Business Technology Software" [ref=f2950e2724]:
+                        - cell "6clicks Company providing software solutions to automate essential risk assessment processes for businesses. It offers a customizable content marketplace, white-label capabilities for advisors, and mobile applications, distinguishing itself with its comprehensive and flexible approach to risk management. The primary target audience includes businesses and advisors seeking efficient and customizable risk assessment tools." [ref=f2950e2725]:
+                          - generic [ref=f2950e2726]:
+                            - img [ref=f2950e2728]
+                            - generic [ref=f2950e2729]:
+                              - generic [ref=f2950e2730]: 6clicks
+                              - generic [ref=f2950e2731]: Company providing software solutions to automate essential risk assessment processes for businesses. It offers a customizable content marketplace, white-label capabilities for advisors, and mobile applications, distinguishing itself with its comprehensive and flexible approach to risk management. The primary target audience includes businesses and advisors seeking efficient and customizable risk assessment tools.
+                        - cell "+2200%" [ref=f2950e2732]:
+                          - generic [ref=f2950e2734]: +2200%
+                        - cell "880" [ref=f2950e2737]:
+                          - generic [ref=f2950e2738]: "880"
+                        - cell "$15.8M" [ref=f2950e2739]:
+                          - generic [ref=f2950e2740]: $15.8M
+                        - cell "Venture Round" [ref=f2950e2741]:
+                          - generic [ref=f2950e2742]: Venture Round
+                        - cell "51-100" [ref=f2950e2743]:
+                          - generic [ref=f2950e2744]: 51-100
+                        - cell "Business Technology Software" [ref=f2950e2745]:
+                          - generic [ref=f2950e2746]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2950e2747]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/6clicks
+                      - row "75f Predictive and proactive IoT-based building automation system designed to manage HVAC, lighting, and equipment control. 75F differentiates itself by using advanced algorithms and cloud computing to optimize energy efficiency and indoor air quality, providing real-time data and predictive analytics for building management. This system is primarily targeted at commercial building owners and facility managers seeking to enhance operational efficiency and occupant comfort while reducing energy costs. +34% 9.9K $29.9M Series A 101-250 Business Technology Industry" [ref=f2950e2748]:
+                        - cell "75f Predictive and proactive IoT-based building automation system designed to manage HVAC, lighting, and equipment control. 75F differentiates itself by using advanced algorithms and cloud computing to optimize energy efficiency and indoor air quality, providing real-time data and predictive analytics for building management. This system is primarily targeted at commercial building owners and facility managers seeking to enhance operational efficiency and occupant comfort while reducing energy costs." [ref=f2950e2749]:
+                          - generic [ref=f2950e2750]:
+                            - img [ref=f2950e2752]
+                            - generic [ref=f2950e2753]:
+                              - generic [ref=f2950e2754]: 75f
+                              - generic [ref=f2950e2755]: Predictive and proactive IoT-based building automation system designed to manage HVAC, lighting, and equipment control. 75F differentiates itself by using advanced algorithms and cloud computing to optimize energy efficiency and indoor air quality, providing real-time data and predictive analytics for building management. This system is primarily targeted at commercial building owners and facility managers seeking to enhance operational efficiency and occupant comfort while reducing energy costs.
+                        - cell "+34%" [ref=f2950e2756]:
+                          - generic [ref=f2950e2758]: +34%
+                        - cell "9.9K" [ref=f2950e2761]:
+                          - generic [ref=f2950e2762]: 9.9K
+                        - cell "$29.9M" [ref=f2950e2763]:
+                          - generic [ref=f2950e2764]: $29.9M
+                        - cell "Series A" [ref=f2950e2765]:
+                          - generic [ref=f2950e2766]: Series A
+                        - cell "101-250" [ref=f2950e2767]:
+                          - generic [ref=f2950e2768]: 101-250
+                        - cell "Business Technology Industry" [ref=f2950e2769]:
+                          - generic [ref=f2950e2770]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2950e2771]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/75f
+                      - row "900.care A company specializing in providing refillable bathroom products aimed at reducing environmental impact. Their product line includes dissolving shower gel, chewable toothpaste, and foaming hand gel, all designed to minimize waste and promote sustainability. 900.care primarily targets environmentally conscious consumers looking for sustainable and eco-friendly personal care solutions. +12% 49.5K $37M Series A 11-50 Business Health & Wellness Lifestyle & Culture" [ref=f2950e2772]:
+                        - cell "900.care A company specializing in providing refillable bathroom products aimed at reducing environmental impact. Their product line includes dissolving shower gel, chewable toothpaste, and foaming hand gel, all designed to minimize waste and promote sustainability. 900.care primarily targets environmentally conscious consumers looking for sustainable and eco-friendly personal care solutions." [ref=f2950e2773]:
+                          - generic [ref=f2950e2774]:
+                            - img [ref=f2950e2776]
+                            - generic [ref=f2950e2777]:
+                              - generic [ref=f2950e2778]: 900.care
+                              - generic [ref=f2950e2779]: A company specializing in providing refillable bathroom products aimed at reducing environmental impact. Their product line includes dissolving shower gel, chewable toothpaste, and foaming hand gel, all designed to minimize waste and promote sustainability. 900.care primarily targets environmentally conscious consumers looking for sustainable and eco-friendly personal care solutions.
+                        - cell "+12%" [ref=f2950e2780]:
+                          - generic [ref=f2950e2782]: +12%
+                        - cell "49.5K" [ref=f2950e2785]:
+                          - generic [ref=f2950e2786]: 49.5K
+                        - cell "$37M" [ref=f2950e2787]:
+                          - generic [ref=f2950e2788]: $37M
+                        - cell "Series A" [ref=f2950e2789]:
+                          - generic [ref=f2950e2790]: Series A
+                        - cell "11-50" [ref=f2950e2791]:
+                          - generic [ref=f2950e2792]: 11-50
+                        - cell "Business Health & Wellness Lifestyle & Culture" [ref=f2950e2793]:
+                          - generic [ref=f2950e2794]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Lifestyle & Culture
+                          - link [ref=f2950e2795]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/900care
+                      - row "9fin A company that leverages artificial intelligence to process and analyze fixed income financial data. It offers data, news, and predictive analysis specifically tailored for debt capital markets, setting itself apart with its advanced AI capabilities. The primary clientele includes investment banks, asset managers, hedge funds, and law firms. +1140% 14.8K $87.1M Series B 251-500 Business Technology Finance" [ref=f2950e2796]:
+                        - cell "9fin A company that leverages artificial intelligence to process and analyze fixed income financial data. It offers data, news, and predictive analysis specifically tailored for debt capital markets, setting itself apart with its advanced AI capabilities. The primary clientele includes investment banks, asset managers, hedge funds, and law firms." [ref=f2950e2797]:
+                          - generic [ref=f2950e2798]:
+                            - img [ref=f2950e2800]
+                            - generic [ref=f2950e2801]:
+                              - generic [ref=f2950e2802]: 9fin
+                              - generic [ref=f2950e2803]: A company that leverages artificial intelligence to process and analyze fixed income financial data. It offers data, news, and predictive analysis specifically tailored for debt capital markets, setting itself apart with its advanced AI capabilities. The primary clientele includes investment banks, asset managers, hedge funds, and law firms.
+                        - cell "+1140%" [ref=f2950e2804]:
+                          - generic [ref=f2950e2806]: +1140%
+                        - cell "14.8K" [ref=f2950e2809]:
+                          - generic [ref=f2950e2810]: 14.8K
+                        - cell "$87.1M" [ref=f2950e2811]:
+                          - generic [ref=f2950e2812]: $87.1M
+                        - cell "Series B" [ref=f2950e2813]:
+                          - generic [ref=f2950e2814]: Series B
+                        - cell "251-500" [ref=f2950e2815]:
+                          - generic [ref=f2950e2816]: 251-500
+                        - cell "Business Technology Finance" [ref=f2950e2817]:
+                          - generic [ref=f2950e2818]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2950e2819]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/9fin
+                      - row "Absolute Collagen Brand established in 2017 by Maxine and Darcy Laceby, offering marine collagen supplements. Originating from an experiment with chicken broth, the brand has developed a line of award-winning products aimed at enhancing skin, hair, and nail health. Absolute Collagen primarily targets individuals seeking to improve their overall beauty and wellness through high-quality collagen supplementation. +69% 40.5K $20.1M Bootstrapped 1-10 Beauty Health & Wellness Skincare" [ref=f2950e2820]:
+                        - cell "Absolute Collagen Brand established in 2017 by Maxine and Darcy Laceby, offering marine collagen supplements. Originating from an experiment with chicken broth, the brand has developed a line of award-winning products aimed at enhancing skin, hair, and nail health. Absolute Collagen primarily targets individuals seeking to improve their overall beauty and wellness through high-quality collagen supplementation." [ref=f2950e2821]:
+                          - generic [ref=f2950e2822]:
+                            - img [ref=f2950e2824]
+                            - generic [ref=f2950e2825]:
+                              - generic [ref=f2950e2826]: Absolute Collagen
+                              - generic [ref=f2950e2827]: Brand established in 2017 by Maxine and Darcy Laceby, offering marine collagen supplements. Originating from an experiment with chicken broth, the brand has developed a line of award-winning products aimed at enhancing skin, hair, and nail health. Absolute Collagen primarily targets individuals seeking to improve their overall beauty and wellness through high-quality collagen supplementation.
+                        - cell "+69%" [ref=f2950e2828]:
+                          - generic [ref=f2950e2830]: +69%
+                        - cell "40.5K" [ref=f2950e2833]:
+                          - generic [ref=f2950e2834]: 40.5K
+                        - cell "$20.1M" [ref=f2950e2835]:
+                          - generic [ref=f2950e2836]: $20.1M
+                        - cell "Bootstrapped" [ref=f2950e2837]:
+                          - generic [ref=f2950e2838]: Bootstrapped
+                        - cell "1-10" [ref=f2950e2839]:
+                          - generic [ref=f2950e2840]: 1-10
+                        - cell "Beauty Health & Wellness Skincare" [ref=f2950e2841]:
+                          - generic [ref=f2950e2842]:
+                            - text: Beauty
+                            - text: Health & Wellness
+                            - text: Skincare
+                          - link [ref=f2950e2843]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/absolute-collagen
+                      - row "AccountsIQ Cloud-based accounting software that provides integrated reports, scalability, automation, multi-currency and multi-company support, compliance and security, customizable dashboards, and integration capabilities. It differentiates itself by offering a comprehensive suite of features designed to streamline financial operations and enhance decision-making for finance teams. AccountsIQ is targeted at forward-thinking finance teams and businesses of various sizes seeking efficient and scalable accounting solutions. +430% 3.6K $78.3M - 101-250 Business Finance Software" [ref=f2950e2844]:
+                        - cell "AccountsIQ Cloud-based accounting software that provides integrated reports, scalability, automation, multi-currency and multi-company support, compliance and security, customizable dashboards, and integration capabilities. It differentiates itself by offering a comprehensive suite of features designed to streamline financial operations and enhance decision-making for finance teams. AccountsIQ is targeted at forward-thinking finance teams and businesses of various sizes seeking efficient and scalable accounting solutions." [ref=f2950e2845]:
+                          - generic [ref=f2950e2846]:
+                            - img [ref=f2950e2848]
+                            - generic [ref=f2950e2849]:
+                              - generic [ref=f2950e2850]: AccountsIQ
+                              - generic [ref=f2950e2851]: Cloud-based accounting software that provides integrated reports, scalability, automation, multi-currency and multi-company support, compliance and security, customizable dashboards, and integration capabilities. It differentiates itself by offering a comprehensive suite of features designed to streamline financial operations and enhance decision-making for finance teams. AccountsIQ is targeted at forward-thinking finance teams and businesses of various sizes seeking efficient and scalable accounting solutions.
+                        - cell "+430%" [ref=f2950e2852]:
+                          - generic [ref=f2950e2854]: +430%
+                        - cell "3.6K" [ref=f2950e2857]:
+                          - generic [ref=f2950e2858]: 3.6K
+                        - cell "$78.3M" [ref=f2950e2859]:
+                          - generic [ref=f2950e2860]: $78.3M
+                        - cell "-" [ref=f2950e2861]:
+                          - generic [ref=f2950e2862]: "-"
+                        - cell "101-250" [ref=f2950e2863]:
+                          - generic [ref=f2950e2864]: 101-250
+                        - cell "Business Finance Software" [ref=f2950e2865]:
+                          - generic [ref=f2950e2866]:
+                            - text: Business
+                            - text: Finance
+                            - text: Software
+                          - link [ref=f2950e2867]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/accountsiq
+                      - row "Aclima A company that specializes in diagnosing air quality and tracking climate-changing pollution. Aclima uses a network of mobile and stationary sensors to measure air pollution and greenhouse gases with high precision and block-by-block resolution, providing valuable data for environmental monitoring and policy-making. The primary beneficiaries of Aclima's services are government agencies, environmental organizations, and communities concerned with air quality and climate change. +48% 160 $77M Debt Financing 101-250 Business Technology Industry" [ref=f2950e2868]:
+                        - cell "Aclima A company that specializes in diagnosing air quality and tracking climate-changing pollution. Aclima uses a network of mobile and stationary sensors to measure air pollution and greenhouse gases with high precision and block-by-block resolution, providing valuable data for environmental monitoring and policy-making. The primary beneficiaries of Aclima's services are government agencies, environmental organizations, and communities concerned with air quality and climate change." [ref=f2950e2869]:
+                          - generic [ref=f2950e2870]:
+                            - img [ref=f2950e2872]
+                            - generic [ref=f2950e2873]:
+                              - generic [ref=f2950e2874]: Aclima
+                              - generic [ref=f2950e2875]: A company that specializes in diagnosing air quality and tracking climate-changing pollution. Aclima uses a network of mobile and stationary sensors to measure air pollution and greenhouse gases with high precision and block-by-block resolution, providing valuable data for environmental monitoring and policy-making. The primary beneficiaries of Aclima's services are government agencies, environmental organizations, and communities concerned with air quality and climate change.
+                        - cell "+48%" [ref=f2950e2876]:
+                          - generic [ref=f2950e2878]: +48%
+                        - cell "160" [ref=f2950e2881]:
+                          - generic [ref=f2950e2882]: "160"
+                        - cell "$77M" [ref=f2950e2883]:
+                          - generic [ref=f2950e2884]: $77M
+                        - cell "Debt Financing" [ref=f2950e2885]:
+                          - generic [ref=f2950e2886]: Debt Financing
+                        - cell "101-250" [ref=f2950e2887]:
+                          - generic [ref=f2950e2888]: 101-250
+                        - cell "Business Technology Industry" [ref=f2950e2889]:
+                          - generic [ref=f2950e2890]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2950e2891]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aclima
+                      - row "AcreTrader Real estate investment company specializing in farmland, founded in 2018 and headquartered in Fayetteville, Arkansas. AcreTrader differentiates itself by offering low minimum, passive farm investments that can be managed online, thereby increasing investor access to real assets while providing capital to farmers and growers. The platform primarily targets investors looking for alternative investment opportunities and farmers seeking financial support to expand their operations. +20% 3.6K $82.4M Venture Round 51-100 Business Finance Lifestyle & Culture" [ref=f2950e2892]:
+                        - cell "AcreTrader Real estate investment company specializing in farmland, founded in 2018 and headquartered in Fayetteville, Arkansas. AcreTrader differentiates itself by offering low minimum, passive farm investments that can be managed online, thereby increasing investor access to real assets while providing capital to farmers and growers. The platform primarily targets investors looking for alternative investment opportunities and farmers seeking financial support to expand their operations." [ref=f2950e2893]:
+                          - generic [ref=f2950e2894]:
+                            - img [ref=f2950e2896]
+                            - generic [ref=f2950e2897]:
+                              - generic [ref=f2950e2898]: AcreTrader
+                              - generic [ref=f2950e2899]: Real estate investment company specializing in farmland, founded in 2018 and headquartered in Fayetteville, Arkansas. AcreTrader differentiates itself by offering low minimum, passive farm investments that can be managed online, thereby increasing investor access to real assets while providing capital to farmers and growers. The platform primarily targets investors looking for alternative investment opportunities and farmers seeking financial support to expand their operations.
+                        - cell "+20%" [ref=f2950e2900]:
+                          - generic [ref=f2950e2902]: +20%
+                        - cell "3.6K" [ref=f2950e2905]:
+                          - generic [ref=f2950e2906]: 3.6K
+                        - cell "$82.4M" [ref=f2950e2907]:
+                          - generic [ref=f2950e2908]: $82.4M
+                        - cell "Venture Round" [ref=f2950e2909]:
+                          - generic [ref=f2950e2910]: Venture Round
+                        - cell "51-100" [ref=f2950e2911]:
+                          - generic [ref=f2950e2912]: 51-100
+                        - cell "Business Finance Lifestyle & Culture" [ref=f2950e2913]:
+                          - generic [ref=f2950e2914]:
+                            - text: Business
+                            - text: Finance
+                            - text: Lifestyle & Culture
+                          - link [ref=f2950e2915]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/acretrader
+                      - row "Act acre Hair wellness brand that utilizes cold-processed techniques to produce clean, sustainable, and effective hair care products. Act+Acre differentiates itself by focusing on environmentally friendly practices and innovative cold-processing methods to maintain the integrity of natural ingredients, offering products such as shampoos, conditioners, and scalp treatments. The brand primarily targets health-conscious consumers seeking high-quality, eco-friendly hair care solutions. +354% 5.4K $10M Venture Round 1-10 Beauty Hair Care Skincare" [ref=f2950e2916]:
+                        - cell "Act acre Hair wellness brand that utilizes cold-processed techniques to produce clean, sustainable, and effective hair care products. Act+Acre differentiates itself by focusing on environmentally friendly practices and innovative cold-processing methods to maintain the integrity of natural ingredients, offering products such as shampoos, conditioners, and scalp treatments. The brand primarily targets health-conscious consumers seeking high-quality, eco-friendly hair care solutions." [ref=f2950e2917]:
+                          - generic [ref=f2950e2918]:
+                            - img [ref=f2950e2920]
+                            - generic [ref=f2950e2921]:
+                              - generic [ref=f2950e2922]: Act acre
+                              - generic [ref=f2950e2923]: Hair wellness brand that utilizes cold-processed techniques to produce clean, sustainable, and effective hair care products. Act+Acre differentiates itself by focusing on environmentally friendly practices and innovative cold-processing methods to maintain the integrity of natural ingredients, offering products such as shampoos, conditioners, and scalp treatments. The brand primarily targets health-conscious consumers seeking high-quality, eco-friendly hair care solutions.
+                        - cell "+354%" [ref=f2950e2924]:
+                          - generic [ref=f2950e2926]: +354%
+                        - cell "5.4K" [ref=f2950e2929]:
+                          - generic [ref=f2950e2930]: 5.4K
+                        - cell "$10M" [ref=f2950e2931]:
+                          - generic [ref=f2950e2932]: $10M
+                        - cell "Venture Round" [ref=f2950e2933]:
+                          - generic [ref=f2950e2934]: Venture Round
+                        - cell "1-10" [ref=f2950e2935]:
+                          - generic [ref=f2950e2936]: 1-10
+                        - cell "Beauty Hair Care Skincare" [ref=f2950e2937]:
+                          - generic [ref=f2950e2938]:
+                            - text: Beauty
+                            - text: Hair Care
+                            - text: Skincare
+                          - link [ref=f2950e2939]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/act-acre
+                      - row "Advanced ionics Advanced Ionics is a company specializing in electrolyzer technology for producing green hydrogen. Their technology enables industrial hydrogen users to generate green hydrogen at a cost of less than $1 per kilogram, setting them apart in the green energy and hydrogen production industry. This innovation primarily benefits industrial sectors seeking cost-effective and sustainable hydrogen solutions. +1200% 390 $26.3M Venture Round 11-50 Business Technology Industry" [ref=f2950e2940]:
+                        - cell "Advanced ionics Advanced Ionics is a company specializing in electrolyzer technology for producing green hydrogen. Their technology enables industrial hydrogen users to generate green hydrogen at a cost of less than $1 per kilogram, setting them apart in the green energy and hydrogen production industry. This innovation primarily benefits industrial sectors seeking cost-effective and sustainable hydrogen solutions." [ref=f2950e2941]:
+                          - generic [ref=f2950e2942]:
+                            - img [ref=f2950e2944]
+                            - generic [ref=f2950e2945]:
+                              - generic [ref=f2950e2946]: Advanced ionics
+                              - generic [ref=f2950e2947]: Advanced Ionics is a company specializing in electrolyzer technology for producing green hydrogen. Their technology enables industrial hydrogen users to generate green hydrogen at a cost of less than $1 per kilogram, setting them apart in the green energy and hydrogen production industry. This innovation primarily benefits industrial sectors seeking cost-effective and sustainable hydrogen solutions.
+                        - cell "+1200%" [ref=f2950e2948]:
+                          - generic [ref=f2950e2950]: +1200%
+                        - cell "390" [ref=f2950e2953]:
+                          - generic [ref=f2950e2954]: "390"
+                        - cell "$26.3M" [ref=f2950e2955]:
+                          - generic [ref=f2950e2956]: $26.3M
+                        - cell "Venture Round" [ref=f2950e2957]:
+                          - generic [ref=f2950e2958]: Venture Round
+                        - cell "11-50" [ref=f2950e2959]:
+                          - generic [ref=f2950e2960]: 11-50
+                        - cell "Business Technology Industry" [ref=f2950e2961]:
+                          - generic [ref=f2950e2962]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2950e2963]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/advanced-ionics
+                      - row "Adventus Industry-leading, full-service clinical laboratory specializing in molecular genetics, blood testing, and toxicology. Known for delivering quality service and efficient results, Adventus Labs differentiates itself through its comprehensive testing capabilities and rapid turnaround times. The laboratory primarily serves healthcare providers, researchers, and patients seeking reliable and accurate diagnostic services. +41% 8.1K $44.7M Series B 251-500 Business Technology Software" [ref=f2950e2964]:
+                        - cell "Adventus Industry-leading, full-service clinical laboratory specializing in molecular genetics, blood testing, and toxicology. Known for delivering quality service and efficient results, Adventus Labs differentiates itself through its comprehensive testing capabilities and rapid turnaround times. The laboratory primarily serves healthcare providers, researchers, and patients seeking reliable and accurate diagnostic services." [ref=f2950e2965]:
+                          - generic [ref=f2950e2966]:
+                            - img [ref=f2950e2968]
+                            - generic [ref=f2950e2969]:
+                              - generic [ref=f2950e2970]: Adventus
+                              - generic [ref=f2950e2971]: Industry-leading, full-service clinical laboratory specializing in molecular genetics, blood testing, and toxicology. Known for delivering quality service and efficient results, Adventus Labs differentiates itself through its comprehensive testing capabilities and rapid turnaround times. The laboratory primarily serves healthcare providers, researchers, and patients seeking reliable and accurate diagnostic services.
+                        - cell "+41%" [ref=f2950e2972]:
+                          - generic [ref=f2950e2974]: +41%
+                        - cell "8.1K" [ref=f2950e2977]:
+                          - generic [ref=f2950e2978]: 8.1K
+                        - cell "$44.7M" [ref=f2950e2979]:
+                          - generic [ref=f2950e2980]: $44.7M
+                        - cell "Series B" [ref=f2950e2981]:
+                          - generic [ref=f2950e2982]: Series B
+                        - cell "251-500" [ref=f2950e2983]:
+                          - generic [ref=f2950e2984]: 251-500
+                        - cell "Business Technology Software" [ref=f2950e2985]:
+                          - generic [ref=f2950e2986]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2950e2987]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/adventus
+                      - row "AeroPress A coffee brewing device that uses air pressure to push water through coffee grounds, resulting in a quick extraction process. Invented by Aerobie president Alan Adler in 2005, it is known for its versatility, allowing users to experiment with different brewing times, grind sizes, and water temperatures to achieve their preferred taste. The AeroPress is popular among coffee enthusiasts and travelers due to its portability and ease of cleaning. +78% 246K $45.4M Venture Round 51-100 Business Home Food & Beverage" [ref=f2950e2988]:
+                        - cell "AeroPress A coffee brewing device that uses air pressure to push water through coffee grounds, resulting in a quick extraction process. Invented by Aerobie president Alan Adler in 2005, it is known for its versatility, allowing users to experiment with different brewing times, grind sizes, and water temperatures to achieve their preferred taste. The AeroPress is popular among coffee enthusiasts and travelers due to its portability and ease of cleaning." [ref=f2950e2989]:
+                          - generic [ref=f2950e2990]:
+                            - img [ref=f2950e2992]
+                            - generic [ref=f2950e2993]:
+                              - generic [ref=f2950e2994]: AeroPress
+                              - generic [ref=f2950e2995]: A coffee brewing device that uses air pressure to push water through coffee grounds, resulting in a quick extraction process. Invented by Aerobie president Alan Adler in 2005, it is known for its versatility, allowing users to experiment with different brewing times, grind sizes, and water temperatures to achieve their preferred taste. The AeroPress is popular among coffee enthusiasts and travelers due to its portability and ease of cleaning.
+                        - cell "+78%" [ref=f2950e2996]:
+                          - generic [ref=f2950e2998]: +78%
+                        - cell "246K" [ref=f2950e3001]:
+                          - generic [ref=f2950e3002]: 246K
+                        - cell "$45.4M" [ref=f2950e3003]:
+                          - generic [ref=f2950e3004]: $45.4M
+                        - cell "Venture Round" [ref=f2950e3005]:
+                          - generic [ref=f2950e3006]: Venture Round
+                        - cell "51-100" [ref=f2950e3007]:
+                          - generic [ref=f2950e3008]: 51-100
+                        - cell "Business Home Food & Beverage" [ref=f2950e3009]:
+                          - generic [ref=f2950e3010]:
+                            - text: Business
+                            - text: Home
+                            - text: Food & Beverage
+                          - link [ref=f2950e3011]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aeropress
+                      - row "Aetherflux Aetherflux is a renewable energy company that aims to develop a power grid in space to support AI computations and deliver power to contested environments. The company differentiates itself by focusing on space-based energy solutions, which could provide a reliable and sustainable power source for advanced technological applications. Aetherflux primarily targets industries and sectors that require high computational power and energy reliability, such as AI development and operations in remote or challenging locations. +359% 18.1K $60M Series B 101-250 Business Technology Energy" [ref=f2950e3012]:
+                        - cell "Aetherflux Aetherflux is a renewable energy company that aims to develop a power grid in space to support AI computations and deliver power to contested environments. The company differentiates itself by focusing on space-based energy solutions, which could provide a reliable and sustainable power source for advanced technological applications. Aetherflux primarily targets industries and sectors that require high computational power and energy reliability, such as AI development and operations in remote or challenging locations." [ref=f2950e3013]:
+                          - generic [ref=f2950e3014]:
+                            - img [ref=f2950e3016]
+                            - generic [ref=f2950e3017]:
+                              - generic [ref=f2950e3018]: Aetherflux
+                              - generic [ref=f2950e3019]: Aetherflux is a renewable energy company that aims to develop a power grid in space to support AI computations and deliver power to contested environments. The company differentiates itself by focusing on space-based energy solutions, which could provide a reliable and sustainable power source for advanced technological applications. Aetherflux primarily targets industries and sectors that require high computational power and energy reliability, such as AI development and operations in remote or challenging locations.
+                        - cell "+359%" [ref=f2950e3020]:
+                          - generic [ref=f2950e3022]: +359%
+                        - cell "18.1K" [ref=f2950e3025]:
+                          - generic [ref=f2950e3026]: 18.1K
+                        - cell "$60M" [ref=f2950e3027]:
+                          - generic [ref=f2950e3028]: $60M
+                        - cell "Series B" [ref=f2950e3029]:
+                          - generic [ref=f2950e3030]: Series B
+                        - cell "101-250" [ref=f2950e3031]:
+                          - generic [ref=f2950e3032]: 101-250
+                        - cell "Business Technology Energy" [ref=f2950e3033]:
+                          - generic [ref=f2950e3034]:
+                            - text: Business
+                            - text: Technology
+                            - text: Energy
+                          - link [ref=f2950e3035]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aetherflux
+                      - row "Agex Biotechnology company focused on interventional gerontology and the development of therapies for age-related diseases. The company leverages technology to understand the molecular basis of cellular immortality and regenerative biology, aiming to create innovative treatments that address the underlying causes of aging. AgeX Therapeutics primarily targets researchers, healthcare professionals, and patients seeking advanced solutions for age-related health issues. +193% 4.4K $10M Equity Financing 11-50 Business Health & Wellness Science" [ref=f2950e3036]:
+                        - cell "Agex Biotechnology company focused on interventional gerontology and the development of therapies for age-related diseases. The company leverages technology to understand the molecular basis of cellular immortality and regenerative biology, aiming to create innovative treatments that address the underlying causes of aging. AgeX Therapeutics primarily targets researchers, healthcare professionals, and patients seeking advanced solutions for age-related health issues." [ref=f2950e3037]:
+                          - generic [ref=f2950e3038]:
+                            - img [ref=f2950e3040]
+                            - generic [ref=f2950e3041]:
+                              - generic [ref=f2950e3042]: Agex
+                              - generic [ref=f2950e3043]: Biotechnology company focused on interventional gerontology and the development of therapies for age-related diseases. The company leverages technology to understand the molecular basis of cellular immortality and regenerative biology, aiming to create innovative treatments that address the underlying causes of aging. AgeX Therapeutics primarily targets researchers, healthcare professionals, and patients seeking advanced solutions for age-related health issues.
+                        - cell "+193%" [ref=f2950e3044]:
+                          - generic [ref=f2950e3046]: +193%
+                        - cell "4.4K" [ref=f2950e3049]:
+                          - generic [ref=f2950e3050]: 4.4K
+                        - cell "$10M" [ref=f2950e3051]:
+                          - generic [ref=f2950e3052]: $10M
+                        - cell "Equity Financing" [ref=f2950e3053]:
+                          - generic [ref=f2950e3054]: Equity Financing
+                        - cell "11-50" [ref=f2950e3055]:
+                          - generic [ref=f2950e3056]: 11-50
+                        - cell "Business Health & Wellness Science" [ref=f2950e3057]:
+                          - generic [ref=f2950e3058]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Science
+                          - link [ref=f2950e3059]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/agex
+                      - row "Agnikul Space technology company focused on developing launch vehicles for micro and nanosatellites to Low Earth Orbit (LEO) on-demand. The company aims to make space access more accessible and efficient by offering tailored launch solutions for small satellites, differentiating itself through its customizable and cost-effective launch services. Agnikul Cosmos primarily targets satellite operators, research institutions, and commercial entities looking for reliable and flexible launch options for their small satellite missions. +300% 6.6K $34.5M Series B 51-100 Business Technology Industry" [ref=f2950e3060]:
+                        - cell "Agnikul Space technology company focused on developing launch vehicles for micro and nanosatellites to Low Earth Orbit (LEO) on-demand. The company aims to make space access more accessible and efficient by offering tailored launch solutions for small satellites, differentiating itself through its customizable and cost-effective launch services. Agnikul Cosmos primarily targets satellite operators, research institutions, and commercial entities looking for reliable and flexible launch options for their small satellite missions." [ref=f2950e3061]:
+                          - generic [ref=f2950e3062]:
+                            - img [ref=f2950e3064]
+                            - generic [ref=f2950e3065]:
+                              - generic [ref=f2950e3066]: Agnikul
+                              - generic [ref=f2950e3067]: Space technology company focused on developing launch vehicles for micro and nanosatellites to Low Earth Orbit (LEO) on-demand. The company aims to make space access more accessible and efficient by offering tailored launch solutions for small satellites, differentiating itself through its customizable and cost-effective launch services. Agnikul Cosmos primarily targets satellite operators, research institutions, and commercial entities looking for reliable and flexible launch options for their small satellite missions.
+                        - cell "+300%" [ref=f2950e3068]:
+                          - generic [ref=f2950e3070]: +300%
+                        - cell "6.6K" [ref=f2950e3073]:
+                          - generic [ref=f2950e3074]: 6.6K
+                        - cell "$34.5M" [ref=f2950e3075]:
+                          - generic [ref=f2950e3076]: $34.5M
+                        - cell "Series B" [ref=f2950e3077]:
+                          - generic [ref=f2950e3078]: Series B
+                        - cell "51-100" [ref=f2950e3079]:
+                          - generic [ref=f2950e3080]: 51-100
+                        - cell "Business Technology Industry" [ref=f2950e3081]:
+                          - generic [ref=f2950e3082]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2950e3083]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/agnikul
+                      - row "AI Clearing Company offering a software-as-a-service platform that leverages machine learning to monitor construction progress. The platform performs automated, advanced 4D geospatial analytics using various digital data formats, enhancing the efficiency and accuracy of construction project management by tracking progress, identifying potential issues, and optimizing resource allocation. AI Clearing primarily serves construction companies and project managers seeking to improve project oversight and resource management. +2700% 1.6K $17.5M Series A 51-100 Business Technology Industry" [ref=f2950e3084]:
+                        - cell "AI Clearing Company offering a software-as-a-service platform that leverages machine learning to monitor construction progress. The platform performs automated, advanced 4D geospatial analytics using various digital data formats, enhancing the efficiency and accuracy of construction project management by tracking progress, identifying potential issues, and optimizing resource allocation. AI Clearing primarily serves construction companies and project managers seeking to improve project oversight and resource management." [ref=f2950e3085]:
+                          - generic [ref=f2950e3086]:
+                            - img [ref=f2950e3088]
+                            - generic [ref=f2950e3089]:
+                              - generic [ref=f2950e3090]: AI Clearing
+                              - generic [ref=f2950e3091]: Company offering a software-as-a-service platform that leverages machine learning to monitor construction progress. The platform performs automated, advanced 4D geospatial analytics using various digital data formats, enhancing the efficiency and accuracy of construction project management by tracking progress, identifying potential issues, and optimizing resource allocation. AI Clearing primarily serves construction companies and project managers seeking to improve project oversight and resource management.
+                        - cell "+2700%" [ref=f2950e3092]:
+                          - generic [ref=f2950e3094]: +2700%
+                        - cell "1.6K" [ref=f2950e3097]:
+                          - generic [ref=f2950e3098]: 1.6K
+                        - cell "$17.5M" [ref=f2950e3099]:
+                          - generic [ref=f2950e3100]: $17.5M
+                        - cell "Series A" [ref=f2950e3101]:
+                          - generic [ref=f2950e3102]: Series A
+                        - cell "51-100" [ref=f2950e3103]:
+                          - generic [ref=f2950e3104]: 51-100
+                        - cell "Business Technology Industry" [ref=f2950e3105]:
+                          - generic [ref=f2950e3106]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2950e3107]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/ai-clearing
+                      - row "Airvet A company that provides unlimited access to licensed veterinary professionals for consultations via video or chat. This service addresses both urgent and routine pet care concerns, offering quick implementation and multiple options for managing program eligibility, including Single Sign-On (SSO). Airvet primarily benefits pet owners seeking convenient and immediate veterinary advice and care. +115% 3.6K $43.2M Series B 51-100 Business Technology Lifestyle & Culture" [ref=f2950e3108]:
+                        - cell "Airvet A company that provides unlimited access to licensed veterinary professionals for consultations via video or chat. This service addresses both urgent and routine pet care concerns, offering quick implementation and multiple options for managing program eligibility, including Single Sign-On (SSO). Airvet primarily benefits pet owners seeking convenient and immediate veterinary advice and care." [ref=f2950e3109]:
+                          - generic [ref=f2950e3110]:
+                            - img [ref=f2950e3112]
+                            - generic [ref=f2950e3113]:
+                              - generic [ref=f2950e3114]: Airvet
+                              - generic [ref=f2950e3115]: A company that provides unlimited access to licensed veterinary professionals for consultations via video or chat. This service addresses both urgent and routine pet care concerns, offering quick implementation and multiple options for managing program eligibility, including Single Sign-On (SSO). Airvet primarily benefits pet owners seeking convenient and immediate veterinary advice and care.
+                        - cell "+115%" [ref=f2950e3116]:
+                          - generic [ref=f2950e3118]: +115%
+                        - cell "3.6K" [ref=f2950e3121]:
+                          - generic [ref=f2950e3122]: 3.6K
+                        - cell "$43.2M" [ref=f2950e3123]:
+                          - generic [ref=f2950e3124]: $43.2M
+                        - cell "Series B" [ref=f2950e3125]:
+                          - generic [ref=f2950e3126]: Series B
+                        - cell "51-100" [ref=f2950e3127]:
+                          - generic [ref=f2950e3128]: 51-100
+                        - cell "Business Technology Lifestyle & Culture" [ref=f2950e3129]:
+                          - generic [ref=f2950e3130]:
+                            - text: Business
+                            - text: Technology
+                            - text: Lifestyle & Culture
+                          - link [ref=f2950e3131]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/airvet
+                      - row "Akeyless Company that provides innovative security solutions for enterprises, focusing on securing DevOps, cloud workloads, and legacy environments. Akeyless offers key products such as secrets management, zero trust access, and data protection services, differentiating itself through its comprehensive approach to security and compliance. The company's solutions are primarily targeted at organizations seeking to enhance their security posture and meet regulatory requirements, particularly those utilizing cloud and DevOps environments. +1380% 3.6K $80M Debt Financing 51-100 Business Technology Software" [ref=f2950e3132]:
+                        - cell "Akeyless Company that provides innovative security solutions for enterprises, focusing on securing DevOps, cloud workloads, and legacy environments. Akeyless offers key products such as secrets management, zero trust access, and data protection services, differentiating itself through its comprehensive approach to security and compliance. The company's solutions are primarily targeted at organizations seeking to enhance their security posture and meet regulatory requirements, particularly those utilizing cloud and DevOps environments." [ref=f2950e3133]:
+                          - generic [ref=f2950e3134]:
+                            - img [ref=f2950e3136]
+                            - generic [ref=f2950e3137]:
+                              - generic [ref=f2950e3138]: Akeyless
+                              - generic [ref=f2950e3139]: Company that provides innovative security solutions for enterprises, focusing on securing DevOps, cloud workloads, and legacy environments. Akeyless offers key products such as secrets management, zero trust access, and data protection services, differentiating itself through its comprehensive approach to security and compliance. The company's solutions are primarily targeted at organizations seeking to enhance their security posture and meet regulatory requirements, particularly those utilizing cloud and DevOps environments.
+                        - cell "+1380%" [ref=f2950e3140]:
+                          - generic [ref=f2950e3142]: +1380%
+                        - cell "3.6K" [ref=f2950e3145]:
+                          - generic [ref=f2950e3146]: 3.6K
+                        - cell "$80M" [ref=f2950e3147]:
+                          - generic [ref=f2950e3148]: $80M
+                        - cell "Debt Financing" [ref=f2950e3149]:
+                          - generic [ref=f2950e3150]: Debt Financing
+                        - cell "51-100" [ref=f2950e3151]:
+                          - generic [ref=f2950e3152]: 51-100
+                        - cell "Business Technology Software" [ref=f2950e3153]:
+                          - generic [ref=f2950e3154]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2950e3155]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/akeyless
+                      - row "Akkio AI platform designed for generative business intelligence (BI) that facilitates real-time decision making. It is described as easy-to-use, scalable, and affordable, differentiating itself by providing accessible AI tools for businesses without requiring extensive technical expertise. Akkio is primarily targeted at businesses and professionals seeking to leverage AI for data-driven decision-making and operational efficiency. +3100% 3.6K $18M Series A 11-50 Business Technology Artificial Intelligence" [ref=f2950e3156]:
+                        - cell "Akkio AI platform designed for generative business intelligence (BI) that facilitates real-time decision making. It is described as easy-to-use, scalable, and affordable, differentiating itself by providing accessible AI tools for businesses without requiring extensive technical expertise. Akkio is primarily targeted at businesses and professionals seeking to leverage AI for data-driven decision-making and operational efficiency." [ref=f2950e3157]:
+                          - generic [ref=f2950e3158]:
+                            - img [ref=f2950e3160]
+                            - generic [ref=f2950e3161]:
+                              - generic [ref=f2950e3162]: Akkio
+                              - generic [ref=f2950e3163]: AI platform designed for generative business intelligence (BI) that facilitates real-time decision making. It is described as easy-to-use, scalable, and affordable, differentiating itself by providing accessible AI tools for businesses without requiring extensive technical expertise. Akkio is primarily targeted at businesses and professionals seeking to leverage AI for data-driven decision-making and operational efficiency.
+                        - cell "+3100%" [ref=f2950e3164]:
+                          - generic [ref=f2950e3166]: +3100%
+                        - cell "3.6K" [ref=f2950e3169]:
+                          - generic [ref=f2950e3170]: 3.6K
+                        - cell "$18M" [ref=f2950e3171]:
+                          - generic [ref=f2950e3172]: $18M
+                        - cell "Series A" [ref=f2950e3173]:
+                          - generic [ref=f2950e3174]: Series A
+                        - cell "11-50" [ref=f2950e3175]:
+                          - generic [ref=f2950e3176]: 11-50
+                        - cell "Business Technology Artificial Intelligence" [ref=f2950e3177]:
+                          - generic [ref=f2950e3178]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2950e3179]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/akkio
+                      - row "AKKO Company founded on August 15th, 2016, specializing in designing professional-level gaming mechanical keyboards. The company integrates various cultural elements, interests, and attitudes into their products, ensuring exceptional build quality with durable materials like robust plastic or metal for longevity and a premium feel. AKKO primarily targets gaming enthusiasts and professionals seeking high-quality, customizable mechanical keyboards that enhance their gaming experience. +76% 74K $14.8M Series A 51-100 Business Technology Entertainment" [ref=f2950e3180]:
+                        - cell "AKKO Company founded on August 15th, 2016, specializing in designing professional-level gaming mechanical keyboards. The company integrates various cultural elements, interests, and attitudes into their products, ensuring exceptional build quality with durable materials like robust plastic or metal for longevity and a premium feel. AKKO primarily targets gaming enthusiasts and professionals seeking high-quality, customizable mechanical keyboards that enhance their gaming experience." [ref=f2950e3181]:
+                          - generic [ref=f2950e3182]:
+                            - img [ref=f2950e3184]
+                            - generic [ref=f2950e3185]:
+                              - generic [ref=f2950e3186]: AKKO
+                              - generic [ref=f2950e3187]: Company founded on August 15th, 2016, specializing in designing professional-level gaming mechanical keyboards. The company integrates various cultural elements, interests, and attitudes into their products, ensuring exceptional build quality with durable materials like robust plastic or metal for longevity and a premium feel. AKKO primarily targets gaming enthusiasts and professionals seeking high-quality, customizable mechanical keyboards that enhance their gaming experience.
+                        - cell "+76%" [ref=f2950e3188]:
+                          - generic [ref=f2950e3190]: +76%
+                        - cell "74K" [ref=f2950e3193]:
+                          - generic [ref=f2950e3194]: 74K
+                        - cell "$14.8M" [ref=f2950e3195]:
+                          - generic [ref=f2950e3196]: $14.8M
+                        - cell "Series A" [ref=f2950e3197]:
+                          - generic [ref=f2950e3198]: Series A
+                        - cell "51-100" [ref=f2950e3199]:
+                          - generic [ref=f2950e3200]: 51-100
+                        - cell "Business Technology Entertainment" [ref=f2950e3201]:
+                          - generic [ref=f2950e3202]:
+                            - text: Business
+                            - text: Technology
+                            - text: Entertainment
+                          - link [ref=f2950e3203]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/akko
+                      - row "Aktiia Aktiia is a company specializing in optical blood pressure monitoring technology. Their innovative CALFREE technology allows for continuous blood pressure measurement without the need for calibration, recently receiving CE Mark approval in Europe. This technology is particularly beneficial for individuals requiring regular blood pressure monitoring, such as those with hypertension or cardiovascular conditions. +33% 2.9K $59.6M Series B 51-100 Business Technology Health & Wellness" [ref=f2950e3204]:
+                        - cell "Aktiia Aktiia is a company specializing in optical blood pressure monitoring technology. Their innovative CALFREE technology allows for continuous blood pressure measurement without the need for calibration, recently receiving CE Mark approval in Europe. This technology is particularly beneficial for individuals requiring regular blood pressure monitoring, such as those with hypertension or cardiovascular conditions." [ref=f2950e3205]:
+                          - generic [ref=f2950e3206]:
+                            - img [ref=f2950e3208]
+                            - generic [ref=f2950e3209]:
+                              - generic [ref=f2950e3210]: Aktiia
+                              - generic [ref=f2950e3211]: Aktiia is a company specializing in optical blood pressure monitoring technology. Their innovative CALFREE technology allows for continuous blood pressure measurement without the need for calibration, recently receiving CE Mark approval in Europe. This technology is particularly beneficial for individuals requiring regular blood pressure monitoring, such as those with hypertension or cardiovascular conditions.
+                        - cell "+33%" [ref=f2950e3212]:
+                          - generic [ref=f2950e3214]: +33%
+                        - cell "2.9K" [ref=f2950e3217]:
+                          - generic [ref=f2950e3218]: 2.9K
+                        - cell "$59.6M" [ref=f2950e3219]:
+                          - generic [ref=f2950e3220]: $59.6M
+                        - cell "Series B" [ref=f2950e3221]:
+                          - generic [ref=f2950e3222]: Series B
+                        - cell "51-100" [ref=f2950e3223]:
+                          - generic [ref=f2950e3224]: 51-100
+                        - cell "Business Technology Health & Wellness" [ref=f2950e3225]:
+                          - generic [ref=f2950e3226]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2950e3227]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aktiia
+                      - row "Alcide A company that develops and markets biocidal products for various industries, including agriculture, healthcare, and food processing. Alcide Corporation differentiates itself by offering innovative solutions for microbial control, ensuring safety and compliance with industry standards. The primary beneficiaries of Alcide's products are businesses and organizations in sectors requiring stringent hygiene and microbial management. +24% 49.5K $12.3M Series A 11-50 Media Lifestyle & Culture Art" [ref=f2950e3228]:
+                        - cell "Alcide A company that develops and markets biocidal products for various industries, including agriculture, healthcare, and food processing. Alcide Corporation differentiates itself by offering innovative solutions for microbial control, ensuring safety and compliance with industry standards. The primary beneficiaries of Alcide's products are businesses and organizations in sectors requiring stringent hygiene and microbial management." [ref=f2950e3229]:
+                          - generic [ref=f2950e3230]:
+                            - img [ref=f2950e3232]
+                            - generic [ref=f2950e3233]:
+                              - generic [ref=f2950e3234]: Alcide
+                              - generic [ref=f2950e3235]: A company that develops and markets biocidal products for various industries, including agriculture, healthcare, and food processing. Alcide Corporation differentiates itself by offering innovative solutions for microbial control, ensuring safety and compliance with industry standards. The primary beneficiaries of Alcide's products are businesses and organizations in sectors requiring stringent hygiene and microbial management.
+                        - cell "+24%" [ref=f2950e3236]:
+                          - generic [ref=f2950e3238]: +24%
+                        - cell "49.5K" [ref=f2950e3241]:
+                          - generic [ref=f2950e3242]: 49.5K
+                        - cell "$12.3M" [ref=f2950e3243]:
+                          - generic [ref=f2950e3244]: $12.3M
+                        - cell "Series A" [ref=f2950e3245]:
+                          - generic [ref=f2950e3246]: Series A
+                        - cell "11-50" [ref=f2950e3247]:
+                          - generic [ref=f2950e3248]: 11-50
+                        - cell "Media Lifestyle & Culture Art" [ref=f2950e3249]:
+                          - generic [ref=f2950e3250]:
+                            - text: Media
+                            - text: Lifestyle & Culture
+                            - text: Art
+                          - link [ref=f2950e3251]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/alcide
+                      - row "Aliro AliroNet™ is a platform developed by Aliro Security to facilitate the operation of advanced secure networks. It supports applications such as secure communications, secure access to cloud services and generative AI large language models (LLMs), and secure networking of quantum computers, distinguishing itself with its comprehensive security features. The platform is targeted at organizations and enterprises that require robust security for their communications, data access, and quantum computing networks. +62% 8.1K $23.7M Series A 11-50 Business Technology Software" [ref=f2950e3252]:
+                        - cell "Aliro AliroNet™ is a platform developed by Aliro Security to facilitate the operation of advanced secure networks. It supports applications such as secure communications, secure access to cloud services and generative AI large language models (LLMs), and secure networking of quantum computers, distinguishing itself with its comprehensive security features. The platform is targeted at organizations and enterprises that require robust security for their communications, data access, and quantum computing networks." [ref=f2950e3253]:
+                          - generic [ref=f2950e3254]:
+                            - img [ref=f2950e3256]
+                            - generic [ref=f2950e3257]:
+                              - generic [ref=f2950e3258]: Aliro
+                              - generic [ref=f2950e3259]: AliroNet™ is a platform developed by Aliro Security to facilitate the operation of advanced secure networks. It supports applications such as secure communications, secure access to cloud services and generative AI large language models (LLMs), and secure networking of quantum computers, distinguishing itself with its comprehensive security features. The platform is targeted at organizations and enterprises that require robust security for their communications, data access, and quantum computing networks.
+                        - cell "+62%" [ref=f2950e3260]:
+                          - generic [ref=f2950e3262]: +62%
+                        - cell "8.1K" [ref=f2950e3265]:
+                          - generic [ref=f2950e3266]: 8.1K
+                        - cell "$23.7M" [ref=f2950e3267]:
+                          - generic [ref=f2950e3268]: $23.7M
+                        - cell "Series A" [ref=f2950e3269]:
+                          - generic [ref=f2950e3270]: Series A
+                        - cell "11-50" [ref=f2950e3271]:
+                          - generic [ref=f2950e3272]: 11-50
+                        - cell "Business Technology Software" [ref=f2950e3273]:
+                          - generic [ref=f2950e3274]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2950e3275]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aliro
+                      - row "Allara Health A healthcare company founded in 2020 that specializes in providing online treatment for Polycystic Ovary Syndrome (PCOS). The company offers personalized solutions and expert care through its online platform, focusing on improving women's health and well-being. Allara Health primarily targets women suffering from PCOS who seek convenient and specialized medical care. +6000% 14.8K $38.5M Series B 51-100 Technology Health & Wellness Healthcare" [ref=f2950e3276]:
+                        - cell "Allara Health A healthcare company founded in 2020 that specializes in providing online treatment for Polycystic Ovary Syndrome (PCOS). The company offers personalized solutions and expert care through its online platform, focusing on improving women's health and well-being. Allara Health primarily targets women suffering from PCOS who seek convenient and specialized medical care." [ref=f2950e3277]:
+                          - generic [ref=f2950e3278]:
+                            - img [ref=f2950e3280]
+                            - generic [ref=f2950e3281]:
+                              - generic [ref=f2950e3282]: Allara Health
+                              - generic [ref=f2950e3283]: A healthcare company founded in 2020 that specializes in providing online treatment for Polycystic Ovary Syndrome (PCOS). The company offers personalized solutions and expert care through its online platform, focusing on improving women's health and well-being. Allara Health primarily targets women suffering from PCOS who seek convenient and specialized medical care.
+                        - cell "+6000%" [ref=f2950e3284]:
+                          - generic [ref=f2950e3286]: +6000%
+                        - cell "14.8K" [ref=f2950e3289]:
+                          - generic [ref=f2950e3290]: 14.8K
+                        - cell "$38.5M" [ref=f2950e3291]:
+                          - generic [ref=f2950e3292]: $38.5M
+                        - cell "Series B" [ref=f2950e3293]:
+                          - generic [ref=f2950e3294]: Series B
+                        - cell "51-100" [ref=f2950e3295]:
+                          - generic [ref=f2950e3296]: 51-100
+                        - cell "Technology Health & Wellness Healthcare" [ref=f2950e3297]:
+                          - generic [ref=f2950e3298]:
+                            - text: Technology
+                            - text: Health & Wellness
+                            - text: Healthcare
+                          - link [ref=f2950e3299]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/allara-health
+                      - row "Alloy health A company focused on healthcare solutions for women undergoing menopause, offering personalized treatment plans and online hormone replacement therapy (HRT). Alloy Health differentiates itself by providing expert consultations and discreet delivery of prescriptions, ensuring treatments are tailored to individual needs. Their services primarily benefit women experiencing menopause who seek convenient and personalized healthcare solutions. +8900% 8.1K $19.3M Series A 11-50 Health & Wellness Ecommerce Healthcare" [ref=f2950e3300]:
+                        - cell "Alloy health A company focused on healthcare solutions for women undergoing menopause, offering personalized treatment plans and online hormone replacement therapy (HRT). Alloy Health differentiates itself by providing expert consultations and discreet delivery of prescriptions, ensuring treatments are tailored to individual needs. Their services primarily benefit women experiencing menopause who seek convenient and personalized healthcare solutions." [ref=f2950e3301]:
+                          - generic [ref=f2950e3302]:
+                            - img [ref=f2950e3304]
+                            - generic [ref=f2950e3305]:
+                              - generic [ref=f2950e3306]: Alloy health
+                              - generic [ref=f2950e3307]: A company focused on healthcare solutions for women undergoing menopause, offering personalized treatment plans and online hormone replacement therapy (HRT). Alloy Health differentiates itself by providing expert consultations and discreet delivery of prescriptions, ensuring treatments are tailored to individual needs. Their services primarily benefit women experiencing menopause who seek convenient and personalized healthcare solutions.
+                        - cell "+8900%" [ref=f2950e3308]:
+                          - generic [ref=f2950e3310]: +8900%
+                        - cell "8.1K" [ref=f2950e3313]:
+                          - generic [ref=f2950e3314]: 8.1K
+                        - cell "$19.3M" [ref=f2950e3315]:
+                          - generic [ref=f2950e3316]: $19.3M
+                        - cell "Series A" [ref=f2950e3317]:
+                          - generic [ref=f2950e3318]: Series A
+                        - cell "11-50" [ref=f2950e3319]:
+                          - generic [ref=f2950e3320]: 11-50
+                        - cell "Health & Wellness Ecommerce Healthcare" [ref=f2950e3321]:
+                          - generic [ref=f2950e3322]:
+                            - text: Health & Wellness
+                            - text: Ecommerce
+                            - text: Healthcare
+                          - link [ref=f2950e3323]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/alloy-health-NWkHmCT4
+                      - row "Alpha foods Company that produces plant-based food products aimed at helping consumers maintain their health. Their offerings are made from non-dairy and genetically modified organism-free ingredients, providing cholesterol-free options with enhanced protein content, differentiating them from competitors. Alpha Foods primarily targets health-conscious consumers and those seeking plant-based dietary alternatives. +189% 9.9K $40.3M Series A 11-50 Business Food & Beverage Food" [ref=f2950e3324]:
+                        - cell "Alpha foods Company that produces plant-based food products aimed at helping consumers maintain their health. Their offerings are made from non-dairy and genetically modified organism-free ingredients, providing cholesterol-free options with enhanced protein content, differentiating them from competitors. Alpha Foods primarily targets health-conscious consumers and those seeking plant-based dietary alternatives." [ref=f2950e3325]:
+                          - generic [ref=f2950e3326]:
+                            - img [ref=f2950e3328]
+                            - generic [ref=f2950e3329]:
+                              - generic [ref=f2950e3330]: Alpha foods
+                              - generic [ref=f2950e3331]: Company that produces plant-based food products aimed at helping consumers maintain their health. Their offerings are made from non-dairy and genetically modified organism-free ingredients, providing cholesterol-free options with enhanced protein content, differentiating them from competitors. Alpha Foods primarily targets health-conscious consumers and those seeking plant-based dietary alternatives.
+                        - cell "+189%" [ref=f2950e3332]:
+                          - generic [ref=f2950e3334]: +189%
+                        - cell "9.9K" [ref=f2950e3337]:
+                          - generic [ref=f2950e3338]: 9.9K
+                        - cell "$40.3M" [ref=f2950e3339]:
+                          - generic [ref=f2950e3340]: $40.3M
+                        - cell "Series A" [ref=f2950e3341]:
+                          - generic [ref=f2950e3342]: Series A
+                        - cell "11-50" [ref=f2950e3343]:
+                          - generic [ref=f2950e3344]: 11-50
+                        - cell "Business Food & Beverage Food" [ref=f2950e3345]:
+                          - generic [ref=f2950e3346]:
+                            - text: Business
+                            - text: Food & Beverage
+                            - text: Food
+                          - link [ref=f2950e3347]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/alpha-foods
+                      - row "Alva labs Company that designs and develops application software focused on personality and logic assessments, training, and visual reporting. Their solutions are distinguished by their ability to provide comprehensive assessments and detailed visual reports, aiding in better decision-making processes. Alva Labs primarily serves businesses and organizations in Sweden looking to enhance their recruitment and training processes. +378% 6.6K $14.2M Series A 51-100 Business Technology Human Resources" [ref=f2950e3348]:
+                        - cell "Alva labs Company that designs and develops application software focused on personality and logic assessments, training, and visual reporting. Their solutions are distinguished by their ability to provide comprehensive assessments and detailed visual reports, aiding in better decision-making processes. Alva Labs primarily serves businesses and organizations in Sweden looking to enhance their recruitment and training processes." [ref=f2950e3349]:
+                          - generic [ref=f2950e3350]:
+                            - img [ref=f2950e3352]
+                            - generic [ref=f2950e3353]:
+                              - generic [ref=f2950e3354]: Alva labs
+                              - generic [ref=f2950e3355]: Company that designs and develops application software focused on personality and logic assessments, training, and visual reporting. Their solutions are distinguished by their ability to provide comprehensive assessments and detailed visual reports, aiding in better decision-making processes. Alva Labs primarily serves businesses and organizations in Sweden looking to enhance their recruitment and training processes.
+                        - cell "+378%" [ref=f2950e3356]:
+                          - generic [ref=f2950e3358]: +378%
+                        - cell "6.6K" [ref=f2950e3361]:
+                          - generic [ref=f2950e3362]: 6.6K
+                        - cell "$14.2M" [ref=f2950e3363]:
+                          - generic [ref=f2950e3364]: $14.2M
+                        - cell "Series A" [ref=f2950e3365]:
+                          - generic [ref=f2950e3366]: Series A
+                        - cell "51-100" [ref=f2950e3367]:
+                          - generic [ref=f2950e3368]: 51-100
+                        - cell "Business Technology Human Resources" [ref=f2950e3369]:
+                          - generic [ref=f2950e3370]:
+                            - text: Business
+                            - text: Technology
+                            - text: Human Resources
+                          - link [ref=f2950e3371]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/alva-labs
+                      - row "Amber group Global digital finance leader founded in 2015, offering innovative solutions in wealth management, asset management, and liquidity provision. The company operates under the name Amber Global Limited and has a subsidiary called Sparrow Holdings Pte. Ltd., distinguishing itself through its comprehensive financial services and technological advancements. Amber Group primarily targets institutional investors, high-net-worth individuals, and businesses seeking advanced financial solutions and digital asset management. +267% 6.6K $27.9M Private Equity 51-100 Business Technology Finance" [ref=f2950e3372]:
+                        - cell "Amber group Global digital finance leader founded in 2015, offering innovative solutions in wealth management, asset management, and liquidity provision. The company operates under the name Amber Global Limited and has a subsidiary called Sparrow Holdings Pte. Ltd., distinguishing itself through its comprehensive financial services and technological advancements. Amber Group primarily targets institutional investors, high-net-worth individuals, and businesses seeking advanced financial solutions and digital asset management." [ref=f2950e3373]:
+                          - generic [ref=f2950e3374]:
+                            - img [ref=f2950e3376]
+                            - generic [ref=f2950e3377]:
+                              - generic [ref=f2950e3378]: Amber group
+                              - generic [ref=f2950e3379]: Global digital finance leader founded in 2015, offering innovative solutions in wealth management, asset management, and liquidity provision. The company operates under the name Amber Global Limited and has a subsidiary called Sparrow Holdings Pte. Ltd., distinguishing itself through its comprehensive financial services and technological advancements. Amber Group primarily targets institutional investors, high-net-worth individuals, and businesses seeking advanced financial solutions and digital asset management.
+                        - cell "+267%" [ref=f2950e3380]:
+                          - generic [ref=f2950e3382]: +267%
+                        - cell "6.6K" [ref=f2950e3385]:
+                          - generic [ref=f2950e3386]: 6.6K
+                        - cell "$27.9M" [ref=f2950e3387]:
+                          - generic [ref=f2950e3388]: $27.9M
+                        - cell "Private Equity" [ref=f2950e3389]:
+                          - generic [ref=f2950e3390]: Private Equity
+                        - cell "51-100" [ref=f2950e3391]:
+                          - generic [ref=f2950e3392]: 51-100
+                        - cell "Business Technology Finance" [ref=f2950e3393]:
+                          - generic [ref=f2950e3394]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2950e3395]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/amber-group
+                  - generic [ref=f2950e3396]:
+                    - link [ref=f2950e3397] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-10m-100m-alphabetical
+                    - generic [ref=f2950e3398]: Page 1 of 28
+                    - link "Next" [ref=f2950e3399] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-10m-100m-alphabetical?page=2
+                      - generic [ref=f2950e3400]:
+                        - generic [ref=f2950e3401]: Next
+                        - img [ref=f2950e3402]
+              - contentinfo [ref=f2950e1037]:
+                - paragraph [ref=f2950e1038]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2949e39]:
+          - list "유용한 링크" [ref=f2949e41]:
+            - listitem [ref=f2949e42]:
+              - link "쿠키 설정" [ref=f2949e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2949e44]:
+              - link "법률 정보" [ref=f2949e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2949e46]:
+              - link "문의하기" [ref=f2949e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2949e48] [cursor=pointer]
+        - contentinfo [ref=f2949e53]:
+          - generic [ref=f2949e54]:
+            - generic [ref=f2949e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2949e56]
+              - paragraph [ref=f2949e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2949e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2949e59]:
+              - generic [ref=f2949e60]:
+                - paragraph [ref=f2949e61]: Semrush
+                - list [ref=f2949e62]:
+                  - listitem [ref=f2949e63]:
+                    - link "Semrush One" [ref=f2949e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2949e65]:
+                    - link "기능" [ref=f2949e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2949e67]:
+                    - link "가격" [ref=f2949e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2949e69]:
+                    - link "Semrush 비교" [ref=f2949e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2949e71]:
+                    - link "성공사례" [ref=f2949e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2949e73]:
+                    - link "통계 자료 및 수치" [ref=f2949e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2949e75]:
+                    - link "제휴 프로그램" [ref=f2949e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2949e77]:
+                - paragraph [ref=f2949e78]: 추가 도구
+                - list [ref=f2949e79]:
+                  - listitem [ref=f2949e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2949e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2949e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2949e84]:
+                    - link "엔터프라이즈 SI" [ref=f2949e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2949e86]:
+                    - link "Insights24" [ref=f2949e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e88]:
+                    - link "Mfour" [ref=f2949e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e90]:
+                    - link "App Center" [ref=f2949e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e92]:
+                    - link "상위 웹사이트" [ref=f2949e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e94]:
+                    - link "무료 도구" [ref=f2949e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e96]:
+                    - link "Sensor" [ref=f2949e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2949e98]:
+                - paragraph [ref=f2949e99]: 회사
+                - list [ref=f2949e100]:
+                  - listitem [ref=f2949e101]:
+                    - link "회사 정보" [ref=f2949e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2949e103]:
+                    - link "뉴스" [ref=f2949e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2949e105]:
+                    - link "지원 가능 직무" [ref=f2949e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2949e107]:
+                    - link "파트너" [ref=f2949e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2949e109]:
+                    - link "Semrush Select" [ref=f2949e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2949e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2949e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2949e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2949e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2949e115]:
+                    - link "문의하기" [ref=f2949e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2949e117]:
+                - generic [ref=f2949e118]:
+                  - paragraph [ref=f2949e119]: 지원
+                  - list [ref=f2949e120]:
+                    - listitem [ref=f2949e121]:
+                      - link "지식 베이스" [ref=f2949e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2949e123]:
+                      - link "아카데미" [ref=f2949e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2949e125]:
+                      - link "Semrush API" [ref=f2949e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2949e127]:
+                  - paragraph [ref=f2949e128]: 업계 뉴스
+                  - list [ref=f2949e129]:
+                    - listitem [ref=f2949e130]:
+                      - link "Semrush 블로그" [ref=f2949e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2949e132]:
+                      - link "웨비나" [ref=f2949e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2949e134]:
+                      - link "앰배서더 프로그램" [ref=f2949e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2949e136]:
+              - list [ref=f2949e137]:
+                - listitem [ref=f2949e138]:
+                  - link "Semrush linkedin" [ref=f2949e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2949e140]:
+                  - link "Semrush instagram" [ref=f2949e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2949e142]:
+                  - link "Semrush tiktok" [ref=f2949e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2949e144]:
+                  - link "Semrush youtube" [ref=f2949e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2949e146]:
+                  - link "Semrush facebook" [ref=f2949e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2949e148]:
+                  - link "Semrush twitter" [ref=f2949e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2949e150]:
+                - link "Adobe" [ref=f2949e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2949e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2949e154]:
+              - listitem [ref=f2949e155]:
+                - link "개인정보처리방침" [ref=f2949e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2949e157]:
+                - link "서비스 약관" [ref=f2949e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2949e159]:
+                - link "쿠키 설정" [ref=f2949e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2949e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2949e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2949e165] [cursor=pointer]:
+    - img [ref=f2949e167]
+    - generic:
+      - img

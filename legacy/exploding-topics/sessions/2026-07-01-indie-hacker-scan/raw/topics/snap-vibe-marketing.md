@@ -1,0 +1,466 @@
+- generic [ref=f2335e1]:
+  - generic [ref=f2335e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2335e4]
+    - generic [ref=f2335e5]:
+      - main [ref=f2335e6]:
+        - generic [ref=f2335e8]:
+          - generic [ref=f2335e10]:
+            - generic [ref=f2335e11]:
+              - link "Go to Semrush home" [ref=f2335e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2335e13]
+              - navigation [ref=f2335e15]:
+                - link "My apps" [ref=f2335e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2335e18]: My apps
+                - link "Store" [ref=f2335e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2335e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2335e22]:
+              - link "Exploding Topics" [ref=f2335e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2335e25]: Exploding Topics
+            - generic [ref=f2335e26]:
+              - link "User manual" [ref=f2335e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2335e28]:
+                  - img
+                  - generic [ref=f2335e29]: User manual
+              - button "Send feedback" [ref=f2335e30] [cursor=pointer]:
+                - generic [ref=f2335e31]:
+                  - img
+                  - generic [ref=f2335e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2335e33] [cursor=pointer]:
+                - img [ref=f2335e35]
+          - iframe [active] [ref=f2335e38]:
+            - generic [ref=f2336e340]:
+              - generic [ref=f2336e341]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2336e342]:
+                  - link [ref=f2336e343] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2336e344]
+                  - link "Dashboard" [ref=f2336e362] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2336e364]
+                    - generic [ref=f2336e368]: Dashboard
+                  - link "Trend Tracking" [ref=f2336e369] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2336e371]
+                    - generic [ref=f2336e379]: Trend Tracking
+                  - link "Trends Database" [ref=f2336e380] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2336e382]
+                    - generic [ref=f2336e387]: Trends Database
+                    - img [ref=f2336e388]
+                  - link "TikTok Insights BETA" [ref=f2336e390] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2336e392]
+                    - generic [ref=f2336e396]: TikTok Insights
+                    - generic [ref=f2336e397]: BETA
+                  - link "Trend Analysis" [ref=f2336e398] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2336e400]
+                    - generic [ref=f2336e404]: Trend Analysis
+                  - link "Trending Startups" [ref=f2336e405] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2336e407]
+                    - generic [ref=f2336e410]: Trending Startups
+                  - link "Trending Products" [ref=f2336e411] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2336e413]
+                    - generic [ref=f2336e420]: Trending Products
+                  - link "Meta Trends" [ref=f2336e421] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2336e423]
+                    - generic [ref=f2336e427]: Meta Trends
+                  - link "Reports Library" [ref=f2336e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2336e430]
+                    - generic [ref=f2336e437]: Reports Library
+                  - link "API Access" [ref=f2336e438] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2336e440]
+                    - generic [ref=f2336e444]: API Access
+              - generic [ref=f2336e446]:
+                - generic [ref=f2336e819]:
+                  - heading "Vibe marketing" [level=1] [ref=f2336e821]
+                  - generic [ref=f2336e822]:
+                    - button "Export To CSV" [ref=f2336e824] [cursor=pointer]:
+                      - img [ref=f2336e825]
+                      - text: Export To CSV
+                    - generic [ref=f2336e831] [cursor=pointer]: Track Topic
+                - generic [ref=f2336e447]:
+                  - generic [ref=f2336e834]:
+                    - generic [ref=f2336e835]:
+                      - button "5 years" [ref=f2336e838] [cursor=pointer]:
+                        - generic [ref=f2336e839]: 5 years
+                        - img [ref=f2336e840]
+                      - generic [ref=f2336e843]:
+                        - generic [ref=f2336e844] [cursor=pointer]:
+                          - paragraph [ref=f2336e845]:
+                            - img [ref=f2336e846]
+                          - paragraph [ref=f2336e848]: Forecast
+                          - generic [ref=f2336e849]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2336e853]
+                    - generic [ref=f2336e857]:
+                      - generic [ref=f2336e858]:
+                        - generic [ref=f2336e859]: 2.4K
+                        - generic [ref=f2336e860]:
+                          - text: Volume
+                          - img [ref=f2336e861]
+                      - generic [ref=f2336e863]:
+                        - generic [ref=f2336e864]: +1550%
+                        - generic [ref=f2336e865]:
+                          - text: Growth
+                          - img [ref=f2336e866]
+                  - generic [ref=f2336e475]:
+                    - generic [ref=f2336e476]:
+                      - text: About the Topic
+                      - img [ref=f2336e479]
+                    - paragraph [ref=f2336e872]: Vibe marketing is a promotional strategy focused on creating an emotional atmosphere or experience that resonates with a target audience, rather than directly advertising a product or service. This approach often leverages storytelling, aesthetics, and sensory engagement to foster a connection that aligns with the audience's values or aspirations. Vibe marketing is particularly effective for brands targeting younger, experience-driven demographics seeking authenticity and cultural relevance.
+                  - generic [ref=f2336e873]:
+                    - generic [ref=f2336e874]:
+                      - text: Channel Breakdown
+                      - img [ref=f2336e875]
+                    - generic [ref=f2336e878]:
+                      - img [ref=f2336e881]
+                      - img [ref=f2336e889]
+                      - img [ref=f2336e896]
+                      - img [ref=f2336e903]
+                      - img [ref=f2336e911]
+                      - img [ref=f2336e919]
+                      - img [ref=f2336e926]
+                      - img [ref=f2336e934]
+                    - generic [ref=f2336e939]:
+                      - button [ref=f2336e940] [cursor=pointer]:
+                        - img [ref=f2336e941]
+                      - generic [ref=f2336e945]:
+                        - generic:
+                          - img [ref=f2336e948]
+                          - img [ref=f2336e952]
+                          - img [ref=f2336e955]
+                          - img [ref=f2336e958]
+                          - img [ref=f2336e962]
+                          - img [ref=f2336e966]
+                          - img [ref=f2336e969]
+                          - img [ref=f2336e973]
+                  - generic [ref=f2336e537]:
+                    - generic [ref=f2336e538]: Key Indicators
+                    - generic [ref=f2336e540]:
+                      - generic [ref=f2336e541]:
+                        - heading "Growth" [level=6] [ref=f2336e542]:
+                          - text: Growth
+                          - img [ref=f2336e545]
+                        - list [ref=f2336e547]:
+                          - listitem [ref=f2336e548]:
+                            - generic [ref=f2336e549]: Exploding
+                          - listitem [ref=f2336e550]:
+                            - generic [ref=f2336e551]: Regular
+                          - listitem [ref=f2336e552]:
+                            - generic [ref=f2336e553]: Peaked
+                      - generic [ref=f2336e554]:
+                        - heading "Speed" [level=6] [ref=f2336e555]:
+                          - text: Speed
+                          - img [ref=f2336e558]
+                        - list [ref=f2336e560]:
+                          - listitem [ref=f2336e561]:
+                            - generic [ref=f2336e562]: Exponential
+                          - listitem [ref=f2336e563]:
+                            - generic [ref=f2336e564]: Constant
+                          - listitem [ref=f2336e565]:
+                            - generic [ref=f2336e566]: Stationary
+                      - generic [ref=f2336e567]:
+                        - heading "Seasonality" [level=6] [ref=f2336e568]:
+                          - text: Seasonality
+                          - img [ref=f2336e571]
+                        - list [ref=f2336e573]:
+                          - listitem [ref=f2336e574]:
+                            - generic [ref=f2336e575]: High
+                          - listitem [ref=f2336e576]:
+                            - generic [ref=f2336e577]: Medium
+                          - listitem [ref=f2336e578]:
+                            - generic [ref=f2336e579]: Low
+                      - generic [ref=f2336e580]:
+                        - heading "Volatility" [level=6] [ref=f2336e581]:
+                          - text: Volatility
+                          - img [ref=f2336e584]
+                        - list [ref=f2336e586]:
+                          - listitem [ref=f2336e587]:
+                            - generic [ref=f2336e588]: High
+                          - listitem [ref=f2336e589]:
+                            - generic [ref=f2336e590]: Average
+                          - listitem [ref=f2336e591]:
+                            - generic [ref=f2336e592]: Low
+                      - generic [ref=f2336e593]:
+                        - heading "Sentiment" [level=6] [ref=f2336e594]:
+                          - text: Sentiment
+                          - img [ref=f2336e597]
+                        - list [ref=f2336e599]:
+                          - listitem [ref=f2336e600]:
+                            - generic [ref=f2336e601]: Positive
+                          - listitem [ref=f2336e602]:
+                            - generic [ref=f2336e603]: Neutral
+                          - listitem [ref=f2336e604]:
+                            - generic [ref=f2336e605]: Negative
+                      - generic [ref=f2336e606]:
+                        - heading "Forecast" [level=6] [ref=f2336e607]:
+                          - text: Forecast
+                          - img [ref=f2336e610]
+                        - list [ref=f2336e612]:
+                          - listitem [ref=f2336e613]:
+                            - generic [ref=f2336e614]: Growing
+                          - listitem [ref=f2336e615]:
+                            - generic [ref=f2336e616]: Stationary
+                          - listitem [ref=f2336e617]:
+                            - generic [ref=f2336e618]: Declining
+                  - generic [ref=f2336e975]:
+                    - generic [ref=f2336e977]:
+                      - img [ref=f2336e979]
+                      - generic [ref=f2336e984]: Related Trends
+                    - generic [ref=f2336e987]:
+                      - generic [ref=f2336e988]:
+                        - link "vibe marketing course +33%" [ref=f2336e989] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20marketing%20course&geo=ALL
+                          - generic [ref=f2336e990]:
+                            - generic [ref=f2336e991]: vibe marketing course
+                            - generic [ref=f2336e999]: +33%
+                        - link "vibe marketing platform +1900%" [ref=f2336e1000] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20marketing%20platform&geo=ALL
+                          - generic [ref=f2336e1001]:
+                            - generic [ref=f2336e1002]: vibe marketing platform
+                            - generic [ref=f2336e1010]: +1900%
+                        - link "vibe marketing greg isenberg +900%" [ref=f2336e1011] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20marketing%20greg%20isenberg&geo=ALL
+                          - generic [ref=f2336e1012]:
+                            - generic [ref=f2336e1013]: vibe marketing greg isenberg
+                            - generic [ref=f2336e1021]: +900%
+                        - link "vibe marketing tutorial +900%" [ref=f2336e1022] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20marketing%20tutorial&geo=ALL
+                          - generic [ref=f2336e1023]:
+                            - generic [ref=f2336e1024]: vibe marketing tutorial
+                            - generic [ref=f2336e1032]: +900%
+                        - link "vibe marketing n8n +900%" [ref=f2336e1033] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20marketing%20n8n&geo=ALL
+                          - generic [ref=f2336e1034]:
+                            - generic [ref=f2336e1035]: vibe marketing n8n
+                            - generic [ref=f2336e1043]: +900%
+                        - link "vibe marketing in hindi +900%" [ref=f2336e1044] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20marketing%20in%20hindi&geo=ALL
+                          - generic [ref=f2336e1045]:
+                            - generic [ref=f2336e1046]: vibe marketing in hindi
+                            - generic [ref=f2336e1054]: +900%
+                        - link "james dickerson vibe marketing +900%" [ref=f2336e1055] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=james%20dickerson%20vibe%20marketing&geo=ALL
+                          - generic [ref=f2336e1056]:
+                            - generic [ref=f2336e1057]: james dickerson vibe marketing
+                            - generic [ref=f2336e1065]: +900%
+                        - link "vibe marketing examples +4900%" [ref=f2336e1066] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20marketing%20examples&geo=ALL
+                          - generic [ref=f2336e1067]:
+                            - generic [ref=f2336e1068]: vibe marketing examples
+                            - generic [ref=f2336e1076]: +4900%
+                        - link "click vibe digital marketing +900%" [ref=f2336e1077] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=click%20vibe%20digital%20marketing&geo=ALL
+                          - generic [ref=f2336e1078]:
+                            - generic [ref=f2336e1079]: click vibe digital marketing
+                            - generic [ref=f2336e1087]: +900%
+                        - link "vibe description +200%" [ref=f2336e1088] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20description&geo=ALL
+                          - generic [ref=f2336e1089]:
+                            - generic [ref=f2336e1090]: vibe description
+                            - generic [ref=f2336e1098]: +200%
+                        - link "vibe company +125%" [ref=f2336e1099] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20company&geo=ALL
+                          - generic [ref=f2336e1100]:
+                            - generic [ref=f2336e1101]: vibe company
+                            - generic [ref=f2336e1109]: +125%
+                        - link "ai vibe marketing +4900%" [ref=f2336e1110] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20vibe%20marketing&geo=ALL
+                          - generic [ref=f2336e1111]:
+                            - generic [ref=f2336e1112]: ai vibe marketing
+                            - generic [ref=f2336e1120]: +4900%
+                        - link "vibe marketing group +100%" [ref=f2336e1121] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20marketing%20group&geo=ALL
+                          - generic [ref=f2336e1122]:
+                            - generic [ref=f2336e1123]: vibe marketing group
+                            - generic [ref=f2336e1131]: +100%
+                        - link "vibe marketing chatgpt +900%" [ref=f2336e1132] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vibe%20marketing%20chatgpt&geo=ALL
+                          - generic [ref=f2336e1133]:
+                            - generic [ref=f2336e1134]: vibe marketing chatgpt
+                            - generic [ref=f2336e1142]: +900%
+                      - generic [ref=f2336e1143]:
+                        - generic [ref=f2336e1144]: Page 1 of 4
+                        - generic [ref=f2336e1145] [cursor=pointer]:
+                          - generic [ref=f2336e1146]: Next
+                          - img [ref=f2336e1147]
+              - contentinfo [ref=f2336e816]:
+                - paragraph [ref=f2336e817]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2335e39]:
+          - list "유용한 링크" [ref=f2335e41]:
+            - listitem [ref=f2335e42]:
+              - link "쿠키 설정" [ref=f2335e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2335e44]:
+              - link "법률 정보" [ref=f2335e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2335e46]:
+              - link "문의하기" [ref=f2335e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2335e48] [cursor=pointer]
+        - contentinfo [ref=f2335e53]:
+          - generic [ref=f2335e54]:
+            - generic [ref=f2335e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2335e56]
+              - paragraph [ref=f2335e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2335e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2335e59]:
+              - generic [ref=f2335e60]:
+                - paragraph [ref=f2335e61]: Semrush
+                - list [ref=f2335e62]:
+                  - listitem [ref=f2335e63]:
+                    - link "Semrush One" [ref=f2335e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2335e65]:
+                    - link "기능" [ref=f2335e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2335e67]:
+                    - link "가격" [ref=f2335e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2335e69]:
+                    - link "Semrush 비교" [ref=f2335e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2335e71]:
+                    - link "성공사례" [ref=f2335e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2335e73]:
+                    - link "통계 자료 및 수치" [ref=f2335e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2335e75]:
+                    - link "제휴 프로그램" [ref=f2335e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2335e77]:
+                - paragraph [ref=f2335e78]: 추가 도구
+                - list [ref=f2335e79]:
+                  - listitem [ref=f2335e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2335e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2335e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2335e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2335e84]:
+                    - link "엔터프라이즈 SI" [ref=f2335e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2335e86]:
+                    - link "Insights24" [ref=f2335e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2335e88]:
+                    - link "Mfour" [ref=f2335e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2335e90]:
+                    - link "App Center" [ref=f2335e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2335e92]:
+                    - link "상위 웹사이트" [ref=f2335e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2335e94]:
+                    - link "무료 도구" [ref=f2335e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2335e96]:
+                    - link "Sensor" [ref=f2335e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2335e98]:
+                - paragraph [ref=f2335e99]: 회사
+                - list [ref=f2335e100]:
+                  - listitem [ref=f2335e101]:
+                    - link "회사 정보" [ref=f2335e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2335e103]:
+                    - link "뉴스" [ref=f2335e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2335e105]:
+                    - link "지원 가능 직무" [ref=f2335e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2335e107]:
+                    - link "파트너" [ref=f2335e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2335e109]:
+                    - link "Semrush Select" [ref=f2335e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2335e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2335e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2335e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2335e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2335e115]:
+                    - link "문의하기" [ref=f2335e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2335e117]:
+                - generic [ref=f2335e118]:
+                  - paragraph [ref=f2335e119]: 지원
+                  - list [ref=f2335e120]:
+                    - listitem [ref=f2335e121]:
+                      - link "지식 베이스" [ref=f2335e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2335e123]:
+                      - link "아카데미" [ref=f2335e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2335e125]:
+                      - link "Semrush API" [ref=f2335e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2335e127]:
+                  - paragraph [ref=f2335e128]: 업계 뉴스
+                  - list [ref=f2335e129]:
+                    - listitem [ref=f2335e130]:
+                      - link "Semrush 블로그" [ref=f2335e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2335e132]:
+                      - link "웨비나" [ref=f2335e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2335e134]:
+                      - link "앰배서더 프로그램" [ref=f2335e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2335e136]:
+              - list [ref=f2335e137]:
+                - listitem [ref=f2335e138]:
+                  - link "Semrush linkedin" [ref=f2335e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2335e140]:
+                  - link "Semrush instagram" [ref=f2335e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2335e142]:
+                  - link "Semrush tiktok" [ref=f2335e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2335e144]:
+                  - link "Semrush youtube" [ref=f2335e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2335e146]:
+                  - link "Semrush facebook" [ref=f2335e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2335e148]:
+                  - link "Semrush twitter" [ref=f2335e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2335e150]:
+                - link "Adobe" [ref=f2335e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2335e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2335e154]:
+              - listitem [ref=f2335e155]:
+                - link "개인정보처리방침" [ref=f2335e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2335e157]:
+                - link "서비스 약관" [ref=f2335e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2335e159]:
+                - link "쿠키 설정" [ref=f2335e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2335e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2335e164]:
+    

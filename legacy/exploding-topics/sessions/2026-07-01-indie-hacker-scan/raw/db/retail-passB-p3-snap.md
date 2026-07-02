@@ -1,0 +1,820 @@
+- generic [active] [ref=f803e1]:
+  - generic [ref=f803e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f803e4]
+    - generic [ref=f803e5]:
+      - main [ref=f803e6]:
+        - generic [ref=f803e8]:
+          - generic [ref=f803e10]:
+            - generic [ref=f803e11]:
+              - link "Go to Semrush home" [ref=f803e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f803e13]
+              - navigation [ref=f803e15]:
+                - link "My apps" [ref=f803e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f803e18]: My apps
+                - link "Store" [ref=f803e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f803e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f803e22]:
+              - link "Exploding Topics" [ref=f803e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f803e25]: Exploding Topics
+            - generic [ref=f803e26]:
+              - link "User manual" [ref=f803e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f803e28]:
+                  - img
+                  - generic [ref=f803e29]: User manual
+              - button "Send feedback" [ref=f803e30] [cursor=pointer]:
+                - generic [ref=f803e31]:
+                  - img
+                  - generic [ref=f803e32]: Send feedback
+              - button "Open the app settings menu" [ref=f803e33] [cursor=pointer]:
+                - img [ref=f803e35]
+          - iframe [ref=f803e38]:
+            - generic [ref=f804e81]:
+              - generic [ref=f804e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f804e83]:
+                  - link [ref=f804e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f804e85]
+                  - link "Dashboard" [ref=f804e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f804e105]
+                    - generic [ref=f804e109]: Dashboard
+                  - link "Trend Tracking" [ref=f804e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f804e112]
+                    - generic [ref=f804e120]: Trend Tracking
+                  - link "Trends Database" [ref=f804e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f804e123]
+                    - generic [ref=f804e128]: Trends Database
+                    - img [ref=f804e129]
+                  - link "TikTok Insights BETA" [ref=f804e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f804e133]
+                    - generic [ref=f804e137]: TikTok Insights
+                    - generic [ref=f804e138]: BETA
+                  - link "Trend Analysis" [ref=f804e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f804e141]
+                    - generic [ref=f804e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f804e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f804e148]
+                    - generic [ref=f804e151]: Trending Startups
+                  - link "Trending Products" [ref=f804e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f804e154]
+                    - generic [ref=f804e161]: Trending Products
+                  - link "Meta Trends" [ref=f804e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f804e164]
+                    - generic [ref=f804e168]: Meta Trends
+                  - link "Reports Library" [ref=f804e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f804e171]
+                    - generic [ref=f804e178]: Reports Library
+                  - link "API Access" [ref=f804e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f804e181]
+                    - generic [ref=f804e185]: API Access
+              - generic [ref=f804e186]:
+                - generic [ref=f804e187]:
+                  - link "Database" [ref=f804e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f804e189]: /
+                  - generic [ref=f804e190]: Retail
+                - generic [ref=f804e191]:
+                  - generic [ref=f804e192]: Retail Topics
+                  - button "Export Trend Data to CSV" [ref=f804e194] [cursor=pointer]:
+                    - img [ref=f804e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f804e199]:
+                  - generic [ref=f804e200]:
+                    - generic [ref=f804e201]: Sort By
+                    - generic [ref=f804e206] [cursor=pointer]:
+                      - generic [ref=f804e207]: Discovered Date
+                      - img [ref=f804e208]
+                  - generic [ref=f804e210]:
+                    - generic [ref=f804e211]: Timeframe
+                    - generic [ref=f804e216] [cursor=pointer]:
+                      - generic [ref=f804e217]: 5 years
+                      - img [ref=f804e218]
+                  - generic [ref=f804e220]:
+                    - generic [ref=f804e221]: Growth
+                    - generic [ref=f804e226] [cursor=pointer]:
+                      - generic [ref=f804e227]: regular
+                      - img [ref=f804e228]
+                  - generic [ref=f804e230]:
+                    - generic [ref=f804e231]: Type
+                    - generic [ref=f804e236] [cursor=pointer]:
+                      - generic [ref=f804e237]: non-brands
+                      - img [ref=f804e238]
+                  - generic [ref=f804e240]:
+                    - generic [ref=f804e241]: Volatility
+                    - generic [ref=f804e246] [cursor=pointer]:
+                      - generic [ref=f804e247]: Volatile + Stable
+                      - img [ref=f804e248]
+                - generic [ref=f804e251]:
+                  - link "Try On Haul 49.5K Volume +65% Growth A Try On Haul is a type of video or content where individuals showcase and try on items they have recently purchased, often including clothing, accessories, or other fashion-related products. This content aims to share the shopping experience, provide reviews, and demonstrate how the items look when worn, offering viewers a more realistic perspective on the products. Try On Hauls primarily target fashion enthusiasts, shoppers seeking product reviews, and individuals interested in the latest trends and styles. Track Topic" [ref=f804e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/try-on-haul
+                    - link "Try On Haul 49.5K Volume +65% Growth A Try On Haul is a type of video or content where individuals showcase and try on items they have recently purchased, often including clothing, accessories, or other fashion-related products. This content aims to share the shopping experience, provide reviews, and demonstrate how the items look when worn, offering viewers a more realistic perspective on the products. Try On Hauls primarily target fashion enthusiasts, shoppers seeking product reviews, and individuals interested in the latest trends and styles. Track Topic" [ref=f804e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/try-on-haul
+                      - generic [ref=f804e255]:
+                        - generic [ref=f804e256]:
+                          - generic [ref=f804e258]: Try On Haul
+                          - generic [ref=f804e261]:
+                            - generic [ref=f804e262]:
+                              - generic [ref=f804e263]: 49.5K
+                              - generic [ref=f804e264]: Volume
+                            - generic [ref=f804e265]:
+                              - generic [ref=f804e266]: +65%
+                              - generic [ref=f804e267]: Growth
+                        - generic [ref=f804e271]:
+                          - generic [ref=f804e272]: A Try On Haul is a type of video or content where individuals showcase and try on items they have recently purchased, often including clothing, accessories, or other fashion-related products. This content aims to share the shopping experience, provide reviews, and demonstrate how the items look when worn, offering viewers a more realistic perspective on the products. Try On Hauls primarily target fashion enthusiasts, shoppers seeking product reviews, and individuals interested in the latest trends and styles.
+                          - generic [ref=f804e276]: Track Topic
+                  - link "Impon 1.9K Volume +82% Growth Leading jewelry manufacturer with extensive experience in the industry, offering a wide range of jewelry products. Impon differentiates itself by providing exceptional customer support and guidance throughout the jewelry buying process, ensuring a personalized and satisfying shopping experience. The company primarily targets individuals seeking high-quality, expertly crafted jewelry and personalized customer service. Track Topic" [ref=f804e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/impon
+                    - link "Impon 1.9K Volume +82% Growth Leading jewelry manufacturer with extensive experience in the industry, offering a wide range of jewelry products. Impon differentiates itself by providing exceptional customer support and guidance throughout the jewelry buying process, ensuring a personalized and satisfying shopping experience. The company primarily targets individuals seeking high-quality, expertly crafted jewelry and personalized customer service. Track Topic" [ref=f804e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/impon
+                      - generic [ref=f804e280]:
+                        - generic [ref=f804e281]:
+                          - generic [ref=f804e283]: Impon
+                          - generic [ref=f804e286]:
+                            - generic [ref=f804e287]:
+                              - generic [ref=f804e288]: 1.9K
+                              - generic [ref=f804e289]: Volume
+                            - generic [ref=f804e290]:
+                              - generic [ref=f804e291]: +82%
+                              - generic [ref=f804e292]: Growth
+                        - generic [ref=f804e296]:
+                          - generic [ref=f804e297]: Leading jewelry manufacturer with extensive experience in the industry, offering a wide range of jewelry products. Impon differentiates itself by providing exceptional customer support and guidance throughout the jewelry buying process, ensuring a personalized and satisfying shopping experience. The company primarily targets individuals seeking high-quality, expertly crafted jewelry and personalized customer service.
+                          - generic [ref=f804e301]: Track Topic
+                  - link "Market segmentation 40.5K Volume +111% Growth Strategy that involves dividing a broad target market into subsets of consumers with common needs, preferences, and characteristics. This approach helps businesses tailor their marketing efforts to specific consumer groups, enhancing the effectiveness of their strategies by addressing the unique needs of each segment. Market segmentation is particularly beneficial for companies looking to optimize their marketing resources and improve customer satisfaction. Track Topic" [ref=f804e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/market-segmentation
+                    - link "Market segmentation 40.5K Volume +111% Growth Strategy that involves dividing a broad target market into subsets of consumers with common needs, preferences, and characteristics. This approach helps businesses tailor their marketing efforts to specific consumer groups, enhancing the effectiveness of their strategies by addressing the unique needs of each segment. Market segmentation is particularly beneficial for companies looking to optimize their marketing resources and improve customer satisfaction. Track Topic" [ref=f804e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/market-segmentation
+                      - generic [ref=f804e305]:
+                        - generic [ref=f804e306]:
+                          - generic [ref=f804e308]: Market segmentation
+                          - generic [ref=f804e311]:
+                            - generic [ref=f804e312]:
+                              - generic [ref=f804e313]: 40.5K
+                              - generic [ref=f804e314]: Volume
+                            - generic [ref=f804e315]:
+                              - generic [ref=f804e316]: +111%
+                              - generic [ref=f804e317]: Growth
+                        - generic [ref=f804e321]:
+                          - generic [ref=f804e322]: Strategy that involves dividing a broad target market into subsets of consumers with common needs, preferences, and characteristics. This approach helps businesses tailor their marketing efforts to specific consumer groups, enhancing the effectiveness of their strategies by addressing the unique needs of each segment. Market segmentation is particularly beneficial for companies looking to optimize their marketing resources and improve customer satisfaction.
+                          - generic [ref=f804e326]: Track Topic
+                  - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f804e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                    - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f804e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                      - generic [ref=f804e330]:
+                        - generic [ref=f804e331]:
+                          - generic [ref=f804e333]: scoutly
+                          - generic [ref=f804e336]:
+                            - generic [ref=f804e337]:
+                              - generic [ref=f804e338]: "50"
+                              - generic [ref=f804e339]: Volume
+                            - generic [ref=f804e340]:
+                              - generic [ref=f804e341]: +112%
+                              - generic [ref=f804e342]: Growth
+                        - generic [ref=f804e346]:
+                          - generic [ref=f804e347]: Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling.
+                          - generic [ref=f804e351]: Track Topic
+                  - link "Dropshipping 1M Volume +36% Growth Retail fulfillment method where a store doesn't keep the products it sells in stock, instead purchasing items from a third party and shipping them directly to the customer. This model reduces overhead costs and allows for a wide product range without the need for inventory management, but it also comes with challenges such as supplier dependency and lower profit margins. Dropshipping is particularly popular among e-commerce entrepreneurs looking for a low-cost entry into online retail. Track Topic" [ref=f804e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dropshipping
+                    - link "Dropshipping 1M Volume +36% Growth Retail fulfillment method where a store doesn't keep the products it sells in stock, instead purchasing items from a third party and shipping them directly to the customer. This model reduces overhead costs and allows for a wide product range without the need for inventory management, but it also comes with challenges such as supplier dependency and lower profit margins. Dropshipping is particularly popular among e-commerce entrepreneurs looking for a low-cost entry into online retail. Track Topic" [ref=f804e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dropshipping
+                      - generic [ref=f804e355]:
+                        - generic [ref=f804e356]:
+                          - generic [ref=f804e358]: Dropshipping
+                          - generic [ref=f804e361]:
+                            - generic [ref=f804e362]:
+                              - generic [ref=f804e363]: 1M
+                              - generic [ref=f804e364]: Volume
+                            - generic [ref=f804e365]:
+                              - generic [ref=f804e366]: +36%
+                              - generic [ref=f804e367]: Growth
+                        - generic [ref=f804e371]:
+                          - generic [ref=f804e372]: Retail fulfillment method where a store doesn't keep the products it sells in stock, instead purchasing items from a third party and shipping them directly to the customer. This model reduces overhead costs and allows for a wide product range without the need for inventory management, but it also comes with challenges such as supplier dependency and lower profit margins. Dropshipping is particularly popular among e-commerce entrepreneurs looking for a low-cost entry into online retail.
+                          - generic [ref=f804e376]: Track Topic
+                  - link "Cyber defamation law 720 Volume +200% Growth Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content. Track Topic" [ref=f804e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cyber-defamation-law
+                    - link "Cyber defamation law 720 Volume +200% Growth Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content. Track Topic" [ref=f804e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cyber-defamation-law
+                      - generic [ref=f804e380]:
+                        - generic [ref=f804e381]:
+                          - generic [ref=f804e383]: Cyber defamation law
+                          - generic [ref=f804e386]:
+                            - generic [ref=f804e387]:
+                              - generic [ref=f804e388]: "720"
+                              - generic [ref=f804e389]: Volume
+                            - generic [ref=f804e390]:
+                              - generic [ref=f804e391]: +200%
+                              - generic [ref=f804e392]: Growth
+                        - generic [ref=f804e396]:
+                          - generic [ref=f804e397]: Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content.
+                          - generic [ref=f804e401]: Track Topic
+                  - link "Wax melter 14.8K Volume +6% Growth A device used to melt wax for various purposes, such as candle making, crafting, or industrial applications. It typically consists of a heating element and a container to hold the wax, heating it to a liquid state for easier use in molds or other processes. Wax melters are commonly used by candle makers, crafters, and industries requiring wax as a lubricant or coating. Track Topic" [ref=f804e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wax-melter
+                    - link "Wax melter 14.8K Volume +6% Growth A device used to melt wax for various purposes, such as candle making, crafting, or industrial applications. It typically consists of a heating element and a container to hold the wax, heating it to a liquid state for easier use in molds or other processes. Wax melters are commonly used by candle makers, crafters, and industries requiring wax as a lubricant or coating. Track Topic" [ref=f804e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wax-melter
+                      - generic [ref=f804e405]:
+                        - generic [ref=f804e406]:
+                          - generic [ref=f804e408]: Wax melter
+                          - generic [ref=f804e411]:
+                            - generic [ref=f804e412]:
+                              - generic [ref=f804e413]: 14.8K
+                              - generic [ref=f804e414]: Volume
+                            - generic [ref=f804e415]:
+                              - generic [ref=f804e416]: +6%
+                              - generic [ref=f804e417]: Growth
+                        - generic [ref=f804e421]:
+                          - generic [ref=f804e422]: A device used to melt wax for various purposes, such as candle making, crafting, or industrial applications. It typically consists of a heating element and a container to hold the wax, heating it to a liquid state for easier use in molds or other processes. Wax melters are commonly used by candle makers, crafters, and industries requiring wax as a lubricant or coating.
+                          - generic [ref=f804e426]: Track Topic
+                  - link "Revenue enablement 480 Volume +2100% Growth Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth. Track Topic" [ref=f804e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/revenue-enablement
+                    - link "Revenue enablement 480 Volume +2100% Growth Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth. Track Topic" [ref=f804e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/revenue-enablement
+                      - generic [ref=f804e430]:
+                        - generic [ref=f804e431]:
+                          - generic [ref=f804e433]: Revenue enablement
+                          - generic [ref=f804e436]:
+                            - generic [ref=f804e437]:
+                              - generic [ref=f804e438]: "480"
+                              - generic [ref=f804e439]: Volume
+                            - generic [ref=f804e440]:
+                              - generic [ref=f804e441]: +2100%
+                              - generic [ref=f804e442]: Growth
+                        - generic [ref=f804e446]:
+                          - generic [ref=f804e447]: Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth.
+                          - generic [ref=f804e451]: Track Topic
+                  - link "Niacinamide dew drops 590 Volume +233% Growth Skincare serum designed to provide hydrating, illuminating, anti-aging, and pore-minimizing benefits. This product is known for its versatility, being suitable for various skin types including oily skin, and can also be used as a makeup primer. Niacinamide dew drops are particularly popular among individuals seeking a cruelty-free skincare solution that enhances skin radiance and texture. Track Topic" [ref=f804e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/niacinamide-dew-drops
+                    - link "Niacinamide dew drops 590 Volume +233% Growth Skincare serum designed to provide hydrating, illuminating, anti-aging, and pore-minimizing benefits. This product is known for its versatility, being suitable for various skin types including oily skin, and can also be used as a makeup primer. Niacinamide dew drops are particularly popular among individuals seeking a cruelty-free skincare solution that enhances skin radiance and texture. Track Topic" [ref=f804e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/niacinamide-dew-drops
+                      - generic [ref=f804e455]:
+                        - generic [ref=f804e456]:
+                          - generic [ref=f804e458]: Niacinamide dew drops
+                          - generic [ref=f804e461]:
+                            - generic [ref=f804e462]:
+                              - generic [ref=f804e463]: "590"
+                              - generic [ref=f804e464]: Volume
+                            - generic [ref=f804e465]:
+                              - generic [ref=f804e466]: +233%
+                              - generic [ref=f804e467]: Growth
+                        - generic [ref=f804e471]:
+                          - generic [ref=f804e472]: Skincare serum designed to provide hydrating, illuminating, anti-aging, and pore-minimizing benefits. This product is known for its versatility, being suitable for various skin types including oily skin, and can also be used as a makeup primer. Niacinamide dew drops are particularly popular among individuals seeking a cruelty-free skincare solution that enhances skin radiance and texture.
+                          - generic [ref=f804e476]: Track Topic
+                  - link "Public bookcase 210 Volume +4000% Growth Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost. Track Topic" [ref=f804e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/public-bookcase
+                    - link "Public bookcase 210 Volume +4000% Growth Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost. Track Topic" [ref=f804e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/public-bookcase
+                      - generic [ref=f804e480]:
+                        - generic [ref=f804e481]:
+                          - generic [ref=f804e483]: Public bookcase
+                          - generic [ref=f804e486]:
+                            - generic [ref=f804e487]:
+                              - generic [ref=f804e488]: "210"
+                              - generic [ref=f804e489]: Volume
+                            - generic [ref=f804e490]:
+                              - generic [ref=f804e491]: +4000%
+                              - generic [ref=f804e492]: Growth
+                        - generic [ref=f804e496]:
+                          - generic [ref=f804e497]: Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost.
+                          - generic [ref=f804e501]: Track Topic
+                  - link "Paradox of Choice 22.2K Volume +140% Growth The Paradox of Choice is a concept introduced by Barry Schwartz, which suggests that while some choice is beneficial, an excess of options can lead to negative outcomes. These negative outcomes include decision paralysis, decreased satisfaction, increased anxiety, and a focus on missed opportunities. The concept is particularly relevant to consumers and individuals in decision-making scenarios where numerous options are available. Track Topic" [ref=f804e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/paradox-of-choice
+                    - link "Paradox of Choice 22.2K Volume +140% Growth The Paradox of Choice is a concept introduced by Barry Schwartz, which suggests that while some choice is beneficial, an excess of options can lead to negative outcomes. These negative outcomes include decision paralysis, decreased satisfaction, increased anxiety, and a focus on missed opportunities. The concept is particularly relevant to consumers and individuals in decision-making scenarios where numerous options are available. Track Topic" [ref=f804e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/paradox-of-choice
+                      - generic [ref=f804e505]:
+                        - generic [ref=f804e506]:
+                          - generic [ref=f804e508]: Paradox of Choice
+                          - generic [ref=f804e511]:
+                            - generic [ref=f804e512]:
+                              - generic [ref=f804e513]: 22.2K
+                              - generic [ref=f804e514]: Volume
+                            - generic [ref=f804e515]:
+                              - generic [ref=f804e516]: +140%
+                              - generic [ref=f804e517]: Growth
+                        - generic [ref=f804e521]:
+                          - generic [ref=f804e522]: The Paradox of Choice is a concept introduced by Barry Schwartz, which suggests that while some choice is beneficial, an excess of options can lead to negative outcomes. These negative outcomes include decision paralysis, decreased satisfaction, increased anxiety, and a focus on missed opportunities. The concept is particularly relevant to consumers and individuals in decision-making scenarios where numerous options are available.
+                          - generic [ref=f804e526]: Track Topic
+                  - link "Alltime 50 Volume +35% Growth Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions. Track Topic" [ref=f804e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/alltime
+                    - link "Alltime 50 Volume +35% Growth Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions. Track Topic" [ref=f804e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/alltime
+                      - generic [ref=f804e530]:
+                        - generic [ref=f804e531]:
+                          - generic [ref=f804e533]: Alltime
+                          - generic [ref=f804e536]:
+                            - generic [ref=f804e537]:
+                              - generic [ref=f804e538]: "50"
+                              - generic [ref=f804e539]: Volume
+                            - generic [ref=f804e540]:
+                              - generic [ref=f804e541]: +35%
+                              - generic [ref=f804e542]: Growth
+                        - generic [ref=f804e546]:
+                          - generic [ref=f804e547]: Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions.
+                          - generic [ref=f804e551]: Track Topic
+                  - link "Cross selling 60.5K Volume +59% Growth Sales technique used to encourage customers to purchase additional, related, or complementary products or services. Cross-selling aims to increase the overall value of a sale and enhance customer satisfaction by providing more comprehensive solutions, often seen in industries like retail, banking, and technology. This technique primarily benefits businesses looking to maximize revenue from existing customers and improve customer experience. Track Topic" [ref=f804e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cross-selling
+                    - link "Cross selling 60.5K Volume +59% Growth Sales technique used to encourage customers to purchase additional, related, or complementary products or services. Cross-selling aims to increase the overall value of a sale and enhance customer satisfaction by providing more comprehensive solutions, often seen in industries like retail, banking, and technology. This technique primarily benefits businesses looking to maximize revenue from existing customers and improve customer experience. Track Topic" [ref=f804e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cross-selling
+                      - generic [ref=f804e555]:
+                        - generic [ref=f804e556]:
+                          - generic [ref=f804e558]: Cross selling
+                          - generic [ref=f804e561]:
+                            - generic [ref=f804e562]:
+                              - generic [ref=f804e563]: 60.5K
+                              - generic [ref=f804e564]: Volume
+                            - generic [ref=f804e565]:
+                              - generic [ref=f804e566]: +59%
+                              - generic [ref=f804e567]: Growth
+                        - generic [ref=f804e571]:
+                          - generic [ref=f804e572]: Sales technique used to encourage customers to purchase additional, related, or complementary products or services. Cross-selling aims to increase the overall value of a sale and enhance customer satisfaction by providing more comprehensive solutions, often seen in industries like retail, banking, and technology. This technique primarily benefits businesses looking to maximize revenue from existing customers and improve customer experience.
+                          - generic [ref=f804e576]: Track Topic
+                  - link "Niche marketing 22.2K Volume +108% Growth Marketing strategy that focuses on targeting a specific segment of the market that is not being addressed by mainstream providers. This approach allows businesses to cater to the unique needs and preferences of a particular group of customers, often leading to higher customer loyalty and reduced competition. Niche marketing is particularly beneficial for businesses looking to build strong relationships with a focused customer base and position themselves as experts in a specialized area. Track Topic" [ref=f804e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/niche-marketing
+                    - link "Niche marketing 22.2K Volume +108% Growth Marketing strategy that focuses on targeting a specific segment of the market that is not being addressed by mainstream providers. This approach allows businesses to cater to the unique needs and preferences of a particular group of customers, often leading to higher customer loyalty and reduced competition. Niche marketing is particularly beneficial for businesses looking to build strong relationships with a focused customer base and position themselves as experts in a specialized area. Track Topic" [ref=f804e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/niche-marketing
+                      - generic [ref=f804e580]:
+                        - generic [ref=f804e581]:
+                          - generic [ref=f804e583]: Niche marketing
+                          - generic [ref=f804e586]:
+                            - generic [ref=f804e587]:
+                              - generic [ref=f804e588]: 22.2K
+                              - generic [ref=f804e589]: Volume
+                            - generic [ref=f804e590]:
+                              - generic [ref=f804e591]: +108%
+                              - generic [ref=f804e592]: Growth
+                        - generic [ref=f804e596]:
+                          - generic [ref=f804e597]: Marketing strategy that focuses on targeting a specific segment of the market that is not being addressed by mainstream providers. This approach allows businesses to cater to the unique needs and preferences of a particular group of customers, often leading to higher customer loyalty and reduced competition. Niche marketing is particularly beneficial for businesses looking to build strong relationships with a focused customer base and position themselves as experts in a specialized area.
+                          - generic [ref=f804e601]: Track Topic
+                  - link "Nfc 550K Volume +28% Growth Technology enabling communication between two electronic devices when in close proximity, typically within 4 cm. NFC is utilized for various applications such as contactless payments, data exchange, access control, public transport ticketing, and device pairing, offering convenience and security. This technology primarily benefits consumers and businesses seeking efficient and secure methods for transactions and data transfer. Track Topic" [ref=f804e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nfc
+                    - link "Nfc 550K Volume +28% Growth Technology enabling communication between two electronic devices when in close proximity, typically within 4 cm. NFC is utilized for various applications such as contactless payments, data exchange, access control, public transport ticketing, and device pairing, offering convenience and security. This technology primarily benefits consumers and businesses seeking efficient and secure methods for transactions and data transfer. Track Topic" [ref=f804e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nfc
+                      - generic [ref=f804e605]:
+                        - generic [ref=f804e606]:
+                          - generic [ref=f804e608]: Nfc
+                          - generic [ref=f804e611]:
+                            - generic [ref=f804e612]:
+                              - generic [ref=f804e613]: 550K
+                              - generic [ref=f804e614]: Volume
+                            - generic [ref=f804e615]:
+                              - generic [ref=f804e616]: +28%
+                              - generic [ref=f804e617]: Growth
+                        - generic [ref=f804e621]:
+                          - generic [ref=f804e622]: Technology enabling communication between two electronic devices when in close proximity, typically within 4 cm. NFC is utilized for various applications such as contactless payments, data exchange, access control, public transport ticketing, and device pairing, offering convenience and security. This technology primarily benefits consumers and businesses seeking efficient and secure methods for transactions and data transfer.
+                          - generic [ref=f804e626]: Track Topic
+                  - link "UBeauty 170 Volume +106% Growth Skincare brand offering products designed to improve skin texture, clarity, and hydration. UBeauty differentiates itself with formulations like the Resurfacing Compound and SUPER Hydrator, which aim to provide visible results through advanced skincare technology. The brand primarily targets individuals seeking high-performance skincare solutions available through their official website and other retailers like Dermstore. Track Topic" [ref=f804e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ubeauty
+                    - link "UBeauty 170 Volume +106% Growth Skincare brand offering products designed to improve skin texture, clarity, and hydration. UBeauty differentiates itself with formulations like the Resurfacing Compound and SUPER Hydrator, which aim to provide visible results through advanced skincare technology. The brand primarily targets individuals seeking high-performance skincare solutions available through their official website and other retailers like Dermstore. Track Topic" [ref=f804e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ubeauty
+                      - generic [ref=f804e630]:
+                        - generic [ref=f804e631]:
+                          - generic [ref=f804e633]: UBeauty
+                          - generic [ref=f804e636]:
+                            - generic [ref=f804e637]:
+                              - generic [ref=f804e638]: "170"
+                              - generic [ref=f804e639]: Volume
+                            - generic [ref=f804e640]:
+                              - generic [ref=f804e641]: +106%
+                              - generic [ref=f804e642]: Growth
+                        - generic [ref=f804e646]:
+                          - generic [ref=f804e647]: Skincare brand offering products designed to improve skin texture, clarity, and hydration. UBeauty differentiates itself with formulations like the Resurfacing Compound and SUPER Hydrator, which aim to provide visible results through advanced skincare technology. The brand primarily targets individuals seeking high-performance skincare solutions available through their official website and other retailers like Dermstore.
+                          - generic [ref=f804e651]: Track Topic
+                  - link "Hijab pin 18.1K Volume +117% Growth Small accessories used to secure a hijab (a headscarf worn by many Muslim women) in place. They come in various styles, sizes, and designs, ranging from simple and functional to decorative and ornate, and can be made from different materials such as metal, plastic, or even adorned with beads and crystals. Hijab pins are primarily used by Muslim women to keep their hijabs from slipping and ensure they stay neatly in place throughout the day. Track Topic" [ref=f804e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hijab-pin
+                    - link "Hijab pin 18.1K Volume +117% Growth Small accessories used to secure a hijab (a headscarf worn by many Muslim women) in place. They come in various styles, sizes, and designs, ranging from simple and functional to decorative and ornate, and can be made from different materials such as metal, plastic, or even adorned with beads and crystals. Hijab pins are primarily used by Muslim women to keep their hijabs from slipping and ensure they stay neatly in place throughout the day. Track Topic" [ref=f804e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hijab-pin
+                      - generic [ref=f804e655]:
+                        - generic [ref=f804e656]:
+                          - generic [ref=f804e658]: Hijab pin
+                          - generic [ref=f804e661]:
+                            - generic [ref=f804e662]:
+                              - generic [ref=f804e663]: 18.1K
+                              - generic [ref=f804e664]: Volume
+                            - generic [ref=f804e665]:
+                              - generic [ref=f804e666]: +117%
+                              - generic [ref=f804e667]: Growth
+                        - generic [ref=f804e671]:
+                          - generic [ref=f804e672]: Small accessories used to secure a hijab (a headscarf worn by many Muslim women) in place. They come in various styles, sizes, and designs, ranging from simple and functional to decorative and ornate, and can be made from different materials such as metal, plastic, or even adorned with beads and crystals. Hijab pins are primarily used by Muslim women to keep their hijabs from slipping and ensure they stay neatly in place throughout the day.
+                          - generic [ref=f804e676]: Track Topic
+                  - link "Smell proof bag 18.1K Volume +30% Growth Specialized containers designed to neutralize and contain odors, often made from materials like Mylar. These bags may include features such as locks and dog-tested effectiveness, differentiating them from standard storage bags. Smell-proof bags are particularly useful for individuals who need to discreetly store items with strong odors, such as travelers, outdoor enthusiasts, and those handling aromatic substances. Track Topic" [ref=f804e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smell-proof-bag
+                    - link "Smell proof bag 18.1K Volume +30% Growth Specialized containers designed to neutralize and contain odors, often made from materials like Mylar. These bags may include features such as locks and dog-tested effectiveness, differentiating them from standard storage bags. Smell-proof bags are particularly useful for individuals who need to discreetly store items with strong odors, such as travelers, outdoor enthusiasts, and those handling aromatic substances. Track Topic" [ref=f804e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smell-proof-bag
+                      - generic [ref=f804e680]:
+                        - generic [ref=f804e681]:
+                          - generic [ref=f804e683]: Smell proof bag
+                          - generic [ref=f804e686]:
+                            - generic [ref=f804e687]:
+                              - generic [ref=f804e688]: 18.1K
+                              - generic [ref=f804e689]: Volume
+                            - generic [ref=f804e690]:
+                              - generic [ref=f804e691]: +30%
+                              - generic [ref=f804e692]: Growth
+                        - generic [ref=f804e696]:
+                          - generic [ref=f804e697]: Specialized containers designed to neutralize and contain odors, often made from materials like Mylar. These bags may include features such as locks and dog-tested effectiveness, differentiating them from standard storage bags. Smell-proof bags are particularly useful for individuals who need to discreetly store items with strong odors, such as travelers, outdoor enthusiasts, and those handling aromatic substances.
+                          - generic [ref=f804e701]: Track Topic
+                  - link "Bamboo spoons 2.4K Volume +15% Growth Cooking utensils made from bamboo, known for their antibacterial properties, heat resistance, and scratch resistance. These spoons are gentle on pots and pans, preventing scratches and damage to cookware, which makes them a preferable option compared to metal spoons. Bamboo spoons are particularly popular among home cooks and professional chefs who seek durable and eco-friendly kitchen tools. Track Topic" [ref=f804e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bamboo-spoons
+                    - link "Bamboo spoons 2.4K Volume +15% Growth Cooking utensils made from bamboo, known for their antibacterial properties, heat resistance, and scratch resistance. These spoons are gentle on pots and pans, preventing scratches and damage to cookware, which makes them a preferable option compared to metal spoons. Bamboo spoons are particularly popular among home cooks and professional chefs who seek durable and eco-friendly kitchen tools. Track Topic" [ref=f804e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bamboo-spoons
+                      - generic [ref=f804e705]:
+                        - generic [ref=f804e706]:
+                          - generic [ref=f804e708]: Bamboo spoons
+                          - generic [ref=f804e711]:
+                            - generic [ref=f804e712]:
+                              - generic [ref=f804e713]: 2.4K
+                              - generic [ref=f804e714]: Volume
+                            - generic [ref=f804e715]:
+                              - generic [ref=f804e716]: +15%
+                              - generic [ref=f804e717]: Growth
+                        - generic [ref=f804e721]:
+                          - generic [ref=f804e722]: Cooking utensils made from bamboo, known for their antibacterial properties, heat resistance, and scratch resistance. These spoons are gentle on pots and pans, preventing scratches and damage to cookware, which makes them a preferable option compared to metal spoons. Bamboo spoons are particularly popular among home cooks and professional chefs who seek durable and eco-friendly kitchen tools.
+                          - generic [ref=f804e726]: Track Topic
+                  - link "Gochujang sauce 110K Volume +107% Growth Traditional Korean condiment made from red chili pepper flakes, glutinous rice, fermented soybeans, and salt. It offers a unique flavor profile that is spicy, sweet, and savory, with a rich, complex taste due to the fermentation process. Gochujang is commonly used in Korean cuisine to enhance the depth and heat of dishes such as bibimbap, tteokbokki, and various stews and marinades. Track Topic" [ref=f804e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gochujang-sauce
+                    - link "Gochujang sauce 110K Volume +107% Growth Traditional Korean condiment made from red chili pepper flakes, glutinous rice, fermented soybeans, and salt. It offers a unique flavor profile that is spicy, sweet, and savory, with a rich, complex taste due to the fermentation process. Gochujang is commonly used in Korean cuisine to enhance the depth and heat of dishes such as bibimbap, tteokbokki, and various stews and marinades. Track Topic" [ref=f804e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gochujang-sauce
+                      - generic [ref=f804e730]:
+                        - generic [ref=f804e731]:
+                          - generic [ref=f804e733]: Gochujang sauce
+                          - generic [ref=f804e736]:
+                            - generic [ref=f804e737]:
+                              - generic [ref=f804e738]: 110K
+                              - generic [ref=f804e739]: Volume
+                            - generic [ref=f804e740]:
+                              - generic [ref=f804e741]: +107%
+                              - generic [ref=f804e742]: Growth
+                        - generic [ref=f804e746]:
+                          - generic [ref=f804e747]: Traditional Korean condiment made from red chili pepper flakes, glutinous rice, fermented soybeans, and salt. It offers a unique flavor profile that is spicy, sweet, and savory, with a rich, complex taste due to the fermentation process. Gochujang is commonly used in Korean cuisine to enhance the depth and heat of dishes such as bibimbap, tteokbokki, and various stews and marinades.
+                          - generic [ref=f804e751]: Track Topic
+                  - link "Reusable paper towels 14.8K Volume +88% Growth Eco-friendly cleaning products designed to replace single-use paper towels. Reusable paper towels are typically made from sustainable materials, offering durability and reducing waste by being washable and reusable multiple times. They are ideal for environmentally conscious consumers looking to minimize their ecological footprint in household cleaning tasks. Track Topic" [ref=f804e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reusable-paper-towels
+                    - link "Reusable paper towels 14.8K Volume +88% Growth Eco-friendly cleaning products designed to replace single-use paper towels. Reusable paper towels are typically made from sustainable materials, offering durability and reducing waste by being washable and reusable multiple times. They are ideal for environmentally conscious consumers looking to minimize their ecological footprint in household cleaning tasks. Track Topic" [ref=f804e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reusable-paper-towels
+                      - generic [ref=f804e755]:
+                        - generic [ref=f804e756]:
+                          - generic [ref=f804e758]: Reusable paper towels
+                          - generic [ref=f804e761]:
+                            - generic [ref=f804e762]:
+                              - generic [ref=f804e763]: 14.8K
+                              - generic [ref=f804e764]: Volume
+                            - generic [ref=f804e765]:
+                              - generic [ref=f804e766]: +88%
+                              - generic [ref=f804e767]: Growth
+                        - generic [ref=f804e771]:
+                          - generic [ref=f804e772]: Eco-friendly cleaning products designed to replace single-use paper towels. Reusable paper towels are typically made from sustainable materials, offering durability and reducing waste by being washable and reusable multiple times. They are ideal for environmentally conscious consumers looking to minimize their ecological footprint in household cleaning tasks.
+                          - generic [ref=f804e776]: Track Topic
+                  - link "Beverage fridge 27.1K Volume +77% Growth A specialized refrigerator designed to store various types of beverages at optimal temperatures. It typically features adjustable shelves to accommodate different sizes and shapes of bottles and cans, making it versatile for different beverage storage needs. Beverage fridges are ideal for keeping drinks cold and are commonly used in homes, offices, and entertainment areas. Track Topic" [ref=f804e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beverage-fridge
+                    - link "Beverage fridge 27.1K Volume +77% Growth A specialized refrigerator designed to store various types of beverages at optimal temperatures. It typically features adjustable shelves to accommodate different sizes and shapes of bottles and cans, making it versatile for different beverage storage needs. Beverage fridges are ideal for keeping drinks cold and are commonly used in homes, offices, and entertainment areas. Track Topic" [ref=f804e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beverage-fridge
+                      - generic [ref=f804e780]:
+                        - generic [ref=f804e781]:
+                          - generic [ref=f804e783]: Beverage fridge
+                          - generic [ref=f804e786]:
+                            - generic [ref=f804e787]:
+                              - generic [ref=f804e788]: 27.1K
+                              - generic [ref=f804e789]: Volume
+                            - generic [ref=f804e790]:
+                              - generic [ref=f804e791]: +77%
+                              - generic [ref=f804e792]: Growth
+                        - generic [ref=f804e796]:
+                          - generic [ref=f804e797]: A specialized refrigerator designed to store various types of beverages at optimal temperatures. It typically features adjustable shelves to accommodate different sizes and shapes of bottles and cans, making it versatile for different beverage storage needs. Beverage fridges are ideal for keeping drinks cold and are commonly used in homes, offices, and entertainment areas.
+                          - generic [ref=f804e801]: Track Topic
+                  - link "Baby nasal aspirator 22.2K Volume +148% Growth A device designed to clear mucus from a baby's nasal passages, aiding in easier breathing. It typically consists of a nozzle, soft tubing, and a mouthpiece, allowing the parent to create suction to remove mucus. This product is particularly beneficial for parents of infants who suffer from nasal congestion. Track Topic" [ref=f804e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/baby-nasal-aspirator
+                    - link "Baby nasal aspirator 22.2K Volume +148% Growth A device designed to clear mucus from a baby's nasal passages, aiding in easier breathing. It typically consists of a nozzle, soft tubing, and a mouthpiece, allowing the parent to create suction to remove mucus. This product is particularly beneficial for parents of infants who suffer from nasal congestion. Track Topic" [ref=f804e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/baby-nasal-aspirator
+                      - generic [ref=f804e805]:
+                        - generic [ref=f804e806]:
+                          - generic [ref=f804e808]: Baby nasal aspirator
+                          - generic [ref=f804e811]:
+                            - generic [ref=f804e812]:
+                              - generic [ref=f804e813]: 22.2K
+                              - generic [ref=f804e814]: Volume
+                            - generic [ref=f804e815]:
+                              - generic [ref=f804e816]: +148%
+                              - generic [ref=f804e817]: Growth
+                        - generic [ref=f804e821]:
+                          - generic [ref=f804e822]: A device designed to clear mucus from a baby's nasal passages, aiding in easier breathing. It typically consists of a nozzle, soft tubing, and a mouthpiece, allowing the parent to create suction to remove mucus. This product is particularly beneficial for parents of infants who suffer from nasal congestion.
+                          - generic [ref=f804e826]: Track Topic
+                  - link "Royal honey 165K Volume +126% Growth A type of honey marketed as a natural supplement with various health benefits. It is often claimed to enhance energy, improve sexual performance, and boost overall vitality, sometimes being infused with royal jelly. The product is typically targeted at individuals seeking natural remedies for increased energy and overall well-being. Track Topic" [ref=f804e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/royal-honey
+                    - link "Royal honey 165K Volume +126% Growth A type of honey marketed as a natural supplement with various health benefits. It is often claimed to enhance energy, improve sexual performance, and boost overall vitality, sometimes being infused with royal jelly. The product is typically targeted at individuals seeking natural remedies for increased energy and overall well-being. Track Topic" [ref=f804e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/royal-honey
+                      - generic [ref=f804e830]:
+                        - generic [ref=f804e831]:
+                          - generic [ref=f804e833]: Royal honey
+                          - generic [ref=f804e836]:
+                            - generic [ref=f804e837]:
+                              - generic [ref=f804e838]: 165K
+                              - generic [ref=f804e839]: Volume
+                            - generic [ref=f804e840]:
+                              - generic [ref=f804e841]: +126%
+                              - generic [ref=f804e842]: Growth
+                        - generic [ref=f804e846]:
+                          - generic [ref=f804e847]: A type of honey marketed as a natural supplement with various health benefits. It is often claimed to enhance energy, improve sexual performance, and boost overall vitality, sometimes being infused with royal jelly. The product is typically targeted at individuals seeking natural remedies for increased energy and overall well-being.
+                          - generic [ref=f804e851]: Track Topic
+                  - link "Bio link 18.1K Volume +60% Growth A tool that allows users to create a single link for their social media profiles, directing followers to multiple other links or content. It is designed to be mobile-friendly and often includes features for a more complete web presence, such as analytics and customization options. Bio link tools are particularly useful for influencers, content creators, and businesses looking to streamline their online presence and drive traffic to various platforms or promotions. Track Topic" [ref=f804e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bio-link
+                    - link "Bio link 18.1K Volume +60% Growth A tool that allows users to create a single link for their social media profiles, directing followers to multiple other links or content. It is designed to be mobile-friendly and often includes features for a more complete web presence, such as analytics and customization options. Bio link tools are particularly useful for influencers, content creators, and businesses looking to streamline their online presence and drive traffic to various platforms or promotions. Track Topic" [ref=f804e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bio-link
+                      - generic [ref=f804e855]:
+                        - generic [ref=f804e856]:
+                          - generic [ref=f804e858]: Bio link
+                          - generic [ref=f804e861]:
+                            - generic [ref=f804e862]:
+                              - generic [ref=f804e863]: 18.1K
+                              - generic [ref=f804e864]: Volume
+                            - generic [ref=f804e865]:
+                              - generic [ref=f804e866]: +60%
+                              - generic [ref=f804e867]: Growth
+                        - generic [ref=f804e871]:
+                          - generic [ref=f804e872]: A tool that allows users to create a single link for their social media profiles, directing followers to multiple other links or content. It is designed to be mobile-friendly and often includes features for a more complete web presence, such as analytics and customization options. Bio link tools are particularly useful for influencers, content creators, and businesses looking to streamline their online presence and drive traffic to various platforms or promotions.
+                          - generic [ref=f804e876]: Track Topic
+                  - link "Scalp scrubber 49.5K Volume +318% Growth A tool designed to help clean and exfoliate the scalp, typically featuring soft silicone bristles. It is used to massage the scalp, remove dandruff, and promote hair growth, often in conjunction with shampoo during a shower. Scalp scrubbers are beneficial for individuals looking to enhance their scalp health and improve the effectiveness of their hair care routine. Track Topic" [ref=f804e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalp-scrubber
+                    - link "Scalp scrubber 49.5K Volume +318% Growth A tool designed to help clean and exfoliate the scalp, typically featuring soft silicone bristles. It is used to massage the scalp, remove dandruff, and promote hair growth, often in conjunction with shampoo during a shower. Scalp scrubbers are beneficial for individuals looking to enhance their scalp health and improve the effectiveness of their hair care routine. Track Topic" [ref=f804e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalp-scrubber
+                      - generic [ref=f804e880]:
+                        - generic [ref=f804e881]:
+                          - generic [ref=f804e883]: Scalp scrubber
+                          - generic [ref=f804e886]:
+                            - generic [ref=f804e887]:
+                              - generic [ref=f804e888]: 49.5K
+                              - generic [ref=f804e889]: Volume
+                            - generic [ref=f804e890]:
+                              - generic [ref=f804e891]: +318%
+                              - generic [ref=f804e892]: Growth
+                        - generic [ref=f804e896]:
+                          - generic [ref=f804e897]: A tool designed to help clean and exfoliate the scalp, typically featuring soft silicone bristles. It is used to massage the scalp, remove dandruff, and promote hair growth, often in conjunction with shampoo during a shower. Scalp scrubbers are beneficial for individuals looking to enhance their scalp health and improve the effectiveness of their hair care routine.
+                          - generic [ref=f804e901]: Track Topic
+                  - link "Faded discoloration serum 40 Volume +233% Growth A skincare product formulated to address dark spots and uneven skin tone using key ingredients like melatonin, niacinamide, and kojic acid. This serum aims to reduce hyperpigmentation and improve skin clarity, with users generally observing results within three weeks to a month. It is primarily targeted at individuals seeking to diminish dark spots and achieve a more even complexion. Track Topic" [ref=f804e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/faded-discoloration-serum
+                    - link "Faded discoloration serum 40 Volume +233% Growth A skincare product formulated to address dark spots and uneven skin tone using key ingredients like melatonin, niacinamide, and kojic acid. This serum aims to reduce hyperpigmentation and improve skin clarity, with users generally observing results within three weeks to a month. It is primarily targeted at individuals seeking to diminish dark spots and achieve a more even complexion. Track Topic" [ref=f804e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/faded-discoloration-serum
+                      - generic [ref=f804e905]:
+                        - generic [ref=f804e906]:
+                          - generic [ref=f804e908]: Faded discoloration serum
+                          - generic [ref=f804e911]:
+                            - generic [ref=f804e912]:
+                              - generic [ref=f804e913]: "40"
+                              - generic [ref=f804e914]: Volume
+                            - generic [ref=f804e915]:
+                              - generic [ref=f804e916]: +233%
+                              - generic [ref=f804e917]: Growth
+                        - generic [ref=f804e921]:
+                          - generic [ref=f804e922]: A skincare product formulated to address dark spots and uneven skin tone using key ingredients like melatonin, niacinamide, and kojic acid. This serum aims to reduce hyperpigmentation and improve skin clarity, with users generally observing results within three weeks to a month. It is primarily targeted at individuals seeking to diminish dark spots and achieve a more even complexion.
+                          - generic [ref=f804e926]: Track Topic
+                  - link "Custom Mousepad 22.2K Volume +38% Growth Personalized computer accessories that allow users to design their own mousepads by uploading photos, pictures, or custom designs. Custom mousepads provide a unique and personalized touch to a computer setup, differentiating them from standard, mass-produced mousepads. They are particularly popular among individuals looking to express their personal style or brand their workspace with custom imagery. Track Topic" [ref=f804e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/custom-mousepad
+                    - link "Custom Mousepad 22.2K Volume +38% Growth Personalized computer accessories that allow users to design their own mousepads by uploading photos, pictures, or custom designs. Custom mousepads provide a unique and personalized touch to a computer setup, differentiating them from standard, mass-produced mousepads. They are particularly popular among individuals looking to express their personal style or brand their workspace with custom imagery. Track Topic" [ref=f804e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/custom-mousepad
+                      - generic [ref=f804e930]:
+                        - generic [ref=f804e931]:
+                          - generic [ref=f804e933]: Custom Mousepad
+                          - generic [ref=f804e936]:
+                            - generic [ref=f804e937]:
+                              - generic [ref=f804e938]: 22.2K
+                              - generic [ref=f804e939]: Volume
+                            - generic [ref=f804e940]:
+                              - generic [ref=f804e941]: +38%
+                              - generic [ref=f804e942]: Growth
+                        - generic [ref=f804e946]:
+                          - generic [ref=f804e947]: Personalized computer accessories that allow users to design their own mousepads by uploading photos, pictures, or custom designs. Custom mousepads provide a unique and personalized touch to a computer setup, differentiating them from standard, mass-produced mousepads. They are particularly popular among individuals looking to express their personal style or brand their workspace with custom imagery.
+                          - generic [ref=f804e951]: Track Topic
+                  - link "Abidec 8.1K Volume +20% Growth Brand of multivitamin supplements designed for infants and children, containing essential vitamins like Vitamin D, C, and A to support healthy growth and development. The products are available in different forms such as drops and syrups and are suitable for use from birth, differentiating themselves by catering specifically to the nutritional needs of young children. Abidec is primarily targeted at parents and caregivers seeking to ensure their children receive adequate vitamins for proper growth and development. Track Topic" [ref=f804e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/abidec
+                    - link "Abidec 8.1K Volume +20% Growth Brand of multivitamin supplements designed for infants and children, containing essential vitamins like Vitamin D, C, and A to support healthy growth and development. The products are available in different forms such as drops and syrups and are suitable for use from birth, differentiating themselves by catering specifically to the nutritional needs of young children. Abidec is primarily targeted at parents and caregivers seeking to ensure their children receive adequate vitamins for proper growth and development. Track Topic" [ref=f804e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/abidec
+                      - generic [ref=f804e955]:
+                        - generic [ref=f804e956]:
+                          - generic [ref=f804e958]: Abidec
+                          - generic [ref=f804e961]:
+                            - generic [ref=f804e962]:
+                              - generic [ref=f804e963]: 8.1K
+                              - generic [ref=f804e964]: Volume
+                            - generic [ref=f804e965]:
+                              - generic [ref=f804e966]: +20%
+                              - generic [ref=f804e967]: Growth
+                        - generic [ref=f804e971]:
+                          - generic [ref=f804e972]: Brand of multivitamin supplements designed for infants and children, containing essential vitamins like Vitamin D, C, and A to support healthy growth and development. The products are available in different forms such as drops and syrups and are suitable for use from birth, differentiating themselves by catering specifically to the nutritional needs of young children. Abidec is primarily targeted at parents and caregivers seeking to ensure their children receive adequate vitamins for proper growth and development.
+                          - generic [ref=f804e976]: Track Topic
+                  - link "Digital marketing course 165K Volume +26% Growth Educational program designed to teach individuals about various digital marketing strategies and tools. It covers topics such as search engine optimization (SEO), social media marketing, content marketing, email marketing, pay-per-click (PPC) advertising, and analytics, often including practical exercises and real-world projects. This course is aimed at individuals looking to enhance their skills in online marketing, including marketing professionals, business owners, and students seeking to enter the digital marketing field. Track Topic" [ref=f804e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/digital-marketing-course
+                    - link "Digital marketing course 165K Volume +26% Growth Educational program designed to teach individuals about various digital marketing strategies and tools. It covers topics such as search engine optimization (SEO), social media marketing, content marketing, email marketing, pay-per-click (PPC) advertising, and analytics, often including practical exercises and real-world projects. This course is aimed at individuals looking to enhance their skills in online marketing, including marketing professionals, business owners, and students seeking to enter the digital marketing field. Track Topic" [ref=f804e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/digital-marketing-course
+                      - generic [ref=f804e980]:
+                        - generic [ref=f804e981]:
+                          - generic [ref=f804e983]: Digital marketing course
+                          - generic [ref=f804e986]:
+                            - generic [ref=f804e987]:
+                              - generic [ref=f804e988]: 165K
+                              - generic [ref=f804e989]: Volume
+                            - generic [ref=f804e990]:
+                              - generic [ref=f804e991]: +26%
+                              - generic [ref=f804e992]: Growth
+                        - generic [ref=f804e996]:
+                          - generic [ref=f804e997]: Educational program designed to teach individuals about various digital marketing strategies and tools. It covers topics such as search engine optimization (SEO), social media marketing, content marketing, email marketing, pay-per-click (PPC) advertising, and analytics, often including practical exercises and real-world projects. This course is aimed at individuals looking to enhance their skills in online marketing, including marketing professionals, business owners, and students seeking to enter the digital marketing field.
+                          - generic [ref=f804e1001]: Track Topic
+                - generic [ref=f804e1003]:
+                  - link [ref=f804e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f804e1005]
+                  - link "1" [ref=f804e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?brands=false
+                  - link "2" [ref=f804e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=2&brands=false
+                  - generic [ref=f804e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f804e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=4&brands=false
+                  - link "5" [ref=f804e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=5&brands=false
+                  - link [ref=f804e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=4&brands=false
+                    - img [ref=f804e1013]
+              - contentinfo [ref=f804e1015]:
+                - paragraph [ref=f804e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f803e39]:
+          - list "유용한 링크" [ref=f803e41]:
+            - listitem [ref=f803e42]:
+              - link "쿠키 설정" [ref=f803e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f803e44]:
+              - link "법률 정보" [ref=f803e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f803e46]:
+              - link "문의하기" [ref=f803e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f803e48] [cursor=pointer]
+        - contentinfo [ref=f803e53]:
+          - generic [ref=f803e54]:
+            - generic [ref=f803e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f803e56]
+              - paragraph [ref=f803e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f803e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f803e59]:
+              - generic [ref=f803e60]:
+                - paragraph [ref=f803e61]: Semrush
+                - list [ref=f803e62]:
+                  - listitem [ref=f803e63]:
+                    - link "Semrush One" [ref=f803e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f803e65]:
+                    - link "기능" [ref=f803e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f803e67]:
+                    - link "가격" [ref=f803e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f803e69]:
+                    - link "Semrush 비교" [ref=f803e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f803e71]:
+                    - link "성공사례" [ref=f803e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f803e73]:
+                    - link "통계 자료 및 수치" [ref=f803e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f803e75]:
+                    - link "제휴 프로그램" [ref=f803e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f803e77]:
+                - paragraph [ref=f803e78]: 추가 도구
+                - list [ref=f803e79]:
+                  - listitem [ref=f803e80]:
+                    - link "엔터프라이즈 SEO" [ref=f803e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f803e82]:
+                    - link "엔터프라이즈 AIO" [ref=f803e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f803e84]:
+                    - link "엔터프라이즈 SI" [ref=f803e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f803e86]:
+                    - link "Insights24" [ref=f803e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f803e88]:
+                    - link "Mfour" [ref=f803e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f803e90]:
+                    - link "App Center" [ref=f803e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f803e92]:
+                    - link "상위 웹사이트" [ref=f803e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f803e94]:
+                    - link "무료 도구" [ref=f803e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f803e96]:
+                    - link "Sensor" [ref=f803e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f803e98]:
+                - paragraph [ref=f803e99]: 회사
+                - list [ref=f803e100]:
+                  - listitem [ref=f803e101]:
+                    - link "회사 정보" [ref=f803e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f803e103]:
+                    - link "뉴스" [ref=f803e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f803e105]:
+                    - link "지원 가능 직무" [ref=f803e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f803e107]:
+                    - link "파트너" [ref=f803e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f803e109]:
+                    - link "Semrush Select" [ref=f803e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f803e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f803e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f803e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f803e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f803e115]:
+                    - link "문의하기" [ref=f803e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f803e117]:
+                - generic [ref=f803e118]:
+                  - paragraph [ref=f803e119]: 지원
+                  - list [ref=f803e120]:
+                    - listitem [ref=f803e121]:
+                      - link "지식 베이스" [ref=f803e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f803e123]:
+                      - link "아카데미" [ref=f803e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f803e125]:
+                      - link "Semrush API" [ref=f803e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f803e127]:
+                  - paragraph [ref=f803e128]: 업계 뉴스
+                  - list [ref=f803e129]:
+                    - listitem [ref=f803e130]:
+                      - link "Semrush 블로그" [ref=f803e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f803e132]:
+                      - link "웨비나" [ref=f803e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f803e134]:
+                      - link "앰배서더 프로그램" [ref=f803e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f803e136]:
+              - list [ref=f803e137]:
+                - listitem [ref=f803e138]:
+                  - link "Semrush linkedin" [ref=f803e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f803e140]:
+                  - link "Semrush instagram" [ref=f803e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f803e142]:
+                  - link "Semrush tiktok" [ref=f803e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f803e144]:
+                  - link "Semrush youtube" [ref=f803e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f803e146]:
+                  - link "Semrush facebook" [ref=f803e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f803e148]:
+                  - link "Semrush twitter" [ref=f803e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f803e150]:
+                - link "Adobe" [ref=f803e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f803e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f803e154]:
+              - listitem [ref=f803e155]:
+                - link "개인정보처리방침" [ref=f803e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f803e157]:
+                - link "서비스 약관" [ref=f803e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f803e159]:
+                - link "쿠키 설정" [ref=f803e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f803e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f803e164]:
+    
+  - button "Open Intercom Messenger" [ref=f803e165] [cursor=pointer]:
+    - img [ref=f803e167]
+    - generic:
+      - img

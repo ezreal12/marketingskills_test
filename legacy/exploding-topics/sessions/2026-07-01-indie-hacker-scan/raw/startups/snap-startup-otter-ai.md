@@ -1,0 +1,568 @@
+- generic [active] [ref=f2828e1]:
+  - generic [ref=f2828e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2828e4]
+    - generic [ref=f2828e5]:
+      - main [ref=f2828e6]:
+        - generic [ref=f2828e8]:
+          - generic [ref=f2828e10]:
+            - generic [ref=f2828e11]:
+              - link "Go to Semrush home" [ref=f2828e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2828e13]
+              - navigation [ref=f2828e15]:
+                - link "My apps" [ref=f2828e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2828e18]: My apps
+                - link "Store" [ref=f2828e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2828e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2828e22]:
+              - link "Exploding Topics" [ref=f2828e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2828e25]: Exploding Topics
+            - generic [ref=f2828e26]:
+              - link "User manual" [ref=f2828e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2828e28]:
+                  - img
+                  - generic [ref=f2828e29]: User manual
+              - button "Send feedback" [ref=f2828e30] [cursor=pointer]:
+                - generic [ref=f2828e31]:
+                  - img
+                  - generic [ref=f2828e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2828e33] [cursor=pointer]:
+                - img [ref=f2828e35]
+          - iframe [ref=f2828e38]:
+            - generic [ref=f2829e81]:
+              - generic [ref=f2829e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2829e83]:
+                  - link [ref=f2829e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2829e85]
+                  - link "Dashboard" [ref=f2829e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2829e105]
+                    - generic [ref=f2829e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2829e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2829e112]
+                    - generic [ref=f2829e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2829e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2829e123]
+                    - generic [ref=f2829e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2829e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2829e131]
+                    - generic [ref=f2829e135]: TikTok Insights
+                    - generic [ref=f2829e136]: BETA
+                  - link "Trend Analysis" [ref=f2829e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2829e139]
+                    - generic [ref=f2829e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2829e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2829e146]
+                    - generic [ref=f2829e149]: Trending Startups
+                    - img [ref=f2829e150]
+                  - link "Trending Products" [ref=f2829e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2829e154]
+                    - generic [ref=f2829e161]: Trending Products
+                  - link "Meta Trends" [ref=f2829e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2829e164]
+                    - generic [ref=f2829e168]: Meta Trends
+                  - link "Reports Library" [ref=f2829e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2829e171]
+                    - generic [ref=f2829e178]: Reports Library
+                  - link "API Access" [ref=f2829e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2829e181]
+                    - generic [ref=f2829e185]: API Access
+              - generic [ref=f2829e186]:
+                - generic [ref=f2829e187]:
+                  - generic [ref=f2829e188]: Otter ai
+                  - generic [ref=f2829e189]:
+                    - button "Export To CSV" [ref=f2829e191] [cursor=pointer]:
+                      - img [ref=f2829e192]
+                      - text: Export To CSV
+                    - generic [ref=f2829e198] [cursor=pointer]: Track Topic
+                - generic [ref=f2829e199]:
+                  - generic [ref=f2829e201]:
+                    - img [ref=f2829e204]
+                    - generic [ref=f2829e205]: Automated transcription service that provides real-time transcription and summarization of conversations. Otter.ai differentiates itself by offering features such as speaker identification, keyword highlights, and integration with various productivity tools, enhancing the efficiency of note-taking and information retrieval. It is particularly useful for professionals, teams, and students who need to transcribe meetings, interviews, and lectures accurately and efficiently.
+                    - generic [ref=f2829e206]:
+                      - generic [ref=f2829e207]:
+                        - heading "February 2016" [level=4] [ref=f2829e208]
+                        - paragraph [ref=f2829e209]: Founded Date
+                      - generic [ref=f2829e210]:
+                        - heading "101-250" [level=4] [ref=f2829e211]
+                        - paragraph [ref=f2829e212]: No. Employees
+                      - generic [ref=f2829e213]:
+                        - heading "$73M" [level=4] [ref=f2829e214]
+                        - paragraph [ref=f2829e215]: total Funding
+                      - generic [ref=f2829e216]:
+                        - heading "Series B" [level=4] [ref=f2829e217]
+                        - paragraph [ref=f2829e218]: Latest Round
+                      - generic [ref=f2829e219]:
+                        - heading "Mountain View, United States, North America" [level=4] [ref=f2829e220]
+                        - paragraph [ref=f2829e221]: Location
+                      - generic [ref=f2829e222]:
+                        - heading "otter.ai" [level=4] [ref=f2829e223]:
+                          - link "otter.ai" [ref=f2829e224] [cursor=pointer]:
+                            - /url: https://otter.ai/
+                            - text: otter.ai
+                            - img [ref=f2829e225]
+                        - paragraph [ref=f2829e228]: Website
+                      - generic [ref=f2829e229]:
+                        - heading [level=4] [ref=f2829e230]:
+                          - list [ref=f2829e231]:
+                            - listitem [ref=f2829e232]:
+                              - link [ref=f2829e233] [cursor=pointer]:
+                                - /url: https://www.facebook.com/OtterAI
+                                - img [ref=f2829e234]
+                            - listitem [ref=f2829e236]:
+                              - link [ref=f2829e237] [cursor=pointer]:
+                                - /url: https://twitter.com/otter_ai
+                                - img [ref=f2829e238]
+                            - listitem [ref=f2829e241]:
+                              - link [ref=f2829e242] [cursor=pointer]:
+                                - /url: https://www.youtube.com/c/otterai
+                                - img [ref=f2829e243]
+                            - listitem [ref=f2829e245]:
+                              - link [ref=f2829e246] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/company/otter-ai/mycompany/
+                                - img [ref=f2829e247]
+                        - paragraph [ref=f2829e250]: Social Platforms
+                  - generic [ref=f2829e254]:
+                    - generic [ref=f2829e255]:
+                      - button "5 years" [ref=f2829e258] [cursor=pointer]:
+                        - generic [ref=f2829e259]: 5 years
+                        - img [ref=f2829e260]
+                      - generic [ref=f2829e263]:
+                        - generic [ref=f2829e264] [cursor=pointer]:
+                          - paragraph [ref=f2829e265]:
+                            - img [ref=f2829e266]
+                          - paragraph [ref=f2829e268]: Forecast
+                          - generic [ref=f2829e269]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2829e273]
+                    - generic [ref=f2829e277]:
+                      - generic [ref=f2829e278]:
+                        - generic [ref=f2829e279]: 550K
+                        - generic [ref=f2829e280]:
+                          - text: Volume
+                          - img [ref=f2829e281]
+                      - generic [ref=f2829e283]:
+                        - generic [ref=f2829e284]: +1080%
+                        - generic [ref=f2829e285]:
+                          - text: Growth
+                          - img [ref=f2829e286]
+                - generic [ref=f2829e292]:
+                  - generic [ref=f2829e294]:
+                    - generic [ref=f2829e295]:
+                      - text: Channel Breakdown
+                      - img [ref=f2829e296]
+                    - generic [ref=f2829e299]:
+                      - img [ref=f2829e302]
+                      - img [ref=f2829e310]
+                      - img [ref=f2829e317]
+                      - img [ref=f2829e324]
+                      - img [ref=f2829e332]
+                      - img [ref=f2829e340]
+                      - img [ref=f2829e347]
+                      - img [ref=f2829e355]
+                    - generic [ref=f2829e360]:
+                      - button [ref=f2829e361] [cursor=pointer]:
+                        - img [ref=f2829e362]
+                      - generic [ref=f2829e366]:
+                        - generic:
+                          - img [ref=f2829e369]
+                          - img [ref=f2829e373]
+                          - img [ref=f2829e376]
+                          - img [ref=f2829e379]
+                          - img [ref=f2829e383]
+                          - img [ref=f2829e387]
+                          - img [ref=f2829e390]
+                          - img [ref=f2829e394]
+                  - generic [ref=f2829e397]:
+                    - generic [ref=f2829e398]: Key Indicators
+                    - generic [ref=f2829e400]:
+                      - generic [ref=f2829e401]:
+                        - heading "Growth" [level=6] [ref=f2829e402]:
+                          - text: Growth
+                          - img [ref=f2829e405]
+                        - list [ref=f2829e407]:
+                          - listitem [ref=f2829e408]:
+                            - generic [ref=f2829e409]: Exploding
+                          - listitem [ref=f2829e410]:
+                            - generic [ref=f2829e411]: Regular
+                          - listitem [ref=f2829e412]:
+                            - generic [ref=f2829e413]: Peaked
+                      - generic [ref=f2829e414]:
+                        - heading "Speed" [level=6] [ref=f2829e415]:
+                          - text: Speed
+                          - img [ref=f2829e418]
+                        - list [ref=f2829e420]:
+                          - listitem [ref=f2829e421]:
+                            - generic [ref=f2829e422]: Exponential
+                          - listitem [ref=f2829e423]:
+                            - generic [ref=f2829e424]: Constant
+                          - listitem [ref=f2829e425]:
+                            - generic [ref=f2829e426]: Stationary
+                      - generic [ref=f2829e427]:
+                        - heading "Seasonality" [level=6] [ref=f2829e428]:
+                          - text: Seasonality
+                          - img [ref=f2829e431]
+                        - list [ref=f2829e433]:
+                          - listitem [ref=f2829e434]:
+                            - generic [ref=f2829e435]: High
+                          - listitem [ref=f2829e436]:
+                            - generic [ref=f2829e437]: Medium
+                          - listitem [ref=f2829e438]:
+                            - generic [ref=f2829e439]: Low
+                      - generic [ref=f2829e440]:
+                        - heading "Volatility" [level=6] [ref=f2829e441]:
+                          - text: Volatility
+                          - img [ref=f2829e444]
+                        - list [ref=f2829e446]:
+                          - listitem [ref=f2829e447]:
+                            - generic [ref=f2829e448]: High
+                          - listitem [ref=f2829e449]:
+                            - generic [ref=f2829e450]: Average
+                          - listitem [ref=f2829e451]:
+                            - generic [ref=f2829e452]: Low
+                      - generic [ref=f2829e453]:
+                        - heading "Sentiment" [level=6] [ref=f2829e454]:
+                          - text: Sentiment
+                          - img [ref=f2829e457]
+                        - list [ref=f2829e459]:
+                          - listitem [ref=f2829e460]:
+                            - generic [ref=f2829e461]: Positive
+                          - listitem [ref=f2829e462]:
+                            - generic [ref=f2829e463]: Neutral
+                          - listitem [ref=f2829e464]:
+                            - generic [ref=f2829e465]: Negative
+                      - generic [ref=f2829e466]:
+                        - heading "Forecast" [level=6] [ref=f2829e467]:
+                          - text: Forecast
+                          - img [ref=f2829e470]
+                        - list [ref=f2829e472]:
+                          - listitem [ref=f2829e473]:
+                            - generic [ref=f2829e474]: Growing
+                          - listitem [ref=f2829e475]:
+                            - generic [ref=f2829e476]: Stationary
+                          - listitem [ref=f2829e477]:
+                            - generic [ref=f2829e478]: Declining
+                  - generic [ref=f2829e480]:
+                    - generic [ref=f2829e481]: Categories
+                    - generic [ref=f2829e483]:
+                      - link "Business" [ref=f2829e484] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/business-trending-startups
+                      - link "Technology" [ref=f2829e485] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "software" [ref=f2829e486] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/software-trending-startups
+                      - link "Artificial Intelligence" [ref=f2829e487] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/ai-trending-startups
+                      - link "Productivity" [ref=f2829e488] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/productivity-trending-startups
+                      - link "Workplace" [ref=f2829e489] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/workplace-trending-startups
+                - generic [ref=f2829e491]:
+                  - generic [ref=f2829e493]:
+                    - img [ref=f2829e495]
+                    - generic [ref=f2829e499]: Related Startups
+                  - generic [ref=f2829e500]:
+                    - generic [ref=f2829e501] [cursor=pointer]:
+                      - generic [ref=f2829e502]:
+                        - figure [ref=f2829e503]:
+                          - img [ref=f2829e504]
+                        - generic [ref=f2829e505]: Notta
+                      - paragraph [ref=f2829e507]: Tool designed to automatically transcribe and summarize meetings, interviews, or recordings into searchable text. It allows users to upload audio or video files, which are then transcribed within a few minutes, and supports translation of transcriptions into various languages, including Spanish, English, Russian, and German. Notta is particularly useful for professionals and organizations needing efficient and accurate transcription services for documentation and analysis purposes.
+                      - generic [ref=f2829e511]: +800%
+                      - link [ref=f2829e512]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/notta
+                    - generic [ref=f2829e513] [cursor=pointer]:
+                      - generic [ref=f2829e514]:
+                        - figure [ref=f2829e515]:
+                          - img [ref=f2829e516]
+                        - generic [ref=f2829e517]: Jamie ai
+                      - paragraph [ref=f2829e519]: AI-powered note-taking solution that integrates with various meeting tools to streamline the documentation process. It supports over 15 languages and emphasizes user privacy, allowing users to focus on meetings without manual note-taking. Jamie AI is particularly beneficial for professionals and teams seeking efficient and secure ways to manage meeting notes across different languages.
+                      - generic [ref=f2829e523]: +2900%
+                      - link [ref=f2829e524]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/jamie-ai-ya6HSYcJ
+                    - generic [ref=f2829e525] [cursor=pointer]:
+                      - generic [ref=f2829e526]:
+                        - figure [ref=f2829e527]:
+                          - img [ref=f2829e528]
+                        - generic [ref=f2829e529]: Wave ai
+                      - paragraph [ref=f2829e531]: Wave is an AI-powered note-taking application designed to record, transcribe, and summarize meetings and conversations. It offers features such as effortless audio recording, top-notch transcription with multilingual support, phone call capture with ID recognition, and intelligent summarization with customizable lengths and formats. Wave is primarily targeted at professionals, students, and individuals seeking an efficient tool to capture and organize audio content across various devices.
+                      - generic [ref=f2829e535]: +2500%
+                      - link [ref=f2829e536]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/wave-ai-p386NPn6
+                    - generic [ref=f2829e537] [cursor=pointer]:
+                      - generic [ref=f2829e538]:
+                        - figure [ref=f2829e539]:
+                          - img [ref=f2829e540]
+                        - generic [ref=f2829e541]: Read ai
+                      - paragraph [ref=f2829e543]: Company based in Seattle, WA, founded in 2021, focusing on improving meeting wellness in a hybrid work environment. Read ai offers products and services such as better scheduling, real-time analytics, meeting summaries, transcription, playback, and automated insights to enhance the efficiency and effectiveness of meetings. The primary target demographic includes businesses and organizations seeking to optimize their meeting processes and improve overall productivity in a hybrid work setting.
+                      - generic [ref=f2829e547]: +6700%
+                      - link [ref=f2829e548]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/read-ai
+                - generic [ref=f2829e550]:
+                  - generic [ref=f2829e552]:
+                    - img [ref=f2829e554]
+                    - generic [ref=f2829e559]: Related Trends
+                  - generic [ref=f2829e562]:
+                    - generic [ref=f2829e563]:
+                      - link "otter ai free +23%" [ref=f2829e564] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20free&geo=ALL
+                        - generic [ref=f2829e565]:
+                          - generic [ref=f2829e566]: otter ai free
+                          - generic [ref=f2829e574]: +23%
+                      - link "otter ai transcription +124%" [ref=f2829e575] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20transcription&geo=ALL
+                        - generic [ref=f2829e576]:
+                          - generic [ref=f2829e577]: otter ai transcription
+                          - generic [ref=f2829e585]: +124%
+                      - link "otter ai download +14%" [ref=f2829e586] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20download&geo=ALL
+                        - generic [ref=f2829e587]:
+                          - generic [ref=f2829e588]: otter ai download
+                          - generic [ref=f2829e596]: +14%
+                      - link "otter ai chrome extension +39%" [ref=f2829e597] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20chrome%20extension&geo=ALL
+                        - generic [ref=f2829e598]:
+                          - generic [ref=f2829e599]: otter ai chrome extension
+                          - generic [ref=f2829e607]: +39%
+                      - link "otter ai teams meeting +100%" [ref=f2829e608] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20teams%20meeting&geo=ALL
+                        - generic [ref=f2829e609]:
+                          - generic [ref=f2829e610]: otter ai teams meeting
+                          - generic [ref=f2829e618]: +100%
+                      - link "otter ai for interview +22%" [ref=f2829e619] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20for%20interview&geo=ALL
+                        - generic [ref=f2829e620]:
+                          - generic [ref=f2829e621]: otter ai for interview
+                          - generic [ref=f2829e629]: +22%
+                      - link "otter ai for students +133%" [ref=f2829e630] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20for%20students&geo=ALL
+                        - generic [ref=f2829e631]:
+                          - generic [ref=f2829e632]: otter ai for students
+                          - generic [ref=f2829e640]: +133%
+                      - link "otter ai for zoom +53%" [ref=f2829e641] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20for%20zoom&geo=ALL
+                        - generic [ref=f2829e642]:
+                          - generic [ref=f2829e643]: otter ai for zoom
+                          - generic [ref=f2829e651]: +53%
+                      - link "otter ai extension +23%" [ref=f2829e652] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20extension&geo=ALL
+                        - generic [ref=f2829e653]:
+                          - generic [ref=f2829e654]: otter ai extension
+                          - generic [ref=f2829e662]: +23%
+                      - link "otter ai export summary +33%" [ref=f2829e663] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20export%20summary&geo=ALL
+                        - generic [ref=f2829e664]:
+                          - generic [ref=f2829e665]: otter ai export summary
+                          - generic [ref=f2829e673]: +33%
+                      - link "otter ai extension chrome +1300%" [ref=f2829e674] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20extension%20chrome&geo=ALL
+                        - generic [ref=f2829e675]:
+                          - generic [ref=f2829e676]: otter ai extension chrome
+                          - generic [ref=f2829e684]: +1300%
+                      - link "is otter ai good +27%" [ref=f2829e685] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=is%20otter%20ai%20good&geo=ALL
+                        - generic [ref=f2829e686]:
+                          - generic [ref=f2829e687]: is otter ai good
+                          - generic [ref=f2829e695]: +27%
+                      - link "otter ai hindi +900%" [ref=f2829e696] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=otter%20ai%20hindi&geo=ALL
+                        - generic [ref=f2829e697]:
+                          - generic [ref=f2829e698]: otter ai hindi
+                          - generic [ref=f2829e706]: +900%
+                      - link "harry potter ai +83%" [ref=f2829e707] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=harry%20potter%20ai&geo=ALL
+                        - generic [ref=f2829e708]:
+                          - generic [ref=f2829e709]: harry potter ai
+                          - generic [ref=f2829e717]: +83%
+                    - generic [ref=f2829e718]:
+                      - generic [ref=f2829e719]: Page 1 of 6
+                      - generic [ref=f2829e720] [cursor=pointer]:
+                        - generic [ref=f2829e721]: Next
+                        - img [ref=f2829e722]
+              - contentinfo [ref=f2829e724]:
+                - paragraph [ref=f2829e725]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2828e39]:
+          - list "유용한 링크" [ref=f2828e41]:
+            - listitem [ref=f2828e42]:
+              - link "쿠키 설정" [ref=f2828e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2828e44]:
+              - link "법률 정보" [ref=f2828e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2828e46]:
+              - link "문의하기" [ref=f2828e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2828e48] [cursor=pointer]
+        - contentinfo [ref=f2828e53]:
+          - generic [ref=f2828e54]:
+            - generic [ref=f2828e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2828e56]
+              - paragraph [ref=f2828e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2828e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2828e59]:
+              - generic [ref=f2828e60]:
+                - paragraph [ref=f2828e61]: Semrush
+                - list [ref=f2828e62]:
+                  - listitem [ref=f2828e63]:
+                    - link "Semrush One" [ref=f2828e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2828e65]:
+                    - link "기능" [ref=f2828e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2828e67]:
+                    - link "가격" [ref=f2828e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2828e69]:
+                    - link "Semrush 비교" [ref=f2828e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2828e71]:
+                    - link "성공사례" [ref=f2828e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2828e73]:
+                    - link "통계 자료 및 수치" [ref=f2828e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2828e75]:
+                    - link "제휴 프로그램" [ref=f2828e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2828e77]:
+                - paragraph [ref=f2828e78]: 추가 도구
+                - list [ref=f2828e79]:
+                  - listitem [ref=f2828e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2828e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2828e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2828e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2828e84]:
+                    - link "엔터프라이즈 SI" [ref=f2828e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2828e86]:
+                    - link "Insights24" [ref=f2828e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2828e88]:
+                    - link "Mfour" [ref=f2828e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2828e90]:
+                    - link "App Center" [ref=f2828e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2828e92]:
+                    - link "상위 웹사이트" [ref=f2828e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2828e94]:
+                    - link "무료 도구" [ref=f2828e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2828e96]:
+                    - link "Sensor" [ref=f2828e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2828e98]:
+                - paragraph [ref=f2828e99]: 회사
+                - list [ref=f2828e100]:
+                  - listitem [ref=f2828e101]:
+                    - link "회사 정보" [ref=f2828e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2828e103]:
+                    - link "뉴스" [ref=f2828e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2828e105]:
+                    - link "지원 가능 직무" [ref=f2828e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2828e107]:
+                    - link "파트너" [ref=f2828e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2828e109]:
+                    - link "Semrush Select" [ref=f2828e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2828e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2828e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2828e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2828e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2828e115]:
+                    - link "문의하기" [ref=f2828e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2828e117]:
+                - generic [ref=f2828e118]:
+                  - paragraph [ref=f2828e119]: 지원
+                  - list [ref=f2828e120]:
+                    - listitem [ref=f2828e121]:
+                      - link "지식 베이스" [ref=f2828e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2828e123]:
+                      - link "아카데미" [ref=f2828e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2828e125]:
+                      - link "Semrush API" [ref=f2828e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2828e127]:
+                  - paragraph [ref=f2828e128]: 업계 뉴스
+                  - list [ref=f2828e129]:
+                    - listitem [ref=f2828e130]:
+                      - link "Semrush 블로그" [ref=f2828e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2828e132]:
+                      - link "웨비나" [ref=f2828e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2828e134]:
+                      - link "앰배서더 프로그램" [ref=f2828e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2828e136]:
+              - list [ref=f2828e137]:
+                - listitem [ref=f2828e138]:
+                  - link "Semrush linkedin" [ref=f2828e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2828e140]:
+                  - link "Semrush instagram" [ref=f2828e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2828e142]:
+                  - link "Semrush tiktok" [ref=f2828e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2828e144]:
+                  - link "Semrush youtube" [ref=f2828e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2828e146]:
+                  - link "Semrush facebook" [ref=f2828e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2828e148]:
+                  - link "Semrush twitter" [ref=f2828e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2828e150]:
+                - link "Adobe" [ref=f2828e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2828e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2828e154]:
+              - listitem [ref=f2828e155]:
+                - link "개인정보처리방침" [ref=f2828e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2828e157]:
+                - link "서비스 약관" [ref=f2828e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2828e159]:
+                - link "쿠키 설정" [ref=f2828e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2828e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2828e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2828e165] [cursor=pointer]:
+    - img [ref=f2828e167]
+    - generic:
+      - img

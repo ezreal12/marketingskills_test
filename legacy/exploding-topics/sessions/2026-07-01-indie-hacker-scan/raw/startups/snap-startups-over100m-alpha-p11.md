@@ -1,0 +1,1067 @@
+- generic [active] [ref=f2927e1]:
+  - generic [ref=f2927e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2927e4]
+    - generic [ref=f2927e5]:
+      - main [ref=f2927e6]:
+        - generic [ref=f2927e8]:
+          - generic [ref=f2927e10]:
+            - generic [ref=f2927e11]:
+              - link "Go to Semrush home" [ref=f2927e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2927e13]
+              - navigation [ref=f2927e15]:
+                - link "My apps" [ref=f2927e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2927e18]: My apps
+                - link "Store" [ref=f2927e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2927e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2927e22]:
+              - link "Exploding Topics" [ref=f2927e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2927e25]: Exploding Topics
+            - generic [ref=f2927e26]:
+              - link "User manual" [ref=f2927e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2927e28]:
+                  - img
+                  - generic [ref=f2927e29]: User manual
+              - button "Send feedback" [ref=f2927e30] [cursor=pointer]:
+                - generic [ref=f2927e31]:
+                  - img
+                  - generic [ref=f2927e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2927e33] [cursor=pointer]:
+                - img [ref=f2927e35]
+          - iframe [ref=f2927e38]:
+            - generic [ref=f2928e81]:
+              - generic [ref=f2928e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2928e83]:
+                  - link [ref=f2928e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2928e85]
+                  - link "Dashboard" [ref=f2928e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2928e105]
+                    - generic [ref=f2928e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2928e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2928e112]
+                    - generic [ref=f2928e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2928e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2928e123]
+                    - generic [ref=f2928e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2928e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2928e131]
+                    - generic [ref=f2928e135]: TikTok Insights
+                    - generic [ref=f2928e136]: BETA
+                  - link "Trend Analysis" [ref=f2928e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2928e139]
+                    - generic [ref=f2928e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2928e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2928e146]
+                    - generic [ref=f2928e149]: Trending Startups
+                    - img [ref=f2928e150]
+                  - link "Trending Products" [ref=f2928e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2928e154]
+                    - generic [ref=f2928e161]: Trending Products
+                  - link "Meta Trends" [ref=f2928e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2928e164]
+                    - generic [ref=f2928e168]: Meta Trends
+                  - link "Reports Library" [ref=f2928e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2928e171]
+                    - generic [ref=f2928e178]: Reports Library
+                  - link "API Access" [ref=f2928e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2928e181]
+                    - generic [ref=f2928e185]: API Access
+              - generic [ref=f2928e186]:
+                - generic [ref=f2928e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f2928e189] [cursor=pointer]:
+                    - img [ref=f2928e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f2928e196]:
+                  - generic [ref=f2928e197]:
+                    - generic [ref=f2928e198]: TIMEFRAME
+                    - generic [ref=f2928e200] [cursor=pointer]:
+                      - generic [ref=f2928e201]: 5 years
+                      - img [ref=f2928e202]
+                  - generic [ref=f2928e204]:
+                    - generic [ref=f2928e205]: category
+                    - generic [ref=f2928e207] [cursor=pointer]:
+                      - generic [ref=f2928e208]: All
+                      - img [ref=f2928e209]
+                  - generic [ref=f2928e211]:
+                    - generic [ref=f2928e212]: Growth
+                    - generic [ref=f2928e214] [cursor=pointer]:
+                      - generic [ref=f2928e215]: all
+                      - img [ref=f2928e216]
+                  - generic [ref=f2928e218]:
+                    - generic [ref=f2928e219]: Volume
+                    - generic [ref=f2928e221] [cursor=pointer]:
+                      - generic [ref=f2928e222]: all
+                      - img [ref=f2928e223]
+                  - generic [ref=f2928e225]:
+                    - generic [ref=f2928e226]: TOTAL FUNDING
+                    - generic [ref=f2928e228] [cursor=pointer]:
+                      - generic [ref=f2928e229]: Over $100M
+                      - img [ref=f2928e230]
+                  - generic [ref=f2928e232]:
+                    - generic [ref=f2928e233]: LATEST ROUND
+                    - generic [ref=f2928e235] [cursor=pointer]:
+                      - generic [ref=f2928e236]: all
+                      - img [ref=f2928e237]
+                  - generic [ref=f2928e239]:
+                    - generic [ref=f2928e240]: NO. EMPLOYEES
+                    - generic [ref=f2928e242] [cursor=pointer]:
+                      - generic [ref=f2928e243]: all
+                      - img [ref=f2928e244]
+                  - generic [ref=f2928e246]:
+                    - generic [ref=f2928e247]: LOCATION
+                    - generic [ref=f2928e249] [cursor=pointer]:
+                      - generic [ref=f2928e250]: all
+                      - img [ref=f2928e251]
+                - generic [ref=f2928e253]:
+                  - table [ref=f2928e254] [cursor=pointer]:
+                    - rowgroup [ref=f2928e255]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f2928e256]:
+                        - columnheader "Company Name" [ref=f2928e257]:
+                          - generic [ref=f2928e258]:
+                            - generic [ref=f2928e260]: Company Name
+                            - img [ref=f2928e262]
+                        - columnheader "Growth" [ref=f2928e264]:
+                          - generic [ref=f2928e265]:
+                            - generic [ref=f2928e267]: Growth
+                            - img [ref=f2928e270]
+                            - img [ref=f2928e273]
+                        - columnheader "Volume" [ref=f2928e275]:
+                          - generic [ref=f2928e276]:
+                            - generic [ref=f2928e278]: Volume
+                            - img [ref=f2928e281]
+                            - img [ref=f2928e284]
+                        - columnheader "Total Funding" [ref=f2928e286]:
+                          - generic [ref=f2928e287]:
+                            - generic [ref=f2928e289]: Total Funding
+                            - img [ref=f2928e291]
+                        - columnheader "Latest Round" [ref=f2928e293]:
+                          - generic [ref=f2928e294]:
+                            - generic [ref=f2928e296]: Latest Round
+                            - img [ref=f2928e298]
+                        - columnheader "No. Employees" [ref=f2928e300]:
+                          - generic [ref=f2928e301]:
+                            - generic [ref=f2928e303]: No. Employees
+                            - img [ref=f2928e305]
+                        - columnheader "Categories" [ref=f2928e307]
+                    - rowgroup [ref=f2928e308]:
+                      - row "Kajabi All-in-one platform designed to enable users to create, market, and sell online courses, membership sites, and other digital products. It offers a comprehensive suite of tools including course creation, website building, marketing automation, payment processing, and analytics, setting it apart from competitors by providing an integrated solution for digital entrepreneurs. Kajabi primarily targets online educators, content creators, and small business owners looking to monetize their expertise and digital products. +41% 135K $550M Private Equity 251-500 Business Technology Software" [ref=f2928e309]:
+                        - cell "Kajabi All-in-one platform designed to enable users to create, market, and sell online courses, membership sites, and other digital products. It offers a comprehensive suite of tools including course creation, website building, marketing automation, payment processing, and analytics, setting it apart from competitors by providing an integrated solution for digital entrepreneurs. Kajabi primarily targets online educators, content creators, and small business owners looking to monetize their expertise and digital products." [ref=f2928e310]:
+                          - generic [ref=f2928e311]:
+                            - img [ref=f2928e313]
+                            - generic [ref=f2928e314]:
+                              - generic [ref=f2928e315]: Kajabi
+                              - generic [ref=f2928e316]: All-in-one platform designed to enable users to create, market, and sell online courses, membership sites, and other digital products. It offers a comprehensive suite of tools including course creation, website building, marketing automation, payment processing, and analytics, setting it apart from competitors by providing an integrated solution for digital entrepreneurs. Kajabi primarily targets online educators, content creators, and small business owners looking to monetize their expertise and digital products.
+                        - cell "+41%" [ref=f2928e317]:
+                          - generic [ref=f2928e319]: +41%
+                        - cell "135K" [ref=f2928e322]:
+                          - generic [ref=f2928e323]: 135K
+                        - cell "$550M" [ref=f2928e324]:
+                          - generic [ref=f2928e325]: $550M
+                        - cell "Private Equity" [ref=f2928e326]:
+                          - generic [ref=f2928e327]: Private Equity
+                        - cell "251-500" [ref=f2928e328]:
+                          - generic [ref=f2928e329]: 251-500
+                        - cell "Business Technology Software" [ref=f2928e330]:
+                          - generic [ref=f2928e331]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e332]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kajabi
+                      - row "Kalshi Kalshi Inc. is a U.S.-based financial exchange and prediction market that offers event contracts. Launched in July 2021, it allows users to trade on the outcome of real-world events, differentiating itself by not overseeing election contracts. The platform primarily targets individuals interested in financial trading and prediction markets. +7800% 1.22M $2.5B - 251-500 Business Finance Investing" [ref=f2928e333]:
+                        - cell "Kalshi Kalshi Inc. is a U.S.-based financial exchange and prediction market that offers event contracts. Launched in July 2021, it allows users to trade on the outcome of real-world events, differentiating itself by not overseeing election contracts. The platform primarily targets individuals interested in financial trading and prediction markets." [ref=f2928e334]:
+                          - generic [ref=f2928e335]:
+                            - img [ref=f2928e337]
+                            - generic [ref=f2928e338]:
+                              - generic [ref=f2928e339]: Kalshi
+                              - generic [ref=f2928e340]: Kalshi Inc. is a U.S.-based financial exchange and prediction market that offers event contracts. Launched in July 2021, it allows users to trade on the outcome of real-world events, differentiating itself by not overseeing election contracts. The platform primarily targets individuals interested in financial trading and prediction markets.
+                        - cell "+7800%" [ref=f2928e341]:
+                          - generic [ref=f2928e343]: +7800%
+                        - cell "1.22M" [ref=f2928e346]:
+                          - generic [ref=f2928e347]: 1.22M
+                        - cell "$2.5B" [ref=f2928e348]:
+                          - generic [ref=f2928e349]: $2.5B
+                        - cell "-" [ref=f2928e350]:
+                          - generic [ref=f2928e351]: "-"
+                        - cell "251-500" [ref=f2928e352]:
+                          - generic [ref=f2928e353]: 251-500
+                        - cell "Business Finance Investing" [ref=f2928e354]:
+                          - generic [ref=f2928e355]:
+                            - text: Business
+                            - text: Finance
+                            - text: Investing
+                          - link [ref=f2928e356]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kalshi
+                      - row "Kaltura Video technology company that provides a wide range of video solutions for enterprises, educational institutions, and media companies. The platform offers tools for video creation, management, and distribution, including live streaming, video on demand, and video analytics, differentiating itself with comprehensive and customizable video solutions. Kaltura's products are primarily used by organizations involved in online learning, corporate communications, and media broadcasting. +29% 33.1K $166.1M Public 501-1000 Company Software Media" [ref=f2928e357]:
+                        - cell "Kaltura Video technology company that provides a wide range of video solutions for enterprises, educational institutions, and media companies. The platform offers tools for video creation, management, and distribution, including live streaming, video on demand, and video analytics, differentiating itself with comprehensive and customizable video solutions. Kaltura's products are primarily used by organizations involved in online learning, corporate communications, and media broadcasting." [ref=f2928e358]:
+                          - generic [ref=f2928e359]:
+                            - img [ref=f2928e361]
+                            - generic [ref=f2928e362]:
+                              - generic [ref=f2928e363]: Kaltura
+                              - generic [ref=f2928e364]: Video technology company that provides a wide range of video solutions for enterprises, educational institutions, and media companies. The platform offers tools for video creation, management, and distribution, including live streaming, video on demand, and video analytics, differentiating itself with comprehensive and customizable video solutions. Kaltura's products are primarily used by organizations involved in online learning, corporate communications, and media broadcasting.
+                        - cell "+29%" [ref=f2928e365]:
+                          - generic [ref=f2928e367]: +29%
+                        - cell "33.1K" [ref=f2928e370]:
+                          - generic [ref=f2928e371]: 33.1K
+                        - cell "$166.1M" [ref=f2928e372]:
+                          - generic [ref=f2928e373]: $166.1M
+                        - cell "Public" [ref=f2928e374]:
+                          - generic [ref=f2928e375]: Public
+                        - cell "501-1000" [ref=f2928e376]:
+                          - generic [ref=f2928e377]: 501-1000
+                        - cell "Company Software Media" [ref=f2928e378]:
+                          - generic [ref=f2928e379]:
+                            - text: Company
+                            - text: Software
+                            - text: Media
+                          - link [ref=f2928e380]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kaltura
+                      - row "Keyfactor Software company specializing in open-source based Public Key Infrastructure (PKI) solutions for issuing and managing digital identities. Founded in 2001, it supports a wide range of use cases and is part of Certified Only, Inc., differentiating itself with robust security features and scalability. Keyfactor primarily serves enterprises and organizations that require secure and efficient digital identity management solutions. +1333% 5.4K $211.9M Private Equity 101-250 Business Technology Software" [ref=f2928e381]:
+                        - cell "Keyfactor Software company specializing in open-source based Public Key Infrastructure (PKI) solutions for issuing and managing digital identities. Founded in 2001, it supports a wide range of use cases and is part of Certified Only, Inc., differentiating itself with robust security features and scalability. Keyfactor primarily serves enterprises and organizations that require secure and efficient digital identity management solutions." [ref=f2928e382]:
+                          - generic [ref=f2928e383]:
+                            - img [ref=f2928e385]
+                            - generic [ref=f2928e386]:
+                              - generic [ref=f2928e387]: Keyfactor
+                              - generic [ref=f2928e388]: Software company specializing in open-source based Public Key Infrastructure (PKI) solutions for issuing and managing digital identities. Founded in 2001, it supports a wide range of use cases and is part of Certified Only, Inc., differentiating itself with robust security features and scalability. Keyfactor primarily serves enterprises and organizations that require secure and efficient digital identity management solutions.
+                        - cell "+1333%" [ref=f2928e389]:
+                          - generic [ref=f2928e391]: +1333%
+                        - cell "5.4K" [ref=f2928e394]:
+                          - generic [ref=f2928e395]: 5.4K
+                        - cell "$211.9M" [ref=f2928e396]:
+                          - generic [ref=f2928e397]: $211.9M
+                        - cell "Private Equity" [ref=f2928e398]:
+                          - generic [ref=f2928e399]: Private Equity
+                        - cell "101-250" [ref=f2928e400]:
+                          - generic [ref=f2928e401]: 101-250
+                        - cell "Business Technology Software" [ref=f2928e402]:
+                          - generic [ref=f2928e403]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e404]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/keyfactor
+                      - row "Kin Insurance A company that provides homeowners insurance with a focus on simplicity and affordability. Kin Insurance differentiates itself by offering customer-centric service and the ability to obtain quotes both online and via phone, which has garnered positive customer reviews. The primary target demographic includes homeowners seeking straightforward and cost-effective insurance solutions. +136% 33.1K $658.1M Debt Financing 501-1000 Business Finance Insurance" [ref=f2928e405]:
+                        - cell "Kin Insurance A company that provides homeowners insurance with a focus on simplicity and affordability. Kin Insurance differentiates itself by offering customer-centric service and the ability to obtain quotes both online and via phone, which has garnered positive customer reviews. The primary target demographic includes homeowners seeking straightforward and cost-effective insurance solutions." [ref=f2928e406]:
+                          - generic [ref=f2928e407]:
+                            - img [ref=f2928e409]
+                            - generic [ref=f2928e410]:
+                              - generic [ref=f2928e411]: Kin Insurance
+                              - generic [ref=f2928e412]: A company that provides homeowners insurance with a focus on simplicity and affordability. Kin Insurance differentiates itself by offering customer-centric service and the ability to obtain quotes both online and via phone, which has garnered positive customer reviews. The primary target demographic includes homeowners seeking straightforward and cost-effective insurance solutions.
+                        - cell "+136%" [ref=f2928e413]:
+                          - generic [ref=f2928e415]: +136%
+                        - cell "33.1K" [ref=f2928e418]:
+                          - generic [ref=f2928e419]: 33.1K
+                        - cell "$658.1M" [ref=f2928e420]:
+                          - generic [ref=f2928e421]: $658.1M
+                        - cell "Debt Financing" [ref=f2928e422]:
+                          - generic [ref=f2928e423]: Debt Financing
+                        - cell "501-1000" [ref=f2928e424]:
+                          - generic [ref=f2928e425]: 501-1000
+                        - cell "Business Finance Insurance" [ref=f2928e426]:
+                          - generic [ref=f2928e427]:
+                            - text: Business
+                            - text: Finance
+                            - text: Insurance
+                          - link [ref=f2928e428]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kin-insurance
+                      - row "Kindbody A fertility and family-building care company founded in 2018, offering modern, tech-enabled services through its clinics. It differentiates itself by making care accessible through employee benefits and financing options, aiming to provide comprehensive and inclusive reproductive health services. The primary target demographic includes individuals and couples seeking fertility treatments and family-building support, as well as employers looking to offer fertility benefits to their employees. +152% 18.1K $306.3M Venture Round 501-1000 Business Health & Wellness Industry" [ref=f2928e429]:
+                        - cell "Kindbody A fertility and family-building care company founded in 2018, offering modern, tech-enabled services through its clinics. It differentiates itself by making care accessible through employee benefits and financing options, aiming to provide comprehensive and inclusive reproductive health services. The primary target demographic includes individuals and couples seeking fertility treatments and family-building support, as well as employers looking to offer fertility benefits to their employees." [ref=f2928e430]:
+                          - generic [ref=f2928e431]:
+                            - img [ref=f2928e433]
+                            - generic [ref=f2928e434]:
+                              - generic [ref=f2928e435]: Kindbody
+                              - generic [ref=f2928e436]: A fertility and family-building care company founded in 2018, offering modern, tech-enabled services through its clinics. It differentiates itself by making care accessible through employee benefits and financing options, aiming to provide comprehensive and inclusive reproductive health services. The primary target demographic includes individuals and couples seeking fertility treatments and family-building support, as well as employers looking to offer fertility benefits to their employees.
+                        - cell "+152%" [ref=f2928e437]:
+                          - generic [ref=f2928e439]: +152%
+                        - cell "18.1K" [ref=f2928e442]:
+                          - generic [ref=f2928e443]: 18.1K
+                        - cell "$306.3M" [ref=f2928e444]:
+                          - generic [ref=f2928e445]: $306.3M
+                        - cell "Venture Round" [ref=f2928e446]:
+                          - generic [ref=f2928e447]: Venture Round
+                        - cell "501-1000" [ref=f2928e448]:
+                          - generic [ref=f2928e449]: 501-1000
+                        - cell "Business Health & Wellness Industry" [ref=f2928e450]:
+                          - generic [ref=f2928e451]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Industry
+                          - link [ref=f2928e452]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kindbody
+                      - row "Klarna Swedish fintech company that provides online payment solutions for consumers and merchants. Known for its 'buy now, pay later' service, Klarna allows consumers to make purchases and pay for them later, either in installments or in full after a set period, differentiating itself with flexible payment options. Klarna primarily targets online shoppers and e-commerce businesses seeking convenient and flexible payment methods. +35% 2.74M $4.5B Public 5001-10000 Business Technology Finance" [ref=f2928e453]:
+                        - cell "Klarna Swedish fintech company that provides online payment solutions for consumers and merchants. Known for its 'buy now, pay later' service, Klarna allows consumers to make purchases and pay for them later, either in installments or in full after a set period, differentiating itself with flexible payment options. Klarna primarily targets online shoppers and e-commerce businesses seeking convenient and flexible payment methods." [ref=f2928e454]:
+                          - generic [ref=f2928e455]:
+                            - img [ref=f2928e457]
+                            - generic [ref=f2928e458]:
+                              - generic [ref=f2928e459]: Klarna
+                              - generic [ref=f2928e460]: Swedish fintech company that provides online payment solutions for consumers and merchants. Known for its 'buy now, pay later' service, Klarna allows consumers to make purchases and pay for them later, either in installments or in full after a set period, differentiating itself with flexible payment options. Klarna primarily targets online shoppers and e-commerce businesses seeking convenient and flexible payment methods.
+                        - cell "+35%" [ref=f2928e461]:
+                          - generic [ref=f2928e463]: +35%
+                        - cell "2.74M" [ref=f2928e466]:
+                          - generic [ref=f2928e467]: 2.74M
+                        - cell "$4.5B" [ref=f2928e468]:
+                          - generic [ref=f2928e469]: $4.5B
+                        - cell "Public" [ref=f2928e470]:
+                          - generic [ref=f2928e471]: Public
+                        - cell "5001-10000" [ref=f2928e472]:
+                          - generic [ref=f2928e473]: 5001-10000
+                        - cell "Business Technology Finance" [ref=f2928e474]:
+                          - generic [ref=f2928e475]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2928e476]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/klarna
+                      - row "Klaviyo Marketing automation platform designed to assist businesses with eCommerce SMS and email marketing. It enables businesses to acquire, retain, and grow their customer base by automating the process of sending marketing emails and SMS messages, offering tools and playbooks for enhanced control and ownership over marketing efforts. Klaviyo primarily targets eCommerce businesses and creators looking to optimize their marketing strategies and improve customer engagement. +636% 301K $778.5M Public 1001-5000 Business Technology Software" [ref=f2928e477]:
+                        - cell "Klaviyo Marketing automation platform designed to assist businesses with eCommerce SMS and email marketing. It enables businesses to acquire, retain, and grow their customer base by automating the process of sending marketing emails and SMS messages, offering tools and playbooks for enhanced control and ownership over marketing efforts. Klaviyo primarily targets eCommerce businesses and creators looking to optimize their marketing strategies and improve customer engagement." [ref=f2928e478]:
+                          - generic [ref=f2928e479]:
+                            - img [ref=f2928e481]
+                            - generic [ref=f2928e482]:
+                              - generic [ref=f2928e483]: Klaviyo
+                              - generic [ref=f2928e484]: Marketing automation platform designed to assist businesses with eCommerce SMS and email marketing. It enables businesses to acquire, retain, and grow their customer base by automating the process of sending marketing emails and SMS messages, offering tools and playbooks for enhanced control and ownership over marketing efforts. Klaviyo primarily targets eCommerce businesses and creators looking to optimize their marketing strategies and improve customer engagement.
+                        - cell "+636%" [ref=f2928e485]:
+                          - generic [ref=f2928e487]: +636%
+                        - cell "301K" [ref=f2928e490]:
+                          - generic [ref=f2928e491]: 301K
+                        - cell "$778.5M" [ref=f2928e492]:
+                          - generic [ref=f2928e493]: $778.5M
+                        - cell "Public" [ref=f2928e494]:
+                          - generic [ref=f2928e495]: Public
+                        - cell "1001-5000" [ref=f2928e496]:
+                          - generic [ref=f2928e497]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2928e498]:
+                          - generic [ref=f2928e499]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e500]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/klaviyo
+                      - row "KnowBe4 Software company specializing in security awareness training and simulated phishing platforms. It differentiates itself by being the world's first and largest provider in this niche, offering comprehensive tools to help organizations combat social engineering threats. The primary beneficiaries of KnowBe4's services are businesses and organizations seeking to enhance their cybersecurity posture through employee education and awareness. +178% 135K $693.5M Debt Financing 1001-5000 Business Technology Software" [ref=f2928e501]:
+                        - cell "KnowBe4 Software company specializing in security awareness training and simulated phishing platforms. It differentiates itself by being the world's first and largest provider in this niche, offering comprehensive tools to help organizations combat social engineering threats. The primary beneficiaries of KnowBe4's services are businesses and organizations seeking to enhance their cybersecurity posture through employee education and awareness." [ref=f2928e502]:
+                          - generic [ref=f2928e503]:
+                            - img [ref=f2928e505]
+                            - generic [ref=f2928e506]:
+                              - generic [ref=f2928e507]: KnowBe4
+                              - generic [ref=f2928e508]: Software company specializing in security awareness training and simulated phishing platforms. It differentiates itself by being the world's first and largest provider in this niche, offering comprehensive tools to help organizations combat social engineering threats. The primary beneficiaries of KnowBe4's services are businesses and organizations seeking to enhance their cybersecurity posture through employee education and awareness.
+                        - cell "+178%" [ref=f2928e509]:
+                          - generic [ref=f2928e511]: +178%
+                        - cell "135K" [ref=f2928e514]:
+                          - generic [ref=f2928e515]: 135K
+                        - cell "$693.5M" [ref=f2928e516]:
+                          - generic [ref=f2928e517]: $693.5M
+                        - cell "Debt Financing" [ref=f2928e518]:
+                          - generic [ref=f2928e519]: Debt Financing
+                        - cell "1001-5000" [ref=f2928e520]:
+                          - generic [ref=f2928e521]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2928e522]:
+                          - generic [ref=f2928e523]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e524]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/knowbe4
+                      - row "Knowde Online marketing platform dedicated to chemicals and ingredients, founded in 2016. It aims to simplify the process for companies to connect with customers by allowing users to create dedicated pages for their products. The platform primarily serves businesses in the chemical and ingredient industries looking to enhance their online presence and customer engagement. +331% 2.4K $222.8M - 101-250 Business Technology Industry" [ref=f2928e525]:
+                        - cell "Knowde Online marketing platform dedicated to chemicals and ingredients, founded in 2016. It aims to simplify the process for companies to connect with customers by allowing users to create dedicated pages for their products. The platform primarily serves businesses in the chemical and ingredient industries looking to enhance their online presence and customer engagement." [ref=f2928e526]:
+                          - generic [ref=f2928e527]:
+                            - img [ref=f2928e529]
+                            - generic [ref=f2928e530]:
+                              - generic [ref=f2928e531]: Knowde
+                              - generic [ref=f2928e532]: Online marketing platform dedicated to chemicals and ingredients, founded in 2016. It aims to simplify the process for companies to connect with customers by allowing users to create dedicated pages for their products. The platform primarily serves businesses in the chemical and ingredient industries looking to enhance their online presence and customer engagement.
+                        - cell "+331%" [ref=f2928e533]:
+                          - generic [ref=f2928e535]: +331%
+                        - cell "2.4K" [ref=f2928e538]:
+                          - generic [ref=f2928e539]: 2.4K
+                        - cell "$222.8M" [ref=f2928e540]:
+                          - generic [ref=f2928e541]: $222.8M
+                        - cell "-" [ref=f2928e542]:
+                          - generic [ref=f2928e543]: "-"
+                        - cell "101-250" [ref=f2928e544]:
+                          - generic [ref=f2928e545]: 101-250
+                        - cell "Business Technology Industry" [ref=f2928e546]:
+                          - generic [ref=f2928e547]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2928e548]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/knowde
+                      - row "Kodiak Robotics A company specializing in the development of self-driving trucks for highway routes. Kodiak Robotics differentiates itself by utilizing advanced technologies like sensor fusion systems and lightweight mapping alternatives to create autonomous vehicles capable of handling all aspects of highway driving, aiming to increase network efficiency and reduce costs for businesses. The primary target demographic for Kodiak Robotics includes logistics companies and businesses seeking to optimize their transportation operations through autonomous driving solutions. +500% 2.9K $244.9M Grant 101-250 Business Technology Industry" [ref=f2928e549]:
+                        - cell "Kodiak Robotics A company specializing in the development of self-driving trucks for highway routes. Kodiak Robotics differentiates itself by utilizing advanced technologies like sensor fusion systems and lightweight mapping alternatives to create autonomous vehicles capable of handling all aspects of highway driving, aiming to increase network efficiency and reduce costs for businesses. The primary target demographic for Kodiak Robotics includes logistics companies and businesses seeking to optimize their transportation operations through autonomous driving solutions." [ref=f2928e550]:
+                          - generic [ref=f2928e551]:
+                            - img [ref=f2928e553]
+                            - generic [ref=f2928e554]:
+                              - generic [ref=f2928e555]: Kodiak Robotics
+                              - generic [ref=f2928e556]: A company specializing in the development of self-driving trucks for highway routes. Kodiak Robotics differentiates itself by utilizing advanced technologies like sensor fusion systems and lightweight mapping alternatives to create autonomous vehicles capable of handling all aspects of highway driving, aiming to increase network efficiency and reduce costs for businesses. The primary target demographic for Kodiak Robotics includes logistics companies and businesses seeking to optimize their transportation operations through autonomous driving solutions.
+                        - cell "+500%" [ref=f2928e557]:
+                          - generic [ref=f2928e559]: +500%
+                        - cell "2.9K" [ref=f2928e562]:
+                          - generic [ref=f2928e563]: 2.9K
+                        - cell "$244.9M" [ref=f2928e564]:
+                          - generic [ref=f2928e565]: $244.9M
+                        - cell "Grant" [ref=f2928e566]:
+                          - generic [ref=f2928e567]: Grant
+                        - cell "101-250" [ref=f2928e568]:
+                          - generic [ref=f2928e569]: 101-250
+                        - cell "Business Technology Industry" [ref=f2928e570]:
+                          - generic [ref=f2928e571]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2928e572]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kodiak-robotics
+                      - row "Komodo Health A company that offers software solutions for healthcare systems, focusing on data, diagnosis, and treatments. It provides a comprehensive view of the U.S. healthcare system through its Healthcare Map, which combines extensive healthcare data to enhance decision-making and patient outcomes. Komodo Health primarily serves patients, practitioners, and healthcare professionals in the United States. +260% 6.6K $514M Venture Round 501-1000 Business Technology Health & Wellness" [ref=f2928e573]:
+                        - cell "Komodo Health A company that offers software solutions for healthcare systems, focusing on data, diagnosis, and treatments. It provides a comprehensive view of the U.S. healthcare system through its Healthcare Map, which combines extensive healthcare data to enhance decision-making and patient outcomes. Komodo Health primarily serves patients, practitioners, and healthcare professionals in the United States." [ref=f2928e574]:
+                          - generic [ref=f2928e575]:
+                            - img [ref=f2928e577]
+                            - generic [ref=f2928e578]:
+                              - generic [ref=f2928e579]: Komodo Health
+                              - generic [ref=f2928e580]: A company that offers software solutions for healthcare systems, focusing on data, diagnosis, and treatments. It provides a comprehensive view of the U.S. healthcare system through its Healthcare Map, which combines extensive healthcare data to enhance decision-making and patient outcomes. Komodo Health primarily serves patients, practitioners, and healthcare professionals in the United States.
+                        - cell "+260%" [ref=f2928e581]:
+                          - generic [ref=f2928e583]: +260%
+                        - cell "6.6K" [ref=f2928e586]:
+                          - generic [ref=f2928e587]: 6.6K
+                        - cell "$514M" [ref=f2928e588]:
+                          - generic [ref=f2928e589]: $514M
+                        - cell "Venture Round" [ref=f2928e590]:
+                          - generic [ref=f2928e591]: Venture Round
+                        - cell "501-1000" [ref=f2928e592]:
+                          - generic [ref=f2928e593]: 501-1000
+                        - cell "Business Technology Health & Wellness" [ref=f2928e594]:
+                          - generic [ref=f2928e595]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2928e596]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/komodo-health
+                      - row "Kore ai Enterprise-level conversational AI platform designed to help businesses create engaging and valuable interactions for both customers and employees. It leverages generative AI to serve business needs at scale, offering features such as customer self-service, automation of routine tasks, and enhanced communication through AI-driven chatbots and virtual assistants. Kore.ai is targeted at businesses looking to improve customer service, streamline operations, and enhance user experiences through advanced conversational AI solutions. +564% 8.1K $223.5M Series D 501-1000 Business Technology Software" [ref=f2928e597]:
+                        - cell "Kore ai Enterprise-level conversational AI platform designed to help businesses create engaging and valuable interactions for both customers and employees. It leverages generative AI to serve business needs at scale, offering features such as customer self-service, automation of routine tasks, and enhanced communication through AI-driven chatbots and virtual assistants. Kore.ai is targeted at businesses looking to improve customer service, streamline operations, and enhance user experiences through advanced conversational AI solutions." [ref=f2928e598]:
+                          - generic [ref=f2928e599]:
+                            - img [ref=f2928e601]
+                            - generic [ref=f2928e602]:
+                              - generic [ref=f2928e603]: Kore ai
+                              - generic [ref=f2928e604]: Enterprise-level conversational AI platform designed to help businesses create engaging and valuable interactions for both customers and employees. It leverages generative AI to serve business needs at scale, offering features such as customer self-service, automation of routine tasks, and enhanced communication through AI-driven chatbots and virtual assistants. Kore.ai is targeted at businesses looking to improve customer service, streamline operations, and enhance user experiences through advanced conversational AI solutions.
+                        - cell "+564%" [ref=f2928e605]:
+                          - generic [ref=f2928e607]: +564%
+                        - cell "8.1K" [ref=f2928e610]:
+                          - generic [ref=f2928e611]: 8.1K
+                        - cell "$223.5M" [ref=f2928e612]:
+                          - generic [ref=f2928e613]: $223.5M
+                        - cell "Series D" [ref=f2928e614]:
+                          - generic [ref=f2928e615]: Series D
+                        - cell "501-1000" [ref=f2928e616]:
+                          - generic [ref=f2928e617]: 501-1000
+                        - cell "Business Technology Software" [ref=f2928e618]:
+                          - generic [ref=f2928e619]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e620]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kore-ai
+                      - row "kpler Kpler is a company that specializes in providing real-time data and analytics for global trade intelligence. Founded in 2014, Kpler offers comprehensive insights into commodities, energy, maritime, and financial markets, enabling businesses to make informed decisions through robust and granular data sourced from physical and financial markets. Their platform is particularly useful for physical and financial traders, charterers, vessel operators, fleet managers, and logistics professionals seeking to optimize their operations and enhance strategic planning. +1000% 49.5K $201.5M Private Equity 501-1000 Business Technology Energy" [ref=f2928e621]:
+                        - cell "kpler Kpler is a company that specializes in providing real-time data and analytics for global trade intelligence. Founded in 2014, Kpler offers comprehensive insights into commodities, energy, maritime, and financial markets, enabling businesses to make informed decisions through robust and granular data sourced from physical and financial markets. Their platform is particularly useful for physical and financial traders, charterers, vessel operators, fleet managers, and logistics professionals seeking to optimize their operations and enhance strategic planning." [ref=f2928e622]:
+                          - generic [ref=f2928e623]:
+                            - img [ref=f2928e625]
+                            - generic [ref=f2928e626]:
+                              - generic [ref=f2928e627]: kpler
+                              - generic [ref=f2928e628]: Kpler is a company that specializes in providing real-time data and analytics for global trade intelligence. Founded in 2014, Kpler offers comprehensive insights into commodities, energy, maritime, and financial markets, enabling businesses to make informed decisions through robust and granular data sourced from physical and financial markets. Their platform is particularly useful for physical and financial traders, charterers, vessel operators, fleet managers, and logistics professionals seeking to optimize their operations and enhance strategic planning.
+                        - cell "+1000%" [ref=f2928e629]:
+                          - generic [ref=f2928e631]: +1000%
+                        - cell "49.5K" [ref=f2928e634]:
+                          - generic [ref=f2928e635]: 49.5K
+                        - cell "$201.5M" [ref=f2928e636]:
+                          - generic [ref=f2928e637]: $201.5M
+                        - cell "Private Equity" [ref=f2928e638]:
+                          - generic [ref=f2928e639]: Private Equity
+                        - cell "501-1000" [ref=f2928e640]:
+                          - generic [ref=f2928e641]: 501-1000
+                        - cell "Business Technology Energy" [ref=f2928e642]:
+                          - generic [ref=f2928e643]:
+                            - text: Business
+                            - text: Technology
+                            - text: Energy
+                          - link [ref=f2928e644]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kpler
+                      - row "Labelbox Platform designed to create, manage, and improve training data for machine learning models. It provides tools for data annotation, project management, and team collaboration, with a focus on visual inspection and comparison of annotations and model predictions, differentiating it from other data labeling tools. Labelbox is primarily targeted at data scientists, machine learning engineers, and AI researchers who require high-quality training data for their models. +317% 27.1K $188.9M Series D 101-250 Business Technology Software" [ref=f2928e645]:
+                        - cell "Labelbox Platform designed to create, manage, and improve training data for machine learning models. It provides tools for data annotation, project management, and team collaboration, with a focus on visual inspection and comparison of annotations and model predictions, differentiating it from other data labeling tools. Labelbox is primarily targeted at data scientists, machine learning engineers, and AI researchers who require high-quality training data for their models." [ref=f2928e646]:
+                          - generic [ref=f2928e647]:
+                            - img [ref=f2928e649]
+                            - generic [ref=f2928e650]:
+                              - generic [ref=f2928e651]: Labelbox
+                              - generic [ref=f2928e652]: Platform designed to create, manage, and improve training data for machine learning models. It provides tools for data annotation, project management, and team collaboration, with a focus on visual inspection and comparison of annotations and model predictions, differentiating it from other data labeling tools. Labelbox is primarily targeted at data scientists, machine learning engineers, and AI researchers who require high-quality training data for their models.
+                        - cell "+317%" [ref=f2928e653]:
+                          - generic [ref=f2928e655]: +317%
+                        - cell "27.1K" [ref=f2928e658]:
+                          - generic [ref=f2928e659]: 27.1K
+                        - cell "$188.9M" [ref=f2928e660]:
+                          - generic [ref=f2928e661]: $188.9M
+                        - cell "Series D" [ref=f2928e662]:
+                          - generic [ref=f2928e663]: Series D
+                        - cell "101-250" [ref=f2928e664]:
+                          - generic [ref=f2928e665]: 101-250
+                        - cell "Business Technology Software" [ref=f2928e666]:
+                          - generic [ref=f2928e667]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e668]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/labelbox
+                      - row "Lambda labs A company specializing in high-performance computing solutions tailored for AI and machine learning applications. Lambda Labs is distinguished by its recognition as an NVIDIA Partner Network Solution Integration Partner of the Year in the Americas for three consecutive years, highlighting its expertise and leadership in the industry. The company's offerings are primarily targeted at researchers, developers, and organizations seeking advanced computing capabilities to support AI and machine learning projects. +2533% 22.2K $1.4B Debt Financing 501-1000 Technology Software Artificial Intelligence" [ref=f2928e669]:
+                        - cell "Lambda labs A company specializing in high-performance computing solutions tailored for AI and machine learning applications. Lambda Labs is distinguished by its recognition as an NVIDIA Partner Network Solution Integration Partner of the Year in the Americas for three consecutive years, highlighting its expertise and leadership in the industry. The company's offerings are primarily targeted at researchers, developers, and organizations seeking advanced computing capabilities to support AI and machine learning projects." [ref=f2928e670]:
+                          - generic [ref=f2928e671]:
+                            - img [ref=f2928e673]
+                            - generic [ref=f2928e674]:
+                              - generic [ref=f2928e675]: Lambda labs
+                              - generic [ref=f2928e676]: A company specializing in high-performance computing solutions tailored for AI and machine learning applications. Lambda Labs is distinguished by its recognition as an NVIDIA Partner Network Solution Integration Partner of the Year in the Americas for three consecutive years, highlighting its expertise and leadership in the industry. The company's offerings are primarily targeted at researchers, developers, and organizations seeking advanced computing capabilities to support AI and machine learning projects.
+                        - cell "+2533%" [ref=f2928e677]:
+                          - generic [ref=f2928e679]: +2533%
+                        - cell "22.2K" [ref=f2928e682]:
+                          - generic [ref=f2928e683]: 22.2K
+                        - cell "$1.4B" [ref=f2928e684]:
+                          - generic [ref=f2928e685]: $1.4B
+                        - cell "Debt Financing" [ref=f2928e686]:
+                          - generic [ref=f2928e687]: Debt Financing
+                        - cell "501-1000" [ref=f2928e688]:
+                          - generic [ref=f2928e689]: 501-1000
+                        - cell "Technology Software Artificial Intelligence" [ref=f2928e690]:
+                          - generic [ref=f2928e691]:
+                            - text: Technology
+                            - text: Software
+                            - text: Artificial Intelligence
+                          - link [ref=f2928e692]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lambda-labs-fz6mSFKe
+                      - row "Lambdatest Continuous quality testing cloud platform designed to help developers and testers ship code faster. It offers features such as cross-browser testing, allowing users to test web applications on various browsers and operating systems, and supports automated and live interactive testing to ensure seamless functionality across different environments. LambdaTest primarily benefits developers and testers seeking to enhance the reliability and compatibility of their web applications. +346% 27.1K $108M Series D 251-500 Business Technology Software" [ref=f2928e693]:
+                        - cell "Lambdatest Continuous quality testing cloud platform designed to help developers and testers ship code faster. It offers features such as cross-browser testing, allowing users to test web applications on various browsers and operating systems, and supports automated and live interactive testing to ensure seamless functionality across different environments. LambdaTest primarily benefits developers and testers seeking to enhance the reliability and compatibility of their web applications." [ref=f2928e694]:
+                          - generic [ref=f2928e695]:
+                            - img [ref=f2928e697]
+                            - generic [ref=f2928e698]:
+                              - generic [ref=f2928e699]: Lambdatest
+                              - generic [ref=f2928e700]: Continuous quality testing cloud platform designed to help developers and testers ship code faster. It offers features such as cross-browser testing, allowing users to test web applications on various browsers and operating systems, and supports automated and live interactive testing to ensure seamless functionality across different environments. LambdaTest primarily benefits developers and testers seeking to enhance the reliability and compatibility of their web applications.
+                        - cell "+346%" [ref=f2928e701]:
+                          - generic [ref=f2928e703]: +346%
+                        - cell "27.1K" [ref=f2928e706]:
+                          - generic [ref=f2928e707]: 27.1K
+                        - cell "$108M" [ref=f2928e708]:
+                          - generic [ref=f2928e709]: $108M
+                        - cell "Series D" [ref=f2928e710]:
+                          - generic [ref=f2928e711]: Series D
+                        - cell "251-500" [ref=f2928e712]:
+                          - generic [ref=f2928e713]: 251-500
+                        - cell "Business Technology Software" [ref=f2928e714]:
+                          - generic [ref=f2928e715]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e716]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lambdatest
+                      - row "Lark health Virtual chronic disease management and prevention platform that utilizes conversational AI to assist individuals in managing and preventing conditions such as diabetes, prediabetes, cardiovascular disease, and anxiety. Lark Health differentiates itself by offering a fully automated, AI-driven approach that provides personalized health coaching and real-time feedback, enhancing user engagement and adherence to health plans. The platform primarily benefits individuals with chronic conditions who seek convenient, at-home solutions for maintaining and improving their health. +350% 1.9K $195.7M Series D 251-500 Business Technology Health & Wellness" [ref=f2928e717]:
+                        - cell "Lark health Virtual chronic disease management and prevention platform that utilizes conversational AI to assist individuals in managing and preventing conditions such as diabetes, prediabetes, cardiovascular disease, and anxiety. Lark Health differentiates itself by offering a fully automated, AI-driven approach that provides personalized health coaching and real-time feedback, enhancing user engagement and adherence to health plans. The platform primarily benefits individuals with chronic conditions who seek convenient, at-home solutions for maintaining and improving their health." [ref=f2928e718]:
+                          - generic [ref=f2928e719]:
+                            - img [ref=f2928e721]
+                            - generic [ref=f2928e722]:
+                              - generic [ref=f2928e723]: Lark health
+                              - generic [ref=f2928e724]: Virtual chronic disease management and prevention platform that utilizes conversational AI to assist individuals in managing and preventing conditions such as diabetes, prediabetes, cardiovascular disease, and anxiety. Lark Health differentiates itself by offering a fully automated, AI-driven approach that provides personalized health coaching and real-time feedback, enhancing user engagement and adherence to health plans. The platform primarily benefits individuals with chronic conditions who seek convenient, at-home solutions for maintaining and improving their health.
+                        - cell "+350%" [ref=f2928e725]:
+                          - generic [ref=f2928e727]: +350%
+                        - cell "1.9K" [ref=f2928e730]:
+                          - generic [ref=f2928e731]: 1.9K
+                        - cell "$195.7M" [ref=f2928e732]:
+                          - generic [ref=f2928e733]: $195.7M
+                        - cell "Series D" [ref=f2928e734]:
+                          - generic [ref=f2928e735]: Series D
+                        - cell "251-500" [ref=f2928e736]:
+                          - generic [ref=f2928e737]: 251-500
+                        - cell "Business Technology Health & Wellness" [ref=f2928e738]:
+                          - generic [ref=f2928e739]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2928e740]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lark-health
+                      - row "LaunchDarkly Feature management platform that enables software development teams to control the release of new features to users. LaunchDarkly provides feature flags, allowing teams to turn features on or off for specific users or groups without deploying new code, facilitating testing in production, gradual rollouts, and quick rollbacks. It is primarily targeted at software development teams seeking to improve their deployment processes and enhance feature delivery control. +750% 40.5K $330.3M Series D 501-1000 Business Technology Software" [ref=f2928e741]:
+                        - cell "LaunchDarkly Feature management platform that enables software development teams to control the release of new features to users. LaunchDarkly provides feature flags, allowing teams to turn features on or off for specific users or groups without deploying new code, facilitating testing in production, gradual rollouts, and quick rollbacks. It is primarily targeted at software development teams seeking to improve their deployment processes and enhance feature delivery control." [ref=f2928e742]:
+                          - generic [ref=f2928e743]:
+                            - img [ref=f2928e745]
+                            - generic [ref=f2928e746]:
+                              - generic [ref=f2928e747]: LaunchDarkly
+                              - generic [ref=f2928e748]: Feature management platform that enables software development teams to control the release of new features to users. LaunchDarkly provides feature flags, allowing teams to turn features on or off for specific users or groups without deploying new code, facilitating testing in production, gradual rollouts, and quick rollbacks. It is primarily targeted at software development teams seeking to improve their deployment processes and enhance feature delivery control.
+                        - cell "+750%" [ref=f2928e749]:
+                          - generic [ref=f2928e751]: +750%
+                        - cell "40.5K" [ref=f2928e754]:
+                          - generic [ref=f2928e755]: 40.5K
+                        - cell "$330.3M" [ref=f2928e756]:
+                          - generic [ref=f2928e757]: $330.3M
+                        - cell "Series D" [ref=f2928e758]:
+                          - generic [ref=f2928e759]: Series D
+                        - cell "501-1000" [ref=f2928e760]:
+                          - generic [ref=f2928e761]: 501-1000
+                        - cell "Business Technology Software" [ref=f2928e762]:
+                          - generic [ref=f2928e763]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e764]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/launchdarkly
+                      - row "LayerZero Blockchain technology that facilitates cross-chain communication, allowing applications to move data across different blockchains. It achieves this without relying on expensive on-chain light nodes or non-secure middle chains, using Ultra-Light Nodes, blockchain endpoints, decentralized third-party oracles, and relayers to ensure secure and efficient data transfer. This technology is particularly beneficial for decentralized applications that require interoperability between various blockchain networks. +1100% 14.8K $350.7M - 51-100 Technology Finance Blockchain" [ref=f2928e765]:
+                        - cell "LayerZero Blockchain technology that facilitates cross-chain communication, allowing applications to move data across different blockchains. It achieves this without relying on expensive on-chain light nodes or non-secure middle chains, using Ultra-Light Nodes, blockchain endpoints, decentralized third-party oracles, and relayers to ensure secure and efficient data transfer. This technology is particularly beneficial for decentralized applications that require interoperability between various blockchain networks." [ref=f2928e766]:
+                          - generic [ref=f2928e767]:
+                            - img [ref=f2928e769]
+                            - generic [ref=f2928e770]:
+                              - generic [ref=f2928e771]: LayerZero
+                              - generic [ref=f2928e772]: Blockchain technology that facilitates cross-chain communication, allowing applications to move data across different blockchains. It achieves this without relying on expensive on-chain light nodes or non-secure middle chains, using Ultra-Light Nodes, blockchain endpoints, decentralized third-party oracles, and relayers to ensure secure and efficient data transfer. This technology is particularly beneficial for decentralized applications that require interoperability between various blockchain networks.
+                        - cell "+1100%" [ref=f2928e773]:
+                          - generic [ref=f2928e775]: +1100%
+                        - cell "14.8K" [ref=f2928e778]:
+                          - generic [ref=f2928e779]: 14.8K
+                        - cell "$350.7M" [ref=f2928e780]:
+                          - generic [ref=f2928e781]: $350.7M
+                        - cell "-" [ref=f2928e782]:
+                          - generic [ref=f2928e783]: "-"
+                        - cell "51-100" [ref=f2928e784]:
+                          - generic [ref=f2928e785]: 51-100
+                        - cell "Technology Finance Blockchain" [ref=f2928e786]:
+                          - generic [ref=f2928e787]:
+                            - text: Technology
+                            - text: Finance
+                            - text: Blockchain
+                          - link [ref=f2928e788]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/layerzero
+                      - row "Leanix Enterprise Architecture platform that focuses on the modernization of IT landscapes and continuous business transformation. Leanix offers a data-driven and automated approach, enhanced with AI, to help organizations make informed decisions and collaborate more effectively, differentiating itself through its comprehensive and user-friendly interface. The platform is primarily targeted at large enterprises and IT professionals seeking to optimize their IT infrastructure and drive digital transformation initiatives. +306% 22.2K $119.8M Series D 501-1000 Business Technology Productivity" [ref=f2928e789]:
+                        - cell "Leanix Enterprise Architecture platform that focuses on the modernization of IT landscapes and continuous business transformation. Leanix offers a data-driven and automated approach, enhanced with AI, to help organizations make informed decisions and collaborate more effectively, differentiating itself through its comprehensive and user-friendly interface. The platform is primarily targeted at large enterprises and IT professionals seeking to optimize their IT infrastructure and drive digital transformation initiatives." [ref=f2928e790]:
+                          - generic [ref=f2928e791]:
+                            - img [ref=f2928e793]
+                            - generic [ref=f2928e794]:
+                              - generic [ref=f2928e795]: Leanix
+                              - generic [ref=f2928e796]: Enterprise Architecture platform that focuses on the modernization of IT landscapes and continuous business transformation. Leanix offers a data-driven and automated approach, enhanced with AI, to help organizations make informed decisions and collaborate more effectively, differentiating itself through its comprehensive and user-friendly interface. The platform is primarily targeted at large enterprises and IT professionals seeking to optimize their IT infrastructure and drive digital transformation initiatives.
+                        - cell "+306%" [ref=f2928e797]:
+                          - generic [ref=f2928e799]: +306%
+                        - cell "22.2K" [ref=f2928e802]:
+                          - generic [ref=f2928e803]: 22.2K
+                        - cell "$119.8M" [ref=f2928e804]:
+                          - generic [ref=f2928e805]: $119.8M
+                        - cell "Series D" [ref=f2928e806]:
+                          - generic [ref=f2928e807]: Series D
+                        - cell "501-1000" [ref=f2928e808]:
+                          - generic [ref=f2928e809]: 501-1000
+                        - cell "Business Technology Productivity" [ref=f2928e810]:
+                          - generic [ref=f2928e811]:
+                            - text: Business
+                            - text: Technology
+                            - text: Productivity
+                          - link [ref=f2928e812]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/leanix
+                      - row "Ledn Financial services company based in Toronto, Ontario, Canada, specializing in products that allow clients to save, borrow against, and trade their digital assets. It differentiates itself by offering innovative solutions such as Canada's first bitcoin-backed loan and the world's first Bitcoin Mortgage, providing unique opportunities for digital asset growth. The company serves clients in over 130 countries, targeting individuals and businesses looking to leverage their digital assets for financial growth. +65% 18.1K $153.8M Debt Financing 101-250 Business Technology Finance" [ref=f2928e813]:
+                        - cell "Ledn Financial services company based in Toronto, Ontario, Canada, specializing in products that allow clients to save, borrow against, and trade their digital assets. It differentiates itself by offering innovative solutions such as Canada's first bitcoin-backed loan and the world's first Bitcoin Mortgage, providing unique opportunities for digital asset growth. The company serves clients in over 130 countries, targeting individuals and businesses looking to leverage their digital assets for financial growth." [ref=f2928e814]:
+                          - generic [ref=f2928e815]:
+                            - img [ref=f2928e817]
+                            - generic [ref=f2928e818]:
+                              - generic [ref=f2928e819]: Ledn
+                              - generic [ref=f2928e820]: Financial services company based in Toronto, Ontario, Canada, specializing in products that allow clients to save, borrow against, and trade their digital assets. It differentiates itself by offering innovative solutions such as Canada's first bitcoin-backed loan and the world's first Bitcoin Mortgage, providing unique opportunities for digital asset growth. The company serves clients in over 130 countries, targeting individuals and businesses looking to leverage their digital assets for financial growth.
+                        - cell "+65%" [ref=f2928e821]:
+                          - generic [ref=f2928e823]: +65%
+                        - cell "18.1K" [ref=f2928e826]:
+                          - generic [ref=f2928e827]: 18.1K
+                        - cell "$153.8M" [ref=f2928e828]:
+                          - generic [ref=f2928e829]: $153.8M
+                        - cell "Debt Financing" [ref=f2928e830]:
+                          - generic [ref=f2928e831]: Debt Financing
+                        - cell "101-250" [ref=f2928e832]:
+                          - generic [ref=f2928e833]: 101-250
+                        - cell "Business Technology Finance" [ref=f2928e834]:
+                          - generic [ref=f2928e835]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2928e836]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/ledn
+                      - row "Legora AI-powered workspace designed to enhance collaboration between legal professionals and machine intelligence. Legora offers tools that streamline legal processes and improve efficiency, distinguishing itself by integrating advanced AI capabilities tailored for the legal industry. It primarily serves lawyers and legal firms seeking to optimize their workflow and leverage technology for better legal practice management. +4400% 165K $865.5M Series D 251-500 Business Technology Software" [ref=f2928e837]:
+                        - cell "Legora AI-powered workspace designed to enhance collaboration between legal professionals and machine intelligence. Legora offers tools that streamline legal processes and improve efficiency, distinguishing itself by integrating advanced AI capabilities tailored for the legal industry. It primarily serves lawyers and legal firms seeking to optimize their workflow and leverage technology for better legal practice management." [ref=f2928e838]:
+                          - generic [ref=f2928e839]:
+                            - img [ref=f2928e841]
+                            - generic [ref=f2928e842]:
+                              - generic [ref=f2928e843]: Legora
+                              - generic [ref=f2928e844]: AI-powered workspace designed to enhance collaboration between legal professionals and machine intelligence. Legora offers tools that streamline legal processes and improve efficiency, distinguishing itself by integrating advanced AI capabilities tailored for the legal industry. It primarily serves lawyers and legal firms seeking to optimize their workflow and leverage technology for better legal practice management.
+                        - cell "+4400%" [ref=f2928e845]:
+                          - generic [ref=f2928e847]: +4400%
+                        - cell "165K" [ref=f2928e850]:
+                          - generic [ref=f2928e851]: 165K
+                        - cell "$865.5M" [ref=f2928e852]:
+                          - generic [ref=f2928e853]: $865.5M
+                        - cell "Series D" [ref=f2928e854]:
+                          - generic [ref=f2928e855]: Series D
+                        - cell "251-500" [ref=f2928e856]:
+                          - generic [ref=f2928e857]: 251-500
+                        - cell "Business Technology Software" [ref=f2928e858]:
+                          - generic [ref=f2928e859]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e860]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/legora-7NmPhwY5
+                      - row "Lemonade Lemonade is a popular beverage made from lemon juice, water, and sugar, known for its refreshing taste and high vitamin C content. It is often enjoyed as a cooling drink during hot weather and can be found in various forms, including homemade, store-bought, and flavored variations. Lemonade is widely consumed by people of all ages seeking a refreshing and hydrating beverage. +47% 550K $631.5M Public 1001-5000 Business Finance Insurance" [ref=f2928e861]:
+                        - cell "Lemonade Lemonade is a popular beverage made from lemon juice, water, and sugar, known for its refreshing taste and high vitamin C content. It is often enjoyed as a cooling drink during hot weather and can be found in various forms, including homemade, store-bought, and flavored variations. Lemonade is widely consumed by people of all ages seeking a refreshing and hydrating beverage." [ref=f2928e862]:
+                          - generic [ref=f2928e863]:
+                            - img [ref=f2928e865]
+                            - generic [ref=f2928e866]:
+                              - generic [ref=f2928e867]: Lemonade
+                              - generic [ref=f2928e868]: Lemonade is a popular beverage made from lemon juice, water, and sugar, known for its refreshing taste and high vitamin C content. It is often enjoyed as a cooling drink during hot weather and can be found in various forms, including homemade, store-bought, and flavored variations. Lemonade is widely consumed by people of all ages seeking a refreshing and hydrating beverage.
+                        - cell "+47%" [ref=f2928e869]:
+                          - generic [ref=f2928e871]: +47%
+                        - cell "550K" [ref=f2928e874]:
+                          - generic [ref=f2928e875]: 550K
+                        - cell "$631.5M" [ref=f2928e876]:
+                          - generic [ref=f2928e877]: $631.5M
+                        - cell "Public" [ref=f2928e878]:
+                          - generic [ref=f2928e879]: Public
+                        - cell "1001-5000" [ref=f2928e880]:
+                          - generic [ref=f2928e881]: 1001-5000
+                        - cell "Business Finance Insurance" [ref=f2928e882]:
+                          - generic [ref=f2928e883]:
+                            - text: Business
+                            - text: Finance
+                            - text: Insurance
+                          - link [ref=f2928e884]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lemonade-1
+                      - row "Lendable A technology-enabled investment and alternatives platform that focuses on global impact alternatives. The company leverages technology and finance to promote economic justice and environmental sustainability, differentiating itself through its commitment to impactful investments. Lendable primarily serves investors and organizations seeking to make socially and environmentally responsible investments. +73% 90.5K $1.6B Undisclosed 251-500 Business Technology Finance" [ref=f2928e885]:
+                        - cell "Lendable A technology-enabled investment and alternatives platform that focuses on global impact alternatives. The company leverages technology and finance to promote economic justice and environmental sustainability, differentiating itself through its commitment to impactful investments. Lendable primarily serves investors and organizations seeking to make socially and environmentally responsible investments." [ref=f2928e886]:
+                          - generic [ref=f2928e887]:
+                            - img [ref=f2928e889]
+                            - generic [ref=f2928e890]:
+                              - generic [ref=f2928e891]: Lendable
+                              - generic [ref=f2928e892]: A technology-enabled investment and alternatives platform that focuses on global impact alternatives. The company leverages technology and finance to promote economic justice and environmental sustainability, differentiating itself through its commitment to impactful investments. Lendable primarily serves investors and organizations seeking to make socially and environmentally responsible investments.
+                        - cell "+73%" [ref=f2928e893]:
+                          - generic [ref=f2928e895]: +73%
+                        - cell "90.5K" [ref=f2928e898]:
+                          - generic [ref=f2928e899]: 90.5K
+                        - cell "$1.6B" [ref=f2928e900]:
+                          - generic [ref=f2928e901]: $1.6B
+                        - cell "Undisclosed" [ref=f2928e902]:
+                          - generic [ref=f2928e903]: Undisclosed
+                        - cell "251-500" [ref=f2928e904]:
+                          - generic [ref=f2928e905]: 251-500
+                        - cell "Business Technology Finance" [ref=f2928e906]:
+                          - generic [ref=f2928e907]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2928e908]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lendable
+                      - row "Lendbuzz Financial technology company offering a car financing platform aimed at consumers with limited credit history. The platform leverages advanced analytics and machine learning to assess creditworthiness, providing an alternative to traditional credit scoring methods and enabling more individuals to secure car loans. Lendbuzz primarily serves customers in the United States who have limited or no credit history and are seeking accessible car financing options. +830% 60.5K $2.3B Debt Financing 251-500 Business Finance Industry" [ref=f2928e909]:
+                        - cell "Lendbuzz Financial technology company offering a car financing platform aimed at consumers with limited credit history. The platform leverages advanced analytics and machine learning to assess creditworthiness, providing an alternative to traditional credit scoring methods and enabling more individuals to secure car loans. Lendbuzz primarily serves customers in the United States who have limited or no credit history and are seeking accessible car financing options." [ref=f2928e910]:
+                          - generic [ref=f2928e911]:
+                            - img [ref=f2928e913]
+                            - generic [ref=f2928e914]:
+                              - generic [ref=f2928e915]: Lendbuzz
+                              - generic [ref=f2928e916]: Financial technology company offering a car financing platform aimed at consumers with limited credit history. The platform leverages advanced analytics and machine learning to assess creditworthiness, providing an alternative to traditional credit scoring methods and enabling more individuals to secure car loans. Lendbuzz primarily serves customers in the United States who have limited or no credit history and are seeking accessible car financing options.
+                        - cell "+830%" [ref=f2928e917]:
+                          - generic [ref=f2928e919]: +830%
+                        - cell "60.5K" [ref=f2928e922]:
+                          - generic [ref=f2928e923]: 60.5K
+                        - cell "$2.3B" [ref=f2928e924]:
+                          - generic [ref=f2928e925]: $2.3B
+                        - cell "Debt Financing" [ref=f2928e926]:
+                          - generic [ref=f2928e927]: Debt Financing
+                        - cell "251-500" [ref=f2928e928]:
+                          - generic [ref=f2928e929]: 251-500
+                        - cell "Business Finance Industry" [ref=f2928e930]:
+                          - generic [ref=f2928e931]:
+                            - text: Business
+                            - text: Finance
+                            - text: Industry
+                          - link [ref=f2928e932]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lendbuzz
+                      - row "LevelUp Company that develops next-generation mobile payment solutions designed to connect consumers and merchants. LevelUp's platform supports mobile payments for iPhone, Android, and Windows Phone using QR codes, NFC, and Bluetooth Low-Energy, providing businesses with robust demographic information about their customers. The service is primarily targeted at businesses looking to engage both existing and new customers more effectively through advanced payment technologies. +58% 368K $115.3M Venture Round 101-250 Business Technology Food & Beverage" [ref=f2928e933]:
+                        - cell "LevelUp Company that develops next-generation mobile payment solutions designed to connect consumers and merchants. LevelUp's platform supports mobile payments for iPhone, Android, and Windows Phone using QR codes, NFC, and Bluetooth Low-Energy, providing businesses with robust demographic information about their customers. The service is primarily targeted at businesses looking to engage both existing and new customers more effectively through advanced payment technologies." [ref=f2928e934]:
+                          - generic [ref=f2928e935]:
+                            - img [ref=f2928e937]
+                            - generic [ref=f2928e938]:
+                              - generic [ref=f2928e939]: LevelUp
+                              - generic [ref=f2928e940]: Company that develops next-generation mobile payment solutions designed to connect consumers and merchants. LevelUp's platform supports mobile payments for iPhone, Android, and Windows Phone using QR codes, NFC, and Bluetooth Low-Energy, providing businesses with robust demographic information about their customers. The service is primarily targeted at businesses looking to engage both existing and new customers more effectively through advanced payment technologies.
+                        - cell "+58%" [ref=f2928e941]:
+                          - generic [ref=f2928e943]: +58%
+                        - cell "368K" [ref=f2928e946]:
+                          - generic [ref=f2928e947]: 368K
+                        - cell "$115.3M" [ref=f2928e948]:
+                          - generic [ref=f2928e949]: $115.3M
+                        - cell "Venture Round" [ref=f2928e950]:
+                          - generic [ref=f2928e951]: Venture Round
+                        - cell "101-250" [ref=f2928e952]:
+                          - generic [ref=f2928e953]: 101-250
+                        - cell "Business Technology Food & Beverage" [ref=f2928e954]:
+                          - generic [ref=f2928e955]:
+                            - text: Business
+                            - text: Technology
+                            - text: Food & Beverage
+                          - link [ref=f2928e956]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/levelup
+                      - row "Life biosciences A biotechnology company dedicated to cellular rejuvenation through epigenetic restoration, aiming to reverse diseases associated with aging. Life Biosciences differentiates itself by focusing on improving both healthspan and lifespan through innovative scientific approaches. The company's work primarily benefits individuals seeking advanced treatments for age-related conditions and those interested in extending healthy living years. +1075% 1.9K $217.1M Series D 11-50 Health & Wellness Science Pharma" [ref=f2928e957]:
+                        - cell "Life biosciences A biotechnology company dedicated to cellular rejuvenation through epigenetic restoration, aiming to reverse diseases associated with aging. Life Biosciences differentiates itself by focusing on improving both healthspan and lifespan through innovative scientific approaches. The company's work primarily benefits individuals seeking advanced treatments for age-related conditions and those interested in extending healthy living years." [ref=f2928e958]:
+                          - generic [ref=f2928e959]:
+                            - img [ref=f2928e961]
+                            - generic [ref=f2928e962]:
+                              - generic [ref=f2928e963]: Life biosciences
+                              - generic [ref=f2928e964]: A biotechnology company dedicated to cellular rejuvenation through epigenetic restoration, aiming to reverse diseases associated with aging. Life Biosciences differentiates itself by focusing on improving both healthspan and lifespan through innovative scientific approaches. The company's work primarily benefits individuals seeking advanced treatments for age-related conditions and those interested in extending healthy living years.
+                        - cell "+1075%" [ref=f2928e965]:
+                          - generic [ref=f2928e967]: +1075%
+                        - cell "1.9K" [ref=f2928e970]:
+                          - generic [ref=f2928e971]: 1.9K
+                        - cell "$217.1M" [ref=f2928e972]:
+                          - generic [ref=f2928e973]: $217.1M
+                        - cell "Series D" [ref=f2928e974]:
+                          - generic [ref=f2928e975]: Series D
+                        - cell "11-50" [ref=f2928e976]:
+                          - generic [ref=f2928e977]: 11-50
+                        - cell "Health & Wellness Science Pharma" [ref=f2928e978]:
+                          - generic [ref=f2928e979]:
+                            - text: Health & Wellness
+                            - text: Science
+                            - text: Pharma
+                          - link [ref=f2928e980]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/life-biosciences
+                      - row "Lilt American company based in Emeryville, California, providing computer-assisted translation software employing artificial intelligence. Lilt differentiates itself by combining people, processes, and technology to ensure high-quality language translation services in more than 70 languages. The primary target demographic includes businesses and organizations seeking efficient and accurate translation solutions. +51% 74K $162.9M Undisclosed 251-500 Technology Product Startup" [ref=f2928e981]:
+                        - cell "Lilt American company based in Emeryville, California, providing computer-assisted translation software employing artificial intelligence. Lilt differentiates itself by combining people, processes, and technology to ensure high-quality language translation services in more than 70 languages. The primary target demographic includes businesses and organizations seeking efficient and accurate translation solutions." [ref=f2928e982]:
+                          - generic [ref=f2928e983]:
+                            - img [ref=f2928e985]
+                            - generic [ref=f2928e986]:
+                              - generic [ref=f2928e987]: Lilt
+                              - generic [ref=f2928e988]: American company based in Emeryville, California, providing computer-assisted translation software employing artificial intelligence. Lilt differentiates itself by combining people, processes, and technology to ensure high-quality language translation services in more than 70 languages. The primary target demographic includes businesses and organizations seeking efficient and accurate translation solutions.
+                        - cell "+51%" [ref=f2928e989]:
+                          - generic [ref=f2928e991]: +51%
+                        - cell "74K" [ref=f2928e994]:
+                          - generic [ref=f2928e995]: 74K
+                        - cell "$162.9M" [ref=f2928e996]:
+                          - generic [ref=f2928e997]: $162.9M
+                        - cell "Undisclosed" [ref=f2928e998]:
+                          - generic [ref=f2928e999]: Undisclosed
+                        - cell "251-500" [ref=f2928e1000]:
+                          - generic [ref=f2928e1001]: 251-500
+                        - cell "Technology Product Startup" [ref=f2928e1002]:
+                          - generic [ref=f2928e1003]:
+                            - text: Technology
+                            - text: Product
+                            - text: Startup
+                          - link [ref=f2928e1004]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lilt
+                      - row "Linksquares Computer software company that provides AI-powered contract management and analytics tools designed for in-house legal and finance teams. The platform offers features such as automated contract analysis, real-time reporting, and risk management, differentiating itself by leveraging artificial intelligence to streamline and enhance contract lifecycle management. The primary users of this software are in-house legal and finance professionals seeking to improve efficiency and accuracy in contract management processes. +700% 3.6K $161.4M Series C 251-500 Business Technology Software" [ref=f2928e1005]:
+                        - cell "Linksquares Computer software company that provides AI-powered contract management and analytics tools designed for in-house legal and finance teams. The platform offers features such as automated contract analysis, real-time reporting, and risk management, differentiating itself by leveraging artificial intelligence to streamline and enhance contract lifecycle management. The primary users of this software are in-house legal and finance professionals seeking to improve efficiency and accuracy in contract management processes." [ref=f2928e1006]:
+                          - generic [ref=f2928e1007]:
+                            - img [ref=f2928e1009]
+                            - generic [ref=f2928e1010]:
+                              - generic [ref=f2928e1011]: Linksquares
+                              - generic [ref=f2928e1012]: Computer software company that provides AI-powered contract management and analytics tools designed for in-house legal and finance teams. The platform offers features such as automated contract analysis, real-time reporting, and risk management, differentiating itself by leveraging artificial intelligence to streamline and enhance contract lifecycle management. The primary users of this software are in-house legal and finance professionals seeking to improve efficiency and accuracy in contract management processes.
+                        - cell "+700%" [ref=f2928e1013]:
+                          - generic [ref=f2928e1015]: +700%
+                        - cell "3.6K" [ref=f2928e1018]:
+                          - generic [ref=f2928e1019]: 3.6K
+                        - cell "$161.4M" [ref=f2928e1020]:
+                          - generic [ref=f2928e1021]: $161.4M
+                        - cell "Series C" [ref=f2928e1022]:
+                          - generic [ref=f2928e1023]: Series C
+                        - cell "251-500" [ref=f2928e1024]:
+                          - generic [ref=f2928e1025]: 251-500
+                        - cell "Business Technology Software" [ref=f2928e1026]:
+                          - generic [ref=f2928e1027]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2928e1028]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/linksquares
+                  - generic [ref=f2928e1029]:
+                    - link "Previous" [ref=f2928e1030] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m-alphabetical?page=10
+                      - generic [ref=f2928e1031]:
+                        - img [ref=f2928e1032]
+                        - generic [ref=f2928e1034]: Previous
+                    - generic [ref=f2928e1035]: Page 11 of 23
+                    - link "Next" [ref=f2928e1036] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m-alphabetical?page=12
+                      - generic [ref=f2928e1037]:
+                        - generic [ref=f2928e1038]: Next
+                        - img [ref=f2928e1039]
+              - contentinfo [ref=f2928e1041]:
+                - paragraph [ref=f2928e1042]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2927e39]:
+          - list "유용한 링크" [ref=f2927e41]:
+            - listitem [ref=f2927e42]:
+              - link "쿠키 설정" [ref=f2927e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2927e44]:
+              - link "법률 정보" [ref=f2927e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2927e46]:
+              - link "문의하기" [ref=f2927e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2927e48] [cursor=pointer]
+        - contentinfo [ref=f2927e53]:
+          - generic [ref=f2927e54]:
+            - generic [ref=f2927e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2927e56]
+              - paragraph [ref=f2927e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2927e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2927e59]:
+              - generic [ref=f2927e60]:
+                - paragraph [ref=f2927e61]: Semrush
+                - list [ref=f2927e62]:
+                  - listitem [ref=f2927e63]:
+                    - link "Semrush One" [ref=f2927e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2927e65]:
+                    - link "기능" [ref=f2927e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2927e67]:
+                    - link "가격" [ref=f2927e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2927e69]:
+                    - link "Semrush 비교" [ref=f2927e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2927e71]:
+                    - link "성공사례" [ref=f2927e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2927e73]:
+                    - link "통계 자료 및 수치" [ref=f2927e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2927e75]:
+                    - link "제휴 프로그램" [ref=f2927e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2927e77]:
+                - paragraph [ref=f2927e78]: 추가 도구
+                - list [ref=f2927e79]:
+                  - listitem [ref=f2927e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2927e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2927e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2927e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2927e84]:
+                    - link "엔터프라이즈 SI" [ref=f2927e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2927e86]:
+                    - link "Insights24" [ref=f2927e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2927e88]:
+                    - link "Mfour" [ref=f2927e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2927e90]:
+                    - link "App Center" [ref=f2927e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2927e92]:
+                    - link "상위 웹사이트" [ref=f2927e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2927e94]:
+                    - link "무료 도구" [ref=f2927e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2927e96]:
+                    - link "Sensor" [ref=f2927e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2927e98]:
+                - paragraph [ref=f2927e99]: 회사
+                - list [ref=f2927e100]:
+                  - listitem [ref=f2927e101]:
+                    - link "회사 정보" [ref=f2927e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2927e103]:
+                    - link "뉴스" [ref=f2927e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2927e105]:
+                    - link "지원 가능 직무" [ref=f2927e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2927e107]:
+                    - link "파트너" [ref=f2927e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2927e109]:
+                    - link "Semrush Select" [ref=f2927e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2927e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2927e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2927e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2927e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2927e115]:
+                    - link "문의하기" [ref=f2927e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2927e117]:
+                - generic [ref=f2927e118]:
+                  - paragraph [ref=f2927e119]: 지원
+                  - list [ref=f2927e120]:
+                    - listitem [ref=f2927e121]:
+                      - link "지식 베이스" [ref=f2927e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2927e123]:
+                      - link "아카데미" [ref=f2927e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2927e125]:
+                      - link "Semrush API" [ref=f2927e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2927e127]:
+                  - paragraph [ref=f2927e128]: 업계 뉴스
+                  - list [ref=f2927e129]:
+                    - listitem [ref=f2927e130]:
+                      - link "Semrush 블로그" [ref=f2927e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2927e132]:
+                      - link "웨비나" [ref=f2927e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2927e134]:
+                      - link "앰배서더 프로그램" [ref=f2927e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2927e136]:
+              - list [ref=f2927e137]:
+                - listitem [ref=f2927e138]:
+                  - link "Semrush linkedin" [ref=f2927e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2927e140]:
+                  - link "Semrush instagram" [ref=f2927e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2927e142]:
+                  - link "Semrush tiktok" [ref=f2927e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2927e144]:
+                  - link "Semrush youtube" [ref=f2927e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2927e146]:
+                  - link "Semrush facebook" [ref=f2927e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2927e148]:
+                  - link "Semrush twitter" [ref=f2927e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2927e150]:
+                - link "Adobe" [ref=f2927e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2927e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2927e154]:
+              - listitem [ref=f2927e155]:
+                - link "개인정보처리방침" [ref=f2927e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2927e157]:
+                - link "서비스 약관" [ref=f2927e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2927e159]:
+                - link "쿠키 설정" [ref=f2927e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2927e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2927e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2927e165] [cursor=pointer]:
+    - img [ref=f2927e167]
+    - generic:
+      - img

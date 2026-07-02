@@ -1,0 +1,820 @@
+- generic [active] [ref=f836e1]:
+  - generic [ref=f836e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f836e4]
+    - generic [ref=f836e5]:
+      - main [ref=f836e6]:
+        - generic [ref=f836e8]:
+          - generic [ref=f836e10]:
+            - generic [ref=f836e11]:
+              - link "Go to Semrush home" [ref=f836e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f836e13]
+              - navigation [ref=f836e15]:
+                - link "My apps" [ref=f836e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f836e18]: My apps
+                - link "Store" [ref=f836e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f836e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f836e22]:
+              - link "Exploding Topics" [ref=f836e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f836e25]: Exploding Topics
+            - generic [ref=f836e26]:
+              - link "User manual" [ref=f836e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f836e28]:
+                  - img
+                  - generic [ref=f836e29]: User manual
+              - button "Send feedback" [ref=f836e30] [cursor=pointer]:
+                - generic [ref=f836e31]:
+                  - img
+                  - generic [ref=f836e32]: Send feedback
+              - button "Open the app settings menu" [ref=f836e33] [cursor=pointer]:
+                - img [ref=f836e35]
+          - iframe [ref=f836e38]:
+            - generic [ref=f837e81]:
+              - generic [ref=f837e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f837e83]:
+                  - link [ref=f837e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f837e85]
+                  - link "Dashboard" [ref=f837e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f837e105]
+                    - generic [ref=f837e109]: Dashboard
+                  - link "Trend Tracking" [ref=f837e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f837e112]
+                    - generic [ref=f837e120]: Trend Tracking
+                  - link "Trends Database" [ref=f837e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f837e123]
+                    - generic [ref=f837e128]: Trends Database
+                    - img [ref=f837e129]
+                  - link "TikTok Insights BETA" [ref=f837e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f837e133]
+                    - generic [ref=f837e137]: TikTok Insights
+                    - generic [ref=f837e138]: BETA
+                  - link "Trend Analysis" [ref=f837e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f837e141]
+                    - generic [ref=f837e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f837e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f837e148]
+                    - generic [ref=f837e151]: Trending Startups
+                  - link "Trending Products" [ref=f837e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f837e154]
+                    - generic [ref=f837e161]: Trending Products
+                  - link "Meta Trends" [ref=f837e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f837e164]
+                    - generic [ref=f837e168]: Meta Trends
+                  - link "Reports Library" [ref=f837e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f837e171]
+                    - generic [ref=f837e178]: Reports Library
+                  - link "API Access" [ref=f837e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f837e181]
+                    - generic [ref=f837e185]: API Access
+              - generic [ref=f837e186]:
+                - generic [ref=f837e187]:
+                  - link "Database" [ref=f837e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f837e189]: /
+                  - generic [ref=f837e190]: Productivity
+                - generic [ref=f837e191]:
+                  - generic [ref=f837e192]: Productivity Topics
+                  - button "Export Trend Data to CSV" [ref=f837e194] [cursor=pointer]:
+                    - img [ref=f837e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f837e199]:
+                  - generic [ref=f837e200]:
+                    - generic [ref=f837e201]: Sort By
+                    - generic [ref=f837e206] [cursor=pointer]:
+                      - generic [ref=f837e207]: Growth
+                      - img [ref=f837e208]
+                  - generic [ref=f837e210]:
+                    - generic [ref=f837e211]: Timeframe
+                    - generic [ref=f837e216] [cursor=pointer]:
+                      - generic [ref=f837e217]: 5 years
+                      - img [ref=f837e218]
+                  - generic [ref=f837e220]:
+                    - generic [ref=f837e221]: Growth
+                    - generic [ref=f837e226] [cursor=pointer]:
+                      - generic [ref=f837e227]: exploding
+                      - img [ref=f837e228]
+                  - generic [ref=f837e230]:
+                    - generic [ref=f837e231]: Type
+                    - generic [ref=f837e236] [cursor=pointer]:
+                      - generic [ref=f837e237]: brands
+                      - img [ref=f837e238]
+                  - generic [ref=f837e240]:
+                    - generic [ref=f837e241]: Volatility
+                    - generic [ref=f837e246] [cursor=pointer]:
+                      - generic [ref=f837e247]: Volatile + Stable
+                      - img [ref=f837e248]
+                - generic [ref=f837e251]:
+                  - link "baymard 2.9K Volume +5000% Growth Research institute based in Copenhagen, Denmark, specializing in uncovering design issues that affect usability. The Baymard Institute provides state-of-the-art user experience research, guidelines, and performance measurements to improve UX on websites and digital platforms. It primarily serves UX designers, web developers, and businesses looking to enhance their digital user interfaces. Track Topic" [ref=f837e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/baymard
+                    - link "baymard 2.9K Volume +5000% Growth Research institute based in Copenhagen, Denmark, specializing in uncovering design issues that affect usability. The Baymard Institute provides state-of-the-art user experience research, guidelines, and performance measurements to improve UX on websites and digital platforms. It primarily serves UX designers, web developers, and businesses looking to enhance their digital user interfaces. Track Topic" [ref=f837e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/baymard
+                      - generic [ref=f837e255]:
+                        - generic [ref=f837e256]:
+                          - generic [ref=f837e258]: baymard
+                          - generic [ref=f837e261]:
+                            - generic [ref=f837e262]:
+                              - generic [ref=f837e263]: 2.9K
+                              - generic [ref=f837e264]: Volume
+                            - generic [ref=f837e265]:
+                              - generic [ref=f837e266]: +5000%
+                              - generic [ref=f837e267]: Growth
+                        - generic [ref=f837e271]:
+                          - generic [ref=f837e272]: Research institute based in Copenhagen, Denmark, specializing in uncovering design issues that affect usability. The Baymard Institute provides state-of-the-art user experience research, guidelines, and performance measurements to improve UX on websites and digital platforms. It primarily serves UX designers, web developers, and businesses looking to enhance their digital user interfaces.
+                          - generic [ref=f837e276]: Track Topic
+                  - link "Payhawk 27.1K Volume +4900% Growth Financial technology company that provides businesses with a platform for managing their expenses, payments, and financial operations. It offers solutions such as corporate cards, expense management, and invoice processing to help companies streamline their financial workflows and improve efficiency. The platform is designed for businesses seeking to simplify financial management by integrating various financial tools into a single platform. Track Topic" [ref=f837e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/payhawk-Ew4GoiPP
+                    - link "Payhawk 27.1K Volume +4900% Growth Financial technology company that provides businesses with a platform for managing their expenses, payments, and financial operations. It offers solutions such as corporate cards, expense management, and invoice processing to help companies streamline their financial workflows and improve efficiency. The platform is designed for businesses seeking to simplify financial management by integrating various financial tools into a single platform. Track Topic" [ref=f837e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/payhawk-Ew4GoiPP
+                      - generic [ref=f837e280]:
+                        - generic [ref=f837e281]:
+                          - generic [ref=f837e283]: Payhawk
+                          - generic [ref=f837e286]:
+                            - generic [ref=f837e287]:
+                              - generic [ref=f837e288]: 27.1K
+                              - generic [ref=f837e289]: Volume
+                            - generic [ref=f837e290]:
+                              - generic [ref=f837e291]: +4900%
+                              - generic [ref=f837e292]: Growth
+                        - generic [ref=f837e296]:
+                          - generic [ref=f837e297]: Financial technology company that provides businesses with a platform for managing their expenses, payments, and financial operations. It offers solutions such as corporate cards, expense management, and invoice processing to help companies streamline their financial workflows and improve efficiency. The platform is designed for businesses seeking to simplify financial management by integrating various financial tools into a single platform.
+                          - generic [ref=f837e301]: Track Topic
+                  - link "Rewind ai 5.4K Volume +4900% Growth Personalized artificial intelligence that operates in the background, capturing everything seen, said, or heard on a device. It compresses, transcribes, encrypts, and stores this data locally, ensuring user privacy and exclusive access. Rewind AI is beneficial for individuals seeking to summarize meetings, draft emails, and perform various tasks based on captured data. Track Topic" [ref=f837e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rewind-ai
+                    - link "Rewind ai 5.4K Volume +4900% Growth Personalized artificial intelligence that operates in the background, capturing everything seen, said, or heard on a device. It compresses, transcribes, encrypts, and stores this data locally, ensuring user privacy and exclusive access. Rewind AI is beneficial for individuals seeking to summarize meetings, draft emails, and perform various tasks based on captured data. Track Topic" [ref=f837e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rewind-ai
+                      - generic [ref=f837e305]:
+                        - generic [ref=f837e306]:
+                          - generic [ref=f837e308]: Rewind ai
+                          - generic [ref=f837e311]:
+                            - generic [ref=f837e312]:
+                              - generic [ref=f837e313]: 5.4K
+                              - generic [ref=f837e314]: Volume
+                            - generic [ref=f837e315]:
+                              - generic [ref=f837e316]: +4900%
+                              - generic [ref=f837e317]: Growth
+                        - generic [ref=f837e321]:
+                          - generic [ref=f837e322]: Personalized artificial intelligence that operates in the background, capturing everything seen, said, or heard on a device. It compresses, transcribes, encrypts, and stores this data locally, ensuring user privacy and exclusive access. Rewind AI is beneficial for individuals seeking to summarize meetings, draft emails, and perform various tasks based on captured data.
+                          - generic [ref=f837e326]: Track Topic
+                  - link "The Bot Company 2.9K Volume +4900% Growth Bot.co is a platform that enables businesses to create automated conversational agents for customer engagement, support, and workflow assistance. It differentiates itself by offering tools that allow companies to design, deploy, and manage AI-powered chat experiences without requiring extensive technical expertise. Its target audience includes customer support teams, sales organizations, and businesses seeking scalable, automated interaction channels. Track Topic" [ref=f837e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-bot-company
+                    - link "The Bot Company 2.9K Volume +4900% Growth Bot.co is a platform that enables businesses to create automated conversational agents for customer engagement, support, and workflow assistance. It differentiates itself by offering tools that allow companies to design, deploy, and manage AI-powered chat experiences without requiring extensive technical expertise. Its target audience includes customer support teams, sales organizations, and businesses seeking scalable, automated interaction channels. Track Topic" [ref=f837e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-bot-company
+                      - generic [ref=f837e330]:
+                        - generic [ref=f837e331]:
+                          - generic [ref=f837e333]: The Bot Company
+                          - generic [ref=f837e336]:
+                            - generic [ref=f837e337]:
+                              - generic [ref=f837e338]: 2.9K
+                              - generic [ref=f837e339]: Volume
+                            - generic [ref=f837e340]:
+                              - generic [ref=f837e341]: +4900%
+                              - generic [ref=f837e342]: Growth
+                        - generic [ref=f837e346]:
+                          - generic [ref=f837e347]: Bot.co is a platform that enables businesses to create automated conversational agents for customer engagement, support, and workflow assistance. It differentiates itself by offering tools that allow companies to design, deploy, and manage AI-powered chat experiences without requiring extensive technical expertise. Its target audience includes customer support teams, sales organizations, and businesses seeking scalable, automated interaction channels.
+                          - generic [ref=f837e351]: Track Topic
+                  - link "tableplus 550K Volume +4900% Growth Modern, native, and user-friendly GUI tool designed for managing relational databases. It supports various databases such as MySQL, PostgreSQL, SQLite, and Microsoft SQL, providing an intuitive graphical user interface to create, access, query, and edit multiple databases efficiently. TablePlus is ideal for database administrators, developers, and data analysts seeking a streamlined and efficient database management solution. Track Topic" [ref=f837e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tableplus
+                    - link "tableplus 550K Volume +4900% Growth Modern, native, and user-friendly GUI tool designed for managing relational databases. It supports various databases such as MySQL, PostgreSQL, SQLite, and Microsoft SQL, providing an intuitive graphical user interface to create, access, query, and edit multiple databases efficiently. TablePlus is ideal for database administrators, developers, and data analysts seeking a streamlined and efficient database management solution. Track Topic" [ref=f837e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tableplus
+                      - generic [ref=f837e355]:
+                        - generic [ref=f837e356]:
+                          - generic [ref=f837e358]: tableplus
+                          - generic [ref=f837e361]:
+                            - generic [ref=f837e362]:
+                              - generic [ref=f837e363]: 550K
+                              - generic [ref=f837e364]: Volume
+                            - generic [ref=f837e365]:
+                              - generic [ref=f837e366]: +4900%
+                              - generic [ref=f837e367]: Growth
+                        - generic [ref=f837e371]:
+                          - generic [ref=f837e372]: Modern, native, and user-friendly GUI tool designed for managing relational databases. It supports various databases such as MySQL, PostgreSQL, SQLite, and Microsoft SQL, providing an intuitive graphical user interface to create, access, query, and edit multiple databases efficiently. TablePlus is ideal for database administrators, developers, and data analysts seeking a streamlined and efficient database management solution.
+                          - generic [ref=f837e376]: Track Topic
+                  - link "Advice Revolution 30 Volume +4800% Growth Secure platform designed for financial advisors to digitally collect client information, thereby reducing the time and cost associated with delivering financial advice. It facilitates seamless data synchronization between the client portal and CRM systems such as Xplan and Worksorted, making the process more efficient and streamlined. The platform primarily benefits financial advisors and firms looking to enhance their client management and advisory processes. Track Topic" [ref=f837e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/advice-revolution
+                    - link "Advice Revolution 30 Volume +4800% Growth Secure platform designed for financial advisors to digitally collect client information, thereby reducing the time and cost associated with delivering financial advice. It facilitates seamless data synchronization between the client portal and CRM systems such as Xplan and Worksorted, making the process more efficient and streamlined. The platform primarily benefits financial advisors and firms looking to enhance their client management and advisory processes. Track Topic" [ref=f837e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/advice-revolution
+                      - generic [ref=f837e380]:
+                        - generic [ref=f837e381]:
+                          - generic [ref=f837e383]: Advice Revolution
+                          - generic [ref=f837e386]:
+                            - generic [ref=f837e387]:
+                              - generic [ref=f837e388]: "30"
+                              - generic [ref=f837e389]: Volume
+                            - generic [ref=f837e390]:
+                              - generic [ref=f837e391]: +4800%
+                              - generic [ref=f837e392]: Growth
+                        - generic [ref=f837e396]:
+                          - generic [ref=f837e397]: Secure platform designed for financial advisors to digitally collect client information, thereby reducing the time and cost associated with delivering financial advice. It facilitates seamless data synchronization between the client portal and CRM systems such as Xplan and Worksorted, making the process more efficient and streamlined. The platform primarily benefits financial advisors and firms looking to enhance their client management and advisory processes.
+                          - generic [ref=f837e401]: Track Topic
+                  - link "Landing ai 9.9K Volume +4800% Growth Company pioneering the Data-Centric AI movement, enabling businesses with limited data sets to leverage AI effectively. Their flagship product, LandingLens™, simplifies computer vision, making it accessible and user-friendly. The primary beneficiaries are companies looking to transition AI projects from proof-of-concept to full-scale production. Track Topic" [ref=f837e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/landing-ai
+                    - link "Landing ai 9.9K Volume +4800% Growth Company pioneering the Data-Centric AI movement, enabling businesses with limited data sets to leverage AI effectively. Their flagship product, LandingLens™, simplifies computer vision, making it accessible and user-friendly. The primary beneficiaries are companies looking to transition AI projects from proof-of-concept to full-scale production. Track Topic" [ref=f837e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/landing-ai
+                      - generic [ref=f837e405]:
+                        - generic [ref=f837e406]:
+                          - generic [ref=f837e408]: Landing ai
+                          - generic [ref=f837e411]:
+                            - generic [ref=f837e412]:
+                              - generic [ref=f837e413]: 9.9K
+                              - generic [ref=f837e414]: Volume
+                            - generic [ref=f837e415]:
+                              - generic [ref=f837e416]: +4800%
+                              - generic [ref=f837e417]: Growth
+                        - generic [ref=f837e421]:
+                          - generic [ref=f837e422]: Company pioneering the Data-Centric AI movement, enabling businesses with limited data sets to leverage AI effectively. Their flagship product, LandingLens™, simplifies computer vision, making it accessible and user-friendly. The primary beneficiaries are companies looking to transition AI projects from proof-of-concept to full-scale production.
+                          - generic [ref=f837e426]: Track Topic
+                  - link "Sales Source 210 Volume +4800% Growth Strategic Sales and Sales Operations advisory firm specializing in Enterprise B2B Technology Companies. Sales Source differentiates itself with over 50 years of combined experience in sales leadership and revenue operations, providing expert guidance to enhance sales strategies and operational efficiency. The firm primarily targets enterprise-level B2B technology companies seeking to optimize their sales processes and drive revenue growth. Track Topic" [ref=f837e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sales-source
+                    - link "Sales Source 210 Volume +4800% Growth Strategic Sales and Sales Operations advisory firm specializing in Enterprise B2B Technology Companies. Sales Source differentiates itself with over 50 years of combined experience in sales leadership and revenue operations, providing expert guidance to enhance sales strategies and operational efficiency. The firm primarily targets enterprise-level B2B technology companies seeking to optimize their sales processes and drive revenue growth. Track Topic" [ref=f837e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sales-source
+                      - generic [ref=f837e430]:
+                        - generic [ref=f837e431]:
+                          - generic [ref=f837e433]: Sales Source
+                          - generic [ref=f837e436]:
+                            - generic [ref=f837e437]:
+                              - generic [ref=f837e438]: "210"
+                              - generic [ref=f837e439]: Volume
+                            - generic [ref=f837e440]:
+                              - generic [ref=f837e441]: +4800%
+                              - generic [ref=f837e442]: Growth
+                        - generic [ref=f837e446]:
+                          - generic [ref=f837e447]: Strategic Sales and Sales Operations advisory firm specializing in Enterprise B2B Technology Companies. Sales Source differentiates itself with over 50 years of combined experience in sales leadership and revenue operations, providing expert guidance to enhance sales strategies and operational efficiency. The firm primarily targets enterprise-level B2B technology companies seeking to optimize their sales processes and drive revenue growth.
+                          - generic [ref=f837e451]: Track Topic
+                  - link "Boost AI 4.4K Volume +4600% Growth Norwegian software company specializing in enterprise-grade conversational AI, focusing on automating customer service with AI chat and voice bots. Founded in 2016, the company aims to hyper-personalize customer interactions and enhance efficiency through its self-learning AI platform, distinguishing itself with high-resolution rates in automated interactions. Boost AI primarily targets large enterprises seeking to improve customer service efficiency and personalization through advanced AI solutions. Track Topic" [ref=f837e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boost-ai
+                    - link "Boost AI 4.4K Volume +4600% Growth Norwegian software company specializing in enterprise-grade conversational AI, focusing on automating customer service with AI chat and voice bots. Founded in 2016, the company aims to hyper-personalize customer interactions and enhance efficiency through its self-learning AI platform, distinguishing itself with high-resolution rates in automated interactions. Boost AI primarily targets large enterprises seeking to improve customer service efficiency and personalization through advanced AI solutions. Track Topic" [ref=f837e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boost-ai
+                      - generic [ref=f837e455]:
+                        - generic [ref=f837e456]:
+                          - generic [ref=f837e458]: Boost AI
+                          - generic [ref=f837e461]:
+                            - generic [ref=f837e462]:
+                              - generic [ref=f837e463]: 4.4K
+                              - generic [ref=f837e464]: Volume
+                            - generic [ref=f837e465]:
+                              - generic [ref=f837e466]: +4600%
+                              - generic [ref=f837e467]: Growth
+                        - generic [ref=f837e471]:
+                          - generic [ref=f837e472]: Norwegian software company specializing in enterprise-grade conversational AI, focusing on automating customer service with AI chat and voice bots. Founded in 2016, the company aims to hyper-personalize customer interactions and enhance efficiency through its self-learning AI platform, distinguishing itself with high-resolution rates in automated interactions. Boost AI primarily targets large enterprises seeking to improve customer service efficiency and personalization through advanced AI solutions.
+                          - generic [ref=f837e476]: Track Topic
+                  - link "Wonderful ai 12.1K Volume +4500% Growth Company that assists leading enterprises in transforming their operations through artificial intelligence. Wonderful AI specializes in building, managing, and monitoring AI agents tailored for various use cases, providing businesses with customized AI solutions to enhance operational efficiency. The company's services are primarily targeted at large enterprises seeking to integrate advanced AI technologies into their business processes. Track Topic" [ref=f837e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wonderful-ai
+                    - link "Wonderful ai 12.1K Volume +4500% Growth Company that assists leading enterprises in transforming their operations through artificial intelligence. Wonderful AI specializes in building, managing, and monitoring AI agents tailored for various use cases, providing businesses with customized AI solutions to enhance operational efficiency. The company's services are primarily targeted at large enterprises seeking to integrate advanced AI technologies into their business processes. Track Topic" [ref=f837e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wonderful-ai
+                      - generic [ref=f837e480]:
+                        - generic [ref=f837e481]:
+                          - generic [ref=f837e483]: Wonderful ai
+                          - generic [ref=f837e486]:
+                            - generic [ref=f837e487]:
+                              - generic [ref=f837e488]: 12.1K
+                              - generic [ref=f837e489]: Volume
+                            - generic [ref=f837e490]:
+                              - generic [ref=f837e491]: +4500%
+                              - generic [ref=f837e492]: Growth
+                        - generic [ref=f837e496]:
+                          - generic [ref=f837e497]: Company that assists leading enterprises in transforming their operations through artificial intelligence. Wonderful AI specializes in building, managing, and monitoring AI agents tailored for various use cases, providing businesses with customized AI solutions to enhance operational efficiency. The company's services are primarily targeted at large enterprises seeking to integrate advanced AI technologies into their business processes.
+                          - generic [ref=f837e501]: Track Topic
+                  - link "Legora 165K Volume +4400% Growth AI-powered workspace designed to enhance collaboration between legal professionals and machine intelligence. Legora offers tools that streamline legal processes and improve efficiency, distinguishing itself by integrating advanced AI capabilities tailored for the legal industry. It primarily serves lawyers and legal firms seeking to optimize their workflow and leverage technology for better legal practice management. Track Topic" [ref=f837e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/legora-7NmPhwY5
+                    - link "Legora 165K Volume +4400% Growth AI-powered workspace designed to enhance collaboration between legal professionals and machine intelligence. Legora offers tools that streamline legal processes and improve efficiency, distinguishing itself by integrating advanced AI capabilities tailored for the legal industry. It primarily serves lawyers and legal firms seeking to optimize their workflow and leverage technology for better legal practice management. Track Topic" [ref=f837e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/legora-7NmPhwY5
+                      - generic [ref=f837e505]:
+                        - generic [ref=f837e506]:
+                          - generic [ref=f837e508]: Legora
+                          - generic [ref=f837e511]:
+                            - generic [ref=f837e512]:
+                              - generic [ref=f837e513]: 165K
+                              - generic [ref=f837e514]: Volume
+                            - generic [ref=f837e515]:
+                              - generic [ref=f837e516]: +4400%
+                              - generic [ref=f837e517]: Growth
+                        - generic [ref=f837e521]:
+                          - generic [ref=f837e522]: AI-powered workspace designed to enhance collaboration between legal professionals and machine intelligence. Legora offers tools that streamline legal processes and improve efficiency, distinguishing itself by integrating advanced AI capabilities tailored for the legal industry. It primarily serves lawyers and legal firms seeking to optimize their workflow and leverage technology for better legal practice management.
+                          - generic [ref=f837e526]: Track Topic
+                  - link "Writer ai 14.8K Volume +4400% Growth Writer is a full-stack generative AI platform designed to integrate AI capabilities into various business processes securely and efficiently. It offers features such as Palmyra large language models (LLMs), a Knowledge Graph for grounding AI in company data, AI guardrails to enforce guidelines, and an AI Studio for building AI applications without coding. Writer primarily serves enterprises seeking to enhance productivity and maintain control over their data and AI implementations. Track Topic" [ref=f837e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/writer-ai-zpNvxWta
+                    - link "Writer ai 14.8K Volume +4400% Growth Writer is a full-stack generative AI platform designed to integrate AI capabilities into various business processes securely and efficiently. It offers features such as Palmyra large language models (LLMs), a Knowledge Graph for grounding AI in company data, AI guardrails to enforce guidelines, and an AI Studio for building AI applications without coding. Writer primarily serves enterprises seeking to enhance productivity and maintain control over their data and AI implementations. Track Topic" [ref=f837e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/writer-ai-zpNvxWta
+                      - generic [ref=f837e530]:
+                        - generic [ref=f837e531]:
+                          - generic [ref=f837e533]: Writer ai
+                          - generic [ref=f837e536]:
+                            - generic [ref=f837e537]:
+                              - generic [ref=f837e538]: 14.8K
+                              - generic [ref=f837e539]: Volume
+                            - generic [ref=f837e540]:
+                              - generic [ref=f837e541]: +4400%
+                              - generic [ref=f837e542]: Growth
+                        - generic [ref=f837e546]:
+                          - generic [ref=f837e547]: Writer is a full-stack generative AI platform designed to integrate AI capabilities into various business processes securely and efficiently. It offers features such as Palmyra large language models (LLMs), a Knowledge Graph for grounding AI in company data, AI guardrails to enforce guidelines, and an AI Studio for building AI applications without coding. Writer primarily serves enterprises seeking to enhance productivity and maintain control over their data and AI implementations.
+                          - generic [ref=f837e551]: Track Topic
+                  - link "Serpapi 90.5K Volume +4200% Growth Real-time API that enables users to access Google search results efficiently. SerpApi manages proxies, solves captchas, and parses rich structured data, providing a comprehensive solution for building data sets, analyzing news trends, making predictions, and monitoring mentions through real-time news aggregator scraping. This API is particularly beneficial for developers, data analysts, and businesses requiring accurate and up-to-date search data for various applications. Track Topic" [ref=f837e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/serpapi
+                    - link "Serpapi 90.5K Volume +4200% Growth Real-time API that enables users to access Google search results efficiently. SerpApi manages proxies, solves captchas, and parses rich structured data, providing a comprehensive solution for building data sets, analyzing news trends, making predictions, and monitoring mentions through real-time news aggregator scraping. This API is particularly beneficial for developers, data analysts, and businesses requiring accurate and up-to-date search data for various applications. Track Topic" [ref=f837e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/serpapi
+                      - generic [ref=f837e555]:
+                        - generic [ref=f837e556]:
+                          - generic [ref=f837e558]: Serpapi
+                          - generic [ref=f837e561]:
+                            - generic [ref=f837e562]:
+                              - generic [ref=f837e563]: 90.5K
+                              - generic [ref=f837e564]: Volume
+                            - generic [ref=f837e565]:
+                              - generic [ref=f837e566]: +4200%
+                              - generic [ref=f837e567]: Growth
+                        - generic [ref=f837e571]:
+                          - generic [ref=f837e572]: Real-time API that enables users to access Google search results efficiently. SerpApi manages proxies, solves captchas, and parses rich structured data, providing a comprehensive solution for building data sets, analyzing news trends, making predictions, and monitoring mentions through real-time news aggregator scraping. This API is particularly beneficial for developers, data analysts, and businesses requiring accurate and up-to-date search data for various applications.
+                          - generic [ref=f837e576]: Track Topic
+                  - link "FORT Robotics 1.6K Volume +4100% Growth Company that provides solutions for autonomous and intelligent machines across various industries such as warehousing, construction, agriculture, and manufacturing. FORT Robotics is developing a unique safety and security platform for smart machines, aiming to accelerate development and reduce risks associated with robotics and autonomous systems, differentiating itself by focusing on safety and security in automation. The primary target demographic includes businesses and industries that utilize or are transitioning to autonomous and intelligent machine operations, seeking to enhance safety and efficiency. Track Topic" [ref=f837e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fort-robotics
+                    - link "FORT Robotics 1.6K Volume +4100% Growth Company that provides solutions for autonomous and intelligent machines across various industries such as warehousing, construction, agriculture, and manufacturing. FORT Robotics is developing a unique safety and security platform for smart machines, aiming to accelerate development and reduce risks associated with robotics and autonomous systems, differentiating itself by focusing on safety and security in automation. The primary target demographic includes businesses and industries that utilize or are transitioning to autonomous and intelligent machine operations, seeking to enhance safety and efficiency. Track Topic" [ref=f837e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fort-robotics
+                      - generic [ref=f837e580]:
+                        - generic [ref=f837e581]:
+                          - generic [ref=f837e583]: FORT Robotics
+                          - generic [ref=f837e586]:
+                            - generic [ref=f837e587]:
+                              - generic [ref=f837e588]: 1.6K
+                              - generic [ref=f837e589]: Volume
+                            - generic [ref=f837e590]:
+                              - generic [ref=f837e591]: +4100%
+                              - generic [ref=f837e592]: Growth
+                        - generic [ref=f837e596]:
+                          - generic [ref=f837e597]: Company that provides solutions for autonomous and intelligent machines across various industries such as warehousing, construction, agriculture, and manufacturing. FORT Robotics is developing a unique safety and security platform for smart machines, aiming to accelerate development and reduce risks associated with robotics and autonomous systems, differentiating itself by focusing on safety and security in automation. The primary target demographic includes businesses and industries that utilize or are transitioning to autonomous and intelligent machine operations, seeking to enhance safety and efficiency.
+                          - generic [ref=f837e601]: Track Topic
+                  - link "Quantum Metric 3.6K Volume +3900% Growth Digital analytics platform designed to streamline the tracking, assessment, and enhancement of key digital journeys. It focuses on understanding customer behavior and quantifying this data in a meaningful way, directly linking it to primary business goals. Quantum Metric is primarily targeted at businesses seeking to optimize their digital experiences and improve customer satisfaction. Track Topic" [ref=f837e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/quantum-metric
+                    - link "Quantum Metric 3.6K Volume +3900% Growth Digital analytics platform designed to streamline the tracking, assessment, and enhancement of key digital journeys. It focuses on understanding customer behavior and quantifying this data in a meaningful way, directly linking it to primary business goals. Quantum Metric is primarily targeted at businesses seeking to optimize their digital experiences and improve customer satisfaction. Track Topic" [ref=f837e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/quantum-metric
+                      - generic [ref=f837e605]:
+                        - generic [ref=f837e606]:
+                          - generic [ref=f837e608]: Quantum Metric
+                          - generic [ref=f837e611]:
+                            - generic [ref=f837e612]:
+                              - generic [ref=f837e613]: 3.6K
+                              - generic [ref=f837e614]: Volume
+                            - generic [ref=f837e615]:
+                              - generic [ref=f837e616]: +3900%
+                              - generic [ref=f837e617]: Growth
+                        - generic [ref=f837e621]:
+                          - generic [ref=f837e622]: Digital analytics platform designed to streamline the tracking, assessment, and enhancement of key digital journeys. It focuses on understanding customer behavior and quantifying this data in a meaningful way, directly linking it to primary business goals. Quantum Metric is primarily targeted at businesses seeking to optimize their digital experiences and improve customer satisfaction.
+                          - generic [ref=f837e626]: Track Topic
+                  - link "Visual electric 5.4K Volume +3800% Growth Image generator designed for designers to bring visual concepts to life. It offers tools and features that facilitate the creation of detailed and imaginative visuals, setting it apart from other image generators by focusing on the needs of professional designers. The primary users are graphic designers and creative professionals seeking to enhance their visual projects with innovative and high-quality imagery. Track Topic" [ref=f837e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/visual-electric-z82Xhgik
+                    - link "Visual electric 5.4K Volume +3800% Growth Image generator designed for designers to bring visual concepts to life. It offers tools and features that facilitate the creation of detailed and imaginative visuals, setting it apart from other image generators by focusing on the needs of professional designers. The primary users are graphic designers and creative professionals seeking to enhance their visual projects with innovative and high-quality imagery. Track Topic" [ref=f837e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/visual-electric-z82Xhgik
+                      - generic [ref=f837e630]:
+                        - generic [ref=f837e631]:
+                          - generic [ref=f837e633]: Visual electric
+                          - generic [ref=f837e636]:
+                            - generic [ref=f837e637]:
+                              - generic [ref=f837e638]: 5.4K
+                              - generic [ref=f837e639]: Volume
+                            - generic [ref=f837e640]:
+                              - generic [ref=f837e641]: +3800%
+                              - generic [ref=f837e642]: Growth
+                        - generic [ref=f837e646]:
+                          - generic [ref=f837e647]: Image generator designed for designers to bring visual concepts to life. It offers tools and features that facilitate the creation of detailed and imaginative visuals, setting it apart from other image generators by focusing on the needs of professional designers. The primary users are graphic designers and creative professionals seeking to enhance their visual projects with innovative and high-quality imagery.
+                          - generic [ref=f837e651]: Track Topic
+                  - link "Lily AI 18.1K Volume +3750% Growth Lily AI is a platform that leverages artificial intelligence to enhance e-commerce product discovery by generating customer-centric product descriptions and marketing content. By analyzing brand and customer data, it creates tailored, engaging copy that reflects current trends and consumer language, aiming to improve search engine optimization and conversion rates. Lily AI primarily serves retailers and brands seeking to optimize their online presence and connect more effectively with their target audiences. Track Topic" [ref=f837e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lily-ai
+                    - link "Lily AI 18.1K Volume +3750% Growth Lily AI is a platform that leverages artificial intelligence to enhance e-commerce product discovery by generating customer-centric product descriptions and marketing content. By analyzing brand and customer data, it creates tailored, engaging copy that reflects current trends and consumer language, aiming to improve search engine optimization and conversion rates. Lily AI primarily serves retailers and brands seeking to optimize their online presence and connect more effectively with their target audiences. Track Topic" [ref=f837e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lily-ai
+                      - generic [ref=f837e655]:
+                        - generic [ref=f837e656]:
+                          - generic [ref=f837e658]: Lily AI
+                          - generic [ref=f837e661]:
+                            - generic [ref=f837e662]:
+                              - generic [ref=f837e663]: 18.1K
+                              - generic [ref=f837e664]: Volume
+                            - generic [ref=f837e665]:
+                              - generic [ref=f837e666]: +3750%
+                              - generic [ref=f837e667]: Growth
+                        - generic [ref=f837e671]:
+                          - generic [ref=f837e672]: Lily AI is a platform that leverages artificial intelligence to enhance e-commerce product discovery by generating customer-centric product descriptions and marketing content. By analyzing brand and customer data, it creates tailored, engaging copy that reflects current trends and consumer language, aiming to improve search engine optimization and conversion rates. Lily AI primarily serves retailers and brands seeking to optimize their online presence and connect more effectively with their target audiences.
+                          - generic [ref=f837e676]: Track Topic
+                  - link "Vercel 2.74M Volume +3750% Growth Cloud platform designed for hosting static sites and serverless functions, enabling developers to deploy websites and web applications instantly. Known for its ease of use, performance, and integration with front-end frameworks like Next.js, Vercel offers features such as automatic deployments, serverless functions, and a global edge network for fast load times. It primarily targets developers and businesses seeking efficient, scalable, and low-maintenance hosting solutions for their web projects. Track Topic" [ref=f837e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vercel
+                    - link "Vercel 2.74M Volume +3750% Growth Cloud platform designed for hosting static sites and serverless functions, enabling developers to deploy websites and web applications instantly. Known for its ease of use, performance, and integration with front-end frameworks like Next.js, Vercel offers features such as automatic deployments, serverless functions, and a global edge network for fast load times. It primarily targets developers and businesses seeking efficient, scalable, and low-maintenance hosting solutions for their web projects. Track Topic" [ref=f837e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vercel
+                      - generic [ref=f837e680]:
+                        - generic [ref=f837e681]:
+                          - generic [ref=f837e683]: Vercel
+                          - generic [ref=f837e686]:
+                            - generic [ref=f837e687]:
+                              - generic [ref=f837e688]: 2.74M
+                              - generic [ref=f837e689]: Volume
+                            - generic [ref=f837e690]:
+                              - generic [ref=f837e691]: +3750%
+                              - generic [ref=f837e692]: Growth
+                        - generic [ref=f837e696]:
+                          - generic [ref=f837e697]: Cloud platform designed for hosting static sites and serverless functions, enabling developers to deploy websites and web applications instantly. Known for its ease of use, performance, and integration with front-end frameworks like Next.js, Vercel offers features such as automatic deployments, serverless functions, and a global edge network for fast load times. It primarily targets developers and businesses seeking efficient, scalable, and low-maintenance hosting solutions for their web projects.
+                          - generic [ref=f837e701]: Track Topic
+                  - link "Ubigi 90.5K Volume +3650% Growth Global provider of premium cellular connectivity services, offering affordable worldwide data plans for mobile devices and connected cars. Ubigi differentiates itself by providing seamless and reliable connectivity across various regions, ensuring users stay connected without incurring high roaming charges. The service is primarily targeted at frequent travelers, business professionals, and connected car users who require consistent and cost-effective mobile data solutions. Track Topic" [ref=f837e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ubigi
+                    - link "Ubigi 90.5K Volume +3650% Growth Global provider of premium cellular connectivity services, offering affordable worldwide data plans for mobile devices and connected cars. Ubigi differentiates itself by providing seamless and reliable connectivity across various regions, ensuring users stay connected without incurring high roaming charges. The service is primarily targeted at frequent travelers, business professionals, and connected car users who require consistent and cost-effective mobile data solutions. Track Topic" [ref=f837e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ubigi
+                      - generic [ref=f837e705]:
+                        - generic [ref=f837e706]:
+                          - generic [ref=f837e708]: Ubigi
+                          - generic [ref=f837e711]:
+                            - generic [ref=f837e712]:
+                              - generic [ref=f837e713]: 90.5K
+                              - generic [ref=f837e714]: Volume
+                            - generic [ref=f837e715]:
+                              - generic [ref=f837e716]: +3650%
+                              - generic [ref=f837e717]: Growth
+                        - generic [ref=f837e721]:
+                          - generic [ref=f837e722]: Global provider of premium cellular connectivity services, offering affordable worldwide data plans for mobile devices and connected cars. Ubigi differentiates itself by providing seamless and reliable connectivity across various regions, ensuring users stay connected without incurring high roaming charges. The service is primarily targeted at frequent travelers, business professionals, and connected car users who require consistent and cost-effective mobile data solutions.
+                          - generic [ref=f837e726]: Track Topic
+                  - link "Agencyanalytics 14.8K Volume +3600% Growth Marketing platform specifically designed for agencies, offering a brandable cloud-based reporting solution. It allows agencies to monitor and report on all of their clients' marketing campaigns in one place, aiming to save time, boost revenue, and impress clients through comprehensive analytics and reporting features. The platform is primarily targeted at marketing agencies seeking to streamline their reporting processes and enhance client satisfaction. Track Topic" [ref=f837e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/agencyanalytics
+                    - link "Agencyanalytics 14.8K Volume +3600% Growth Marketing platform specifically designed for agencies, offering a brandable cloud-based reporting solution. It allows agencies to monitor and report on all of their clients' marketing campaigns in one place, aiming to save time, boost revenue, and impress clients through comprehensive analytics and reporting features. The platform is primarily targeted at marketing agencies seeking to streamline their reporting processes and enhance client satisfaction. Track Topic" [ref=f837e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/agencyanalytics
+                      - generic [ref=f837e730]:
+                        - generic [ref=f837e731]:
+                          - generic [ref=f837e733]: Agencyanalytics
+                          - generic [ref=f837e736]:
+                            - generic [ref=f837e737]:
+                              - generic [ref=f837e738]: 14.8K
+                              - generic [ref=f837e739]: Volume
+                            - generic [ref=f837e740]:
+                              - generic [ref=f837e741]: +3600%
+                              - generic [ref=f837e742]: Growth
+                        - generic [ref=f837e746]:
+                          - generic [ref=f837e747]: Marketing platform specifically designed for agencies, offering a brandable cloud-based reporting solution. It allows agencies to monitor and report on all of their clients' marketing campaigns in one place, aiming to save time, boost revenue, and impress clients through comprehensive analytics and reporting features. The platform is primarily targeted at marketing agencies seeking to streamline their reporting processes and enhance client satisfaction.
+                          - generic [ref=f837e751]: Track Topic
+                  - link "Worth ai 1.3K Volume +3600% Growth Software company focused on transforming small business risk underwriting management and onboarding by removing human biases. Worth AI differentiates itself by using AI to enable inclusive financial underwriting, consolidating platforms to streamline operations, and emphasizing diversity and adaptability. The platform primarily targets small businesses seeking efficient and unbiased underwriting solutions. Track Topic" [ref=f837e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/worth-ai-C4xkaWZD
+                    - link "Worth ai 1.3K Volume +3600% Growth Software company focused on transforming small business risk underwriting management and onboarding by removing human biases. Worth AI differentiates itself by using AI to enable inclusive financial underwriting, consolidating platforms to streamline operations, and emphasizing diversity and adaptability. The platform primarily targets small businesses seeking efficient and unbiased underwriting solutions. Track Topic" [ref=f837e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/worth-ai-C4xkaWZD
+                      - generic [ref=f837e755]:
+                        - generic [ref=f837e756]:
+                          - generic [ref=f837e758]: Worth ai
+                          - generic [ref=f837e761]:
+                            - generic [ref=f837e762]:
+                              - generic [ref=f837e763]: 1.3K
+                              - generic [ref=f837e764]: Volume
+                            - generic [ref=f837e765]:
+                              - generic [ref=f837e766]: +3600%
+                              - generic [ref=f837e767]: Growth
+                        - generic [ref=f837e771]:
+                          - generic [ref=f837e772]: Software company focused on transforming small business risk underwriting management and onboarding by removing human biases. Worth AI differentiates itself by using AI to enable inclusive financial underwriting, consolidating platforms to streamline operations, and emphasizing diversity and adaptability. The platform primarily targets small businesses seeking efficient and unbiased underwriting solutions.
+                          - generic [ref=f837e776]: Track Topic
+                  - link "tiledb 1K Volume +3233% Growth Data management system that organizes data as multi-dimensional arrays, treating each array cell as a tuple containing attribute values. TileDB differentiates itself by supporting diverse data types and enabling efficient storage, retrieval, and analysis of large-scale, complex datasets. It is particularly beneficial for data scientists, researchers, and organizations dealing with high-dimensional data and requiring advanced data management capabilities. Track Topic" [ref=f837e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tiledb
+                    - link "tiledb 1K Volume +3233% Growth Data management system that organizes data as multi-dimensional arrays, treating each array cell as a tuple containing attribute values. TileDB differentiates itself by supporting diverse data types and enabling efficient storage, retrieval, and analysis of large-scale, complex datasets. It is particularly beneficial for data scientists, researchers, and organizations dealing with high-dimensional data and requiring advanced data management capabilities. Track Topic" [ref=f837e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tiledb
+                      - generic [ref=f837e780]:
+                        - generic [ref=f837e781]:
+                          - generic [ref=f837e783]: tiledb
+                          - generic [ref=f837e786]:
+                            - generic [ref=f837e787]:
+                              - generic [ref=f837e788]: 1K
+                              - generic [ref=f837e789]: Volume
+                            - generic [ref=f837e790]:
+                              - generic [ref=f837e791]: +3233%
+                              - generic [ref=f837e792]: Growth
+                        - generic [ref=f837e796]:
+                          - generic [ref=f837e797]: Data management system that organizes data as multi-dimensional arrays, treating each array cell as a tuple containing attribute values. TileDB differentiates itself by supporting diverse data types and enabling efficient storage, retrieval, and analysis of large-scale, complex datasets. It is particularly beneficial for data scientists, researchers, and organizations dealing with high-dimensional data and requiring advanced data management capabilities.
+                          - generic [ref=f837e801]: Track Topic
+                  - link "Green House Data 170 Volume +3200% Growth A data center and managed services provider headquartered in Cheyenne, Wyoming, United States. The company, now known as Lunavi, operates a campus with 45,000 square feet of data center space, offering a range of IT services including cloud hosting, colocation, and disaster recovery. Green House Data primarily serves businesses seeking reliable and scalable IT infrastructure solutions. Track Topic" [ref=f837e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/green-house-data
+                    - link "Green House Data 170 Volume +3200% Growth A data center and managed services provider headquartered in Cheyenne, Wyoming, United States. The company, now known as Lunavi, operates a campus with 45,000 square feet of data center space, offering a range of IT services including cloud hosting, colocation, and disaster recovery. Green House Data primarily serves businesses seeking reliable and scalable IT infrastructure solutions. Track Topic" [ref=f837e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/green-house-data
+                      - generic [ref=f837e805]:
+                        - generic [ref=f837e806]:
+                          - generic [ref=f837e808]: Green House Data
+                          - generic [ref=f837e811]:
+                            - generic [ref=f837e812]:
+                              - generic [ref=f837e813]: "170"
+                              - generic [ref=f837e814]: Volume
+                            - generic [ref=f837e815]:
+                              - generic [ref=f837e816]: +3200%
+                              - generic [ref=f837e817]: Growth
+                        - generic [ref=f837e821]:
+                          - generic [ref=f837e822]: A data center and managed services provider headquartered in Cheyenne, Wyoming, United States. The company, now known as Lunavi, operates a campus with 45,000 square feet of data center space, offering a range of IT services including cloud hosting, colocation, and disaster recovery. Green House Data primarily serves businesses seeking reliable and scalable IT infrastructure solutions.
+                          - generic [ref=f837e826]: Track Topic
+                  - link "Triple whale 27.1K Volume +3200% Growth Company focused on democratizing the latest advancements in AI and automation for e-commerce businesses. Triple Whale differentiates itself by transforming data into profitability, specifically targeting small and medium-sized enterprises. The primary beneficiaries of Triple Whale's services are e-commerce businesses looking to leverage AI and automation to enhance their operational efficiency and profitability. Track Topic" [ref=f837e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/triple-whale
+                    - link "Triple whale 27.1K Volume +3200% Growth Company focused on democratizing the latest advancements in AI and automation for e-commerce businesses. Triple Whale differentiates itself by transforming data into profitability, specifically targeting small and medium-sized enterprises. The primary beneficiaries of Triple Whale's services are e-commerce businesses looking to leverage AI and automation to enhance their operational efficiency and profitability. Track Topic" [ref=f837e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/triple-whale
+                      - generic [ref=f837e830]:
+                        - generic [ref=f837e831]:
+                          - generic [ref=f837e833]: Triple whale
+                          - generic [ref=f837e836]:
+                            - generic [ref=f837e837]:
+                              - generic [ref=f837e838]: 27.1K
+                              - generic [ref=f837e839]: Volume
+                            - generic [ref=f837e840]:
+                              - generic [ref=f837e841]: +3200%
+                              - generic [ref=f837e842]: Growth
+                        - generic [ref=f837e846]:
+                          - generic [ref=f837e847]: Company focused on democratizing the latest advancements in AI and automation for e-commerce businesses. Triple Whale differentiates itself by transforming data into profitability, specifically targeting small and medium-sized enterprises. The primary beneficiaries of Triple Whale's services are e-commerce businesses looking to leverage AI and automation to enhance their operational efficiency and profitability.
+                          - generic [ref=f837e851]: Track Topic
+                  - link "Attio 74K Volume +3100% Growth Software company based in London, England, specializing in a customizable and collaborative customer relationship management (CRM) tool. The CRM is data-driven and designed to support collaboration among users, offering features that enhance team productivity and data management. Attio primarily targets businesses and teams looking for a flexible and collaborative CRM solution to improve their customer relationship management processes. Track Topic" [ref=f837e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/attio
+                    - link "Attio 74K Volume +3100% Growth Software company based in London, England, specializing in a customizable and collaborative customer relationship management (CRM) tool. The CRM is data-driven and designed to support collaboration among users, offering features that enhance team productivity and data management. Attio primarily targets businesses and teams looking for a flexible and collaborative CRM solution to improve their customer relationship management processes. Track Topic" [ref=f837e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/attio
+                      - generic [ref=f837e855]:
+                        - generic [ref=f837e856]:
+                          - generic [ref=f837e858]: Attio
+                          - generic [ref=f837e861]:
+                            - generic [ref=f837e862]:
+                              - generic [ref=f837e863]: 74K
+                              - generic [ref=f837e864]: Volume
+                            - generic [ref=f837e865]:
+                              - generic [ref=f837e866]: +3100%
+                              - generic [ref=f837e867]: Growth
+                        - generic [ref=f837e871]:
+                          - generic [ref=f837e872]: Software company based in London, England, specializing in a customizable and collaborative customer relationship management (CRM) tool. The CRM is data-driven and designed to support collaboration among users, offering features that enhance team productivity and data management. Attio primarily targets businesses and teams looking for a flexible and collaborative CRM solution to improve their customer relationship management processes.
+                          - generic [ref=f837e876]: Track Topic
+                  - link "hightouch 300 Volume +3100% Growth Software company based in San Francisco, California, specializing in data activation by syncing data from any data warehouse into various SaaS tools. Hightouch differentiates itself by allowing companies to sync live data to their sales, marketing, and customer success tools with minimal engineering effort, using either SQL or a no-code audience builder. The primary target demographic includes businesses seeking to streamline their data integration processes and enhance the efficiency of their operational tools. Track Topic" [ref=f837e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hightouch
+                    - link "hightouch 300 Volume +3100% Growth Software company based in San Francisco, California, specializing in data activation by syncing data from any data warehouse into various SaaS tools. Hightouch differentiates itself by allowing companies to sync live data to their sales, marketing, and customer success tools with minimal engineering effort, using either SQL or a no-code audience builder. The primary target demographic includes businesses seeking to streamline their data integration processes and enhance the efficiency of their operational tools. Track Topic" [ref=f837e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hightouch
+                      - generic [ref=f837e880]:
+                        - generic [ref=f837e881]:
+                          - generic [ref=f837e883]: hightouch
+                          - generic [ref=f837e886]:
+                            - generic [ref=f837e887]:
+                              - generic [ref=f837e888]: "300"
+                              - generic [ref=f837e889]: Volume
+                            - generic [ref=f837e890]:
+                              - generic [ref=f837e891]: +3100%
+                              - generic [ref=f837e892]: Growth
+                        - generic [ref=f837e896]:
+                          - generic [ref=f837e897]: Software company based in San Francisco, California, specializing in data activation by syncing data from any data warehouse into various SaaS tools. Hightouch differentiates itself by allowing companies to sync live data to their sales, marketing, and customer success tools with minimal engineering effort, using either SQL or a no-code audience builder. The primary target demographic includes businesses seeking to streamline their data integration processes and enhance the efficiency of their operational tools.
+                          - generic [ref=f837e901]: Track Topic
+                  - link "Ayaneo 60.5K Volume +3000% Growth A brand founded in 2020 that specializes in portable gaming consoles. The company differentiates itself by combining high-performance hardware with a user-friendly interface, aiming to provide a seamless gaming experience on the go. Ayaneo primarily targets gamers who seek a portable yet powerful gaming solution. Track Topic" [ref=f837e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ayaneo
+                    - link "Ayaneo 60.5K Volume +3000% Growth A brand founded in 2020 that specializes in portable gaming consoles. The company differentiates itself by combining high-performance hardware with a user-friendly interface, aiming to provide a seamless gaming experience on the go. Ayaneo primarily targets gamers who seek a portable yet powerful gaming solution. Track Topic" [ref=f837e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ayaneo
+                      - generic [ref=f837e905]:
+                        - generic [ref=f837e906]:
+                          - generic [ref=f837e908]: Ayaneo
+                          - generic [ref=f837e911]:
+                            - generic [ref=f837e912]:
+                              - generic [ref=f837e913]: 60.5K
+                              - generic [ref=f837e914]: Volume
+                            - generic [ref=f837e915]:
+                              - generic [ref=f837e916]: +3000%
+                              - generic [ref=f837e917]: Growth
+                        - generic [ref=f837e921]:
+                          - generic [ref=f837e922]: A brand founded in 2020 that specializes in portable gaming consoles. The company differentiates itself by combining high-performance hardware with a user-friendly interface, aiming to provide a seamless gaming experience on the go. Ayaneo primarily targets gamers who seek a portable yet powerful gaming solution.
+                          - generic [ref=f837e926]: Track Topic
+                  - link "Databricks lakehouse 2.4K Volume +3000% Growth The Databricks Lakehouse is a data management architecture that combines the best features of data lakes and data warehouses. It provides a unified platform for data engineering, data science, and business analytics, offering scalability, high performance, and flexibility for various data types and workloads. This architecture is particularly beneficial for organizations that require seamless data integration, advanced analytics, and collaborative data processing environments. Track Topic" [ref=f837e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/databricks-lakehouse
+                    - link "Databricks lakehouse 2.4K Volume +3000% Growth The Databricks Lakehouse is a data management architecture that combines the best features of data lakes and data warehouses. It provides a unified platform for data engineering, data science, and business analytics, offering scalability, high performance, and flexibility for various data types and workloads. This architecture is particularly beneficial for organizations that require seamless data integration, advanced analytics, and collaborative data processing environments. Track Topic" [ref=f837e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/databricks-lakehouse
+                      - generic [ref=f837e930]:
+                        - generic [ref=f837e931]:
+                          - generic [ref=f837e933]: Databricks lakehouse
+                          - generic [ref=f837e936]:
+                            - generic [ref=f837e937]:
+                              - generic [ref=f837e938]: 2.4K
+                              - generic [ref=f837e939]: Volume
+                            - generic [ref=f837e940]:
+                              - generic [ref=f837e941]: +3000%
+                              - generic [ref=f837e942]: Growth
+                        - generic [ref=f837e946]:
+                          - generic [ref=f837e947]: The Databricks Lakehouse is a data management architecture that combines the best features of data lakes and data warehouses. It provides a unified platform for data engineering, data science, and business analytics, offering scalability, high performance, and flexibility for various data types and workloads. This architecture is particularly beneficial for organizations that require seamless data integration, advanced analytics, and collaborative data processing environments.
+                          - generic [ref=f837e951]: Track Topic
+                  - link "Proton drive 165K Volume +3000% Growth Proton is a privacy-focused technology company offering secure online services including email, cloud storage, VPN, and calendar solutions. Its products are distinguished by end-to-end encryption, zero-access architecture, and open-source transparency, aimed at maximizing user privacy and data protection. Proton primarily targets individuals, professionals, and organizations concerned with digital security, privacy rights, and secure communication. Track Topic" [ref=f837e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/proton-drive-MgA6uCY7
+                    - link "Proton drive 165K Volume +3000% Growth Proton is a privacy-focused technology company offering secure online services including email, cloud storage, VPN, and calendar solutions. Its products are distinguished by end-to-end encryption, zero-access architecture, and open-source transparency, aimed at maximizing user privacy and data protection. Proton primarily targets individuals, professionals, and organizations concerned with digital security, privacy rights, and secure communication. Track Topic" [ref=f837e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/proton-drive-MgA6uCY7
+                      - generic [ref=f837e955]:
+                        - generic [ref=f837e956]:
+                          - generic [ref=f837e958]: Proton drive
+                          - generic [ref=f837e961]:
+                            - generic [ref=f837e962]:
+                              - generic [ref=f837e963]: 165K
+                              - generic [ref=f837e964]: Volume
+                            - generic [ref=f837e965]:
+                              - generic [ref=f837e966]: +3000%
+                              - generic [ref=f837e967]: Growth
+                        - generic [ref=f837e971]:
+                          - generic [ref=f837e972]: Proton is a privacy-focused technology company offering secure online services including email, cloud storage, VPN, and calendar solutions. Its products are distinguished by end-to-end encryption, zero-access architecture, and open-source transparency, aimed at maximizing user privacy and data protection. Proton primarily targets individuals, professionals, and organizations concerned with digital security, privacy rights, and secure communication.
+                          - generic [ref=f837e976]: Track Topic
+                  - link "Smith ai 6.6K Volume +3000% Growth A company that provides virtual receptionist and customer engagement services. They offer services such as answering calls, scheduling appointments, and handling customer inquiries through phone, chat, and other communication channels. Their goal is to help businesses improve customer service and streamline operations by providing professional and efficient virtual receptionist services. Track Topic" [ref=f837e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smith-ai-i4rsLQkN
+                    - link "Smith ai 6.6K Volume +3000% Growth A company that provides virtual receptionist and customer engagement services. They offer services such as answering calls, scheduling appointments, and handling customer inquiries through phone, chat, and other communication channels. Their goal is to help businesses improve customer service and streamline operations by providing professional and efficient virtual receptionist services. Track Topic" [ref=f837e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smith-ai-i4rsLQkN
+                      - generic [ref=f837e980]:
+                        - generic [ref=f837e981]:
+                          - generic [ref=f837e983]: Smith ai
+                          - generic [ref=f837e986]:
+                            - generic [ref=f837e987]:
+                              - generic [ref=f837e988]: 6.6K
+                              - generic [ref=f837e989]: Volume
+                            - generic [ref=f837e990]:
+                              - generic [ref=f837e991]: +3000%
+                              - generic [ref=f837e992]: Growth
+                        - generic [ref=f837e996]:
+                          - generic [ref=f837e997]: A company that provides virtual receptionist and customer engagement services. They offer services such as answering calls, scheduling appointments, and handling customer inquiries through phone, chat, and other communication channels. Their goal is to help businesses improve customer service and streamline operations by providing professional and efficient virtual receptionist services.
+                          - generic [ref=f837e1001]: Track Topic
+                - generic [ref=f837e1003]:
+                  - link [ref=f837e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f837e1005]
+                  - link "1" [ref=f837e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-exploding-topics-by-growth?brands=true
+                  - link "2" [ref=f837e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-exploding-topics-by-growth?page=2&brands=true
+                  - generic [ref=f837e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f837e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-exploding-topics-by-growth?page=4&brands=true
+                  - link "5" [ref=f837e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-exploding-topics-by-growth?page=5&brands=true
+                  - link [ref=f837e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-exploding-topics-by-growth?page=4&brands=true
+                    - img [ref=f837e1013]
+              - contentinfo [ref=f837e1015]:
+                - paragraph [ref=f837e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f836e39]:
+          - list "유용한 링크" [ref=f836e41]:
+            - listitem [ref=f836e42]:
+              - link "쿠키 설정" [ref=f836e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f836e44]:
+              - link "법률 정보" [ref=f836e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f836e46]:
+              - link "문의하기" [ref=f836e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f836e48] [cursor=pointer]
+        - contentinfo [ref=f836e53]:
+          - generic [ref=f836e54]:
+            - generic [ref=f836e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f836e56]
+              - paragraph [ref=f836e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f836e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f836e59]:
+              - generic [ref=f836e60]:
+                - paragraph [ref=f836e61]: Semrush
+                - list [ref=f836e62]:
+                  - listitem [ref=f836e63]:
+                    - link "Semrush One" [ref=f836e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f836e65]:
+                    - link "기능" [ref=f836e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f836e67]:
+                    - link "가격" [ref=f836e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f836e69]:
+                    - link "Semrush 비교" [ref=f836e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f836e71]:
+                    - link "성공사례" [ref=f836e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f836e73]:
+                    - link "통계 자료 및 수치" [ref=f836e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f836e75]:
+                    - link "제휴 프로그램" [ref=f836e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f836e77]:
+                - paragraph [ref=f836e78]: 추가 도구
+                - list [ref=f836e79]:
+                  - listitem [ref=f836e80]:
+                    - link "엔터프라이즈 SEO" [ref=f836e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f836e82]:
+                    - link "엔터프라이즈 AIO" [ref=f836e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f836e84]:
+                    - link "엔터프라이즈 SI" [ref=f836e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f836e86]:
+                    - link "Insights24" [ref=f836e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f836e88]:
+                    - link "Mfour" [ref=f836e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f836e90]:
+                    - link "App Center" [ref=f836e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f836e92]:
+                    - link "상위 웹사이트" [ref=f836e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f836e94]:
+                    - link "무료 도구" [ref=f836e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f836e96]:
+                    - link "Sensor" [ref=f836e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f836e98]:
+                - paragraph [ref=f836e99]: 회사
+                - list [ref=f836e100]:
+                  - listitem [ref=f836e101]:
+                    - link "회사 정보" [ref=f836e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f836e103]:
+                    - link "뉴스" [ref=f836e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f836e105]:
+                    - link "지원 가능 직무" [ref=f836e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f836e107]:
+                    - link "파트너" [ref=f836e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f836e109]:
+                    - link "Semrush Select" [ref=f836e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f836e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f836e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f836e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f836e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f836e115]:
+                    - link "문의하기" [ref=f836e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f836e117]:
+                - generic [ref=f836e118]:
+                  - paragraph [ref=f836e119]: 지원
+                  - list [ref=f836e120]:
+                    - listitem [ref=f836e121]:
+                      - link "지식 베이스" [ref=f836e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f836e123]:
+                      - link "아카데미" [ref=f836e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f836e125]:
+                      - link "Semrush API" [ref=f836e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f836e127]:
+                  - paragraph [ref=f836e128]: 업계 뉴스
+                  - list [ref=f836e129]:
+                    - listitem [ref=f836e130]:
+                      - link "Semrush 블로그" [ref=f836e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f836e132]:
+                      - link "웨비나" [ref=f836e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f836e134]:
+                      - link "앰배서더 프로그램" [ref=f836e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f836e136]:
+              - list [ref=f836e137]:
+                - listitem [ref=f836e138]:
+                  - link "Semrush linkedin" [ref=f836e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f836e140]:
+                  - link "Semrush instagram" [ref=f836e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f836e142]:
+                  - link "Semrush tiktok" [ref=f836e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f836e144]:
+                  - link "Semrush youtube" [ref=f836e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f836e146]:
+                  - link "Semrush facebook" [ref=f836e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f836e148]:
+                  - link "Semrush twitter" [ref=f836e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f836e150]:
+                - link "Adobe" [ref=f836e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f836e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f836e154]:
+              - listitem [ref=f836e155]:
+                - link "개인정보처리방침" [ref=f836e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f836e157]:
+                - link "서비스 약관" [ref=f836e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f836e159]:
+                - link "쿠키 설정" [ref=f836e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f836e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f836e164]:
+    
+  - button "Open Intercom Messenger" [ref=f836e165] [cursor=pointer]:
+    - img [ref=f836e167]
+    - generic:
+      - img

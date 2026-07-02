@@ -1,0 +1,346 @@
+- generic [active] [ref=f2517e1]:
+  - generic [ref=f2517e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2517e4]
+    - generic [ref=f2517e5]:
+      - main [ref=f2517e6]:
+        - generic [ref=f2517e8]:
+          - generic [ref=f2517e10]:
+            - generic [ref=f2517e11]:
+              - link "Go to Semrush home" [ref=f2517e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2517e13]
+              - navigation [ref=f2517e15]:
+                - link "My apps" [ref=f2517e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2517e18]: My apps
+                - link "Store" [ref=f2517e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2517e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2517e22]:
+              - link "Exploding Topics" [ref=f2517e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2517e25]: Exploding Topics
+            - generic [ref=f2517e26]:
+              - link "User manual" [ref=f2517e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2517e28]:
+                  - img
+                  - generic [ref=f2517e29]: User manual
+              - button "Send feedback" [ref=f2517e30] [cursor=pointer]:
+                - generic [ref=f2517e31]:
+                  - img
+                  - generic [ref=f2517e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2517e33] [cursor=pointer]:
+                - img [ref=f2517e35]
+          - iframe [ref=f2517e38]:
+            - generic [ref=f2518e81]:
+              - generic [ref=f2518e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2518e83]:
+                  - link [ref=f2518e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2518e85]
+                  - link "Dashboard" [ref=f2518e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2518e105]
+                    - generic [ref=f2518e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2518e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2518e112]
+                    - generic [ref=f2518e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2518e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2518e123]
+                    - generic [ref=f2518e128]: Trends Database
+                    - img [ref=f2518e129]
+                  - link "TikTok Insights BETA" [ref=f2518e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2518e133]
+                    - generic [ref=f2518e137]: TikTok Insights
+                    - generic [ref=f2518e138]: BETA
+                  - link "Trend Analysis" [ref=f2518e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2518e141]
+                    - generic [ref=f2518e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2518e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2518e148]
+                    - generic [ref=f2518e151]: Trending Startups
+                  - link "Trending Products" [ref=f2518e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2518e154]
+                    - generic [ref=f2518e161]: Trending Products
+                  - link "Meta Trends" [ref=f2518e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2518e164]
+                    - generic [ref=f2518e168]: Meta Trends
+                  - link "Reports Library" [ref=f2518e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2518e171]
+                    - generic [ref=f2518e178]: Reports Library
+                  - link "API Access" [ref=f2518e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2518e181]
+                    - generic [ref=f2518e185]: API Access
+              - generic [ref=f2518e187]:
+                - generic [ref=f2518e188]: Trends Database
+                - generic [ref=f2518e189] [cursor=pointer]:
+                  - generic [ref=f2518e190]:
+                    - img [ref=f2518e191]
+                    - search [ref=f2518e195]:
+                      - textbox "Search Trends Database" [ref=f2518e196]
+                  - generic [ref=f2518e197]:
+                    - generic [ref=f2518e198]:
+                      - link "Business379,531" [ref=f2518e200]:
+                        - /url: https://semrush.com/app/exploding-topics/business-topics
+                        - generic [ref=f2518e201]:
+                          - img [ref=f2518e202]
+                          - generic [ref=f2518e206]: Business379,531
+                      - generic [ref=f2518e209]:
+                        - img [ref=f2518e210]
+                        - generic [ref=f2518e215]: Technology244,196
+                      - generic [ref=f2518e218]:
+                        - img [ref=f2518e219]
+                        - generic [ref=f2518e223]: Beauty125,851
+                      - generic [ref=f2518e226]:
+                        - img [ref=f2518e227]
+                        - generic [ref=f2518e230]: Health & Wellness323,064
+                      - generic [ref=f2518e233]:
+                        - img [ref=f2518e234]
+                        - generic [ref=f2518e240]: Home59,557
+                      - generic [ref=f2518e243]:
+                        - img [ref=f2518e244]
+                        - generic [ref=f2518e248]: Entertainment87,081
+                      - generic [ref=f2518e251]:
+                        - img [ref=f2518e252]
+                        - generic [ref=f2518e257]: Fashion50,612
+                      - generic [ref=f2518e260]:
+                        - img [ref=f2518e261]
+                        - generic [ref=f2518e264]: Finance68,081
+                      - generic [ref=f2518e267]:
+                        - img [ref=f2518e268]
+                        - generic [ref=f2518e273]: Food & Beverage98,738
+                      - generic [ref=f2518e276]:
+                        - img [ref=f2518e277]
+                        - generic [ref=f2518e283]: Industry159,231
+                      - generic [ref=f2518e286]:
+                        - img [ref=f2518e287]
+                        - generic [ref=f2518e292]: Lifestyle & Culture132,844
+                    - generic [ref=f2518e294]:
+                      - link "Retail136,483" [ref=f2518e295]:
+                        - /url: https://semrush.com/app/exploding-topics/retail-topics
+                        - generic [ref=f2518e296]:
+                          - img [ref=f2518e297]
+                          - generic [ref=f2518e305]: Retail136,483
+                      - link "Productivity100,633" [ref=f2518e306]:
+                        - /url: https://semrush.com/app/exploding-topics/productivity-topics
+                        - generic [ref=f2518e307]:
+                          - img [ref=f2518e308]
+                          - generic [ref=f2518e312]: Productivity100,633
+                      - link "Supply Chain & Logistics24,615" [ref=f2518e313]:
+                        - /url: https://semrush.com/app/exploding-topics/supply-chain-topics
+                        - generic [ref=f2518e314]:
+                          - img [ref=f2518e315]
+                          - generic [ref=f2518e321]: Supply Chain & Logistics24,615
+                      - link "Marketing37,916" [ref=f2518e322]:
+                        - /url: https://semrush.com/app/exploding-topics/marketing-topics
+                        - generic [ref=f2518e323]:
+                          - img [ref=f2518e324]
+                          - generic [ref=f2518e332]: Marketing37,916
+                      - link "Cybersecurity23,970" [ref=f2518e333]:
+                        - /url: https://semrush.com/app/exploding-topics/cybersecurity-topics
+                        - generic [ref=f2518e334]:
+                          - img [ref=f2518e335]
+                          - generic [ref=f2518e342]: Cybersecurity23,970
+                      - link "Human Resources14,704" [ref=f2518e343]:
+                        - /url: https://semrush.com/app/exploding-topics/hr-topics
+                        - generic [ref=f2518e344]:
+                          - img [ref=f2518e345]
+                          - generic [ref=f2518e351]: Human Resources14,704
+                      - link "Legal9,194" [ref=f2518e352]:
+                        - /url: https://semrush.com/app/exploding-topics/legal-topics
+                        - generic [ref=f2518e353]:
+                          - img [ref=f2518e354]
+                          - generic [ref=f2518e361]: Legal9,194
+                      - link "Real Estate9,845" [ref=f2518e362]:
+                        - /url: https://semrush.com/app/exploding-topics/real-estate-topics
+                        - generic [ref=f2518e363]:
+                          - img [ref=f2518e364]
+                          - generic [ref=f2518e369]: Real Estate9,845
+                      - link "Workplace22,171" [ref=f2518e370]:
+                        - /url: https://semrush.com/app/exploding-topics/workplace-topics
+                        - generic [ref=f2518e371]:
+                          - img [ref=f2518e372]
+                          - generic [ref=f2518e376]: Workplace22,171
+              - contentinfo [ref=f2518e377]:
+                - paragraph [ref=f2518e378]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2517e39]:
+          - list "유용한 링크" [ref=f2517e41]:
+            - listitem [ref=f2517e42]:
+              - link "쿠키 설정" [ref=f2517e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2517e44]:
+              - link "법률 정보" [ref=f2517e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2517e46]:
+              - link "문의하기" [ref=f2517e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2517e48] [cursor=pointer]
+        - contentinfo [ref=f2517e53]:
+          - generic [ref=f2517e54]:
+            - generic [ref=f2517e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2517e56]
+              - paragraph [ref=f2517e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2517e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2517e59]:
+              - generic [ref=f2517e60]:
+                - paragraph [ref=f2517e61]: Semrush
+                - list [ref=f2517e62]:
+                  - listitem [ref=f2517e63]:
+                    - link "Semrush One" [ref=f2517e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2517e65]:
+                    - link "기능" [ref=f2517e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2517e67]:
+                    - link "가격" [ref=f2517e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2517e69]:
+                    - link "Semrush 비교" [ref=f2517e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2517e71]:
+                    - link "성공사례" [ref=f2517e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2517e73]:
+                    - link "통계 자료 및 수치" [ref=f2517e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2517e75]:
+                    - link "제휴 프로그램" [ref=f2517e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2517e77]:
+                - paragraph [ref=f2517e78]: 추가 도구
+                - list [ref=f2517e79]:
+                  - listitem [ref=f2517e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2517e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2517e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2517e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2517e84]:
+                    - link "엔터프라이즈 SI" [ref=f2517e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2517e86]:
+                    - link "Insights24" [ref=f2517e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2517e88]:
+                    - link "Mfour" [ref=f2517e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2517e90]:
+                    - link "App Center" [ref=f2517e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2517e92]:
+                    - link "상위 웹사이트" [ref=f2517e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2517e94]:
+                    - link "무료 도구" [ref=f2517e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2517e96]:
+                    - link "Sensor" [ref=f2517e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2517e98]:
+                - paragraph [ref=f2517e99]: 회사
+                - list [ref=f2517e100]:
+                  - listitem [ref=f2517e101]:
+                    - link "회사 정보" [ref=f2517e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2517e103]:
+                    - link "뉴스" [ref=f2517e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2517e105]:
+                    - link "지원 가능 직무" [ref=f2517e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2517e107]:
+                    - link "파트너" [ref=f2517e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2517e109]:
+                    - link "Semrush Select" [ref=f2517e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2517e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2517e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2517e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2517e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2517e115]:
+                    - link "문의하기" [ref=f2517e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2517e117]:
+                - generic [ref=f2517e118]:
+                  - paragraph [ref=f2517e119]: 지원
+                  - list [ref=f2517e120]:
+                    - listitem [ref=f2517e121]:
+                      - link "지식 베이스" [ref=f2517e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2517e123]:
+                      - link "아카데미" [ref=f2517e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2517e125]:
+                      - link "Semrush API" [ref=f2517e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2517e127]:
+                  - paragraph [ref=f2517e128]: 업계 뉴스
+                  - list [ref=f2517e129]:
+                    - listitem [ref=f2517e130]:
+                      - link "Semrush 블로그" [ref=f2517e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2517e132]:
+                      - link "웨비나" [ref=f2517e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2517e134]:
+                      - link "앰배서더 프로그램" [ref=f2517e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2517e136]:
+              - list [ref=f2517e137]:
+                - listitem [ref=f2517e138]:
+                  - link "Semrush linkedin" [ref=f2517e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2517e140]:
+                  - link "Semrush instagram" [ref=f2517e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2517e142]:
+                  - link "Semrush tiktok" [ref=f2517e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2517e144]:
+                  - link "Semrush youtube" [ref=f2517e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2517e146]:
+                  - link "Semrush facebook" [ref=f2517e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2517e148]:
+                  - link "Semrush twitter" [ref=f2517e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2517e150]:
+                - link "Adobe" [ref=f2517e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2517e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2517e154]:
+              - listitem [ref=f2517e155]:
+                - link "개인정보처리방침" [ref=f2517e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2517e157]:
+                - link "서비스 약관" [ref=f2517e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2517e159]:
+                - link "쿠키 설정" [ref=f2517e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2517e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2517e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2517e165] [cursor=pointer]:
+    - img [ref=f2517e167]
+    - generic:
+      - img

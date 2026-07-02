@@ -1,0 +1,818 @@
+- generic [active] [ref=f99e1]:
+  - generic [ref=f99e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f99e4]
+    - generic [ref=f99e5]:
+      - main [ref=f99e6]:
+        - generic [ref=f99e8]:
+          - generic [ref=f99e10]:
+            - generic [ref=f99e11]:
+              - link "Go to Semrush home" [ref=f99e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f99e13]
+              - navigation [ref=f99e15]:
+                - link "My apps" [ref=f99e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f99e18]: My apps
+                - link "Store" [ref=f99e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f99e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f99e22]:
+              - link "Exploding Topics" [ref=f99e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f99e25]: Exploding Topics
+            - generic [ref=f99e26]:
+              - link "User manual" [ref=f99e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f99e28]:
+                  - img
+                  - generic [ref=f99e29]: User manual
+              - button "Send feedback" [ref=f99e30] [cursor=pointer]:
+                - generic [ref=f99e31]:
+                  - img
+                  - generic [ref=f99e32]: Send feedback
+              - button "Open the app settings menu" [ref=f99e33] [cursor=pointer]:
+                - img [ref=f99e35]
+          - iframe [ref=f99e38]:
+            - generic [ref=f100e81]:
+              - generic [ref=f100e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f100e83]:
+                  - link [ref=f100e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f100e85]
+                  - link "Dashboard" [ref=f100e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f100e105]
+                    - generic [ref=f100e109]: Dashboard
+                  - link "Trend Tracking" [ref=f100e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f100e112]
+                    - generic [ref=f100e120]: Trend Tracking
+                  - link "Trends Database" [ref=f100e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f100e123]
+                    - generic [ref=f100e128]: Trends Database
+                    - img [ref=f100e129]
+                  - link "TikTok Insights BETA" [ref=f100e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f100e133]
+                    - generic [ref=f100e137]: TikTok Insights
+                    - generic [ref=f100e138]: BETA
+                  - link "Trend Analysis" [ref=f100e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f100e141]
+                    - generic [ref=f100e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f100e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f100e148]
+                    - generic [ref=f100e151]: Trending Startups
+                  - link "Trending Products" [ref=f100e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f100e154]
+                    - generic [ref=f100e161]: Trending Products
+                  - link "Meta Trends" [ref=f100e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f100e164]
+                    - generic [ref=f100e168]: Meta Trends
+                  - link "Reports Library" [ref=f100e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f100e171]
+                    - generic [ref=f100e178]: Reports Library
+                  - link "API Access" [ref=f100e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f100e181]
+                    - generic [ref=f100e185]: API Access
+              - generic [ref=f100e186]:
+                - generic [ref=f100e187]:
+                  - link "Database" [ref=f100e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f100e189]: /
+                  - generic [ref=f100e190]: Business
+                - generic [ref=f100e191]:
+                  - generic [ref=f100e192]: Business Topics
+                  - button "Export Trend Data to CSV" [ref=f100e194] [cursor=pointer]:
+                    - img [ref=f100e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f100e199]:
+                  - generic [ref=f100e200]:
+                    - generic [ref=f100e201]: Sort By
+                    - generic [ref=f100e206] [cursor=pointer]:
+                      - generic [ref=f100e207]: Discovered Date
+                      - img [ref=f100e208]
+                  - generic [ref=f100e210]:
+                    - generic [ref=f100e211]: Timeframe
+                    - generic [ref=f100e216] [cursor=pointer]:
+                      - generic [ref=f100e217]: 5 years
+                      - img [ref=f100e218]
+                  - generic [ref=f100e220]:
+                    - generic [ref=f100e221]: Growth
+                    - generic [ref=f100e226] [cursor=pointer]:
+                      - generic [ref=f100e227]: regular
+                      - img [ref=f100e228]
+                  - generic [ref=f100e230]:
+                    - generic [ref=f100e231]: Type
+                    - generic [ref=f100e236] [cursor=pointer]:
+                      - generic [ref=f100e237]: non-brands
+                      - img [ref=f100e238]
+                  - generic [ref=f100e240]:
+                    - generic [ref=f100e241]: Volatility
+                    - generic [ref=f100e246] [cursor=pointer]:
+                      - generic [ref=f100e247]: Volatile + Stable
+                      - img [ref=f100e248]
+                - generic [ref=f100e251]:
+                  - link "Visor glasses 5.4K Volume +80% Growth High-tech eyewear featuring 4K micro OLED displays per eye, designed for virtual or augmented reality applications. These glasses offer a lightweight design, multiple screens, and a wide 100° field of view, providing an immersive visual experience. They are primarily targeted at tech enthusiasts, gamers, and professionals in fields requiring advanced visual displays. Track Topic" [ref=f100e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/visor-glasses
+                    - link "Visor glasses 5.4K Volume +80% Growth High-tech eyewear featuring 4K micro OLED displays per eye, designed for virtual or augmented reality applications. These glasses offer a lightweight design, multiple screens, and a wide 100° field of view, providing an immersive visual experience. They are primarily targeted at tech enthusiasts, gamers, and professionals in fields requiring advanced visual displays. Track Topic" [ref=f100e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/visor-glasses
+                      - generic [ref=f100e255]:
+                        - generic [ref=f100e256]:
+                          - generic [ref=f100e258]: Visor glasses
+                          - generic [ref=f100e261]:
+                            - generic [ref=f100e262]:
+                              - generic [ref=f100e263]: 5.4K
+                              - generic [ref=f100e264]: Volume
+                            - generic [ref=f100e265]:
+                              - generic [ref=f100e266]: +80%
+                              - generic [ref=f100e267]: Growth
+                        - generic [ref=f100e271]:
+                          - generic [ref=f100e272]: High-tech eyewear featuring 4K micro OLED displays per eye, designed for virtual or augmented reality applications. These glasses offer a lightweight design, multiple screens, and a wide 100° field of view, providing an immersive visual experience. They are primarily targeted at tech enthusiasts, gamers, and professionals in fields requiring advanced visual displays.
+                          - generic [ref=f100e276]: Track Topic
+                  - link "Sink organizer 4.4K Volume +77% Growth Tools and accessories designed to keep the area around and under the kitchen sink tidy and efficient. They come in various types, such as drying racks, sink caddies, sponge trays, under-sink shelves, pull-out drawers, and tension rods, each serving different purposes to enhance organization and accessibility. Sink organizers are beneficial for homeowners looking to maximize space, improve hygiene, and maintain a neat kitchen environment. Track Topic" [ref=f100e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sink-organizer
+                    - link "Sink organizer 4.4K Volume +77% Growth Tools and accessories designed to keep the area around and under the kitchen sink tidy and efficient. They come in various types, such as drying racks, sink caddies, sponge trays, under-sink shelves, pull-out drawers, and tension rods, each serving different purposes to enhance organization and accessibility. Sink organizers are beneficial for homeowners looking to maximize space, improve hygiene, and maintain a neat kitchen environment. Track Topic" [ref=f100e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sink-organizer
+                      - generic [ref=f100e280]:
+                        - generic [ref=f100e281]:
+                          - generic [ref=f100e283]: Sink organizer
+                          - generic [ref=f100e286]:
+                            - generic [ref=f100e287]:
+                              - generic [ref=f100e288]: 4.4K
+                              - generic [ref=f100e289]: Volume
+                            - generic [ref=f100e290]:
+                              - generic [ref=f100e291]: +77%
+                              - generic [ref=f100e292]: Growth
+                        - generic [ref=f100e296]:
+                          - generic [ref=f100e297]: Tools and accessories designed to keep the area around and under the kitchen sink tidy and efficient. They come in various types, such as drying racks, sink caddies, sponge trays, under-sink shelves, pull-out drawers, and tension rods, each serving different purposes to enhance organization and accessibility. Sink organizers are beneficial for homeowners looking to maximize space, improve hygiene, and maintain a neat kitchen environment.
+                          - generic [ref=f100e301]: Track Topic
+                  - link "Lip oil 110K Volume +322% Growth Cosmetic product designed to enhance the natural beauty of lips by providing a sheer wash of pigment and a glossy finish. It combines the benefits of a lip balm and a lip gloss, offering hydration and shine while subtly enhancing the lips' natural color. Lip oils are often used by individuals seeking a natural, healthy-looking pout with a hint of color. Track Topic" [ref=f100e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lip-oil-veiRBMPE
+                    - link "Lip oil 110K Volume +322% Growth Cosmetic product designed to enhance the natural beauty of lips by providing a sheer wash of pigment and a glossy finish. It combines the benefits of a lip balm and a lip gloss, offering hydration and shine while subtly enhancing the lips' natural color. Lip oils are often used by individuals seeking a natural, healthy-looking pout with a hint of color. Track Topic" [ref=f100e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lip-oil-veiRBMPE
+                      - generic [ref=f100e305]:
+                        - generic [ref=f100e306]:
+                          - generic [ref=f100e308]: Lip oil
+                          - generic [ref=f100e311]:
+                            - generic [ref=f100e312]:
+                              - generic [ref=f100e313]: 110K
+                              - generic [ref=f100e314]: Volume
+                            - generic [ref=f100e315]:
+                              - generic [ref=f100e316]: +322%
+                              - generic [ref=f100e317]: Growth
+                        - generic [ref=f100e321]:
+                          - generic [ref=f100e322]: Cosmetic product designed to enhance the natural beauty of lips by providing a sheer wash of pigment and a glossy finish. It combines the benefits of a lip balm and a lip gloss, offering hydration and shine while subtly enhancing the lips' natural color. Lip oils are often used by individuals seeking a natural, healthy-looking pout with a hint of color.
+                          - generic [ref=f100e326]: Track Topic
+                  - link "Lick mat 8.1K Volume +188% Growth A flat mat designed for dogs to lick repeatedly, often referred to as Lickimat. These mats are typically coated with ridges and brittles that encourage licking, promoting mental stimulation and slower eating habits. Lick mats are particularly beneficial for dog owners looking to reduce their pet's anxiety and boredom while promoting healthier eating behaviors. Track Topic" [ref=f100e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lick-mat-JKTMSkfY
+                    - link "Lick mat 8.1K Volume +188% Growth A flat mat designed for dogs to lick repeatedly, often referred to as Lickimat. These mats are typically coated with ridges and brittles that encourage licking, promoting mental stimulation and slower eating habits. Lick mats are particularly beneficial for dog owners looking to reduce their pet's anxiety and boredom while promoting healthier eating behaviors. Track Topic" [ref=f100e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lick-mat-JKTMSkfY
+                      - generic [ref=f100e330]:
+                        - generic [ref=f100e331]:
+                          - generic [ref=f100e333]: Lick mat
+                          - generic [ref=f100e336]:
+                            - generic [ref=f100e337]:
+                              - generic [ref=f100e338]: 8.1K
+                              - generic [ref=f100e339]: Volume
+                            - generic [ref=f100e340]:
+                              - generic [ref=f100e341]: +188%
+                              - generic [ref=f100e342]: Growth
+                        - generic [ref=f100e346]:
+                          - generic [ref=f100e347]: A flat mat designed for dogs to lick repeatedly, often referred to as Lickimat. These mats are typically coated with ridges and brittles that encourage licking, promoting mental stimulation and slower eating habits. Lick mats are particularly beneficial for dog owners looking to reduce their pet's anxiety and boredom while promoting healthier eating behaviors.
+                          - generic [ref=f100e351]: Track Topic
+                  - link "Ai video editing 22.2K Volume +3700% Growth AI video editing utilizes artificial intelligence to automate and enhance various aspects of the video editing process. These tools can perform tasks such as creating transcripts, managing color levels, adjusting audio, and removing unwanted pauses, thereby allowing editors to concentrate on storytelling and creative elements. AI video editing is particularly beneficial for professional video editors, content creators, and media production companies seeking to improve efficiency and quality in their workflows. Track Topic" [ref=f100e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-video-editing
+                    - link "Ai video editing 22.2K Volume +3700% Growth AI video editing utilizes artificial intelligence to automate and enhance various aspects of the video editing process. These tools can perform tasks such as creating transcripts, managing color levels, adjusting audio, and removing unwanted pauses, thereby allowing editors to concentrate on storytelling and creative elements. AI video editing is particularly beneficial for professional video editors, content creators, and media production companies seeking to improve efficiency and quality in their workflows. Track Topic" [ref=f100e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-video-editing
+                      - generic [ref=f100e355]:
+                        - generic [ref=f100e356]:
+                          - generic [ref=f100e358]: Ai video editing
+                          - generic [ref=f100e361]:
+                            - generic [ref=f100e362]:
+                              - generic [ref=f100e363]: 22.2K
+                              - generic [ref=f100e364]: Volume
+                            - generic [ref=f100e365]:
+                              - generic [ref=f100e366]: +3700%
+                              - generic [ref=f100e367]: Growth
+                        - generic [ref=f100e371]:
+                          - generic [ref=f100e372]: AI video editing utilizes artificial intelligence to automate and enhance various aspects of the video editing process. These tools can perform tasks such as creating transcripts, managing color levels, adjusting audio, and removing unwanted pauses, thereby allowing editors to concentrate on storytelling and creative elements. AI video editing is particularly beneficial for professional video editors, content creators, and media production companies seeking to improve efficiency and quality in their workflows.
+                          - generic [ref=f100e376]: Track Topic
+                  - link "Ai framework 5.4K Volume +3000% Growth Tool that simplifies the creation, testing, and deployment of AI applications. It provides a comprehensive development environment with debugging tools, testing harnesses, and data visualization capabilities, making it a significant time-saver in modern software development. AI frameworks are primarily used by data scientists, machine learning engineers, and software developers to streamline the development process and enhance productivity. Track Topic" [ref=f100e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-framework
+                    - link "Ai framework 5.4K Volume +3000% Growth Tool that simplifies the creation, testing, and deployment of AI applications. It provides a comprehensive development environment with debugging tools, testing harnesses, and data visualization capabilities, making it a significant time-saver in modern software development. AI frameworks are primarily used by data scientists, machine learning engineers, and software developers to streamline the development process and enhance productivity. Track Topic" [ref=f100e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-framework
+                      - generic [ref=f100e380]:
+                        - generic [ref=f100e381]:
+                          - generic [ref=f100e383]: Ai framework
+                          - generic [ref=f100e386]:
+                            - generic [ref=f100e387]:
+                              - generic [ref=f100e388]: 5.4K
+                              - generic [ref=f100e389]: Volume
+                            - generic [ref=f100e390]:
+                              - generic [ref=f100e391]: +3000%
+                              - generic [ref=f100e392]: Growth
+                        - generic [ref=f100e396]:
+                          - generic [ref=f100e397]: Tool that simplifies the creation, testing, and deployment of AI applications. It provides a comprehensive development environment with debugging tools, testing harnesses, and data visualization capabilities, making it a significant time-saver in modern software development. AI frameworks are primarily used by data scientists, machine learning engineers, and software developers to streamline the development process and enhance productivity.
+                          - generic [ref=f100e401]: Track Topic
+                  - link "Hybrid ai 2.4K Volume +2100% Growth Method that combines machine learning, which uses statistical models to analyze data, with symbolic AI, which is semantic-based and provides reasoning capabilities. This combination aims to leverage the strengths of both approaches to create more robust and versatile AI systems, enhancing their ability to understand and process complex information. Hybrid AI is particularly beneficial for industries requiring advanced data analysis and decision-making capabilities, such as healthcare, finance, and autonomous systems. Track Topic" [ref=f100e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hybrid-ai
+                    - link "Hybrid ai 2.4K Volume +2100% Growth Method that combines machine learning, which uses statistical models to analyze data, with symbolic AI, which is semantic-based and provides reasoning capabilities. This combination aims to leverage the strengths of both approaches to create more robust and versatile AI systems, enhancing their ability to understand and process complex information. Hybrid AI is particularly beneficial for industries requiring advanced data analysis and decision-making capabilities, such as healthcare, finance, and autonomous systems. Track Topic" [ref=f100e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hybrid-ai
+                      - generic [ref=f100e405]:
+                        - generic [ref=f100e406]:
+                          - generic [ref=f100e408]: Hybrid ai
+                          - generic [ref=f100e411]:
+                            - generic [ref=f100e412]:
+                              - generic [ref=f100e413]: 2.4K
+                              - generic [ref=f100e414]: Volume
+                            - generic [ref=f100e415]:
+                              - generic [ref=f100e416]: +2100%
+                              - generic [ref=f100e417]: Growth
+                        - generic [ref=f100e421]:
+                          - generic [ref=f100e422]: Method that combines machine learning, which uses statistical models to analyze data, with symbolic AI, which is semantic-based and provides reasoning capabilities. This combination aims to leverage the strengths of both approaches to create more robust and versatile AI systems, enhancing their ability to understand and process complex information. Hybrid AI is particularly beneficial for industries requiring advanced data analysis and decision-making capabilities, such as healthcare, finance, and autonomous systems.
+                          - generic [ref=f100e426]: Track Topic
+                  - link "AI hardware 2.9K Volume +2800% Growth Specialized computational devices and components designed to facilitate and accelerate the processing demands of artificial intelligence tasks. These include GPUs (Graphics Processing Units), TPUs (Tensor Processing Units), and NPUs (Neural Processing Units), which are essential for handling the intensive computations required by AI algorithms and software. AI hardware is primarily targeted at researchers, developers, and organizations involved in AI and machine learning projects, seeking to enhance performance and efficiency. Track Topic" [ref=f100e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-hardware
+                    - link "AI hardware 2.9K Volume +2800% Growth Specialized computational devices and components designed to facilitate and accelerate the processing demands of artificial intelligence tasks. These include GPUs (Graphics Processing Units), TPUs (Tensor Processing Units), and NPUs (Neural Processing Units), which are essential for handling the intensive computations required by AI algorithms and software. AI hardware is primarily targeted at researchers, developers, and organizations involved in AI and machine learning projects, seeking to enhance performance and efficiency. Track Topic" [ref=f100e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-hardware
+                      - generic [ref=f100e430]:
+                        - generic [ref=f100e431]:
+                          - generic [ref=f100e433]: AI hardware
+                          - generic [ref=f100e436]:
+                            - generic [ref=f100e437]:
+                              - generic [ref=f100e438]: 2.9K
+                              - generic [ref=f100e439]: Volume
+                            - generic [ref=f100e440]:
+                              - generic [ref=f100e441]: +2800%
+                              - generic [ref=f100e442]: Growth
+                        - generic [ref=f100e446]:
+                          - generic [ref=f100e447]: Specialized computational devices and components designed to facilitate and accelerate the processing demands of artificial intelligence tasks. These include GPUs (Graphics Processing Units), TPUs (Tensor Processing Units), and NPUs (Neural Processing Units), which are essential for handling the intensive computations required by AI algorithms and software. AI hardware is primarily targeted at researchers, developers, and organizations involved in AI and machine learning projects, seeking to enhance performance and efficiency.
+                          - generic [ref=f100e451]: Track Topic
+                  - link "Private llm 2.9K Volume +2400% Growth Customized language model tailored for specific organizational needs, ensuring data integrity and confidentiality for regulatory compliance. These models offer enhanced performance and efficiency due to dedicated resources and tailored training data, making them suitable for specialized applications. Private LLMs are primarily targeted at organizations requiring high levels of data security and compliance, such as financial institutions, healthcare providers, and government agencies. Track Topic" [ref=f100e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/private-llm
+                    - link "Private llm 2.9K Volume +2400% Growth Customized language model tailored for specific organizational needs, ensuring data integrity and confidentiality for regulatory compliance. These models offer enhanced performance and efficiency due to dedicated resources and tailored training data, making them suitable for specialized applications. Private LLMs are primarily targeted at organizations requiring high levels of data security and compliance, such as financial institutions, healthcare providers, and government agencies. Track Topic" [ref=f100e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/private-llm
+                      - generic [ref=f100e455]:
+                        - generic [ref=f100e456]:
+                          - generic [ref=f100e458]: Private llm
+                          - generic [ref=f100e461]:
+                            - generic [ref=f100e462]:
+                              - generic [ref=f100e463]: 2.9K
+                              - generic [ref=f100e464]: Volume
+                            - generic [ref=f100e465]:
+                              - generic [ref=f100e466]: +2400%
+                              - generic [ref=f100e467]: Growth
+                        - generic [ref=f100e471]:
+                          - generic [ref=f100e472]: Customized language model tailored for specific organizational needs, ensuring data integrity and confidentiality for regulatory compliance. These models offer enhanced performance and efficiency due to dedicated resources and tailored training data, making them suitable for specialized applications. Private LLMs are primarily targeted at organizations requiring high levels of data security and compliance, such as financial institutions, healthcare providers, and government agencies.
+                          - generic [ref=f100e476]: Track Topic
+                  - link "LLM App 1K Volume +2600% Growth The LLM App by Pathway enables users to create dynamic, real-time applications utilizing large language models. It offers resources and guides to assist users in developing AI-driven applications capable of performing various natural language processing tasks, setting it apart with its focus on real-time capabilities. This app is particularly beneficial for developers and businesses looking to integrate advanced NLP functionalities into their applications. Track Topic" [ref=f100e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/llm-app
+                    - link "LLM App 1K Volume +2600% Growth The LLM App by Pathway enables users to create dynamic, real-time applications utilizing large language models. It offers resources and guides to assist users in developing AI-driven applications capable of performing various natural language processing tasks, setting it apart with its focus on real-time capabilities. This app is particularly beneficial for developers and businesses looking to integrate advanced NLP functionalities into their applications. Track Topic" [ref=f100e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/llm-app
+                      - generic [ref=f100e480]:
+                        - generic [ref=f100e481]:
+                          - generic [ref=f100e483]: LLM App
+                          - generic [ref=f100e486]:
+                            - generic [ref=f100e487]:
+                              - generic [ref=f100e488]: 1K
+                              - generic [ref=f100e489]: Volume
+                            - generic [ref=f100e490]:
+                              - generic [ref=f100e491]: +2600%
+                              - generic [ref=f100e492]: Growth
+                        - generic [ref=f100e496]:
+                          - generic [ref=f100e497]: The LLM App by Pathway enables users to create dynamic, real-time applications utilizing large language models. It offers resources and guides to assist users in developing AI-driven applications capable of performing various natural language processing tasks, setting it apart with its focus on real-time capabilities. This app is particularly beneficial for developers and businesses looking to integrate advanced NLP functionalities into their applications.
+                          - generic [ref=f100e501]: Track Topic
+                  - link "Ai strategy 5.4K Volume +3300% Growth Strategic approach that involves developing a clear vision for the use of artificial intelligence within an organization. It includes identifying and prioritizing AI use cases, ensuring enabling factors such as data and technology infrastructure are in place, implementing ethical principles, and establishing governance structures. AI strategy is essential for organizations aiming to leverage AI for competitive advantage, operational efficiency, and innovation. Track Topic" [ref=f100e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-strategy
+                    - link "Ai strategy 5.4K Volume +3300% Growth Strategic approach that involves developing a clear vision for the use of artificial intelligence within an organization. It includes identifying and prioritizing AI use cases, ensuring enabling factors such as data and technology infrastructure are in place, implementing ethical principles, and establishing governance structures. AI strategy is essential for organizations aiming to leverage AI for competitive advantage, operational efficiency, and innovation. Track Topic" [ref=f100e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-strategy
+                      - generic [ref=f100e505]:
+                        - generic [ref=f100e506]:
+                          - generic [ref=f100e508]: Ai strategy
+                          - generic [ref=f100e511]:
+                            - generic [ref=f100e512]:
+                              - generic [ref=f100e513]: 5.4K
+                              - generic [ref=f100e514]: Volume
+                            - generic [ref=f100e515]:
+                              - generic [ref=f100e516]: +3300%
+                              - generic [ref=f100e517]: Growth
+                        - generic [ref=f100e521]:
+                          - generic [ref=f100e522]: Strategic approach that involves developing a clear vision for the use of artificial intelligence within an organization. It includes identifying and prioritizing AI use cases, ensuring enabling factors such as data and technology infrastructure are in place, implementing ethical principles, and establishing governance structures. AI strategy is essential for organizations aiming to leverage AI for competitive advantage, operational efficiency, and innovation.
+                          - generic [ref=f100e526]: Track Topic
+                  - link "Ai links 4.4K Volume +2300% Growth Referring to a Chrome extension, AI Quick Links provides a collection of AI tools readily available for users. It enhances productivity by offering easy access to these tools directly from a new tab, eliminating the need for extensive searching. This extension is free to use, making AI tools more accessible to a wider audience. Track Topic" [ref=f100e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-links
+                    - link "Ai links 4.4K Volume +2300% Growth Referring to a Chrome extension, AI Quick Links provides a collection of AI tools readily available for users. It enhances productivity by offering easy access to these tools directly from a new tab, eliminating the need for extensive searching. This extension is free to use, making AI tools more accessible to a wider audience. Track Topic" [ref=f100e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-links
+                      - generic [ref=f100e530]:
+                        - generic [ref=f100e531]:
+                          - generic [ref=f100e533]: Ai links
+                          - generic [ref=f100e536]:
+                            - generic [ref=f100e537]:
+                              - generic [ref=f100e538]: 4.4K
+                              - generic [ref=f100e539]: Volume
+                            - generic [ref=f100e540]:
+                              - generic [ref=f100e541]: +2300%
+                              - generic [ref=f100e542]: Growth
+                        - generic [ref=f100e546]:
+                          - generic [ref=f100e547]: Referring to a Chrome extension, AI Quick Links provides a collection of AI tools readily available for users. It enhances productivity by offering easy access to these tools directly from a new tab, eliminating the need for extensive searching. This extension is free to use, making AI tools more accessible to a wider audience.
+                          - generic [ref=f100e551]: Track Topic
+                  - link "Dog ai images 480 Volume +1800% Growth Images of dogs that are generated, analyzed, or manipulated using artificial intelligence technologies. These images can be created to appear realistic, used to recognize and classify dog breeds, predict dog behaviors, or enhance and edit existing dog images through AI models. Dog AI images are particularly useful for researchers, pet owners, and developers working on pet-related applications and technologies. Track Topic" [ref=f100e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dog-ai-images
+                    - link "Dog ai images 480 Volume +1800% Growth Images of dogs that are generated, analyzed, or manipulated using artificial intelligence technologies. These images can be created to appear realistic, used to recognize and classify dog breeds, predict dog behaviors, or enhance and edit existing dog images through AI models. Dog AI images are particularly useful for researchers, pet owners, and developers working on pet-related applications and technologies. Track Topic" [ref=f100e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dog-ai-images
+                      - generic [ref=f100e555]:
+                        - generic [ref=f100e556]:
+                          - generic [ref=f100e558]: Dog ai images
+                          - generic [ref=f100e561]:
+                            - generic [ref=f100e562]:
+                              - generic [ref=f100e563]: "480"
+                              - generic [ref=f100e564]: Volume
+                            - generic [ref=f100e565]:
+                              - generic [ref=f100e566]: +1800%
+                              - generic [ref=f100e567]: Growth
+                        - generic [ref=f100e571]:
+                          - generic [ref=f100e572]: Images of dogs that are generated, analyzed, or manipulated using artificial intelligence technologies. These images can be created to appear realistic, used to recognize and classify dog breeds, predict dog behaviors, or enhance and edit existing dog images through AI models. Dog AI images are particularly useful for researchers, pet owners, and developers working on pet-related applications and technologies.
+                          - generic [ref=f100e576]: Track Topic
+                  - link "Wall panelling 673K Volume +76% Growth Decorative and functional covering for walls that can hide rough surfaces like stone, concrete, or brick-and-mortar. Wall panelling offers practical benefits such as easier cleaning, repair, or replacement compared to exposed drywall, and can also provide extra insulation, damage protection, and noise reduction. It is particularly beneficial for homeowners and interior designers looking to enhance the aesthetic and functional aspects of interior spaces. Track Topic" [ref=f100e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wall-panelling-1
+                    - link "Wall panelling 673K Volume +76% Growth Decorative and functional covering for walls that can hide rough surfaces like stone, concrete, or brick-and-mortar. Wall panelling offers practical benefits such as easier cleaning, repair, or replacement compared to exposed drywall, and can also provide extra insulation, damage protection, and noise reduction. It is particularly beneficial for homeowners and interior designers looking to enhance the aesthetic and functional aspects of interior spaces. Track Topic" [ref=f100e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wall-panelling-1
+                      - generic [ref=f100e580]:
+                        - generic [ref=f100e581]:
+                          - generic [ref=f100e583]: Wall panelling
+                          - generic [ref=f100e586]:
+                            - generic [ref=f100e587]:
+                              - generic [ref=f100e588]: 673K
+                              - generic [ref=f100e589]: Volume
+                            - generic [ref=f100e590]:
+                              - generic [ref=f100e591]: +76%
+                              - generic [ref=f100e592]: Growth
+                        - generic [ref=f100e596]:
+                          - generic [ref=f100e597]: Decorative and functional covering for walls that can hide rough surfaces like stone, concrete, or brick-and-mortar. Wall panelling offers practical benefits such as easier cleaning, repair, or replacement compared to exposed drywall, and can also provide extra insulation, damage protection, and noise reduction. It is particularly beneficial for homeowners and interior designers looking to enhance the aesthetic and functional aspects of interior spaces.
+                          - generic [ref=f100e601]: Track Topic
+                  - link "Ai agent 301K Volume +3700% Growth Software entities that perform tasks autonomously or semi-autonomously on behalf of a user or another program. AI agents can be used in various applications, such as virtual assistants, customer service bots, and recommendation systems, utilizing machine learning, natural language processing, and other AI techniques to understand and respond to user inputs. They are beneficial for businesses and individuals seeking to automate repetitive tasks, enhance user interactions, and provide personalized experiences. Track Topic" [ref=f100e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-agent
+                    - link "Ai agent 301K Volume +3700% Growth Software entities that perform tasks autonomously or semi-autonomously on behalf of a user or another program. AI agents can be used in various applications, such as virtual assistants, customer service bots, and recommendation systems, utilizing machine learning, natural language processing, and other AI techniques to understand and respond to user inputs. They are beneficial for businesses and individuals seeking to automate repetitive tasks, enhance user interactions, and provide personalized experiences. Track Topic" [ref=f100e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-agent
+                      - generic [ref=f100e605]:
+                        - generic [ref=f100e606]:
+                          - generic [ref=f100e608]: Ai agent
+                          - generic [ref=f100e611]:
+                            - generic [ref=f100e612]:
+                              - generic [ref=f100e613]: 301K
+                              - generic [ref=f100e614]: Volume
+                            - generic [ref=f100e615]:
+                              - generic [ref=f100e616]: +3700%
+                              - generic [ref=f100e617]: Growth
+                        - generic [ref=f100e621]:
+                          - generic [ref=f100e622]: Software entities that perform tasks autonomously or semi-autonomously on behalf of a user or another program. AI agents can be used in various applications, such as virtual assistants, customer service bots, and recommendation systems, utilizing machine learning, natural language processing, and other AI techniques to understand and respond to user inputs. They are beneficial for businesses and individuals seeking to automate repetitive tasks, enhance user interactions, and provide personalized experiences.
+                          - generic [ref=f100e626]: Track Topic
+                  - link "Ai interference 0-100 Volume +2200% Growth Process of using a trained AI model to make predictions or decisions based on new data. AI inference is crucial for deploying AI systems in real-world applications, as it allows the model to apply learned patterns to new, unseen data, thereby providing actionable insights or automating tasks. This process is particularly beneficial for industries such as healthcare, finance, and retail, where data-driven decision-making is essential. Track Topic" [ref=f100e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-interference
+                    - link "Ai interference 0-100 Volume +2200% Growth Process of using a trained AI model to make predictions or decisions based on new data. AI inference is crucial for deploying AI systems in real-world applications, as it allows the model to apply learned patterns to new, unseen data, thereby providing actionable insights or automating tasks. This process is particularly beneficial for industries such as healthcare, finance, and retail, where data-driven decision-making is essential. Track Topic" [ref=f100e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-interference
+                      - generic [ref=f100e630]:
+                        - generic [ref=f100e631]:
+                          - generic [ref=f100e633]: Ai interference
+                          - generic [ref=f100e636]:
+                            - generic [ref=f100e637]:
+                              - generic [ref=f100e638]: 0-100
+                              - generic [ref=f100e639]: Volume
+                            - generic [ref=f100e640]:
+                              - generic [ref=f100e641]: +2200%
+                              - generic [ref=f100e642]: Growth
+                        - generic [ref=f100e646]:
+                          - generic [ref=f100e647]: Process of using a trained AI model to make predictions or decisions based on new data. AI inference is crucial for deploying AI systems in real-world applications, as it allows the model to apply learned patterns to new, unseen data, thereby providing actionable insights or automating tasks. This process is particularly beneficial for industries such as healthcare, finance, and retail, where data-driven decision-making is essential.
+                          - generic [ref=f100e651]: Track Topic
+                  - link "Meta Sound Collection 40.5K Volume +3700% Growth An audio library offering sound effects and royalty-free music for various multimedia projects. The Meta Sound Collection provides a wide range of high-quality audio assets that can be downloaded and used in videos, enhancing the auditory experience and production value. This collection is particularly useful for content creators, filmmakers, and multimedia professionals seeking diverse and accessible sound resources. Track Topic" [ref=f100e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/meta-sound-collection
+                    - link "Meta Sound Collection 40.5K Volume +3700% Growth An audio library offering sound effects and royalty-free music for various multimedia projects. The Meta Sound Collection provides a wide range of high-quality audio assets that can be downloaded and used in videos, enhancing the auditory experience and production value. This collection is particularly useful for content creators, filmmakers, and multimedia professionals seeking diverse and accessible sound resources. Track Topic" [ref=f100e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/meta-sound-collection
+                      - generic [ref=f100e655]:
+                        - generic [ref=f100e656]:
+                          - generic [ref=f100e658]: Meta Sound Collection
+                          - generic [ref=f100e661]:
+                            - generic [ref=f100e662]:
+                              - generic [ref=f100e663]: 40.5K
+                              - generic [ref=f100e664]: Volume
+                            - generic [ref=f100e665]:
+                              - generic [ref=f100e666]: +3700%
+                              - generic [ref=f100e667]: Growth
+                        - generic [ref=f100e671]:
+                          - generic [ref=f100e672]: An audio library offering sound effects and royalty-free music for various multimedia projects. The Meta Sound Collection provides a wide range of high-quality audio assets that can be downloaded and used in videos, enhancing the auditory experience and production value. This collection is particularly useful for content creators, filmmakers, and multimedia professionals seeking diverse and accessible sound resources.
+                          - generic [ref=f100e676]: Track Topic
+                  - link "Sota models 5.4K Volume +3600% Growth State-of-the-art (Sota) models in machine learning and artificial intelligence represent the most advanced and effective techniques currently available in the field. These models often incorporate cutting-edge algorithms and architectures, achieving superior performance in tasks such as image recognition, natural language processing, and predictive analytics. Sota models are primarily utilized by researchers, data scientists, and organizations seeking to leverage the latest advancements in AI to solve complex problems and improve decision-making processes. Track Topic" [ref=f100e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sota-models
+                    - link "Sota models 5.4K Volume +3600% Growth State-of-the-art (Sota) models in machine learning and artificial intelligence represent the most advanced and effective techniques currently available in the field. These models often incorporate cutting-edge algorithms and architectures, achieving superior performance in tasks such as image recognition, natural language processing, and predictive analytics. Sota models are primarily utilized by researchers, data scientists, and organizations seeking to leverage the latest advancements in AI to solve complex problems and improve decision-making processes. Track Topic" [ref=f100e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sota-models
+                      - generic [ref=f100e680]:
+                        - generic [ref=f100e681]:
+                          - generic [ref=f100e683]: Sota models
+                          - generic [ref=f100e686]:
+                            - generic [ref=f100e687]:
+                              - generic [ref=f100e688]: 5.4K
+                              - generic [ref=f100e689]: Volume
+                            - generic [ref=f100e690]:
+                              - generic [ref=f100e691]: +3600%
+                              - generic [ref=f100e692]: Growth
+                        - generic [ref=f100e696]:
+                          - generic [ref=f100e697]: State-of-the-art (Sota) models in machine learning and artificial intelligence represent the most advanced and effective techniques currently available in the field. These models often incorporate cutting-edge algorithms and architectures, achieving superior performance in tasks such as image recognition, natural language processing, and predictive analytics. Sota models are primarily utilized by researchers, data scientists, and organizations seeking to leverage the latest advancements in AI to solve complex problems and improve decision-making processes.
+                          - generic [ref=f100e701]: Track Topic
+                  - link "Citronella diffuser 720 Volume +4% Growth A device that disperses citronella oil into the air to repel mosquitoes and other biting insects. It releases the citronella fragrance, which can keep insects at bay for an extended period, often up to 60 days, while also adding a pleasant scent to the environment. This product is particularly useful for individuals seeking to create a bug-free outdoor area during the summer months. Track Topic" [ref=f100e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/citronella-diffuser
+                    - link "Citronella diffuser 720 Volume +4% Growth A device that disperses citronella oil into the air to repel mosquitoes and other biting insects. It releases the citronella fragrance, which can keep insects at bay for an extended period, often up to 60 days, while also adding a pleasant scent to the environment. This product is particularly useful for individuals seeking to create a bug-free outdoor area during the summer months. Track Topic" [ref=f100e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/citronella-diffuser
+                      - generic [ref=f100e705]:
+                        - generic [ref=f100e706]:
+                          - generic [ref=f100e708]: Citronella diffuser
+                          - generic [ref=f100e711]:
+                            - generic [ref=f100e712]:
+                              - generic [ref=f100e713]: "720"
+                              - generic [ref=f100e714]: Volume
+                            - generic [ref=f100e715]:
+                              - generic [ref=f100e716]: +4%
+                              - generic [ref=f100e717]: Growth
+                        - generic [ref=f100e721]:
+                          - generic [ref=f100e722]: A device that disperses citronella oil into the air to repel mosquitoes and other biting insects. It releases the citronella fragrance, which can keep insects at bay for an extended period, often up to 60 days, while also adding a pleasant scent to the environment. This product is particularly useful for individuals seeking to create a bug-free outdoor area during the summer months.
+                          - generic [ref=f100e726]: Track Topic
+                  - link "Degrowth 8.1K Volume +133% Growth Socio-economic concept advocating for the reduction of production and consumption to achieve sustainability and social well-being. Degrowth aims to create an economy that prioritizes ecological health, social equity, and quality of life over continuous economic growth, challenging the traditional paradigm that equates growth with progress. This concept primarily appeals to environmentalists, social activists, and individuals concerned with sustainability and social justice. Track Topic" [ref=f100e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/degrowth
+                    - link "Degrowth 8.1K Volume +133% Growth Socio-economic concept advocating for the reduction of production and consumption to achieve sustainability and social well-being. Degrowth aims to create an economy that prioritizes ecological health, social equity, and quality of life over continuous economic growth, challenging the traditional paradigm that equates growth with progress. This concept primarily appeals to environmentalists, social activists, and individuals concerned with sustainability and social justice. Track Topic" [ref=f100e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/degrowth
+                      - generic [ref=f100e730]:
+                        - generic [ref=f100e731]:
+                          - generic [ref=f100e733]: Degrowth
+                          - generic [ref=f100e736]:
+                            - generic [ref=f100e737]:
+                              - generic [ref=f100e738]: 8.1K
+                              - generic [ref=f100e739]: Volume
+                            - generic [ref=f100e740]:
+                              - generic [ref=f100e741]: +133%
+                              - generic [ref=f100e742]: Growth
+                        - generic [ref=f100e746]:
+                          - generic [ref=f100e747]: Socio-economic concept advocating for the reduction of production and consumption to achieve sustainability and social well-being. Degrowth aims to create an economy that prioritizes ecological health, social equity, and quality of life over continuous economic growth, challenging the traditional paradigm that equates growth with progress. This concept primarily appeals to environmentalists, social activists, and individuals concerned with sustainability and social justice.
+                          - generic [ref=f100e751]: Track Topic
+                  - link "cluster 368K Volume +41% Growth Clusters refer to groups of similar items or entities that are closely located or related in a specific context. In computing, clusters can enhance performance, load balancing, or availability, while in data analysis, they help identify patterns and groupings within datasets. Clusters are valuable in various fields such as computing, data analysis, astronomy, medicine, and business, benefiting professionals and researchers in these areas. Track Topic" [ref=f100e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cluster
+                    - link "cluster 368K Volume +41% Growth Clusters refer to groups of similar items or entities that are closely located or related in a specific context. In computing, clusters can enhance performance, load balancing, or availability, while in data analysis, they help identify patterns and groupings within datasets. Clusters are valuable in various fields such as computing, data analysis, astronomy, medicine, and business, benefiting professionals and researchers in these areas. Track Topic" [ref=f100e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cluster
+                      - generic [ref=f100e755]:
+                        - generic [ref=f100e756]:
+                          - generic [ref=f100e758]: cluster
+                          - generic [ref=f100e761]:
+                            - generic [ref=f100e762]:
+                              - generic [ref=f100e763]: 368K
+                              - generic [ref=f100e764]: Volume
+                            - generic [ref=f100e765]:
+                              - generic [ref=f100e766]: +41%
+                              - generic [ref=f100e767]: Growth
+                        - generic [ref=f100e771]:
+                          - generic [ref=f100e772]: Clusters refer to groups of similar items or entities that are closely located or related in a specific context. In computing, clusters can enhance performance, load balancing, or availability, while in data analysis, they help identify patterns and groupings within datasets. Clusters are valuable in various fields such as computing, data analysis, astronomy, medicine, and business, benefiting professionals and researchers in these areas.
+                          - generic [ref=f100e776]: Track Topic
+                  - link "Duty drawback 4.4K Volume +36% Growth A refund program for customs duties, taxes, and fees paid on imported merchandise that is later exported or destroyed. The duty drawback program aims to encourage U.S. businesses to export more by reducing the costs associated with importing goods that are subsequently exported. It is administered by the U.S. Customs and Border Protection (CBP) and benefits businesses involved in international trade. Track Topic" [ref=f100e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/duty-drawback
+                    - link "Duty drawback 4.4K Volume +36% Growth A refund program for customs duties, taxes, and fees paid on imported merchandise that is later exported or destroyed. The duty drawback program aims to encourage U.S. businesses to export more by reducing the costs associated with importing goods that are subsequently exported. It is administered by the U.S. Customs and Border Protection (CBP) and benefits businesses involved in international trade. Track Topic" [ref=f100e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/duty-drawback
+                      - generic [ref=f100e780]:
+                        - generic [ref=f100e781]:
+                          - generic [ref=f100e783]: Duty drawback
+                          - generic [ref=f100e786]:
+                            - generic [ref=f100e787]:
+                              - generic [ref=f100e788]: 4.4K
+                              - generic [ref=f100e789]: Volume
+                            - generic [ref=f100e790]:
+                              - generic [ref=f100e791]: +36%
+                              - generic [ref=f100e792]: Growth
+                        - generic [ref=f100e796]:
+                          - generic [ref=f100e797]: A refund program for customs duties, taxes, and fees paid on imported merchandise that is later exported or destroyed. The duty drawback program aims to encourage U.S. businesses to export more by reducing the costs associated with importing goods that are subsequently exported. It is administered by the U.S. Customs and Border Protection (CBP) and benefits businesses involved in international trade.
+                          - generic [ref=f100e801]: Track Topic
+                  - link "Leatherman 368K Volume +38% Growth American brand specializing in high-quality multi-tools and knives, founded in 1983 by Tim Leatherman and Steve Berliner. Known for their durability and versatility, Leatherman products are popular among outdoor enthusiasts, military personnel, and professionals who require reliable tools for various tasks. The brand primarily targets individuals who need robust, multifunctional tools for outdoor activities, professional use, and everyday carry. Track Topic" [ref=f100e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/leatherman
+                    - link "Leatherman 368K Volume +38% Growth American brand specializing in high-quality multi-tools and knives, founded in 1983 by Tim Leatherman and Steve Berliner. Known for their durability and versatility, Leatherman products are popular among outdoor enthusiasts, military personnel, and professionals who require reliable tools for various tasks. The brand primarily targets individuals who need robust, multifunctional tools for outdoor activities, professional use, and everyday carry. Track Topic" [ref=f100e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/leatherman
+                      - generic [ref=f100e805]:
+                        - generic [ref=f100e806]:
+                          - generic [ref=f100e808]: Leatherman
+                          - generic [ref=f100e811]:
+                            - generic [ref=f100e812]:
+                              - generic [ref=f100e813]: 368K
+                              - generic [ref=f100e814]: Volume
+                            - generic [ref=f100e815]:
+                              - generic [ref=f100e816]: +38%
+                              - generic [ref=f100e817]: Growth
+                        - generic [ref=f100e821]:
+                          - generic [ref=f100e822]: American brand specializing in high-quality multi-tools and knives, founded in 1983 by Tim Leatherman and Steve Berliner. Known for their durability and versatility, Leatherman products are popular among outdoor enthusiasts, military personnel, and professionals who require reliable tools for various tasks. The brand primarily targets individuals who need robust, multifunctional tools for outdoor activities, professional use, and everyday carry.
+                          - generic [ref=f100e826]: Track Topic
+                  - link "Buy now, pay later 110K Volume +60% Growth Buy now, pay later (BNPL) is a short-term financing option that allows consumers to make purchases and defer payments to a later date, often without interest. This payment method is typically offered by retailers at the point of sale, both online and in physical stores, and is facilitated by companies such as Afterpay, Klarna, and Affirm. BNPL is particularly popular among younger consumers who prefer to manage their cash flow without using traditional credit cards. Track Topic" [ref=f100e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/buy-now-pay-later
+                    - link "Buy now, pay later 110K Volume +60% Growth Buy now, pay later (BNPL) is a short-term financing option that allows consumers to make purchases and defer payments to a later date, often without interest. This payment method is typically offered by retailers at the point of sale, both online and in physical stores, and is facilitated by companies such as Afterpay, Klarna, and Affirm. BNPL is particularly popular among younger consumers who prefer to manage their cash flow without using traditional credit cards. Track Topic" [ref=f100e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/buy-now-pay-later
+                      - generic [ref=f100e830]:
+                        - generic [ref=f100e831]:
+                          - generic [ref=f100e833]: Buy now, pay later
+                          - generic [ref=f100e836]:
+                            - generic [ref=f100e837]:
+                              - generic [ref=f100e838]: 110K
+                              - generic [ref=f100e839]: Volume
+                            - generic [ref=f100e840]:
+                              - generic [ref=f100e841]: +60%
+                              - generic [ref=f100e842]: Growth
+                        - generic [ref=f100e846]:
+                          - generic [ref=f100e847]: Buy now, pay later (BNPL) is a short-term financing option that allows consumers to make purchases and defer payments to a later date, often without interest. This payment method is typically offered by retailers at the point of sale, both online and in physical stores, and is facilitated by companies such as Afterpay, Klarna, and Affirm. BNPL is particularly popular among younger consumers who prefer to manage their cash flow without using traditional credit cards.
+                          - generic [ref=f100e851]: Track Topic
+                  - link "OpenAI API 301K Volume +2800% Growth The OpenAI API provides access to various models developed by OpenAI, including the GPT-3 model, for a wide range of natural language processing tasks such as text generation, translation, and summarization. It allows developers to integrate these capabilities into their own applications through a set of endpoints, offering features like text completion, classification, and more. The API is primarily targeted at developers and businesses looking to enhance their applications with advanced language processing capabilities. Track Topic" [ref=f100e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/openai-api
+                    - link "OpenAI API 301K Volume +2800% Growth The OpenAI API provides access to various models developed by OpenAI, including the GPT-3 model, for a wide range of natural language processing tasks such as text generation, translation, and summarization. It allows developers to integrate these capabilities into their own applications through a set of endpoints, offering features like text completion, classification, and more. The API is primarily targeted at developers and businesses looking to enhance their applications with advanced language processing capabilities. Track Topic" [ref=f100e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/openai-api
+                      - generic [ref=f100e855]:
+                        - generic [ref=f100e856]:
+                          - generic [ref=f100e858]: OpenAI API
+                          - generic [ref=f100e861]:
+                            - generic [ref=f100e862]:
+                              - generic [ref=f100e863]: 301K
+                              - generic [ref=f100e864]: Volume
+                            - generic [ref=f100e865]:
+                              - generic [ref=f100e866]: +2800%
+                              - generic [ref=f100e867]: Growth
+                        - generic [ref=f100e871]:
+                          - generic [ref=f100e872]: The OpenAI API provides access to various models developed by OpenAI, including the GPT-3 model, for a wide range of natural language processing tasks such as text generation, translation, and summarization. It allows developers to integrate these capabilities into their own applications through a set of endpoints, offering features like text completion, classification, and more. The API is primarily targeted at developers and businesses looking to enhance their applications with advanced language processing capabilities.
+                          - generic [ref=f100e876]: Track Topic
+                  - link "ai blog 5.4K Volume +2100% Growth Online platforms where experts, enthusiasts, and organizations share insights, research, and updates about artificial intelligence and machine learning. These blogs provide valuable information on AI technologies, research findings, practical tutorials, and industry impacts, differentiating themselves by their focus areas and the depth of content they offer. AI blogs are primarily targeted at AI researchers, practitioners, enthusiasts, and anyone interested in staying updated on the latest trends and developments in the field of artificial intelligence. Track Topic" [ref=f100e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-blog
+                    - link "ai blog 5.4K Volume +2100% Growth Online platforms where experts, enthusiasts, and organizations share insights, research, and updates about artificial intelligence and machine learning. These blogs provide valuable information on AI technologies, research findings, practical tutorials, and industry impacts, differentiating themselves by their focus areas and the depth of content they offer. AI blogs are primarily targeted at AI researchers, practitioners, enthusiasts, and anyone interested in staying updated on the latest trends and developments in the field of artificial intelligence. Track Topic" [ref=f100e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-blog
+                      - generic [ref=f100e880]:
+                        - generic [ref=f100e881]:
+                          - generic [ref=f100e883]: ai blog
+                          - generic [ref=f100e886]:
+                            - generic [ref=f100e887]:
+                              - generic [ref=f100e888]: 5.4K
+                              - generic [ref=f100e889]: Volume
+                            - generic [ref=f100e890]:
+                              - generic [ref=f100e891]: +2100%
+                              - generic [ref=f100e892]: Growth
+                        - generic [ref=f100e896]:
+                          - generic [ref=f100e897]: Online platforms where experts, enthusiasts, and organizations share insights, research, and updates about artificial intelligence and machine learning. These blogs provide valuable information on AI technologies, research findings, practical tutorials, and industry impacts, differentiating themselves by their focus areas and the depth of content they offer. AI blogs are primarily targeted at AI researchers, practitioners, enthusiasts, and anyone interested in staying updated on the latest trends and developments in the field of artificial intelligence.
+                          - generic [ref=f100e901]: Track Topic
+                  - link "Virtual styling 320 Volume +400% Growth Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores. Track Topic" [ref=f100e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/virtual-styling
+                    - link "Virtual styling 320 Volume +400% Growth Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores. Track Topic" [ref=f100e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/virtual-styling
+                      - generic [ref=f100e905]:
+                        - generic [ref=f100e906]:
+                          - generic [ref=f100e908]: Virtual styling
+                          - generic [ref=f100e911]:
+                            - generic [ref=f100e912]:
+                              - generic [ref=f100e913]: "320"
+                              - generic [ref=f100e914]: Volume
+                            - generic [ref=f100e915]:
+                              - generic [ref=f100e916]: +400%
+                              - generic [ref=f100e917]: Growth
+                        - generic [ref=f100e921]:
+                          - generic [ref=f100e922]: Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores.
+                          - generic [ref=f100e926]: Track Topic
+                  - link "Lip mask 7.4K Volume +120% Growth A gel-based product designed to be applied to the lips for a specified duration, ranging from fifteen minutes to overnight. It primarily serves to hydrate and nourish the lips, enhancing their appearance by making them look fuller and plumper. Lip masks are particularly beneficial for individuals with dry or chapped lips seeking intensive moisture and rejuvenation. Track Topic" [ref=f100e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lip-mask
+                    - link "Lip mask 7.4K Volume +120% Growth A gel-based product designed to be applied to the lips for a specified duration, ranging from fifteen minutes to overnight. It primarily serves to hydrate and nourish the lips, enhancing their appearance by making them look fuller and plumper. Lip masks are particularly beneficial for individuals with dry or chapped lips seeking intensive moisture and rejuvenation. Track Topic" [ref=f100e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lip-mask
+                      - generic [ref=f100e930]:
+                        - generic [ref=f100e931]:
+                          - generic [ref=f100e933]: Lip mask
+                          - generic [ref=f100e936]:
+                            - generic [ref=f100e937]:
+                              - generic [ref=f100e938]: 7.4K
+                              - generic [ref=f100e939]: Volume
+                            - generic [ref=f100e940]:
+                              - generic [ref=f100e941]: +120%
+                              - generic [ref=f100e942]: Growth
+                        - generic [ref=f100e946]:
+                          - generic [ref=f100e947]: A gel-based product designed to be applied to the lips for a specified duration, ranging from fifteen minutes to overnight. It primarily serves to hydrate and nourish the lips, enhancing their appearance by making them look fuller and plumper. Lip masks are particularly beneficial for individuals with dry or chapped lips seeking intensive moisture and rejuvenation.
+                          - generic [ref=f100e951]: Track Topic
+                  - 'link "Moonbird 18.1K Volume +260% Growth Moonbird encompasses two distinct entities: a personalized service for social media management and a physical device for breathing regulation. The social media management service aids individuals in monetizing their passions through dynamic ad campaigns, while the breathing guide device helps users regulate their breathing by providing a tactile rhythm to follow. These offerings are targeted at social media enthusiasts looking to grow their online presence and individuals seeking tools for stress management and improved breathing techniques. Track Topic" [ref=f100e953] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/moonbird
+                    - 'link "Moonbird 18.1K Volume +260% Growth Moonbird encompasses two distinct entities: a personalized service for social media management and a physical device for breathing regulation. The social media management service aids individuals in monetizing their passions through dynamic ad campaigns, while the breathing guide device helps users regulate their breathing by providing a tactile rhythm to follow. These offerings are targeted at social media enthusiasts looking to grow their online presence and individuals seeking tools for stress management and improved breathing techniques. Track Topic" [ref=f100e954]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/moonbird
+                      - generic [ref=f100e955]:
+                        - generic [ref=f100e956]:
+                          - generic [ref=f100e958]: Moonbird
+                          - generic [ref=f100e961]:
+                            - generic [ref=f100e962]:
+                              - generic [ref=f100e963]: 18.1K
+                              - generic [ref=f100e964]: Volume
+                            - generic [ref=f100e965]:
+                              - generic [ref=f100e966]: +260%
+                              - generic [ref=f100e967]: Growth
+                        - generic [ref=f100e971]:
+                          - generic [ref=f100e972]: "Moonbird encompasses two distinct entities: a personalized service for social media management and a physical device for breathing regulation. The social media management service aids individuals in monetizing their passions through dynamic ad campaigns, while the breathing guide device helps users regulate their breathing by providing a tactile rhythm to follow. These offerings are targeted at social media enthusiasts looking to grow their online presence and individuals seeking tools for stress management and improved breathing techniques."
+                          - generic [ref=f100e976]: Track Topic
+                  - link "Short term rentals 49.5K Volume +13% Growth Short-term rentals refer to properties rented out for brief periods, typically less than 30 consecutive days. These rentals are often facilitated through online platforms like Airbnb, Vrbo, and Booking.com, offering flexible and often more affordable accommodation options compared to traditional hotels. They are popular among travelers seeking home-like amenities and the ability to stay in residential neighborhoods. Track Topic" [ref=f100e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/short-term-rentals
+                    - link "Short term rentals 49.5K Volume +13% Growth Short-term rentals refer to properties rented out for brief periods, typically less than 30 consecutive days. These rentals are often facilitated through online platforms like Airbnb, Vrbo, and Booking.com, offering flexible and often more affordable accommodation options compared to traditional hotels. They are popular among travelers seeking home-like amenities and the ability to stay in residential neighborhoods. Track Topic" [ref=f100e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/short-term-rentals
+                      - generic [ref=f100e980]:
+                        - generic [ref=f100e981]:
+                          - generic [ref=f100e983]: Short term rentals
+                          - generic [ref=f100e986]:
+                            - generic [ref=f100e987]:
+                              - generic [ref=f100e988]: 49.5K
+                              - generic [ref=f100e989]: Volume
+                            - generic [ref=f100e990]:
+                              - generic [ref=f100e991]: +13%
+                              - generic [ref=f100e992]: Growth
+                        - generic [ref=f100e996]:
+                          - generic [ref=f100e997]: Short-term rentals refer to properties rented out for brief periods, typically less than 30 consecutive days. These rentals are often facilitated through online platforms like Airbnb, Vrbo, and Booking.com, offering flexible and often more affordable accommodation options compared to traditional hotels. They are popular among travelers seeking home-like amenities and the ability to stay in residential neighborhoods.
+                          - generic [ref=f100e1001]: Track Topic
+                - generic [ref=f100e1003]:
+                  - link [ref=f100e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?brands=false
+                    - img [ref=f100e1005]
+                  - link "1" [ref=f100e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?brands=false
+                  - generic [ref=f100e1008] [cursor=pointer]: "2"
+                  - link "3" [ref=f100e1009] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=3&brands=false
+                  - link "4" [ref=f100e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=4&brands=false
+                  - link [ref=f100e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=3&brands=false
+                    - img [ref=f100e1012]
+              - contentinfo [ref=f100e1014]:
+                - paragraph [ref=f100e1015]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f99e39]:
+          - list "유용한 링크" [ref=f99e41]:
+            - listitem [ref=f99e42]:
+              - link "쿠키 설정" [ref=f99e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f99e44]:
+              - link "법률 정보" [ref=f99e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f99e46]:
+              - link "문의하기" [ref=f99e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f99e48] [cursor=pointer]
+        - contentinfo [ref=f99e53]:
+          - generic [ref=f99e54]:
+            - generic [ref=f99e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f99e56]
+              - paragraph [ref=f99e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f99e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f99e59]:
+              - generic [ref=f99e60]:
+                - paragraph [ref=f99e61]: Semrush
+                - list [ref=f99e62]:
+                  - listitem [ref=f99e63]:
+                    - link "Semrush One" [ref=f99e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f99e65]:
+                    - link "기능" [ref=f99e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f99e67]:
+                    - link "가격" [ref=f99e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f99e69]:
+                    - link "Semrush 비교" [ref=f99e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f99e71]:
+                    - link "성공사례" [ref=f99e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f99e73]:
+                    - link "통계 자료 및 수치" [ref=f99e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f99e75]:
+                    - link "제휴 프로그램" [ref=f99e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f99e77]:
+                - paragraph [ref=f99e78]: 추가 도구
+                - list [ref=f99e79]:
+                  - listitem [ref=f99e80]:
+                    - link "엔터프라이즈 SEO" [ref=f99e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f99e82]:
+                    - link "엔터프라이즈 AIO" [ref=f99e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f99e84]:
+                    - link "엔터프라이즈 SI" [ref=f99e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f99e86]:
+                    - link "Insights24" [ref=f99e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f99e88]:
+                    - link "Mfour" [ref=f99e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f99e90]:
+                    - link "App Center" [ref=f99e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f99e92]:
+                    - link "상위 웹사이트" [ref=f99e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f99e94]:
+                    - link "무료 도구" [ref=f99e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f99e96]:
+                    - link "Sensor" [ref=f99e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f99e98]:
+                - paragraph [ref=f99e99]: 회사
+                - list [ref=f99e100]:
+                  - listitem [ref=f99e101]:
+                    - link "회사 정보" [ref=f99e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f99e103]:
+                    - link "뉴스" [ref=f99e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f99e105]:
+                    - link "지원 가능 직무" [ref=f99e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f99e107]:
+                    - link "파트너" [ref=f99e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f99e109]:
+                    - link "Semrush Select" [ref=f99e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f99e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f99e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f99e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f99e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f99e115]:
+                    - link "문의하기" [ref=f99e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f99e117]:
+                - generic [ref=f99e118]:
+                  - paragraph [ref=f99e119]: 지원
+                  - list [ref=f99e120]:
+                    - listitem [ref=f99e121]:
+                      - link "지식 베이스" [ref=f99e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f99e123]:
+                      - link "아카데미" [ref=f99e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f99e125]:
+                      - link "Semrush API" [ref=f99e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f99e127]:
+                  - paragraph [ref=f99e128]: 업계 뉴스
+                  - list [ref=f99e129]:
+                    - listitem [ref=f99e130]:
+                      - link "Semrush 블로그" [ref=f99e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f99e132]:
+                      - link "웨비나" [ref=f99e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f99e134]:
+                      - link "앰배서더 프로그램" [ref=f99e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f99e136]:
+              - list [ref=f99e137]:
+                - listitem [ref=f99e138]:
+                  - link "Semrush linkedin" [ref=f99e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f99e140]:
+                  - link "Semrush instagram" [ref=f99e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f99e142]:
+                  - link "Semrush tiktok" [ref=f99e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f99e144]:
+                  - link "Semrush youtube" [ref=f99e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f99e146]:
+                  - link "Semrush facebook" [ref=f99e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f99e148]:
+                  - link "Semrush twitter" [ref=f99e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f99e150]:
+                - link "Adobe" [ref=f99e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f99e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f99e154]:
+              - listitem [ref=f99e155]:
+                - link "개인정보처리방침" [ref=f99e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f99e157]:
+                - link "서비스 약관" [ref=f99e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f99e159]:
+                - link "쿠키 설정" [ref=f99e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f99e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f99e164]:
+    
+  - button "Open Intercom Messenger" [ref=f99e165] [cursor=pointer]:
+    - img [ref=f99e167]
+    - generic:
+      - img

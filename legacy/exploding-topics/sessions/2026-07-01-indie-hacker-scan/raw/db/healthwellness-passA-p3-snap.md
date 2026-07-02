@@ -1,0 +1,820 @@
+- generic [active] [ref=f275e1]:
+  - generic [ref=f275e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f275e4]
+    - generic [ref=f275e5]:
+      - main [ref=f275e6]:
+        - generic [ref=f275e8]:
+          - generic [ref=f275e10]:
+            - generic [ref=f275e11]:
+              - link "Go to Semrush home" [ref=f275e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f275e13]
+              - navigation [ref=f275e15]:
+                - link "My apps" [ref=f275e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f275e18]: My apps
+                - link "Store" [ref=f275e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f275e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f275e22]:
+              - link "Exploding Topics" [ref=f275e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f275e25]: Exploding Topics
+            - generic [ref=f275e26]:
+              - link "User manual" [ref=f275e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f275e28]:
+                  - img
+                  - generic [ref=f275e29]: User manual
+              - button "Send feedback" [ref=f275e30] [cursor=pointer]:
+                - generic [ref=f275e31]:
+                  - img
+                  - generic [ref=f275e32]: Send feedback
+              - button "Open the app settings menu" [ref=f275e33] [cursor=pointer]:
+                - img [ref=f275e35]
+          - iframe [ref=f275e38]:
+            - generic [ref=f276e81]:
+              - generic [ref=f276e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f276e83]:
+                  - link [ref=f276e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f276e85]
+                  - link "Dashboard" [ref=f276e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f276e105]
+                    - generic [ref=f276e109]: Dashboard
+                  - link "Trend Tracking" [ref=f276e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f276e112]
+                    - generic [ref=f276e120]: Trend Tracking
+                  - link "Trends Database" [ref=f276e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f276e123]
+                    - generic [ref=f276e128]: Trends Database
+                    - img [ref=f276e129]
+                  - link "TikTok Insights BETA" [ref=f276e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f276e133]
+                    - generic [ref=f276e137]: TikTok Insights
+                    - generic [ref=f276e138]: BETA
+                  - link "Trend Analysis" [ref=f276e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f276e141]
+                    - generic [ref=f276e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f276e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f276e148]
+                    - generic [ref=f276e151]: Trending Startups
+                  - link "Trending Products" [ref=f276e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f276e154]
+                    - generic [ref=f276e161]: Trending Products
+                  - link "Meta Trends" [ref=f276e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f276e164]
+                    - generic [ref=f276e168]: Meta Trends
+                  - link "Reports Library" [ref=f276e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f276e171]
+                    - generic [ref=f276e178]: Reports Library
+                  - link "API Access" [ref=f276e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f276e181]
+                    - generic [ref=f276e185]: API Access
+              - generic [ref=f276e186]:
+                - generic [ref=f276e187]:
+                  - link "Database" [ref=f276e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f276e189]: /
+                  - generic [ref=f276e190]: Health & Wellness
+                - generic [ref=f276e191]:
+                  - generic [ref=f276e192]: Health & Wellness Topics
+                  - button "Export Trend Data to CSV" [ref=f276e194] [cursor=pointer]:
+                    - img [ref=f276e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f276e199]:
+                  - generic [ref=f276e200]:
+                    - generic [ref=f276e201]: Sort By
+                    - generic [ref=f276e206] [cursor=pointer]:
+                      - generic [ref=f276e207]: Growth
+                      - img [ref=f276e208]
+                  - generic [ref=f276e210]:
+                    - generic [ref=f276e211]: Timeframe
+                    - generic [ref=f276e216] [cursor=pointer]:
+                      - generic [ref=f276e217]: 5 years
+                      - img [ref=f276e218]
+                  - generic [ref=f276e220]:
+                    - generic [ref=f276e221]: Growth
+                    - generic [ref=f276e226] [cursor=pointer]:
+                      - generic [ref=f276e227]: exploding
+                      - img [ref=f276e228]
+                  - generic [ref=f276e230]:
+                    - generic [ref=f276e231]: Type
+                    - generic [ref=f276e236] [cursor=pointer]:
+                      - generic [ref=f276e237]: brands
+                      - img [ref=f276e238]
+                  - generic [ref=f276e240]:
+                    - generic [ref=f276e241]: Volatility
+                    - generic [ref=f276e246] [cursor=pointer]:
+                      - generic [ref=f276e247]: Volatile + Stable
+                      - img [ref=f276e248]
+                - generic [ref=f276e251]:
+                  - link "Tala Health 260 Volume +1860% Growth Tala Health is a healthcare technology company focused on developing digital tools that improve access to personalized chronic disease management, particularly in metabolic and behavioral health. It differentiates itself by combining clinical expertise with AI-driven insights to deliver individualized care plans, remote monitoring, and continuous support that help patients manage long-term conditions more effectively. Its target audience includes individuals with chronic health needs, healthcare providers, and organizations seeking scalable, tech-enabled care solutions. Track Topic" [ref=f276e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tala-health
+                    - link "Tala Health 260 Volume +1860% Growth Tala Health is a healthcare technology company focused on developing digital tools that improve access to personalized chronic disease management, particularly in metabolic and behavioral health. It differentiates itself by combining clinical expertise with AI-driven insights to deliver individualized care plans, remote monitoring, and continuous support that help patients manage long-term conditions more effectively. Its target audience includes individuals with chronic health needs, healthcare providers, and organizations seeking scalable, tech-enabled care solutions. Track Topic" [ref=f276e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tala-health
+                      - generic [ref=f276e255]:
+                        - generic [ref=f276e256]:
+                          - generic [ref=f276e258]: Tala Health
+                          - generic [ref=f276e261]:
+                            - generic [ref=f276e262]:
+                              - generic [ref=f276e263]: "260"
+                              - generic [ref=f276e264]: Volume
+                            - generic [ref=f276e265]:
+                              - generic [ref=f276e266]: +1860%
+                              - generic [ref=f276e267]: Growth
+                        - generic [ref=f276e271]:
+                          - generic [ref=f276e272]: Tala Health is a healthcare technology company focused on developing digital tools that improve access to personalized chronic disease management, particularly in metabolic and behavioral health. It differentiates itself by combining clinical expertise with AI-driven insights to deliver individualized care plans, remote monitoring, and continuous support that help patients manage long-term conditions more effectively. Its target audience includes individuals with chronic health needs, healthcare providers, and organizations seeking scalable, tech-enabled care solutions.
+                          - generic [ref=f276e276]: Track Topic
+                  - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f276e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                    - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f276e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                      - generic [ref=f276e280]:
+                        - generic [ref=f276e281]:
+                          - generic [ref=f276e283]: Sol De Janeiro
+                          - generic [ref=f276e286]:
+                            - generic [ref=f276e287]:
+                              - generic [ref=f276e288]: 1.5M
+                              - generic [ref=f276e289]: Volume
+                            - generic [ref=f276e290]:
+                              - generic [ref=f276e291]: +1850%
+                              - generic [ref=f276e292]: Growth
+                        - generic [ref=f276e296]:
+                          - generic [ref=f276e297]: Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience.
+                          - generic [ref=f276e301]: Track Topic
+                  - link "Epycure 22.2K Volume +1800% Growth A company founded in 2018 that specializes in natural vitamin cures made in France. Epycure offers products designed to meet various needs such as beauty, digestion, weight loss, and energy, differentiating itself with a focus on natural ingredients and French manufacturing. The target demographic includes individuals seeking natural and effective solutions for health and wellness concerns. Track Topic" [ref=f276e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/epycure
+                    - link "Epycure 22.2K Volume +1800% Growth A company founded in 2018 that specializes in natural vitamin cures made in France. Epycure offers products designed to meet various needs such as beauty, digestion, weight loss, and energy, differentiating itself with a focus on natural ingredients and French manufacturing. The target demographic includes individuals seeking natural and effective solutions for health and wellness concerns. Track Topic" [ref=f276e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/epycure
+                      - generic [ref=f276e305]:
+                        - generic [ref=f276e306]:
+                          - generic [ref=f276e308]: Epycure
+                          - generic [ref=f276e311]:
+                            - generic [ref=f276e312]:
+                              - generic [ref=f276e313]: 22.2K
+                              - generic [ref=f276e314]: Volume
+                            - generic [ref=f276e315]:
+                              - generic [ref=f276e316]: +1800%
+                              - generic [ref=f276e317]: Growth
+                        - generic [ref=f276e321]:
+                          - generic [ref=f276e322]: A company founded in 2018 that specializes in natural vitamin cures made in France. Epycure offers products designed to meet various needs such as beauty, digestion, weight loss, and energy, differentiating itself with a focus on natural ingredients and French manufacturing. The target demographic includes individuals seeking natural and effective solutions for health and wellness concerns.
+                          - generic [ref=f276e326]: Track Topic
+                  - link "mybacs 33.1K Volume +1780% Growth Research-driven direct-to-consumer (DTC) company specializing in the human microbiome. Mybacs aims to revolutionize the market around intestinal healthcare by offering products that contribute to the daily well-being of their customers, differentiating itself through a focus on scientific research and innovation. The primary target demographic includes health-conscious individuals seeking to improve their gut health and overall wellness. Track Topic" [ref=f276e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mybacs
+                    - link "mybacs 33.1K Volume +1780% Growth Research-driven direct-to-consumer (DTC) company specializing in the human microbiome. Mybacs aims to revolutionize the market around intestinal healthcare by offering products that contribute to the daily well-being of their customers, differentiating itself through a focus on scientific research and innovation. The primary target demographic includes health-conscious individuals seeking to improve their gut health and overall wellness. Track Topic" [ref=f276e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mybacs
+                      - generic [ref=f276e330]:
+                        - generic [ref=f276e331]:
+                          - generic [ref=f276e333]: mybacs
+                          - generic [ref=f276e336]:
+                            - generic [ref=f276e337]:
+                              - generic [ref=f276e338]: 33.1K
+                              - generic [ref=f276e339]: Volume
+                            - generic [ref=f276e340]:
+                              - generic [ref=f276e341]: +1780%
+                              - generic [ref=f276e342]: Growth
+                        - generic [ref=f276e346]:
+                          - generic [ref=f276e347]: Research-driven direct-to-consumer (DTC) company specializing in the human microbiome. Mybacs aims to revolutionize the market around intestinal healthcare by offering products that contribute to the daily well-being of their customers, differentiating itself through a focus on scientific research and innovation. The primary target demographic includes health-conscious individuals seeking to improve their gut health and overall wellness.
+                          - generic [ref=f276e351]: Track Topic
+                  - link "Carpe deodorant 246K Volume +1775% Growth Clinical strength antiperspirant and deodorant designed to combat excessive sweating. It offers various scents and is priced around $19.95, available for purchase on the Carpe website and Amazon, with positive reviews and a 60-day return policy. This product is targeted at individuals who experience excessive sweating and are seeking a reliable solution to manage it. Track Topic" [ref=f276e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/carpe-deodorant
+                    - link "Carpe deodorant 246K Volume +1775% Growth Clinical strength antiperspirant and deodorant designed to combat excessive sweating. It offers various scents and is priced around $19.95, available for purchase on the Carpe website and Amazon, with positive reviews and a 60-day return policy. This product is targeted at individuals who experience excessive sweating and are seeking a reliable solution to manage it. Track Topic" [ref=f276e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/carpe-deodorant
+                      - generic [ref=f276e355]:
+                        - generic [ref=f276e356]:
+                          - generic [ref=f276e358]: Carpe deodorant
+                          - generic [ref=f276e361]:
+                            - generic [ref=f276e362]:
+                              - generic [ref=f276e363]: 246K
+                              - generic [ref=f276e364]: Volume
+                            - generic [ref=f276e365]:
+                              - generic [ref=f276e366]: +1775%
+                              - generic [ref=f276e367]: Growth
+                        - generic [ref=f276e371]:
+                          - generic [ref=f276e372]: Clinical strength antiperspirant and deodorant designed to combat excessive sweating. It offers various scents and is priced around $19.95, available for purchase on the Carpe website and Amazon, with positive reviews and a 60-day return policy. This product is targeted at individuals who experience excessive sweating and are seeking a reliable solution to manage it.
+                          - generic [ref=f276e376]: Track Topic
+                  - link "Be bodywise 60.5K Volume +1725% Growth Be Bodywise is a women's health and wellness platform offering products and services tailored to various aspects of women's well-being, including hair care, skincare, nutrition, body care, and fitness. Developed by doctors and backed by science, their offerings address concerns such as hair fall, dandruff, body acne, and dry skin, aiming to provide effective solutions that work harmoniously with the body. Their primary target demographic is women seeking comprehensive and scientifically formulated health and wellness products Track Topic" [ref=f276e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/be-bodywise-C78zkyMD
+                    - link "Be bodywise 60.5K Volume +1725% Growth Be Bodywise is a women's health and wellness platform offering products and services tailored to various aspects of women's well-being, including hair care, skincare, nutrition, body care, and fitness. Developed by doctors and backed by science, their offerings address concerns such as hair fall, dandruff, body acne, and dry skin, aiming to provide effective solutions that work harmoniously with the body. Their primary target demographic is women seeking comprehensive and scientifically formulated health and wellness products Track Topic" [ref=f276e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/be-bodywise-C78zkyMD
+                      - generic [ref=f276e380]:
+                        - generic [ref=f276e381]:
+                          - generic [ref=f276e383]: Be bodywise
+                          - generic [ref=f276e386]:
+                            - generic [ref=f276e387]:
+                              - generic [ref=f276e388]: 60.5K
+                              - generic [ref=f276e389]: Volume
+                            - generic [ref=f276e390]:
+                              - generic [ref=f276e391]: +1725%
+                              - generic [ref=f276e392]: Growth
+                        - generic [ref=f276e396]:
+                          - generic [ref=f276e397]: Be Bodywise is a women's health and wellness platform offering products and services tailored to various aspects of women's well-being, including hair care, skincare, nutrition, body care, and fitness. Developed by doctors and backed by science, their offerings address concerns such as hair fall, dandruff, body acne, and dry skin, aiming to provide effective solutions that work harmoniously with the body. Their primary target demographic is women seeking comprehensive and scientifically formulated health and wellness products
+                          - generic [ref=f276e401]: Track Topic
+                  - link "Omnilux 60.5K Volume +1700% Growth Medical-grade LED light therapy devices designed to treat various skin conditions and improve overall skin health. These devices are distinguished by their clinical efficacy, safety, and widespread use by dermatologists, offering non-invasive treatment options for issues such as acne, wrinkles, and skin rejuvenation. Omnilux products are primarily targeted at individuals seeking professional-grade skincare treatments and dermatologists looking for reliable, effective light therapy solutions. Track Topic" [ref=f276e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/omnilux
+                    - link "Omnilux 60.5K Volume +1700% Growth Medical-grade LED light therapy devices designed to treat various skin conditions and improve overall skin health. These devices are distinguished by their clinical efficacy, safety, and widespread use by dermatologists, offering non-invasive treatment options for issues such as acne, wrinkles, and skin rejuvenation. Omnilux products are primarily targeted at individuals seeking professional-grade skincare treatments and dermatologists looking for reliable, effective light therapy solutions. Track Topic" [ref=f276e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/omnilux
+                      - generic [ref=f276e405]:
+                        - generic [ref=f276e406]:
+                          - generic [ref=f276e408]: Omnilux
+                          - generic [ref=f276e411]:
+                            - generic [ref=f276e412]:
+                              - generic [ref=f276e413]: 60.5K
+                              - generic [ref=f276e414]: Volume
+                            - generic [ref=f276e415]:
+                              - generic [ref=f276e416]: +1700%
+                              - generic [ref=f276e417]: Growth
+                        - generic [ref=f276e421]:
+                          - generic [ref=f276e422]: Medical-grade LED light therapy devices designed to treat various skin conditions and improve overall skin health. These devices are distinguished by their clinical efficacy, safety, and widespread use by dermatologists, offering non-invasive treatment options for issues such as acne, wrinkles, and skin rejuvenation. Omnilux products are primarily targeted at individuals seeking professional-grade skincare treatments and dermatologists looking for reliable, effective light therapy solutions.
+                          - generic [ref=f276e426]: Track Topic
+                  - link "prosourcefit 2.9K Volume +1700% Growth Brand offering fitness and wellness products designed to enhance physical health and relaxation. ProsourceFit differentiates itself by providing a range of items such as acupressure mats and exercise balance pads, which are aimed at improving overall well-being and physical performance. The brand primarily targets fitness enthusiasts, athletes, and individuals seeking to improve their physical health and relaxation routines. Track Topic" [ref=f276e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/prosourcefit
+                    - link "prosourcefit 2.9K Volume +1700% Growth Brand offering fitness and wellness products designed to enhance physical health and relaxation. ProsourceFit differentiates itself by providing a range of items such as acupressure mats and exercise balance pads, which are aimed at improving overall well-being and physical performance. The brand primarily targets fitness enthusiasts, athletes, and individuals seeking to improve their physical health and relaxation routines. Track Topic" [ref=f276e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/prosourcefit
+                      - generic [ref=f276e430]:
+                        - generic [ref=f276e431]:
+                          - generic [ref=f276e433]: prosourcefit
+                          - generic [ref=f276e436]:
+                            - generic [ref=f276e437]:
+                              - generic [ref=f276e438]: 2.9K
+                              - generic [ref=f276e439]: Volume
+                            - generic [ref=f276e440]:
+                              - generic [ref=f276e441]: +1700%
+                              - generic [ref=f276e442]: Growth
+                        - generic [ref=f276e446]:
+                          - generic [ref=f276e447]: Brand offering fitness and wellness products designed to enhance physical health and relaxation. ProsourceFit differentiates itself by providing a range of items such as acupressure mats and exercise balance pads, which are aimed at improving overall well-being and physical performance. The brand primarily targets fitness enthusiasts, athletes, and individuals seeking to improve their physical health and relaxation routines.
+                          - generic [ref=f276e451]: Track Topic
+                  - link "Briefly ai 1K Volume +1600% Growth Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up. Track Topic" [ref=f276e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/briefly-ai
+                    - link "Briefly ai 1K Volume +1600% Growth Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up. Track Topic" [ref=f276e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/briefly-ai
+                      - generic [ref=f276e455]:
+                        - generic [ref=f276e456]:
+                          - generic [ref=f276e458]: Briefly ai
+                          - generic [ref=f276e461]:
+                            - generic [ref=f276e462]:
+                              - generic [ref=f276e463]: 1K
+                              - generic [ref=f276e464]: Volume
+                            - generic [ref=f276e465]:
+                              - generic [ref=f276e466]: +1600%
+                              - generic [ref=f276e467]: Growth
+                        - generic [ref=f276e471]:
+                          - generic [ref=f276e472]: Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up.
+                          - generic [ref=f276e476]: Track Topic
+                  - link "Inbox health 2.9K Volume +1600% Growth Inbox Health is a software company that focuses on automating patient billing and payments for medical billers. The platform enhances patient engagement by delivering clear medical bills promptly, offering multiple payment options, and providing empathetic support through phone and live chat, which leads to increased profitability and faster collection speeds for billers. It primarily benefits medical billers and healthcare providers looking to modernize their patient support and billing processes. Track Topic" [ref=f276e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/inbox-health
+                    - link "Inbox health 2.9K Volume +1600% Growth Inbox Health is a software company that focuses on automating patient billing and payments for medical billers. The platform enhances patient engagement by delivering clear medical bills promptly, offering multiple payment options, and providing empathetic support through phone and live chat, which leads to increased profitability and faster collection speeds for billers. It primarily benefits medical billers and healthcare providers looking to modernize their patient support and billing processes. Track Topic" [ref=f276e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/inbox-health
+                      - generic [ref=f276e480]:
+                        - generic [ref=f276e481]:
+                          - generic [ref=f276e483]: Inbox health
+                          - generic [ref=f276e486]:
+                            - generic [ref=f276e487]:
+                              - generic [ref=f276e488]: 2.9K
+                              - generic [ref=f276e489]: Volume
+                            - generic [ref=f276e490]:
+                              - generic [ref=f276e491]: +1600%
+                              - generic [ref=f276e492]: Growth
+                        - generic [ref=f276e496]:
+                          - generic [ref=f276e497]: Inbox Health is a software company that focuses on automating patient billing and payments for medical billers. The platform enhances patient engagement by delivering clear medical bills promptly, offering multiple payment options, and providing empathetic support through phone and live chat, which leads to increased profitability and faster collection speeds for billers. It primarily benefits medical billers and healthcare providers looking to modernize their patient support and billing processes.
+                          - generic [ref=f276e501]: Track Topic
+                  - link "Function health 201K Volume +1567% Growth Healthcare technology company offering an insurance-free model with transparent pricing. Function Health partners with independent providers to deliver laboratory and medical services, aiming to simplify access to healthcare. It primarily targets individuals seeking straightforward, cost-effective healthcare solutions without the complexities of traditional insurance models. Track Topic" [ref=f276e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/function-health-R6FLPLsZ
+                    - link "Function health 201K Volume +1567% Growth Healthcare technology company offering an insurance-free model with transparent pricing. Function Health partners with independent providers to deliver laboratory and medical services, aiming to simplify access to healthcare. It primarily targets individuals seeking straightforward, cost-effective healthcare solutions without the complexities of traditional insurance models. Track Topic" [ref=f276e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/function-health-R6FLPLsZ
+                      - generic [ref=f276e505]:
+                        - generic [ref=f276e506]:
+                          - generic [ref=f276e508]: Function health
+                          - generic [ref=f276e511]:
+                            - generic [ref=f276e512]:
+                              - generic [ref=f276e513]: 201K
+                              - generic [ref=f276e514]: Volume
+                            - generic [ref=f276e515]:
+                              - generic [ref=f276e516]: +1567%
+                              - generic [ref=f276e517]: Growth
+                        - generic [ref=f276e521]:
+                          - generic [ref=f276e522]: Healthcare technology company offering an insurance-free model with transparent pricing. Function Health partners with independent providers to deliver laboratory and medical services, aiming to simplify access to healthcare. It primarily targets individuals seeking straightforward, cost-effective healthcare solutions without the complexities of traditional insurance models.
+                          - generic [ref=f276e526]: Track Topic
+                  - link "Oura 246K Volume +1567% Growth The company is recognized for its innovative smart ring, which monitors various health metrics such as sleep patterns, physical activity, heart rate, and body temperature to deliver comprehensive health insights. This product differentiates itself by offering a discreet, wearable solution that provides users with detailed health data and personalized recommendations to improve overall well-being. The Oura Ring is primarily targeted at health-conscious individuals seeking to optimize their lifestyle through advanced health tracking technology. Track Topic" [ref=f276e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/oura-dr2Epngs
+                    - link "Oura 246K Volume +1567% Growth The company is recognized for its innovative smart ring, which monitors various health metrics such as sleep patterns, physical activity, heart rate, and body temperature to deliver comprehensive health insights. This product differentiates itself by offering a discreet, wearable solution that provides users with detailed health data and personalized recommendations to improve overall well-being. The Oura Ring is primarily targeted at health-conscious individuals seeking to optimize their lifestyle through advanced health tracking technology. Track Topic" [ref=f276e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/oura-dr2Epngs
+                      - generic [ref=f276e530]:
+                        - generic [ref=f276e531]:
+                          - generic [ref=f276e533]: Oura
+                          - generic [ref=f276e536]:
+                            - generic [ref=f276e537]:
+                              - generic [ref=f276e538]: 246K
+                              - generic [ref=f276e539]: Volume
+                            - generic [ref=f276e540]:
+                              - generic [ref=f276e541]: +1567%
+                              - generic [ref=f276e542]: Growth
+                        - generic [ref=f276e546]:
+                          - generic [ref=f276e547]: The company is recognized for its innovative smart ring, which monitors various health metrics such as sleep patterns, physical activity, heart rate, and body temperature to deliver comprehensive health insights. This product differentiates itself by offering a discreet, wearable solution that provides users with detailed health data and personalized recommendations to improve overall well-being. The Oura Ring is primarily targeted at health-conscious individuals seeking to optimize their lifestyle through advanced health tracking technology.
+                          - generic [ref=f276e551]: Track Topic
+                  - link "Reciprocity health 50 Volume +1567% Growth Company that operates at the intersection of behavioral economics and healthcare, aiming to redefine efficiency in value-based healthcare. Reciprocity Health offers a platform designed to enhance patient adherence and reduce medical expenses by leveraging advanced modeling and programmatic campaigns grounded in financial incentives, social dynamics, and gamification. The primary beneficiaries of Reciprocity Health's services are healthcare providers and patients seeking improved health outcomes and cost efficiency. Track Topic" [ref=f276e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reciprocity-health
+                    - link "Reciprocity health 50 Volume +1567% Growth Company that operates at the intersection of behavioral economics and healthcare, aiming to redefine efficiency in value-based healthcare. Reciprocity Health offers a platform designed to enhance patient adherence and reduce medical expenses by leveraging advanced modeling and programmatic campaigns grounded in financial incentives, social dynamics, and gamification. The primary beneficiaries of Reciprocity Health's services are healthcare providers and patients seeking improved health outcomes and cost efficiency. Track Topic" [ref=f276e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reciprocity-health
+                      - generic [ref=f276e555]:
+                        - generic [ref=f276e556]:
+                          - generic [ref=f276e558]: Reciprocity health
+                          - generic [ref=f276e561]:
+                            - generic [ref=f276e562]:
+                              - generic [ref=f276e563]: "50"
+                              - generic [ref=f276e564]: Volume
+                            - generic [ref=f276e565]:
+                              - generic [ref=f276e566]: +1567%
+                              - generic [ref=f276e567]: Growth
+                        - generic [ref=f276e571]:
+                          - generic [ref=f276e572]: Company that operates at the intersection of behavioral economics and healthcare, aiming to redefine efficiency in value-based healthcare. Reciprocity Health offers a platform designed to enhance patient adherence and reduce medical expenses by leveraging advanced modeling and programmatic campaigns grounded in financial incentives, social dynamics, and gamification. The primary beneficiaries of Reciprocity Health's services are healthcare providers and patients seeking improved health outcomes and cost efficiency.
+                          - generic [ref=f276e576]: Track Topic
+                  - link "Flow neuroscience 6.6K Volume +1533% Growth Company focused on developing innovative treatments for mental health issues, particularly depression, using scientific and technological advancements. Flow Neuroscience differentiates itself by offering non-invasive brain stimulation devices designed to be accessible and user-friendly, aiming to provide effective alternatives to traditional medication. The primary target demographic includes individuals suffering from depression who are seeking alternative or supplementary treatments to improve their mental health. Track Topic" [ref=f276e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/flow-neuroscience
+                    - link "Flow neuroscience 6.6K Volume +1533% Growth Company focused on developing innovative treatments for mental health issues, particularly depression, using scientific and technological advancements. Flow Neuroscience differentiates itself by offering non-invasive brain stimulation devices designed to be accessible and user-friendly, aiming to provide effective alternatives to traditional medication. The primary target demographic includes individuals suffering from depression who are seeking alternative or supplementary treatments to improve their mental health. Track Topic" [ref=f276e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/flow-neuroscience
+                      - generic [ref=f276e580]:
+                        - generic [ref=f276e581]:
+                          - generic [ref=f276e583]: Flow neuroscience
+                          - generic [ref=f276e586]:
+                            - generic [ref=f276e587]:
+                              - generic [ref=f276e588]: 6.6K
+                              - generic [ref=f276e589]: Volume
+                            - generic [ref=f276e590]:
+                              - generic [ref=f276e591]: +1533%
+                              - generic [ref=f276e592]: Growth
+                        - generic [ref=f276e596]:
+                          - generic [ref=f276e597]: Company focused on developing innovative treatments for mental health issues, particularly depression, using scientific and technological advancements. Flow Neuroscience differentiates itself by offering non-invasive brain stimulation devices designed to be accessible and user-friendly, aiming to provide effective alternatives to traditional medication. The primary target demographic includes individuals suffering from depression who are seeking alternative or supplementary treatments to improve their mental health.
+                          - generic [ref=f276e601]: Track Topic
+                  - link "Insilico Medicine 12.1K Volume +1533% Growth Clinical-stage biotech company that leverages generative AI to integrate biology, chemistry, and clinical trials analysis. Insilico Medicine differentiates itself by using advanced AI algorithms to accelerate drug discovery and development, aiming to reduce the time and cost associated with bringing new therapies to market. The company's primary target demographic includes pharmaceutical companies, research institutions, and healthcare providers seeking innovative solutions in drug development and personalized medicine. Track Topic" [ref=f276e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/insilico-medicine
+                    - link "Insilico Medicine 12.1K Volume +1533% Growth Clinical-stage biotech company that leverages generative AI to integrate biology, chemistry, and clinical trials analysis. Insilico Medicine differentiates itself by using advanced AI algorithms to accelerate drug discovery and development, aiming to reduce the time and cost associated with bringing new therapies to market. The company's primary target demographic includes pharmaceutical companies, research institutions, and healthcare providers seeking innovative solutions in drug development and personalized medicine. Track Topic" [ref=f276e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/insilico-medicine
+                      - generic [ref=f276e605]:
+                        - generic [ref=f276e606]:
+                          - generic [ref=f276e608]: Insilico Medicine
+                          - generic [ref=f276e611]:
+                            - generic [ref=f276e612]:
+                              - generic [ref=f276e613]: 12.1K
+                              - generic [ref=f276e614]: Volume
+                            - generic [ref=f276e615]:
+                              - generic [ref=f276e616]: +1533%
+                              - generic [ref=f276e617]: Growth
+                        - generic [ref=f276e621]:
+                          - generic [ref=f276e622]: Clinical-stage biotech company that leverages generative AI to integrate biology, chemistry, and clinical trials analysis. Insilico Medicine differentiates itself by using advanced AI algorithms to accelerate drug discovery and development, aiming to reduce the time and cost associated with bringing new therapies to market. The company's primary target demographic includes pharmaceutical companies, research institutions, and healthcare providers seeking innovative solutions in drug development and personalized medicine.
+                          - generic [ref=f276e626]: Track Topic
+                  - link "wellio 33.1K Volume +1520% Growth Wellio is an AI food tech company based in San Francisco, focused on enhancing meal planning and preparation through intelligent technology. Acquired by Kraft Heinz in 2018, Wellio's platform acts as a personal nutritionist, chef, and shopper, helping users discover, order, and prepare meals by delivering fresh ingredients and providing on-demand cooking support. This acquisition was part of Kraft Heinz's strategy to bolster its digital innovation efforts through its Evolv Ventures, a $100 million venture capital fund aimed at disrupting the food industry with emerging technologies. Track Topic" [ref=f276e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wellio
+                    - link "wellio 33.1K Volume +1520% Growth Wellio is an AI food tech company based in San Francisco, focused on enhancing meal planning and preparation through intelligent technology. Acquired by Kraft Heinz in 2018, Wellio's platform acts as a personal nutritionist, chef, and shopper, helping users discover, order, and prepare meals by delivering fresh ingredients and providing on-demand cooking support. This acquisition was part of Kraft Heinz's strategy to bolster its digital innovation efforts through its Evolv Ventures, a $100 million venture capital fund aimed at disrupting the food industry with emerging technologies. Track Topic" [ref=f276e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wellio
+                      - generic [ref=f276e630]:
+                        - generic [ref=f276e631]:
+                          - generic [ref=f276e633]: wellio
+                          - generic [ref=f276e636]:
+                            - generic [ref=f276e637]:
+                              - generic [ref=f276e638]: 33.1K
+                              - generic [ref=f276e639]: Volume
+                            - generic [ref=f276e640]:
+                              - generic [ref=f276e641]: +1520%
+                              - generic [ref=f276e642]: Growth
+                        - generic [ref=f276e646]:
+                          - generic [ref=f276e647]: Wellio is an AI food tech company based in San Francisco, focused on enhancing meal planning and preparation through intelligent technology. Acquired by Kraft Heinz in 2018, Wellio's platform acts as a personal nutritionist, chef, and shopper, helping users discover, order, and prepare meals by delivering fresh ingredients and providing on-demand cooking support. This acquisition was part of Kraft Heinz's strategy to bolster its digital innovation efforts through its Evolv Ventures, a $100 million venture capital fund aimed at disrupting the food industry with emerging technologies.
+                          - generic [ref=f276e651]: Track Topic
+                  - link "Twice toothpaste 1.9K Volume +1500% Growth Twice toothpaste is an oral care product line that includes both fluoride-free and fluoride-containing options. It features special ingredients like activated charcoal and hydroxyapatite, which aim to address various dental needs such as whitening and sensitivity. The target demographic includes individuals seeking specialized toothpaste solutions for enhanced oral health and cosmetic benefits. Track Topic" [ref=f276e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/twice-toothpaste
+                    - link "Twice toothpaste 1.9K Volume +1500% Growth Twice toothpaste is an oral care product line that includes both fluoride-free and fluoride-containing options. It features special ingredients like activated charcoal and hydroxyapatite, which aim to address various dental needs such as whitening and sensitivity. The target demographic includes individuals seeking specialized toothpaste solutions for enhanced oral health and cosmetic benefits. Track Topic" [ref=f276e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/twice-toothpaste
+                      - generic [ref=f276e655]:
+                        - generic [ref=f276e656]:
+                          - generic [ref=f276e658]: Twice toothpaste
+                          - generic [ref=f276e661]:
+                            - generic [ref=f276e662]:
+                              - generic [ref=f276e663]: 1.9K
+                              - generic [ref=f276e664]: Volume
+                            - generic [ref=f276e665]:
+                              - generic [ref=f276e666]: +1500%
+                              - generic [ref=f276e667]: Growth
+                        - generic [ref=f276e671]:
+                          - generic [ref=f276e672]: Twice toothpaste is an oral care product line that includes both fluoride-free and fluoride-containing options. It features special ingredients like activated charcoal and hydroxyapatite, which aim to address various dental needs such as whitening and sensitivity. The target demographic includes individuals seeking specialized toothpaste solutions for enhanced oral health and cosmetic benefits.
+                          - generic [ref=f276e676]: Track Topic
+                  - link "Currentbody 74K Volume +1467% Growth Retail company based in Cheadle Hulme, UK, specializing in beauty devices and related accessories. Currentbody differentiates itself by sourcing breakthrough, clinically proven technologies and making them accessible for home use, providing a wide range of products that cater to various beauty and wellness needs. The company primarily targets consumers interested in advanced beauty treatments and home-use beauty devices. Track Topic" [ref=f276e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/currentbody
+                    - link "Currentbody 74K Volume +1467% Growth Retail company based in Cheadle Hulme, UK, specializing in beauty devices and related accessories. Currentbody differentiates itself by sourcing breakthrough, clinically proven technologies and making them accessible for home use, providing a wide range of products that cater to various beauty and wellness needs. The company primarily targets consumers interested in advanced beauty treatments and home-use beauty devices. Track Topic" [ref=f276e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/currentbody
+                      - generic [ref=f276e680]:
+                        - generic [ref=f276e681]:
+                          - generic [ref=f276e683]: Currentbody
+                          - generic [ref=f276e686]:
+                            - generic [ref=f276e687]:
+                              - generic [ref=f276e688]: 74K
+                              - generic [ref=f276e689]: Volume
+                            - generic [ref=f276e690]:
+                              - generic [ref=f276e691]: +1467%
+                              - generic [ref=f276e692]: Growth
+                        - generic [ref=f276e696]:
+                          - generic [ref=f276e697]: Retail company based in Cheadle Hulme, UK, specializing in beauty devices and related accessories. Currentbody differentiates itself by sourcing breakthrough, clinically proven technologies and making them accessible for home use, providing a wide range of products that cater to various beauty and wellness needs. The company primarily targets consumers interested in advanced beauty treatments and home-use beauty devices.
+                          - generic [ref=f276e701]: Track Topic
+                  - link "Ostrichpillow 18.1K Volume +1467% Growth The brand offers innovative travel and relaxation products, including uniquely designed pillows and accessories aimed at enhancing comfort and rest in various environments. It differentiates itself with its distinctive designs that cater to the needs of travelers and individuals seeking relaxation solutions. The target demographic includes frequent travelers, office workers, and anyone looking for portable and effective relaxation aids. Track Topic" [ref=f276e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ostrichpillow-5cYPMuMp
+                    - link "Ostrichpillow 18.1K Volume +1467% Growth The brand offers innovative travel and relaxation products, including uniquely designed pillows and accessories aimed at enhancing comfort and rest in various environments. It differentiates itself with its distinctive designs that cater to the needs of travelers and individuals seeking relaxation solutions. The target demographic includes frequent travelers, office workers, and anyone looking for portable and effective relaxation aids. Track Topic" [ref=f276e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ostrichpillow-5cYPMuMp
+                      - generic [ref=f276e705]:
+                        - generic [ref=f276e706]:
+                          - generic [ref=f276e708]: Ostrichpillow
+                          - generic [ref=f276e711]:
+                            - generic [ref=f276e712]:
+                              - generic [ref=f276e713]: 18.1K
+                              - generic [ref=f276e714]: Volume
+                            - generic [ref=f276e715]:
+                              - generic [ref=f276e716]: +1467%
+                              - generic [ref=f276e717]: Growth
+                        - generic [ref=f276e721]:
+                          - generic [ref=f276e722]: The brand offers innovative travel and relaxation products, including uniquely designed pillows and accessories aimed at enhancing comfort and rest in various environments. It differentiates itself with its distinctive designs that cater to the needs of travelers and individuals seeking relaxation solutions. The target demographic includes frequent travelers, office workers, and anyone looking for portable and effective relaxation aids.
+                          - generic [ref=f276e726]: Track Topic
+                  - link "findhelp 14.8K Volume +1440% Growth Service that assists individuals in locating food assistance, help with paying bills, and other free or reduced-cost programs, including those related to the COVID-19 pandemic. It enables users to search for and connect with support services such as financial assistance, food pantries, medical care, and other forms of aid available in their area across the United States. This service is particularly beneficial for individuals and families in need of financial and social support, especially during times of crisis. Track Topic" [ref=f276e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/findhelp
+                    - link "findhelp 14.8K Volume +1440% Growth Service that assists individuals in locating food assistance, help with paying bills, and other free or reduced-cost programs, including those related to the COVID-19 pandemic. It enables users to search for and connect with support services such as financial assistance, food pantries, medical care, and other forms of aid available in their area across the United States. This service is particularly beneficial for individuals and families in need of financial and social support, especially during times of crisis. Track Topic" [ref=f276e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/findhelp
+                      - generic [ref=f276e730]:
+                        - generic [ref=f276e731]:
+                          - generic [ref=f276e733]: findhelp
+                          - generic [ref=f276e736]:
+                            - generic [ref=f276e737]:
+                              - generic [ref=f276e738]: 14.8K
+                              - generic [ref=f276e739]: Volume
+                            - generic [ref=f276e740]:
+                              - generic [ref=f276e741]: +1440%
+                              - generic [ref=f276e742]: Growth
+                        - generic [ref=f276e746]:
+                          - generic [ref=f276e747]: Service that assists individuals in locating food assistance, help with paying bills, and other free or reduced-cost programs, including those related to the COVID-19 pandemic. It enables users to search for and connect with support services such as financial assistance, food pantries, medical care, and other forms of aid available in their area across the United States. This service is particularly beneficial for individuals and families in need of financial and social support, especially during times of crisis.
+                          - generic [ref=f276e751]: Track Topic
+                  - link "Grow therapy 246K Volume +1425% Growth This company facilitates access to mental healthcare by connecting clients with qualified in-network therapists. It differentiates itself by focusing on expanding access to mental health services through a network of vetted professionals, ensuring clients receive appropriate care. The primary beneficiaries of this service are individuals seeking mental health support who prefer or require in-network therapy options. Track Topic" [ref=f276e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grow-therapy
+                    - link "Grow therapy 246K Volume +1425% Growth This company facilitates access to mental healthcare by connecting clients with qualified in-network therapists. It differentiates itself by focusing on expanding access to mental health services through a network of vetted professionals, ensuring clients receive appropriate care. The primary beneficiaries of this service are individuals seeking mental health support who prefer or require in-network therapy options. Track Topic" [ref=f276e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grow-therapy
+                      - generic [ref=f276e755]:
+                        - generic [ref=f276e756]:
+                          - generic [ref=f276e758]: Grow therapy
+                          - generic [ref=f276e761]:
+                            - generic [ref=f276e762]:
+                              - generic [ref=f276e763]: 246K
+                              - generic [ref=f276e764]: Volume
+                            - generic [ref=f276e765]:
+                              - generic [ref=f276e766]: +1425%
+                              - generic [ref=f276e767]: Growth
+                        - generic [ref=f276e771]:
+                          - generic [ref=f276e772]: This company facilitates access to mental healthcare by connecting clients with qualified in-network therapists. It differentiates itself by focusing on expanding access to mental health services through a network of vetted professionals, ensuring clients receive appropriate care. The primary beneficiaries of this service are individuals seeking mental health support who prefer or require in-network therapy options.
+                          - generic [ref=f276e776]: Track Topic
+                  - link "Vt cosmetics 74K Volume +1420% Growth South Korean beauty brand recognized for its skincare and makeup products, often collaborating with celebrities such as BTS. Vt Cosmetics is distinguished by its use of innovative ingredients like Cica, which are designed to enhance skin health and appearance. The brand primarily targets beauty enthusiasts and consumers interested in K-beauty trends and innovative skincare solutions. Track Topic" [ref=f276e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vt-cosmetics-achTp7kn
+                    - link "Vt cosmetics 74K Volume +1420% Growth South Korean beauty brand recognized for its skincare and makeup products, often collaborating with celebrities such as BTS. Vt Cosmetics is distinguished by its use of innovative ingredients like Cica, which are designed to enhance skin health and appearance. The brand primarily targets beauty enthusiasts and consumers interested in K-beauty trends and innovative skincare solutions. Track Topic" [ref=f276e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vt-cosmetics-achTp7kn
+                      - generic [ref=f276e780]:
+                        - generic [ref=f276e781]:
+                          - generic [ref=f276e783]: Vt cosmetics
+                          - generic [ref=f276e786]:
+                            - generic [ref=f276e787]:
+                              - generic [ref=f276e788]: 74K
+                              - generic [ref=f276e789]: Volume
+                            - generic [ref=f276e790]:
+                              - generic [ref=f276e791]: +1420%
+                              - generic [ref=f276e792]: Growth
+                        - generic [ref=f276e796]:
+                          - generic [ref=f276e797]: South Korean beauty brand recognized for its skincare and makeup products, often collaborating with celebrities such as BTS. Vt Cosmetics is distinguished by its use of innovative ingredients like Cica, which are designed to enhance skin health and appearance. The brand primarily targets beauty enthusiasts and consumers interested in K-beauty trends and innovative skincare solutions.
+                          - generic [ref=f276e801]: Track Topic
+                  - link "OneSkin 40.5K Volume +1350% Growth Longevity-focused company developing products aimed at extending skin and body health by targeting the aging process. OneSkin differentiates itself by utilizing principles of aging and longevity science to create products designed to improve skin health and potentially slow down aging. The target demographic includes individuals interested in anti-aging solutions and maintaining long-term skin health. Track Topic" [ref=f276e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/oneskin
+                    - link "OneSkin 40.5K Volume +1350% Growth Longevity-focused company developing products aimed at extending skin and body health by targeting the aging process. OneSkin differentiates itself by utilizing principles of aging and longevity science to create products designed to improve skin health and potentially slow down aging. The target demographic includes individuals interested in anti-aging solutions and maintaining long-term skin health. Track Topic" [ref=f276e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/oneskin
+                      - generic [ref=f276e805]:
+                        - generic [ref=f276e806]:
+                          - generic [ref=f276e808]: OneSkin
+                          - generic [ref=f276e811]:
+                            - generic [ref=f276e812]:
+                              - generic [ref=f276e813]: 40.5K
+                              - generic [ref=f276e814]: Volume
+                            - generic [ref=f276e815]:
+                              - generic [ref=f276e816]: +1350%
+                              - generic [ref=f276e817]: Growth
+                        - generic [ref=f276e821]:
+                          - generic [ref=f276e822]: Longevity-focused company developing products aimed at extending skin and body health by targeting the aging process. OneSkin differentiates itself by utilizing principles of aging and longevity science to create products designed to improve skin health and potentially slow down aging. The target demographic includes individuals interested in anti-aging solutions and maintaining long-term skin health.
+                          - generic [ref=f276e826]: Track Topic
+                  - link "Cleerly 5.4K Volume +1320% Growth Cleerly is a digital healthcare company that utilizes artificial intelligence (AI) to transform the diagnosis and treatment of heart disease. By analyzing coronary computed tomography angiography (CCTA) images, Cleerly's platform precisely identifies and quantifies atherosclerosis, enabling clinicians to develop personalized treatment plans. Their services are designed for healthcare providers and patients seeking accurate, non-invasive assessments of heart disease risk Track Topic" [ref=f276e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cleerly
+                    - link "Cleerly 5.4K Volume +1320% Growth Cleerly is a digital healthcare company that utilizes artificial intelligence (AI) to transform the diagnosis and treatment of heart disease. By analyzing coronary computed tomography angiography (CCTA) images, Cleerly's platform precisely identifies and quantifies atherosclerosis, enabling clinicians to develop personalized treatment plans. Their services are designed for healthcare providers and patients seeking accurate, non-invasive assessments of heart disease risk Track Topic" [ref=f276e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cleerly
+                      - generic [ref=f276e830]:
+                        - generic [ref=f276e831]:
+                          - generic [ref=f276e833]: Cleerly
+                          - generic [ref=f276e836]:
+                            - generic [ref=f276e837]:
+                              - generic [ref=f276e838]: 5.4K
+                              - generic [ref=f276e839]: Volume
+                            - generic [ref=f276e840]:
+                              - generic [ref=f276e841]: +1320%
+                              - generic [ref=f276e842]: Growth
+                        - generic [ref=f276e846]:
+                          - generic [ref=f276e847]: Cleerly is a digital healthcare company that utilizes artificial intelligence (AI) to transform the diagnosis and treatment of heart disease. By analyzing coronary computed tomography angiography (CCTA) images, Cleerly's platform precisely identifies and quantifies atherosclerosis, enabling clinicians to develop personalized treatment plans. Their services are designed for healthcare providers and patients seeking accurate, non-invasive assessments of heart disease risk
+                          - generic [ref=f276e851]: Track Topic
+                  - link "Everyday dose 74K Volume +1320% Growth Everyday Dose is a wellness brand that offers a product called 'The Mushroom Latte,' which is a coffee extract formulated with ingredients such as grass-fed collagen, Lion's Mane, Chaga, and L-Theanine. This product aims to enhance focus, energy, digestion, and immunity, differentiating itself from traditional coffee by incorporating functional mushrooms and other health-boosting components. The target demographic includes health-conscious individuals seeking a nutritious alternative to regular coffee that supports overall well-being. Track Topic" [ref=f276e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/everyday-dose
+                    - link "Everyday dose 74K Volume +1320% Growth Everyday Dose is a wellness brand that offers a product called 'The Mushroom Latte,' which is a coffee extract formulated with ingredients such as grass-fed collagen, Lion's Mane, Chaga, and L-Theanine. This product aims to enhance focus, energy, digestion, and immunity, differentiating itself from traditional coffee by incorporating functional mushrooms and other health-boosting components. The target demographic includes health-conscious individuals seeking a nutritious alternative to regular coffee that supports overall well-being. Track Topic" [ref=f276e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/everyday-dose
+                      - generic [ref=f276e855]:
+                        - generic [ref=f276e856]:
+                          - generic [ref=f276e858]: Everyday dose
+                          - generic [ref=f276e861]:
+                            - generic [ref=f276e862]:
+                              - generic [ref=f276e863]: 74K
+                              - generic [ref=f276e864]: Volume
+                            - generic [ref=f276e865]:
+                              - generic [ref=f276e866]: +1320%
+                              - generic [ref=f276e867]: Growth
+                        - generic [ref=f276e871]:
+                          - generic [ref=f276e872]: Everyday Dose is a wellness brand that offers a product called 'The Mushroom Latte,' which is a coffee extract formulated with ingredients such as grass-fed collagen, Lion's Mane, Chaga, and L-Theanine. This product aims to enhance focus, energy, digestion, and immunity, differentiating itself from traditional coffee by incorporating functional mushrooms and other health-boosting components. The target demographic includes health-conscious individuals seeking a nutritious alternative to regular coffee that supports overall well-being.
+                          - generic [ref=f276e876]: Track Topic
+                  - link "Gymreapers 40.5K Volume +1300% Growth Fitness brand that offers high-quality gym and weightlifting gear, including weightlifting belts, training shorts, and weightlifting shirts. Gymreapers differentiates itself by providing durable and well-reviewed products that cater to serious fitness enthusiasts and weightlifters. The brand primarily targets individuals who are dedicated to strength training and seek reliable, performance-enhancing gym equipment. Track Topic" [ref=f276e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gymreapers
+                    - link "Gymreapers 40.5K Volume +1300% Growth Fitness brand that offers high-quality gym and weightlifting gear, including weightlifting belts, training shorts, and weightlifting shirts. Gymreapers differentiates itself by providing durable and well-reviewed products that cater to serious fitness enthusiasts and weightlifters. The brand primarily targets individuals who are dedicated to strength training and seek reliable, performance-enhancing gym equipment. Track Topic" [ref=f276e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gymreapers
+                      - generic [ref=f276e880]:
+                        - generic [ref=f276e881]:
+                          - generic [ref=f276e883]: Gymreapers
+                          - generic [ref=f276e886]:
+                            - generic [ref=f276e887]:
+                              - generic [ref=f276e888]: 40.5K
+                              - generic [ref=f276e889]: Volume
+                            - generic [ref=f276e890]:
+                              - generic [ref=f276e891]: +1300%
+                              - generic [ref=f276e892]: Growth
+                        - generic [ref=f276e896]:
+                          - generic [ref=f276e897]: Fitness brand that offers high-quality gym and weightlifting gear, including weightlifting belts, training shorts, and weightlifting shirts. Gymreapers differentiates itself by providing durable and well-reviewed products that cater to serious fitness enthusiasts and weightlifters. The brand primarily targets individuals who are dedicated to strength training and seek reliable, performance-enhancing gym equipment.
+                          - generic [ref=f276e901]: Track Topic
+                  - link "Native pet 22.2K Volume +1300% Growth Company specializing in natural and organic pet supplements, focusing on high-quality, clean-label products for pets, particularly dogs. Native Pet differentiates itself by using simple, natural ingredients without artificial additives or fillers, catering to various health needs such as digestion, joint health, and overall wellness. The target demographic includes pet owners seeking natural and effective supplements to enhance their pets' health and well-being. Track Topic" [ref=f276e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/native-pet-Y7Ys7Xpy
+                    - link "Native pet 22.2K Volume +1300% Growth Company specializing in natural and organic pet supplements, focusing on high-quality, clean-label products for pets, particularly dogs. Native Pet differentiates itself by using simple, natural ingredients without artificial additives or fillers, catering to various health needs such as digestion, joint health, and overall wellness. The target demographic includes pet owners seeking natural and effective supplements to enhance their pets' health and well-being. Track Topic" [ref=f276e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/native-pet-Y7Ys7Xpy
+                      - generic [ref=f276e905]:
+                        - generic [ref=f276e906]:
+                          - generic [ref=f276e908]: Native pet
+                          - generic [ref=f276e911]:
+                            - generic [ref=f276e912]:
+                              - generic [ref=f276e913]: 22.2K
+                              - generic [ref=f276e914]: Volume
+                            - generic [ref=f276e915]:
+                              - generic [ref=f276e916]: +1300%
+                              - generic [ref=f276e917]: Growth
+                        - generic [ref=f276e921]:
+                          - generic [ref=f276e922]: Company specializing in natural and organic pet supplements, focusing on high-quality, clean-label products for pets, particularly dogs. Native Pet differentiates itself by using simple, natural ingredients without artificial additives or fillers, catering to various health needs such as digestion, joint health, and overall wellness. The target demographic includes pet owners seeking natural and effective supplements to enhance their pets' health and well-being.
+                          - generic [ref=f276e926]: Track Topic
+                  - link "Scope security 260 Volume +1300% Growth Company offering managed detection and response services aimed at safeguarding healthcare institutions from cyber threats. Scope Security differentiates itself by focusing specifically on the unique cybersecurity needs of hospitals, clinics, and large provider systems, providing tailored solutions to protect sensitive medical data and ensure operational continuity. The primary beneficiaries of Scope Security's services are healthcare organizations seeking robust protection against cyber attacks and data breaches. Track Topic" [ref=f276e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scope-security
+                    - link "Scope security 260 Volume +1300% Growth Company offering managed detection and response services aimed at safeguarding healthcare institutions from cyber threats. Scope Security differentiates itself by focusing specifically on the unique cybersecurity needs of hospitals, clinics, and large provider systems, providing tailored solutions to protect sensitive medical data and ensure operational continuity. The primary beneficiaries of Scope Security's services are healthcare organizations seeking robust protection against cyber attacks and data breaches. Track Topic" [ref=f276e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scope-security
+                      - generic [ref=f276e930]:
+                        - generic [ref=f276e931]:
+                          - generic [ref=f276e933]: Scope security
+                          - generic [ref=f276e936]:
+                            - generic [ref=f276e937]:
+                              - generic [ref=f276e938]: "260"
+                              - generic [ref=f276e939]: Volume
+                            - generic [ref=f276e940]:
+                              - generic [ref=f276e941]: +1300%
+                              - generic [ref=f276e942]: Growth
+                        - generic [ref=f276e946]:
+                          - generic [ref=f276e947]: Company offering managed detection and response services aimed at safeguarding healthcare institutions from cyber threats. Scope Security differentiates itself by focusing specifically on the unique cybersecurity needs of hospitals, clinics, and large provider systems, providing tailored solutions to protect sensitive medical data and ensure operational continuity. The primary beneficiaries of Scope Security's services are healthcare organizations seeking robust protection against cyber attacks and data breaches.
+                          - generic [ref=f276e951]: Track Topic
+                  - link "District Vision 40.5K Volume +1267% Growth A company that researches and develops sports sunglasses and tools specifically designed for runners. District Vision focuses on creating high-quality products that cater to the unique needs of athletes, differentiating itself through its commitment to performance and innovation. The primary target demographic includes runners and athletes seeking specialized eyewear and accessories to enhance their performance. Track Topic" [ref=f276e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/district-vision
+                    - link "District Vision 40.5K Volume +1267% Growth A company that researches and develops sports sunglasses and tools specifically designed for runners. District Vision focuses on creating high-quality products that cater to the unique needs of athletes, differentiating itself through its commitment to performance and innovation. The primary target demographic includes runners and athletes seeking specialized eyewear and accessories to enhance their performance. Track Topic" [ref=f276e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/district-vision
+                      - generic [ref=f276e955]:
+                        - generic [ref=f276e956]:
+                          - generic [ref=f276e958]: District Vision
+                          - generic [ref=f276e961]:
+                            - generic [ref=f276e962]:
+                              - generic [ref=f276e963]: 40.5K
+                              - generic [ref=f276e964]: Volume
+                            - generic [ref=f276e965]:
+                              - generic [ref=f276e966]: +1267%
+                              - generic [ref=f276e967]: Growth
+                        - generic [ref=f276e971]:
+                          - generic [ref=f276e972]: A company that researches and develops sports sunglasses and tools specifically designed for runners. District Vision focuses on creating high-quality products that cater to the unique needs of athletes, differentiating itself through its commitment to performance and innovation. The primary target demographic includes runners and athletes seeking specialized eyewear and accessories to enhance their performance.
+                          - generic [ref=f276e976]: Track Topic
+                  - link "UK Biobank 33.1K Volume +1267% Growth A large long-term biobank study in the United Kingdom that began in 2006, focusing on the contributions of genetic predisposition and environmental exposure to disease development. It serves as a significant resource for cancer research, containing de-identified genetic, lifestyle, and health information, as well as biological samples. The UK Biobank primarily benefits researchers and scientists in the fields of genetics, epidemiology, and public health. Track Topic" [ref=f276e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/uk-biobank
+                    - link "UK Biobank 33.1K Volume +1267% Growth A large long-term biobank study in the United Kingdom that began in 2006, focusing on the contributions of genetic predisposition and environmental exposure to disease development. It serves as a significant resource for cancer research, containing de-identified genetic, lifestyle, and health information, as well as biological samples. The UK Biobank primarily benefits researchers and scientists in the fields of genetics, epidemiology, and public health. Track Topic" [ref=f276e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/uk-biobank
+                      - generic [ref=f276e980]:
+                        - generic [ref=f276e981]:
+                          - generic [ref=f276e983]: UK Biobank
+                          - generic [ref=f276e986]:
+                            - generic [ref=f276e987]:
+                              - generic [ref=f276e988]: 33.1K
+                              - generic [ref=f276e989]: Volume
+                            - generic [ref=f276e990]:
+                              - generic [ref=f276e991]: +1267%
+                              - generic [ref=f276e992]: Growth
+                        - generic [ref=f276e996]:
+                          - generic [ref=f276e997]: A large long-term biobank study in the United Kingdom that began in 2006, focusing on the contributions of genetic predisposition and environmental exposure to disease development. It serves as a significant resource for cancer research, containing de-identified genetic, lifestyle, and health information, as well as biological samples. The UK Biobank primarily benefits researchers and scientists in the fields of genetics, epidemiology, and public health.
+                          - generic [ref=f276e1001]: Track Topic
+                - generic [ref=f276e1003]:
+                  - link [ref=f276e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f276e1005]
+                  - link "1" [ref=f276e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-growth?brands=true
+                  - link "2" [ref=f276e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-growth?page=2&brands=true
+                  - generic [ref=f276e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f276e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-growth?page=4&brands=true
+                  - link "5" [ref=f276e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-growth?page=5&brands=true
+                  - link [ref=f276e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-growth?page=4&brands=true
+                    - img [ref=f276e1013]
+              - contentinfo [ref=f276e1015]:
+                - paragraph [ref=f276e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f275e39]:
+          - list "유용한 링크" [ref=f275e41]:
+            - listitem [ref=f275e42]:
+              - link "쿠키 설정" [ref=f275e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f275e44]:
+              - link "법률 정보" [ref=f275e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f275e46]:
+              - link "문의하기" [ref=f275e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f275e48] [cursor=pointer]
+        - contentinfo [ref=f275e53]:
+          - generic [ref=f275e54]:
+            - generic [ref=f275e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f275e56]
+              - paragraph [ref=f275e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f275e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f275e59]:
+              - generic [ref=f275e60]:
+                - paragraph [ref=f275e61]: Semrush
+                - list [ref=f275e62]:
+                  - listitem [ref=f275e63]:
+                    - link "Semrush One" [ref=f275e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f275e65]:
+                    - link "기능" [ref=f275e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f275e67]:
+                    - link "가격" [ref=f275e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f275e69]:
+                    - link "Semrush 비교" [ref=f275e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f275e71]:
+                    - link "성공사례" [ref=f275e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f275e73]:
+                    - link "통계 자료 및 수치" [ref=f275e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f275e75]:
+                    - link "제휴 프로그램" [ref=f275e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f275e77]:
+                - paragraph [ref=f275e78]: 추가 도구
+                - list [ref=f275e79]:
+                  - listitem [ref=f275e80]:
+                    - link "엔터프라이즈 SEO" [ref=f275e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f275e82]:
+                    - link "엔터프라이즈 AIO" [ref=f275e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f275e84]:
+                    - link "엔터프라이즈 SI" [ref=f275e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f275e86]:
+                    - link "Insights24" [ref=f275e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f275e88]:
+                    - link "Mfour" [ref=f275e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f275e90]:
+                    - link "App Center" [ref=f275e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f275e92]:
+                    - link "상위 웹사이트" [ref=f275e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f275e94]:
+                    - link "무료 도구" [ref=f275e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f275e96]:
+                    - link "Sensor" [ref=f275e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f275e98]:
+                - paragraph [ref=f275e99]: 회사
+                - list [ref=f275e100]:
+                  - listitem [ref=f275e101]:
+                    - link "회사 정보" [ref=f275e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f275e103]:
+                    - link "뉴스" [ref=f275e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f275e105]:
+                    - link "지원 가능 직무" [ref=f275e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f275e107]:
+                    - link "파트너" [ref=f275e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f275e109]:
+                    - link "Semrush Select" [ref=f275e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f275e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f275e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f275e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f275e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f275e115]:
+                    - link "문의하기" [ref=f275e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f275e117]:
+                - generic [ref=f275e118]:
+                  - paragraph [ref=f275e119]: 지원
+                  - list [ref=f275e120]:
+                    - listitem [ref=f275e121]:
+                      - link "지식 베이스" [ref=f275e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f275e123]:
+                      - link "아카데미" [ref=f275e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f275e125]:
+                      - link "Semrush API" [ref=f275e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f275e127]:
+                  - paragraph [ref=f275e128]: 업계 뉴스
+                  - list [ref=f275e129]:
+                    - listitem [ref=f275e130]:
+                      - link "Semrush 블로그" [ref=f275e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f275e132]:
+                      - link "웨비나" [ref=f275e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f275e134]:
+                      - link "앰배서더 프로그램" [ref=f275e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f275e136]:
+              - list [ref=f275e137]:
+                - listitem [ref=f275e138]:
+                  - link "Semrush linkedin" [ref=f275e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f275e140]:
+                  - link "Semrush instagram" [ref=f275e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f275e142]:
+                  - link "Semrush tiktok" [ref=f275e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f275e144]:
+                  - link "Semrush youtube" [ref=f275e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f275e146]:
+                  - link "Semrush facebook" [ref=f275e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f275e148]:
+                  - link "Semrush twitter" [ref=f275e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f275e150]:
+                - link "Adobe" [ref=f275e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f275e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f275e154]:
+              - listitem [ref=f275e155]:
+                - link "개인정보처리방침" [ref=f275e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f275e157]:
+                - link "서비스 약관" [ref=f275e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f275e159]:
+                - link "쿠키 설정" [ref=f275e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f275e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f275e164]:
+    
+  - button "Open Intercom Messenger" [ref=f275e165] [cursor=pointer]:
+    - img [ref=f275e167]
+    - generic:
+      - img

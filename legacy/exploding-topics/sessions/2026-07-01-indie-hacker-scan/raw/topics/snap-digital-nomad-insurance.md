@@ -1,0 +1,470 @@
+- generic [active] [ref=f2104e1]:
+  - generic [ref=f2104e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2104e4]
+    - generic [ref=f2104e5]:
+      - main [ref=f2104e6]:
+        - generic [ref=f2104e8]:
+          - generic [ref=f2104e10]:
+            - generic [ref=f2104e11]:
+              - link "Go to Semrush home" [ref=f2104e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2104e13]
+              - navigation [ref=f2104e15]:
+                - link "My apps" [ref=f2104e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2104e18]: My apps
+                - link "Store" [ref=f2104e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2104e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2104e22]:
+              - link "Exploding Topics" [ref=f2104e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2104e25]: Exploding Topics
+            - generic [ref=f2104e26]:
+              - link "User manual" [ref=f2104e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2104e28]:
+                  - img
+                  - generic [ref=f2104e29]: User manual
+              - button "Send feedback" [ref=f2104e30] [cursor=pointer]:
+                - generic [ref=f2104e31]:
+                  - img
+                  - generic [ref=f2104e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2104e33] [cursor=pointer]:
+                - img [ref=f2104e35]
+          - iframe [ref=f2104e38]:
+            - generic [ref=f2105e81]:
+              - generic [ref=f2105e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2105e83]:
+                  - link [ref=f2105e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2105e85]
+                  - link "Dashboard" [ref=f2105e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2105e105]
+                    - generic [ref=f2105e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2105e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2105e112]
+                    - generic [ref=f2105e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2105e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2105e123]
+                    - generic [ref=f2105e128]: Trends Database
+                    - img [ref=f2105e129]
+                  - link "TikTok Insights BETA" [ref=f2105e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2105e133]
+                    - generic [ref=f2105e137]: TikTok Insights
+                    - generic [ref=f2105e138]: BETA
+                  - link "Trend Analysis" [ref=f2105e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2105e141]
+                    - generic [ref=f2105e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2105e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2105e148]
+                    - generic [ref=f2105e151]: Trending Startups
+                  - link "Trending Products" [ref=f2105e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2105e154]
+                    - generic [ref=f2105e161]: Trending Products
+                  - link "Meta Trends" [ref=f2105e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2105e164]
+                    - generic [ref=f2105e168]: Meta Trends
+                  - link "Reports Library" [ref=f2105e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2105e171]
+                    - generic [ref=f2105e178]: Reports Library
+                  - link "API Access" [ref=f2105e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2105e181]
+                    - generic [ref=f2105e185]: API Access
+              - generic [ref=f2105e187]:
+                - generic [ref=f2105e189]:
+                  - heading "Digital nomad insurance" [level=1] [ref=f2105e191]
+                  - generic [ref=f2105e192]:
+                    - button "Export To CSV" [ref=f2105e194] [cursor=pointer]:
+                      - img [ref=f2105e195]
+                      - text: Export To CSV
+                    - generic [ref=f2105e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2105e202]:
+                  - generic [ref=f2105e205]:
+                    - generic [ref=f2105e206]:
+                      - button "5 years" [ref=f2105e209] [cursor=pointer]:
+                        - generic [ref=f2105e210]: 5 years
+                        - img [ref=f2105e211]
+                      - generic [ref=f2105e214]:
+                        - generic [ref=f2105e215] [cursor=pointer]:
+                          - paragraph [ref=f2105e216]:
+                            - img [ref=f2105e217]
+                          - paragraph [ref=f2105e219]: Forecast
+                          - generic [ref=f2105e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2105e224]
+                    - generic [ref=f2105e228]:
+                      - generic [ref=f2105e229]:
+                        - generic [ref=f2105e230]: "590"
+                        - generic [ref=f2105e231]:
+                          - text: Volume
+                          - img [ref=f2105e232]
+                      - generic [ref=f2105e234]:
+                        - generic [ref=f2105e235]: +5000%
+                        - generic [ref=f2105e236]:
+                          - text: Growth
+                          - img [ref=f2105e237]
+                  - generic [ref=f2105e243]:
+                    - generic [ref=f2105e244]:
+                      - text: About the Topic
+                      - img [ref=f2105e247]
+                    - paragraph [ref=f2105e251]: Travel medical insurance tailored for individuals who frequently travel and work remotely from various global locations. This insurance offers coverage for medical expenses, emergencies, and other travel-related incidents while the insured is outside their home country, providing peace of mind and financial protection. Digital nomad insurance is particularly beneficial for remote workers, freelancers, and entrepreneurs who lead a location-independent lifestyle.
+                  - generic [ref=f2105e252]:
+                    - generic [ref=f2105e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2105e254]
+                    - generic [ref=f2105e257]:
+                      - img [ref=f2105e260]
+                      - img [ref=f2105e268]
+                      - img [ref=f2105e275]
+                      - img [ref=f2105e282]
+                      - img [ref=f2105e290]
+                      - img [ref=f2105e298]
+                      - img [ref=f2105e305]
+                      - img [ref=f2105e313]
+                    - generic [ref=f2105e318]:
+                      - button [ref=f2105e319] [cursor=pointer]:
+                        - img [ref=f2105e320]
+                      - generic [ref=f2105e324]:
+                        - generic:
+                          - img [ref=f2105e327]
+                          - img [ref=f2105e331]
+                          - img [ref=f2105e334]
+                          - img [ref=f2105e337]
+                          - img [ref=f2105e341]
+                          - img [ref=f2105e345]
+                          - img [ref=f2105e348]
+                          - img [ref=f2105e352]
+                  - generic [ref=f2105e354]:
+                    - generic [ref=f2105e355]: Key Indicators
+                    - generic [ref=f2105e357]:
+                      - generic [ref=f2105e358]:
+                        - heading "Growth" [level=6] [ref=f2105e359]:
+                          - text: Growth
+                          - img [ref=f2105e362]
+                        - list [ref=f2105e364]:
+                          - listitem [ref=f2105e365]:
+                            - generic [ref=f2105e366]: Exploding
+                          - listitem [ref=f2105e367]:
+                            - generic [ref=f2105e368]: Regular
+                          - listitem [ref=f2105e369]:
+                            - generic [ref=f2105e370]: Peaked
+                      - generic [ref=f2105e371]:
+                        - heading "Speed" [level=6] [ref=f2105e372]:
+                          - text: Speed
+                          - img [ref=f2105e375]
+                        - list [ref=f2105e377]:
+                          - listitem [ref=f2105e378]:
+                            - generic [ref=f2105e379]: Exponential
+                          - listitem [ref=f2105e380]:
+                            - generic [ref=f2105e381]: Constant
+                          - listitem [ref=f2105e382]:
+                            - generic [ref=f2105e383]: Stationary
+                      - generic [ref=f2105e384]:
+                        - heading "Seasonality" [level=6] [ref=f2105e385]:
+                          - text: Seasonality
+                          - img [ref=f2105e388]
+                        - list [ref=f2105e390]:
+                          - listitem [ref=f2105e391]:
+                            - generic [ref=f2105e392]: High
+                          - listitem [ref=f2105e393]:
+                            - generic [ref=f2105e394]: Medium
+                          - listitem [ref=f2105e395]:
+                            - generic [ref=f2105e396]: Low
+                      - generic [ref=f2105e397]:
+                        - heading "Volatility" [level=6] [ref=f2105e398]:
+                          - text: Volatility
+                          - img [ref=f2105e401]
+                        - list [ref=f2105e403]:
+                          - listitem [ref=f2105e404]:
+                            - generic [ref=f2105e405]: High
+                          - listitem [ref=f2105e406]:
+                            - generic [ref=f2105e407]: Average
+                          - listitem [ref=f2105e408]:
+                            - generic [ref=f2105e409]: Low
+                      - generic [ref=f2105e410]:
+                        - heading "Sentiment" [level=6] [ref=f2105e411]:
+                          - text: Sentiment
+                          - img [ref=f2105e414]
+                        - list [ref=f2105e416]:
+                          - listitem [ref=f2105e417]:
+                            - generic [ref=f2105e418]: Positive
+                          - listitem [ref=f2105e419]:
+                            - generic [ref=f2105e420]: Neutral
+                          - listitem [ref=f2105e421]:
+                            - generic [ref=f2105e422]: Negative
+                      - generic [ref=f2105e423]:
+                        - heading "Forecast" [level=6] [ref=f2105e424]:
+                          - text: Forecast
+                          - img [ref=f2105e427]
+                        - list [ref=f2105e429]:
+                          - listitem [ref=f2105e430]:
+                            - generic [ref=f2105e431]: Growing
+                          - listitem [ref=f2105e432]:
+                            - generic [ref=f2105e433]: Stationary
+                          - listitem [ref=f2105e434]:
+                            - generic [ref=f2105e435]: Declining
+                  - generic [ref=f2105e436]:
+                    - generic [ref=f2105e438]:
+                      - img [ref=f2105e440]
+                      - generic [ref=f2105e445]: Related Trends
+                    - generic [ref=f2105e448]:
+                      - generic [ref=f2105e449]:
+                        - link "cigna digital nomad insurance +900%" [ref=f2105e450] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=cigna%20digital%20nomad%20insurance&geo=ALL
+                          - generic [ref=f2105e451]:
+                            - generic [ref=f2105e452]: cigna digital nomad insurance
+                            - generic [ref=f2105e460]: +900%
+                        - link "digital nomad equipment +180%" [ref=f2105e461] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=digital%20nomad%20equipment&geo=ALL
+                          - generic [ref=f2105e462]:
+                            - generic [ref=f2105e463]: digital nomad equipment
+                            - generic [ref=f2105e471]: +180%
+                        - link "digital nomad hubs +83%" [ref=f2105e472] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=digital%20nomad%20hubs&geo=ALL
+                          - generic [ref=f2105e473]:
+                            - generic [ref=f2105e474]: digital nomad hubs
+                            - generic [ref=f2105e482]: +83%
+                        - link "digital insurance +653%" [ref=f2105e483] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=digital%20insurance&geo=ALL
+                          - generic [ref=f2105e484]:
+                            - generic [ref=f2105e485]: digital insurance
+                            - generic [ref=f2105e493]: +653%
+                        - link "nomad tracking card +50%" [ref=f2105e494] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=nomad%20tracking%20card&geo=ALL
+                          - generic [ref=f2105e495]:
+                            - generic [ref=f2105e496]: nomad tracking card
+                            - generic [ref=f2105e504]: +50%
+                        - link "whats a digital nomad +22%" [ref=f2105e505] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=whats%20a%20digital%20nomad&geo=ALL
+                          - generic [ref=f2105e506]:
+                            - generic [ref=f2105e507]: whats a digital nomad
+                            - generic [ref=f2105e515]: +22%
+                        - link "digital nomad remote work +350%" [ref=f2105e516] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=digital%20nomad%20remote%20work&geo=ALL
+                          - generic [ref=f2105e517]:
+                            - generic [ref=f2105e518]: digital nomad remote work
+                            - generic [ref=f2105e526]: +350%
+                        - link "digital insurance logo +80%" [ref=f2105e527] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=digital%20insurance%20logo&geo=ALL
+                          - generic [ref=f2105e528]:
+                            - generic [ref=f2105e529]: digital insurance logo
+                            - generic [ref=f2105e537]: +80%
+                        - link "safetywing digital nomad insurance +900%" [ref=f2105e538] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=safetywing%20digital%20nomad%20insurance&geo=ALL
+                          - generic [ref=f2105e539]:
+                            - generic [ref=f2105e540]: safetywing digital nomad insurance
+                            - generic [ref=f2105e548]: +900%
+                        - link "what does it mean to be a digital nomad +50%" [ref=f2105e549] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=what%20does%20it%20mean%20to%20be%20a%20digital%20nomad&geo=ALL
+                          - generic [ref=f2105e550]:
+                            - generic [ref=f2105e551]: what does it mean to be a digital nomad
+                            - generic [ref=f2105e559]: +50%
+                        - link "nomadz digital and innovation +23%" [ref=f2105e560] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=nomadz%20digital%20and%20innovation&geo=ALL
+                          - generic [ref=f2105e561]:
+                            - generic [ref=f2105e562]: nomadz digital and innovation
+                            - generic [ref=f2105e570]: +23%
+                        - link "digital nomad insurance plans +900%" [ref=f2105e571] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=digital%20nomad%20insurance%20plans&geo=ALL
+                          - generic [ref=f2105e572]:
+                            - generic [ref=f2105e573]: digital nomad insurance plans
+                            - generic [ref=f2105e581]: +900%
+                        - link "travel insurance world nomad +22%" [ref=f2105e582] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=travel%20insurance%20world%20nomad&geo=ALL
+                          - generic [ref=f2105e583]:
+                            - generic [ref=f2105e584]: travel insurance world nomad
+                            - generic [ref=f2105e592]: +22%
+                        - link "best travel insurance for digital nomads +29%" [ref=f2105e593] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20travel%20insurance%20for%20digital%20nomads&geo=ALL
+                          - generic [ref=f2105e594]:
+                            - generic [ref=f2105e595]: best travel insurance for digital nomads
+                            - generic [ref=f2105e603]: +29%
+                      - generic [ref=f2105e604]:
+                        - generic [ref=f2105e605]: Page 1 of 2
+                        - generic [ref=f2105e606] [cursor=pointer]:
+                          - generic [ref=f2105e607]: Next
+                          - img [ref=f2105e608]
+              - contentinfo [ref=f2105e610]:
+                - paragraph [ref=f2105e611]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2104e39]:
+          - list "유용한 링크" [ref=f2104e41]:
+            - listitem [ref=f2104e42]:
+              - link "쿠키 설정" [ref=f2104e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2104e44]:
+              - link "법률 정보" [ref=f2104e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2104e46]:
+              - link "문의하기" [ref=f2104e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2104e48] [cursor=pointer]
+        - contentinfo [ref=f2104e53]:
+          - generic [ref=f2104e54]:
+            - generic [ref=f2104e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2104e56]
+              - paragraph [ref=f2104e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2104e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2104e59]:
+              - generic [ref=f2104e60]:
+                - paragraph [ref=f2104e61]: Semrush
+                - list [ref=f2104e62]:
+                  - listitem [ref=f2104e63]:
+                    - link "Semrush One" [ref=f2104e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2104e65]:
+                    - link "기능" [ref=f2104e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2104e67]:
+                    - link "가격" [ref=f2104e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2104e69]:
+                    - link "Semrush 비교" [ref=f2104e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2104e71]:
+                    - link "성공사례" [ref=f2104e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2104e73]:
+                    - link "통계 자료 및 수치" [ref=f2104e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2104e75]:
+                    - link "제휴 프로그램" [ref=f2104e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2104e77]:
+                - paragraph [ref=f2104e78]: 추가 도구
+                - list [ref=f2104e79]:
+                  - listitem [ref=f2104e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2104e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2104e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2104e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2104e84]:
+                    - link "엔터프라이즈 SI" [ref=f2104e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2104e86]:
+                    - link "Insights24" [ref=f2104e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2104e88]:
+                    - link "Mfour" [ref=f2104e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2104e90]:
+                    - link "App Center" [ref=f2104e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2104e92]:
+                    - link "상위 웹사이트" [ref=f2104e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2104e94]:
+                    - link "무료 도구" [ref=f2104e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2104e96]:
+                    - link "Sensor" [ref=f2104e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2104e98]:
+                - paragraph [ref=f2104e99]: 회사
+                - list [ref=f2104e100]:
+                  - listitem [ref=f2104e101]:
+                    - link "회사 정보" [ref=f2104e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2104e103]:
+                    - link "뉴스" [ref=f2104e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2104e105]:
+                    - link "지원 가능 직무" [ref=f2104e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2104e107]:
+                    - link "파트너" [ref=f2104e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2104e109]:
+                    - link "Semrush Select" [ref=f2104e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2104e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2104e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2104e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2104e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2104e115]:
+                    - link "문의하기" [ref=f2104e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2104e117]:
+                - generic [ref=f2104e118]:
+                  - paragraph [ref=f2104e119]: 지원
+                  - list [ref=f2104e120]:
+                    - listitem [ref=f2104e121]:
+                      - link "지식 베이스" [ref=f2104e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2104e123]:
+                      - link "아카데미" [ref=f2104e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2104e125]:
+                      - link "Semrush API" [ref=f2104e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2104e127]:
+                  - paragraph [ref=f2104e128]: 업계 뉴스
+                  - list [ref=f2104e129]:
+                    - listitem [ref=f2104e130]:
+                      - link "Semrush 블로그" [ref=f2104e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2104e132]:
+                      - link "웨비나" [ref=f2104e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2104e134]:
+                      - link "앰배서더 프로그램" [ref=f2104e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2104e136]:
+              - list [ref=f2104e137]:
+                - listitem [ref=f2104e138]:
+                  - link "Semrush linkedin" [ref=f2104e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2104e140]:
+                  - link "Semrush instagram" [ref=f2104e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2104e142]:
+                  - link "Semrush tiktok" [ref=f2104e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2104e144]:
+                  - link "Semrush youtube" [ref=f2104e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2104e146]:
+                  - link "Semrush facebook" [ref=f2104e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2104e148]:
+                  - link "Semrush twitter" [ref=f2104e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2104e150]:
+                - link "Adobe" [ref=f2104e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2104e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2104e154]:
+              - listitem [ref=f2104e155]:
+                - link "개인정보처리방침" [ref=f2104e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2104e157]:
+                - link "서비스 약관" [ref=f2104e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2104e159]:
+                - link "쿠키 설정" [ref=f2104e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2104e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2104e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2104e165] [cursor=pointer]:
+    - img [ref=f2104e167]
+    - generic:
+      - img

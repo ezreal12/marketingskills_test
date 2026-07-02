@@ -1,0 +1,813 @@
+- generic [active] [ref=f88e1]:
+  - generic [ref=f88e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f88e4]
+    - generic [ref=f88e5]:
+      - main [ref=f88e6]:
+        - generic [ref=f88e8]:
+          - generic [ref=f88e10]:
+            - generic [ref=f88e11]:
+              - link "Go to Semrush home" [ref=f88e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f88e13]
+              - navigation [ref=f88e15]:
+                - link "My apps" [ref=f88e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f88e18]: My apps
+                - link "Store" [ref=f88e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f88e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f88e22]:
+              - link "Exploding Topics" [ref=f88e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f88e25]: Exploding Topics
+            - generic [ref=f88e26]:
+              - link "User manual" [ref=f88e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f88e28]:
+                  - img
+                  - generic [ref=f88e29]: User manual
+              - button "Send feedback" [ref=f88e30] [cursor=pointer]:
+                - generic [ref=f88e31]:
+                  - img
+                  - generic [ref=f88e32]: Send feedback
+              - button "Open the app settings menu" [ref=f88e33] [cursor=pointer]:
+                - img [ref=f88e35]
+          - iframe [ref=f88e38]:
+            - generic [ref=f89e81]:
+              - generic [ref=f89e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f89e83]:
+                  - link [ref=f89e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f89e85]
+                  - link "Dashboard" [ref=f89e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f89e105]
+                    - generic [ref=f89e109]: Dashboard
+                  - link "Trend Tracking" [ref=f89e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f89e112]
+                    - generic [ref=f89e120]: Trend Tracking
+                  - link "Trends Database" [ref=f89e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f89e123]
+                    - generic [ref=f89e128]: Trends Database
+                    - img [ref=f89e129]
+                  - link "TikTok Insights BETA" [ref=f89e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f89e133]
+                    - generic [ref=f89e137]: TikTok Insights
+                    - generic [ref=f89e138]: BETA
+                  - link "Trend Analysis" [ref=f89e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f89e141]
+                    - generic [ref=f89e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f89e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f89e148]
+                    - generic [ref=f89e151]: Trending Startups
+                  - link "Trending Products" [ref=f89e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f89e154]
+                    - generic [ref=f89e161]: Trending Products
+                  - link "Meta Trends" [ref=f89e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f89e164]
+                    - generic [ref=f89e168]: Meta Trends
+                  - link "Reports Library" [ref=f89e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f89e171]
+                    - generic [ref=f89e178]: Reports Library
+                  - link "API Access" [ref=f89e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f89e181]
+                    - generic [ref=f89e185]: API Access
+              - generic [ref=f89e186]:
+                - generic [ref=f89e187]:
+                  - link "Database" [ref=f89e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f89e189]: /
+                  - generic [ref=f89e190]: Business
+                - generic [ref=f89e191]:
+                  - generic [ref=f89e192]: Business Topics
+                  - button "Export Trend Data to CSV" [ref=f89e194] [cursor=pointer]:
+                    - img [ref=f89e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f89e199]:
+                  - generic [ref=f89e200]:
+                    - generic [ref=f89e201]: Sort By
+                    - generic [ref=f89e206] [cursor=pointer]:
+                      - generic [ref=f89e207]: Discovered Date
+                      - img [ref=f89e208]
+                  - generic [ref=f89e210]:
+                    - generic [ref=f89e211]: Timeframe
+                    - generic [ref=f89e216] [cursor=pointer]:
+                      - generic [ref=f89e217]: 5 years
+                      - img [ref=f89e218]
+                  - generic [ref=f89e220]:
+                    - generic [ref=f89e221]: Growth
+                    - generic [ref=f89e226] [cursor=pointer]:
+                      - generic [ref=f89e227]: regular
+                      - img [ref=f89e228]
+                  - generic [ref=f89e230]:
+                    - generic [ref=f89e231]: Type
+                    - generic [ref=f89e236] [cursor=pointer]:
+                      - generic [ref=f89e237]: non-brands
+                      - img [ref=f89e238]
+                  - generic [ref=f89e240]:
+                    - generic [ref=f89e241]: Volatility
+                    - generic [ref=f89e246] [cursor=pointer]:
+                      - generic [ref=f89e247]: Volatile + Stable
+                      - img [ref=f89e248]
+                - generic [ref=f89e251]:
+                  - link "Performance UGC 10 Volume +4300% Growth Performance UGC (User-Generated Content) is a marketing approach that utilizes user-created photos, videos, and reviews specifically optimized to drive measurable outcomes such as conversions or click-through rates. Unlike organic UGC, performance UGC is often scripted or guided to align with brand messaging and is used in paid advertising campaigns to enhance relatability and effectiveness. This strategy is primarily aimed at direct-to-consumer brands and digital marketers focused on performance-driven content that mimics authentic user experiences while delivering trackable ROI. Track Topic" [ref=f89e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/performance-ugc
+                    - link "Performance UGC 10 Volume +4300% Growth Performance UGC (User-Generated Content) is a marketing approach that utilizes user-created photos, videos, and reviews specifically optimized to drive measurable outcomes such as conversions or click-through rates. Unlike organic UGC, performance UGC is often scripted or guided to align with brand messaging and is used in paid advertising campaigns to enhance relatability and effectiveness. This strategy is primarily aimed at direct-to-consumer brands and digital marketers focused on performance-driven content that mimics authentic user experiences while delivering trackable ROI. Track Topic" [ref=f89e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/performance-ugc
+                      - generic [ref=f89e255]:
+                        - generic [ref=f89e256]:
+                          - generic [ref=f89e258]: Performance UGC
+                          - generic [ref=f89e261]:
+                            - generic [ref=f89e262]:
+                              - generic [ref=f89e263]: "10"
+                              - generic [ref=f89e264]: Volume
+                            - generic [ref=f89e265]:
+                              - generic [ref=f89e266]: +4300%
+                              - generic [ref=f89e267]: Growth
+                        - generic [ref=f89e271]:
+                          - generic [ref=f89e272]: Performance UGC (User-Generated Content) is a marketing approach that utilizes user-created photos, videos, and reviews specifically optimized to drive measurable outcomes such as conversions or click-through rates. Unlike organic UGC, performance UGC is often scripted or guided to align with brand messaging and is used in paid advertising campaigns to enhance relatability and effectiveness. This strategy is primarily aimed at direct-to-consumer brands and digital marketers focused on performance-driven content that mimics authentic user experiences while delivering trackable ROI.
+                          - generic [ref=f89e276]: Track Topic
+                  - link "Reworkd 320 Volume +7300% Growth Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions. Track Topic" [ref=f89e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reworkd-6Mc75dxn
+                    - link "Reworkd 320 Volume +7300% Growth Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions. Track Topic" [ref=f89e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reworkd-6Mc75dxn
+                      - generic [ref=f89e280]:
+                        - generic [ref=f89e281]:
+                          - generic [ref=f89e283]: Reworkd
+                          - generic [ref=f89e286]:
+                            - generic [ref=f89e287]:
+                              - generic [ref=f89e288]: "320"
+                              - generic [ref=f89e289]: Volume
+                            - generic [ref=f89e290]:
+                              - generic [ref=f89e291]: +7300%
+                              - generic [ref=f89e292]: Growth
+                        - generic [ref=f89e296]:
+                          - generic [ref=f89e297]: Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions.
+                          - generic [ref=f89e301]: Track Topic
+                  - link "Plaud Note 110K Volume +8800% Growth Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management. Track Topic" [ref=f89e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plaud-note
+                    - link "Plaud Note 110K Volume +8800% Growth Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management. Track Topic" [ref=f89e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plaud-note
+                      - generic [ref=f89e305]:
+                        - generic [ref=f89e306]:
+                          - generic [ref=f89e308]: Plaud Note
+                          - generic [ref=f89e311]:
+                            - generic [ref=f89e312]:
+                              - generic [ref=f89e313]: 110K
+                              - generic [ref=f89e314]: Volume
+                            - generic [ref=f89e315]:
+                              - generic [ref=f89e316]: +8800%
+                              - generic [ref=f89e317]: Growth
+                        - generic [ref=f89e321]:
+                          - generic [ref=f89e322]: Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management.
+                          - generic [ref=f89e326]: Track Topic
+                  - link "Etsyhunt 4.4K Volume +5600% Growth Tool designed to assist Etsy sellers in enhancing their shop's rank and visibility through data-driven insights. It offers features for Etsy SEO, product listings, and tags optimization, distinguishing itself by providing comprehensive analytics to improve seller performance. Etsyhunt primarily benefits Etsy sellers looking to optimize their shop's visibility and increase sales through strategic data utilization. Track Topic" [ref=f89e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/etsyhunt-keoEeF9z
+                    - link "Etsyhunt 4.4K Volume +5600% Growth Tool designed to assist Etsy sellers in enhancing their shop's rank and visibility through data-driven insights. It offers features for Etsy SEO, product listings, and tags optimization, distinguishing itself by providing comprehensive analytics to improve seller performance. Etsyhunt primarily benefits Etsy sellers looking to optimize their shop's visibility and increase sales through strategic data utilization. Track Topic" [ref=f89e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/etsyhunt-keoEeF9z
+                      - generic [ref=f89e330]:
+                        - generic [ref=f89e331]:
+                          - generic [ref=f89e333]: Etsyhunt
+                          - generic [ref=f89e336]:
+                            - generic [ref=f89e337]:
+                              - generic [ref=f89e338]: 4.4K
+                              - generic [ref=f89e339]: Volume
+                            - generic [ref=f89e340]:
+                              - generic [ref=f89e341]: +5600%
+                              - generic [ref=f89e342]: Growth
+                        - generic [ref=f89e346]:
+                          - generic [ref=f89e347]: Tool designed to assist Etsy sellers in enhancing their shop's rank and visibility through data-driven insights. It offers features for Etsy SEO, product listings, and tags optimization, distinguishing itself by providing comprehensive analytics to improve seller performance. Etsyhunt primarily benefits Etsy sellers looking to optimize their shop's visibility and increase sales through strategic data utilization.
+                          - generic [ref=f89e351]: Track Topic
+                  - link "Level 3 charging stations 5.4K Volume +104% Growth Level 3 charging stations, also known as DC fast chargers, are designed to provide rapid charging for electric vehicles by delivering high-power direct current directly to the vehicle's battery. These stations significantly reduce charging time compared to Level 1 and Level 2 chargers, making them essential for long-distance travel and quick recharging needs. They are primarily targeted at electric vehicle owners who require fast charging solutions, especially during long trips or in urban areas where time efficiency is crucial. Track Topic" [ref=f89e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/level-3-charging-stations-ivWj6J9p
+                    - link "Level 3 charging stations 5.4K Volume +104% Growth Level 3 charging stations, also known as DC fast chargers, are designed to provide rapid charging for electric vehicles by delivering high-power direct current directly to the vehicle's battery. These stations significantly reduce charging time compared to Level 1 and Level 2 chargers, making them essential for long-distance travel and quick recharging needs. They are primarily targeted at electric vehicle owners who require fast charging solutions, especially during long trips or in urban areas where time efficiency is crucial. Track Topic" [ref=f89e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/level-3-charging-stations-ivWj6J9p
+                      - generic [ref=f89e355]:
+                        - generic [ref=f89e356]:
+                          - generic [ref=f89e358]: Level 3 charging stations
+                          - generic [ref=f89e361]:
+                            - generic [ref=f89e362]:
+                              - generic [ref=f89e363]: 5.4K
+                              - generic [ref=f89e364]: Volume
+                            - generic [ref=f89e365]:
+                              - generic [ref=f89e366]: +104%
+                              - generic [ref=f89e367]: Growth
+                        - generic [ref=f89e371]:
+                          - generic [ref=f89e372]: Level 3 charging stations, also known as DC fast chargers, are designed to provide rapid charging for electric vehicles by delivering high-power direct current directly to the vehicle's battery. These stations significantly reduce charging time compared to Level 1 and Level 2 chargers, making them essential for long-distance travel and quick recharging needs. They are primarily targeted at electric vehicle owners who require fast charging solutions, especially during long trips or in urban areas where time efficiency is crucial.
+                          - generic [ref=f89e376]: Track Topic
+                  - link "Delphi AI 6.6K Volume +4500% Growth Project developed by the Allen Institute for AI (AI2) that aims to provide ethical judgments on a wide range of everyday situations. It is designed to help people understand the moral implications of their actions by providing insights into what might be considered right or wrong in various contexts. Delphi AI uses machine learning models trained on large datasets to make these ethical assessments. Track Topic" [ref=f89e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/delphi-ai
+                    - link "Delphi AI 6.6K Volume +4500% Growth Project developed by the Allen Institute for AI (AI2) that aims to provide ethical judgments on a wide range of everyday situations. It is designed to help people understand the moral implications of their actions by providing insights into what might be considered right or wrong in various contexts. Delphi AI uses machine learning models trained on large datasets to make these ethical assessments. Track Topic" [ref=f89e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/delphi-ai
+                      - generic [ref=f89e380]:
+                        - generic [ref=f89e381]:
+                          - generic [ref=f89e383]: Delphi AI
+                          - generic [ref=f89e386]:
+                            - generic [ref=f89e387]:
+                              - generic [ref=f89e388]: 6.6K
+                              - generic [ref=f89e389]: Volume
+                            - generic [ref=f89e390]:
+                              - generic [ref=f89e391]: +4500%
+                              - generic [ref=f89e392]: Growth
+                        - generic [ref=f89e396]:
+                          - generic [ref=f89e397]: Project developed by the Allen Institute for AI (AI2) that aims to provide ethical judgments on a wide range of everyday situations. It is designed to help people understand the moral implications of their actions by providing insights into what might be considered right or wrong in various contexts. Delphi AI uses machine learning models trained on large datasets to make these ethical assessments.
+                          - generic [ref=f89e401]: Track Topic
+                  - link "American carbon registry 720 Volume +207% Growth A prominent voluntary carbon market registry in the United States, it provides standards and verification for carbon offset projects to ensure compliance with environmental and social criteria. As part of Winrock International, it distinguishes itself by offering rigorous methodologies and transparent processes to support credible carbon reduction initiatives. The registry primarily serves project developers, corporations, and governments seeking to participate in carbon markets and achieve sustainability goals. Track Topic" [ref=f89e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/american-carbon-registry-cKaNhy66
+                    - link "American carbon registry 720 Volume +207% Growth A prominent voluntary carbon market registry in the United States, it provides standards and verification for carbon offset projects to ensure compliance with environmental and social criteria. As part of Winrock International, it distinguishes itself by offering rigorous methodologies and transparent processes to support credible carbon reduction initiatives. The registry primarily serves project developers, corporations, and governments seeking to participate in carbon markets and achieve sustainability goals. Track Topic" [ref=f89e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/american-carbon-registry-cKaNhy66
+                      - generic [ref=f89e405]:
+                        - generic [ref=f89e406]:
+                          - generic [ref=f89e408]: American carbon registry
+                          - generic [ref=f89e411]:
+                            - generic [ref=f89e412]:
+                              - generic [ref=f89e413]: "720"
+                              - generic [ref=f89e414]: Volume
+                            - generic [ref=f89e415]:
+                              - generic [ref=f89e416]: +207%
+                              - generic [ref=f89e417]: Growth
+                        - generic [ref=f89e421]:
+                          - generic [ref=f89e422]: A prominent voluntary carbon market registry in the United States, it provides standards and verification for carbon offset projects to ensure compliance with environmental and social criteria. As part of Winrock International, it distinguishes itself by offering rigorous methodologies and transparent processes to support credible carbon reduction initiatives. The registry primarily serves project developers, corporations, and governments seeking to participate in carbon markets and achieve sustainability goals.
+                          - generic [ref=f89e426]: Track Topic
+                  - link "Vibe marketing 2.4K Volume +1550% Growth Vibe marketing is a promotional strategy focused on creating an emotional atmosphere or experience that resonates with a target audience, rather than directly advertising a product or service. This approach often leverages storytelling, aesthetics, and sensory engagement to foster a connection that aligns with the audience's values or aspirations. Vibe marketing is particularly effective for brands targeting younger, experience-driven demographics seeking authenticity and cultural relevance. Track Topic" [ref=f89e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vibe-marketing
+                    - link "Vibe marketing 2.4K Volume +1550% Growth Vibe marketing is a promotional strategy focused on creating an emotional atmosphere or experience that resonates with a target audience, rather than directly advertising a product or service. This approach often leverages storytelling, aesthetics, and sensory engagement to foster a connection that aligns with the audience's values or aspirations. Vibe marketing is particularly effective for brands targeting younger, experience-driven demographics seeking authenticity and cultural relevance. Track Topic" [ref=f89e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vibe-marketing
+                      - generic [ref=f89e430]:
+                        - generic [ref=f89e431]:
+                          - generic [ref=f89e433]: Vibe marketing
+                          - generic [ref=f89e436]:
+                            - generic [ref=f89e437]:
+                              - generic [ref=f89e438]: 2.4K
+                              - generic [ref=f89e439]: Volume
+                            - generic [ref=f89e440]:
+                              - generic [ref=f89e441]: +1550%
+                              - generic [ref=f89e442]: Growth
+                        - generic [ref=f89e446]:
+                          - generic [ref=f89e447]: Vibe marketing is a promotional strategy focused on creating an emotional atmosphere or experience that resonates with a target audience, rather than directly advertising a product or service. This approach often leverages storytelling, aesthetics, and sensory engagement to foster a connection that aligns with the audience's values or aspirations. Vibe marketing is particularly effective for brands targeting younger, experience-driven demographics seeking authenticity and cultural relevance.
+                          - generic [ref=f89e451]: Track Topic
+                  - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f89e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                    - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f89e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                      - generic [ref=f89e455]:
+                        - generic [ref=f89e456]:
+                          - generic [ref=f89e458]: Notesnook
+                          - generic [ref=f89e461]:
+                            - generic [ref=f89e462]:
+                              - generic [ref=f89e463]: 18.1K
+                              - generic [ref=f89e464]: Volume
+                            - generic [ref=f89e465]:
+                              - generic [ref=f89e466]: +5800%
+                              - generic [ref=f89e467]: Growth
+                        - generic [ref=f89e471]:
+                          - generic [ref=f89e472]: This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information.
+                          - generic [ref=f89e476]: Track Topic
+                  - link "Countik 49.5K Volume +5100% Growth Tool designed to provide real-time follower count updates for TikTok users, known for its speed and accuracy. Countik differentiates itself by offering precise and up-to-date follower statistics, which can be crucial for influencers and marketers to track their social media growth and engagement. The primary users of Countik are TikTok influencers, marketers, and social media managers who require accurate data to analyze their audience reach and engagement metrics. Track Topic" [ref=f89e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/countik-eXhW3zR2
+                    - link "Countik 49.5K Volume +5100% Growth Tool designed to provide real-time follower count updates for TikTok users, known for its speed and accuracy. Countik differentiates itself by offering precise and up-to-date follower statistics, which can be crucial for influencers and marketers to track their social media growth and engagement. The primary users of Countik are TikTok influencers, marketers, and social media managers who require accurate data to analyze their audience reach and engagement metrics. Track Topic" [ref=f89e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/countik-eXhW3zR2
+                      - generic [ref=f89e480]:
+                        - generic [ref=f89e481]:
+                          - generic [ref=f89e483]: Countik
+                          - generic [ref=f89e486]:
+                            - generic [ref=f89e487]:
+                              - generic [ref=f89e488]: 49.5K
+                              - generic [ref=f89e489]: Volume
+                            - generic [ref=f89e490]:
+                              - generic [ref=f89e491]: +5100%
+                              - generic [ref=f89e492]: Growth
+                        - generic [ref=f89e496]:
+                          - generic [ref=f89e497]: Tool designed to provide real-time follower count updates for TikTok users, known for its speed and accuracy. Countik differentiates itself by offering precise and up-to-date follower statistics, which can be crucial for influencers and marketers to track their social media growth and engagement. The primary users of Countik are TikTok influencers, marketers, and social media managers who require accurate data to analyze their audience reach and engagement metrics.
+                          - generic [ref=f89e501]: Track Topic
+                  - link "Tiktok analytics tools 1.9K Volume +1700% Growth Tools designed to provide insights into the performance of content on TikTok by analyzing metrics such as views, engagement, and audience demographics. These analytics tools, including TikTok Pro Analytics and third-party options like Analisa.io, Pentos, and Exolyt, offer detailed reports that help users optimize their content strategy and improve audience engagement. They are primarily used by content creators, marketers, and businesses aiming to enhance their presence and effectiveness on the TikTok platform. Track Topic" [ref=f89e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tiktok-analytics-tools-WBBG4Js3
+                    - link "Tiktok analytics tools 1.9K Volume +1700% Growth Tools designed to provide insights into the performance of content on TikTok by analyzing metrics such as views, engagement, and audience demographics. These analytics tools, including TikTok Pro Analytics and third-party options like Analisa.io, Pentos, and Exolyt, offer detailed reports that help users optimize their content strategy and improve audience engagement. They are primarily used by content creators, marketers, and businesses aiming to enhance their presence and effectiveness on the TikTok platform. Track Topic" [ref=f89e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tiktok-analytics-tools-WBBG4Js3
+                      - generic [ref=f89e505]:
+                        - generic [ref=f89e506]:
+                          - generic [ref=f89e508]: Tiktok analytics tools
+                          - generic [ref=f89e511]:
+                            - generic [ref=f89e512]:
+                              - generic [ref=f89e513]: 1.9K
+                              - generic [ref=f89e514]: Volume
+                            - generic [ref=f89e515]:
+                              - generic [ref=f89e516]: +1700%
+                              - generic [ref=f89e517]: Growth
+                        - generic [ref=f89e521]:
+                          - generic [ref=f89e522]: Tools designed to provide insights into the performance of content on TikTok by analyzing metrics such as views, engagement, and audience demographics. These analytics tools, including TikTok Pro Analytics and third-party options like Analisa.io, Pentos, and Exolyt, offer detailed reports that help users optimize their content strategy and improve audience engagement. They are primarily used by content creators, marketers, and businesses aiming to enhance their presence and effectiveness on the TikTok platform.
+                          - generic [ref=f89e526]: Track Topic
+                  - link "Data security posture management 1.3K Volume +3200% Growth This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place. Track Topic" [ref=f89e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-security-posture-management-dpKDtuAT
+                    - link "Data security posture management 1.3K Volume +3200% Growth This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place. Track Topic" [ref=f89e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-security-posture-management-dpKDtuAT
+                      - generic [ref=f89e530]:
+                        - generic [ref=f89e531]:
+                          - generic [ref=f89e533]: Data security posture management
+                          - generic [ref=f89e536]:
+                            - generic [ref=f89e537]:
+                              - generic [ref=f89e538]: 1.3K
+                              - generic [ref=f89e539]: Volume
+                            - generic [ref=f89e540]:
+                              - generic [ref=f89e541]: +3200%
+                              - generic [ref=f89e542]: Growth
+                        - generic [ref=f89e546]:
+                          - generic [ref=f89e547]: This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place.
+                          - generic [ref=f89e551]: Track Topic
+                  - link "Ai sales agent 3.6K Volume +2500% Growth Tools designed to automate and enhance the sales process by executing tasks, analyzing performance in real-time, and providing data-driven insights. These agents optimize outreach tactics by monitoring metrics such as open rates, engagement levels, and conversion timing, suggesting adjustments to improve overall sales strategy. AI sales agents are primarily targeted at sales teams and businesses looking to increase efficiency and effectiveness in their sales operations. Track Topic" [ref=f89e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-sales-agent-6biQxNdt
+                    - link "Ai sales agent 3.6K Volume +2500% Growth Tools designed to automate and enhance the sales process by executing tasks, analyzing performance in real-time, and providing data-driven insights. These agents optimize outreach tactics by monitoring metrics such as open rates, engagement levels, and conversion timing, suggesting adjustments to improve overall sales strategy. AI sales agents are primarily targeted at sales teams and businesses looking to increase efficiency and effectiveness in their sales operations. Track Topic" [ref=f89e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-sales-agent-6biQxNdt
+                      - generic [ref=f89e555]:
+                        - generic [ref=f89e556]:
+                          - generic [ref=f89e558]: Ai sales agent
+                          - generic [ref=f89e561]:
+                            - generic [ref=f89e562]:
+                              - generic [ref=f89e563]: 3.6K
+                              - generic [ref=f89e564]: Volume
+                            - generic [ref=f89e565]:
+                              - generic [ref=f89e566]: +2500%
+                              - generic [ref=f89e567]: Growth
+                        - generic [ref=f89e571]:
+                          - generic [ref=f89e572]: Tools designed to automate and enhance the sales process by executing tasks, analyzing performance in real-time, and providing data-driven insights. These agents optimize outreach tactics by monitoring metrics such as open rates, engagement levels, and conversion timing, suggesting adjustments to improve overall sales strategy. AI sales agents are primarily targeted at sales teams and businesses looking to increase efficiency and effectiveness in their sales operations.
+                          - generic [ref=f89e576]: Track Topic
+                  - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f89e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                    - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f89e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                      - generic [ref=f89e580]:
+                        - generic [ref=f89e581]:
+                          - generic [ref=f89e583]: Dual laptop screen extender
+                          - generic [ref=f89e586]:
+                            - generic [ref=f89e587]:
+                              - generic [ref=f89e588]: "720"
+                              - generic [ref=f89e589]: Volume
+                            - generic [ref=f89e590]:
+                              - generic [ref=f89e591]: +4100%
+                              - generic [ref=f89e592]: Growth
+                        - generic [ref=f89e596]:
+                          - generic [ref=f89e597]: A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management.
+                          - generic [ref=f89e601]: Track Topic
+                  - link "Triple laptop screen extender 1K Volume +3900% Growth A portable device designed to expand a laptop's display capabilities by adding additional screens, thereby enhancing productivity through increased display space. These extenders typically feature Full HD displays and are available in various sizes, offering easy connectivity options via HDMI or USB-C. They are particularly beneficial for professionals and students who require multitasking capabilities and a larger workspace on the go. Track Topic" [ref=f89e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/triple-laptop-screen-extender-6CkRM5YM
+                    - link "Triple laptop screen extender 1K Volume +3900% Growth A portable device designed to expand a laptop's display capabilities by adding additional screens, thereby enhancing productivity through increased display space. These extenders typically feature Full HD displays and are available in various sizes, offering easy connectivity options via HDMI or USB-C. They are particularly beneficial for professionals and students who require multitasking capabilities and a larger workspace on the go. Track Topic" [ref=f89e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/triple-laptop-screen-extender-6CkRM5YM
+                      - generic [ref=f89e605]:
+                        - generic [ref=f89e606]:
+                          - generic [ref=f89e608]: Triple laptop screen extender
+                          - generic [ref=f89e611]:
+                            - generic [ref=f89e612]:
+                              - generic [ref=f89e613]: 1K
+                              - generic [ref=f89e614]: Volume
+                            - generic [ref=f89e615]:
+                              - generic [ref=f89e616]: +3900%
+                              - generic [ref=f89e617]: Growth
+                        - generic [ref=f89e621]:
+                          - generic [ref=f89e622]: A portable device designed to expand a laptop's display capabilities by adding additional screens, thereby enhancing productivity through increased display space. These extenders typically feature Full HD displays and are available in various sizes, offering easy connectivity options via HDMI or USB-C. They are particularly beneficial for professionals and students who require multitasking capabilities and a larger workspace on the go.
+                          - generic [ref=f89e626]: Track Topic
+                  - link "Opentofu 22.2K Volume +7100% Growth Infrastructure as code tool enabling users to define cloud and on-premises resources through human-readable configuration files. It offers versioning capabilities, facilitating the management and tracking of infrastructure configuration changes. This tool is particularly beneficial for IT professionals and organizations seeking efficient infrastructure management and deployment solutions. Track Topic" [ref=f89e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/opentofu-nTAMqBW5
+                    - link "Opentofu 22.2K Volume +7100% Growth Infrastructure as code tool enabling users to define cloud and on-premises resources through human-readable configuration files. It offers versioning capabilities, facilitating the management and tracking of infrastructure configuration changes. This tool is particularly beneficial for IT professionals and organizations seeking efficient infrastructure management and deployment solutions. Track Topic" [ref=f89e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/opentofu-nTAMqBW5
+                      - generic [ref=f89e630]:
+                        - generic [ref=f89e631]:
+                          - generic [ref=f89e633]: Opentofu
+                          - generic [ref=f89e636]:
+                            - generic [ref=f89e637]:
+                              - generic [ref=f89e638]: 22.2K
+                              - generic [ref=f89e639]: Volume
+                            - generic [ref=f89e640]:
+                              - generic [ref=f89e641]: +7100%
+                              - generic [ref=f89e642]: Growth
+                        - generic [ref=f89e646]:
+                          - generic [ref=f89e647]: Infrastructure as code tool enabling users to define cloud and on-premises resources through human-readable configuration files. It offers versioning capabilities, facilitating the management and tracking of infrastructure configuration changes. This tool is particularly beneficial for IT professionals and organizations seeking efficient infrastructure management and deployment solutions.
+                          - generic [ref=f89e651]: Track Topic
+                  - link "Ai interview practice 5.4K Volume +6200% Growth AI interview practice involves utilizing artificial intelligence tools to simulate job interviews, offering candidates a platform to practice and refine their interview skills. These tools provide personalized feedback and insights, helping users to improve their responses and build confidence in a realistic interview setting. AI interview practice is particularly beneficial for job seekers looking to enhance their interview performance and increase their chances of securing employment. Track Topic" [ref=f89e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-interview-practice-2S8vwxvv
+                    - link "Ai interview practice 5.4K Volume +6200% Growth AI interview practice involves utilizing artificial intelligence tools to simulate job interviews, offering candidates a platform to practice and refine their interview skills. These tools provide personalized feedback and insights, helping users to improve their responses and build confidence in a realistic interview setting. AI interview practice is particularly beneficial for job seekers looking to enhance their interview performance and increase their chances of securing employment. Track Topic" [ref=f89e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-interview-practice-2S8vwxvv
+                      - generic [ref=f89e655]:
+                        - generic [ref=f89e656]:
+                          - generic [ref=f89e658]: Ai interview practice
+                          - generic [ref=f89e661]:
+                            - generic [ref=f89e662]:
+                              - generic [ref=f89e663]: 5.4K
+                              - generic [ref=f89e664]: Volume
+                            - generic [ref=f89e665]:
+                              - generic [ref=f89e666]: +6200%
+                              - generic [ref=f89e667]: Growth
+                        - generic [ref=f89e671]:
+                          - generic [ref=f89e672]: AI interview practice involves utilizing artificial intelligence tools to simulate job interviews, offering candidates a platform to practice and refine their interview skills. These tools provide personalized feedback and insights, helping users to improve their responses and build confidence in a realistic interview setting. AI interview practice is particularly beneficial for job seekers looking to enhance their interview performance and increase their chances of securing employment.
+                          - generic [ref=f89e676]: Track Topic
+                  - link "AI Recruitment Tools 2.4K Volume +5800% Growth AI recruitment tools are software applications that leverage artificial intelligence to streamline and optimize the hiring process. These tools offer features such as automated resume screening, candidate matching, and predictive analytics, helping recruiters identify the best-fit candidates efficiently. AI recruitment tools are primarily targeted at HR professionals and companies looking to enhance their recruitment strategies through technology-driven solutions. Track Topic" [ref=f89e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-recruitment-tools
+                    - link "AI Recruitment Tools 2.4K Volume +5800% Growth AI recruitment tools are software applications that leverage artificial intelligence to streamline and optimize the hiring process. These tools offer features such as automated resume screening, candidate matching, and predictive analytics, helping recruiters identify the best-fit candidates efficiently. AI recruitment tools are primarily targeted at HR professionals and companies looking to enhance their recruitment strategies through technology-driven solutions. Track Topic" [ref=f89e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-recruitment-tools
+                      - generic [ref=f89e680]:
+                        - generic [ref=f89e681]:
+                          - generic [ref=f89e683]: AI Recruitment Tools
+                          - generic [ref=f89e686]:
+                            - generic [ref=f89e687]:
+                              - generic [ref=f89e688]: 2.4K
+                              - generic [ref=f89e689]: Volume
+                            - generic [ref=f89e690]:
+                              - generic [ref=f89e691]: +5800%
+                              - generic [ref=f89e692]: Growth
+                        - generic [ref=f89e696]:
+                          - generic [ref=f89e697]: AI recruitment tools are software applications that leverage artificial intelligence to streamline and optimize the hiring process. These tools offer features such as automated resume screening, candidate matching, and predictive analytics, helping recruiters identify the best-fit candidates efficiently. AI recruitment tools are primarily targeted at HR professionals and companies looking to enhance their recruitment strategies through technology-driven solutions.
+                          - generic [ref=f89e701]: Track Topic
+                  - link "assest 12.1K Volume +37% Growth Resources owned by individuals or businesses that have economic value and can provide future benefits. Assets can be classified into various types, such as current assets, fixed assets, intangible assets, and financial assets, each serving different purposes and offering distinct advantages. They are essential for financial planning and investment, benefiting businesses and individuals seeking to manage their wealth and resources effectively. Track Topic" [ref=f89e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/assest
+                    - link "assest 12.1K Volume +37% Growth Resources owned by individuals or businesses that have economic value and can provide future benefits. Assets can be classified into various types, such as current assets, fixed assets, intangible assets, and financial assets, each serving different purposes and offering distinct advantages. They are essential for financial planning and investment, benefiting businesses and individuals seeking to manage their wealth and resources effectively. Track Topic" [ref=f89e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/assest
+                      - generic [ref=f89e705]:
+                        - generic [ref=f89e706]:
+                          - generic [ref=f89e708]: assest
+                          - generic [ref=f89e711]:
+                            - generic [ref=f89e712]:
+                              - generic [ref=f89e713]: 12.1K
+                              - generic [ref=f89e714]: Volume
+                            - generic [ref=f89e715]:
+                              - generic [ref=f89e716]: +37%
+                              - generic [ref=f89e717]: Growth
+                        - generic [ref=f89e721]:
+                          - generic [ref=f89e722]: Resources owned by individuals or businesses that have economic value and can provide future benefits. Assets can be classified into various types, such as current assets, fixed assets, intangible assets, and financial assets, each serving different purposes and offering distinct advantages. They are essential for financial planning and investment, benefiting businesses and individuals seeking to manage their wealth and resources effectively.
+                          - generic [ref=f89e726]: Track Topic
+                  - link "Dolphin anty 49.5K Volume +5300% Growth Anti-detect browser designed to assist users in affiliate marketing, traffic arbitrage, and managing multiple accounts without detection. It differentiates itself by providing tools that help users mask their digital fingerprints, allowing for seamless operation across various platforms without being flagged. The primary users of this browser are digital marketers and individuals involved in online activities requiring anonymity and account management. Track Topic" [ref=f89e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dolphin-anty-yaSL5Jgz
+                    - link "Dolphin anty 49.5K Volume +5300% Growth Anti-detect browser designed to assist users in affiliate marketing, traffic arbitrage, and managing multiple accounts without detection. It differentiates itself by providing tools that help users mask their digital fingerprints, allowing for seamless operation across various platforms without being flagged. The primary users of this browser are digital marketers and individuals involved in online activities requiring anonymity and account management. Track Topic" [ref=f89e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dolphin-anty-yaSL5Jgz
+                      - generic [ref=f89e730]:
+                        - generic [ref=f89e731]:
+                          - generic [ref=f89e733]: Dolphin anty
+                          - generic [ref=f89e736]:
+                            - generic [ref=f89e737]:
+                              - generic [ref=f89e738]: 49.5K
+                              - generic [ref=f89e739]: Volume
+                            - generic [ref=f89e740]:
+                              - generic [ref=f89e741]: +5300%
+                              - generic [ref=f89e742]: Growth
+                        - generic [ref=f89e746]:
+                          - generic [ref=f89e747]: Anti-detect browser designed to assist users in affiliate marketing, traffic arbitrage, and managing multiple accounts without detection. It differentiates itself by providing tools that help users mask their digital fingerprints, allowing for seamless operation across various platforms without being flagged. The primary users of this browser are digital marketers and individuals involved in online activities requiring anonymity and account management.
+                          - generic [ref=f89e751]: Track Topic
+                  - link "Ai form generator 880 Volume +2500% Growth Tool that utilizes artificial intelligence to create forms, surveys, and quizzes, enhancing user experience with AI-powered question generation and intelligent content import. This generator differentiates itself by automating the creation process, saving time and effort for users while ensuring the forms are engaging and relevant. It is particularly beneficial for businesses, educators, and researchers who require efficient and dynamic form creation solutions. Track Topic" [ref=f89e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-form-generator-PnBw6xzH
+                    - link "Ai form generator 880 Volume +2500% Growth Tool that utilizes artificial intelligence to create forms, surveys, and quizzes, enhancing user experience with AI-powered question generation and intelligent content import. This generator differentiates itself by automating the creation process, saving time and effort for users while ensuring the forms are engaging and relevant. It is particularly beneficial for businesses, educators, and researchers who require efficient and dynamic form creation solutions. Track Topic" [ref=f89e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-form-generator-PnBw6xzH
+                      - generic [ref=f89e755]:
+                        - generic [ref=f89e756]:
+                          - generic [ref=f89e758]: Ai form generator
+                          - generic [ref=f89e761]:
+                            - generic [ref=f89e762]:
+                              - generic [ref=f89e763]: "880"
+                              - generic [ref=f89e764]: Volume
+                            - generic [ref=f89e765]:
+                              - generic [ref=f89e766]: +2500%
+                              - generic [ref=f89e767]: Growth
+                        - generic [ref=f89e771]:
+                          - generic [ref=f89e772]: Tool that utilizes artificial intelligence to create forms, surveys, and quizzes, enhancing user experience with AI-powered question generation and intelligent content import. This generator differentiates itself by automating the creation process, saving time and effort for users while ensuring the forms are engaging and relevant. It is particularly beneficial for businesses, educators, and researchers who require efficient and dynamic form creation solutions.
+                          - generic [ref=f89e776]: Track Topic
+                  - link "Construction ai 5.4K Volume +2300% Growth Involves the use of artificial intelligence technologies to enhance efficiency, safety, and productivity in the construction industry. It is applied in areas such as project planning, design, risk management, predictive maintenance, and autonomous machinery operation, revolutionizing construction project management by improving efficiency and productivity at every stage. Construction AI primarily benefits construction companies, project managers, and engineers seeking to optimize operations and reduce costs. Track Topic" [ref=f89e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-ai-JWJhzeBt
+                    - link "Construction ai 5.4K Volume +2300% Growth Involves the use of artificial intelligence technologies to enhance efficiency, safety, and productivity in the construction industry. It is applied in areas such as project planning, design, risk management, predictive maintenance, and autonomous machinery operation, revolutionizing construction project management by improving efficiency and productivity at every stage. Construction AI primarily benefits construction companies, project managers, and engineers seeking to optimize operations and reduce costs. Track Topic" [ref=f89e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-ai-JWJhzeBt
+                      - generic [ref=f89e780]:
+                        - generic [ref=f89e781]:
+                          - generic [ref=f89e783]: Construction ai
+                          - generic [ref=f89e786]:
+                            - generic [ref=f89e787]:
+                              - generic [ref=f89e788]: 5.4K
+                              - generic [ref=f89e789]: Volume
+                            - generic [ref=f89e790]:
+                              - generic [ref=f89e791]: +2300%
+                              - generic [ref=f89e792]: Growth
+                        - generic [ref=f89e796]:
+                          - generic [ref=f89e797]: Involves the use of artificial intelligence technologies to enhance efficiency, safety, and productivity in the construction industry. It is applied in areas such as project planning, design, risk management, predictive maintenance, and autonomous machinery operation, revolutionizing construction project management by improving efficiency and productivity at every stage. Construction AI primarily benefits construction companies, project managers, and engineers seeking to optimize operations and reduce costs.
+                          - generic [ref=f89e801]: Track Topic
+                  - link "Ai calendar 2.4K Volume +2400% Growth AI-powered scheduling assistants or calendar tools are designed to help manage and organize tasks, reschedule conflicts, and optimize time management through artificial intelligence. These tools differentiate themselves by using machine learning algorithms to predict scheduling needs, automate meeting arrangements, and provide personalized time management suggestions, enhancing productivity and efficiency. They are particularly beneficial for busy professionals and organizations seeking to streamline their scheduling processes and improve overall time management. Track Topic" [ref=f89e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-calendar-YfPpSiZz
+                    - link "Ai calendar 2.4K Volume +2400% Growth AI-powered scheduling assistants or calendar tools are designed to help manage and organize tasks, reschedule conflicts, and optimize time management through artificial intelligence. These tools differentiate themselves by using machine learning algorithms to predict scheduling needs, automate meeting arrangements, and provide personalized time management suggestions, enhancing productivity and efficiency. They are particularly beneficial for busy professionals and organizations seeking to streamline their scheduling processes and improve overall time management. Track Topic" [ref=f89e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-calendar-YfPpSiZz
+                      - generic [ref=f89e805]:
+                        - generic [ref=f89e806]:
+                          - generic [ref=f89e808]: Ai calendar
+                          - generic [ref=f89e811]:
+                            - generic [ref=f89e812]:
+                              - generic [ref=f89e813]: 2.4K
+                              - generic [ref=f89e814]: Volume
+                            - generic [ref=f89e815]:
+                              - generic [ref=f89e816]: +2400%
+                              - generic [ref=f89e817]: Growth
+                        - generic [ref=f89e821]:
+                          - generic [ref=f89e822]: AI-powered scheduling assistants or calendar tools are designed to help manage and organize tasks, reschedule conflicts, and optimize time management through artificial intelligence. These tools differentiate themselves by using machine learning algorithms to predict scheduling needs, automate meeting arrangements, and provide personalized time management suggestions, enhancing productivity and efficiency. They are particularly beneficial for busy professionals and organizations seeking to streamline their scheduling processes and improve overall time management.
+                          - generic [ref=f89e826]: Track Topic
+                  - link "Whisper transcription 18.1K Volume +5800% Growth Transcription model developed by OpenAI that converts spoken language into written text. It is capable of handling multiple languages and accents, making it versatile for use in diverse environments. The model is beneficial for individuals and organizations needing accurate and efficient transcription services across different languages and dialects. Track Topic" [ref=f89e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/whisper-transcription-oMMzWczA
+                    - link "Whisper transcription 18.1K Volume +5800% Growth Transcription model developed by OpenAI that converts spoken language into written text. It is capable of handling multiple languages and accents, making it versatile for use in diverse environments. The model is beneficial for individuals and organizations needing accurate and efficient transcription services across different languages and dialects. Track Topic" [ref=f89e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/whisper-transcription-oMMzWczA
+                      - generic [ref=f89e830]:
+                        - generic [ref=f89e831]:
+                          - generic [ref=f89e833]: Whisper transcription
+                          - generic [ref=f89e836]:
+                            - generic [ref=f89e837]:
+                              - generic [ref=f89e838]: 18.1K
+                              - generic [ref=f89e839]: Volume
+                            - generic [ref=f89e840]:
+                              - generic [ref=f89e841]: +5800%
+                              - generic [ref=f89e842]: Growth
+                        - generic [ref=f89e846]:
+                          - generic [ref=f89e847]: Transcription model developed by OpenAI that converts spoken language into written text. It is capable of handling multiple languages and accents, making it versatile for use in diverse environments. The model is beneficial for individuals and organizations needing accurate and efficient transcription services across different languages and dialects.
+                          - generic [ref=f89e851]: Track Topic
+                  - link "Zettle 110K Volume +110% Growth Financial technology company providing mobile payment solutions, recognized for its card readers and point-of-sale systems. It differentiates itself by offering seamless integration with various business tools and services, enhancing the efficiency of payment processing for small to medium-sized businesses. The primary users of Zettle's services are small business owners and entrepreneurs seeking reliable and versatile payment solutions. Track Topic" [ref=f89e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zettle-1-FKxp3XqG
+                    - link "Zettle 110K Volume +110% Growth Financial technology company providing mobile payment solutions, recognized for its card readers and point-of-sale systems. It differentiates itself by offering seamless integration with various business tools and services, enhancing the efficiency of payment processing for small to medium-sized businesses. The primary users of Zettle's services are small business owners and entrepreneurs seeking reliable and versatile payment solutions. Track Topic" [ref=f89e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zettle-1-FKxp3XqG
+                      - generic [ref=f89e855]:
+                        - generic [ref=f89e856]:
+                          - generic [ref=f89e858]: Zettle
+                          - generic [ref=f89e861]:
+                            - generic [ref=f89e862]:
+                              - generic [ref=f89e863]: 110K
+                              - generic [ref=f89e864]: Volume
+                            - generic [ref=f89e865]:
+                              - generic [ref=f89e866]: +110%
+                              - generic [ref=f89e867]: Growth
+                        - generic [ref=f89e871]:
+                          - generic [ref=f89e872]: Financial technology company providing mobile payment solutions, recognized for its card readers and point-of-sale systems. It differentiates itself by offering seamless integration with various business tools and services, enhancing the efficiency of payment processing for small to medium-sized businesses. The primary users of Zettle's services are small business owners and entrepreneurs seeking reliable and versatile payment solutions.
+                          - generic [ref=f89e876]: Track Topic
+                  - link "ai saas 4.4K Volume +4700% Growth Artificial Intelligence Software as a Service (AI SaaS) refers to companies that offer AI solutions through a subscription-based model. These services typically include machine learning algorithms, natural language processing, and data analytics, accessible via the internet, allowing businesses to leverage advanced AI capabilities without significant upfront investment in hardware or software infrastructure. AI SaaS is particularly beneficial for businesses seeking to integrate AI technologies into their operations without the complexities and costs associated with developing and maintaining in-house AI systems. Track Topic" [ref=f89e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-saas
+                    - link "ai saas 4.4K Volume +4700% Growth Artificial Intelligence Software as a Service (AI SaaS) refers to companies that offer AI solutions through a subscription-based model. These services typically include machine learning algorithms, natural language processing, and data analytics, accessible via the internet, allowing businesses to leverage advanced AI capabilities without significant upfront investment in hardware or software infrastructure. AI SaaS is particularly beneficial for businesses seeking to integrate AI technologies into their operations without the complexities and costs associated with developing and maintaining in-house AI systems. Track Topic" [ref=f89e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-saas
+                      - generic [ref=f89e880]:
+                        - generic [ref=f89e881]:
+                          - generic [ref=f89e883]: ai saas
+                          - generic [ref=f89e886]:
+                            - generic [ref=f89e887]:
+                              - generic [ref=f89e888]: 4.4K
+                              - generic [ref=f89e889]: Volume
+                            - generic [ref=f89e890]:
+                              - generic [ref=f89e891]: +4700%
+                              - generic [ref=f89e892]: Growth
+                        - generic [ref=f89e896]:
+                          - generic [ref=f89e897]: Artificial Intelligence Software as a Service (AI SaaS) refers to companies that offer AI solutions through a subscription-based model. These services typically include machine learning algorithms, natural language processing, and data analytics, accessible via the internet, allowing businesses to leverage advanced AI capabilities without significant upfront investment in hardware or software infrastructure. AI SaaS is particularly beneficial for businesses seeking to integrate AI technologies into their operations without the complexities and costs associated with developing and maintaining in-house AI systems.
+                          - generic [ref=f89e901]: Track Topic
+                  - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f89e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                    - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f89e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                      - generic [ref=f89e905]:
+                        - generic [ref=f89e906]:
+                          - generic [ref=f89e908]: Can colander
+                          - generic [ref=f89e911]:
+                            - generic [ref=f89e912]:
+                              - generic [ref=f89e913]: "210"
+                              - generic [ref=f89e914]: Volume
+                            - generic [ref=f89e915]:
+                              - generic [ref=f89e916]: +243%
+                              - generic [ref=f89e917]: Growth
+                        - generic [ref=f89e921]:
+                          - generic [ref=f89e922]: A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes.
+                          - generic [ref=f89e926]: Track Topic
+                  - link "Lyma laser 18.1K Volume +207% Growth This skincare device utilizes low-level laser therapy to promote skin rejuvenation. It is designed to enhance skin radiance, even out skin tone, and reduce puffiness with regular use over several months, distinguishing itself with its non-invasive approach to skincare. The Lyma Laser is primarily targeted at individuals seeking advanced, at-home skincare solutions for improved skin appearance and health. Track Topic" [ref=f89e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lyma-laser-Bqey62tT
+                    - link "Lyma laser 18.1K Volume +207% Growth This skincare device utilizes low-level laser therapy to promote skin rejuvenation. It is designed to enhance skin radiance, even out skin tone, and reduce puffiness with regular use over several months, distinguishing itself with its non-invasive approach to skincare. The Lyma Laser is primarily targeted at individuals seeking advanced, at-home skincare solutions for improved skin appearance and health. Track Topic" [ref=f89e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lyma-laser-Bqey62tT
+                      - generic [ref=f89e930]:
+                        - generic [ref=f89e931]:
+                          - generic [ref=f89e933]: Lyma laser
+                          - generic [ref=f89e936]:
+                            - generic [ref=f89e937]:
+                              - generic [ref=f89e938]: 18.1K
+                              - generic [ref=f89e939]: Volume
+                            - generic [ref=f89e940]:
+                              - generic [ref=f89e941]: +207%
+                              - generic [ref=f89e942]: Growth
+                        - generic [ref=f89e946]:
+                          - generic [ref=f89e947]: This skincare device utilizes low-level laser therapy to promote skin rejuvenation. It is designed to enhance skin radiance, even out skin tone, and reduce puffiness with regular use over several months, distinguishing itself with its non-invasive approach to skincare. The Lyma Laser is primarily targeted at individuals seeking advanced, at-home skincare solutions for improved skin appearance and health.
+                          - generic [ref=f89e951]: Track Topic
+                  - link "Early wage access 720 Volume +300% Growth Financial service that allows employees to access a portion of their earned wages before their regular payday. It helps employees manage cash flow and avoid high-interest debt options, typically without charging interest but may include a small transaction fee. EWA services are often integrated with payroll systems and may include additional financial wellness tools, primarily benefiting employees who need immediate access to their earnings for financial stability. Track Topic" [ref=f89e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/early-wage-access-1
+                    - link "Early wage access 720 Volume +300% Growth Financial service that allows employees to access a portion of their earned wages before their regular payday. It helps employees manage cash flow and avoid high-interest debt options, typically without charging interest but may include a small transaction fee. EWA services are often integrated with payroll systems and may include additional financial wellness tools, primarily benefiting employees who need immediate access to their earnings for financial stability. Track Topic" [ref=f89e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/early-wage-access-1
+                      - generic [ref=f89e955]:
+                        - generic [ref=f89e956]:
+                          - generic [ref=f89e958]: Early wage access
+                          - generic [ref=f89e961]:
+                            - generic [ref=f89e962]:
+                              - generic [ref=f89e963]: "720"
+                              - generic [ref=f89e964]: Volume
+                            - generic [ref=f89e965]:
+                              - generic [ref=f89e966]: +300%
+                              - generic [ref=f89e967]: Growth
+                        - generic [ref=f89e971]:
+                          - generic [ref=f89e972]: Financial service that allows employees to access a portion of their earned wages before their regular payday. It helps employees manage cash flow and avoid high-interest debt options, typically without charging interest but may include a small transaction fee. EWA services are often integrated with payroll systems and may include additional financial wellness tools, primarily benefiting employees who need immediate access to their earnings for financial stability.
+                          - generic [ref=f89e976]: Track Topic
+                  - link "Tongue scraper 368K Volume +88% Growth A tongue scraper is an oral hygiene tool designed to clean the surface of the tongue. It is typically made of plastic or metal and helps remove bacteria, food debris, fungi, and dead cells, thereby improving oral hygiene and reducing bad breath. This tool is particularly beneficial for individuals looking to enhance their oral care routine and maintain fresher breath. Track Topic" [ref=f89e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tongue-scraper
+                    - link "Tongue scraper 368K Volume +88% Growth A tongue scraper is an oral hygiene tool designed to clean the surface of the tongue. It is typically made of plastic or metal and helps remove bacteria, food debris, fungi, and dead cells, thereby improving oral hygiene and reducing bad breath. This tool is particularly beneficial for individuals looking to enhance their oral care routine and maintain fresher breath. Track Topic" [ref=f89e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tongue-scraper
+                      - generic [ref=f89e980]:
+                        - generic [ref=f89e981]:
+                          - generic [ref=f89e983]: Tongue scraper
+                          - generic [ref=f89e986]:
+                            - generic [ref=f89e987]:
+                              - generic [ref=f89e988]: 368K
+                              - generic [ref=f89e989]: Volume
+                            - generic [ref=f89e990]:
+                              - generic [ref=f89e991]: +88%
+                              - generic [ref=f89e992]: Growth
+                        - generic [ref=f89e996]:
+                          - generic [ref=f89e997]: A tongue scraper is an oral hygiene tool designed to clean the surface of the tongue. It is typically made of plastic or metal and helps remove bacteria, food debris, fungi, and dead cells, thereby improving oral hygiene and reducing bad breath. This tool is particularly beneficial for individuals looking to enhance their oral care routine and maintain fresher breath.
+                          - generic [ref=f89e1001]: Track Topic
+                - generic [ref=f89e1003]:
+                  - generic [ref=f89e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f89e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=2&brands=false
+                  - link "3" [ref=f89e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=3&brands=false
+                  - link [ref=f89e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f89e1008]
+              - contentinfo [ref=f89e1010]:
+                - paragraph [ref=f89e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f88e39]:
+          - list "유용한 링크" [ref=f88e41]:
+            - listitem [ref=f88e42]:
+              - link "쿠키 설정" [ref=f88e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f88e44]:
+              - link "법률 정보" [ref=f88e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f88e46]:
+              - link "문의하기" [ref=f88e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f88e48] [cursor=pointer]
+        - contentinfo [ref=f88e53]:
+          - generic [ref=f88e54]:
+            - generic [ref=f88e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f88e56]
+              - paragraph [ref=f88e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f88e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f88e59]:
+              - generic [ref=f88e60]:
+                - paragraph [ref=f88e61]: Semrush
+                - list [ref=f88e62]:
+                  - listitem [ref=f88e63]:
+                    - link "Semrush One" [ref=f88e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f88e65]:
+                    - link "기능" [ref=f88e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f88e67]:
+                    - link "가격" [ref=f88e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f88e69]:
+                    - link "Semrush 비교" [ref=f88e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f88e71]:
+                    - link "성공사례" [ref=f88e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f88e73]:
+                    - link "통계 자료 및 수치" [ref=f88e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f88e75]:
+                    - link "제휴 프로그램" [ref=f88e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f88e77]:
+                - paragraph [ref=f88e78]: 추가 도구
+                - list [ref=f88e79]:
+                  - listitem [ref=f88e80]:
+                    - link "엔터프라이즈 SEO" [ref=f88e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f88e82]:
+                    - link "엔터프라이즈 AIO" [ref=f88e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f88e84]:
+                    - link "엔터프라이즈 SI" [ref=f88e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f88e86]:
+                    - link "Insights24" [ref=f88e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f88e88]:
+                    - link "Mfour" [ref=f88e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f88e90]:
+                    - link "App Center" [ref=f88e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f88e92]:
+                    - link "상위 웹사이트" [ref=f88e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f88e94]:
+                    - link "무료 도구" [ref=f88e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f88e96]:
+                    - link "Sensor" [ref=f88e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f88e98]:
+                - paragraph [ref=f88e99]: 회사
+                - list [ref=f88e100]:
+                  - listitem [ref=f88e101]:
+                    - link "회사 정보" [ref=f88e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f88e103]:
+                    - link "뉴스" [ref=f88e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f88e105]:
+                    - link "지원 가능 직무" [ref=f88e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f88e107]:
+                    - link "파트너" [ref=f88e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f88e109]:
+                    - link "Semrush Select" [ref=f88e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f88e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f88e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f88e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f88e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f88e115]:
+                    - link "문의하기" [ref=f88e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f88e117]:
+                - generic [ref=f88e118]:
+                  - paragraph [ref=f88e119]: 지원
+                  - list [ref=f88e120]:
+                    - listitem [ref=f88e121]:
+                      - link "지식 베이스" [ref=f88e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f88e123]:
+                      - link "아카데미" [ref=f88e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f88e125]:
+                      - link "Semrush API" [ref=f88e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f88e127]:
+                  - paragraph [ref=f88e128]: 업계 뉴스
+                  - list [ref=f88e129]:
+                    - listitem [ref=f88e130]:
+                      - link "Semrush 블로그" [ref=f88e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f88e132]:
+                      - link "웨비나" [ref=f88e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f88e134]:
+                      - link "앰배서더 프로그램" [ref=f88e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f88e136]:
+              - list [ref=f88e137]:
+                - listitem [ref=f88e138]:
+                  - link "Semrush linkedin" [ref=f88e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f88e140]:
+                  - link "Semrush instagram" [ref=f88e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f88e142]:
+                  - link "Semrush tiktok" [ref=f88e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f88e144]:
+                  - link "Semrush youtube" [ref=f88e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f88e146]:
+                  - link "Semrush facebook" [ref=f88e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f88e148]:
+                  - link "Semrush twitter" [ref=f88e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f88e150]:
+                - link "Adobe" [ref=f88e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f88e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f88e154]:
+              - listitem [ref=f88e155]:
+                - link "개인정보처리방침" [ref=f88e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f88e157]:
+                - link "서비스 약관" [ref=f88e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f88e159]:
+                - link "쿠키 설정" [ref=f88e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f88e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f88e164]:
+    
+  - button "Open Intercom Messenger" [ref=f88e165] [cursor=pointer]:
+    - img [ref=f88e167]
+    - generic:
+      - img

@@ -1,0 +1,428 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f8e4]
+    - generic [ref=f8e6]:
+      - img
+      - img
+      - banner [ref=f8e7]:
+        - generic [ref=f8e8]:
+          - link "Semrush 홈페이지" [ref=f8e10] [cursor=pointer]:
+            - /url: /
+            - img [ref=f8e11]
+          - generic [ref=f8e15]:
+            - combobox "작업, 웹사이트 또는 키워드를 입력하세요" [ref=f8e21]
+            - button "검색" [ref=f8e23] [cursor=pointer]:
+              - generic [ref=f8e24]:
+                - generic:
+                  - img
+          - navigation [ref=f8e26]:
+            - menubar [ref=f8e27]:
+              - menuitem "가격 책정" [ref=f8e28] [cursor=pointer]
+              - menuitem "엔터프라이즈" [ref=f8e29] [cursor=pointer]
+              - menuitem "더보기" [ref=f8e30] [cursor=pointer]
+              - menuitem "로그인" [ref=f8e31] [cursor=pointer]
+              - menuitem "가입" [ref=f8e32] [cursor=pointer]
+    - navigation [ref=f8e36]:
+      - generic [ref=f8e37]:
+        - list [ref=f8e38]:
+          - listitem [ref=f8e39]:
+            - link "홈페이지" [ref=f8e40] [cursor=pointer]:
+              - /url: https://ko.semrush.com/home/
+              - img [ref=f8e42]
+              - generic [ref=f8e44]: 홈페이지
+          - listitem [ref=f8e45]:
+            - link "SEO" [ref=f8e46] [cursor=pointer]:
+              - /url: https://ko.semrush.com/seo/
+              - img [ref=f8e48]
+              - generic [ref=f8e50]: SEO
+          - listitem [ref=f8e51]:
+            - link "AI" [ref=f8e52] [cursor=pointer]:
+              - /url: https://ko.semrush.com/ai-seo/overview/
+              - img [ref=f8e54]
+              - generic [ref=f8e57]: AI
+          - listitem [ref=f8e58]:
+            - link "트래픽 & 시장" [ref=f8e59] [cursor=pointer]:
+              - /url: https://ko.semrush.com/analytics/traffic/
+              - img [ref=f8e61]
+              - generic [ref=f8e63]: 트래픽 & 시장
+          - listitem [ref=f8e64]:
+            - link "지역" [ref=f8e65] [cursor=pointer]:
+              - /url: https://ko.semrush.com/local-business/
+              - img [ref=f8e67]
+              - generic [ref=f8e70]: 지역
+          - listitem [ref=f8e71]:
+            - link "콘텐츠" [ref=f8e72] [cursor=pointer]:
+              - /url: https://ko.semrush.com/content/
+              - img [ref=f8e74]
+              - generic [ref=f8e77]: 콘텐츠
+          - listitem [ref=f8e78]:
+            - link "광고" [ref=f8e79] [cursor=pointer]:
+              - /url: https://ko.semrush.com/advertising/
+              - img [ref=f8e81]
+              - generic [ref=f8e85]: 광고
+          - listitem [ref=f8e86]:
+            - link "AI PR" [ref=f8e87] [cursor=pointer]:
+              - /url: https://ko.semrush.com/pr-toolkit/
+              - img [ref=f8e89]
+              - generic [ref=f8e91]: AI PR
+          - listitem [ref=f8e92]:
+            - link "소셜" [ref=f8e93] [cursor=pointer]:
+              - /url: https://ko.semrush.com/social-media/
+              - img [ref=f8e95]
+              - generic [ref=f8e100]: 소셜
+        - separator [ref=f8e101]
+        - list [ref=f8e102]:
+          - listitem [ref=f8e103]:
+            - link "보고서" [ref=f8e104] [cursor=pointer]:
+              - /url: https://ko.semrush.com/my_reports/grid/
+              - img [ref=f8e106]
+              - generic [ref=f8e108]: 보고서
+          - listitem [ref=f8e109]:
+            - link "App Center" [ref=f8e110] [cursor=pointer]:
+              - /url: https://ko.semrush.com/apps/
+              - img [ref=f8e112]
+              - generic [ref=f8e121]: App Center
+      - generic [ref=f8e122]:
+        - generic [ref=f8e123]: App Center
+        - list [ref=f8e126]:
+          - listitem [ref=f8e127]:
+            - link "스토어" [ref=f8e129] [cursor=pointer]:
+              - /url: https://ko.semrush.com/apps/
+          - listitem [ref=f8e130]:
+            - link "나의 앱" [ref=f8e132] [cursor=pointer]:
+              - /url: https://ko.semrush.com/apps/my-apps/
+      - button "탐색 창 숨기기" [expanded] [ref=f8e134] [cursor=pointer]:
+        - img [ref=f8e135]
+    - generic [ref=f8e138]:
+      - main [ref=f8e139]:
+        - generic [ref=f8e141]:
+          - generic [ref=f8e142]:
+            - generic [ref=f8e143]:
+              - generic [ref=f8e144]:
+                - generic [ref=f8e145]:
+                  - heading "Exploding Topics" [level=1] [ref=f8e146]
+                  - generic [ref=f8e147]:
+                    - img [ref=f8e148]
+                    - generic [ref=f8e150]:
+                      - text: 40K users and
+                      - link "ClickFlow" [ref=f8e151] [cursor=pointer]:
+                        - /url: "#reviews"
+                        - generic [ref=f8e152]: ClickFlow
+                      - text: liked it
+                - generic [ref=f8e153]: Discover trending topics before they take off
+              - generic [ref=f8e155]:
+                - button "Try it free" [ref=f8e156] [cursor=pointer]:
+                  - generic [ref=f8e158]: Try it free
+                - generic [ref=f8e159]:
+                  - text: You'll activate the
+                  - link "Scroll to recommended plan" [ref=f8e160] [cursor=pointer]:
+                    - /url: "#pricing"
+                    - generic [ref=f8e161]: recommended plan
+            - generic [ref=f8e163]:
+              - img "trend database" [ref=f8e165]
+              - list [ref=f8e166]:
+                - listitem [ref=f8e167]:
+                  - img "trend analisys" [ref=f8e168]
+                - listitem [ref=f8e169]:
+                  - img "trend tracking" [ref=f8e170]
+                - listitem [ref=f8e171] [cursor=pointer]:
+                  - button "View 3 more examples of app's user interface" [ref=f8e173]:
+                    - generic [ref=f8e174]: +3 more
+                  - img "meta trend" [ref=f8e175]
+          - generic [ref=f8e177]:
+            - generic [ref=f8e179]:
+              - heading "Info" [level=3] [ref=f8e180]
+              - generic [ref=f8e181]:
+                - generic [ref=f8e182]:
+                  - heading "Pricing" [level=4] [ref=f8e183]
+                  - paragraph [ref=f8e184]: Free 7-day trial, then $99/mo
+                  - paragraph [ref=f8e185]: Unsubscribe anytime
+                - generic [ref=f8e186]:
+                  - heading "Developed by" [level=4] [ref=f8e187]
+                  - paragraph [ref=f8e188]: Exploding Topics
+                - generic [ref=f8e189]:
+                  - heading "App language" [level=4] [ref=f8e190]
+                  - paragraph [ref=f8e191]: English
+                - generic [ref=f8e192]:
+                  - heading "Help" [level=4] [ref=f8e193]
+                  - paragraph [ref=f8e194]:
+                    - link "User manual" [ref=f8e195] [cursor=pointer]:
+                      - /url: https://www.semrush.com/kb/1490-exploding-topics
+                      - generic [ref=f8e196]:
+                        - img
+                        - text: User manual
+                  - paragraph [ref=f8e197]:
+                    - link "Contact us" [ref=f8e198] [cursor=pointer]:
+                      - /url: mailto:app-center@semrush.com
+                      - generic [ref=f8e199]:
+                        - img
+                        - text: Contact us
+                - generic [ref=f8e200]:
+                  - heading "Legal info" [level=4] [ref=f8e201]
+                  - text: By accessing and using the app, you agree to
+                  - link "App Center’s Terms of Service" [ref=f8e202] [cursor=pointer]:
+                    - /url: https://www.semrush.com/company/legal/app-center-tos/
+                    - generic [ref=f8e203]: App Center’s Terms of Service
+                  - text: and
+                  - link "App’s Terms of Service" [ref=f8e204] [cursor=pointer]:
+                    - /url: https://explodingtopics.com/terms
+                    - generic [ref=f8e205]: App’s Terms of Service
+                  - text: and
+                  - link "Privacy Policy" [ref=f8e206] [cursor=pointer]:
+                    - /url: https://explodingtopics.com/privacy
+                    - generic [ref=f8e207]: Privacy Policy
+                  - text: .
+                - generic [ref=f8e208]:
+                  - heading "Collections" [level=4] [ref=f8e209]
+                  - list [ref=f8e210]:
+                    - listitem [ref=f8e211]:
+                      - button "Most Popular" [ref=f8e212] [cursor=pointer]:
+                        - generic [ref=f8e213]: Most Popular
+                    - listitem [ref=f8e214]:
+                      - button "Content" [ref=f8e215] [cursor=pointer]:
+                        - generic [ref=f8e216]: Content
+                    - listitem [ref=f8e217]:
+                      - button "Competitors" [ref=f8e218] [cursor=pointer]:
+                        - generic [ref=f8e219]: Competitors
+            - generic [ref=f8e220]:
+              - generic [ref=f8e221]:
+                - heading "Key Features" [level=2] [ref=f8e222]
+                - list [ref=f8e223]:
+                  - listitem [ref=f8e224]:
+                    - generic [ref=f8e225]: 🔎
+                    - heading "See trends before anyone else" [level=3] [ref=f8e226]
+                    - generic [ref=f8e227]: We track every topic on the internet to identify under-the-radar trends months or years before they go mainstream.
+                  - listitem [ref=f8e228]:
+                    - generic [ref=f8e229]: 🌱
+                    - heading "Discover startups and products" [level=3] [ref=f8e230]
+                    - generic [ref=f8e231]: Find emerging startups and hundreds of trending DTC products with early, exponential growth signals and long-term growth potential.
+                  - listitem [ref=f8e232]:
+                    - generic [ref=f8e233]: 📈
+                    - heading "Find under-the-radar markets" [level=3] [ref=f8e234]
+                    - generic [ref=f8e235]: From SaaS to DTC, discover underground markets set to take off.
+              - generic [ref=f8e236]:
+                - heading "Pricing" [level=2] [ref=f8e237]
+                - generic [ref=f8e238]:
+                  - generic [ref=f8e239]:
+                    - generic [ref=f8e240]:
+                      - generic [ref=f8e241]:
+                        - generic [ref=f8e242]: Entrepreneur
+                        - generic [ref=f8e243]:
+                          - generic [ref=f8e244]: $39
+                          - generic [ref=f8e245]: /mo
+                        - button "Try it free" [ref=f8e246] [cursor=pointer]:
+                          - generic [ref=f8e248]: Try it free
+                      - generic [ref=f8e249]:
+                        - generic [ref=f8e250]: "Includes:"
+                        - list [ref=f8e251]:
+                          - listitem [ref=f8e252]:
+                            - img [ref=f8e254]
+                            - generic [ref=f8e256]: Trends Database
+                          - listitem [ref=f8e257]:
+                            - img [ref=f8e259]
+                            - generic [ref=f8e261]: 100 Tracked Trends
+                          - listitem [ref=f8e262]:
+                            - img [ref=f8e264]
+                            - generic [ref=f8e266]: 10 Trend Analyses
+                          - listitem [ref=f8e267]:
+                            - img [ref=f8e269]
+                            - generic [ref=f8e271]: Trending Products
+                          - listitem [ref=f8e272]:
+                            - img [ref=f8e274]
+                            - generic [ref=f8e276]: Meta Trends
+                      - generic [ref=f8e277]: Free trial
+                    - generic [ref=f8e278]:
+                      - generic [ref=f8e279]: Recommended
+                      - generic [ref=f8e280]:
+                        - generic [ref=f8e281]: Investor
+                        - generic [ref=f8e282]:
+                          - generic [ref=f8e283]: $99
+                          - generic [ref=f8e284]: /mo
+                        - button "Try it free" [ref=f8e285] [cursor=pointer]:
+                          - generic [ref=f8e287]: Try it free
+                      - generic [ref=f8e288]:
+                        - generic [ref=f8e289]: "Includes:"
+                        - list [ref=f8e290]:
+                          - listitem [ref=f8e291]:
+                            - img [ref=f8e293]
+                            - generic [ref=f8e295]: Everything in Entrepreneur
+                          - listitem [ref=f8e296]:
+                            - img [ref=f8e298]
+                            - generic [ref=f8e300]: 500 Tracked Trends
+                          - listitem [ref=f8e301]:
+                            - img [ref=f8e303]
+                            - generic [ref=f8e305]: 100 Trend Analyses
+                          - listitem [ref=f8e306]:
+                            - img [ref=f8e308]
+                            - generic [ref=f8e310]: Trending Startups
+                          - listitem [ref=f8e311]:
+                            - img [ref=f8e313]
+                            - generic [ref=f8e315]: CSV Export
+                      - generic [ref=f8e316]: Free trial
+                    - generic [ref=f8e317]:
+                      - generic [ref=f8e318]:
+                        - generic [ref=f8e319]: Business
+                        - generic [ref=f8e320]:
+                          - generic [ref=f8e321]: $249
+                          - generic [ref=f8e322]: /mo
+                        - button "Try it free" [ref=f8e323] [cursor=pointer]:
+                          - generic [ref=f8e325]: Try it free
+                      - generic [ref=f8e326]:
+                        - generic [ref=f8e327]: "Includes:"
+                        - list [ref=f8e328]:
+                          - listitem [ref=f8e329]:
+                            - img [ref=f8e331]
+                            - generic [ref=f8e333]: Everything in Investor
+                          - listitem [ref=f8e334]:
+                            - img [ref=f8e336]
+                            - generic [ref=f8e338]: 2,000 Tracked Trends
+                          - listitem [ref=f8e339]:
+                            - img [ref=f8e341]
+                            - generic [ref=f8e343]: 500 Trend Analyses
+                          - listitem [ref=f8e344]:
+                            - img [ref=f8e346]
+                            - generic [ref=f8e348]: Trend Reports
+                      - generic [ref=f8e349]: Free trial
+                  - generic [ref=f8e352]:
+                    - heading "In-app purchases" [level=3] [ref=f8e353] [cursor=pointer]:
+                      - img [ref=f8e354]
+                      - generic [ref=f8e356]: In-app purchases
+                    - img [ref=f8e357]
+              - region "Reviews" [ref=f8e359]:
+                - generic [ref=f8e360]:
+                  - generic [ref=f8e361]:
+                    - heading "Reviews" [level=2] [ref=f8e362]
+                    - generic [ref=f8e363]: "3"
+                  - generic [ref=f8e364]:
+                    - button "Scroll reviews left" [disabled]:
+                      - generic:
+                        - generic:
+                          - img
+                    - button "Scroll reviews right" [ref=f8e365] [cursor=pointer]:
+                      - generic [ref=f8e366]:
+                        - generic:
+                          - img
+                - generic [ref=f8e368]:
+                  - group "1 / 3" [ref=f8e369]:
+                    - generic [ref=f8e370]:
+                      - generic [ref=f8e371]:
+                        - generic [ref=f8e372]:
+                          - img [ref=f8e373]
+                          - img [ref=f8e375]
+                          - img [ref=f8e377]
+                          - img [ref=f8e379]
+                          - img [ref=f8e381]
+                        - generic [ref=f8e383]: Exploding Topics gives us a huge competitive advantage. It helps us spot non-obvious opportunities for products, features, investments and, more.
+                      - generic [ref=f8e385]:
+                        - generic [ref=f8e386]: Eric Siu
+                        - generic [ref=f8e387]: Founder at ClickFlow
+                  - group "2 / 3" [ref=f8e388]:
+                    - generic [ref=f8e389]:
+                      - generic [ref=f8e390]:
+                        - generic [ref=f8e391]:
+                          - img [ref=f8e392]
+                          - img [ref=f8e394]
+                          - img [ref=f8e396]
+                          - img [ref=f8e398]
+                          - img [ref=f8e400]
+                        - generic [ref=f8e402]: Getting data first can make or break a business. Exploding Topics shows what's coming next—before anyone else—so you know where to invest your time and resources.
+                      - generic [ref=f8e403]:
+                        - img "Vivino" [ref=f8e404]
+                        - generic [ref=f8e405]:
+                          - generic [ref=f8e406]: Heini Zachariassen
+                          - generic [ref=f8e407]: Founder and CEO at Vivino
+                  - group "3 / 3" [ref=f8e408]:
+                    - generic [ref=f8e409]:
+                      - generic [ref=f8e410]:
+                        - generic [ref=f8e411]:
+                          - img [ref=f8e412]
+                          - img [ref=f8e414]
+                          - img [ref=f8e416]
+                          - img [ref=f8e418]
+                          - img [ref=f8e420]
+                        - generic [ref=f8e422]: As a venture capital investor, I'm always trying to see around corners—which can be extremely challenging. Exploding Topics helps me spot trends no one else is talking about. That's extremely valuable to me as an investor.
+                      - generic [ref=f8e424]:
+                        - generic [ref=f8e425]: Josh Chapman
+                        - generic [ref=f8e426]: Managing Partner at Konvoy Ventures
+              - generic [ref=f8e427]:
+                - heading "Discover Trends 12+ Months Before They Take Off" [level=2] [ref=f8e428]
+                - generic [ref=f8e429]:
+                  - generic [ref=f8e432]:
+                    - paragraph [ref=f8e433]: Do you have what it takes to spot the next big market opportunity before your competitors?
+                    - paragraph [ref=f8e434]: You might have the best business strategy, amazing products, and a talented team, but if you don't know what trends are about to explode, your growth efforts could miss the mark entirely.
+                    - paragraph [ref=f8e435]: "Not to worry: Exploding Topics has your back. This powerful platform delivers comprehensive insights on emerging trends, markets, and opportunities before they go mainstream."
+                    - heading "Get an in-depth view of tomorrow's hottest trends:" [level=3] [ref=f8e436]
+                    - list [ref=f8e437]:
+                      - listitem [ref=f8e438]: Explore a massive database of 1.1M+ emerging trends across tech, DTC, marketing, and more
+                      - listitem [ref=f8e439]: Track growth signals and metrics for any trend, including search volume and growth rates
+                      - listitem [ref=f8e440]: Receive alerts when new trends are about to take off in your industry
+                    - heading "Stay ahead of market shifts and opportunities:" [level=3] [ref=f8e441]
+                    - list [ref=f8e442]:
+                      - listitem [ref=f8e443]: Discover promising startups showing early, exponential growth signals
+                      - listitem [ref=f8e444]: Identify underground markets and product categories set for massive growth
+                      - listitem [ref=f8e445]: Pinpoint timing and seasonality with advanced trend forecasting powered by machine learning
+                    - heading "Use these insights to make data-driven business decisions:" [level=3] [ref=f8e446]
+                    - list [ref=f8e447]:
+                      - listitem [ref=f8e448]: See exactly how trends are performing across different channels and platforms
+                      - listitem [ref=f8e449]: Track specific trends and get instant alerts when they start gaining traction
+                      - listitem [ref=f8e450]: Access deep-dive analyses on any trend to understand its growth trajectory
+                      - listitem [ref=f8e451]: Make strategic decisions backed by comprehensive trend data and forecasting
+                  - button "Show more" [ref=f8e454] [cursor=pointer]:
+                    - generic [ref=f8e455]:
+                      - generic:
+                        - img
+                      - generic [ref=f8e456]: Show more
+          - generic [ref=f8e459]:
+            - heading "You may also like" [level=2] [ref=f8e460]
+            - generic [ref=f8e461]:
+              - link "CallRail Know which ads, keywords, and campaigns drive phone leads Free trial $125/mo" [ref=f8e462] [cursor=pointer]:
+                - /url: /apps/callrail/
+                - generic [ref=f8e463]:
+                  - heading "CallRail" [level=3] [ref=f8e466]
+                  - generic [ref=f8e467]: Know which ads, keywords, and campaigns drive phone leads
+                - generic [ref=f8e468]:
+                  - generic [ref=f8e470]: Free trial
+                  - generic [ref=f8e471]: $125/mo
+              - link "Semrush Traffic & Market Track competitor traffic, analyze market dynamics, and unlock new growth $289/mo" [ref=f8e472] [cursor=pointer]:
+                - /url: /apps/semrush-traffic-and-market/
+                - generic [ref=f8e473]:
+                  - heading "Semrush Traffic & Market" [level=3] [ref=f8e476]
+                  - generic [ref=f8e477]: Track competitor traffic, analyze market dynamics, and unlock new growth
+                - generic [ref=f8e479]: $289/mo
+              - link "AI Strategic Market Insights Accelerate market research with AI-powered insights and competitor analysis in seconds Free trial $99/mo" [ref=f8e480] [cursor=pointer]:
+                - /url: /apps/ai-strategic-market-insights/
+                - generic [ref=f8e481]:
+                  - heading "AI Strategic Market Insights" [level=3] [ref=f8e484]
+                  - generic [ref=f8e485]: Accelerate market research with AI-powered insights and competitor analysis in seconds
+                - generic [ref=f8e486]:
+                  - generic [ref=f8e488]: Free trial
+                  - generic [ref=f8e489]: $99/mo
+      - contentinfo [ref=f8e491]:
+        - generic [ref=f8e492]:
+          - generic [ref=f8e493]:
+            - link "문의하기" [ref=f8e494] [cursor=pointer]:
+              - /url: /company/contacts/
+            - link "회사 정보" [ref=f8e495] [cursor=pointer]:
+              - /url: /company/
+            - link "블로그" [ref=f8e496] [cursor=pointer]:
+              - /url: /blog/
+            - button "한국어" [ref=f8e498] [cursor=pointer]
+          - generic [ref=f8e499]:
+            - link "요금제 및 가격 보기" [ref=f8e500] [cursor=pointer]:
+              - /url: /pricing/
+            - link "Semrush 시작하기" [ref=f8e501] [cursor=pointer]:
+              - /url: /signup/?src=footer
+        - generic [ref=f8e502]:
+          - generic [ref=f8e503]:
+            - link "쿠키 설정" [ref=f8e504] [cursor=pointer]:
+              - /url: javascript:window.showConsentSettings();
+            - link "법률 정보" [ref=f8e505] [cursor=pointer]:
+              - /url: /company/legal/
+            - link "개인정보처리방침" [ref=f8e506] [cursor=pointer]:
+              - /url: /company/legal/privacy-policy/
+            - link "내 개인 정보를 판매하지 마세요" [ref=f8e507] [cursor=pointer]:
+              - /url: javascript:window.showConsentSettings();
+          - generic [ref=f8e509]: © 2026 Semrush Holdings. All rights reserved.
+  - region "알림"
+  - iframe [ref=f8e510]:
+    

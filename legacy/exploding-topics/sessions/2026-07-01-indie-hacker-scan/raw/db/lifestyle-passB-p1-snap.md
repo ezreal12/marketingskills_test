@@ -1,0 +1,813 @@
+- generic [active] [ref=f715e1]:
+  - generic [ref=f715e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f715e4]
+    - generic [ref=f715e5]:
+      - main [ref=f715e6]:
+        - generic [ref=f715e8]:
+          - generic [ref=f715e10]:
+            - generic [ref=f715e11]:
+              - link "Go to Semrush home" [ref=f715e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f715e13]
+              - navigation [ref=f715e15]:
+                - link "My apps" [ref=f715e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f715e18]: My apps
+                - link "Store" [ref=f715e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f715e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f715e22]:
+              - link "Exploding Topics" [ref=f715e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f715e25]: Exploding Topics
+            - generic [ref=f715e26]:
+              - link "User manual" [ref=f715e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f715e28]:
+                  - img
+                  - generic [ref=f715e29]: User manual
+              - button "Send feedback" [ref=f715e30] [cursor=pointer]:
+                - generic [ref=f715e31]:
+                  - img
+                  - generic [ref=f715e32]: Send feedback
+              - button "Open the app settings menu" [ref=f715e33] [cursor=pointer]:
+                - img [ref=f715e35]
+          - iframe [ref=f715e38]:
+            - generic [ref=f716e81]:
+              - generic [ref=f716e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f716e83]:
+                  - link [ref=f716e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f716e85]
+                  - link "Dashboard" [ref=f716e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f716e105]
+                    - generic [ref=f716e109]: Dashboard
+                  - link "Trend Tracking" [ref=f716e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f716e112]
+                    - generic [ref=f716e120]: Trend Tracking
+                  - link "Trends Database" [ref=f716e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f716e123]
+                    - generic [ref=f716e128]: Trends Database
+                    - img [ref=f716e129]
+                  - link "TikTok Insights BETA" [ref=f716e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f716e133]
+                    - generic [ref=f716e137]: TikTok Insights
+                    - generic [ref=f716e138]: BETA
+                  - link "Trend Analysis" [ref=f716e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f716e141]
+                    - generic [ref=f716e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f716e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f716e148]
+                    - generic [ref=f716e151]: Trending Startups
+                  - link "Trending Products" [ref=f716e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f716e154]
+                    - generic [ref=f716e161]: Trending Products
+                  - link "Meta Trends" [ref=f716e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f716e164]
+                    - generic [ref=f716e168]: Meta Trends
+                  - link "Reports Library" [ref=f716e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f716e171]
+                    - generic [ref=f716e178]: Reports Library
+                  - link "API Access" [ref=f716e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f716e181]
+                    - generic [ref=f716e185]: API Access
+              - generic [ref=f716e186]:
+                - generic [ref=f716e187]:
+                  - link "Database" [ref=f716e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f716e189]: /
+                  - generic [ref=f716e190]: Lifestyle & Culture
+                - generic [ref=f716e191]:
+                  - generic [ref=f716e192]: Lifestyle & Culture Topics
+                  - button "Export Trend Data to CSV" [ref=f716e194] [cursor=pointer]:
+                    - img [ref=f716e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f716e199]:
+                  - generic [ref=f716e200]:
+                    - generic [ref=f716e201]: Sort By
+                    - generic [ref=f716e206] [cursor=pointer]:
+                      - generic [ref=f716e207]: Discovered Date
+                      - img [ref=f716e208]
+                  - generic [ref=f716e210]:
+                    - generic [ref=f716e211]: Timeframe
+                    - generic [ref=f716e216] [cursor=pointer]:
+                      - generic [ref=f716e217]: 5 years
+                      - img [ref=f716e218]
+                  - generic [ref=f716e220]:
+                    - generic [ref=f716e221]: Growth
+                    - generic [ref=f716e226] [cursor=pointer]:
+                      - generic [ref=f716e227]: regular
+                      - img [ref=f716e228]
+                  - generic [ref=f716e230]:
+                    - generic [ref=f716e231]: Type
+                    - generic [ref=f716e236] [cursor=pointer]:
+                      - generic [ref=f716e237]: non-brands
+                      - img [ref=f716e238]
+                  - generic [ref=f716e240]:
+                    - generic [ref=f716e241]: Volatility
+                    - generic [ref=f716e246] [cursor=pointer]:
+                      - generic [ref=f716e247]: Volatile + Stable
+                      - img [ref=f716e248]
+                - generic [ref=f716e251]:
+                  - link "Ai generated content 6.6K Volume +6100% Growth Content produced by algorithms, encompassing text, images, audio, and video, often utilized across diverse industries for efficiency and creativity. This type of content generation leverages machine learning and artificial intelligence to automate and enhance the creation process, offering scalability and personalization that traditional methods may lack. However, it raises ethical concerns regarding authenticity, originality, and potential biases, impacting industries such as media, marketing, and entertainment. Track Topic" [ref=f716e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-generated-content
+                    - link "Ai generated content 6.6K Volume +6100% Growth Content produced by algorithms, encompassing text, images, audio, and video, often utilized across diverse industries for efficiency and creativity. This type of content generation leverages machine learning and artificial intelligence to automate and enhance the creation process, offering scalability and personalization that traditional methods may lack. However, it raises ethical concerns regarding authenticity, originality, and potential biases, impacting industries such as media, marketing, and entertainment. Track Topic" [ref=f716e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-generated-content
+                      - generic [ref=f716e255]:
+                        - generic [ref=f716e256]:
+                          - generic [ref=f716e258]: Ai generated content
+                          - generic [ref=f716e261]:
+                            - generic [ref=f716e262]:
+                              - generic [ref=f716e263]: 6.6K
+                              - generic [ref=f716e264]: Volume
+                            - generic [ref=f716e265]:
+                              - generic [ref=f716e266]: +6100%
+                              - generic [ref=f716e267]: Growth
+                        - generic [ref=f716e271]:
+                          - generic [ref=f716e272]: Content produced by algorithms, encompassing text, images, audio, and video, often utilized across diverse industries for efficiency and creativity. This type of content generation leverages machine learning and artificial intelligence to automate and enhance the creation process, offering scalability and personalization that traditional methods may lack. However, it raises ethical concerns regarding authenticity, originality, and potential biases, impacting industries such as media, marketing, and entertainment.
+                          - generic [ref=f716e276]: Track Topic
+                  - link "Stacked lobes 9.9K Volume +7000% Growth A style of ear piercing that involves adding multiple holes above or offset from the original lobe piercing to create a layered effect. This piercing style allows for creative expression through the arrangement of various earrings, offering a unique and personalized look. It is popular among individuals seeking to enhance their ear jewelry collection with a modern and fashionable aesthetic. Track Topic" [ref=f716e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stacked-lobes
+                    - link "Stacked lobes 9.9K Volume +7000% Growth A style of ear piercing that involves adding multiple holes above or offset from the original lobe piercing to create a layered effect. This piercing style allows for creative expression through the arrangement of various earrings, offering a unique and personalized look. It is popular among individuals seeking to enhance their ear jewelry collection with a modern and fashionable aesthetic. Track Topic" [ref=f716e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stacked-lobes
+                      - generic [ref=f716e280]:
+                        - generic [ref=f716e281]:
+                          - generic [ref=f716e283]: Stacked lobes
+                          - generic [ref=f716e286]:
+                            - generic [ref=f716e287]:
+                              - generic [ref=f716e288]: 9.9K
+                              - generic [ref=f716e289]: Volume
+                            - generic [ref=f716e290]:
+                              - generic [ref=f716e291]: +7000%
+                              - generic [ref=f716e292]: Growth
+                        - generic [ref=f716e296]:
+                          - generic [ref=f716e297]: A style of ear piercing that involves adding multiple holes above or offset from the original lobe piercing to create a layered effect. This piercing style allows for creative expression through the arrangement of various earrings, offering a unique and personalized look. It is popular among individuals seeking to enhance their ear jewelry collection with a modern and fashionable aesthetic.
+                          - generic [ref=f716e301]: Track Topic
+                  - link "Longevity doctor 1.9K Volume +2400% Growth A longevity doctor specializes in extending human lifespan and improving overall health through preventive medicine, lifestyle changes, and advanced medical interventions. This field focuses on delaying the onset of age-related diseases and enhancing quality of life by integrating nutrition, exercise, and cutting-edge medical research. Longevity doctors primarily cater to individuals seeking to optimize their health and extend their lifespan through personalized medical strategies. Track Topic" [ref=f716e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/longevity-doctor
+                    - link "Longevity doctor 1.9K Volume +2400% Growth A longevity doctor specializes in extending human lifespan and improving overall health through preventive medicine, lifestyle changes, and advanced medical interventions. This field focuses on delaying the onset of age-related diseases and enhancing quality of life by integrating nutrition, exercise, and cutting-edge medical research. Longevity doctors primarily cater to individuals seeking to optimize their health and extend their lifespan through personalized medical strategies. Track Topic" [ref=f716e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/longevity-doctor
+                      - generic [ref=f716e305]:
+                        - generic [ref=f716e306]:
+                          - generic [ref=f716e308]: Longevity doctor
+                          - generic [ref=f716e311]:
+                            - generic [ref=f716e312]:
+                              - generic [ref=f716e313]: 1.9K
+                              - generic [ref=f716e314]: Volume
+                            - generic [ref=f716e315]:
+                              - generic [ref=f716e316]: +2400%
+                              - generic [ref=f716e317]: Growth
+                        - generic [ref=f716e321]:
+                          - generic [ref=f716e322]: A longevity doctor specializes in extending human lifespan and improving overall health through preventive medicine, lifestyle changes, and advanced medical interventions. This field focuses on delaying the onset of age-related diseases and enhancing quality of life by integrating nutrition, exercise, and cutting-edge medical research. Longevity doctors primarily cater to individuals seeking to optimize their health and extend their lifespan through personalized medical strategies.
+                          - generic [ref=f716e326]: Track Topic
+                  - link "Color drenching paint 2.4K Volume +7500% Growth This painting technique involves applying the same color to the walls, trim, and ceiling of a room to create a unified and immersive atmosphere. By using a single color throughout, color drenching enhances the visual impact and can make a space feel more expansive or intimate, depending on the chosen hue. It is particularly appealing to interior designers and homeowners looking to achieve a bold, cohesive look in their living spaces. Track Topic" [ref=f716e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/color-drenching-paint
+                    - link "Color drenching paint 2.4K Volume +7500% Growth This painting technique involves applying the same color to the walls, trim, and ceiling of a room to create a unified and immersive atmosphere. By using a single color throughout, color drenching enhances the visual impact and can make a space feel more expansive or intimate, depending on the chosen hue. It is particularly appealing to interior designers and homeowners looking to achieve a bold, cohesive look in their living spaces. Track Topic" [ref=f716e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/color-drenching-paint
+                      - generic [ref=f716e330]:
+                        - generic [ref=f716e331]:
+                          - generic [ref=f716e333]: Color drenching paint
+                          - generic [ref=f716e336]:
+                            - generic [ref=f716e337]:
+                              - generic [ref=f716e338]: 2.4K
+                              - generic [ref=f716e339]: Volume
+                            - generic [ref=f716e340]:
+                              - generic [ref=f716e341]: +7500%
+                              - generic [ref=f716e342]: Growth
+                        - generic [ref=f716e346]:
+                          - generic [ref=f716e347]: This painting technique involves applying the same color to the walls, trim, and ceiling of a room to create a unified and immersive atmosphere. By using a single color throughout, color drenching enhances the visual impact and can make a space feel more expansive or intimate, depending on the chosen hue. It is particularly appealing to interior designers and homeowners looking to achieve a bold, cohesive look in their living spaces.
+                          - generic [ref=f716e351]: Track Topic
+                  - link "Interactive pet camera 1.9K Volume +99X+ Growth Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely. Track Topic" [ref=f716e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/interactive-pet-camera
+                    - link "Interactive pet camera 1.9K Volume +99X+ Growth Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely. Track Topic" [ref=f716e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/interactive-pet-camera
+                      - generic [ref=f716e355]:
+                        - generic [ref=f716e356]:
+                          - generic [ref=f716e358]: Interactive pet camera
+                          - generic [ref=f716e361]:
+                            - generic [ref=f716e362]:
+                              - generic [ref=f716e363]: 1.9K
+                              - generic [ref=f716e364]: Volume
+                            - generic [ref=f716e365]:
+                              - generic [ref=f716e366]: +99X+
+                              - generic [ref=f716e367]: Growth
+                        - generic [ref=f716e371]:
+                          - generic [ref=f716e372]: Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely.
+                          - generic [ref=f716e376]: Track Topic
+                  - link "Tallow body lotion 590 Volume +99X+ Growth Skincare product derived from rendered animal fat, known for its moisturizing properties and vitamin-rich composition. Tallow body lotion is often included in natural skincare lines due to its ability to deeply nourish and hydrate the skin, making it a popular choice for those seeking natural alternatives. It is particularly beneficial for individuals with dry or sensitive skin who require intensive moisture and skin barrier support. Track Topic" [ref=f716e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-lotion
+                    - link "Tallow body lotion 590 Volume +99X+ Growth Skincare product derived from rendered animal fat, known for its moisturizing properties and vitamin-rich composition. Tallow body lotion is often included in natural skincare lines due to its ability to deeply nourish and hydrate the skin, making it a popular choice for those seeking natural alternatives. It is particularly beneficial for individuals with dry or sensitive skin who require intensive moisture and skin barrier support. Track Topic" [ref=f716e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-lotion
+                      - generic [ref=f716e380]:
+                        - generic [ref=f716e381]:
+                          - generic [ref=f716e383]: Tallow body lotion
+                          - generic [ref=f716e386]:
+                            - generic [ref=f716e387]:
+                              - generic [ref=f716e388]: "590"
+                              - generic [ref=f716e389]: Volume
+                            - generic [ref=f716e390]:
+                              - generic [ref=f716e391]: +99X+
+                              - generic [ref=f716e392]: Growth
+                        - generic [ref=f716e396]:
+                          - generic [ref=f716e397]: Skincare product derived from rendered animal fat, known for its moisturizing properties and vitamin-rich composition. Tallow body lotion is often included in natural skincare lines due to its ability to deeply nourish and hydrate the skin, making it a popular choice for those seeking natural alternatives. It is particularly beneficial for individuals with dry or sensitive skin who require intensive moisture and skin barrier support.
+                          - generic [ref=f716e401]: Track Topic
+                  - link "Tallow body wash 720 Volume +9400% Growth This type of cleanser incorporates rendered animal fat, known as tallow, as a key ingredient. It is appreciated for its moisturizing and skin-softening qualities, providing a creamy lather and being rich in vitamins that support skin health. Tallow body wash is typically preferred by individuals seeking natural or traditional skincare solutions. Track Topic" [ref=f716e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-wash
+                    - link "Tallow body wash 720 Volume +9400% Growth This type of cleanser incorporates rendered animal fat, known as tallow, as a key ingredient. It is appreciated for its moisturizing and skin-softening qualities, providing a creamy lather and being rich in vitamins that support skin health. Tallow body wash is typically preferred by individuals seeking natural or traditional skincare solutions. Track Topic" [ref=f716e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-wash
+                      - generic [ref=f716e405]:
+                        - generic [ref=f716e406]:
+                          - generic [ref=f716e408]: Tallow body wash
+                          - generic [ref=f716e411]:
+                            - generic [ref=f716e412]:
+                              - generic [ref=f716e413]: "720"
+                              - generic [ref=f716e414]: Volume
+                            - generic [ref=f716e415]:
+                              - generic [ref=f716e416]: +9400%
+                              - generic [ref=f716e417]: Growth
+                        - generic [ref=f716e421]:
+                          - generic [ref=f716e422]: This type of cleanser incorporates rendered animal fat, known as tallow, as a key ingredient. It is appreciated for its moisturizing and skin-softening qualities, providing a creamy lather and being rich in vitamins that support skin health. Tallow body wash is typically preferred by individuals seeking natural or traditional skincare solutions.
+                          - generic [ref=f716e426]: Track Topic
+                  - link "Non toxic skillet 49.5K Volume +5000% Growth Cookware designed to be free from harmful chemicals, ensuring safer food preparation. These skillets are typically made from materials such as stainless steel, cast iron, and enameled cast iron, which do not contain substances like PFAS. They are ideal for health-conscious individuals seeking to minimize exposure to potentially toxic materials in their cooking utensils. Track Topic" [ref=f716e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-skillet
+                    - link "Non toxic skillet 49.5K Volume +5000% Growth Cookware designed to be free from harmful chemicals, ensuring safer food preparation. These skillets are typically made from materials such as stainless steel, cast iron, and enameled cast iron, which do not contain substances like PFAS. They are ideal for health-conscious individuals seeking to minimize exposure to potentially toxic materials in their cooking utensils. Track Topic" [ref=f716e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-skillet
+                      - generic [ref=f716e430]:
+                        - generic [ref=f716e431]:
+                          - generic [ref=f716e433]: Non toxic skillet
+                          - generic [ref=f716e436]:
+                            - generic [ref=f716e437]:
+                              - generic [ref=f716e438]: 49.5K
+                              - generic [ref=f716e439]: Volume
+                            - generic [ref=f716e440]:
+                              - generic [ref=f716e441]: +5000%
+                              - generic [ref=f716e442]: Growth
+                        - generic [ref=f716e446]:
+                          - generic [ref=f716e447]: Cookware designed to be free from harmful chemicals, ensuring safer food preparation. These skillets are typically made from materials such as stainless steel, cast iron, and enameled cast iron, which do not contain substances like PFAS. They are ideal for health-conscious individuals seeking to minimize exposure to potentially toxic materials in their cooking utensils.
+                          - generic [ref=f716e451]: Track Topic
+                  - link "Vitamin C Cream 40.5K Volume +228% Growth Skincare product that typically contains vitamin C as a key ingredient, known for its antioxidant properties. It is used to brighten the skin, reduce the appearance of fine lines and wrinkles, and improve overall skin tone and texture, often boosting collagen production and protecting against sun damage. These creams are popular among individuals seeking to reduce hyperpigmentation and enhance skin radiance. Track Topic" [ref=f716e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vitamin-c-cream
+                    - link "Vitamin C Cream 40.5K Volume +228% Growth Skincare product that typically contains vitamin C as a key ingredient, known for its antioxidant properties. It is used to brighten the skin, reduce the appearance of fine lines and wrinkles, and improve overall skin tone and texture, often boosting collagen production and protecting against sun damage. These creams are popular among individuals seeking to reduce hyperpigmentation and enhance skin radiance. Track Topic" [ref=f716e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vitamin-c-cream
+                      - generic [ref=f716e455]:
+                        - generic [ref=f716e456]:
+                          - generic [ref=f716e458]: Vitamin C Cream
+                          - generic [ref=f716e461]:
+                            - generic [ref=f716e462]:
+                              - generic [ref=f716e463]: 40.5K
+                              - generic [ref=f716e464]: Volume
+                            - generic [ref=f716e465]:
+                              - generic [ref=f716e466]: +228%
+                              - generic [ref=f716e467]: Growth
+                        - generic [ref=f716e471]:
+                          - generic [ref=f716e472]: Skincare product that typically contains vitamin C as a key ingredient, known for its antioxidant properties. It is used to brighten the skin, reduce the appearance of fine lines and wrinkles, and improve overall skin tone and texture, often boosting collagen production and protecting against sun damage. These creams are popular among individuals seeking to reduce hyperpigmentation and enhance skin radiance.
+                          - generic [ref=f716e476]: Track Topic
+                  - link "Boneless couch 301K Volume +7600% Growth A flexible and modern-style sofa designed for compact living spaces, offering ease of maintenance and adaptability. This couch is distinguished by its ability to fit into small apartments while providing comfort and style. It is particularly beneficial for individuals living in urban environments with limited space, seeking functional and stylish furniture solutions. Track Topic" [ref=f716e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boneless-couch-8KgxTKH9
+                    - link "Boneless couch 301K Volume +7600% Growth A flexible and modern-style sofa designed for compact living spaces, offering ease of maintenance and adaptability. This couch is distinguished by its ability to fit into small apartments while providing comfort and style. It is particularly beneficial for individuals living in urban environments with limited space, seeking functional and stylish furniture solutions. Track Topic" [ref=f716e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boneless-couch-8KgxTKH9
+                      - generic [ref=f716e480]:
+                        - generic [ref=f716e481]:
+                          - generic [ref=f716e483]: Boneless couch
+                          - generic [ref=f716e486]:
+                            - generic [ref=f716e487]:
+                              - generic [ref=f716e488]: 301K
+                              - generic [ref=f716e489]: Volume
+                            - generic [ref=f716e490]:
+                              - generic [ref=f716e491]: +7600%
+                              - generic [ref=f716e492]: Growth
+                        - generic [ref=f716e496]:
+                          - generic [ref=f716e497]: A flexible and modern-style sofa designed for compact living spaces, offering ease of maintenance and adaptability. This couch is distinguished by its ability to fit into small apartments while providing comfort and style. It is particularly beneficial for individuals living in urban environments with limited space, seeking functional and stylish furniture solutions.
+                          - generic [ref=f716e501]: Track Topic
+                  - link "Depuffing wand 1.9K Volume +8200% Growth A beauty tool designed to alleviate under-eye puffiness and dark circles through the application of cold and heat treatments. It enhances skin radiance by stimulating circulation and reducing swelling, offering a non-invasive solution for a refreshed appearance. This tool is primarily targeted at individuals seeking to improve the appearance of their under-eye area, often appealing to those with concerns about tired or aged-looking eyes. Track Topic" [ref=f716e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/depuffing-wand
+                    - link "Depuffing wand 1.9K Volume +8200% Growth A beauty tool designed to alleviate under-eye puffiness and dark circles through the application of cold and heat treatments. It enhances skin radiance by stimulating circulation and reducing swelling, offering a non-invasive solution for a refreshed appearance. This tool is primarily targeted at individuals seeking to improve the appearance of their under-eye area, often appealing to those with concerns about tired or aged-looking eyes. Track Topic" [ref=f716e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/depuffing-wand
+                      - generic [ref=f716e505]:
+                        - generic [ref=f716e506]:
+                          - generic [ref=f716e508]: Depuffing wand
+                          - generic [ref=f716e511]:
+                            - generic [ref=f716e512]:
+                              - generic [ref=f716e513]: 1.9K
+                              - generic [ref=f716e514]: Volume
+                            - generic [ref=f716e515]:
+                              - generic [ref=f716e516]: +8200%
+                              - generic [ref=f716e517]: Growth
+                        - generic [ref=f716e521]:
+                          - generic [ref=f716e522]: A beauty tool designed to alleviate under-eye puffiness and dark circles through the application of cold and heat treatments. It enhances skin radiance by stimulating circulation and reducing swelling, offering a non-invasive solution for a refreshed appearance. This tool is primarily targeted at individuals seeking to improve the appearance of their under-eye area, often appealing to those with concerns about tired or aged-looking eyes.
+                          - generic [ref=f716e526]: Track Topic
+                  - link "Hair Steamer 40.5K Volume +235% Growth A device designed to hydrate and condition hair by using steam to open hair cuticles, allowing for better moisture and nutrient absorption. This tool enhances the effectiveness of hair treatments, making it a valuable addition to hair care routines for improved hair health and manageability. Hair steamers are particularly beneficial for individuals with dry, damaged, or curly hair seeking enhanced hydration and treatment penetration. Track Topic" [ref=f716e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hair-steamer
+                    - link "Hair Steamer 40.5K Volume +235% Growth A device designed to hydrate and condition hair by using steam to open hair cuticles, allowing for better moisture and nutrient absorption. This tool enhances the effectiveness of hair treatments, making it a valuable addition to hair care routines for improved hair health and manageability. Hair steamers are particularly beneficial for individuals with dry, damaged, or curly hair seeking enhanced hydration and treatment penetration. Track Topic" [ref=f716e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hair-steamer
+                      - generic [ref=f716e530]:
+                        - generic [ref=f716e531]:
+                          - generic [ref=f716e533]: Hair Steamer
+                          - generic [ref=f716e536]:
+                            - generic [ref=f716e537]:
+                              - generic [ref=f716e538]: 40.5K
+                              - generic [ref=f716e539]: Volume
+                            - generic [ref=f716e540]:
+                              - generic [ref=f716e541]: +235%
+                              - generic [ref=f716e542]: Growth
+                        - generic [ref=f716e546]:
+                          - generic [ref=f716e547]: A device designed to hydrate and condition hair by using steam to open hair cuticles, allowing for better moisture and nutrient absorption. This tool enhances the effectiveness of hair treatments, making it a valuable addition to hair care routines for improved hair health and manageability. Hair steamers are particularly beneficial for individuals with dry, damaged, or curly hair seeking enhanced hydration and treatment penetration.
+                          - generic [ref=f716e551]: Track Topic
+                  - link "Persimmon soap 49.5K Volume +7300% Growth This soap is recognized for its ability to neutralize body odors, particularly targeting compounds like 2-nonenal. It often incorporates additional ingredients such as green tea extract and vitamin E, which provide extra skin benefits and enhance its deodorizing effectiveness. The product is especially beneficial for individuals seeking a natural solution to body odor and those interested in skincare products with added health benefits. Track Topic" [ref=f716e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/persimmon-soap-C8PW9Lwx
+                    - link "Persimmon soap 49.5K Volume +7300% Growth This soap is recognized for its ability to neutralize body odors, particularly targeting compounds like 2-nonenal. It often incorporates additional ingredients such as green tea extract and vitamin E, which provide extra skin benefits and enhance its deodorizing effectiveness. The product is especially beneficial for individuals seeking a natural solution to body odor and those interested in skincare products with added health benefits. Track Topic" [ref=f716e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/persimmon-soap-C8PW9Lwx
+                      - generic [ref=f716e555]:
+                        - generic [ref=f716e556]:
+                          - generic [ref=f716e558]: Persimmon soap
+                          - generic [ref=f716e561]:
+                            - generic [ref=f716e562]:
+                              - generic [ref=f716e563]: 49.5K
+                              - generic [ref=f716e564]: Volume
+                            - generic [ref=f716e565]:
+                              - generic [ref=f716e566]: +7300%
+                              - generic [ref=f716e567]: Growth
+                        - generic [ref=f716e571]:
+                          - generic [ref=f716e572]: This soap is recognized for its ability to neutralize body odors, particularly targeting compounds like 2-nonenal. It often incorporates additional ingredients such as green tea extract and vitamin E, which provide extra skin benefits and enhance its deodorizing effectiveness. The product is especially beneficial for individuals seeking a natural solution to body odor and those interested in skincare products with added health benefits.
+                          - generic [ref=f716e576]: Track Topic
+                  - link "Iphone mirror 22.2K Volume +139% Growth Screen mirroring technology that enables users to project their iPhone's display onto a larger screen, such as a TV or computer monitor. This feature enhances the user experience by allowing interaction with apps, media, and notifications on a more expansive display, providing convenience for presentations, media viewing, and gaming. The primary audience for iPhone screen mirroring includes individuals seeking to enhance their viewing experience or present content from their iPhone on larger screens. Track Topic" [ref=f716e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/iphone-mirror
+                    - link "Iphone mirror 22.2K Volume +139% Growth Screen mirroring technology that enables users to project their iPhone's display onto a larger screen, such as a TV or computer monitor. This feature enhances the user experience by allowing interaction with apps, media, and notifications on a more expansive display, providing convenience for presentations, media viewing, and gaming. The primary audience for iPhone screen mirroring includes individuals seeking to enhance their viewing experience or present content from their iPhone on larger screens. Track Topic" [ref=f716e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/iphone-mirror
+                      - generic [ref=f716e580]:
+                        - generic [ref=f716e581]:
+                          - generic [ref=f716e583]: Iphone mirror
+                          - generic [ref=f716e586]:
+                            - generic [ref=f716e587]:
+                              - generic [ref=f716e588]: 22.2K
+                              - generic [ref=f716e589]: Volume
+                            - generic [ref=f716e590]:
+                              - generic [ref=f716e591]: +139%
+                              - generic [ref=f716e592]: Growth
+                        - generic [ref=f716e596]:
+                          - generic [ref=f716e597]: Screen mirroring technology that enables users to project their iPhone's display onto a larger screen, such as a TV or computer monitor. This feature enhances the user experience by allowing interaction with apps, media, and notifications on a more expansive display, providing convenience for presentations, media viewing, and gaming. The primary audience for iPhone screen mirroring includes individuals seeking to enhance their viewing experience or present content from their iPhone on larger screens.
+                          - generic [ref=f716e601]: Track Topic
+                  - link "Longevity mix 5.4K Volume +6900% Growth This nutritional drink is formulated to aid in stress relief, sleep, focus, muscle performance, resilience, and recovery by delivering essential nutrients in a convenient and palatable form. It differentiates itself by combining a variety of health benefits into a single beverage, making it a versatile option for those seeking comprehensive wellness support. The Longevity Mix is targeted at individuals looking to enhance their overall health and well-being, particularly those with active lifestyles or specific health goals. Track Topic" [ref=f716e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/longevity-mix-LL6SFACw
+                    - link "Longevity mix 5.4K Volume +6900% Growth This nutritional drink is formulated to aid in stress relief, sleep, focus, muscle performance, resilience, and recovery by delivering essential nutrients in a convenient and palatable form. It differentiates itself by combining a variety of health benefits into a single beverage, making it a versatile option for those seeking comprehensive wellness support. The Longevity Mix is targeted at individuals looking to enhance their overall health and well-being, particularly those with active lifestyles or specific health goals. Track Topic" [ref=f716e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/longevity-mix-LL6SFACw
+                      - generic [ref=f716e605]:
+                        - generic [ref=f716e606]:
+                          - generic [ref=f716e608]: Longevity mix
+                          - generic [ref=f716e611]:
+                            - generic [ref=f716e612]:
+                              - generic [ref=f716e613]: 5.4K
+                              - generic [ref=f716e614]: Volume
+                            - generic [ref=f716e615]:
+                              - generic [ref=f716e616]: +6900%
+                              - generic [ref=f716e617]: Growth
+                        - generic [ref=f716e621]:
+                          - generic [ref=f716e622]: This nutritional drink is formulated to aid in stress relief, sleep, focus, muscle performance, resilience, and recovery by delivering essential nutrients in a convenient and palatable form. It differentiates itself by combining a variety of health benefits into a single beverage, making it a versatile option for those seeking comprehensive wellness support. The Longevity Mix is targeted at individuals looking to enhance their overall health and well-being, particularly those with active lifestyles or specific health goals.
+                          - generic [ref=f716e626]: Track Topic
+                  - link "Fruit riot 165K Volume +5200% Growth This is a snack product consisting of frozen fruits coated in a sour candy-coating, marketed as a low-calorie treat. It differentiates itself by combining the natural sweetness of fruits with a tangy candy layer, offering a unique taste experience while being mindful of calorie intake. The target demographic includes health-conscious individuals and those seeking a flavorful yet low-calorie snack option. Track Topic" [ref=f716e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fruit-riot-7Db8hSNW
+                    - link "Fruit riot 165K Volume +5200% Growth This is a snack product consisting of frozen fruits coated in a sour candy-coating, marketed as a low-calorie treat. It differentiates itself by combining the natural sweetness of fruits with a tangy candy layer, offering a unique taste experience while being mindful of calorie intake. The target demographic includes health-conscious individuals and those seeking a flavorful yet low-calorie snack option. Track Topic" [ref=f716e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fruit-riot-7Db8hSNW
+                      - generic [ref=f716e630]:
+                        - generic [ref=f716e631]:
+                          - generic [ref=f716e633]: Fruit riot
+                          - generic [ref=f716e636]:
+                            - generic [ref=f716e637]:
+                              - generic [ref=f716e638]: 165K
+                              - generic [ref=f716e639]: Volume
+                            - generic [ref=f716e640]:
+                              - generic [ref=f716e641]: +5200%
+                              - generic [ref=f716e642]: Growth
+                        - generic [ref=f716e646]:
+                          - generic [ref=f716e647]: This is a snack product consisting of frozen fruits coated in a sour candy-coating, marketed as a low-calorie treat. It differentiates itself by combining the natural sweetness of fruits with a tangy candy layer, offering a unique taste experience while being mindful of calorie intake. The target demographic includes health-conscious individuals and those seeking a flavorful yet low-calorie snack option.
+                          - generic [ref=f716e651]: Track Topic
+                  - link "Viwoods 9.9K Volume +7500% Growth Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers. Track Topic" [ref=f716e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/viwoods-5NxffQDC
+                    - link "Viwoods 9.9K Volume +7500% Growth Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers. Track Topic" [ref=f716e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/viwoods-5NxffQDC
+                      - generic [ref=f716e655]:
+                        - generic [ref=f716e656]:
+                          - generic [ref=f716e658]: Viwoods
+                          - generic [ref=f716e661]:
+                            - generic [ref=f716e662]:
+                              - generic [ref=f716e663]: 9.9K
+                              - generic [ref=f716e664]: Volume
+                            - generic [ref=f716e665]:
+                              - generic [ref=f716e666]: +7500%
+                              - generic [ref=f716e667]: Growth
+                        - generic [ref=f716e671]:
+                          - generic [ref=f716e672]: Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers.
+                          - generic [ref=f716e676]: Track Topic
+                  - link "Airplane foot hammock 9.9K Volume +6600% Growth A travel accessory designed to enhance comfort during flights by allowing passengers to elevate their feet and legs. This product attaches to the tray table of the seat in front, helping to improve circulation and reduce swelling during long periods of sitting. It is particularly beneficial for frequent flyers and individuals seeking additional comfort on long-haul flights. Track Topic" [ref=f716e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/airplane-foot-hammock-miuWcjxg
+                    - link "Airplane foot hammock 9.9K Volume +6600% Growth A travel accessory designed to enhance comfort during flights by allowing passengers to elevate their feet and legs. This product attaches to the tray table of the seat in front, helping to improve circulation and reduce swelling during long periods of sitting. It is particularly beneficial for frequent flyers and individuals seeking additional comfort on long-haul flights. Track Topic" [ref=f716e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/airplane-foot-hammock-miuWcjxg
+                      - generic [ref=f716e680]:
+                        - generic [ref=f716e681]:
+                          - generic [ref=f716e683]: Airplane foot hammock
+                          - generic [ref=f716e686]:
+                            - generic [ref=f716e687]:
+                              - generic [ref=f716e688]: 9.9K
+                              - generic [ref=f716e689]: Volume
+                            - generic [ref=f716e690]:
+                              - generic [ref=f716e691]: +6600%
+                              - generic [ref=f716e692]: Growth
+                        - generic [ref=f716e696]:
+                          - generic [ref=f716e697]: A travel accessory designed to enhance comfort during flights by allowing passengers to elevate their feet and legs. This product attaches to the tray table of the seat in front, helping to improve circulation and reduce swelling during long periods of sitting. It is particularly beneficial for frequent flyers and individuals seeking additional comfort on long-haul flights.
+                          - generic [ref=f716e701]: Track Topic
+                  - link "Barrel leg pants 12.1K Volume +8500% Growth These trousers feature a wide, rounded silhouette that tapers at the ankle, providing a relaxed and comfortable fit. They are distinguished by their versatility in casual and contemporary fashion, often crafted from a variety of materials to suit different styles and preferences. Barrel leg pants are particularly appealing to individuals seeking a blend of comfort and modern style in their wardrobe. Track Topic" [ref=f716e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/barrel-leg-pants-ih34TQ7G
+                    - link "Barrel leg pants 12.1K Volume +8500% Growth These trousers feature a wide, rounded silhouette that tapers at the ankle, providing a relaxed and comfortable fit. They are distinguished by their versatility in casual and contemporary fashion, often crafted from a variety of materials to suit different styles and preferences. Barrel leg pants are particularly appealing to individuals seeking a blend of comfort and modern style in their wardrobe. Track Topic" [ref=f716e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/barrel-leg-pants-ih34TQ7G
+                      - generic [ref=f716e705]:
+                        - generic [ref=f716e706]:
+                          - generic [ref=f716e708]: Barrel leg pants
+                          - generic [ref=f716e711]:
+                            - generic [ref=f716e712]:
+                              - generic [ref=f716e713]: 12.1K
+                              - generic [ref=f716e714]: Volume
+                            - generic [ref=f716e715]:
+                              - generic [ref=f716e716]: +8500%
+                              - generic [ref=f716e717]: Growth
+                        - generic [ref=f716e721]:
+                          - generic [ref=f716e722]: These trousers feature a wide, rounded silhouette that tapers at the ankle, providing a relaxed and comfortable fit. They are distinguished by their versatility in casual and contemporary fashion, often crafted from a variety of materials to suit different styles and preferences. Barrel leg pants are particularly appealing to individuals seeking a blend of comfort and modern style in their wardrobe.
+                          - generic [ref=f716e726]: Track Topic
+                  - link "Hirono blind box 22.2K Volume +6100% Growth The Hirono blind box is a collectible series by Pop Mart, designed by artist Lang, featuring figures that encapsulate various emotions and nuances of life. This collection is distinguished by its artistic representation and emotional depth, offering a unique experience for collectors. It primarily appeals to art enthusiasts and collectors who appreciate detailed and expressive figurines. Track Topic" [ref=f716e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hirono-blind-box-JGRZHEza
+                    - link "Hirono blind box 22.2K Volume +6100% Growth The Hirono blind box is a collectible series by Pop Mart, designed by artist Lang, featuring figures that encapsulate various emotions and nuances of life. This collection is distinguished by its artistic representation and emotional depth, offering a unique experience for collectors. It primarily appeals to art enthusiasts and collectors who appreciate detailed and expressive figurines. Track Topic" [ref=f716e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hirono-blind-box-JGRZHEza
+                      - generic [ref=f716e730]:
+                        - generic [ref=f716e731]:
+                          - generic [ref=f716e733]: Hirono blind box
+                          - generic [ref=f716e736]:
+                            - generic [ref=f716e737]:
+                              - generic [ref=f716e738]: 22.2K
+                              - generic [ref=f716e739]: Volume
+                            - generic [ref=f716e740]:
+                              - generic [ref=f716e741]: +6100%
+                              - generic [ref=f716e742]: Growth
+                        - generic [ref=f716e746]:
+                          - generic [ref=f716e747]: The Hirono blind box is a collectible series by Pop Mart, designed by artist Lang, featuring figures that encapsulate various emotions and nuances of life. This collection is distinguished by its artistic representation and emotional depth, offering a unique experience for collectors. It primarily appeals to art enthusiasts and collectors who appreciate detailed and expressive figurines.
+                          - generic [ref=f716e751]: Track Topic
+                  - link "Barrel leg jeans 49.5K Volume +7200% Growth This style of denim is characterized by a loose, relaxed fit that tapers at the ankle, creating a barrel-like silhouette. Typically high-waisted, these jeans offer a comfortable and casual look, distinguishing them from other denim styles by their unique shape and fit. Barrel leg jeans are popular among fashion-forward individuals seeking a blend of comfort and contemporary style in their casual wardrobe. Track Topic" [ref=f716e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/barrel-leg-jeans-JS4DH96f
+                    - link "Barrel leg jeans 49.5K Volume +7200% Growth This style of denim is characterized by a loose, relaxed fit that tapers at the ankle, creating a barrel-like silhouette. Typically high-waisted, these jeans offer a comfortable and casual look, distinguishing them from other denim styles by their unique shape and fit. Barrel leg jeans are popular among fashion-forward individuals seeking a blend of comfort and contemporary style in their casual wardrobe. Track Topic" [ref=f716e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/barrel-leg-jeans-JS4DH96f
+                      - generic [ref=f716e755]:
+                        - generic [ref=f716e756]:
+                          - generic [ref=f716e758]: Barrel leg jeans
+                          - generic [ref=f716e761]:
+                            - generic [ref=f716e762]:
+                              - generic [ref=f716e763]: 49.5K
+                              - generic [ref=f716e764]: Volume
+                            - generic [ref=f716e765]:
+                              - generic [ref=f716e766]: +7200%
+                              - generic [ref=f716e767]: Growth
+                        - generic [ref=f716e771]:
+                          - generic [ref=f716e772]: This style of denim is characterized by a loose, relaxed fit that tapers at the ankle, creating a barrel-like silhouette. Typically high-waisted, these jeans offer a comfortable and casual look, distinguishing them from other denim styles by their unique shape and fit. Barrel leg jeans are popular among fashion-forward individuals seeking a blend of comfort and contemporary style in their casual wardrobe.
+                          - generic [ref=f716e776]: Track Topic
+                  - link "Picopresso 9.9K Volume +556% Growth This is a portable, manual espresso maker designed by Wacaco, recognized for its compact size and capability to produce high-quality espresso shots without the need for electricity. It stands out due to its innovative design that allows coffee enthusiasts to enjoy barista-level espresso on the go, making it a unique offering in the portable coffee maker market. The Picopresso is particularly appealing to coffee aficionados and travelers who value convenience and quality in their coffee experience. Track Topic" [ref=f716e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/picopresso-crifCbz2
+                    - link "Picopresso 9.9K Volume +556% Growth This is a portable, manual espresso maker designed by Wacaco, recognized for its compact size and capability to produce high-quality espresso shots without the need for electricity. It stands out due to its innovative design that allows coffee enthusiasts to enjoy barista-level espresso on the go, making it a unique offering in the portable coffee maker market. The Picopresso is particularly appealing to coffee aficionados and travelers who value convenience and quality in their coffee experience. Track Topic" [ref=f716e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/picopresso-crifCbz2
+                      - generic [ref=f716e780]:
+                        - generic [ref=f716e781]:
+                          - generic [ref=f716e783]: Picopresso
+                          - generic [ref=f716e786]:
+                            - generic [ref=f716e787]:
+                              - generic [ref=f716e788]: 9.9K
+                              - generic [ref=f716e789]: Volume
+                            - generic [ref=f716e790]:
+                              - generic [ref=f716e791]: +556%
+                              - generic [ref=f716e792]: Growth
+                        - generic [ref=f716e796]:
+                          - generic [ref=f716e797]: This is a portable, manual espresso maker designed by Wacaco, recognized for its compact size and capability to produce high-quality espresso shots without the need for electricity. It stands out due to its innovative design that allows coffee enthusiasts to enjoy barista-level espresso on the go, making it a unique offering in the portable coffee maker market. The Picopresso is particularly appealing to coffee aficionados and travelers who value convenience and quality in their coffee experience.
+                          - generic [ref=f716e801]: Track Topic
+                  - link "Ai bill of rights 1.3K Volume +7700% Growth A set of principles designed to ensure the ethical and fair use of artificial intelligence, focusing on preventing biases and protecting civil rights. It aims to address concerns related to discrimination and privacy, particularly in areas like the criminal justice system and federal programs. The AI Bill of Rights is relevant to policymakers, technology developers, and organizations implementing AI systems, ensuring they adhere to ethical standards and protect individual rights. Track Topic" [ref=f716e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-bill-of-rights-55mLzDjS
+                    - link "Ai bill of rights 1.3K Volume +7700% Growth A set of principles designed to ensure the ethical and fair use of artificial intelligence, focusing on preventing biases and protecting civil rights. It aims to address concerns related to discrimination and privacy, particularly in areas like the criminal justice system and federal programs. The AI Bill of Rights is relevant to policymakers, technology developers, and organizations implementing AI systems, ensuring they adhere to ethical standards and protect individual rights. Track Topic" [ref=f716e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-bill-of-rights-55mLzDjS
+                      - generic [ref=f716e805]:
+                        - generic [ref=f716e806]:
+                          - generic [ref=f716e808]: Ai bill of rights
+                          - generic [ref=f716e811]:
+                            - generic [ref=f716e812]:
+                              - generic [ref=f716e813]: 1.3K
+                              - generic [ref=f716e814]: Volume
+                            - generic [ref=f716e815]:
+                              - generic [ref=f716e816]: +7700%
+                              - generic [ref=f716e817]: Growth
+                        - generic [ref=f716e821]:
+                          - generic [ref=f716e822]: A set of principles designed to ensure the ethical and fair use of artificial intelligence, focusing on preventing biases and protecting civil rights. It aims to address concerns related to discrimination and privacy, particularly in areas like the criminal justice system and federal programs. The AI Bill of Rights is relevant to policymakers, technology developers, and organizations implementing AI systems, ensuring they adhere to ethical standards and protect individual rights.
+                          - generic [ref=f716e826]: Track Topic
+                  - link "Scalloped side table 1.6K Volume +6800% Growth An accent table characterized by its unique scalloped design, often featuring handcrafted details and available in various colors. It serves both functional and aesthetic purposes, typically used as a bedside or sofa side table to enhance interior decor. This table appeals to individuals seeking to add a stylish and distinctive element to their living spaces. Track Topic" [ref=f716e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalloped-side-table-4HdsyviR
+                    - link "Scalloped side table 1.6K Volume +6800% Growth An accent table characterized by its unique scalloped design, often featuring handcrafted details and available in various colors. It serves both functional and aesthetic purposes, typically used as a bedside or sofa side table to enhance interior decor. This table appeals to individuals seeking to add a stylish and distinctive element to their living spaces. Track Topic" [ref=f716e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalloped-side-table-4HdsyviR
+                      - generic [ref=f716e830]:
+                        - generic [ref=f716e831]:
+                          - generic [ref=f716e833]: Scalloped side table
+                          - generic [ref=f716e836]:
+                            - generic [ref=f716e837]:
+                              - generic [ref=f716e838]: 1.6K
+                              - generic [ref=f716e839]: Volume
+                            - generic [ref=f716e840]:
+                              - generic [ref=f716e841]: +6800%
+                              - generic [ref=f716e842]: Growth
+                        - generic [ref=f716e846]:
+                          - generic [ref=f716e847]: An accent table characterized by its unique scalloped design, often featuring handcrafted details and available in various colors. It serves both functional and aesthetic purposes, typically used as a bedside or sofa side table to enhance interior decor. This table appeals to individuals seeking to add a stylish and distinctive element to their living spaces.
+                          - generic [ref=f716e851]: Track Topic
+                  - link "Scalloped wallpaper 1.3K Volume +644% Growth This type of wall covering features a pattern with scalloped edges or designs, incorporating curves and semi-circular shapes that resemble the edge of a scallop shell. It adds a decorative and elegant touch to interior spaces, often used in living rooms, bedrooms, or dining areas to create a visually appealing and unique look. Scalloped wallpaper is versatile in design and application, available in various colors and materials. Track Topic" [ref=f716e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalloped-wallpaper-KBrrjidv
+                    - link "Scalloped wallpaper 1.3K Volume +644% Growth This type of wall covering features a pattern with scalloped edges or designs, incorporating curves and semi-circular shapes that resemble the edge of a scallop shell. It adds a decorative and elegant touch to interior spaces, often used in living rooms, bedrooms, or dining areas to create a visually appealing and unique look. Scalloped wallpaper is versatile in design and application, available in various colors and materials. Track Topic" [ref=f716e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalloped-wallpaper-KBrrjidv
+                      - generic [ref=f716e855]:
+                        - generic [ref=f716e856]:
+                          - generic [ref=f716e858]: Scalloped wallpaper
+                          - generic [ref=f716e861]:
+                            - generic [ref=f716e862]:
+                              - generic [ref=f716e863]: 1.3K
+                              - generic [ref=f716e864]: Volume
+                            - generic [ref=f716e865]:
+                              - generic [ref=f716e866]: +644%
+                              - generic [ref=f716e867]: Growth
+                        - generic [ref=f716e871]:
+                          - generic [ref=f716e872]: This type of wall covering features a pattern with scalloped edges or designs, incorporating curves and semi-circular shapes that resemble the edge of a scallop shell. It adds a decorative and elegant touch to interior spaces, often used in living rooms, bedrooms, or dining areas to create a visually appealing and unique look. Scalloped wallpaper is versatile in design and application, available in various colors and materials.
+                          - generic [ref=f716e876]: Track Topic
+                  - link "Scalloped runner 880 Volume +5800% Growth A jute runner rug featuring a scalloped design, often used for indoor decoration in spaces such as entryways, kitchens, bedrooms, or living rooms. This type of runner is characterized by its rustic and vintage appeal, being handwoven from natural fibers, which adds a touch of elegance and texture to home interiors. The scalloped runner is ideal for individuals seeking to enhance their living spaces with a blend of traditional craftsmanship and natural aesthetics. Track Topic" [ref=f716e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalloped-runner-6fuWQw4s
+                    - link "Scalloped runner 880 Volume +5800% Growth A jute runner rug featuring a scalloped design, often used for indoor decoration in spaces such as entryways, kitchens, bedrooms, or living rooms. This type of runner is characterized by its rustic and vintage appeal, being handwoven from natural fibers, which adds a touch of elegance and texture to home interiors. The scalloped runner is ideal for individuals seeking to enhance their living spaces with a blend of traditional craftsmanship and natural aesthetics. Track Topic" [ref=f716e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalloped-runner-6fuWQw4s
+                      - generic [ref=f716e880]:
+                        - generic [ref=f716e881]:
+                          - generic [ref=f716e883]: Scalloped runner
+                          - generic [ref=f716e886]:
+                            - generic [ref=f716e887]:
+                              - generic [ref=f716e888]: "880"
+                              - generic [ref=f716e889]: Volume
+                            - generic [ref=f716e890]:
+                              - generic [ref=f716e891]: +5800%
+                              - generic [ref=f716e892]: Growth
+                        - generic [ref=f716e896]:
+                          - generic [ref=f716e897]: A jute runner rug featuring a scalloped design, often used for indoor decoration in spaces such as entryways, kitchens, bedrooms, or living rooms. This type of runner is characterized by its rustic and vintage appeal, being handwoven from natural fibers, which adds a touch of elegance and texture to home interiors. The scalloped runner is ideal for individuals seeking to enhance their living spaces with a blend of traditional craftsmanship and natural aesthetics.
+                          - generic [ref=f716e901]: Track Topic
+                  - link "Sabai couch 1.6K Volume +128% Growth The Sabai couch is a sustainable furniture product designed by Sabai, a company focused on eco-friendly practices. It is crafted in the United States using recycled and natural materials, offering affordability and easy assembly as key features. This couch is targeted at environmentally conscious consumers seeking stylish and sustainable home furnishings. Track Topic" [ref=f716e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sabai-couch-rkbHR2EY
+                    - link "Sabai couch 1.6K Volume +128% Growth The Sabai couch is a sustainable furniture product designed by Sabai, a company focused on eco-friendly practices. It is crafted in the United States using recycled and natural materials, offering affordability and easy assembly as key features. This couch is targeted at environmentally conscious consumers seeking stylish and sustainable home furnishings. Track Topic" [ref=f716e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sabai-couch-rkbHR2EY
+                      - generic [ref=f716e905]:
+                        - generic [ref=f716e906]:
+                          - generic [ref=f716e908]: Sabai couch
+                          - generic [ref=f716e911]:
+                            - generic [ref=f716e912]:
+                              - generic [ref=f716e913]: 1.6K
+                              - generic [ref=f716e914]: Volume
+                            - generic [ref=f716e915]:
+                              - generic [ref=f716e916]: +128%
+                              - generic [ref=f716e917]: Growth
+                        - generic [ref=f716e921]:
+                          - generic [ref=f716e922]: The Sabai couch is a sustainable furniture product designed by Sabai, a company focused on eco-friendly practices. It is crafted in the United States using recycled and natural materials, offering affordability and easy assembly as key features. This couch is targeted at environmentally conscious consumers seeking stylish and sustainable home furnishings.
+                          - generic [ref=f716e926]: Track Topic
+                  - link "Nobs toothpaste 22.2K Volume +6200% Growth Toothpaste tablets designed to gently clean teeth by removing surface stains and breaking up plaque without damaging the enamel. These tablets are distinguished by their low abrasivity, making them a suitable option for individuals seeking a gentle yet effective oral hygiene solution. Nobs toothpaste is particularly beneficial for those with sensitive teeth or individuals looking for an eco-friendly alternative to traditional toothpaste tubes. Track Topic" [ref=f716e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nobs-toothpaste-DimkDfk7
+                    - link "Nobs toothpaste 22.2K Volume +6200% Growth Toothpaste tablets designed to gently clean teeth by removing surface stains and breaking up plaque without damaging the enamel. These tablets are distinguished by their low abrasivity, making them a suitable option for individuals seeking a gentle yet effective oral hygiene solution. Nobs toothpaste is particularly beneficial for those with sensitive teeth or individuals looking for an eco-friendly alternative to traditional toothpaste tubes. Track Topic" [ref=f716e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nobs-toothpaste-DimkDfk7
+                      - generic [ref=f716e930]:
+                        - generic [ref=f716e931]:
+                          - generic [ref=f716e933]: Nobs toothpaste
+                          - generic [ref=f716e936]:
+                            - generic [ref=f716e937]:
+                              - generic [ref=f716e938]: 22.2K
+                              - generic [ref=f716e939]: Volume
+                            - generic [ref=f716e940]:
+                              - generic [ref=f716e941]: +6200%
+                              - generic [ref=f716e942]: Growth
+                        - generic [ref=f716e946]:
+                          - generic [ref=f716e947]: Toothpaste tablets designed to gently clean teeth by removing surface stains and breaking up plaque without damaging the enamel. These tablets are distinguished by their low abrasivity, making them a suitable option for individuals seeking a gentle yet effective oral hygiene solution. Nobs toothpaste is particularly beneficial for those with sensitive teeth or individuals looking for an eco-friendly alternative to traditional toothpaste tubes.
+                          - generic [ref=f716e951]: Track Topic
+                  - link "Pdrn toner 2.9K Volume +6400% Growth An anti-aging skincare product designed to reverse signs of aging by smoothing fine lines, softening dryness, and reviving tired skin. Pdrn toner is distinguished by its ability to enhance skin texture and hydration, providing a rejuvenated appearance. It is primarily targeted at individuals seeking to improve skin elasticity and reduce visible signs of aging. Track Topic" [ref=f716e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pdrn-toner-rBqL9YyX
+                    - link "Pdrn toner 2.9K Volume +6400% Growth An anti-aging skincare product designed to reverse signs of aging by smoothing fine lines, softening dryness, and reviving tired skin. Pdrn toner is distinguished by its ability to enhance skin texture and hydration, providing a rejuvenated appearance. It is primarily targeted at individuals seeking to improve skin elasticity and reduce visible signs of aging. Track Topic" [ref=f716e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pdrn-toner-rBqL9YyX
+                      - generic [ref=f716e955]:
+                        - generic [ref=f716e956]:
+                          - generic [ref=f716e958]: Pdrn toner
+                          - generic [ref=f716e961]:
+                            - generic [ref=f716e962]:
+                              - generic [ref=f716e963]: 2.9K
+                              - generic [ref=f716e964]: Volume
+                            - generic [ref=f716e965]:
+                              - generic [ref=f716e966]: +6400%
+                              - generic [ref=f716e967]: Growth
+                        - generic [ref=f716e971]:
+                          - generic [ref=f716e972]: An anti-aging skincare product designed to reverse signs of aging by smoothing fine lines, softening dryness, and reviving tired skin. Pdrn toner is distinguished by its ability to enhance skin texture and hydration, providing a rejuvenated appearance. It is primarily targeted at individuals seeking to improve skin elasticity and reduce visible signs of aging.
+                          - generic [ref=f716e976]: Track Topic
+                  - link "Beef organ supplements for women 9.9K Volume +3800% Growth These supplements are dietary products derived from the organs of cattle, intended to provide a concentrated source of nutrients. They are believed to offer benefits such as increased energy, improved immune function, and enhanced skin health due to their rich content of vitamins and minerals. The primary demographic for these supplements includes women seeking to boost their overall health and wellness through natural sources of essential nutrients. Track Topic" [ref=f716e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beef-organ-supplements-for-women-wGxLTtjJ
+                    - link "Beef organ supplements for women 9.9K Volume +3800% Growth These supplements are dietary products derived from the organs of cattle, intended to provide a concentrated source of nutrients. They are believed to offer benefits such as increased energy, improved immune function, and enhanced skin health due to their rich content of vitamins and minerals. The primary demographic for these supplements includes women seeking to boost their overall health and wellness through natural sources of essential nutrients. Track Topic" [ref=f716e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beef-organ-supplements-for-women-wGxLTtjJ
+                      - generic [ref=f716e980]:
+                        - generic [ref=f716e981]:
+                          - generic [ref=f716e983]: Beef organ supplements for women
+                          - generic [ref=f716e986]:
+                            - generic [ref=f716e987]:
+                              - generic [ref=f716e988]: 9.9K
+                              - generic [ref=f716e989]: Volume
+                            - generic [ref=f716e990]:
+                              - generic [ref=f716e991]: +3800%
+                              - generic [ref=f716e992]: Growth
+                        - generic [ref=f716e996]:
+                          - generic [ref=f716e997]: These supplements are dietary products derived from the organs of cattle, intended to provide a concentrated source of nutrients. They are believed to offer benefits such as increased energy, improved immune function, and enhanced skin health due to their rich content of vitamins and minerals. The primary demographic for these supplements includes women seeking to boost their overall health and wellness through natural sources of essential nutrients.
+                          - generic [ref=f716e1001]: Track Topic
+                - generic [ref=f716e1003]:
+                  - generic [ref=f716e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f716e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=2&brands=false
+                  - link "3" [ref=f716e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=3&brands=false
+                  - link [ref=f716e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f716e1008]
+              - contentinfo [ref=f716e1010]:
+                - paragraph [ref=f716e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f715e39]:
+          - list "유용한 링크" [ref=f715e41]:
+            - listitem [ref=f715e42]:
+              - link "쿠키 설정" [ref=f715e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f715e44]:
+              - link "법률 정보" [ref=f715e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f715e46]:
+              - link "문의하기" [ref=f715e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f715e48] [cursor=pointer]
+        - contentinfo [ref=f715e53]:
+          - generic [ref=f715e54]:
+            - generic [ref=f715e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f715e56]
+              - paragraph [ref=f715e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f715e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f715e59]:
+              - generic [ref=f715e60]:
+                - paragraph [ref=f715e61]: Semrush
+                - list [ref=f715e62]:
+                  - listitem [ref=f715e63]:
+                    - link "Semrush One" [ref=f715e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f715e65]:
+                    - link "기능" [ref=f715e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f715e67]:
+                    - link "가격" [ref=f715e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f715e69]:
+                    - link "Semrush 비교" [ref=f715e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f715e71]:
+                    - link "성공사례" [ref=f715e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f715e73]:
+                    - link "통계 자료 및 수치" [ref=f715e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f715e75]:
+                    - link "제휴 프로그램" [ref=f715e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f715e77]:
+                - paragraph [ref=f715e78]: 추가 도구
+                - list [ref=f715e79]:
+                  - listitem [ref=f715e80]:
+                    - link "엔터프라이즈 SEO" [ref=f715e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f715e82]:
+                    - link "엔터프라이즈 AIO" [ref=f715e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f715e84]:
+                    - link "엔터프라이즈 SI" [ref=f715e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f715e86]:
+                    - link "Insights24" [ref=f715e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f715e88]:
+                    - link "Mfour" [ref=f715e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f715e90]:
+                    - link "App Center" [ref=f715e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f715e92]:
+                    - link "상위 웹사이트" [ref=f715e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f715e94]:
+                    - link "무료 도구" [ref=f715e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f715e96]:
+                    - link "Sensor" [ref=f715e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f715e98]:
+                - paragraph [ref=f715e99]: 회사
+                - list [ref=f715e100]:
+                  - listitem [ref=f715e101]:
+                    - link "회사 정보" [ref=f715e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f715e103]:
+                    - link "뉴스" [ref=f715e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f715e105]:
+                    - link "지원 가능 직무" [ref=f715e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f715e107]:
+                    - link "파트너" [ref=f715e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f715e109]:
+                    - link "Semrush Select" [ref=f715e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f715e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f715e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f715e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f715e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f715e115]:
+                    - link "문의하기" [ref=f715e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f715e117]:
+                - generic [ref=f715e118]:
+                  - paragraph [ref=f715e119]: 지원
+                  - list [ref=f715e120]:
+                    - listitem [ref=f715e121]:
+                      - link "지식 베이스" [ref=f715e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f715e123]:
+                      - link "아카데미" [ref=f715e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f715e125]:
+                      - link "Semrush API" [ref=f715e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f715e127]:
+                  - paragraph [ref=f715e128]: 업계 뉴스
+                  - list [ref=f715e129]:
+                    - listitem [ref=f715e130]:
+                      - link "Semrush 블로그" [ref=f715e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f715e132]:
+                      - link "웨비나" [ref=f715e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f715e134]:
+                      - link "앰배서더 프로그램" [ref=f715e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f715e136]:
+              - list [ref=f715e137]:
+                - listitem [ref=f715e138]:
+                  - link "Semrush linkedin" [ref=f715e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f715e140]:
+                  - link "Semrush instagram" [ref=f715e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f715e142]:
+                  - link "Semrush tiktok" [ref=f715e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f715e144]:
+                  - link "Semrush youtube" [ref=f715e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f715e146]:
+                  - link "Semrush facebook" [ref=f715e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f715e148]:
+                  - link "Semrush twitter" [ref=f715e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f715e150]:
+                - link "Adobe" [ref=f715e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f715e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f715e154]:
+              - listitem [ref=f715e155]:
+                - link "개인정보처리방침" [ref=f715e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f715e157]:
+                - link "서비스 약관" [ref=f715e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f715e159]:
+                - link "쿠키 설정" [ref=f715e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f715e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f715e164]:
+    
+  - button "Open Intercom Messenger" [ref=f715e165] [cursor=pointer]:
+    - img [ref=f715e167]
+    - generic:
+      - img

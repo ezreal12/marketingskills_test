@@ -1,0 +1,456 @@
+- generic [ref=f93e1]:
+  - generic [ref=f93e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f93e4]
+    - generic [ref=f93e5]:
+      - main [ref=f93e6]:
+        - generic [ref=f93e8]:
+          - generic [ref=f93e10]:
+            - generic [ref=f93e11]:
+              - link "Go to Semrush home" [ref=f93e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f93e13]
+              - navigation [ref=f93e15]:
+                - link "My apps" [ref=f93e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f93e18]: My apps
+                - link "Store" [ref=f93e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f93e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f93e22]:
+              - link "Exploding Topics" [ref=f93e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f93e25]: Exploding Topics
+            - generic [ref=f93e26]:
+              - link "User manual" [ref=f93e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f93e28]:
+                  - img
+                  - generic [ref=f93e29]: User manual
+              - button "Send feedback" [ref=f93e30] [cursor=pointer]:
+                - generic [ref=f93e31]:
+                  - img
+                  - generic [ref=f93e32]: Send feedback
+              - button "Open the app settings menu" [ref=f93e33] [cursor=pointer]:
+                - img [ref=f93e35]
+          - iframe [active] [ref=f93e38]:
+            - generic [ref=f94e81]:
+              - generic [ref=f94e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f94e83]:
+                  - link [ref=f94e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f94e85]
+                  - link "Dashboard" [ref=f94e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f94e105]
+                    - generic [ref=f94e109]: Dashboard
+                  - link "Trend Tracking" [ref=f94e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f94e112]
+                    - generic [ref=f94e120]: Trend Tracking
+                  - link "Trends Database" [ref=f94e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f94e123]
+                    - generic [ref=f94e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f94e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f94e131]
+                    - generic [ref=f94e135]: TikTok Insights
+                    - generic [ref=f94e136]: BETA
+                  - link "Trend Analysis" [ref=f94e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f94e139]
+                    - generic [ref=f94e143]: Trend Analysis
+                    - img [ref=f94e144]
+                  - link "Trending Startups" [ref=f94e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f94e148]
+                    - generic [ref=f94e151]: Trending Startups
+                  - link "Trending Products" [ref=f94e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f94e154]
+                    - generic [ref=f94e161]: Trending Products
+                  - link "Meta Trends" [ref=f94e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f94e164]
+                    - generic [ref=f94e168]: Meta Trends
+                  - link "Reports Library" [ref=f94e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f94e171]
+                    - generic [ref=f94e178]: Reports Library
+                  - link "API Access" [ref=f94e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f94e181]
+                    - generic [ref=f94e185]: API Access
+              - generic [ref=f94e230]:
+                - generic [ref=f94e187]:
+                  - generic [ref=f94e188]: Trend Analysis
+                  - generic [ref=f94e190]:
+                    - generic [ref=f94e191] [cursor=pointer]:
+                      - img [ref=f94e192]
+                      - button "zero trust security" [ref=f94e586]:
+                        - textbox "Search for any topic" [ref=f94e196]: zero trust security
+                    - generic [ref=f94e197]:
+                      - button "Worldwide" [ref=f94e199] [cursor=pointer]:
+                        - generic [ref=f94e200]:
+                          - img [ref=f94e201]
+                          - generic [ref=f94e204]: Worldwide
+                        - img [ref=f94e206]
+                      - generic [ref=f94e207]: Search
+                  - generic [ref=f94e642]:
+                    - generic [ref=f94e643]: 499/500
+                    - paragraph [ref=f94e644]: Analyses remaining
+                    - paragraph [ref=f94e645]: Refreshes in 30 days
+                - generic [ref=f94e233]:
+                  - generic [ref=f94e649]: Not enough data. Try a broader, less-specific search term.
+                  - generic [ref=f94e650]:
+                    - generic [ref=f94e651]:
+                      - generic [ref=f94e652]:
+                        - img [ref=f94e653]
+                        - generic [ref=f94e658]: Related Trends
+                      - button "Export Related Trends Data" [ref=f94e660] [cursor=pointer]:
+                        - img [ref=f94e661]
+                        - text: Export Related Trends Data
+                    - generic [ref=f94e664]:
+                      - table [ref=f94e665]:
+                        - rowgroup [ref=f94e666]:
+                          - row "Topic Growth (1 Year) Volume (1 Month) Track" [ref=f94e667]:
+                            - columnheader "Topic" [ref=f94e668]:
+                              - generic [ref=f94e669]:
+                                - text: Topic
+                                - img [ref=f94e672]
+                            - columnheader "Growth (1 Year)" [ref=f94e674]:
+                              - generic [ref=f94e676]:
+                                - generic [ref=f94e679] [cursor=pointer]: Growth (1 Year)
+                                - img [ref=f94e683]
+                                - button [ref=f94e687] [cursor=pointer]:
+                                  - img [ref=f94e689]
+                            - columnheader "Volume (1 Month)" [ref=f94e690]:
+                              - generic [ref=f94e692]:
+                                - generic [ref=f94e695] [cursor=pointer]: Volume (1 Month)
+                                - img [ref=f94e699]
+                                - button [ref=f94e703] [cursor=pointer]:
+                                  - img [ref=f94e705]
+                            - columnheader "Track" [ref=f94e706]:
+                              - generic [ref=f94e707]: Track
+                        - rowgroup [ref=f94e708]:
+                          - row "zero trust security an enterprise guide +67% 50 Track Topic" [ref=f94e709]:
+                            - cell "zero trust security an enterprise guide" [ref=f94e710]:
+                              - generic [ref=f94e711]: zero trust security an enterprise guide
+                            - cell "+67%" [ref=f94e712]:
+                              - paragraph [ref=f94e714]: +67%
+                            - cell "50" [ref=f94e717]:
+                              - generic [ref=f94e718]: "50"
+                            - cell "Track Topic" [ref=f94e719]:
+                              - generic [ref=f94e722] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e723]
+                          - row "zero trust network security +23% 320 Track Topic" [ref=f94e725]:
+                            - cell "zero trust network security" [ref=f94e726]:
+                              - generic [ref=f94e727]: zero trust network security
+                            - cell "+23%" [ref=f94e728]:
+                              - paragraph [ref=f94e730]: +23%
+                            - cell "320" [ref=f94e733]:
+                              - generic [ref=f94e734]: "320"
+                            - cell "Track Topic" [ref=f94e735]:
+                              - generic [ref=f94e738] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e739]
+                          - row "zero trust model in cybersecurity +900% 10 Track Topic" [ref=f94e741]:
+                            - cell "zero trust model in cybersecurity" [ref=f94e742]:
+                              - generic [ref=f94e743]: zero trust model in cybersecurity
+                            - cell "+900%" [ref=f94e744]:
+                              - paragraph [ref=f94e746]: +900%
+                            - cell "10" [ref=f94e749]:
+                              - generic [ref=f94e750]: "10"
+                            - cell "Track Topic" [ref=f94e751]:
+                              - generic [ref=f94e754] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e755]
+                          - row "zscaler zero trust cloud security +22% 110 Track Topic" [ref=f94e757]:
+                            - cell "zscaler zero trust cloud security" [ref=f94e758]:
+                              - generic [ref=f94e759]: zscaler zero trust cloud security
+                            - cell "+22%" [ref=f94e760]:
+                              - paragraph [ref=f94e762]: +22%
+                            - cell "110" [ref=f94e765]:
+                              - generic [ref=f94e766]: "110"
+                            - cell "Track Topic" [ref=f94e767]:
+                              - generic [ref=f94e770] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e771]
+                          - row "how to implement zero trust security +425% 210 Track Topic" [ref=f94e773]:
+                            - cell "how to implement zero trust security" [ref=f94e774]:
+                              - generic [ref=f94e775]: how to implement zero trust security
+                            - cell "+425%" [ref=f94e776]:
+                              - paragraph [ref=f94e778]: +425%
+                            - cell "210" [ref=f94e781]:
+                              - generic [ref=f94e782]: "210"
+                            - cell "Track Topic" [ref=f94e783]:
+                              - generic [ref=f94e786] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e787]
+                          - row "zero trust architecture for 6g security +900% 10 Track Topic" [ref=f94e789]:
+                            - cell "zero trust architecture for 6g security" [ref=f94e790]:
+                              - generic [ref=f94e791]: zero trust architecture for 6g security
+                            - cell "+900%" [ref=f94e792]:
+                              - paragraph [ref=f94e794]: +900%
+                            - cell "10" [ref=f94e797]:
+                              - generic [ref=f94e798]: "10"
+                            - cell "Track Topic" [ref=f94e799]:
+                              - generic [ref=f94e802] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e803]
+                          - row "zero trust security engineer +900% 10 Track Topic" [ref=f94e805]:
+                            - cell "zero trust security engineer" [ref=f94e806]:
+                              - generic [ref=f94e807]: zero trust security engineer
+                            - cell "+900%" [ref=f94e808]:
+                              - paragraph [ref=f94e810]: +900%
+                            - cell "10" [ref=f94e813]:
+                              - generic [ref=f94e814]: "10"
+                            - cell "Track Topic" [ref=f94e815]:
+                              - generic [ref=f94e818] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e819]
+                          - row "microsoft zero trust security +67% 50 Track Topic" [ref=f94e821]:
+                            - cell "microsoft zero trust security" [ref=f94e822]:
+                              - generic [ref=f94e823]: microsoft zero trust security
+                            - cell "+67%" [ref=f94e824]:
+                              - paragraph [ref=f94e826]: +67%
+                            - cell "50" [ref=f94e829]:
+                              - generic [ref=f94e830]: "50"
+                            - cell "Track Topic" [ref=f94e831]:
+                              - generic [ref=f94e834] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e835]
+                          - row "zero trust security images +100% 20 Track Topic" [ref=f94e837]:
+                            - cell "zero trust security images" [ref=f94e838]:
+                              - generic [ref=f94e839]: zero trust security images
+                            - cell "+100%" [ref=f94e840]:
+                              - paragraph [ref=f94e842]: +100%
+                            - cell "20" [ref=f94e845]:
+                              - generic [ref=f94e846]: "20"
+                            - cell "Track Topic" [ref=f94e847]:
+                              - generic [ref=f94e850] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e851]
+                          - row "key principles of zero trust security model +900% 10 Track Topic" [ref=f94e853]:
+                            - cell "key principles of zero trust security model" [ref=f94e854]:
+                              - generic [ref=f94e855]: key principles of zero trust security model
+                            - cell "+900%" [ref=f94e856]:
+                              - paragraph [ref=f94e858]: +900%
+                            - cell "10" [ref=f94e861]:
+                              - generic [ref=f94e862]: "10"
+                            - cell "Track Topic" [ref=f94e863]:
+                              - generic [ref=f94e866] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e867]
+                          - row "zero trust network security model +240% 170 Track Topic" [ref=f94e869]:
+                            - cell "zero trust network security model" [ref=f94e870]:
+                              - generic [ref=f94e871]: zero trust network security model
+                            - cell "+240%" [ref=f94e872]:
+                              - paragraph [ref=f94e874]: +240%
+                            - cell "170" [ref=f94e877]:
+                              - generic [ref=f94e878]: "170"
+                            - cell "Track Topic" [ref=f94e879]:
+                              - generic [ref=f94e882] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e883]
+                          - row "zero trust security model in cloud computing +900% 10 Track Topic" [ref=f94e885]:
+                            - cell "zero trust security model in cloud computing" [ref=f94e886]:
+                              - generic [ref=f94e887]: zero trust security model in cloud computing
+                            - cell "+900%" [ref=f94e888]:
+                              - paragraph [ref=f94e890]: +900%
+                            - cell "10" [ref=f94e893]:
+                              - generic [ref=f94e894]: "10"
+                            - cell "Track Topic" [ref=f94e895]:
+                              - generic [ref=f94e898] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e899]
+                          - row "zero trust security model architecture +1900% 20 Track Topic" [ref=f94e901]:
+                            - cell "zero trust security model architecture" [ref=f94e902]:
+                              - generic [ref=f94e903]: zero trust security model architecture
+                            - cell "+1900%" [ref=f94e904]:
+                              - paragraph [ref=f94e906]: +1900%
+                            - cell "20" [ref=f94e909]:
+                              - generic [ref=f94e910]: "20"
+                            - cell "Track Topic" [ref=f94e911]:
+                              - generic [ref=f94e914] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e915]
+                      - generic [ref=f94e917]:
+                        - generic [ref=f94e918]: Page 1 of 2
+                        - generic [ref=f94e919] [cursor=pointer]:
+                          - generic [ref=f94e920]: Next
+                          - img [ref=f94e921]
+              - contentinfo [ref=f94e213]:
+                - paragraph [ref=f94e214]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f93e39]:
+          - list "유용한 링크" [ref=f93e41]:
+            - listitem [ref=f93e42]:
+              - link "쿠키 설정" [ref=f93e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f93e44]:
+              - link "법률 정보" [ref=f93e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f93e46]:
+              - link "문의하기" [ref=f93e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f93e48] [cursor=pointer]
+        - contentinfo [ref=f93e53]:
+          - generic [ref=f93e54]:
+            - generic [ref=f93e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f93e56]
+              - paragraph [ref=f93e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f93e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f93e59]:
+              - generic [ref=f93e60]:
+                - paragraph [ref=f93e61]: Semrush
+                - list [ref=f93e62]:
+                  - listitem [ref=f93e63]:
+                    - link "Semrush One" [ref=f93e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f93e65]:
+                    - link "기능" [ref=f93e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f93e67]:
+                    - link "가격" [ref=f93e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f93e69]:
+                    - link "Semrush 비교" [ref=f93e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f93e71]:
+                    - link "성공사례" [ref=f93e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f93e73]:
+                    - link "통계 자료 및 수치" [ref=f93e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f93e75]:
+                    - link "제휴 프로그램" [ref=f93e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f93e77]:
+                - paragraph [ref=f93e78]: 추가 도구
+                - list [ref=f93e79]:
+                  - listitem [ref=f93e80]:
+                    - link "엔터프라이즈 SEO" [ref=f93e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e82]:
+                    - link "엔터프라이즈 AIO" [ref=f93e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f93e84]:
+                    - link "엔터프라이즈 SI" [ref=f93e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f93e86]:
+                    - link "Insights24" [ref=f93e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e88]:
+                    - link "Mfour" [ref=f93e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e90]:
+                    - link "App Center" [ref=f93e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e92]:
+                    - link "상위 웹사이트" [ref=f93e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e94]:
+                    - link "무료 도구" [ref=f93e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e96]:
+                    - link "Sensor" [ref=f93e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f93e98]:
+                - paragraph [ref=f93e99]: 회사
+                - list [ref=f93e100]:
+                  - listitem [ref=f93e101]:
+                    - link "회사 정보" [ref=f93e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f93e103]:
+                    - link "뉴스" [ref=f93e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f93e105]:
+                    - link "지원 가능 직무" [ref=f93e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f93e107]:
+                    - link "파트너" [ref=f93e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f93e109]:
+                    - link "Semrush Select" [ref=f93e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f93e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f93e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f93e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f93e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f93e115]:
+                    - link "문의하기" [ref=f93e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f93e117]:
+                - generic [ref=f93e118]:
+                  - paragraph [ref=f93e119]: 지원
+                  - list [ref=f93e120]:
+                    - listitem [ref=f93e121]:
+                      - link "지식 베이스" [ref=f93e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f93e123]:
+                      - link "아카데미" [ref=f93e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f93e125]:
+                      - link "Semrush API" [ref=f93e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f93e127]:
+                  - paragraph [ref=f93e128]: 업계 뉴스
+                  - list [ref=f93e129]:
+                    - listitem [ref=f93e130]:
+                      - link "Semrush 블로그" [ref=f93e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f93e132]:
+                      - link "웨비나" [ref=f93e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f93e134]:
+                      - link "앰배서더 프로그램" [ref=f93e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f93e136]:
+              - list [ref=f93e137]:
+                - listitem [ref=f93e138]:
+                  - link "Semrush linkedin" [ref=f93e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f93e140]:
+                  - link "Semrush instagram" [ref=f93e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f93e142]:
+                  - link "Semrush tiktok" [ref=f93e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f93e144]:
+                  - link "Semrush youtube" [ref=f93e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f93e146]:
+                  - link "Semrush facebook" [ref=f93e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f93e148]:
+                  - link "Semrush twitter" [ref=f93e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f93e150]:
+                - link "Adobe" [ref=f93e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f93e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f93e154]:
+              - listitem [ref=f93e155]:
+                - link "개인정보처리방침" [ref=f93e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f93e157]:
+                - link "서비스 약관" [ref=f93e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f93e159]:
+                - link "쿠키 설정" [ref=f93e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f93e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f93e164]:
+    
+  - button "Open Intercom Messenger" [ref=f93e165] [cursor=pointer]:
+    - img [ref=f93e167]
+    - generic:
+      - img

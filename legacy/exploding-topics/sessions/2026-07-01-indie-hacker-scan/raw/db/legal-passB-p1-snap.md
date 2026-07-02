@@ -1,0 +1,811 @@
+- generic [active] [ref=f1224e1]:
+  - generic [ref=f1224e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1224e4]
+    - generic [ref=f1224e5]:
+      - main [ref=f1224e6]:
+        - generic [ref=f1224e8]:
+          - generic [ref=f1224e10]:
+            - generic [ref=f1224e11]:
+              - link "Go to Semrush home" [ref=f1224e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1224e13]
+              - navigation [ref=f1224e15]:
+                - link "My apps" [ref=f1224e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1224e18]: My apps
+                - link "Store" [ref=f1224e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1224e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1224e22]:
+              - link "Exploding Topics" [ref=f1224e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1224e25]: Exploding Topics
+            - generic [ref=f1224e26]:
+              - link "User manual" [ref=f1224e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1224e28]:
+                  - img
+                  - generic [ref=f1224e29]: User manual
+              - button "Send feedback" [ref=f1224e30] [cursor=pointer]:
+                - generic [ref=f1224e31]:
+                  - img
+                  - generic [ref=f1224e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1224e33] [cursor=pointer]:
+                - img [ref=f1224e35]
+          - iframe [ref=f1224e38]:
+            - generic [ref=f1225e81]:
+              - generic [ref=f1225e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1225e83]:
+                  - link [ref=f1225e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1225e85]
+                  - link "Dashboard" [ref=f1225e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1225e105]
+                    - generic [ref=f1225e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1225e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1225e112]
+                    - generic [ref=f1225e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1225e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1225e123]
+                    - generic [ref=f1225e128]: Trends Database
+                    - img [ref=f1225e129]
+                  - link "TikTok Insights BETA" [ref=f1225e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1225e133]
+                    - generic [ref=f1225e137]: TikTok Insights
+                    - generic [ref=f1225e138]: BETA
+                  - link "Trend Analysis" [ref=f1225e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1225e141]
+                    - generic [ref=f1225e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1225e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1225e148]
+                    - generic [ref=f1225e151]: Trending Startups
+                  - link "Trending Products" [ref=f1225e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1225e154]
+                    - generic [ref=f1225e161]: Trending Products
+                  - link "Meta Trends" [ref=f1225e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1225e164]
+                    - generic [ref=f1225e168]: Meta Trends
+                  - link "Reports Library" [ref=f1225e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1225e171]
+                    - generic [ref=f1225e178]: Reports Library
+                  - link "API Access" [ref=f1225e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1225e181]
+                    - generic [ref=f1225e185]: API Access
+              - generic [ref=f1225e186]:
+                - generic [ref=f1225e187]:
+                  - link "Database" [ref=f1225e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1225e189]: /
+                  - generic [ref=f1225e190]: Legal
+                - generic [ref=f1225e191]:
+                  - generic [ref=f1225e192]: Legal Topics
+                  - button "Export Trend Data to CSV" [ref=f1225e194] [cursor=pointer]:
+                    - img [ref=f1225e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1225e199]:
+                  - generic [ref=f1225e200]:
+                    - generic [ref=f1225e201]: Sort By
+                    - generic [ref=f1225e206] [cursor=pointer]:
+                      - generic [ref=f1225e207]: Discovered Date
+                      - img [ref=f1225e208]
+                  - generic [ref=f1225e210]:
+                    - generic [ref=f1225e211]: Timeframe
+                    - generic [ref=f1225e216] [cursor=pointer]:
+                      - generic [ref=f1225e217]: 5 years
+                      - img [ref=f1225e218]
+                  - generic [ref=f1225e220]:
+                    - generic [ref=f1225e221]: Growth
+                    - generic [ref=f1225e226] [cursor=pointer]:
+                      - generic [ref=f1225e227]: regular
+                      - img [ref=f1225e228]
+                  - generic [ref=f1225e230]:
+                    - generic [ref=f1225e231]: Type
+                    - generic [ref=f1225e236] [cursor=pointer]:
+                      - generic [ref=f1225e237]: non-brands
+                      - img [ref=f1225e238]
+                  - generic [ref=f1225e240]:
+                    - generic [ref=f1225e241]: Volatility
+                    - generic [ref=f1225e246] [cursor=pointer]:
+                      - generic [ref=f1225e247]: Volatile + Stable
+                      - img [ref=f1225e248]
+                - generic [ref=f1225e251]:
+                  - link "Ai legal research 1.3K Volume +7300% Growth AI legal research utilizes artificial intelligence technologies to streamline and enhance the process of legal research by automating the search through legal documents, case law, statutes, and other resources. These AI tools offer legal professionals faster and more accurate results, predictive analytics, and drafting assistance, distinguishing themselves by improving efficiency and accuracy in legal research tasks. The primary beneficiaries of AI legal research are legal professionals, including lawyers and paralegals, who seek to optimize their research processes and improve the quality of their legal work. Track Topic" [ref=f1225e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-legal-research-oHrLfhFF
+                    - link "Ai legal research 1.3K Volume +7300% Growth AI legal research utilizes artificial intelligence technologies to streamline and enhance the process of legal research by automating the search through legal documents, case law, statutes, and other resources. These AI tools offer legal professionals faster and more accurate results, predictive analytics, and drafting assistance, distinguishing themselves by improving efficiency and accuracy in legal research tasks. The primary beneficiaries of AI legal research are legal professionals, including lawyers and paralegals, who seek to optimize their research processes and improve the quality of their legal work. Track Topic" [ref=f1225e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-legal-research-oHrLfhFF
+                      - generic [ref=f1225e255]:
+                        - generic [ref=f1225e256]:
+                          - generic [ref=f1225e258]: Ai legal research
+                          - generic [ref=f1225e261]:
+                            - generic [ref=f1225e262]:
+                              - generic [ref=f1225e263]: 1.3K
+                              - generic [ref=f1225e264]: Volume
+                            - generic [ref=f1225e265]:
+                              - generic [ref=f1225e266]: +7300%
+                              - generic [ref=f1225e267]: Growth
+                        - generic [ref=f1225e271]:
+                          - generic [ref=f1225e272]: AI legal research utilizes artificial intelligence technologies to streamline and enhance the process of legal research by automating the search through legal documents, case law, statutes, and other resources. These AI tools offer legal professionals faster and more accurate results, predictive analytics, and drafting assistance, distinguishing themselves by improving efficiency and accuracy in legal research tasks. The primary beneficiaries of AI legal research are legal professionals, including lawyers and paralegals, who seek to optimize their research processes and improve the quality of their legal work.
+                          - generic [ref=f1225e276]: Track Topic
+                  - link "Law chatgpt 1K Volume +2300% Growth Specialized application of ChatGPT technology designed to produce high-quality legal documents efficiently, including contracts, letters, legal analysis, and custom clauses. It differentiates itself by leveraging advanced AI to streamline the creation of legal content, reducing time and effort for legal professionals. The primary users are legal practitioners and firms seeking to enhance productivity and accuracy in document preparation. Track Topic" [ref=f1225e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/law-chatgpt-3emPdZMc
+                    - link "Law chatgpt 1K Volume +2300% Growth Specialized application of ChatGPT technology designed to produce high-quality legal documents efficiently, including contracts, letters, legal analysis, and custom clauses. It differentiates itself by leveraging advanced AI to streamline the creation of legal content, reducing time and effort for legal professionals. The primary users are legal practitioners and firms seeking to enhance productivity and accuracy in document preparation. Track Topic" [ref=f1225e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/law-chatgpt-3emPdZMc
+                      - generic [ref=f1225e280]:
+                        - generic [ref=f1225e281]:
+                          - generic [ref=f1225e283]: Law chatgpt
+                          - generic [ref=f1225e286]:
+                            - generic [ref=f1225e287]:
+                              - generic [ref=f1225e288]: 1K
+                              - generic [ref=f1225e289]: Volume
+                            - generic [ref=f1225e290]:
+                              - generic [ref=f1225e291]: +2300%
+                              - generic [ref=f1225e292]: Growth
+                        - generic [ref=f1225e296]:
+                          - generic [ref=f1225e297]: Specialized application of ChatGPT technology designed to produce high-quality legal documents efficiently, including contracts, letters, legal analysis, and custom clauses. It differentiates itself by leveraging advanced AI to streamline the creation of legal content, reducing time and effort for legal professionals. The primary users are legal practitioners and firms seeking to enhance productivity and accuracy in document preparation.
+                          - generic [ref=f1225e301]: Track Topic
+                  - link "Whisper transcription 18.1K Volume +5800% Growth Transcription model developed by OpenAI that converts spoken language into written text. It is capable of handling multiple languages and accents, making it versatile for use in diverse environments. The model is beneficial for individuals and organizations needing accurate and efficient transcription services across different languages and dialects. Track Topic" [ref=f1225e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/whisper-transcription-oMMzWczA
+                    - link "Whisper transcription 18.1K Volume +5800% Growth Transcription model developed by OpenAI that converts spoken language into written text. It is capable of handling multiple languages and accents, making it versatile for use in diverse environments. The model is beneficial for individuals and organizations needing accurate and efficient transcription services across different languages and dialects. Track Topic" [ref=f1225e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/whisper-transcription-oMMzWczA
+                      - generic [ref=f1225e305]:
+                        - generic [ref=f1225e306]:
+                          - generic [ref=f1225e308]: Whisper transcription
+                          - generic [ref=f1225e311]:
+                            - generic [ref=f1225e312]:
+                              - generic [ref=f1225e313]: 18.1K
+                              - generic [ref=f1225e314]: Volume
+                            - generic [ref=f1225e315]:
+                              - generic [ref=f1225e316]: +5800%
+                              - generic [ref=f1225e317]: Growth
+                        - generic [ref=f1225e321]:
+                          - generic [ref=f1225e322]: Transcription model developed by OpenAI that converts spoken language into written text. It is capable of handling multiple languages and accents, making it versatile for use in diverse environments. The model is beneficial for individuals and organizations needing accurate and efficient transcription services across different languages and dialects.
+                          - generic [ref=f1225e326]: Track Topic
+                  - link "Duty drawback 4.4K Volume +36% Growth A refund program for customs duties, taxes, and fees paid on imported merchandise that is later exported or destroyed. The duty drawback program aims to encourage U.S. businesses to export more by reducing the costs associated with importing goods that are subsequently exported. It is administered by the U.S. Customs and Border Protection (CBP) and benefits businesses involved in international trade. Track Topic" [ref=f1225e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/duty-drawback
+                    - link "Duty drawback 4.4K Volume +36% Growth A refund program for customs duties, taxes, and fees paid on imported merchandise that is later exported or destroyed. The duty drawback program aims to encourage U.S. businesses to export more by reducing the costs associated with importing goods that are subsequently exported. It is administered by the U.S. Customs and Border Protection (CBP) and benefits businesses involved in international trade. Track Topic" [ref=f1225e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/duty-drawback
+                      - generic [ref=f1225e330]:
+                        - generic [ref=f1225e331]:
+                          - generic [ref=f1225e333]: Duty drawback
+                          - generic [ref=f1225e336]:
+                            - generic [ref=f1225e337]:
+                              - generic [ref=f1225e338]: 4.4K
+                              - generic [ref=f1225e339]: Volume
+                            - generic [ref=f1225e340]:
+                              - generic [ref=f1225e341]: +36%
+                              - generic [ref=f1225e342]: Growth
+                        - generic [ref=f1225e346]:
+                          - generic [ref=f1225e347]: A refund program for customs duties, taxes, and fees paid on imported merchandise that is later exported or destroyed. The duty drawback program aims to encourage U.S. businesses to export more by reducing the costs associated with importing goods that are subsequently exported. It is administered by the U.S. Customs and Border Protection (CBP) and benefits businesses involved in international trade.
+                          - generic [ref=f1225e351]: Track Topic
+                  - link "Short term rentals 49.5K Volume +13% Growth Short-term rentals refer to properties rented out for brief periods, typically less than 30 consecutive days. These rentals are often facilitated through online platforms like Airbnb, Vrbo, and Booking.com, offering flexible and often more affordable accommodation options compared to traditional hotels. They are popular among travelers seeking home-like amenities and the ability to stay in residential neighborhoods. Track Topic" [ref=f1225e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/short-term-rentals
+                    - link "Short term rentals 49.5K Volume +13% Growth Short-term rentals refer to properties rented out for brief periods, typically less than 30 consecutive days. These rentals are often facilitated through online platforms like Airbnb, Vrbo, and Booking.com, offering flexible and often more affordable accommodation options compared to traditional hotels. They are popular among travelers seeking home-like amenities and the ability to stay in residential neighborhoods. Track Topic" [ref=f1225e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/short-term-rentals
+                      - generic [ref=f1225e355]:
+                        - generic [ref=f1225e356]:
+                          - generic [ref=f1225e358]: Short term rentals
+                          - generic [ref=f1225e361]:
+                            - generic [ref=f1225e362]:
+                              - generic [ref=f1225e363]: 49.5K
+                              - generic [ref=f1225e364]: Volume
+                            - generic [ref=f1225e365]:
+                              - generic [ref=f1225e366]: +13%
+                              - generic [ref=f1225e367]: Growth
+                        - generic [ref=f1225e371]:
+                          - generic [ref=f1225e372]: Short-term rentals refer to properties rented out for brief periods, typically less than 30 consecutive days. These rentals are often facilitated through online platforms like Airbnb, Vrbo, and Booking.com, offering flexible and often more affordable accommodation options compared to traditional hotels. They are popular among travelers seeking home-like amenities and the ability to stay in residential neighborhoods.
+                          - generic [ref=f1225e376]: Track Topic
+                  - link "Medical coding 18.1K Volume +69% Growth The process of transforming descriptions of medical diagnoses and procedures into universal medical code numbers. Medical coding ensures accurate billing and record-keeping by converting medical record documentation into standardized codes, such as ICD, CPT, and HCPCS. This practice is essential for healthcare providers, insurance companies, and regulatory agencies to maintain accurate records and facilitate proper reimbursement. Track Topic" [ref=f1225e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/medical-coding
+                    - link "Medical coding 18.1K Volume +69% Growth The process of transforming descriptions of medical diagnoses and procedures into universal medical code numbers. Medical coding ensures accurate billing and record-keeping by converting medical record documentation into standardized codes, such as ICD, CPT, and HCPCS. This practice is essential for healthcare providers, insurance companies, and regulatory agencies to maintain accurate records and facilitate proper reimbursement. Track Topic" [ref=f1225e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/medical-coding
+                      - generic [ref=f1225e380]:
+                        - generic [ref=f1225e381]:
+                          - generic [ref=f1225e383]: Medical coding
+                          - generic [ref=f1225e386]:
+                            - generic [ref=f1225e387]:
+                              - generic [ref=f1225e388]: 18.1K
+                              - generic [ref=f1225e389]: Volume
+                            - generic [ref=f1225e390]:
+                              - generic [ref=f1225e391]: +69%
+                              - generic [ref=f1225e392]: Growth
+                        - generic [ref=f1225e396]:
+                          - generic [ref=f1225e397]: The process of transforming descriptions of medical diagnoses and procedures into universal medical code numbers. Medical coding ensures accurate billing and record-keeping by converting medical record documentation into standardized codes, such as ICD, CPT, and HCPCS. This practice is essential for healthcare providers, insurance companies, and regulatory agencies to maintain accurate records and facilitate proper reimbursement.
+                          - generic [ref=f1225e401]: Track Topic
+                  - link "Regulatory affairs 22.2K Volume +49% Growth Field that deals with the regulatory requirements and guidelines governing the development, manufacturing, and marketing of products, particularly in industries such as pharmaceuticals, medical devices, biotechnology, and food. Professionals in this field ensure compliance with all relevant regulations and laws, preparing and submitting necessary documentation to regulatory agencies, and acting as liaisons between companies and regulatory bodies. Regulatory affairs primarily benefit companies in highly regulated industries, ensuring their products are safe, effective, and legally compliant. Track Topic" [ref=f1225e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/regulatory-affairs
+                    - link "Regulatory affairs 22.2K Volume +49% Growth Field that deals with the regulatory requirements and guidelines governing the development, manufacturing, and marketing of products, particularly in industries such as pharmaceuticals, medical devices, biotechnology, and food. Professionals in this field ensure compliance with all relevant regulations and laws, preparing and submitting necessary documentation to regulatory agencies, and acting as liaisons between companies and regulatory bodies. Regulatory affairs primarily benefit companies in highly regulated industries, ensuring their products are safe, effective, and legally compliant. Track Topic" [ref=f1225e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/regulatory-affairs
+                      - generic [ref=f1225e405]:
+                        - generic [ref=f1225e406]:
+                          - generic [ref=f1225e408]: Regulatory affairs
+                          - generic [ref=f1225e411]:
+                            - generic [ref=f1225e412]:
+                              - generic [ref=f1225e413]: 22.2K
+                              - generic [ref=f1225e414]: Volume
+                            - generic [ref=f1225e415]:
+                              - generic [ref=f1225e416]: +49%
+                              - generic [ref=f1225e417]: Growth
+                        - generic [ref=f1225e421]:
+                          - generic [ref=f1225e422]: Field that deals with the regulatory requirements and guidelines governing the development, manufacturing, and marketing of products, particularly in industries such as pharmaceuticals, medical devices, biotechnology, and food. Professionals in this field ensure compliance with all relevant regulations and laws, preparing and submitting necessary documentation to regulatory agencies, and acting as liaisons between companies and regulatory bodies. Regulatory affairs primarily benefit companies in highly regulated industries, ensuring their products are safe, effective, and legally compliant.
+                          - generic [ref=f1225e426]: Track Topic
+                  - link "AI Due Diligence 480 Volume +2600% Growth The process of using AI and machine learning tools to enhance the due diligence process, which involves evaluating various aspects before deploying or investing in AI systems. AI Due Diligence assesses risks, benefits, compliance, ethical implications, data privacy concerns, algorithmic biases, and overall impact on stakeholders, providing a comprehensive evaluation framework. This process is particularly valuable for organizations and investors looking to ensure responsible and informed decision-making in the adoption of AI technologies. Track Topic" [ref=f1225e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-due-diligence
+                    - link "AI Due Diligence 480 Volume +2600% Growth The process of using AI and machine learning tools to enhance the due diligence process, which involves evaluating various aspects before deploying or investing in AI systems. AI Due Diligence assesses risks, benefits, compliance, ethical implications, data privacy concerns, algorithmic biases, and overall impact on stakeholders, providing a comprehensive evaluation framework. This process is particularly valuable for organizations and investors looking to ensure responsible and informed decision-making in the adoption of AI technologies. Track Topic" [ref=f1225e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-due-diligence
+                      - generic [ref=f1225e430]:
+                        - generic [ref=f1225e431]:
+                          - generic [ref=f1225e433]: AI Due Diligence
+                          - generic [ref=f1225e436]:
+                            - generic [ref=f1225e437]:
+                              - generic [ref=f1225e438]: "480"
+                              - generic [ref=f1225e439]: Volume
+                            - generic [ref=f1225e440]:
+                              - generic [ref=f1225e441]: +2600%
+                              - generic [ref=f1225e442]: Growth
+                        - generic [ref=f1225e446]:
+                          - generic [ref=f1225e447]: The process of using AI and machine learning tools to enhance the due diligence process, which involves evaluating various aspects before deploying or investing in AI systems. AI Due Diligence assesses risks, benefits, compliance, ethical implications, data privacy concerns, algorithmic biases, and overall impact on stakeholders, providing a comprehensive evaluation framework. This process is particularly valuable for organizations and investors looking to ensure responsible and informed decision-making in the adoption of AI technologies.
+                          - generic [ref=f1225e451]: Track Topic
+                  - link "Stonewalling 60.5K Volume +89% Growth Refusal to communicate or cooperate, occurring in contexts such as relationships, politics, and negotiations. In relationships, it involves one partner withdrawing from interaction, leading to emotional distress, while in politics and negotiations, it involves delaying or obstructing progress by avoiding questions or meaningful dialogue, often creating deadlock. This behavior can be reinforced by body language and is detrimental to effective communication and resolution. Track Topic" [ref=f1225e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stonewalling-1
+                    - link "Stonewalling 60.5K Volume +89% Growth Refusal to communicate or cooperate, occurring in contexts such as relationships, politics, and negotiations. In relationships, it involves one partner withdrawing from interaction, leading to emotional distress, while in politics and negotiations, it involves delaying or obstructing progress by avoiding questions or meaningful dialogue, often creating deadlock. This behavior can be reinforced by body language and is detrimental to effective communication and resolution. Track Topic" [ref=f1225e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stonewalling-1
+                      - generic [ref=f1225e455]:
+                        - generic [ref=f1225e456]:
+                          - generic [ref=f1225e458]: Stonewalling
+                          - generic [ref=f1225e461]:
+                            - generic [ref=f1225e462]:
+                              - generic [ref=f1225e463]: 60.5K
+                              - generic [ref=f1225e464]: Volume
+                            - generic [ref=f1225e465]:
+                              - generic [ref=f1225e466]: +89%
+                              - generic [ref=f1225e467]: Growth
+                        - generic [ref=f1225e471]:
+                          - generic [ref=f1225e472]: Refusal to communicate or cooperate, occurring in contexts such as relationships, politics, and negotiations. In relationships, it involves one partner withdrawing from interaction, leading to emotional distress, while in politics and negotiations, it involves delaying or obstructing progress by avoiding questions or meaningful dialogue, often creating deadlock. This behavior can be reinforced by body language and is detrimental to effective communication and resolution.
+                          - generic [ref=f1225e476]: Track Topic
+                  - link "Racial equity 8.1K Volume +48% Growth The process of eliminating racial disparities and improving outcomes for everyone. It involves the intentional and continual practice of changing policies, practices, systems, and structures to ensure that all individuals, regardless of race or ethnicity, have equal opportunities and outcomes. Racial equity primarily benefits marginalized racial groups by addressing their specific needs and challenges to achieve fair and just outcomes. Track Topic" [ref=f1225e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/racial-equity
+                    - link "Racial equity 8.1K Volume +48% Growth The process of eliminating racial disparities and improving outcomes for everyone. It involves the intentional and continual practice of changing policies, practices, systems, and structures to ensure that all individuals, regardless of race or ethnicity, have equal opportunities and outcomes. Racial equity primarily benefits marginalized racial groups by addressing their specific needs and challenges to achieve fair and just outcomes. Track Topic" [ref=f1225e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/racial-equity
+                      - generic [ref=f1225e480]:
+                        - generic [ref=f1225e481]:
+                          - generic [ref=f1225e483]: Racial equity
+                          - generic [ref=f1225e486]:
+                            - generic [ref=f1225e487]:
+                              - generic [ref=f1225e488]: 8.1K
+                              - generic [ref=f1225e489]: Volume
+                            - generic [ref=f1225e490]:
+                              - generic [ref=f1225e491]: +48%
+                              - generic [ref=f1225e492]: Growth
+                        - generic [ref=f1225e496]:
+                          - generic [ref=f1225e497]: The process of eliminating racial disparities and improving outcomes for everyone. It involves the intentional and continual practice of changing policies, practices, systems, and structures to ensure that all individuals, regardless of race or ethnicity, have equal opportunities and outcomes. Racial equity primarily benefits marginalized racial groups by addressing their specific needs and challenges to achieve fair and just outcomes.
+                          - generic [ref=f1225e501]: Track Topic
+                  - link "Video remote interpreting 27.1K Volume +141% Growth Service that allows individuals to access interpreting services through an internet connection, enabling participants and the interpreter to see and hear each other on a screen. This facilitates effective communication in both in-person and virtual meetings, making it a versatile tool for ensuring communication accessibility. VRI is particularly beneficial for people who are deaf or hard of hearing, as well as organizations needing to bridge language barriers quickly and efficiently. Track Topic" [ref=f1225e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/video-remote-interpreting
+                    - link "Video remote interpreting 27.1K Volume +141% Growth Service that allows individuals to access interpreting services through an internet connection, enabling participants and the interpreter to see and hear each other on a screen. This facilitates effective communication in both in-person and virtual meetings, making it a versatile tool for ensuring communication accessibility. VRI is particularly beneficial for people who are deaf or hard of hearing, as well as organizations needing to bridge language barriers quickly and efficiently. Track Topic" [ref=f1225e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/video-remote-interpreting
+                      - generic [ref=f1225e505]:
+                        - generic [ref=f1225e506]:
+                          - generic [ref=f1225e508]: Video remote interpreting
+                          - generic [ref=f1225e511]:
+                            - generic [ref=f1225e512]:
+                              - generic [ref=f1225e513]: 27.1K
+                              - generic [ref=f1225e514]: Volume
+                            - generic [ref=f1225e515]:
+                              - generic [ref=f1225e516]: +141%
+                              - generic [ref=f1225e517]: Growth
+                        - generic [ref=f1225e521]:
+                          - generic [ref=f1225e522]: Service that allows individuals to access interpreting services through an internet connection, enabling participants and the interpreter to see and hear each other on a screen. This facilitates effective communication in both in-person and virtual meetings, making it a versatile tool for ensuring communication accessibility. VRI is particularly beneficial for people who are deaf or hard of hearing, as well as organizations needing to bridge language barriers quickly and efficiently.
+                          - generic [ref=f1225e526]: Track Topic
+                  - link "Cyber defamation law 720 Volume +200% Growth Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content. Track Topic" [ref=f1225e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cyber-defamation-law
+                    - link "Cyber defamation law 720 Volume +200% Growth Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content. Track Topic" [ref=f1225e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cyber-defamation-law
+                      - generic [ref=f1225e530]:
+                        - generic [ref=f1225e531]:
+                          - generic [ref=f1225e533]: Cyber defamation law
+                          - generic [ref=f1225e536]:
+                            - generic [ref=f1225e537]:
+                              - generic [ref=f1225e538]: "720"
+                              - generic [ref=f1225e539]: Volume
+                            - generic [ref=f1225e540]:
+                              - generic [ref=f1225e541]: +200%
+                              - generic [ref=f1225e542]: Growth
+                        - generic [ref=f1225e546]:
+                          - generic [ref=f1225e547]: Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content.
+                          - generic [ref=f1225e551]: Track Topic
+                  - link "Non-disclosure agreement 60.5K Volume +93% Growth A legally binding contract that establishes a confidential relationship between parties to protect sensitive information from being disclosed to others. It includes key elements such as the definition of confidential information, obligations of the receiving party, exclusions, term, permitted disclosures, and consequences of breach, ensuring that proprietary information remains secure. Non-disclosure agreements are commonly used in business transactions, employment relationships, and partnerships where sensitive information is exchanged. Track Topic" [ref=f1225e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/non-disclosure-agreement
+                    - link "Non-disclosure agreement 60.5K Volume +93% Growth A legally binding contract that establishes a confidential relationship between parties to protect sensitive information from being disclosed to others. It includes key elements such as the definition of confidential information, obligations of the receiving party, exclusions, term, permitted disclosures, and consequences of breach, ensuring that proprietary information remains secure. Non-disclosure agreements are commonly used in business transactions, employment relationships, and partnerships where sensitive information is exchanged. Track Topic" [ref=f1225e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/non-disclosure-agreement
+                      - generic [ref=f1225e555]:
+                        - generic [ref=f1225e556]:
+                          - generic [ref=f1225e558]: Non-disclosure agreement
+                          - generic [ref=f1225e561]:
+                            - generic [ref=f1225e562]:
+                              - generic [ref=f1225e563]: 60.5K
+                              - generic [ref=f1225e564]: Volume
+                            - generic [ref=f1225e565]:
+                              - generic [ref=f1225e566]: +93%
+                              - generic [ref=f1225e567]: Growth
+                        - generic [ref=f1225e571]:
+                          - generic [ref=f1225e572]: A legally binding contract that establishes a confidential relationship between parties to protect sensitive information from being disclosed to others. It includes key elements such as the definition of confidential information, obligations of the receiving party, exclusions, term, permitted disclosures, and consequences of breach, ensuring that proprietary information remains secure. Non-disclosure agreements are commonly used in business transactions, employment relationships, and partnerships where sensitive information is exchanged.
+                          - generic [ref=f1225e576]: Track Topic
+                  - link "Business ethics 27.1K Volume +153% Growth Principles and standards that guide behavior in the business world. Business ethics involves applying ethical values to business behavior, covering issues such as corporate governance, corporate social responsibility, fair trade practices, employee rights, and environmental sustainability. It is essential for building trust with stakeholders and ensuring long-term success and sustainability for businesses. Track Topic" [ref=f1225e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-ethics
+                    - link "Business ethics 27.1K Volume +153% Growth Principles and standards that guide behavior in the business world. Business ethics involves applying ethical values to business behavior, covering issues such as corporate governance, corporate social responsibility, fair trade practices, employee rights, and environmental sustainability. It is essential for building trust with stakeholders and ensuring long-term success and sustainability for businesses. Track Topic" [ref=f1225e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-ethics
+                      - generic [ref=f1225e580]:
+                        - generic [ref=f1225e581]:
+                          - generic [ref=f1225e583]: Business ethics
+                          - generic [ref=f1225e586]:
+                            - generic [ref=f1225e587]:
+                              - generic [ref=f1225e588]: 27.1K
+                              - generic [ref=f1225e589]: Volume
+                            - generic [ref=f1225e590]:
+                              - generic [ref=f1225e591]: +153%
+                              - generic [ref=f1225e592]: Growth
+                        - generic [ref=f1225e596]:
+                          - generic [ref=f1225e597]: Principles and standards that guide behavior in the business world. Business ethics involves applying ethical values to business behavior, covering issues such as corporate governance, corporate social responsibility, fair trade practices, employee rights, and environmental sustainability. It is essential for building trust with stakeholders and ensuring long-term success and sustainability for businesses.
+                          - generic [ref=f1225e601]: Track Topic
+                  - link "human norms 90 Volume +364% Growth Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation. Track Topic" [ref=f1225e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/human-norms
+                    - link "human norms 90 Volume +364% Growth Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation. Track Topic" [ref=f1225e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/human-norms
+                      - generic [ref=f1225e605]:
+                        - generic [ref=f1225e606]:
+                          - generic [ref=f1225e608]: human norms
+                          - generic [ref=f1225e611]:
+                            - generic [ref=f1225e612]:
+                              - generic [ref=f1225e613]: "90"
+                              - generic [ref=f1225e614]: Volume
+                            - generic [ref=f1225e615]:
+                              - generic [ref=f1225e616]: +364%
+                              - generic [ref=f1225e617]: Growth
+                        - generic [ref=f1225e621]:
+                          - generic [ref=f1225e622]: Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation.
+                          - generic [ref=f1225e626]: Track Topic
+                  - link "Gender transitioning 2.9K Volume +7% Growth Process by which individuals change their gender presentation and/or physical sex characteristics to align with their gender identity. This can involve social changes such as altering appearance and behavior, as well as medical interventions like hormone treatments and surgeries. Gender transitioning is primarily aimed at individuals who experience gender dysphoria and seek to live in a way that is consistent with their gender identity. Track Topic" [ref=f1225e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gender-transitioning
+                    - link "Gender transitioning 2.9K Volume +7% Growth Process by which individuals change their gender presentation and/or physical sex characteristics to align with their gender identity. This can involve social changes such as altering appearance and behavior, as well as medical interventions like hormone treatments and surgeries. Gender transitioning is primarily aimed at individuals who experience gender dysphoria and seek to live in a way that is consistent with their gender identity. Track Topic" [ref=f1225e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gender-transitioning
+                      - generic [ref=f1225e630]:
+                        - generic [ref=f1225e631]:
+                          - generic [ref=f1225e633]: Gender transitioning
+                          - generic [ref=f1225e636]:
+                            - generic [ref=f1225e637]:
+                              - generic [ref=f1225e638]: 2.9K
+                              - generic [ref=f1225e639]: Volume
+                            - generic [ref=f1225e640]:
+                              - generic [ref=f1225e641]: +7%
+                              - generic [ref=f1225e642]: Growth
+                        - generic [ref=f1225e646]:
+                          - generic [ref=f1225e647]: Process by which individuals change their gender presentation and/or physical sex characteristics to align with their gender identity. This can involve social changes such as altering appearance and behavior, as well as medical interventions like hormone treatments and surgeries. Gender transitioning is primarily aimed at individuals who experience gender dysphoria and seek to live in a way that is consistent with their gender identity.
+                          - generic [ref=f1225e651]: Track Topic
+                  - link "yakuzas 4.07K Volume +66% Growth Members of organized crime syndicates in Japan involved in various illegal activities such as gambling, drug trafficking, and extortion. These groups have a long history dating back to the Edo period and are known for their strict codes of conduct, hierarchical structure, and distinctive tattoos. The yakuza primarily impact Japanese society, including both criminal enterprises and occasional charitable activities. Track Topic" [ref=f1225e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yakuzas
+                    - link "yakuzas 4.07K Volume +66% Growth Members of organized crime syndicates in Japan involved in various illegal activities such as gambling, drug trafficking, and extortion. These groups have a long history dating back to the Edo period and are known for their strict codes of conduct, hierarchical structure, and distinctive tattoos. The yakuza primarily impact Japanese society, including both criminal enterprises and occasional charitable activities. Track Topic" [ref=f1225e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yakuzas
+                      - generic [ref=f1225e655]:
+                        - generic [ref=f1225e656]:
+                          - generic [ref=f1225e658]: yakuzas
+                          - generic [ref=f1225e661]:
+                            - generic [ref=f1225e662]:
+                              - generic [ref=f1225e663]: 4.07K
+                              - generic [ref=f1225e664]: Volume
+                            - generic [ref=f1225e665]:
+                              - generic [ref=f1225e666]: +66%
+                              - generic [ref=f1225e667]: Growth
+                        - generic [ref=f1225e671]:
+                          - generic [ref=f1225e672]: Members of organized crime syndicates in Japan involved in various illegal activities such as gambling, drug trafficking, and extortion. These groups have a long history dating back to the Edo period and are known for their strict codes of conduct, hierarchical structure, and distinctive tattoos. The yakuza primarily impact Japanese society, including both criminal enterprises and occasional charitable activities.
+                          - generic [ref=f1225e676]: Track Topic
+                  - link "Legal ai 49.5K Volume +5000% Growth The application of artificial intelligence technologies to the legal field involves using algorithms to learn the language and patterns in legal documents. This enables the recognition of key terms, phrases, and concepts, streamlining tasks such as document review, legal research, and contract analysis. Legal AI primarily benefits lawyers and legal professionals by allowing them to focus on more complex and high-value aspects of their work. Track Topic" [ref=f1225e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/legal-ai
+                    - link "Legal ai 49.5K Volume +5000% Growth The application of artificial intelligence technologies to the legal field involves using algorithms to learn the language and patterns in legal documents. This enables the recognition of key terms, phrases, and concepts, streamlining tasks such as document review, legal research, and contract analysis. Legal AI primarily benefits lawyers and legal professionals by allowing them to focus on more complex and high-value aspects of their work. Track Topic" [ref=f1225e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/legal-ai
+                      - generic [ref=f1225e680]:
+                        - generic [ref=f1225e681]:
+                          - generic [ref=f1225e683]: Legal ai
+                          - generic [ref=f1225e686]:
+                            - generic [ref=f1225e687]:
+                              - generic [ref=f1225e688]: 49.5K
+                              - generic [ref=f1225e689]: Volume
+                            - generic [ref=f1225e690]:
+                              - generic [ref=f1225e691]: +5000%
+                              - generic [ref=f1225e692]: Growth
+                        - generic [ref=f1225e696]:
+                          - generic [ref=f1225e697]: The application of artificial intelligence technologies to the legal field involves using algorithms to learn the language and patterns in legal documents. This enables the recognition of key terms, phrases, and concepts, streamlining tasks such as document review, legal research, and contract analysis. Legal AI primarily benefits lawyers and legal professionals by allowing them to focus on more complex and high-value aspects of their work.
+                          - generic [ref=f1225e701]: Track Topic
+                  - link "Pretexting 90.5K Volume +25% Growth Form of social engineering where an individual lies to obtain privileged data. The pretexter creates a fabricated scenario to engage the target and extract information, often used in identity theft, fraud, and other malicious activities. This technique primarily targets individuals or organizations with valuable or sensitive information. Track Topic" [ref=f1225e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pretexting
+                    - link "Pretexting 90.5K Volume +25% Growth Form of social engineering where an individual lies to obtain privileged data. The pretexter creates a fabricated scenario to engage the target and extract information, often used in identity theft, fraud, and other malicious activities. This technique primarily targets individuals or organizations with valuable or sensitive information. Track Topic" [ref=f1225e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pretexting
+                      - generic [ref=f1225e705]:
+                        - generic [ref=f1225e706]:
+                          - generic [ref=f1225e708]: Pretexting
+                          - generic [ref=f1225e711]:
+                            - generic [ref=f1225e712]:
+                              - generic [ref=f1225e713]: 90.5K
+                              - generic [ref=f1225e714]: Volume
+                            - generic [ref=f1225e715]:
+                              - generic [ref=f1225e716]: +25%
+                              - generic [ref=f1225e717]: Growth
+                        - generic [ref=f1225e721]:
+                          - generic [ref=f1225e722]: Form of social engineering where an individual lies to obtain privileged data. The pretexter creates a fabricated scenario to engage the target and extract information, often used in identity theft, fraud, and other malicious activities. This technique primarily targets individuals or organizations with valuable or sensitive information.
+                          - generic [ref=f1225e726]: Track Topic
+                  - link "Victim blaming 22.2K Volume +74% Growth Victim blaming occurs when the victim of a crime or wrongful act is held entirely or partially responsible for the harm that befell them. This phenomenon is common in cases of sexual assault, domestic violence, and other forms of abuse, often manifesting through questioning the victim's actions, behavior, or choices. Victim blaming can have severe psychological effects on the victim, including feelings of shame, guilt, and isolation, and can discourage other victims from coming forward and seeking help. Track Topic" [ref=f1225e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/victim-blaming
+                    - link "Victim blaming 22.2K Volume +74% Growth Victim blaming occurs when the victim of a crime or wrongful act is held entirely or partially responsible for the harm that befell them. This phenomenon is common in cases of sexual assault, domestic violence, and other forms of abuse, often manifesting through questioning the victim's actions, behavior, or choices. Victim blaming can have severe psychological effects on the victim, including feelings of shame, guilt, and isolation, and can discourage other victims from coming forward and seeking help. Track Topic" [ref=f1225e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/victim-blaming
+                      - generic [ref=f1225e730]:
+                        - generic [ref=f1225e731]:
+                          - generic [ref=f1225e733]: Victim blaming
+                          - generic [ref=f1225e736]:
+                            - generic [ref=f1225e737]:
+                              - generic [ref=f1225e738]: 22.2K
+                              - generic [ref=f1225e739]: Volume
+                            - generic [ref=f1225e740]:
+                              - generic [ref=f1225e741]: +74%
+                              - generic [ref=f1225e742]: Growth
+                        - generic [ref=f1225e746]:
+                          - generic [ref=f1225e747]: Victim blaming occurs when the victim of a crime or wrongful act is held entirely or partially responsible for the harm that befell them. This phenomenon is common in cases of sexual assault, domestic violence, and other forms of abuse, often manifesting through questioning the victim's actions, behavior, or choices. Victim blaming can have severe psychological effects on the victim, including feelings of shame, guilt, and isolation, and can discourage other victims from coming forward and seeking help.
+                          - generic [ref=f1225e751]: Track Topic
+                  - link "Thcp vape 17K Volume +5600% Growth THCP vapes are products that contain Tetrahydrocannabiphorol, a potent cannabinoid known for its high affinity to CB1 receptors in the endocannabinoid system. These vapes deliver THCP through inhalation, providing rapid and intense effects, which differentiates them from other cannabinoid products. THCP vapes are primarily targeted at experienced cannabis users seeking potent effects and should be used with caution due to their strength and varying legal status. Track Topic" [ref=f1225e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/thcp-vape
+                    - link "Thcp vape 17K Volume +5600% Growth THCP vapes are products that contain Tetrahydrocannabiphorol, a potent cannabinoid known for its high affinity to CB1 receptors in the endocannabinoid system. These vapes deliver THCP through inhalation, providing rapid and intense effects, which differentiates them from other cannabinoid products. THCP vapes are primarily targeted at experienced cannabis users seeking potent effects and should be used with caution due to their strength and varying legal status. Track Topic" [ref=f1225e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/thcp-vape
+                      - generic [ref=f1225e755]:
+                        - generic [ref=f1225e756]:
+                          - generic [ref=f1225e758]: Thcp vape
+                          - generic [ref=f1225e761]:
+                            - generic [ref=f1225e762]:
+                              - generic [ref=f1225e763]: 17K
+                              - generic [ref=f1225e764]: Volume
+                            - generic [ref=f1225e765]:
+                              - generic [ref=f1225e766]: +5600%
+                              - generic [ref=f1225e767]: Growth
+                        - generic [ref=f1225e771]:
+                          - generic [ref=f1225e772]: THCP vapes are products that contain Tetrahydrocannabiphorol, a potent cannabinoid known for its high affinity to CB1 receptors in the endocannabinoid system. These vapes deliver THCP through inhalation, providing rapid and intense effects, which differentiates them from other cannabinoid products. THCP vapes are primarily targeted at experienced cannabis users seeking potent effects and should be used with caution due to their strength and varying legal status.
+                          - generic [ref=f1225e776]: Track Topic
+                  - link "Banking kyc 9.9K Volume +83% Growth Know Your Customer (KYC) is a process used by banks and financial institutions to verify the identity of their clients. This process aims to prevent financial crimes such as money laundering, fraud, and financing of terrorism by collecting and verifying documents like proof of identity, proof of address, and financial information. KYC primarily benefits banks and regulatory authorities by ensuring compliance with legal requirements and maintaining the integrity of the financial system. Track Topic" [ref=f1225e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/banking-kyc
+                    - link "Banking kyc 9.9K Volume +83% Growth Know Your Customer (KYC) is a process used by banks and financial institutions to verify the identity of their clients. This process aims to prevent financial crimes such as money laundering, fraud, and financing of terrorism by collecting and verifying documents like proof of identity, proof of address, and financial information. KYC primarily benefits banks and regulatory authorities by ensuring compliance with legal requirements and maintaining the integrity of the financial system. Track Topic" [ref=f1225e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/banking-kyc
+                      - generic [ref=f1225e780]:
+                        - generic [ref=f1225e781]:
+                          - generic [ref=f1225e783]: Banking kyc
+                          - generic [ref=f1225e786]:
+                            - generic [ref=f1225e787]:
+                              - generic [ref=f1225e788]: 9.9K
+                              - generic [ref=f1225e789]: Volume
+                            - generic [ref=f1225e790]:
+                              - generic [ref=f1225e791]: +83%
+                              - generic [ref=f1225e792]: Growth
+                        - generic [ref=f1225e796]:
+                          - generic [ref=f1225e797]: Know Your Customer (KYC) is a process used by banks and financial institutions to verify the identity of their clients. This process aims to prevent financial crimes such as money laundering, fraud, and financing of terrorism by collecting and verifying documents like proof of identity, proof of address, and financial information. KYC primarily benefits banks and regulatory authorities by ensuring compliance with legal requirements and maintaining the integrity of the financial system.
+                          - generic [ref=f1225e801]: Track Topic
+                  - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f1225e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                    - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f1225e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                      - generic [ref=f1225e805]:
+                        - generic [ref=f1225e806]:
+                          - generic [ref=f1225e808]: Enterprise Forensics
+                          - generic [ref=f1225e811]:
+                            - generic [ref=f1225e812]:
+                              - generic [ref=f1225e813]: "20"
+                              - generic [ref=f1225e814]: Volume
+                            - generic [ref=f1225e815]:
+                              - generic [ref=f1225e816]: +3600%
+                              - generic [ref=f1225e817]: Growth
+                        - generic [ref=f1225e821]:
+                          - generic [ref=f1225e822]: Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively.
+                          - generic [ref=f1225e826]: Track Topic
+                  - link "Thc gummies 1.3K Volume +125% Growth Edible candies infused with tetrahydrocannabinol (THC), the psychoactive component of cannabis. These gummies come in various dosages and flavors, offering a discreet and convenient way to consume THC, with effects that can take up to 2 hours to set in and last for several hours. THC gummies are primarily targeted at adults seeking the psychoactive effects of cannabis in an edible form, but their legality varies by location. Track Topic" [ref=f1225e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/thc-gummies
+                    - link "Thc gummies 1.3K Volume +125% Growth Edible candies infused with tetrahydrocannabinol (THC), the psychoactive component of cannabis. These gummies come in various dosages and flavors, offering a discreet and convenient way to consume THC, with effects that can take up to 2 hours to set in and last for several hours. THC gummies are primarily targeted at adults seeking the psychoactive effects of cannabis in an edible form, but their legality varies by location. Track Topic" [ref=f1225e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/thc-gummies
+                      - generic [ref=f1225e830]:
+                        - generic [ref=f1225e831]:
+                          - generic [ref=f1225e833]: Thc gummies
+                          - generic [ref=f1225e836]:
+                            - generic [ref=f1225e837]:
+                              - generic [ref=f1225e838]: 1.3K
+                              - generic [ref=f1225e839]: Volume
+                            - generic [ref=f1225e840]:
+                              - generic [ref=f1225e841]: +125%
+                              - generic [ref=f1225e842]: Growth
+                        - generic [ref=f1225e846]:
+                          - generic [ref=f1225e847]: Edible candies infused with tetrahydrocannabinol (THC), the psychoactive component of cannabis. These gummies come in various dosages and flavors, offering a discreet and convenient way to consume THC, with effects that can take up to 2 hours to set in and last for several hours. THC gummies are primarily targeted at adults seeking the psychoactive effects of cannabis in an edible form, but their legality varies by location.
+                          - generic [ref=f1225e851]: Track Topic
+                  - link "Cbdc 74K Volume +82% Growth Digital forms of a country's official currency, issued and regulated by the nation's central bank. They aim to combine the efficiency and convenience of digital payments with the security and trust associated with central bank-issued money, and can be categorized into retail CBDCs for general public use and wholesale CBDCs for financial institutions. CBDCs are primarily targeted at enhancing financial inclusion, reducing transaction costs, and improving payment system efficiency. Track Topic" [ref=f1225e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cbdc
+                    - link "Cbdc 74K Volume +82% Growth Digital forms of a country's official currency, issued and regulated by the nation's central bank. They aim to combine the efficiency and convenience of digital payments with the security and trust associated with central bank-issued money, and can be categorized into retail CBDCs for general public use and wholesale CBDCs for financial institutions. CBDCs are primarily targeted at enhancing financial inclusion, reducing transaction costs, and improving payment system efficiency. Track Topic" [ref=f1225e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cbdc
+                      - generic [ref=f1225e855]:
+                        - generic [ref=f1225e856]:
+                          - generic [ref=f1225e858]: Cbdc
+                          - generic [ref=f1225e861]:
+                            - generic [ref=f1225e862]:
+                              - generic [ref=f1225e863]: 74K
+                              - generic [ref=f1225e864]: Volume
+                            - generic [ref=f1225e865]:
+                              - generic [ref=f1225e866]: +82%
+                              - generic [ref=f1225e867]: Growth
+                        - generic [ref=f1225e871]:
+                          - generic [ref=f1225e872]: Digital forms of a country's official currency, issued and regulated by the nation's central bank. They aim to combine the efficiency and convenience of digital payments with the security and trust associated with central bank-issued money, and can be categorized into retail CBDCs for general public use and wholesale CBDCs for financial institutions. CBDCs are primarily targeted at enhancing financial inclusion, reducing transaction costs, and improving payment system efficiency.
+                          - generic [ref=f1225e876]: Track Topic
+                  - link "Eviction 246K Volume +12% Growth Legal process by which a landlord removes a tenant from rental property. This process typically occurs when the tenant has violated the terms of the lease agreement, such as by failing to pay rent, causing significant damage to the property, or engaging in illegal activities on the premises. The specific procedures and laws governing eviction can vary by jurisdiction, but generally, the process involves a notice to quit, filing an eviction lawsuit, a court hearing, an eviction order, and enforcement by law enforcement officers. Track Topic" [ref=f1225e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/eviction
+                    - link "Eviction 246K Volume +12% Growth Legal process by which a landlord removes a tenant from rental property. This process typically occurs when the tenant has violated the terms of the lease agreement, such as by failing to pay rent, causing significant damage to the property, or engaging in illegal activities on the premises. The specific procedures and laws governing eviction can vary by jurisdiction, but generally, the process involves a notice to quit, filing an eviction lawsuit, a court hearing, an eviction order, and enforcement by law enforcement officers. Track Topic" [ref=f1225e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/eviction
+                      - generic [ref=f1225e880]:
+                        - generic [ref=f1225e881]:
+                          - generic [ref=f1225e883]: Eviction
+                          - generic [ref=f1225e886]:
+                            - generic [ref=f1225e887]:
+                              - generic [ref=f1225e888]: 246K
+                              - generic [ref=f1225e889]: Volume
+                            - generic [ref=f1225e890]:
+                              - generic [ref=f1225e891]: +12%
+                              - generic [ref=f1225e892]: Growth
+                        - generic [ref=f1225e896]:
+                          - generic [ref=f1225e897]: Legal process by which a landlord removes a tenant from rental property. This process typically occurs when the tenant has violated the terms of the lease agreement, such as by failing to pay rent, causing significant damage to the property, or engaging in illegal activities on the premises. The specific procedures and laws governing eviction can vary by jurisdiction, but generally, the process involves a notice to quit, filing an eviction lawsuit, a court hearing, an eviction order, and enforcement by law enforcement officers.
+                          - generic [ref=f1225e901]: Track Topic
+                  - link "kyc 246K Volume +222% Growth Know Your Customer (KYC) is a process used by businesses, particularly financial institutions, to verify the identity of their clients. This process aims to prevent fraud, money laundering, and other illegal activities by collecting and verifying personal information such as name, address, date of birth, and identification documents. KYC procedures are essential for maintaining the integrity of financial systems and ensuring regulatory compliance, primarily benefiting financial institutions and their customers. Track Topic" [ref=f1225e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kyc
+                    - link "kyc 246K Volume +222% Growth Know Your Customer (KYC) is a process used by businesses, particularly financial institutions, to verify the identity of their clients. This process aims to prevent fraud, money laundering, and other illegal activities by collecting and verifying personal information such as name, address, date of birth, and identification documents. KYC procedures are essential for maintaining the integrity of financial systems and ensuring regulatory compliance, primarily benefiting financial institutions and their customers. Track Topic" [ref=f1225e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kyc
+                      - generic [ref=f1225e905]:
+                        - generic [ref=f1225e906]:
+                          - generic [ref=f1225e908]: kyc
+                          - generic [ref=f1225e911]:
+                            - generic [ref=f1225e912]:
+                              - generic [ref=f1225e913]: 246K
+                              - generic [ref=f1225e914]: Volume
+                            - generic [ref=f1225e915]:
+                              - generic [ref=f1225e916]: +222%
+                              - generic [ref=f1225e917]: Growth
+                        - generic [ref=f1225e921]:
+                          - generic [ref=f1225e922]: Know Your Customer (KYC) is a process used by businesses, particularly financial institutions, to verify the identity of their clients. This process aims to prevent fraud, money laundering, and other illegal activities by collecting and verifying personal information such as name, address, date of birth, and identification documents. KYC procedures are essential for maintaining the integrity of financial systems and ensuring regulatory compliance, primarily benefiting financial institutions and their customers.
+                          - generic [ref=f1225e926]: Track Topic
+                  - link "Creditors' rights 480 Volume +107% Growth Legal protections and remedies available to creditors to collect debts owed to them by debtors. These rights can include filing lawsuits, garnishing wages, levying bank accounts, placing liens on property, repossession, and foreclosure, depending on the jurisdiction. Creditors' rights are designed to ensure that creditors can recover debts while balancing protections for debtors against abusive or unfair collection practices. Track Topic" [ref=f1225e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/creditors-rights
+                    - link "Creditors' rights 480 Volume +107% Growth Legal protections and remedies available to creditors to collect debts owed to them by debtors. These rights can include filing lawsuits, garnishing wages, levying bank accounts, placing liens on property, repossession, and foreclosure, depending on the jurisdiction. Creditors' rights are designed to ensure that creditors can recover debts while balancing protections for debtors against abusive or unfair collection practices. Track Topic" [ref=f1225e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/creditors-rights
+                      - generic [ref=f1225e930]:
+                        - generic [ref=f1225e931]:
+                          - generic [ref=f1225e933]: Creditors' rights
+                          - generic [ref=f1225e936]:
+                            - generic [ref=f1225e937]:
+                              - generic [ref=f1225e938]: "480"
+                              - generic [ref=f1225e939]: Volume
+                            - generic [ref=f1225e940]:
+                              - generic [ref=f1225e941]: +107%
+                              - generic [ref=f1225e942]: Growth
+                        - generic [ref=f1225e946]:
+                          - generic [ref=f1225e947]: Legal protections and remedies available to creditors to collect debts owed to them by debtors. These rights can include filing lawsuits, garnishing wages, levying bank accounts, placing liens on property, repossession, and foreclosure, depending on the jurisdiction. Creditors' rights are designed to ensure that creditors can recover debts while balancing protections for debtors against abusive or unfair collection practices.
+                          - generic [ref=f1225e951]: Track Topic
+                  - link "Social justice 49.5K Volume +100% Growth Concept that refers to the fair and just relationship between individuals and society, based on principles of equality, human rights, and fairness. It aims to address and rectify inequalities in various aspects of society, including economic, social, and political spheres, ensuring equal access to resources and opportunities for all individuals. Social justice primarily benefits marginalized and disadvantaged groups by advocating for policies and practices that promote fairness and inclusivity. Track Topic" [ref=f1225e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/social-justice
+                    - link "Social justice 49.5K Volume +100% Growth Concept that refers to the fair and just relationship between individuals and society, based on principles of equality, human rights, and fairness. It aims to address and rectify inequalities in various aspects of society, including economic, social, and political spheres, ensuring equal access to resources and opportunities for all individuals. Social justice primarily benefits marginalized and disadvantaged groups by advocating for policies and practices that promote fairness and inclusivity. Track Topic" [ref=f1225e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/social-justice
+                      - generic [ref=f1225e955]:
+                        - generic [ref=f1225e956]:
+                          - generic [ref=f1225e958]: Social justice
+                          - generic [ref=f1225e961]:
+                            - generic [ref=f1225e962]:
+                              - generic [ref=f1225e963]: 49.5K
+                              - generic [ref=f1225e964]: Volume
+                            - generic [ref=f1225e965]:
+                              - generic [ref=f1225e966]: +100%
+                              - generic [ref=f1225e967]: Growth
+                        - generic [ref=f1225e971]:
+                          - generic [ref=f1225e972]: Concept that refers to the fair and just relationship between individuals and society, based on principles of equality, human rights, and fairness. It aims to address and rectify inequalities in various aspects of society, including economic, social, and political spheres, ensuring equal access to resources and opportunities for all individuals. Social justice primarily benefits marginalized and disadvantaged groups by advocating for policies and practices that promote fairness and inclusivity.
+                          - generic [ref=f1225e976]: Track Topic
+                  - link "lienholder 18.1K Volume +80% Growth A person or entity that has a legal right or interest in another's property due to a loan or financial obligation. This right, known as a lien, allows the lienholder to take possession of the property if the borrower defaults on the loan. Lienholders can be banks, financial institutions, or individuals, and they have specific rights and responsibilities related to the lien. Track Topic" [ref=f1225e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lienholder
+                    - link "lienholder 18.1K Volume +80% Growth A person or entity that has a legal right or interest in another's property due to a loan or financial obligation. This right, known as a lien, allows the lienholder to take possession of the property if the borrower defaults on the loan. Lienholders can be banks, financial institutions, or individuals, and they have specific rights and responsibilities related to the lien. Track Topic" [ref=f1225e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lienholder
+                      - generic [ref=f1225e980]:
+                        - generic [ref=f1225e981]:
+                          - generic [ref=f1225e983]: lienholder
+                          - generic [ref=f1225e986]:
+                            - generic [ref=f1225e987]:
+                              - generic [ref=f1225e988]: 18.1K
+                              - generic [ref=f1225e989]: Volume
+                            - generic [ref=f1225e990]:
+                              - generic [ref=f1225e991]: +80%
+                              - generic [ref=f1225e992]: Growth
+                        - generic [ref=f1225e996]:
+                          - generic [ref=f1225e997]: A person or entity that has a legal right or interest in another's property due to a loan or financial obligation. This right, known as a lien, allows the lienholder to take possession of the property if the borrower defaults on the loan. Lienholders can be banks, financial institutions, or individuals, and they have specific rights and responsibilities related to the lien.
+                          - generic [ref=f1225e1001]: Track Topic
+                - generic [ref=f1225e1003]:
+                  - generic [ref=f1225e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f1225e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/legal-regular-topics-by-discovered-date?page=2&brands=false
+                  - link [ref=f1225e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/legal-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f1225e1007]
+              - contentinfo [ref=f1225e1009]:
+                - paragraph [ref=f1225e1010]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1224e39]:
+          - list "유용한 링크" [ref=f1224e41]:
+            - listitem [ref=f1224e42]:
+              - link "쿠키 설정" [ref=f1224e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1224e44]:
+              - link "법률 정보" [ref=f1224e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1224e46]:
+              - link "문의하기" [ref=f1224e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1224e48] [cursor=pointer]
+        - contentinfo [ref=f1224e53]:
+          - generic [ref=f1224e54]:
+            - generic [ref=f1224e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1224e56]
+              - paragraph [ref=f1224e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1224e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1224e59]:
+              - generic [ref=f1224e60]:
+                - paragraph [ref=f1224e61]: Semrush
+                - list [ref=f1224e62]:
+                  - listitem [ref=f1224e63]:
+                    - link "Semrush One" [ref=f1224e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1224e65]:
+                    - link "기능" [ref=f1224e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1224e67]:
+                    - link "가격" [ref=f1224e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1224e69]:
+                    - link "Semrush 비교" [ref=f1224e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1224e71]:
+                    - link "성공사례" [ref=f1224e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1224e73]:
+                    - link "통계 자료 및 수치" [ref=f1224e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1224e75]:
+                    - link "제휴 프로그램" [ref=f1224e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1224e77]:
+                - paragraph [ref=f1224e78]: 추가 도구
+                - list [ref=f1224e79]:
+                  - listitem [ref=f1224e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1224e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1224e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1224e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1224e84]:
+                    - link "엔터프라이즈 SI" [ref=f1224e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1224e86]:
+                    - link "Insights24" [ref=f1224e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1224e88]:
+                    - link "Mfour" [ref=f1224e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1224e90]:
+                    - link "App Center" [ref=f1224e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1224e92]:
+                    - link "상위 웹사이트" [ref=f1224e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1224e94]:
+                    - link "무료 도구" [ref=f1224e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1224e96]:
+                    - link "Sensor" [ref=f1224e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1224e98]:
+                - paragraph [ref=f1224e99]: 회사
+                - list [ref=f1224e100]:
+                  - listitem [ref=f1224e101]:
+                    - link "회사 정보" [ref=f1224e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1224e103]:
+                    - link "뉴스" [ref=f1224e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1224e105]:
+                    - link "지원 가능 직무" [ref=f1224e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1224e107]:
+                    - link "파트너" [ref=f1224e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1224e109]:
+                    - link "Semrush Select" [ref=f1224e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1224e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1224e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1224e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1224e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1224e115]:
+                    - link "문의하기" [ref=f1224e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1224e117]:
+                - generic [ref=f1224e118]:
+                  - paragraph [ref=f1224e119]: 지원
+                  - list [ref=f1224e120]:
+                    - listitem [ref=f1224e121]:
+                      - link "지식 베이스" [ref=f1224e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1224e123]:
+                      - link "아카데미" [ref=f1224e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1224e125]:
+                      - link "Semrush API" [ref=f1224e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1224e127]:
+                  - paragraph [ref=f1224e128]: 업계 뉴스
+                  - list [ref=f1224e129]:
+                    - listitem [ref=f1224e130]:
+                      - link "Semrush 블로그" [ref=f1224e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1224e132]:
+                      - link "웨비나" [ref=f1224e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1224e134]:
+                      - link "앰배서더 프로그램" [ref=f1224e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1224e136]:
+              - list [ref=f1224e137]:
+                - listitem [ref=f1224e138]:
+                  - link "Semrush linkedin" [ref=f1224e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1224e140]:
+                  - link "Semrush instagram" [ref=f1224e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1224e142]:
+                  - link "Semrush tiktok" [ref=f1224e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1224e144]:
+                  - link "Semrush youtube" [ref=f1224e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1224e146]:
+                  - link "Semrush facebook" [ref=f1224e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1224e148]:
+                  - link "Semrush twitter" [ref=f1224e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1224e150]:
+                - link "Adobe" [ref=f1224e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1224e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1224e154]:
+              - listitem [ref=f1224e155]:
+                - link "개인정보처리방침" [ref=f1224e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1224e157]:
+                - link "서비스 약관" [ref=f1224e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1224e159]:
+                - link "쿠키 설정" [ref=f1224e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1224e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1224e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1224e165] [cursor=pointer]:
+    - img [ref=f1224e167]
+    - generic:
+      - img

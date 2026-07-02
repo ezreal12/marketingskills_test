@@ -1,0 +1,1067 @@
+- generic [active] [ref=f2916e1]:
+  - generic [ref=f2916e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2916e4]
+    - generic [ref=f2916e5]:
+      - main [ref=f2916e6]:
+        - generic [ref=f2916e8]:
+          - generic [ref=f2916e10]:
+            - generic [ref=f2916e11]:
+              - link "Go to Semrush home" [ref=f2916e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2916e13]
+              - navigation [ref=f2916e15]:
+                - link "My apps" [ref=f2916e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2916e18]: My apps
+                - link "Store" [ref=f2916e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2916e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2916e22]:
+              - link "Exploding Topics" [ref=f2916e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2916e25]: Exploding Topics
+            - generic [ref=f2916e26]:
+              - link "User manual" [ref=f2916e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2916e28]:
+                  - img
+                  - generic [ref=f2916e29]: User manual
+              - button "Send feedback" [ref=f2916e30] [cursor=pointer]:
+                - generic [ref=f2916e31]:
+                  - img
+                  - generic [ref=f2916e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2916e33] [cursor=pointer]:
+                - img [ref=f2916e35]
+          - iframe [ref=f2916e38]:
+            - generic [ref=f2917e81]:
+              - generic [ref=f2917e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2917e83]:
+                  - link [ref=f2917e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2917e85]
+                  - link "Dashboard" [ref=f2917e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2917e105]
+                    - generic [ref=f2917e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2917e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2917e112]
+                    - generic [ref=f2917e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2917e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2917e123]
+                    - generic [ref=f2917e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2917e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2917e131]
+                    - generic [ref=f2917e135]: TikTok Insights
+                    - generic [ref=f2917e136]: BETA
+                  - link "Trend Analysis" [ref=f2917e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2917e139]
+                    - generic [ref=f2917e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2917e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2917e146]
+                    - generic [ref=f2917e149]: Trending Startups
+                    - img [ref=f2917e150]
+                  - link "Trending Products" [ref=f2917e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2917e154]
+                    - generic [ref=f2917e161]: Trending Products
+                  - link "Meta Trends" [ref=f2917e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2917e164]
+                    - generic [ref=f2917e168]: Meta Trends
+                  - link "Reports Library" [ref=f2917e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2917e171]
+                    - generic [ref=f2917e178]: Reports Library
+                  - link "API Access" [ref=f2917e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2917e181]
+                    - generic [ref=f2917e185]: API Access
+              - generic [ref=f2917e186]:
+                - generic [ref=f2917e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f2917e189] [cursor=pointer]:
+                    - img [ref=f2917e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f2917e196]:
+                  - generic [ref=f2917e197]:
+                    - generic [ref=f2917e198]: TIMEFRAME
+                    - generic [ref=f2917e200] [cursor=pointer]:
+                      - generic [ref=f2917e201]: 5 years
+                      - img [ref=f2917e202]
+                  - generic [ref=f2917e204]:
+                    - generic [ref=f2917e205]: category
+                    - generic [ref=f2917e207] [cursor=pointer]:
+                      - generic [ref=f2917e208]: All
+                      - img [ref=f2917e209]
+                  - generic [ref=f2917e211]:
+                    - generic [ref=f2917e212]: Growth
+                    - generic [ref=f2917e214] [cursor=pointer]:
+                      - generic [ref=f2917e215]: all
+                      - img [ref=f2917e216]
+                  - generic [ref=f2917e218]:
+                    - generic [ref=f2917e219]: Volume
+                    - generic [ref=f2917e221] [cursor=pointer]:
+                      - generic [ref=f2917e222]: all
+                      - img [ref=f2917e223]
+                  - generic [ref=f2917e225]:
+                    - generic [ref=f2917e226]: TOTAL FUNDING
+                    - generic [ref=f2917e228] [cursor=pointer]:
+                      - generic [ref=f2917e229]: Over $100M
+                      - img [ref=f2917e230]
+                  - generic [ref=f2917e232]:
+                    - generic [ref=f2917e233]: LATEST ROUND
+                    - generic [ref=f2917e235] [cursor=pointer]:
+                      - generic [ref=f2917e236]: all
+                      - img [ref=f2917e237]
+                  - generic [ref=f2917e239]:
+                    - generic [ref=f2917e240]: NO. EMPLOYEES
+                    - generic [ref=f2917e242] [cursor=pointer]:
+                      - generic [ref=f2917e243]: all
+                      - img [ref=f2917e244]
+                  - generic [ref=f2917e246]:
+                    - generic [ref=f2917e247]: LOCATION
+                    - generic [ref=f2917e249] [cursor=pointer]:
+                      - generic [ref=f2917e250]: all
+                      - img [ref=f2917e251]
+                - generic [ref=f2917e253]:
+                  - table [ref=f2917e254] [cursor=pointer]:
+                    - rowgroup [ref=f2917e255]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f2917e256]:
+                        - columnheader "Company Name" [ref=f2917e257]:
+                          - generic [ref=f2917e258]:
+                            - generic [ref=f2917e260]: Company Name
+                            - img [ref=f2917e262]
+                        - columnheader "Growth" [ref=f2917e264]:
+                          - generic [ref=f2917e265]:
+                            - generic [ref=f2917e267]: Growth
+                            - img [ref=f2917e270]
+                            - img [ref=f2917e273]
+                        - columnheader "Volume" [ref=f2917e275]:
+                          - generic [ref=f2917e276]:
+                            - generic [ref=f2917e278]: Volume
+                            - img [ref=f2917e281]
+                            - img [ref=f2917e284]
+                        - columnheader "Total Funding" [ref=f2917e286]:
+                          - generic [ref=f2917e287]:
+                            - generic [ref=f2917e289]: Total Funding
+                            - img [ref=f2917e291]
+                        - columnheader "Latest Round" [ref=f2917e293]:
+                          - generic [ref=f2917e294]:
+                            - generic [ref=f2917e296]: Latest Round
+                            - img [ref=f2917e298]
+                        - columnheader "No. Employees" [ref=f2917e300]:
+                          - generic [ref=f2917e301]:
+                            - generic [ref=f2917e303]: No. Employees
+                            - img [ref=f2917e305]
+                        - columnheader "Categories" [ref=f2917e307]
+                    - rowgroup [ref=f2917e308]:
+                      - row "Iflytek A Chinese technology company specializing in artificial intelligence and speech technology, known for its advancements in voice recognition and natural language processing. The company differentiates itself through its innovative AI solutions that enhance communication and interaction across various platforms, providing significant contributions to the fields of education, healthcare, and smart city development. Its products and services primarily target businesses and institutions seeking advanced AI-driven communication tools and solutions. +2700% 33.1K $21B Public 1001-5000 Technology Artificial Intelligence Productivity" [ref=f2917e309]:
+                        - cell "Iflytek A Chinese technology company specializing in artificial intelligence and speech technology, known for its advancements in voice recognition and natural language processing. The company differentiates itself through its innovative AI solutions that enhance communication and interaction across various platforms, providing significant contributions to the fields of education, healthcare, and smart city development. Its products and services primarily target businesses and institutions seeking advanced AI-driven communication tools and solutions." [ref=f2917e310]:
+                          - generic [ref=f2917e311]:
+                            - img [ref=f2917e313]
+                            - generic [ref=f2917e314]:
+                              - generic [ref=f2917e315]: Iflytek
+                              - generic [ref=f2917e316]: A Chinese technology company specializing in artificial intelligence and speech technology, known for its advancements in voice recognition and natural language processing. The company differentiates itself through its innovative AI solutions that enhance communication and interaction across various platforms, providing significant contributions to the fields of education, healthcare, and smart city development. Its products and services primarily target businesses and institutions seeking advanced AI-driven communication tools and solutions.
+                        - cell "+2700%" [ref=f2917e317]:
+                          - generic [ref=f2917e319]: +2700%
+                        - cell "33.1K" [ref=f2917e322]:
+                          - generic [ref=f2917e323]: 33.1K
+                        - cell "$21B" [ref=f2917e324]:
+                          - generic [ref=f2917e325]: $21B
+                        - cell "Public" [ref=f2917e326]:
+                          - generic [ref=f2917e327]: Public
+                        - cell "1001-5000" [ref=f2917e328]:
+                          - generic [ref=f2917e329]: 1001-5000
+                        - cell "Technology Artificial Intelligence Productivity" [ref=f2917e330]:
+                          - generic [ref=f2917e331]:
+                            - text: Technology
+                            - text: Artificial Intelligence
+                            - text: Productivity
+                          - link [ref=f2917e332]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/iflytek
+                      - row "ImmunityBio Biotechnology company specializing in the development of novel immunotherapies for advanced cancers and infectious diseases. ImmunityBio differentiates itself with key products such as the IL-15 superagonist Anktiva (N-803), engineered NK-92® cell-based therapies, and next-generation adenovirus-vectored anti-cancer vaccines, which aim to enhance the immune system's ability to combat serious diseases. The company's primary target demographic includes patients suffering from advanced cancers and infectious diseases, as well as healthcare providers seeking innovative treatment options. +386% 27.1K $389.7M Public 101-250 Business Health & Wellness Science" [ref=f2917e333]:
+                        - cell "ImmunityBio Biotechnology company specializing in the development of novel immunotherapies for advanced cancers and infectious diseases. ImmunityBio differentiates itself with key products such as the IL-15 superagonist Anktiva (N-803), engineered NK-92® cell-based therapies, and next-generation adenovirus-vectored anti-cancer vaccines, which aim to enhance the immune system's ability to combat serious diseases. The company's primary target demographic includes patients suffering from advanced cancers and infectious diseases, as well as healthcare providers seeking innovative treatment options." [ref=f2917e334]:
+                          - generic [ref=f2917e335]:
+                            - img [ref=f2917e337]
+                            - generic [ref=f2917e338]:
+                              - generic [ref=f2917e339]: ImmunityBio
+                              - generic [ref=f2917e340]: Biotechnology company specializing in the development of novel immunotherapies for advanced cancers and infectious diseases. ImmunityBio differentiates itself with key products such as the IL-15 superagonist Anktiva (N-803), engineered NK-92® cell-based therapies, and next-generation adenovirus-vectored anti-cancer vaccines, which aim to enhance the immune system's ability to combat serious diseases. The company's primary target demographic includes patients suffering from advanced cancers and infectious diseases, as well as healthcare providers seeking innovative treatment options.
+                        - cell "+386%" [ref=f2917e341]:
+                          - generic [ref=f2917e343]: +386%
+                        - cell "27.1K" [ref=f2917e346]:
+                          - generic [ref=f2917e347]: 27.1K
+                        - cell "$389.7M" [ref=f2917e348]:
+                          - generic [ref=f2917e349]: $389.7M
+                        - cell "Public" [ref=f2917e350]:
+                          - generic [ref=f2917e351]: Public
+                        - cell "101-250" [ref=f2917e352]:
+                          - generic [ref=f2917e353]: 101-250
+                        - cell "Business Health & Wellness Science" [ref=f2917e354]:
+                          - generic [ref=f2917e355]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Science
+                          - link [ref=f2917e356]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/immunitybio
+                      - row "Immuta Company specializing in data security solutions for cloud environments. Immuta provides tools that enable organizations to protect their data while ensuring secure and compliant access, differentiating itself with advanced data governance and privacy controls. The primary target demographic includes enterprises and organizations that handle sensitive data and require robust security and compliance measures. +96% 3.6K $258.2M Series E 251-500 Business Technology Software" [ref=f2917e357]:
+                        - cell "Immuta Company specializing in data security solutions for cloud environments. Immuta provides tools that enable organizations to protect their data while ensuring secure and compliant access, differentiating itself with advanced data governance and privacy controls. The primary target demographic includes enterprises and organizations that handle sensitive data and require robust security and compliance measures." [ref=f2917e358]:
+                          - generic [ref=f2917e359]:
+                            - img [ref=f2917e361]
+                            - generic [ref=f2917e362]:
+                              - generic [ref=f2917e363]: Immuta
+                              - generic [ref=f2917e364]: Company specializing in data security solutions for cloud environments. Immuta provides tools that enable organizations to protect their data while ensuring secure and compliant access, differentiating itself with advanced data governance and privacy controls. The primary target demographic includes enterprises and organizations that handle sensitive data and require robust security and compliance measures.
+                        - cell "+96%" [ref=f2917e365]:
+                          - generic [ref=f2917e367]: +96%
+                        - cell "3.6K" [ref=f2917e370]:
+                          - generic [ref=f2917e371]: 3.6K
+                        - cell "$258.2M" [ref=f2917e372]:
+                          - generic [ref=f2917e373]: $258.2M
+                        - cell "Series E" [ref=f2917e374]:
+                          - generic [ref=f2917e375]: Series E
+                        - cell "251-500" [ref=f2917e376]:
+                          - generic [ref=f2917e377]: 251-500
+                        - cell "Business Technology Software" [ref=f2917e378]:
+                          - generic [ref=f2917e379]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2917e380]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/immuta
+                      - row "Impetus Technologies A digital engineering company specializing in analytics, AI, and cloud solutions. Impetus Technologies differentiates itself by providing expert services that help enterprises achieve their transformation goals and drive innovation and growth. The company's offerings are primarily targeted at large enterprises seeking advanced technological solutions to enhance their business operations. +29% 12.1K $350M Private Equity 1001-5000 Business Technology Software" [ref=f2917e381]:
+                        - cell "Impetus Technologies A digital engineering company specializing in analytics, AI, and cloud solutions. Impetus Technologies differentiates itself by providing expert services that help enterprises achieve their transformation goals and drive innovation and growth. The company's offerings are primarily targeted at large enterprises seeking advanced technological solutions to enhance their business operations." [ref=f2917e382]:
+                          - generic [ref=f2917e383]:
+                            - img [ref=f2917e385]
+                            - generic [ref=f2917e386]:
+                              - generic [ref=f2917e387]: Impetus Technologies
+                              - generic [ref=f2917e388]: A digital engineering company specializing in analytics, AI, and cloud solutions. Impetus Technologies differentiates itself by providing expert services that help enterprises achieve their transformation goals and drive innovation and growth. The company's offerings are primarily targeted at large enterprises seeking advanced technological solutions to enhance their business operations.
+                        - cell "+29%" [ref=f2917e389]:
+                          - generic [ref=f2917e391]: +29%
+                        - cell "12.1K" [ref=f2917e394]:
+                          - generic [ref=f2917e395]: 12.1K
+                        - cell "$350M" [ref=f2917e396]:
+                          - generic [ref=f2917e397]: $350M
+                        - cell "Private Equity" [ref=f2917e398]:
+                          - generic [ref=f2917e399]: Private Equity
+                        - cell "1001-5000" [ref=f2917e400]:
+                          - generic [ref=f2917e401]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2917e402]:
+                          - generic [ref=f2917e403]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2917e404]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/impetus-technologies
+                      - row "Impulse space Commercial space company based in California, specializing in in-space transportation services. Impulse Space differentiates itself with its flagship product, Helios, which is designed to facilitate efficient and reliable transportation in space. The company's services are primarily targeted at satellite operators and other space industry stakeholders seeking advanced transportation solutions. +733% 18.1K $525M - 251-500 Technology Science Startup" [ref=f2917e405]:
+                        - cell "Impulse space Commercial space company based in California, specializing in in-space transportation services. Impulse Space differentiates itself with its flagship product, Helios, which is designed to facilitate efficient and reliable transportation in space. The company's services are primarily targeted at satellite operators and other space industry stakeholders seeking advanced transportation solutions." [ref=f2917e406]:
+                          - generic [ref=f2917e407]:
+                            - img [ref=f2917e409]
+                            - generic [ref=f2917e410]:
+                              - generic [ref=f2917e411]: Impulse space
+                              - generic [ref=f2917e412]: Commercial space company based in California, specializing in in-space transportation services. Impulse Space differentiates itself with its flagship product, Helios, which is designed to facilitate efficient and reliable transportation in space. The company's services are primarily targeted at satellite operators and other space industry stakeholders seeking advanced transportation solutions.
+                        - cell "+733%" [ref=f2917e413]:
+                          - generic [ref=f2917e415]: +733%
+                        - cell "18.1K" [ref=f2917e418]:
+                          - generic [ref=f2917e419]: 18.1K
+                        - cell "$525M" [ref=f2917e420]:
+                          - generic [ref=f2917e421]: $525M
+                        - cell "-" [ref=f2917e422]:
+                          - generic [ref=f2917e423]: "-"
+                        - cell "251-500" [ref=f2917e424]:
+                          - generic [ref=f2917e425]: 251-500
+                        - cell "Technology Science Startup" [ref=f2917e426]:
+                          - generic [ref=f2917e427]:
+                            - text: Technology
+                            - text: Science
+                            - text: Startup
+                          - link [ref=f2917e428]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/impulse-space
+                      - row "Included Health Inc. Company that offers a unique combination of virtual care, navigation, and community-based healthcare services. Included Health Inc. aims to help organizations deliver a significantly improved healthcare experience to millions of people across the country by providing better treatment and care. The company's services are primarily targeted at organizations and their employees seeking comprehensive and accessible healthcare solutions. +2800% 0-100 $344M Series E 1001-5000 Business Technology Health & Wellness" [ref=f2917e429]:
+                        - cell "Included Health Inc. Company that offers a unique combination of virtual care, navigation, and community-based healthcare services. Included Health Inc. aims to help organizations deliver a significantly improved healthcare experience to millions of people across the country by providing better treatment and care. The company's services are primarily targeted at organizations and their employees seeking comprehensive and accessible healthcare solutions." [ref=f2917e430]:
+                          - generic [ref=f2917e431]:
+                            - img [ref=f2917e433]
+                            - generic [ref=f2917e434]:
+                              - generic [ref=f2917e435]: Included Health Inc.
+                              - generic [ref=f2917e436]: Company that offers a unique combination of virtual care, navigation, and community-based healthcare services. Included Health Inc. aims to help organizations deliver a significantly improved healthcare experience to millions of people across the country by providing better treatment and care. The company's services are primarily targeted at organizations and their employees seeking comprehensive and accessible healthcare solutions.
+                        - cell "+2800%" [ref=f2917e437]:
+                          - generic [ref=f2917e439]: +2800%
+                        - cell "0-100" [ref=f2917e442]:
+                          - generic [ref=f2917e443]: 0-100
+                        - cell "$344M" [ref=f2917e444]:
+                          - generic [ref=f2917e445]: $344M
+                        - cell "Series E" [ref=f2917e446]:
+                          - generic [ref=f2917e447]: Series E
+                        - cell "1001-5000" [ref=f2917e448]:
+                          - generic [ref=f2917e449]: 1001-5000
+                        - cell "Business Technology Health & Wellness" [ref=f2917e450]:
+                          - generic [ref=f2917e451]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2917e452]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/included-health-inc
+                      - row "indebted Indebted is a digital debt collection platform that redefines debt recovery by using customer-centric communication and personalized payment options. It leverages technology and data-driven insights to create respectful, transparent, and effective ways for consumers to manage and settle debts, standing apart from traditional debt collection services. Indebted is targeted at businesses seeking an ethical, tech-enabled solution for debt recovery, and consumers who prefer supportive, user-friendly approaches to managing outstanding payments. +15% 49.5K $105.7M - 251-500 Finance Investing Software" [ref=f2917e453]:
+                        - cell "indebted Indebted is a digital debt collection platform that redefines debt recovery by using customer-centric communication and personalized payment options. It leverages technology and data-driven insights to create respectful, transparent, and effective ways for consumers to manage and settle debts, standing apart from traditional debt collection services. Indebted is targeted at businesses seeking an ethical, tech-enabled solution for debt recovery, and consumers who prefer supportive, user-friendly approaches to managing outstanding payments." [ref=f2917e454]:
+                          - generic [ref=f2917e455]:
+                            - img [ref=f2917e457]
+                            - generic [ref=f2917e458]:
+                              - generic [ref=f2917e459]: indebted
+                              - generic [ref=f2917e460]: Indebted is a digital debt collection platform that redefines debt recovery by using customer-centric communication and personalized payment options. It leverages technology and data-driven insights to create respectful, transparent, and effective ways for consumers to manage and settle debts, standing apart from traditional debt collection services. Indebted is targeted at businesses seeking an ethical, tech-enabled solution for debt recovery, and consumers who prefer supportive, user-friendly approaches to managing outstanding payments.
+                        - cell "+15%" [ref=f2917e461]:
+                          - generic [ref=f2917e463]: +15%
+                        - cell "49.5K" [ref=f2917e466]:
+                          - generic [ref=f2917e467]: 49.5K
+                        - cell "$105.7M" [ref=f2917e468]:
+                          - generic [ref=f2917e469]: $105.7M
+                        - cell "-" [ref=f2917e470]:
+                          - generic [ref=f2917e471]: "-"
+                        - cell "251-500" [ref=f2917e472]:
+                          - generic [ref=f2917e473]: 251-500
+                        - cell "Finance Investing Software" [ref=f2917e474]:
+                          - generic [ref=f2917e475]:
+                            - text: Finance
+                            - text: Investing
+                            - text: Software
+                          - link [ref=f2917e476]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/indebted
+                      - row "Infineon Technologies German semiconductor manufacturer that designs, develops, manufactures, and markets a wide range of application-specific integrated circuits (ICs). Infineon Technologies AG differentiates itself with a diverse product portfolio that includes microcontrollers, radio frequency (RF) components, sensors, interfaces, and transistors, serving various industries such as automotive, industrial, and consumer electronics. The company's products are essential for modern electronic systems, targeting industries that require high-performance and reliable semiconductor solutions. +212% 33.1K $5.5B Public 10000+ Business Technology Industry" [ref=f2917e477]:
+                        - cell "Infineon Technologies German semiconductor manufacturer that designs, develops, manufactures, and markets a wide range of application-specific integrated circuits (ICs). Infineon Technologies AG differentiates itself with a diverse product portfolio that includes microcontrollers, radio frequency (RF) components, sensors, interfaces, and transistors, serving various industries such as automotive, industrial, and consumer electronics. The company's products are essential for modern electronic systems, targeting industries that require high-performance and reliable semiconductor solutions." [ref=f2917e478]:
+                          - generic [ref=f2917e479]:
+                            - img [ref=f2917e481]
+                            - generic [ref=f2917e482]:
+                              - generic [ref=f2917e483]: Infineon Technologies
+                              - generic [ref=f2917e484]: German semiconductor manufacturer that designs, develops, manufactures, and markets a wide range of application-specific integrated circuits (ICs). Infineon Technologies AG differentiates itself with a diverse product portfolio that includes microcontrollers, radio frequency (RF) components, sensors, interfaces, and transistors, serving various industries such as automotive, industrial, and consumer electronics. The company's products are essential for modern electronic systems, targeting industries that require high-performance and reliable semiconductor solutions.
+                        - cell "+212%" [ref=f2917e485]:
+                          - generic [ref=f2917e487]: +212%
+                        - cell "33.1K" [ref=f2917e490]:
+                          - generic [ref=f2917e491]: 33.1K
+                        - cell "$5.5B" [ref=f2917e492]:
+                          - generic [ref=f2917e493]: $5.5B
+                        - cell "Public" [ref=f2917e494]:
+                          - generic [ref=f2917e495]: Public
+                        - cell "10000+" [ref=f2917e496]:
+                          - generic [ref=f2917e497]: 10000+
+                        - cell "Business Technology Industry" [ref=f2917e498]:
+                          - generic [ref=f2917e499]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2917e500]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/infineon-technologies
+                      - row "Inkitt Digital publishing platform that allows authors to share their stories with readers globally. It operates as a reader-powered publisher, using data and reader engagement to identify potential bestsellers, offering successful books publishing deals including print and digital distribution. Inkitt primarily targets aspiring authors and readers interested in discovering new literary works. +12% 165K $117M Series C 51-100 Business Technology Ecommerce" [ref=f2917e501]:
+                        - cell "Inkitt Digital publishing platform that allows authors to share their stories with readers globally. It operates as a reader-powered publisher, using data and reader engagement to identify potential bestsellers, offering successful books publishing deals including print and digital distribution. Inkitt primarily targets aspiring authors and readers interested in discovering new literary works." [ref=f2917e502]:
+                          - generic [ref=f2917e503]:
+                            - img [ref=f2917e505]
+                            - generic [ref=f2917e506]:
+                              - generic [ref=f2917e507]: Inkitt
+                              - generic [ref=f2917e508]: Digital publishing platform that allows authors to share their stories with readers globally. It operates as a reader-powered publisher, using data and reader engagement to identify potential bestsellers, offering successful books publishing deals including print and digital distribution. Inkitt primarily targets aspiring authors and readers interested in discovering new literary works.
+                        - cell "+12%" [ref=f2917e509]:
+                          - generic [ref=f2917e511]: +12%
+                        - cell "165K" [ref=f2917e514]:
+                          - generic [ref=f2917e515]: 165K
+                        - cell "$117M" [ref=f2917e516]:
+                          - generic [ref=f2917e517]: $117M
+                        - cell "Series C" [ref=f2917e518]:
+                          - generic [ref=f2917e519]: Series C
+                        - cell "51-100" [ref=f2917e520]:
+                          - generic [ref=f2917e521]: 51-100
+                        - cell "Business Technology Ecommerce" [ref=f2917e522]:
+                          - generic [ref=f2917e523]:
+                            - text: Business
+                            - text: Technology
+                            - text: Ecommerce
+                          - link [ref=f2917e524]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/inkitt
+                      - row "Inshur Mobile application software designed to allow drivers to quote, purchase, and service their insurance policies. The platform differentiates itself by providing a seamless, user-friendly experience for managing insurance needs directly from a smartphone, enhancing convenience and accessibility for users. Inshur primarily targets drivers seeking a quick and efficient way to handle their insurance requirements without the need for traditional, time-consuming processes. +265% 140 $116.5M Private Equity 251-500 Business Technology Finance" [ref=f2917e525]:
+                        - cell "Inshur Mobile application software designed to allow drivers to quote, purchase, and service their insurance policies. The platform differentiates itself by providing a seamless, user-friendly experience for managing insurance needs directly from a smartphone, enhancing convenience and accessibility for users. Inshur primarily targets drivers seeking a quick and efficient way to handle their insurance requirements without the need for traditional, time-consuming processes." [ref=f2917e526]:
+                          - generic [ref=f2917e527]:
+                            - img [ref=f2917e529]
+                            - generic [ref=f2917e530]:
+                              - generic [ref=f2917e531]: Inshur
+                              - generic [ref=f2917e532]: Mobile application software designed to allow drivers to quote, purchase, and service their insurance policies. The platform differentiates itself by providing a seamless, user-friendly experience for managing insurance needs directly from a smartphone, enhancing convenience and accessibility for users. Inshur primarily targets drivers seeking a quick and efficient way to handle their insurance requirements without the need for traditional, time-consuming processes.
+                        - cell "+265%" [ref=f2917e533]:
+                          - generic [ref=f2917e535]: +265%
+                        - cell "140" [ref=f2917e538]:
+                          - generic [ref=f2917e539]: "140"
+                        - cell "$116.5M" [ref=f2917e540]:
+                          - generic [ref=f2917e541]: $116.5M
+                        - cell "Private Equity" [ref=f2917e542]:
+                          - generic [ref=f2917e543]: Private Equity
+                        - cell "251-500" [ref=f2917e544]:
+                          - generic [ref=f2917e545]: 251-500
+                        - cell "Business Technology Finance" [ref=f2917e546]:
+                          - generic [ref=f2917e547]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2917e548]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/inshur
+                      - row "Insilico Medicine Clinical-stage biotech company that leverages generative AI to integrate biology, chemistry, and clinical trials analysis. Insilico Medicine differentiates itself by using advanced AI algorithms to accelerate drug discovery and development, aiming to reduce the time and cost associated with bringing new therapies to market. The company's primary target demographic includes pharmaceutical companies, research institutions, and healthcare providers seeking innovative solutions in drug development and personalized medicine. +1533% 12.1K $624.3M Public 251-500 Business Technology Health & Wellness" [ref=f2917e549]:
+                        - cell "Insilico Medicine Clinical-stage biotech company that leverages generative AI to integrate biology, chemistry, and clinical trials analysis. Insilico Medicine differentiates itself by using advanced AI algorithms to accelerate drug discovery and development, aiming to reduce the time and cost associated with bringing new therapies to market. The company's primary target demographic includes pharmaceutical companies, research institutions, and healthcare providers seeking innovative solutions in drug development and personalized medicine." [ref=f2917e550]:
+                          - generic [ref=f2917e551]:
+                            - img [ref=f2917e553]
+                            - generic [ref=f2917e554]:
+                              - generic [ref=f2917e555]: Insilico Medicine
+                              - generic [ref=f2917e556]: Clinical-stage biotech company that leverages generative AI to integrate biology, chemistry, and clinical trials analysis. Insilico Medicine differentiates itself by using advanced AI algorithms to accelerate drug discovery and development, aiming to reduce the time and cost associated with bringing new therapies to market. The company's primary target demographic includes pharmaceutical companies, research institutions, and healthcare providers seeking innovative solutions in drug development and personalized medicine.
+                        - cell "+1533%" [ref=f2917e557]:
+                          - generic [ref=f2917e559]: +1533%
+                        - cell "12.1K" [ref=f2917e562]:
+                          - generic [ref=f2917e563]: 12.1K
+                        - cell "$624.3M" [ref=f2917e564]:
+                          - generic [ref=f2917e565]: $624.3M
+                        - cell "Public" [ref=f2917e566]:
+                          - generic [ref=f2917e567]: Public
+                        - cell "251-500" [ref=f2917e568]:
+                          - generic [ref=f2917e569]: 251-500
+                        - cell "Business Technology Health & Wellness" [ref=f2917e570]:
+                          - generic [ref=f2917e571]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2917e572]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/insilico-medicine
+                      - row "Insitro Data-driven drug discovery and development company leveraging machine learning and high-throughput biology to transform medicine creation. Insitro differentiates itself by integrating advanced computational methods with biological data to accelerate the identification and development of new therapeutics. The company primarily targets pharmaceutical researchers and healthcare professionals seeking innovative approaches to drug discovery and development. +238% 5.4K $743M Series C 251-500 Business Technology Health & Wellness" [ref=f2917e573]:
+                        - cell "Insitro Data-driven drug discovery and development company leveraging machine learning and high-throughput biology to transform medicine creation. Insitro differentiates itself by integrating advanced computational methods with biological data to accelerate the identification and development of new therapeutics. The company primarily targets pharmaceutical researchers and healthcare professionals seeking innovative approaches to drug discovery and development." [ref=f2917e574]:
+                          - generic [ref=f2917e575]:
+                            - img [ref=f2917e577]
+                            - generic [ref=f2917e578]:
+                              - generic [ref=f2917e579]: Insitro
+                              - generic [ref=f2917e580]: Data-driven drug discovery and development company leveraging machine learning and high-throughput biology to transform medicine creation. Insitro differentiates itself by integrating advanced computational methods with biological data to accelerate the identification and development of new therapeutics. The company primarily targets pharmaceutical researchers and healthcare professionals seeking innovative approaches to drug discovery and development.
+                        - cell "+238%" [ref=f2917e581]:
+                          - generic [ref=f2917e583]: +238%
+                        - cell "5.4K" [ref=f2917e586]:
+                          - generic [ref=f2917e587]: 5.4K
+                        - cell "$743M" [ref=f2917e588]:
+                          - generic [ref=f2917e589]: $743M
+                        - cell "Series C" [ref=f2917e590]:
+                          - generic [ref=f2917e591]: Series C
+                        - cell "251-500" [ref=f2917e592]:
+                          - generic [ref=f2917e593]: 251-500
+                        - cell "Business Technology Health & Wellness" [ref=f2917e594]:
+                          - generic [ref=f2917e595]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2917e596]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/insitro
+                      - row "Instabox Logistics company founded in Sweden in 2015, specializing in fast and uncomplicated e-commerce deliveries. Instabox differentiates itself by using renewable diesel and electricity, aiming to provide environmentally friendly delivery solutions. The company primarily serves popular merchants in Europe, catering to businesses seeking efficient and sustainable delivery options. +89% 90.5K $336.5M Convertable Note 1001-5000 Business Technology Ecommerce" [ref=f2917e597]:
+                        - cell "Instabox Logistics company founded in Sweden in 2015, specializing in fast and uncomplicated e-commerce deliveries. Instabox differentiates itself by using renewable diesel and electricity, aiming to provide environmentally friendly delivery solutions. The company primarily serves popular merchants in Europe, catering to businesses seeking efficient and sustainable delivery options." [ref=f2917e598]:
+                          - generic [ref=f2917e599]:
+                            - img [ref=f2917e601]
+                            - generic [ref=f2917e602]:
+                              - generic [ref=f2917e603]: Instabox
+                              - generic [ref=f2917e604]: Logistics company founded in Sweden in 2015, specializing in fast and uncomplicated e-commerce deliveries. Instabox differentiates itself by using renewable diesel and electricity, aiming to provide environmentally friendly delivery solutions. The company primarily serves popular merchants in Europe, catering to businesses seeking efficient and sustainable delivery options.
+                        - cell "+89%" [ref=f2917e605]:
+                          - generic [ref=f2917e607]: +89%
+                        - cell "90.5K" [ref=f2917e610]:
+                          - generic [ref=f2917e611]: 90.5K
+                        - cell "$336.5M" [ref=f2917e612]:
+                          - generic [ref=f2917e613]: $336.5M
+                        - cell "Convertable Note" [ref=f2917e614]:
+                          - generic [ref=f2917e615]: Convertable Note
+                        - cell "1001-5000" [ref=f2917e616]:
+                          - generic [ref=f2917e617]: 1001-5000
+                        - cell "Business Technology Ecommerce" [ref=f2917e618]:
+                          - generic [ref=f2917e619]:
+                            - text: Business
+                            - text: Technology
+                            - text: Ecommerce
+                          - link [ref=f2917e620]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/instabox
+                      - row "Instadeep Leading global technology company that offers a range of AI solutions. These solutions include optimized pattern-recognition, GPU-accelerated insights, and self-learning decision-making systems, differentiating it from competitors by focusing on advanced AI-driven decision-making processes. The company primarily targets businesses and organizations looking to enhance their decision-making capabilities through artificial intelligence. +240% 5.4K $107M Secondary Market 251-500 Business Technology Artificial Intelligence" [ref=f2917e621]:
+                        - cell "Instadeep Leading global technology company that offers a range of AI solutions. These solutions include optimized pattern-recognition, GPU-accelerated insights, and self-learning decision-making systems, differentiating it from competitors by focusing on advanced AI-driven decision-making processes. The company primarily targets businesses and organizations looking to enhance their decision-making capabilities through artificial intelligence." [ref=f2917e622]:
+                          - generic [ref=f2917e623]:
+                            - img [ref=f2917e625]
+                            - generic [ref=f2917e626]:
+                              - generic [ref=f2917e627]: Instadeep
+                              - generic [ref=f2917e628]: Leading global technology company that offers a range of AI solutions. These solutions include optimized pattern-recognition, GPU-accelerated insights, and self-learning decision-making systems, differentiating it from competitors by focusing on advanced AI-driven decision-making processes. The company primarily targets businesses and organizations looking to enhance their decision-making capabilities through artificial intelligence.
+                        - cell "+240%" [ref=f2917e629]:
+                          - generic [ref=f2917e631]: +240%
+                        - cell "5.4K" [ref=f2917e634]:
+                          - generic [ref=f2917e635]: 5.4K
+                        - cell "$107M" [ref=f2917e636]:
+                          - generic [ref=f2917e637]: $107M
+                        - cell "Secondary Market" [ref=f2917e638]:
+                          - generic [ref=f2917e639]: Secondary Market
+                        - cell "251-500" [ref=f2917e640]:
+                          - generic [ref=f2917e641]: 251-500
+                        - cell "Business Technology Artificial Intelligence" [ref=f2917e642]:
+                          - generic [ref=f2917e643]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2917e644]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/instadeep
+                      - row "instawork Platform designed to create economic opportunities for local businesses and hourly workers around the world. It empowers users to thrive in their careers by providing them with necessary tools and opportunities, differentiating itself through its focus on flexible work arrangements and a user-friendly interface. The primary target demographic includes local businesses in need of temporary staff and hourly workers seeking flexible job opportunities. +345% 60.5K $148M Series D 501-1000 Business Technology Industry" [ref=f2917e645]:
+                        - cell "instawork Platform designed to create economic opportunities for local businesses and hourly workers around the world. It empowers users to thrive in their careers by providing them with necessary tools and opportunities, differentiating itself through its focus on flexible work arrangements and a user-friendly interface. The primary target demographic includes local businesses in need of temporary staff and hourly workers seeking flexible job opportunities." [ref=f2917e646]:
+                          - generic [ref=f2917e647]:
+                            - img [ref=f2917e649]
+                            - generic [ref=f2917e650]:
+                              - generic [ref=f2917e651]: instawork
+                              - generic [ref=f2917e652]: Platform designed to create economic opportunities for local businesses and hourly workers around the world. It empowers users to thrive in their careers by providing them with necessary tools and opportunities, differentiating itself through its focus on flexible work arrangements and a user-friendly interface. The primary target demographic includes local businesses in need of temporary staff and hourly workers seeking flexible job opportunities.
+                        - cell "+345%" [ref=f2917e653]:
+                          - generic [ref=f2917e655]: +345%
+                        - cell "60.5K" [ref=f2917e658]:
+                          - generic [ref=f2917e659]: 60.5K
+                        - cell "$148M" [ref=f2917e660]:
+                          - generic [ref=f2917e661]: $148M
+                        - cell "Series D" [ref=f2917e662]:
+                          - generic [ref=f2917e663]: Series D
+                        - cell "501-1000" [ref=f2917e664]:
+                          - generic [ref=f2917e665]: 501-1000
+                        - cell "Business Technology Industry" [ref=f2917e666]:
+                          - generic [ref=f2917e667]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2917e668]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/instawork
+                      - row "Insurify Digital insurance agent and comparison site that assists consumers in finding home, auto, and life insurance from multiple insurers. Insurify differentiates itself by offering a white-label, embedded service for other companies, enabling them to sell insurance digitally, with notable customers including Toyota and the digital bank Chime. The platform primarily targets consumers seeking to compare and purchase insurance policies online, as well as businesses looking to integrate digital insurance sales into their services. +550% 90.5K $129.6M Series B 101-250 Business Finance Ecommerce" [ref=f2917e669]:
+                        - cell "Insurify Digital insurance agent and comparison site that assists consumers in finding home, auto, and life insurance from multiple insurers. Insurify differentiates itself by offering a white-label, embedded service for other companies, enabling them to sell insurance digitally, with notable customers including Toyota and the digital bank Chime. The platform primarily targets consumers seeking to compare and purchase insurance policies online, as well as businesses looking to integrate digital insurance sales into their services." [ref=f2917e670]:
+                          - generic [ref=f2917e671]:
+                            - img [ref=f2917e673]
+                            - generic [ref=f2917e674]:
+                              - generic [ref=f2917e675]: Insurify
+                              - generic [ref=f2917e676]: Digital insurance agent and comparison site that assists consumers in finding home, auto, and life insurance from multiple insurers. Insurify differentiates itself by offering a white-label, embedded service for other companies, enabling them to sell insurance digitally, with notable customers including Toyota and the digital bank Chime. The platform primarily targets consumers seeking to compare and purchase insurance policies online, as well as businesses looking to integrate digital insurance sales into their services.
+                        - cell "+550%" [ref=f2917e677]:
+                          - generic [ref=f2917e679]: +550%
+                        - cell "90.5K" [ref=f2917e682]:
+                          - generic [ref=f2917e683]: 90.5K
+                        - cell "$129.6M" [ref=f2917e684]:
+                          - generic [ref=f2917e685]: $129.6M
+                        - cell "Series B" [ref=f2917e686]:
+                          - generic [ref=f2917e687]: Series B
+                        - cell "101-250" [ref=f2917e688]:
+                          - generic [ref=f2917e689]: 101-250
+                        - cell "Business Finance Ecommerce" [ref=f2917e690]:
+                          - generic [ref=f2917e691]:
+                            - text: Business
+                            - text: Finance
+                            - text: Ecommerce
+                          - link [ref=f2917e692]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/insurify
+                      - row "Interactions Interactions refer to the ways in which entities, whether biological, chemical, social, or technological, engage and affect each other. These interactions can range from species relationships in ecosystems, chemical reactions between substances, social exchanges among individuals, to user experiences with digital interfaces. The concept of interactions is crucial for understanding dynamics in various fields, benefiting scientists, sociologists, and technologists alike. +355% 246K $162.7M Undisclosed 501-1000 Business Technology Industry" [ref=f2917e693]:
+                        - cell "Interactions Interactions refer to the ways in which entities, whether biological, chemical, social, or technological, engage and affect each other. These interactions can range from species relationships in ecosystems, chemical reactions between substances, social exchanges among individuals, to user experiences with digital interfaces. The concept of interactions is crucial for understanding dynamics in various fields, benefiting scientists, sociologists, and technologists alike." [ref=f2917e694]:
+                          - generic [ref=f2917e695]:
+                            - img [ref=f2917e697]
+                            - generic [ref=f2917e698]:
+                              - generic [ref=f2917e699]: Interactions
+                              - generic [ref=f2917e700]: Interactions refer to the ways in which entities, whether biological, chemical, social, or technological, engage and affect each other. These interactions can range from species relationships in ecosystems, chemical reactions between substances, social exchanges among individuals, to user experiences with digital interfaces. The concept of interactions is crucial for understanding dynamics in various fields, benefiting scientists, sociologists, and technologists alike.
+                        - cell "+355%" [ref=f2917e701]:
+                          - generic [ref=f2917e703]: +355%
+                        - cell "246K" [ref=f2917e706]:
+                          - generic [ref=f2917e707]: 246K
+                        - cell "$162.7M" [ref=f2917e708]:
+                          - generic [ref=f2917e709]: $162.7M
+                        - cell "Undisclosed" [ref=f2917e710]:
+                          - generic [ref=f2917e711]: Undisclosed
+                        - cell "501-1000" [ref=f2917e712]:
+                          - generic [ref=f2917e713]: 501-1000
+                        - cell "Business Technology Industry" [ref=f2917e714]:
+                          - generic [ref=f2917e715]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2917e716]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/interactions
+                      - row "Interswitch Interswitch is a technology-driven company focused on the digitization of payments in Nigeria and other African countries. Founded in 2002, it has evolved into an integrated payment services provider, offering products like Quickteller, a consumer payment platform, and Verve, a domestic card scheme. Interswitch primarily serves individuals, businesses, and governments seeking seamless electronic payment solutions across Africa +39% 6.6K $371.4M Private Equity 11-50 Technology Business Retail" [ref=f2917e717]:
+                        - cell "Interswitch Interswitch is a technology-driven company focused on the digitization of payments in Nigeria and other African countries. Founded in 2002, it has evolved into an integrated payment services provider, offering products like Quickteller, a consumer payment platform, and Verve, a domestic card scheme. Interswitch primarily serves individuals, businesses, and governments seeking seamless electronic payment solutions across Africa" [ref=f2917e718]:
+                          - generic [ref=f2917e719]:
+                            - img [ref=f2917e721]
+                            - generic [ref=f2917e722]:
+                              - generic [ref=f2917e723]: Interswitch
+                              - generic [ref=f2917e724]: Interswitch is a technology-driven company focused on the digitization of payments in Nigeria and other African countries. Founded in 2002, it has evolved into an integrated payment services provider, offering products like Quickteller, a consumer payment platform, and Verve, a domestic card scheme. Interswitch primarily serves individuals, businesses, and governments seeking seamless electronic payment solutions across Africa
+                        - cell "+39%" [ref=f2917e725]:
+                          - generic [ref=f2917e727]: +39%
+                        - cell "6.6K" [ref=f2917e730]:
+                          - generic [ref=f2917e731]: 6.6K
+                        - cell "$371.4M" [ref=f2917e732]:
+                          - generic [ref=f2917e733]: $371.4M
+                        - cell "Private Equity" [ref=f2917e734]:
+                          - generic [ref=f2917e735]: Private Equity
+                        - cell "11-50" [ref=f2917e736]:
+                          - generic [ref=f2917e737]: 11-50
+                        - cell "Technology Business Retail" [ref=f2917e738]:
+                          - generic [ref=f2917e739]:
+                            - text: Technology
+                            - text: Business
+                            - text: Retail
+                          - link [ref=f2917e740]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/interswitch
+                      - row "Intuitive Machines A diversified space company focused on space exploration, providing products and services to support robotic and human missions. The company differentiates itself by offering a range of solutions for lunar and planetary exploration, including lunar landers and communication networks. Intuitive Machines primarily serves space agencies, commercial space enterprises, and research institutions aiming to advance space exploration and technology. +3200% 27.1K $641M Public 251-500 Business Technology Science" [ref=f2917e741]:
+                        - cell "Intuitive Machines A diversified space company focused on space exploration, providing products and services to support robotic and human missions. The company differentiates itself by offering a range of solutions for lunar and planetary exploration, including lunar landers and communication networks. Intuitive Machines primarily serves space agencies, commercial space enterprises, and research institutions aiming to advance space exploration and technology." [ref=f2917e742]:
+                          - generic [ref=f2917e743]:
+                            - img [ref=f2917e745]
+                            - generic [ref=f2917e746]:
+                              - generic [ref=f2917e747]: Intuitive Machines
+                              - generic [ref=f2917e748]: A diversified space company focused on space exploration, providing products and services to support robotic and human missions. The company differentiates itself by offering a range of solutions for lunar and planetary exploration, including lunar landers and communication networks. Intuitive Machines primarily serves space agencies, commercial space enterprises, and research institutions aiming to advance space exploration and technology.
+                        - cell "+3200%" [ref=f2917e749]:
+                          - generic [ref=f2917e751]: +3200%
+                        - cell "27.1K" [ref=f2917e754]:
+                          - generic [ref=f2917e755]: 27.1K
+                        - cell "$641M" [ref=f2917e756]:
+                          - generic [ref=f2917e757]: $641M
+                        - cell "Public" [ref=f2917e758]:
+                          - generic [ref=f2917e759]: Public
+                        - cell "251-500" [ref=f2917e760]:
+                          - generic [ref=f2917e761]: 251-500
+                        - cell "Business Technology Science" [ref=f2917e762]:
+                          - generic [ref=f2917e763]:
+                            - text: Business
+                            - text: Technology
+                            - text: Science
+                          - link [ref=f2917e764]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/intuitive-machines
+                      - row "Invited clubs Invited clubs, formerly known as ClubCorp Holdings, Inc., is a company that manages private golf and country clubs. The rebranding to 'Invited' was intended to convey a message of inclusivity, indicating that all are welcome at their facilities, differentiating it from competitors by emphasizing a welcoming atmosphere. The company primarily serves golf enthusiasts, fitness seekers, and individuals looking for exclusive social and recreational experiences. +6500% 12.1K $173.2M Bootstrapped 10001+ Business Lifestyle & Culture Travel" [ref=f2917e765]:
+                        - cell "Invited clubs Invited clubs, formerly known as ClubCorp Holdings, Inc., is a company that manages private golf and country clubs. The rebranding to 'Invited' was intended to convey a message of inclusivity, indicating that all are welcome at their facilities, differentiating it from competitors by emphasizing a welcoming atmosphere. The company primarily serves golf enthusiasts, fitness seekers, and individuals looking for exclusive social and recreational experiences." [ref=f2917e766]:
+                          - generic [ref=f2917e767]:
+                            - img [ref=f2917e769]
+                            - generic [ref=f2917e770]:
+                              - generic [ref=f2917e771]: Invited clubs
+                              - generic [ref=f2917e772]: Invited clubs, formerly known as ClubCorp Holdings, Inc., is a company that manages private golf and country clubs. The rebranding to 'Invited' was intended to convey a message of inclusivity, indicating that all are welcome at their facilities, differentiating it from competitors by emphasizing a welcoming atmosphere. The company primarily serves golf enthusiasts, fitness seekers, and individuals looking for exclusive social and recreational experiences.
+                        - cell "+6500%" [ref=f2917e773]:
+                          - generic [ref=f2917e775]: +6500%
+                        - cell "12.1K" [ref=f2917e778]:
+                          - generic [ref=f2917e779]: 12.1K
+                        - cell "$173.2M" [ref=f2917e780]:
+                          - generic [ref=f2917e781]: $173.2M
+                        - cell "Bootstrapped" [ref=f2917e782]:
+                          - generic [ref=f2917e783]: Bootstrapped
+                        - cell "10001+" [ref=f2917e784]:
+                          - generic [ref=f2917e785]: 10001+
+                        - cell "Business Lifestyle & Culture Travel" [ref=f2917e786]:
+                          - generic [ref=f2917e787]:
+                            - text: Business
+                            - text: Lifestyle & Culture
+                            - text: Travel
+                          - link [ref=f2917e788]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/invited-clubs
+                      - row "Inworld AI Software company based in Mountain View, California, providing an AI development platform for the metaverse. Their technology enables the creation of dynamic game states, environments, and AI agents that respond to players' actions and decisions, enhancing interactive experiences. The platform is primarily targeted at game developers and creators looking to build immersive and responsive virtual worlds. +5400% 33.1K $125.7M Venture Round 101-250 Business Technology Entertainment" [ref=f2917e789]:
+                        - cell "Inworld AI Software company based in Mountain View, California, providing an AI development platform for the metaverse. Their technology enables the creation of dynamic game states, environments, and AI agents that respond to players' actions and decisions, enhancing interactive experiences. The platform is primarily targeted at game developers and creators looking to build immersive and responsive virtual worlds." [ref=f2917e790]:
+                          - generic [ref=f2917e791]:
+                            - img [ref=f2917e793]
+                            - generic [ref=f2917e794]:
+                              - generic [ref=f2917e795]: Inworld AI
+                              - generic [ref=f2917e796]: Software company based in Mountain View, California, providing an AI development platform for the metaverse. Their technology enables the creation of dynamic game states, environments, and AI agents that respond to players' actions and decisions, enhancing interactive experiences. The platform is primarily targeted at game developers and creators looking to build immersive and responsive virtual worlds.
+                        - cell "+5400%" [ref=f2917e797]:
+                          - generic [ref=f2917e799]: +5400%
+                        - cell "33.1K" [ref=f2917e802]:
+                          - generic [ref=f2917e803]: 33.1K
+                        - cell "$125.7M" [ref=f2917e804]:
+                          - generic [ref=f2917e805]: $125.7M
+                        - cell "Venture Round" [ref=f2917e806]:
+                          - generic [ref=f2917e807]: Venture Round
+                        - cell "101-250" [ref=f2917e808]:
+                          - generic [ref=f2917e809]: 101-250
+                        - cell "Business Technology Entertainment" [ref=f2917e810]:
+                          - generic [ref=f2917e811]:
+                            - text: Business
+                            - text: Technology
+                            - text: Entertainment
+                          - link [ref=f2917e812]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/inworld-ai
+                      - row "Irhythm technologies Digital healthcare company specializing in solutions to detect, predict, and prevent disease through wearable biosensors and cloud-based data analytics. Irhythm Technologies differentiates itself with its Zio ambulatory ECG monitor, which transforms heart activity data into clinically actionable information using proprietary algorithms. The company's products are primarily targeted at healthcare providers and patients requiring continuous heart monitoring. +131% 12.1K $468.2M Public 101-250 Business Technology Health & Wellness" [ref=f2917e813]:
+                        - cell "Irhythm technologies Digital healthcare company specializing in solutions to detect, predict, and prevent disease through wearable biosensors and cloud-based data analytics. Irhythm Technologies differentiates itself with its Zio ambulatory ECG monitor, which transforms heart activity data into clinically actionable information using proprietary algorithms. The company's products are primarily targeted at healthcare providers and patients requiring continuous heart monitoring." [ref=f2917e814]:
+                          - generic [ref=f2917e815]:
+                            - img [ref=f2917e817]
+                            - generic [ref=f2917e818]:
+                              - generic [ref=f2917e819]: Irhythm technologies
+                              - generic [ref=f2917e820]: Digital healthcare company specializing in solutions to detect, predict, and prevent disease through wearable biosensors and cloud-based data analytics. Irhythm Technologies differentiates itself with its Zio ambulatory ECG monitor, which transforms heart activity data into clinically actionable information using proprietary algorithms. The company's products are primarily targeted at healthcare providers and patients requiring continuous heart monitoring.
+                        - cell "+131%" [ref=f2917e821]:
+                          - generic [ref=f2917e823]: +131%
+                        - cell "12.1K" [ref=f2917e826]:
+                          - generic [ref=f2917e827]: 12.1K
+                        - cell "$468.2M" [ref=f2917e828]:
+                          - generic [ref=f2917e829]: $468.2M
+                        - cell "Public" [ref=f2917e830]:
+                          - generic [ref=f2917e831]: Public
+                        - cell "101-250" [ref=f2917e832]:
+                          - generic [ref=f2917e833]: 101-250
+                        - cell "Business Technology Health & Wellness" [ref=f2917e834]:
+                          - generic [ref=f2917e835]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2917e836]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/irhythm-technologies
+                      - row "Isar Aerospace German aerospace company based in Ottobrunn, near Munich, specializing in launch services for small and medium-sized satellites. Founded in March 2018, the company aims to create accessible and cost-effective space launch solutions, differentiating itself through its focus on flexibility and efficiency. Isar Aerospace primarily serves satellite operators and companies seeking reliable and affordable access to space. +317% 74K $614.6M Convertable Note 251-500 Business Technology Supply Chain & Logistics" [ref=f2917e837]:
+                        - cell "Isar Aerospace German aerospace company based in Ottobrunn, near Munich, specializing in launch services for small and medium-sized satellites. Founded in March 2018, the company aims to create accessible and cost-effective space launch solutions, differentiating itself through its focus on flexibility and efficiency. Isar Aerospace primarily serves satellite operators and companies seeking reliable and affordable access to space." [ref=f2917e838]:
+                          - generic [ref=f2917e839]:
+                            - img [ref=f2917e841]
+                            - generic [ref=f2917e842]:
+                              - generic [ref=f2917e843]: Isar Aerospace
+                              - generic [ref=f2917e844]: German aerospace company based in Ottobrunn, near Munich, specializing in launch services for small and medium-sized satellites. Founded in March 2018, the company aims to create accessible and cost-effective space launch solutions, differentiating itself through its focus on flexibility and efficiency. Isar Aerospace primarily serves satellite operators and companies seeking reliable and affordable access to space.
+                        - cell "+317%" [ref=f2917e845]:
+                          - generic [ref=f2917e847]: +317%
+                        - cell "74K" [ref=f2917e850]:
+                          - generic [ref=f2917e851]: 74K
+                        - cell "$614.6M" [ref=f2917e852]:
+                          - generic [ref=f2917e853]: $614.6M
+                        - cell "Convertable Note" [ref=f2917e854]:
+                          - generic [ref=f2917e855]: Convertable Note
+                        - cell "251-500" [ref=f2917e856]:
+                          - generic [ref=f2917e857]: 251-500
+                        - cell "Business Technology Supply Chain & Logistics" [ref=f2917e858]:
+                          - generic [ref=f2917e859]:
+                            - text: Business
+                            - text: Technology
+                            - text: Supply Chain & Logistics
+                          - link [ref=f2917e860]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/isar-aerospace
+                      - row "Isomorphic labs A digital biology company founded in 2021, Isomorphic Labs is a subsidiary of Alphabet Inc. that focuses on utilizing artificial intelligence to revolutionize drug discovery processes. By leveraging advanced AI technologies, the company aims to enhance the efficiency and accuracy of identifying potential therapeutic compounds, setting it apart from traditional pharmaceutical research methods. The primary beneficiaries of Isomorphic Labs' innovations are pharmaceutical companies and researchers seeking to expedite and improve the drug development pipeline. +3100% 22.2K $601.6M Undisclosed 251-500 Artificial Intelligence Pharma Business" [ref=f2917e861]:
+                        - cell "Isomorphic labs A digital biology company founded in 2021, Isomorphic Labs is a subsidiary of Alphabet Inc. that focuses on utilizing artificial intelligence to revolutionize drug discovery processes. By leveraging advanced AI technologies, the company aims to enhance the efficiency and accuracy of identifying potential therapeutic compounds, setting it apart from traditional pharmaceutical research methods. The primary beneficiaries of Isomorphic Labs' innovations are pharmaceutical companies and researchers seeking to expedite and improve the drug development pipeline." [ref=f2917e862]:
+                          - generic [ref=f2917e863]:
+                            - img [ref=f2917e865]
+                            - generic [ref=f2917e866]:
+                              - generic [ref=f2917e867]: Isomorphic labs
+                              - generic [ref=f2917e868]: A digital biology company founded in 2021, Isomorphic Labs is a subsidiary of Alphabet Inc. that focuses on utilizing artificial intelligence to revolutionize drug discovery processes. By leveraging advanced AI technologies, the company aims to enhance the efficiency and accuracy of identifying potential therapeutic compounds, setting it apart from traditional pharmaceutical research methods. The primary beneficiaries of Isomorphic Labs' innovations are pharmaceutical companies and researchers seeking to expedite and improve the drug development pipeline.
+                        - cell "+3100%" [ref=f2917e869]:
+                          - generic [ref=f2917e871]: +3100%
+                        - cell "22.2K" [ref=f2917e874]:
+                          - generic [ref=f2917e875]: 22.2K
+                        - cell "$601.6M" [ref=f2917e876]:
+                          - generic [ref=f2917e877]: $601.6M
+                        - cell "Undisclosed" [ref=f2917e878]:
+                          - generic [ref=f2917e879]: Undisclosed
+                        - cell "251-500" [ref=f2917e880]:
+                          - generic [ref=f2917e881]: 251-500
+                        - cell "Artificial Intelligence Pharma Business" [ref=f2917e882]:
+                          - generic [ref=f2917e883]:
+                            - text: Artificial Intelligence
+                            - text: Pharma
+                            - text: Business
+                          - link [ref=f2917e884]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/isomorphic-labs
+                      - row "Ivalua Software development company that offers a comprehensive application for managing various aspects of enterprise procurement. Ivalua's platform covers indirect and direct services procurement, complex spend, project management, assets and tooling, bill of materials, expenses, and business intelligence, distinguishing itself with its extensive functionality and integration capabilities. The primary target demographic includes large enterprises and organizations seeking to streamline and optimize their procurement processes. +174% 22.2K $134.3M Private Equity 501-1000 Business Technology Software" [ref=f2917e885]:
+                        - cell "Ivalua Software development company that offers a comprehensive application for managing various aspects of enterprise procurement. Ivalua's platform covers indirect and direct services procurement, complex spend, project management, assets and tooling, bill of materials, expenses, and business intelligence, distinguishing itself with its extensive functionality and integration capabilities. The primary target demographic includes large enterprises and organizations seeking to streamline and optimize their procurement processes." [ref=f2917e886]:
+                          - generic [ref=f2917e887]:
+                            - img [ref=f2917e889]
+                            - generic [ref=f2917e890]:
+                              - generic [ref=f2917e891]: Ivalua
+                              - generic [ref=f2917e892]: Software development company that offers a comprehensive application for managing various aspects of enterprise procurement. Ivalua's platform covers indirect and direct services procurement, complex spend, project management, assets and tooling, bill of materials, expenses, and business intelligence, distinguishing itself with its extensive functionality and integration capabilities. The primary target demographic includes large enterprises and organizations seeking to streamline and optimize their procurement processes.
+                        - cell "+174%" [ref=f2917e893]:
+                          - generic [ref=f2917e895]: +174%
+                        - cell "22.2K" [ref=f2917e898]:
+                          - generic [ref=f2917e899]: 22.2K
+                        - cell "$134.3M" [ref=f2917e900]:
+                          - generic [ref=f2917e901]: $134.3M
+                        - cell "Private Equity" [ref=f2917e902]:
+                          - generic [ref=f2917e903]: Private Equity
+                        - cell "501-1000" [ref=f2917e904]:
+                          - generic [ref=f2917e905]: 501-1000
+                        - cell "Business Technology Software" [ref=f2917e906]:
+                          - generic [ref=f2917e907]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2917e908]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/ivalua
+                      - row "Jasper Therapeutics Biotechnology company founded in 2019 and headquartered in Redwood City, CA, focusing on targeting mast cells and stem cells to treat chronic diseases. Jasper Therapeutics differentiates itself by developing innovative therapies aimed at improving the treatment of chronic conditions through advanced biotechnological methods. The company's primary target demographic includes patients suffering from chronic diseases and healthcare providers seeking advanced treatment options. +500% 1.6K $289.1M Public 51-100 Business Health & Wellness Science" [ref=f2917e909]:
+                        - cell "Jasper Therapeutics Biotechnology company founded in 2019 and headquartered in Redwood City, CA, focusing on targeting mast cells and stem cells to treat chronic diseases. Jasper Therapeutics differentiates itself by developing innovative therapies aimed at improving the treatment of chronic conditions through advanced biotechnological methods. The company's primary target demographic includes patients suffering from chronic diseases and healthcare providers seeking advanced treatment options." [ref=f2917e910]:
+                          - generic [ref=f2917e911]:
+                            - img [ref=f2917e913]
+                            - generic [ref=f2917e914]:
+                              - generic [ref=f2917e915]: Jasper Therapeutics
+                              - generic [ref=f2917e916]: Biotechnology company founded in 2019 and headquartered in Redwood City, CA, focusing on targeting mast cells and stem cells to treat chronic diseases. Jasper Therapeutics differentiates itself by developing innovative therapies aimed at improving the treatment of chronic conditions through advanced biotechnological methods. The company's primary target demographic includes patients suffering from chronic diseases and healthcare providers seeking advanced treatment options.
+                        - cell "+500%" [ref=f2917e917]:
+                          - generic [ref=f2917e919]: +500%
+                        - cell "1.6K" [ref=f2917e922]:
+                          - generic [ref=f2917e923]: 1.6K
+                        - cell "$289.1M" [ref=f2917e924]:
+                          - generic [ref=f2917e925]: $289.1M
+                        - cell "Public" [ref=f2917e926]:
+                          - generic [ref=f2917e927]: Public
+                        - cell "51-100" [ref=f2917e928]:
+                          - generic [ref=f2917e929]: 51-100
+                        - cell "Business Health & Wellness Science" [ref=f2917e930]:
+                          - generic [ref=f2917e931]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Science
+                          - link [ref=f2917e932]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/jasper-therapeutics
+                      - row "Jetty deposit A type of policy coverage that serves as an alternative to traditional cash deposits. It covers lost rent, damage to units, and unpaid fees, offering similar protections to those provided by traditional cash deposits, thereby reducing the upfront financial burden on renters. This service is particularly beneficial for renters who may not have the immediate funds for a traditional cash deposit but still need to secure housing. +354% 8.1K $121.3M Convertable Note 101-250 Business Finance Real Estate" [ref=f2917e933]:
+                        - cell "Jetty deposit A type of policy coverage that serves as an alternative to traditional cash deposits. It covers lost rent, damage to units, and unpaid fees, offering similar protections to those provided by traditional cash deposits, thereby reducing the upfront financial burden on renters. This service is particularly beneficial for renters who may not have the immediate funds for a traditional cash deposit but still need to secure housing." [ref=f2917e934]:
+                          - generic [ref=f2917e935]:
+                            - img [ref=f2917e937]
+                            - generic [ref=f2917e938]:
+                              - generic [ref=f2917e939]: Jetty deposit
+                              - generic [ref=f2917e940]: A type of policy coverage that serves as an alternative to traditional cash deposits. It covers lost rent, damage to units, and unpaid fees, offering similar protections to those provided by traditional cash deposits, thereby reducing the upfront financial burden on renters. This service is particularly beneficial for renters who may not have the immediate funds for a traditional cash deposit but still need to secure housing.
+                        - cell "+354%" [ref=f2917e941]:
+                          - generic [ref=f2917e943]: +354%
+                        - cell "8.1K" [ref=f2917e946]:
+                          - generic [ref=f2917e947]: 8.1K
+                        - cell "$121.3M" [ref=f2917e948]:
+                          - generic [ref=f2917e949]: $121.3M
+                        - cell "Convertable Note" [ref=f2917e950]:
+                          - generic [ref=f2917e951]: Convertable Note
+                        - cell "101-250" [ref=f2917e952]:
+                          - generic [ref=f2917e953]: 101-250
+                        - cell "Business Finance Real Estate" [ref=f2917e954]:
+                          - generic [ref=f2917e955]:
+                            - text: Business
+                            - text: Finance
+                            - text: Real Estate
+                          - link [ref=f2917e956]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/jetty-deposit
+                      - row "JobNimbus CRM and project management software designed for contractors, offering features such as contact management, project management, scheduling, estimating and invoicing, document management, mobile access, integrations with other software, and reporting and analytics. JobNimbus differentiates itself by providing a comprehensive suite of tools that streamline operations, improve efficiency, and enhance customer relationships for contractors. The software is primarily targeted at contractors and construction businesses seeking to optimize their workflow and improve project management capabilities. +100% 22.2K $383M Private Equity 251-500 Business Technology Industry" [ref=f2917e957]:
+                        - cell "JobNimbus CRM and project management software designed for contractors, offering features such as contact management, project management, scheduling, estimating and invoicing, document management, mobile access, integrations with other software, and reporting and analytics. JobNimbus differentiates itself by providing a comprehensive suite of tools that streamline operations, improve efficiency, and enhance customer relationships for contractors. The software is primarily targeted at contractors and construction businesses seeking to optimize their workflow and improve project management capabilities." [ref=f2917e958]:
+                          - generic [ref=f2917e959]:
+                            - img [ref=f2917e961]
+                            - generic [ref=f2917e962]:
+                              - generic [ref=f2917e963]: JobNimbus
+                              - generic [ref=f2917e964]: CRM and project management software designed for contractors, offering features such as contact management, project management, scheduling, estimating and invoicing, document management, mobile access, integrations with other software, and reporting and analytics. JobNimbus differentiates itself by providing a comprehensive suite of tools that streamline operations, improve efficiency, and enhance customer relationships for contractors. The software is primarily targeted at contractors and construction businesses seeking to optimize their workflow and improve project management capabilities.
+                        - cell "+100%" [ref=f2917e965]:
+                          - generic [ref=f2917e967]: +100%
+                        - cell "22.2K" [ref=f2917e970]:
+                          - generic [ref=f2917e971]: 22.2K
+                        - cell "$383M" [ref=f2917e972]:
+                          - generic [ref=f2917e973]: $383M
+                        - cell "Private Equity" [ref=f2917e974]:
+                          - generic [ref=f2917e975]: Private Equity
+                        - cell "251-500" [ref=f2917e976]:
+                          - generic [ref=f2917e977]: 251-500
+                        - cell "Business Technology Industry" [ref=f2917e978]:
+                          - generic [ref=f2917e979]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2917e980]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/jobnimbus
+                      - row "Josys Company that develops integrated management cloud solutions, focusing on IT device development and SaaS management. It differentiates itself by offering comprehensive services that streamline IT operations and enhance efficiency for businesses. Josys primarily targets enterprises in Japan seeking to optimize their IT infrastructure and software management processes. +164% 2.4K $218.2M Debt Financing 101-250 Technology Food & Beverage Food" [ref=f2917e981]:
+                        - cell "Josys Company that develops integrated management cloud solutions, focusing on IT device development and SaaS management. It differentiates itself by offering comprehensive services that streamline IT operations and enhance efficiency for businesses. Josys primarily targets enterprises in Japan seeking to optimize their IT infrastructure and software management processes." [ref=f2917e982]:
+                          - generic [ref=f2917e983]:
+                            - img [ref=f2917e985]
+                            - generic [ref=f2917e986]:
+                              - generic [ref=f2917e987]: Josys
+                              - generic [ref=f2917e988]: Company that develops integrated management cloud solutions, focusing on IT device development and SaaS management. It differentiates itself by offering comprehensive services that streamline IT operations and enhance efficiency for businesses. Josys primarily targets enterprises in Japan seeking to optimize their IT infrastructure and software management processes.
+                        - cell "+164%" [ref=f2917e989]:
+                          - generic [ref=f2917e991]: +164%
+                        - cell "2.4K" [ref=f2917e994]:
+                          - generic [ref=f2917e995]: 2.4K
+                        - cell "$218.2M" [ref=f2917e996]:
+                          - generic [ref=f2917e997]: $218.2M
+                        - cell "Debt Financing" [ref=f2917e998]:
+                          - generic [ref=f2917e999]: Debt Financing
+                        - cell "101-250" [ref=f2917e1000]:
+                          - generic [ref=f2917e1001]: 101-250
+                        - cell "Technology Food & Beverage Food" [ref=f2917e1002]:
+                          - generic [ref=f2917e1003]:
+                            - text: Technology
+                            - text: Food & Beverage
+                            - text: Food
+                          - link [ref=f2917e1004]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/josys
+                      - row "JumpCloud Cloud-based directory platform that unifies device and identity management across Windows, Mac, and Linux. It offers features such as Single Sign-On (SSO), Mobile Device Management (MDM), Multi-Factor Authentication (MFA), and Privileged Access Management (PAM), differentiating itself by providing a comprehensive solution for IT administrators to manage user access and devices from a single interface. JumpCloud is primarily targeted at IT professionals and organizations seeking to streamline their identity and device management processes while enhancing security and compliance. +250% 49.5K $416.8M - 501-1000 Business Technology Software" [ref=f2917e1005]:
+                        - cell "JumpCloud Cloud-based directory platform that unifies device and identity management across Windows, Mac, and Linux. It offers features such as Single Sign-On (SSO), Mobile Device Management (MDM), Multi-Factor Authentication (MFA), and Privileged Access Management (PAM), differentiating itself by providing a comprehensive solution for IT administrators to manage user access and devices from a single interface. JumpCloud is primarily targeted at IT professionals and organizations seeking to streamline their identity and device management processes while enhancing security and compliance." [ref=f2917e1006]:
+                          - generic [ref=f2917e1007]:
+                            - img [ref=f2917e1009]
+                            - generic [ref=f2917e1010]:
+                              - generic [ref=f2917e1011]: JumpCloud
+                              - generic [ref=f2917e1012]: Cloud-based directory platform that unifies device and identity management across Windows, Mac, and Linux. It offers features such as Single Sign-On (SSO), Mobile Device Management (MDM), Multi-Factor Authentication (MFA), and Privileged Access Management (PAM), differentiating itself by providing a comprehensive solution for IT administrators to manage user access and devices from a single interface. JumpCloud is primarily targeted at IT professionals and organizations seeking to streamline their identity and device management processes while enhancing security and compliance.
+                        - cell "+250%" [ref=f2917e1013]:
+                          - generic [ref=f2917e1015]: +250%
+                        - cell "49.5K" [ref=f2917e1018]:
+                          - generic [ref=f2917e1019]: 49.5K
+                        - cell "$416.8M" [ref=f2917e1020]:
+                          - generic [ref=f2917e1021]: $416.8M
+                        - cell "-" [ref=f2917e1022]:
+                          - generic [ref=f2917e1023]: "-"
+                        - cell "501-1000" [ref=f2917e1024]:
+                          - generic [ref=f2917e1025]: 501-1000
+                        - cell "Business Technology Software" [ref=f2917e1026]:
+                          - generic [ref=f2917e1027]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2917e1028]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/jumpcloud
+                  - generic [ref=f2917e1029]:
+                    - link "Previous" [ref=f2917e1030] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m-alphabetical?page=9
+                      - generic [ref=f2917e1031]:
+                        - img [ref=f2917e1032]
+                        - generic [ref=f2917e1034]: Previous
+                    - generic [ref=f2917e1035]: Page 10 of 23
+                    - link "Next" [ref=f2917e1036] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m-alphabetical?page=11
+                      - generic [ref=f2917e1037]:
+                        - generic [ref=f2917e1038]: Next
+                        - img [ref=f2917e1039]
+              - contentinfo [ref=f2917e1041]:
+                - paragraph [ref=f2917e1042]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2916e39]:
+          - list "유용한 링크" [ref=f2916e41]:
+            - listitem [ref=f2916e42]:
+              - link "쿠키 설정" [ref=f2916e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2916e44]:
+              - link "법률 정보" [ref=f2916e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2916e46]:
+              - link "문의하기" [ref=f2916e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2916e48] [cursor=pointer]
+        - contentinfo [ref=f2916e53]:
+          - generic [ref=f2916e54]:
+            - generic [ref=f2916e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2916e56]
+              - paragraph [ref=f2916e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2916e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2916e59]:
+              - generic [ref=f2916e60]:
+                - paragraph [ref=f2916e61]: Semrush
+                - list [ref=f2916e62]:
+                  - listitem [ref=f2916e63]:
+                    - link "Semrush One" [ref=f2916e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2916e65]:
+                    - link "기능" [ref=f2916e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2916e67]:
+                    - link "가격" [ref=f2916e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2916e69]:
+                    - link "Semrush 비교" [ref=f2916e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2916e71]:
+                    - link "성공사례" [ref=f2916e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2916e73]:
+                    - link "통계 자료 및 수치" [ref=f2916e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2916e75]:
+                    - link "제휴 프로그램" [ref=f2916e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2916e77]:
+                - paragraph [ref=f2916e78]: 추가 도구
+                - list [ref=f2916e79]:
+                  - listitem [ref=f2916e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2916e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2916e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2916e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2916e84]:
+                    - link "엔터프라이즈 SI" [ref=f2916e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2916e86]:
+                    - link "Insights24" [ref=f2916e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2916e88]:
+                    - link "Mfour" [ref=f2916e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2916e90]:
+                    - link "App Center" [ref=f2916e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2916e92]:
+                    - link "상위 웹사이트" [ref=f2916e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2916e94]:
+                    - link "무료 도구" [ref=f2916e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2916e96]:
+                    - link "Sensor" [ref=f2916e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2916e98]:
+                - paragraph [ref=f2916e99]: 회사
+                - list [ref=f2916e100]:
+                  - listitem [ref=f2916e101]:
+                    - link "회사 정보" [ref=f2916e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2916e103]:
+                    - link "뉴스" [ref=f2916e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2916e105]:
+                    - link "지원 가능 직무" [ref=f2916e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2916e107]:
+                    - link "파트너" [ref=f2916e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2916e109]:
+                    - link "Semrush Select" [ref=f2916e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2916e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2916e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2916e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2916e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2916e115]:
+                    - link "문의하기" [ref=f2916e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2916e117]:
+                - generic [ref=f2916e118]:
+                  - paragraph [ref=f2916e119]: 지원
+                  - list [ref=f2916e120]:
+                    - listitem [ref=f2916e121]:
+                      - link "지식 베이스" [ref=f2916e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2916e123]:
+                      - link "아카데미" [ref=f2916e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2916e125]:
+                      - link "Semrush API" [ref=f2916e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2916e127]:
+                  - paragraph [ref=f2916e128]: 업계 뉴스
+                  - list [ref=f2916e129]:
+                    - listitem [ref=f2916e130]:
+                      - link "Semrush 블로그" [ref=f2916e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2916e132]:
+                      - link "웨비나" [ref=f2916e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2916e134]:
+                      - link "앰배서더 프로그램" [ref=f2916e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2916e136]:
+              - list [ref=f2916e137]:
+                - listitem [ref=f2916e138]:
+                  - link "Semrush linkedin" [ref=f2916e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2916e140]:
+                  - link "Semrush instagram" [ref=f2916e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2916e142]:
+                  - link "Semrush tiktok" [ref=f2916e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2916e144]:
+                  - link "Semrush youtube" [ref=f2916e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2916e146]:
+                  - link "Semrush facebook" [ref=f2916e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2916e148]:
+                  - link "Semrush twitter" [ref=f2916e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2916e150]:
+                - link "Adobe" [ref=f2916e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2916e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2916e154]:
+              - listitem [ref=f2916e155]:
+                - link "개인정보처리방침" [ref=f2916e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2916e157]:
+                - link "서비스 약관" [ref=f2916e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2916e159]:
+                - link "쿠키 설정" [ref=f2916e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2916e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2916e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2916e165] [cursor=pointer]:
+    - img [ref=f2916e167]
+    - generic:
+      - img

@@ -1,0 +1,813 @@
+- generic [active] [ref=f847e1]:
+  - generic [ref=f847e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f847e4]
+    - generic [ref=f847e5]:
+      - main [ref=f847e6]:
+        - generic [ref=f847e8]:
+          - generic [ref=f847e10]:
+            - generic [ref=f847e11]:
+              - link "Go to Semrush home" [ref=f847e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f847e13]
+              - navigation [ref=f847e15]:
+                - link "My apps" [ref=f847e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f847e18]: My apps
+                - link "Store" [ref=f847e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f847e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f847e22]:
+              - link "Exploding Topics" [ref=f847e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f847e25]: Exploding Topics
+            - generic [ref=f847e26]:
+              - link "User manual" [ref=f847e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f847e28]:
+                  - img
+                  - generic [ref=f847e29]: User manual
+              - button "Send feedback" [ref=f847e30] [cursor=pointer]:
+                - generic [ref=f847e31]:
+                  - img
+                  - generic [ref=f847e32]: Send feedback
+              - button "Open the app settings menu" [ref=f847e33] [cursor=pointer]:
+                - img [ref=f847e35]
+          - iframe [ref=f847e38]:
+            - generic [ref=f848e81]:
+              - generic [ref=f848e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f848e83]:
+                  - link [ref=f848e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f848e85]
+                  - link "Dashboard" [ref=f848e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f848e105]
+                    - generic [ref=f848e109]: Dashboard
+                  - link "Trend Tracking" [ref=f848e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f848e112]
+                    - generic [ref=f848e120]: Trend Tracking
+                  - link "Trends Database" [ref=f848e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f848e123]
+                    - generic [ref=f848e128]: Trends Database
+                    - img [ref=f848e129]
+                  - link "TikTok Insights BETA" [ref=f848e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f848e133]
+                    - generic [ref=f848e137]: TikTok Insights
+                    - generic [ref=f848e138]: BETA
+                  - link "Trend Analysis" [ref=f848e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f848e141]
+                    - generic [ref=f848e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f848e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f848e148]
+                    - generic [ref=f848e151]: Trending Startups
+                  - link "Trending Products" [ref=f848e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f848e154]
+                    - generic [ref=f848e161]: Trending Products
+                  - link "Meta Trends" [ref=f848e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f848e164]
+                    - generic [ref=f848e168]: Meta Trends
+                  - link "Reports Library" [ref=f848e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f848e171]
+                    - generic [ref=f848e178]: Reports Library
+                  - link "API Access" [ref=f848e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f848e181]
+                    - generic [ref=f848e185]: API Access
+              - generic [ref=f848e186]:
+                - generic [ref=f848e187]:
+                  - link "Database" [ref=f848e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f848e189]: /
+                  - generic [ref=f848e190]: Productivity
+                - generic [ref=f848e191]:
+                  - generic [ref=f848e192]: Productivity Topics
+                  - button "Export Trend Data to CSV" [ref=f848e194] [cursor=pointer]:
+                    - img [ref=f848e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f848e199]:
+                  - generic [ref=f848e200]:
+                    - generic [ref=f848e201]: Sort By
+                    - generic [ref=f848e206] [cursor=pointer]:
+                      - generic [ref=f848e207]: Discovered Date
+                      - img [ref=f848e208]
+                  - generic [ref=f848e210]:
+                    - generic [ref=f848e211]: Timeframe
+                    - generic [ref=f848e216] [cursor=pointer]:
+                      - generic [ref=f848e217]: 5 years
+                      - img [ref=f848e218]
+                  - generic [ref=f848e220]:
+                    - generic [ref=f848e221]: Growth
+                    - generic [ref=f848e226] [cursor=pointer]:
+                      - generic [ref=f848e227]: regular
+                      - img [ref=f848e228]
+                  - generic [ref=f848e230]:
+                    - generic [ref=f848e231]: Type
+                    - generic [ref=f848e236] [cursor=pointer]:
+                      - generic [ref=f848e237]: non-brands
+                      - img [ref=f848e238]
+                  - generic [ref=f848e240]:
+                    - generic [ref=f848e241]: Volatility
+                    - generic [ref=f848e246] [cursor=pointer]:
+                      - generic [ref=f848e247]: Volatile + Stable
+                      - img [ref=f848e248]
+                - generic [ref=f848e251]:
+                  - link "Viwoods 9.9K Volume +7500% Growth Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers. Track Topic" [ref=f848e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/viwoods-5NxffQDC
+                    - link "Viwoods 9.9K Volume +7500% Growth Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers. Track Topic" [ref=f848e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/viwoods-5NxffQDC
+                      - generic [ref=f848e255]:
+                        - generic [ref=f848e256]:
+                          - generic [ref=f848e258]: Viwoods
+                          - generic [ref=f848e261]:
+                            - generic [ref=f848e262]:
+                              - generic [ref=f848e263]: 9.9K
+                              - generic [ref=f848e264]: Volume
+                            - generic [ref=f848e265]:
+                              - generic [ref=f848e266]: +7500%
+                              - generic [ref=f848e267]: Growth
+                        - generic [ref=f848e271]:
+                          - generic [ref=f848e272]: Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers.
+                          - generic [ref=f848e276]: Track Topic
+                  - link "Reworkd 320 Volume +7300% Growth Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions. Track Topic" [ref=f848e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reworkd-6Mc75dxn
+                    - link "Reworkd 320 Volume +7300% Growth Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions. Track Topic" [ref=f848e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reworkd-6Mc75dxn
+                      - generic [ref=f848e280]:
+                        - generic [ref=f848e281]:
+                          - generic [ref=f848e283]: Reworkd
+                          - generic [ref=f848e286]:
+                            - generic [ref=f848e287]:
+                              - generic [ref=f848e288]: "320"
+                              - generic [ref=f848e289]: Volume
+                            - generic [ref=f848e290]:
+                              - generic [ref=f848e291]: +7300%
+                              - generic [ref=f848e292]: Growth
+                        - generic [ref=f848e296]:
+                          - generic [ref=f848e297]: Platform that automates the entire web data pipeline, facilitating tasks such as scanning websites, generating code, running extractors, validating results, and outputting data. It differentiates itself by offering a comprehensive solution that streamlines the data extraction process, reducing manual effort and increasing efficiency for users. Reworkd is primarily targeted at businesses and developers who require efficient and automated data extraction and processing solutions.
+                          - generic [ref=f848e301]: Track Topic
+                  - link "Plaud Note 110K Volume +8800% Growth Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management. Track Topic" [ref=f848e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plaud-note
+                    - link "Plaud Note 110K Volume +8800% Growth Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management. Track Topic" [ref=f848e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plaud-note
+                      - generic [ref=f848e305]:
+                        - generic [ref=f848e306]:
+                          - generic [ref=f848e308]: Plaud Note
+                          - generic [ref=f848e311]:
+                            - generic [ref=f848e312]:
+                              - generic [ref=f848e313]: 110K
+                              - generic [ref=f848e314]: Volume
+                            - generic [ref=f848e315]:
+                              - generic [ref=f848e316]: +8800%
+                              - generic [ref=f848e317]: Growth
+                        - generic [ref=f848e321]:
+                          - generic [ref=f848e322]: Smart AI notetaking device that functions as a voice recorder with features like transcription and summarization. It enhances productivity by allowing users to efficiently capture and organize spoken information, distinguishing itself with advanced AI capabilities for accurate transcription and summarization. The device is primarily targeted at professionals seeking to streamline their workflow and improve information management.
+                          - generic [ref=f848e326]: Track Topic
+                  - link "Etsyhunt 4.4K Volume +5600% Growth Tool designed to assist Etsy sellers in enhancing their shop's rank and visibility through data-driven insights. It offers features for Etsy SEO, product listings, and tags optimization, distinguishing itself by providing comprehensive analytics to improve seller performance. Etsyhunt primarily benefits Etsy sellers looking to optimize their shop's visibility and increase sales through strategic data utilization. Track Topic" [ref=f848e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/etsyhunt-keoEeF9z
+                    - link "Etsyhunt 4.4K Volume +5600% Growth Tool designed to assist Etsy sellers in enhancing their shop's rank and visibility through data-driven insights. It offers features for Etsy SEO, product listings, and tags optimization, distinguishing itself by providing comprehensive analytics to improve seller performance. Etsyhunt primarily benefits Etsy sellers looking to optimize their shop's visibility and increase sales through strategic data utilization. Track Topic" [ref=f848e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/etsyhunt-keoEeF9z
+                      - generic [ref=f848e330]:
+                        - generic [ref=f848e331]:
+                          - generic [ref=f848e333]: Etsyhunt
+                          - generic [ref=f848e336]:
+                            - generic [ref=f848e337]:
+                              - generic [ref=f848e338]: 4.4K
+                              - generic [ref=f848e339]: Volume
+                            - generic [ref=f848e340]:
+                              - generic [ref=f848e341]: +5600%
+                              - generic [ref=f848e342]: Growth
+                        - generic [ref=f848e346]:
+                          - generic [ref=f848e347]: Tool designed to assist Etsy sellers in enhancing their shop's rank and visibility through data-driven insights. It offers features for Etsy SEO, product listings, and tags optimization, distinguishing itself by providing comprehensive analytics to improve seller performance. Etsyhunt primarily benefits Etsy sellers looking to optimize their shop's visibility and increase sales through strategic data utilization.
+                          - generic [ref=f848e351]: Track Topic
+                  - link "Delphi AI 6.6K Volume +4500% Growth Project developed by the Allen Institute for AI (AI2) that aims to provide ethical judgments on a wide range of everyday situations. It is designed to help people understand the moral implications of their actions by providing insights into what might be considered right or wrong in various contexts. Delphi AI uses machine learning models trained on large datasets to make these ethical assessments. Track Topic" [ref=f848e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/delphi-ai
+                    - link "Delphi AI 6.6K Volume +4500% Growth Project developed by the Allen Institute for AI (AI2) that aims to provide ethical judgments on a wide range of everyday situations. It is designed to help people understand the moral implications of their actions by providing insights into what might be considered right or wrong in various contexts. Delphi AI uses machine learning models trained on large datasets to make these ethical assessments. Track Topic" [ref=f848e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/delphi-ai
+                      - generic [ref=f848e355]:
+                        - generic [ref=f848e356]:
+                          - generic [ref=f848e358]: Delphi AI
+                          - generic [ref=f848e361]:
+                            - generic [ref=f848e362]:
+                              - generic [ref=f848e363]: 6.6K
+                              - generic [ref=f848e364]: Volume
+                            - generic [ref=f848e365]:
+                              - generic [ref=f848e366]: +4500%
+                              - generic [ref=f848e367]: Growth
+                        - generic [ref=f848e371]:
+                          - generic [ref=f848e372]: Project developed by the Allen Institute for AI (AI2) that aims to provide ethical judgments on a wide range of everyday situations. It is designed to help people understand the moral implications of their actions by providing insights into what might be considered right or wrong in various contexts. Delphi AI uses machine learning models trained on large datasets to make these ethical assessments.
+                          - generic [ref=f848e376]: Track Topic
+                  - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f848e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                    - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f848e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                      - generic [ref=f848e380]:
+                        - generic [ref=f848e381]:
+                          - generic [ref=f848e383]: Notesnook
+                          - generic [ref=f848e386]:
+                            - generic [ref=f848e387]:
+                              - generic [ref=f848e388]: 18.1K
+                              - generic [ref=f848e389]: Volume
+                            - generic [ref=f848e390]:
+                              - generic [ref=f848e391]: +5800%
+                              - generic [ref=f848e392]: Growth
+                        - generic [ref=f848e396]:
+                          - generic [ref=f848e397]: This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information.
+                          - generic [ref=f848e401]: Track Topic
+                  - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f848e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                    - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f848e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                      - generic [ref=f848e405]:
+                        - generic [ref=f848e406]:
+                          - generic [ref=f848e408]: Smart Standing Desk
+                          - generic [ref=f848e411]:
+                            - generic [ref=f848e412]:
+                              - generic [ref=f848e413]: "260"
+                              - generic [ref=f848e414]: Volume
+                            - generic [ref=f848e415]:
+                              - generic [ref=f848e416]: +1900%
+                              - generic [ref=f848e417]: Growth
+                        - generic [ref=f848e421]:
+                          - generic [ref=f848e422]: A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture.
+                          - generic [ref=f848e426]: Track Topic
+                  - link "Countik 49.5K Volume +5100% Growth Tool designed to provide real-time follower count updates for TikTok users, known for its speed and accuracy. Countik differentiates itself by offering precise and up-to-date follower statistics, which can be crucial for influencers and marketers to track their social media growth and engagement. The primary users of Countik are TikTok influencers, marketers, and social media managers who require accurate data to analyze their audience reach and engagement metrics. Track Topic" [ref=f848e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/countik-eXhW3zR2
+                    - link "Countik 49.5K Volume +5100% Growth Tool designed to provide real-time follower count updates for TikTok users, known for its speed and accuracy. Countik differentiates itself by offering precise and up-to-date follower statistics, which can be crucial for influencers and marketers to track their social media growth and engagement. The primary users of Countik are TikTok influencers, marketers, and social media managers who require accurate data to analyze their audience reach and engagement metrics. Track Topic" [ref=f848e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/countik-eXhW3zR2
+                      - generic [ref=f848e430]:
+                        - generic [ref=f848e431]:
+                          - generic [ref=f848e433]: Countik
+                          - generic [ref=f848e436]:
+                            - generic [ref=f848e437]:
+                              - generic [ref=f848e438]: 49.5K
+                              - generic [ref=f848e439]: Volume
+                            - generic [ref=f848e440]:
+                              - generic [ref=f848e441]: +5100%
+                              - generic [ref=f848e442]: Growth
+                        - generic [ref=f848e446]:
+                          - generic [ref=f848e447]: Tool designed to provide real-time follower count updates for TikTok users, known for its speed and accuracy. Countik differentiates itself by offering precise and up-to-date follower statistics, which can be crucial for influencers and marketers to track their social media growth and engagement. The primary users of Countik are TikTok influencers, marketers, and social media managers who require accurate data to analyze their audience reach and engagement metrics.
+                          - generic [ref=f848e451]: Track Topic
+                  - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f848e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                    - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f848e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                      - generic [ref=f848e455]:
+                        - generic [ref=f848e456]:
+                          - generic [ref=f848e458]: Dual laptop screen extender
+                          - generic [ref=f848e461]:
+                            - generic [ref=f848e462]:
+                              - generic [ref=f848e463]: "720"
+                              - generic [ref=f848e464]: Volume
+                            - generic [ref=f848e465]:
+                              - generic [ref=f848e466]: +4100%
+                              - generic [ref=f848e467]: Growth
+                        - generic [ref=f848e471]:
+                          - generic [ref=f848e472]: A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management.
+                          - generic [ref=f848e476]: Track Topic
+                  - link "Triple laptop screen extender 1K Volume +3900% Growth A portable device designed to expand a laptop's display capabilities by adding additional screens, thereby enhancing productivity through increased display space. These extenders typically feature Full HD displays and are available in various sizes, offering easy connectivity options via HDMI or USB-C. They are particularly beneficial for professionals and students who require multitasking capabilities and a larger workspace on the go. Track Topic" [ref=f848e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/triple-laptop-screen-extender-6CkRM5YM
+                    - link "Triple laptop screen extender 1K Volume +3900% Growth A portable device designed to expand a laptop's display capabilities by adding additional screens, thereby enhancing productivity through increased display space. These extenders typically feature Full HD displays and are available in various sizes, offering easy connectivity options via HDMI or USB-C. They are particularly beneficial for professionals and students who require multitasking capabilities and a larger workspace on the go. Track Topic" [ref=f848e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/triple-laptop-screen-extender-6CkRM5YM
+                      - generic [ref=f848e480]:
+                        - generic [ref=f848e481]:
+                          - generic [ref=f848e483]: Triple laptop screen extender
+                          - generic [ref=f848e486]:
+                            - generic [ref=f848e487]:
+                              - generic [ref=f848e488]: 1K
+                              - generic [ref=f848e489]: Volume
+                            - generic [ref=f848e490]:
+                              - generic [ref=f848e491]: +3900%
+                              - generic [ref=f848e492]: Growth
+                        - generic [ref=f848e496]:
+                          - generic [ref=f848e497]: A portable device designed to expand a laptop's display capabilities by adding additional screens, thereby enhancing productivity through increased display space. These extenders typically feature Full HD displays and are available in various sizes, offering easy connectivity options via HDMI or USB-C. They are particularly beneficial for professionals and students who require multitasking capabilities and a larger workspace on the go.
+                          - generic [ref=f848e501]: Track Topic
+                  - link "Opentofu 22.2K Volume +7100% Growth Infrastructure as code tool enabling users to define cloud and on-premises resources through human-readable configuration files. It offers versioning capabilities, facilitating the management and tracking of infrastructure configuration changes. This tool is particularly beneficial for IT professionals and organizations seeking efficient infrastructure management and deployment solutions. Track Topic" [ref=f848e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/opentofu-nTAMqBW5
+                    - link "Opentofu 22.2K Volume +7100% Growth Infrastructure as code tool enabling users to define cloud and on-premises resources through human-readable configuration files. It offers versioning capabilities, facilitating the management and tracking of infrastructure configuration changes. This tool is particularly beneficial for IT professionals and organizations seeking efficient infrastructure management and deployment solutions. Track Topic" [ref=f848e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/opentofu-nTAMqBW5
+                      - generic [ref=f848e505]:
+                        - generic [ref=f848e506]:
+                          - generic [ref=f848e508]: Opentofu
+                          - generic [ref=f848e511]:
+                            - generic [ref=f848e512]:
+                              - generic [ref=f848e513]: 22.2K
+                              - generic [ref=f848e514]: Volume
+                            - generic [ref=f848e515]:
+                              - generic [ref=f848e516]: +7100%
+                              - generic [ref=f848e517]: Growth
+                        - generic [ref=f848e521]:
+                          - generic [ref=f848e522]: Infrastructure as code tool enabling users to define cloud and on-premises resources through human-readable configuration files. It offers versioning capabilities, facilitating the management and tracking of infrastructure configuration changes. This tool is particularly beneficial for IT professionals and organizations seeking efficient infrastructure management and deployment solutions.
+                          - generic [ref=f848e526]: Track Topic
+                  - link "Goblin tools 110K Volume +4100% Growth A collection of digital tools designed to enhance productivity and organization through various functionalities such as a Magic ToDo list, Formalizer, Judge, Professor, Consultant, Estimator, Compiler, and Chef. These tools provide users with a comprehensive suite to manage tasks, formalize documents, estimate project timelines, and more, distinguishing themselves by offering a diverse range of applications in one platform. Goblin tools are particularly beneficial for individuals and professionals seeking to streamline their workflow and improve efficiency in both personal and professional settings. Track Topic" [ref=f848e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/goblin-tools-8mxg3Jo8
+                    - link "Goblin tools 110K Volume +4100% Growth A collection of digital tools designed to enhance productivity and organization through various functionalities such as a Magic ToDo list, Formalizer, Judge, Professor, Consultant, Estimator, Compiler, and Chef. These tools provide users with a comprehensive suite to manage tasks, formalize documents, estimate project timelines, and more, distinguishing themselves by offering a diverse range of applications in one platform. Goblin tools are particularly beneficial for individuals and professionals seeking to streamline their workflow and improve efficiency in both personal and professional settings. Track Topic" [ref=f848e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/goblin-tools-8mxg3Jo8
+                      - generic [ref=f848e530]:
+                        - generic [ref=f848e531]:
+                          - generic [ref=f848e533]: Goblin tools
+                          - generic [ref=f848e536]:
+                            - generic [ref=f848e537]:
+                              - generic [ref=f848e538]: 110K
+                              - generic [ref=f848e539]: Volume
+                            - generic [ref=f848e540]:
+                              - generic [ref=f848e541]: +4100%
+                              - generic [ref=f848e542]: Growth
+                        - generic [ref=f848e546]:
+                          - generic [ref=f848e547]: A collection of digital tools designed to enhance productivity and organization through various functionalities such as a Magic ToDo list, Formalizer, Judge, Professor, Consultant, Estimator, Compiler, and Chef. These tools provide users with a comprehensive suite to manage tasks, formalize documents, estimate project timelines, and more, distinguishing themselves by offering a diverse range of applications in one platform. Goblin tools are particularly beneficial for individuals and professionals seeking to streamline their workflow and improve efficiency in both personal and professional settings.
+                          - generic [ref=f848e551]: Track Topic
+                  - link "assest 12.1K Volume +37% Growth Resources owned by individuals or businesses that have economic value and can provide future benefits. Assets can be classified into various types, such as current assets, fixed assets, intangible assets, and financial assets, each serving different purposes and offering distinct advantages. They are essential for financial planning and investment, benefiting businesses and individuals seeking to manage their wealth and resources effectively. Track Topic" [ref=f848e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/assest
+                    - link "assest 12.1K Volume +37% Growth Resources owned by individuals or businesses that have economic value and can provide future benefits. Assets can be classified into various types, such as current assets, fixed assets, intangible assets, and financial assets, each serving different purposes and offering distinct advantages. They are essential for financial planning and investment, benefiting businesses and individuals seeking to manage their wealth and resources effectively. Track Topic" [ref=f848e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/assest
+                      - generic [ref=f848e555]:
+                        - generic [ref=f848e556]:
+                          - generic [ref=f848e558]: assest
+                          - generic [ref=f848e561]:
+                            - generic [ref=f848e562]:
+                              - generic [ref=f848e563]: 12.1K
+                              - generic [ref=f848e564]: Volume
+                            - generic [ref=f848e565]:
+                              - generic [ref=f848e566]: +37%
+                              - generic [ref=f848e567]: Growth
+                        - generic [ref=f848e571]:
+                          - generic [ref=f848e572]: Resources owned by individuals or businesses that have economic value and can provide future benefits. Assets can be classified into various types, such as current assets, fixed assets, intangible assets, and financial assets, each serving different purposes and offering distinct advantages. They are essential for financial planning and investment, benefiting businesses and individuals seeking to manage their wealth and resources effectively.
+                          - generic [ref=f848e576]: Track Topic
+                  - link "Dolphin anty 49.5K Volume +5300% Growth Anti-detect browser designed to assist users in affiliate marketing, traffic arbitrage, and managing multiple accounts without detection. It differentiates itself by providing tools that help users mask their digital fingerprints, allowing for seamless operation across various platforms without being flagged. The primary users of this browser are digital marketers and individuals involved in online activities requiring anonymity and account management. Track Topic" [ref=f848e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dolphin-anty-yaSL5Jgz
+                    - link "Dolphin anty 49.5K Volume +5300% Growth Anti-detect browser designed to assist users in affiliate marketing, traffic arbitrage, and managing multiple accounts without detection. It differentiates itself by providing tools that help users mask their digital fingerprints, allowing for seamless operation across various platforms without being flagged. The primary users of this browser are digital marketers and individuals involved in online activities requiring anonymity and account management. Track Topic" [ref=f848e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dolphin-anty-yaSL5Jgz
+                      - generic [ref=f848e580]:
+                        - generic [ref=f848e581]:
+                          - generic [ref=f848e583]: Dolphin anty
+                          - generic [ref=f848e586]:
+                            - generic [ref=f848e587]:
+                              - generic [ref=f848e588]: 49.5K
+                              - generic [ref=f848e589]: Volume
+                            - generic [ref=f848e590]:
+                              - generic [ref=f848e591]: +5300%
+                              - generic [ref=f848e592]: Growth
+                        - generic [ref=f848e596]:
+                          - generic [ref=f848e597]: Anti-detect browser designed to assist users in affiliate marketing, traffic arbitrage, and managing multiple accounts without detection. It differentiates itself by providing tools that help users mask their digital fingerprints, allowing for seamless operation across various platforms without being flagged. The primary users of this browser are digital marketers and individuals involved in online activities requiring anonymity and account management.
+                          - generic [ref=f848e601]: Track Topic
+                  - link "Ai form generator 880 Volume +2500% Growth Tool that utilizes artificial intelligence to create forms, surveys, and quizzes, enhancing user experience with AI-powered question generation and intelligent content import. This generator differentiates itself by automating the creation process, saving time and effort for users while ensuring the forms are engaging and relevant. It is particularly beneficial for businesses, educators, and researchers who require efficient and dynamic form creation solutions. Track Topic" [ref=f848e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-form-generator-PnBw6xzH
+                    - link "Ai form generator 880 Volume +2500% Growth Tool that utilizes artificial intelligence to create forms, surveys, and quizzes, enhancing user experience with AI-powered question generation and intelligent content import. This generator differentiates itself by automating the creation process, saving time and effort for users while ensuring the forms are engaging and relevant. It is particularly beneficial for businesses, educators, and researchers who require efficient and dynamic form creation solutions. Track Topic" [ref=f848e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-form-generator-PnBw6xzH
+                      - generic [ref=f848e605]:
+                        - generic [ref=f848e606]:
+                          - generic [ref=f848e608]: Ai form generator
+                          - generic [ref=f848e611]:
+                            - generic [ref=f848e612]:
+                              - generic [ref=f848e613]: "880"
+                              - generic [ref=f848e614]: Volume
+                            - generic [ref=f848e615]:
+                              - generic [ref=f848e616]: +2500%
+                              - generic [ref=f848e617]: Growth
+                        - generic [ref=f848e621]:
+                          - generic [ref=f848e622]: Tool that utilizes artificial intelligence to create forms, surveys, and quizzes, enhancing user experience with AI-powered question generation and intelligent content import. This generator differentiates itself by automating the creation process, saving time and effort for users while ensuring the forms are engaging and relevant. It is particularly beneficial for businesses, educators, and researchers who require efficient and dynamic form creation solutions.
+                          - generic [ref=f848e626]: Track Topic
+                  - link "Law chatgpt 1K Volume +2300% Growth Specialized application of ChatGPT technology designed to produce high-quality legal documents efficiently, including contracts, letters, legal analysis, and custom clauses. It differentiates itself by leveraging advanced AI to streamline the creation of legal content, reducing time and effort for legal professionals. The primary users are legal practitioners and firms seeking to enhance productivity and accuracy in document preparation. Track Topic" [ref=f848e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/law-chatgpt-3emPdZMc
+                    - link "Law chatgpt 1K Volume +2300% Growth Specialized application of ChatGPT technology designed to produce high-quality legal documents efficiently, including contracts, letters, legal analysis, and custom clauses. It differentiates itself by leveraging advanced AI to streamline the creation of legal content, reducing time and effort for legal professionals. The primary users are legal practitioners and firms seeking to enhance productivity and accuracy in document preparation. Track Topic" [ref=f848e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/law-chatgpt-3emPdZMc
+                      - generic [ref=f848e630]:
+                        - generic [ref=f848e631]:
+                          - generic [ref=f848e633]: Law chatgpt
+                          - generic [ref=f848e636]:
+                            - generic [ref=f848e637]:
+                              - generic [ref=f848e638]: 1K
+                              - generic [ref=f848e639]: Volume
+                            - generic [ref=f848e640]:
+                              - generic [ref=f848e641]: +2300%
+                              - generic [ref=f848e642]: Growth
+                        - generic [ref=f848e646]:
+                          - generic [ref=f848e647]: Specialized application of ChatGPT technology designed to produce high-quality legal documents efficiently, including contracts, letters, legal analysis, and custom clauses. It differentiates itself by leveraging advanced AI to streamline the creation of legal content, reducing time and effort for legal professionals. The primary users are legal practitioners and firms seeking to enhance productivity and accuracy in document preparation.
+                          - generic [ref=f848e651]: Track Topic
+                  - link "One Sec app 4.4K Volume +3000% Growth An application designed to help users reduce their social media usage by introducing a brief pause before they open distracting apps. By prompting users to take a deep breath and think twice before accessing social media, it increases awareness of their actions and encourages more mindful usage. This app is particularly beneficial for individuals looking to manage their screen time and reduce unconscious social media consumption. Track Topic" [ref=f848e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/one-sec-app
+                    - link "One Sec app 4.4K Volume +3000% Growth An application designed to help users reduce their social media usage by introducing a brief pause before they open distracting apps. By prompting users to take a deep breath and think twice before accessing social media, it increases awareness of their actions and encourages more mindful usage. This app is particularly beneficial for individuals looking to manage their screen time and reduce unconscious social media consumption. Track Topic" [ref=f848e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/one-sec-app
+                      - generic [ref=f848e655]:
+                        - generic [ref=f848e656]:
+                          - generic [ref=f848e658]: One Sec app
+                          - generic [ref=f848e661]:
+                            - generic [ref=f848e662]:
+                              - generic [ref=f848e663]: 4.4K
+                              - generic [ref=f848e664]: Volume
+                            - generic [ref=f848e665]:
+                              - generic [ref=f848e666]: +3000%
+                              - generic [ref=f848e667]: Growth
+                        - generic [ref=f848e671]:
+                          - generic [ref=f848e672]: An application designed to help users reduce their social media usage by introducing a brief pause before they open distracting apps. By prompting users to take a deep breath and think twice before accessing social media, it increases awareness of their actions and encourages more mindful usage. This app is particularly beneficial for individuals looking to manage their screen time and reduce unconscious social media consumption.
+                          - generic [ref=f848e676]: Track Topic
+                  - link "Minimalist Phone app 5.4K Volume +3900% Growth Mobile application designed to help users focus on their most productive apps and reduce distractions. It includes features such as app blockers, grayscale mode, blank space, and time limits to help users stay focused, reduce screen time, and avoid social media and other distractions. The app is targeted at individuals seeking to improve their concentration and support digital detox efforts. Track Topic" [ref=f848e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/minimalist-phone-app
+                    - link "Minimalist Phone app 5.4K Volume +3900% Growth Mobile application designed to help users focus on their most productive apps and reduce distractions. It includes features such as app blockers, grayscale mode, blank space, and time limits to help users stay focused, reduce screen time, and avoid social media and other distractions. The app is targeted at individuals seeking to improve their concentration and support digital detox efforts. Track Topic" [ref=f848e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/minimalist-phone-app
+                      - generic [ref=f848e680]:
+                        - generic [ref=f848e681]:
+                          - generic [ref=f848e683]: Minimalist Phone app
+                          - generic [ref=f848e686]:
+                            - generic [ref=f848e687]:
+                              - generic [ref=f848e688]: 5.4K
+                              - generic [ref=f848e689]: Volume
+                            - generic [ref=f848e690]:
+                              - generic [ref=f848e691]: +3900%
+                              - generic [ref=f848e692]: Growth
+                        - generic [ref=f848e696]:
+                          - generic [ref=f848e697]: Mobile application designed to help users focus on their most productive apps and reduce distractions. It includes features such as app blockers, grayscale mode, blank space, and time limits to help users stay focused, reduce screen time, and avoid social media and other distractions. The app is targeted at individuals seeking to improve their concentration and support digital detox efforts.
+                          - generic [ref=f848e701]: Track Topic
+                  - link "Ai calendar 2.4K Volume +2400% Growth AI-powered scheduling assistants or calendar tools are designed to help manage and organize tasks, reschedule conflicts, and optimize time management through artificial intelligence. These tools differentiate themselves by using machine learning algorithms to predict scheduling needs, automate meeting arrangements, and provide personalized time management suggestions, enhancing productivity and efficiency. They are particularly beneficial for busy professionals and organizations seeking to streamline their scheduling processes and improve overall time management. Track Topic" [ref=f848e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-calendar-YfPpSiZz
+                    - link "Ai calendar 2.4K Volume +2400% Growth AI-powered scheduling assistants or calendar tools are designed to help manage and organize tasks, reschedule conflicts, and optimize time management through artificial intelligence. These tools differentiate themselves by using machine learning algorithms to predict scheduling needs, automate meeting arrangements, and provide personalized time management suggestions, enhancing productivity and efficiency. They are particularly beneficial for busy professionals and organizations seeking to streamline their scheduling processes and improve overall time management. Track Topic" [ref=f848e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-calendar-YfPpSiZz
+                      - generic [ref=f848e705]:
+                        - generic [ref=f848e706]:
+                          - generic [ref=f848e708]: Ai calendar
+                          - generic [ref=f848e711]:
+                            - generic [ref=f848e712]:
+                              - generic [ref=f848e713]: 2.4K
+                              - generic [ref=f848e714]: Volume
+                            - generic [ref=f848e715]:
+                              - generic [ref=f848e716]: +2400%
+                              - generic [ref=f848e717]: Growth
+                        - generic [ref=f848e721]:
+                          - generic [ref=f848e722]: AI-powered scheduling assistants or calendar tools are designed to help manage and organize tasks, reschedule conflicts, and optimize time management through artificial intelligence. These tools differentiate themselves by using machine learning algorithms to predict scheduling needs, automate meeting arrangements, and provide personalized time management suggestions, enhancing productivity and efficiency. They are particularly beneficial for busy professionals and organizations seeking to streamline their scheduling processes and improve overall time management.
+                          - generic [ref=f848e726]: Track Topic
+                  - link "Etravelsim 8.1K Volume +4800% Growth A website that provides international travel SIM cards and eSIMs for travelers, designed to offer affordable data, voice, and text services in various countries. It allows travelers to stay connected without incurring high roaming charges, with plans that cover multiple countries for convenience. The service is beneficial for people traveling across different regions, offering both physical SIM cards and eSIMs for compatible devices. Track Topic" [ref=f848e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/etravelsim-iF5vqmko
+                    - link "Etravelsim 8.1K Volume +4800% Growth A website that provides international travel SIM cards and eSIMs for travelers, designed to offer affordable data, voice, and text services in various countries. It allows travelers to stay connected without incurring high roaming charges, with plans that cover multiple countries for convenience. The service is beneficial for people traveling across different regions, offering both physical SIM cards and eSIMs for compatible devices. Track Topic" [ref=f848e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/etravelsim-iF5vqmko
+                      - generic [ref=f848e730]:
+                        - generic [ref=f848e731]:
+                          - generic [ref=f848e733]: Etravelsim
+                          - generic [ref=f848e736]:
+                            - generic [ref=f848e737]:
+                              - generic [ref=f848e738]: 8.1K
+                              - generic [ref=f848e739]: Volume
+                            - generic [ref=f848e740]:
+                              - generic [ref=f848e741]: +4800%
+                              - generic [ref=f848e742]: Growth
+                        - generic [ref=f848e746]:
+                          - generic [ref=f848e747]: A website that provides international travel SIM cards and eSIMs for travelers, designed to offer affordable data, voice, and text services in various countries. It allows travelers to stay connected without incurring high roaming charges, with plans that cover multiple countries for convenience. The service is beneficial for people traveling across different regions, offering both physical SIM cards and eSIMs for compatible devices.
+                          - generic [ref=f848e751]: Track Topic
+                  - link "Zettle 110K Volume +110% Growth Financial technology company providing mobile payment solutions, recognized for its card readers and point-of-sale systems. It differentiates itself by offering seamless integration with various business tools and services, enhancing the efficiency of payment processing for small to medium-sized businesses. The primary users of Zettle's services are small business owners and entrepreneurs seeking reliable and versatile payment solutions. Track Topic" [ref=f848e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zettle-1-FKxp3XqG
+                    - link "Zettle 110K Volume +110% Growth Financial technology company providing mobile payment solutions, recognized for its card readers and point-of-sale systems. It differentiates itself by offering seamless integration with various business tools and services, enhancing the efficiency of payment processing for small to medium-sized businesses. The primary users of Zettle's services are small business owners and entrepreneurs seeking reliable and versatile payment solutions. Track Topic" [ref=f848e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zettle-1-FKxp3XqG
+                      - generic [ref=f848e755]:
+                        - generic [ref=f848e756]:
+                          - generic [ref=f848e758]: Zettle
+                          - generic [ref=f848e761]:
+                            - generic [ref=f848e762]:
+                              - generic [ref=f848e763]: 110K
+                              - generic [ref=f848e764]: Volume
+                            - generic [ref=f848e765]:
+                              - generic [ref=f848e766]: +110%
+                              - generic [ref=f848e767]: Growth
+                        - generic [ref=f848e771]:
+                          - generic [ref=f848e772]: Financial technology company providing mobile payment solutions, recognized for its card readers and point-of-sale systems. It differentiates itself by offering seamless integration with various business tools and services, enhancing the efficiency of payment processing for small to medium-sized businesses. The primary users of Zettle's services are small business owners and entrepreneurs seeking reliable and versatile payment solutions.
+                          - generic [ref=f848e776]: Track Topic
+                  - link "LLM App 1K Volume +2600% Growth The LLM App by Pathway enables users to create dynamic, real-time applications utilizing large language models. It offers resources and guides to assist users in developing AI-driven applications capable of performing various natural language processing tasks, setting it apart with its focus on real-time capabilities. This app is particularly beneficial for developers and businesses looking to integrate advanced NLP functionalities into their applications. Track Topic" [ref=f848e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/llm-app
+                    - link "LLM App 1K Volume +2600% Growth The LLM App by Pathway enables users to create dynamic, real-time applications utilizing large language models. It offers resources and guides to assist users in developing AI-driven applications capable of performing various natural language processing tasks, setting it apart with its focus on real-time capabilities. This app is particularly beneficial for developers and businesses looking to integrate advanced NLP functionalities into their applications. Track Topic" [ref=f848e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/llm-app
+                      - generic [ref=f848e780]:
+                        - generic [ref=f848e781]:
+                          - generic [ref=f848e783]: LLM App
+                          - generic [ref=f848e786]:
+                            - generic [ref=f848e787]:
+                              - generic [ref=f848e788]: 1K
+                              - generic [ref=f848e789]: Volume
+                            - generic [ref=f848e790]:
+                              - generic [ref=f848e791]: +2600%
+                              - generic [ref=f848e792]: Growth
+                        - generic [ref=f848e796]:
+                          - generic [ref=f848e797]: The LLM App by Pathway enables users to create dynamic, real-time applications utilizing large language models. It offers resources and guides to assist users in developing AI-driven applications capable of performing various natural language processing tasks, setting it apart with its focus on real-time capabilities. This app is particularly beneficial for developers and businesses looking to integrate advanced NLP functionalities into their applications.
+                          - generic [ref=f848e801]: Track Topic
+                  - link "Ai links 4.4K Volume +2300% Growth Referring to a Chrome extension, AI Quick Links provides a collection of AI tools readily available for users. It enhances productivity by offering easy access to these tools directly from a new tab, eliminating the need for extensive searching. This extension is free to use, making AI tools more accessible to a wider audience. Track Topic" [ref=f848e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-links
+                    - link "Ai links 4.4K Volume +2300% Growth Referring to a Chrome extension, AI Quick Links provides a collection of AI tools readily available for users. It enhances productivity by offering easy access to these tools directly from a new tab, eliminating the need for extensive searching. This extension is free to use, making AI tools more accessible to a wider audience. Track Topic" [ref=f848e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-links
+                      - generic [ref=f848e805]:
+                        - generic [ref=f848e806]:
+                          - generic [ref=f848e808]: Ai links
+                          - generic [ref=f848e811]:
+                            - generic [ref=f848e812]:
+                              - generic [ref=f848e813]: 4.4K
+                              - generic [ref=f848e814]: Volume
+                            - generic [ref=f848e815]:
+                              - generic [ref=f848e816]: +2300%
+                              - generic [ref=f848e817]: Growth
+                        - generic [ref=f848e821]:
+                          - generic [ref=f848e822]: Referring to a Chrome extension, AI Quick Links provides a collection of AI tools readily available for users. It enhances productivity by offering easy access to these tools directly from a new tab, eliminating the need for extensive searching. This extension is free to use, making AI tools more accessible to a wider audience.
+                          - generic [ref=f848e826]: Track Topic
+                  - link "Meta Sound Collection 40.5K Volume +3700% Growth An audio library offering sound effects and royalty-free music for various multimedia projects. The Meta Sound Collection provides a wide range of high-quality audio assets that can be downloaded and used in videos, enhancing the auditory experience and production value. This collection is particularly useful for content creators, filmmakers, and multimedia professionals seeking diverse and accessible sound resources. Track Topic" [ref=f848e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/meta-sound-collection
+                    - link "Meta Sound Collection 40.5K Volume +3700% Growth An audio library offering sound effects and royalty-free music for various multimedia projects. The Meta Sound Collection provides a wide range of high-quality audio assets that can be downloaded and used in videos, enhancing the auditory experience and production value. This collection is particularly useful for content creators, filmmakers, and multimedia professionals seeking diverse and accessible sound resources. Track Topic" [ref=f848e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/meta-sound-collection
+                      - generic [ref=f848e830]:
+                        - generic [ref=f848e831]:
+                          - generic [ref=f848e833]: Meta Sound Collection
+                          - generic [ref=f848e836]:
+                            - generic [ref=f848e837]:
+                              - generic [ref=f848e838]: 40.5K
+                              - generic [ref=f848e839]: Volume
+                            - generic [ref=f848e840]:
+                              - generic [ref=f848e841]: +3700%
+                              - generic [ref=f848e842]: Growth
+                        - generic [ref=f848e846]:
+                          - generic [ref=f848e847]: An audio library offering sound effects and royalty-free music for various multimedia projects. The Meta Sound Collection provides a wide range of high-quality audio assets that can be downloaded and used in videos, enhancing the auditory experience and production value. This collection is particularly useful for content creators, filmmakers, and multimedia professionals seeking diverse and accessible sound resources.
+                          - generic [ref=f848e851]: Track Topic
+                  - link "Leatherman 368K Volume +38% Growth American brand specializing in high-quality multi-tools and knives, founded in 1983 by Tim Leatherman and Steve Berliner. Known for their durability and versatility, Leatherman products are popular among outdoor enthusiasts, military personnel, and professionals who require reliable tools for various tasks. The brand primarily targets individuals who need robust, multifunctional tools for outdoor activities, professional use, and everyday carry. Track Topic" [ref=f848e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/leatherman
+                    - link "Leatherman 368K Volume +38% Growth American brand specializing in high-quality multi-tools and knives, founded in 1983 by Tim Leatherman and Steve Berliner. Known for their durability and versatility, Leatherman products are popular among outdoor enthusiasts, military personnel, and professionals who require reliable tools for various tasks. The brand primarily targets individuals who need robust, multifunctional tools for outdoor activities, professional use, and everyday carry. Track Topic" [ref=f848e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/leatherman
+                      - generic [ref=f848e855]:
+                        - generic [ref=f848e856]:
+                          - generic [ref=f848e858]: Leatherman
+                          - generic [ref=f848e861]:
+                            - generic [ref=f848e862]:
+                              - generic [ref=f848e863]: 368K
+                              - generic [ref=f848e864]: Volume
+                            - generic [ref=f848e865]:
+                              - generic [ref=f848e866]: +38%
+                              - generic [ref=f848e867]: Growth
+                        - generic [ref=f848e871]:
+                          - generic [ref=f848e872]: American brand specializing in high-quality multi-tools and knives, founded in 1983 by Tim Leatherman and Steve Berliner. Known for their durability and versatility, Leatherman products are popular among outdoor enthusiasts, military personnel, and professionals who require reliable tools for various tasks. The brand primarily targets individuals who need robust, multifunctional tools for outdoor activities, professional use, and everyday carry.
+                          - generic [ref=f848e876]: Track Topic
+                  - 'link "Moonbird 18.1K Volume +260% Growth Moonbird encompasses two distinct entities: a personalized service for social media management and a physical device for breathing regulation. The social media management service aids individuals in monetizing their passions through dynamic ad campaigns, while the breathing guide device helps users regulate their breathing by providing a tactile rhythm to follow. These offerings are targeted at social media enthusiasts looking to grow their online presence and individuals seeking tools for stress management and improved breathing techniques. Track Topic" [ref=f848e878] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/moonbird
+                    - 'link "Moonbird 18.1K Volume +260% Growth Moonbird encompasses two distinct entities: a personalized service for social media management and a physical device for breathing regulation. The social media management service aids individuals in monetizing their passions through dynamic ad campaigns, while the breathing guide device helps users regulate their breathing by providing a tactile rhythm to follow. These offerings are targeted at social media enthusiasts looking to grow their online presence and individuals seeking tools for stress management and improved breathing techniques. Track Topic" [ref=f848e879]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/moonbird
+                      - generic [ref=f848e880]:
+                        - generic [ref=f848e881]:
+                          - generic [ref=f848e883]: Moonbird
+                          - generic [ref=f848e886]:
+                            - generic [ref=f848e887]:
+                              - generic [ref=f848e888]: 18.1K
+                              - generic [ref=f848e889]: Volume
+                            - generic [ref=f848e890]:
+                              - generic [ref=f848e891]: +260%
+                              - generic [ref=f848e892]: Growth
+                        - generic [ref=f848e896]:
+                          - generic [ref=f848e897]: "Moonbird encompasses two distinct entities: a personalized service for social media management and a physical device for breathing regulation. The social media management service aids individuals in monetizing their passions through dynamic ad campaigns, while the breathing guide device helps users regulate their breathing by providing a tactile rhythm to follow. These offerings are targeted at social media enthusiasts looking to grow their online presence and individuals seeking tools for stress management and improved breathing techniques."
+                          - generic [ref=f848e901]: Track Topic
+                  - link "Human resources management 201K Volume +42% Growth Strategic approach to the effective management of people in an organization to help the business gain a competitive advantage. It encompasses various functions such as recruitment, training, performance management, compensation, employee relations, compliance, and health and safety, all aimed at maximizing employee performance. Human resources management primarily benefits organizations seeking to optimize their workforce and achieve strategic objectives. Track Topic" [ref=f848e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/human-resources-management
+                    - link "Human resources management 201K Volume +42% Growth Strategic approach to the effective management of people in an organization to help the business gain a competitive advantage. It encompasses various functions such as recruitment, training, performance management, compensation, employee relations, compliance, and health and safety, all aimed at maximizing employee performance. Human resources management primarily benefits organizations seeking to optimize their workforce and achieve strategic objectives. Track Topic" [ref=f848e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/human-resources-management
+                      - generic [ref=f848e905]:
+                        - generic [ref=f848e906]:
+                          - generic [ref=f848e908]: Human resources management
+                          - generic [ref=f848e911]:
+                            - generic [ref=f848e912]:
+                              - generic [ref=f848e913]: 201K
+                              - generic [ref=f848e914]: Volume
+                            - generic [ref=f848e915]:
+                              - generic [ref=f848e916]: +42%
+                              - generic [ref=f848e917]: Growth
+                        - generic [ref=f848e921]:
+                          - generic [ref=f848e922]: Strategic approach to the effective management of people in an organization to help the business gain a competitive advantage. It encompasses various functions such as recruitment, training, performance management, compensation, employee relations, compliance, and health and safety, all aimed at maximizing employee performance. Human resources management primarily benefits organizations seeking to optimize their workforce and achieve strategic objectives.
+                          - generic [ref=f848e926]: Track Topic
+                  - link "Xactimate 27.1K Volume +78% Growth Computer software system used for estimating construction costs, widely utilized by insurance companies. Xactimate provides detailed cost breakdowns for building damage, repair, and rebuilding, differentiating itself with its comprehensive database and integration with other insurance and construction tools. The primary users of Xactimate are insurance adjusters, contractors, and construction professionals who need accurate and efficient cost estimation for property claims and repairs. Track Topic" [ref=f848e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/xactimate
+                    - link "Xactimate 27.1K Volume +78% Growth Computer software system used for estimating construction costs, widely utilized by insurance companies. Xactimate provides detailed cost breakdowns for building damage, repair, and rebuilding, differentiating itself with its comprehensive database and integration with other insurance and construction tools. The primary users of Xactimate are insurance adjusters, contractors, and construction professionals who need accurate and efficient cost estimation for property claims and repairs. Track Topic" [ref=f848e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/xactimate
+                      - generic [ref=f848e930]:
+                        - generic [ref=f848e931]:
+                          - generic [ref=f848e933]: Xactimate
+                          - generic [ref=f848e936]:
+                            - generic [ref=f848e937]:
+                              - generic [ref=f848e938]: 27.1K
+                              - generic [ref=f848e939]: Volume
+                            - generic [ref=f848e940]:
+                              - generic [ref=f848e941]: +78%
+                              - generic [ref=f848e942]: Growth
+                        - generic [ref=f848e946]:
+                          - generic [ref=f848e947]: Computer software system used for estimating construction costs, widely utilized by insurance companies. Xactimate provides detailed cost breakdowns for building damage, repair, and rebuilding, differentiating itself with its comprehensive database and integration with other insurance and construction tools. The primary users of Xactimate are insurance adjusters, contractors, and construction professionals who need accurate and efficient cost estimation for property claims and repairs.
+                          - generic [ref=f848e951]: Track Topic
+                  - link "Temp mail 6.12M Volume +60% Growth Service that provides temporary, disposable email addresses to protect users' privacy, avoid spam, and allow anonymous sign-ups on websites. These email addresses are short-lived and automatically deleted after a certain period, offering a convenient solution for users who need a quick and disposable email address without long-term commitment. Temp mail services are particularly useful for individuals who want to maintain privacy and avoid spam when signing up for online services or websites. Track Topic" [ref=f848e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/temp-mail
+                    - link "Temp mail 6.12M Volume +60% Growth Service that provides temporary, disposable email addresses to protect users' privacy, avoid spam, and allow anonymous sign-ups on websites. These email addresses are short-lived and automatically deleted after a certain period, offering a convenient solution for users who need a quick and disposable email address without long-term commitment. Temp mail services are particularly useful for individuals who want to maintain privacy and avoid spam when signing up for online services or websites. Track Topic" [ref=f848e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/temp-mail
+                      - generic [ref=f848e955]:
+                        - generic [ref=f848e956]:
+                          - generic [ref=f848e958]: Temp mail
+                          - generic [ref=f848e961]:
+                            - generic [ref=f848e962]:
+                              - generic [ref=f848e963]: 6.12M
+                              - generic [ref=f848e964]: Volume
+                            - generic [ref=f848e965]:
+                              - generic [ref=f848e966]: +60%
+                              - generic [ref=f848e967]: Growth
+                        - generic [ref=f848e971]:
+                          - generic [ref=f848e972]: Service that provides temporary, disposable email addresses to protect users' privacy, avoid spam, and allow anonymous sign-ups on websites. These email addresses are short-lived and automatically deleted after a certain period, offering a convenient solution for users who need a quick and disposable email address without long-term commitment. Temp mail services are particularly useful for individuals who want to maintain privacy and avoid spam when signing up for online services or websites.
+                          - generic [ref=f848e976]: Track Topic
+                  - link "Pioneer DJ 135K Volume +79% Growth Brand specializing in DJ products, including media players, DJ software controllers, turntables, DJ mixers, headphones, and effects units. It differentiates itself by offering high-quality, reliable equipment that is widely used by professional DJs around the world. The target demographic includes professional and aspiring DJs seeking top-tier performance and durability in their equipment. Track Topic" [ref=f848e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pioneer-dj
+                    - link "Pioneer DJ 135K Volume +79% Growth Brand specializing in DJ products, including media players, DJ software controllers, turntables, DJ mixers, headphones, and effects units. It differentiates itself by offering high-quality, reliable equipment that is widely used by professional DJs around the world. The target demographic includes professional and aspiring DJs seeking top-tier performance and durability in their equipment. Track Topic" [ref=f848e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pioneer-dj
+                      - generic [ref=f848e980]:
+                        - generic [ref=f848e981]:
+                          - generic [ref=f848e983]: Pioneer DJ
+                          - generic [ref=f848e986]:
+                            - generic [ref=f848e987]:
+                              - generic [ref=f848e988]: 135K
+                              - generic [ref=f848e989]: Volume
+                            - generic [ref=f848e990]:
+                              - generic [ref=f848e991]: +79%
+                              - generic [ref=f848e992]: Growth
+                        - generic [ref=f848e996]:
+                          - generic [ref=f848e997]: Brand specializing in DJ products, including media players, DJ software controllers, turntables, DJ mixers, headphones, and effects units. It differentiates itself by offering high-quality, reliable equipment that is widely used by professional DJs around the world. The target demographic includes professional and aspiring DJs seeking top-tier performance and durability in their equipment.
+                          - generic [ref=f848e1001]: Track Topic
+                - generic [ref=f848e1003]:
+                  - generic [ref=f848e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f848e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=2&brands=false
+                  - link "3" [ref=f848e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=3&brands=false
+                  - link [ref=f848e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f848e1008]
+              - contentinfo [ref=f848e1010]:
+                - paragraph [ref=f848e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f847e39]:
+          - list "유용한 링크" [ref=f847e41]:
+            - listitem [ref=f847e42]:
+              - link "쿠키 설정" [ref=f847e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f847e44]:
+              - link "법률 정보" [ref=f847e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f847e46]:
+              - link "문의하기" [ref=f847e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f847e48] [cursor=pointer]
+        - contentinfo [ref=f847e53]:
+          - generic [ref=f847e54]:
+            - generic [ref=f847e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f847e56]
+              - paragraph [ref=f847e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f847e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f847e59]:
+              - generic [ref=f847e60]:
+                - paragraph [ref=f847e61]: Semrush
+                - list [ref=f847e62]:
+                  - listitem [ref=f847e63]:
+                    - link "Semrush One" [ref=f847e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f847e65]:
+                    - link "기능" [ref=f847e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f847e67]:
+                    - link "가격" [ref=f847e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f847e69]:
+                    - link "Semrush 비교" [ref=f847e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f847e71]:
+                    - link "성공사례" [ref=f847e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f847e73]:
+                    - link "통계 자료 및 수치" [ref=f847e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f847e75]:
+                    - link "제휴 프로그램" [ref=f847e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f847e77]:
+                - paragraph [ref=f847e78]: 추가 도구
+                - list [ref=f847e79]:
+                  - listitem [ref=f847e80]:
+                    - link "엔터프라이즈 SEO" [ref=f847e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f847e82]:
+                    - link "엔터프라이즈 AIO" [ref=f847e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f847e84]:
+                    - link "엔터프라이즈 SI" [ref=f847e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f847e86]:
+                    - link "Insights24" [ref=f847e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f847e88]:
+                    - link "Mfour" [ref=f847e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f847e90]:
+                    - link "App Center" [ref=f847e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f847e92]:
+                    - link "상위 웹사이트" [ref=f847e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f847e94]:
+                    - link "무료 도구" [ref=f847e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f847e96]:
+                    - link "Sensor" [ref=f847e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f847e98]:
+                - paragraph [ref=f847e99]: 회사
+                - list [ref=f847e100]:
+                  - listitem [ref=f847e101]:
+                    - link "회사 정보" [ref=f847e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f847e103]:
+                    - link "뉴스" [ref=f847e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f847e105]:
+                    - link "지원 가능 직무" [ref=f847e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f847e107]:
+                    - link "파트너" [ref=f847e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f847e109]:
+                    - link "Semrush Select" [ref=f847e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f847e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f847e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f847e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f847e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f847e115]:
+                    - link "문의하기" [ref=f847e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f847e117]:
+                - generic [ref=f847e118]:
+                  - paragraph [ref=f847e119]: 지원
+                  - list [ref=f847e120]:
+                    - listitem [ref=f847e121]:
+                      - link "지식 베이스" [ref=f847e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f847e123]:
+                      - link "아카데미" [ref=f847e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f847e125]:
+                      - link "Semrush API" [ref=f847e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f847e127]:
+                  - paragraph [ref=f847e128]: 업계 뉴스
+                  - list [ref=f847e129]:
+                    - listitem [ref=f847e130]:
+                      - link "Semrush 블로그" [ref=f847e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f847e132]:
+                      - link "웨비나" [ref=f847e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f847e134]:
+                      - link "앰배서더 프로그램" [ref=f847e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f847e136]:
+              - list [ref=f847e137]:
+                - listitem [ref=f847e138]:
+                  - link "Semrush linkedin" [ref=f847e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f847e140]:
+                  - link "Semrush instagram" [ref=f847e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f847e142]:
+                  - link "Semrush tiktok" [ref=f847e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f847e144]:
+                  - link "Semrush youtube" [ref=f847e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f847e146]:
+                  - link "Semrush facebook" [ref=f847e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f847e148]:
+                  - link "Semrush twitter" [ref=f847e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f847e150]:
+                - link "Adobe" [ref=f847e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f847e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f847e154]:
+              - listitem [ref=f847e155]:
+                - link "개인정보처리방침" [ref=f847e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f847e157]:
+                - link "서비스 약관" [ref=f847e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f847e159]:
+                - link "쿠키 설정" [ref=f847e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f847e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f847e164]:
+    
+  - button "Open Intercom Messenger" [ref=f847e165] [cursor=pointer]:
+    - img [ref=f847e167]
+    - generic:
+      - img

@@ -1,0 +1,470 @@
+- generic [active] [ref=f2273e1]:
+  - generic [ref=f2273e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2273e4]
+    - generic [ref=f2273e5]:
+      - main [ref=f2273e6]:
+        - generic [ref=f2273e8]:
+          - generic [ref=f2273e10]:
+            - generic [ref=f2273e11]:
+              - link "Go to Semrush home" [ref=f2273e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2273e13]
+              - navigation [ref=f2273e15]:
+                - link "My apps" [ref=f2273e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2273e18]: My apps
+                - link "Store" [ref=f2273e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2273e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2273e22]:
+              - link "Exploding Topics" [ref=f2273e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2273e25]: Exploding Topics
+            - generic [ref=f2273e26]:
+              - link "User manual" [ref=f2273e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2273e28]:
+                  - img
+                  - generic [ref=f2273e29]: User manual
+              - button "Send feedback" [ref=f2273e30] [cursor=pointer]:
+                - generic [ref=f2273e31]:
+                  - img
+                  - generic [ref=f2273e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2273e33] [cursor=pointer]:
+                - img [ref=f2273e35]
+          - iframe [ref=f2273e38]:
+            - generic [ref=f2274e81]:
+              - generic [ref=f2274e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2274e83]:
+                  - link [ref=f2274e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2274e85]
+                  - link "Dashboard" [ref=f2274e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2274e105]
+                    - generic [ref=f2274e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2274e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2274e112]
+                    - generic [ref=f2274e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2274e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2274e123]
+                    - generic [ref=f2274e128]: Trends Database
+                    - img [ref=f2274e129]
+                  - link "TikTok Insights BETA" [ref=f2274e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2274e133]
+                    - generic [ref=f2274e137]: TikTok Insights
+                    - generic [ref=f2274e138]: BETA
+                  - link "Trend Analysis" [ref=f2274e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2274e141]
+                    - generic [ref=f2274e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2274e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2274e148]
+                    - generic [ref=f2274e151]: Trending Startups
+                  - link "Trending Products" [ref=f2274e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2274e154]
+                    - generic [ref=f2274e161]: Trending Products
+                  - link "Meta Trends" [ref=f2274e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2274e164]
+                    - generic [ref=f2274e168]: Meta Trends
+                  - link "Reports Library" [ref=f2274e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2274e171]
+                    - generic [ref=f2274e178]: Reports Library
+                  - link "API Access" [ref=f2274e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2274e181]
+                    - generic [ref=f2274e185]: API Access
+              - generic [ref=f2274e187]:
+                - generic [ref=f2274e189]:
+                  - heading "Fractional cto" [level=1] [ref=f2274e191]
+                  - generic [ref=f2274e192]:
+                    - button "Export To CSV" [ref=f2274e194] [cursor=pointer]:
+                      - img [ref=f2274e195]
+                      - text: Export To CSV
+                    - generic [ref=f2274e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2274e202]:
+                  - generic [ref=f2274e205]:
+                    - generic [ref=f2274e206]:
+                      - button "5 years" [ref=f2274e209] [cursor=pointer]:
+                        - generic [ref=f2274e210]: 5 years
+                        - img [ref=f2274e211]
+                      - generic [ref=f2274e214]:
+                        - generic [ref=f2274e215] [cursor=pointer]:
+                          - paragraph [ref=f2274e216]:
+                            - img [ref=f2274e217]
+                          - paragraph [ref=f2274e219]: Forecast
+                          - generic [ref=f2274e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2274e224]
+                    - generic [ref=f2274e228]:
+                      - generic [ref=f2274e229]:
+                        - generic [ref=f2274e230]: 4.4K
+                        - generic [ref=f2274e231]:
+                          - text: Volume
+                          - img [ref=f2274e232]
+                      - generic [ref=f2274e234]:
+                        - generic [ref=f2274e235]: +6300%
+                        - generic [ref=f2274e236]:
+                          - text: Growth
+                          - img [ref=f2274e237]
+                  - generic [ref=f2274e243]:
+                    - generic [ref=f2274e244]:
+                      - text: About the Topic
+                      - img [ref=f2274e247]
+                    - paragraph [ref=f2274e251]: A part-time or contract-based Chief Technology Officer who provides strategic and technical leadership to a company on a fractional basis. This role is often utilized by startups or small to medium-sized businesses that need high-level technical guidance but do not require or cannot afford a full-time CTO. The target demographic for a Fractional CTO includes companies seeking expert technical direction without the financial commitment of a full-time executive.
+                  - generic [ref=f2274e252]:
+                    - generic [ref=f2274e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2274e254]
+                    - generic [ref=f2274e257]:
+                      - img [ref=f2274e260]
+                      - img [ref=f2274e268]
+                      - img [ref=f2274e275]
+                      - img [ref=f2274e282]
+                      - img [ref=f2274e290]
+                      - img [ref=f2274e298]
+                      - img [ref=f2274e305]
+                      - img [ref=f2274e313]
+                    - generic [ref=f2274e318]:
+                      - button [ref=f2274e319] [cursor=pointer]:
+                        - img [ref=f2274e320]
+                      - generic [ref=f2274e324]:
+                        - generic:
+                          - img [ref=f2274e327]
+                          - img [ref=f2274e331]
+                          - img [ref=f2274e334]
+                          - img [ref=f2274e337]
+                          - img [ref=f2274e341]
+                          - img [ref=f2274e345]
+                          - img [ref=f2274e348]
+                          - img [ref=f2274e352]
+                  - generic [ref=f2274e354]:
+                    - generic [ref=f2274e355]: Key Indicators
+                    - generic [ref=f2274e357]:
+                      - generic [ref=f2274e358]:
+                        - heading "Growth" [level=6] [ref=f2274e359]:
+                          - text: Growth
+                          - img [ref=f2274e362]
+                        - list [ref=f2274e364]:
+                          - listitem [ref=f2274e365]:
+                            - generic [ref=f2274e366]: Exploding
+                          - listitem [ref=f2274e367]:
+                            - generic [ref=f2274e368]: Regular
+                          - listitem [ref=f2274e369]:
+                            - generic [ref=f2274e370]: Peaked
+                      - generic [ref=f2274e371]:
+                        - heading "Speed" [level=6] [ref=f2274e372]:
+                          - text: Speed
+                          - img [ref=f2274e375]
+                        - list [ref=f2274e377]:
+                          - listitem [ref=f2274e378]:
+                            - generic [ref=f2274e379]: Exponential
+                          - listitem [ref=f2274e380]:
+                            - generic [ref=f2274e381]: Constant
+                          - listitem [ref=f2274e382]:
+                            - generic [ref=f2274e383]: Stationary
+                      - generic [ref=f2274e384]:
+                        - heading "Seasonality" [level=6] [ref=f2274e385]:
+                          - text: Seasonality
+                          - img [ref=f2274e388]
+                        - list [ref=f2274e390]:
+                          - listitem [ref=f2274e391]:
+                            - generic [ref=f2274e392]: High
+                          - listitem [ref=f2274e393]:
+                            - generic [ref=f2274e394]: Medium
+                          - listitem [ref=f2274e395]:
+                            - generic [ref=f2274e396]: Low
+                      - generic [ref=f2274e397]:
+                        - heading "Volatility" [level=6] [ref=f2274e398]:
+                          - text: Volatility
+                          - img [ref=f2274e401]
+                        - list [ref=f2274e403]:
+                          - listitem [ref=f2274e404]:
+                            - generic [ref=f2274e405]: High
+                          - listitem [ref=f2274e406]:
+                            - generic [ref=f2274e407]: Average
+                          - listitem [ref=f2274e408]:
+                            - generic [ref=f2274e409]: Low
+                      - generic [ref=f2274e410]:
+                        - heading "Sentiment" [level=6] [ref=f2274e411]:
+                          - text: Sentiment
+                          - img [ref=f2274e414]
+                        - list [ref=f2274e416]:
+                          - listitem [ref=f2274e417]:
+                            - generic [ref=f2274e418]: Positive
+                          - listitem [ref=f2274e419]:
+                            - generic [ref=f2274e420]: Neutral
+                          - listitem [ref=f2274e421]:
+                            - generic [ref=f2274e422]: Negative
+                      - generic [ref=f2274e423]:
+                        - heading "Forecast" [level=6] [ref=f2274e424]:
+                          - text: Forecast
+                          - img [ref=f2274e427]
+                        - list [ref=f2274e429]:
+                          - listitem [ref=f2274e430]:
+                            - generic [ref=f2274e431]: Growing
+                          - listitem [ref=f2274e432]:
+                            - generic [ref=f2274e433]: Stationary
+                          - listitem [ref=f2274e434]:
+                            - generic [ref=f2274e435]: Declining
+                  - generic [ref=f2274e436]:
+                    - generic [ref=f2274e438]:
+                      - img [ref=f2274e440]
+                      - generic [ref=f2274e445]: Related Trends
+                    - generic [ref=f2274e448]:
+                      - generic [ref=f2274e449]:
+                        - link "fractional cfo meaning +46%" [ref=f2274e450] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cfo%20meaning&geo=ALL
+                          - generic [ref=f2274e451]:
+                            - generic [ref=f2274e452]: fractional cfo meaning
+                            - generic [ref=f2274e460]: +46%
+                        - link "fractional cfo jobs +23%" [ref=f2274e461] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cfo%20jobs&geo=ALL
+                          - generic [ref=f2274e462]:
+                            - generic [ref=f2274e463]: fractional cfo jobs
+                            - generic [ref=f2274e471]: +23%
+                        - link "fractional cfo services +22%" [ref=f2274e472] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cfo%20services&geo=ALL
+                          - generic [ref=f2274e473]:
+                            - generic [ref=f2274e474]: fractional cfo services
+                            - generic [ref=f2274e482]: +22%
+                        - link "fractional cfo near me +39%" [ref=f2274e483] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cfo%20near%20me&geo=ALL
+                          - generic [ref=f2274e484]:
+                            - generic [ref=f2274e485]: fractional cfo near me
+                            - generic [ref=f2274e493]: +39%
+                        - link "fractional unit +22%" [ref=f2274e494] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20unit&geo=ALL
+                          - generic [ref=f2274e495]:
+                            - generic [ref=f2274e496]: fractional unit
+                            - generic [ref=f2274e504]: +22%
+                        - link "fractional cfo boston +50%" [ref=f2274e505] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cfo%20boston&geo=ALL
+                          - generic [ref=f2274e506]:
+                            - generic [ref=f2274e507]: fractional cfo boston
+                            - generic [ref=f2274e515]: +50%
+                        - link "fractional cto jobs +22%" [ref=f2274e516] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cto%20jobs&geo=ALL
+                          - generic [ref=f2274e517]:
+                            - generic [ref=f2274e518]: fractional cto jobs
+                            - generic [ref=f2274e526]: +22%
+                        - link "fractional cto meaning +85%" [ref=f2274e527] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cto%20meaning&geo=ALL
+                          - generic [ref=f2274e528]:
+                            - generic [ref=f2274e529]: fractional cto meaning
+                            - generic [ref=f2274e537]: +85%
+                        - link "fractional cfo day rate +900%" [ref=f2274e538] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cfo%20day%20rate&geo=ALL
+                          - generic [ref=f2274e539]:
+                            - generic [ref=f2274e540]: fractional cfo day rate
+                            - generic [ref=f2274e548]: +900%
+                        - link "fractional cto for startups +600%" [ref=f2274e549] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cto%20for%20startups&geo=ALL
+                          - generic [ref=f2274e550]:
+                            - generic [ref=f2274e551]: fractional cto for startups
+                            - generic [ref=f2274e559]: +600%
+                        - link "fractional cto roles +40%" [ref=f2274e560] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cto%20roles&geo=ALL
+                          - generic [ref=f2274e561]:
+                            - generic [ref=f2274e562]: fractional cto roles
+                            - generic [ref=f2274e570]: +40%
+                        - link "fractional +22%" [ref=f2274e571] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional&geo=ALL
+                          - generic [ref=f2274e572]:
+                            - generic [ref=f2274e573]: fractional
+                            - generic [ref=f2274e581]: +22%
+                        - link "fractional cfo linkedin +100%" [ref=f2274e582] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cfo%20linkedin&geo=ALL
+                          - generic [ref=f2274e583]:
+                            - generic [ref=f2274e584]: fractional cfo linkedin
+                            - generic [ref=f2274e592]: +100%
+                        - link "fractional cfo kansas city +25%" [ref=f2274e593] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fractional%20cfo%20kansas%20city&geo=ALL
+                          - generic [ref=f2274e594]:
+                            - generic [ref=f2274e595]: fractional cfo kansas city
+                            - generic [ref=f2274e603]: +25%
+                      - generic [ref=f2274e604]:
+                        - generic [ref=f2274e605]: Page 1 of 2
+                        - generic [ref=f2274e606] [cursor=pointer]:
+                          - generic [ref=f2274e607]: Next
+                          - img [ref=f2274e608]
+              - contentinfo [ref=f2274e610]:
+                - paragraph [ref=f2274e611]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2273e39]:
+          - list "유용한 링크" [ref=f2273e41]:
+            - listitem [ref=f2273e42]:
+              - link "쿠키 설정" [ref=f2273e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2273e44]:
+              - link "법률 정보" [ref=f2273e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2273e46]:
+              - link "문의하기" [ref=f2273e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2273e48] [cursor=pointer]
+        - contentinfo [ref=f2273e53]:
+          - generic [ref=f2273e54]:
+            - generic [ref=f2273e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2273e56]
+              - paragraph [ref=f2273e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2273e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2273e59]:
+              - generic [ref=f2273e60]:
+                - paragraph [ref=f2273e61]: Semrush
+                - list [ref=f2273e62]:
+                  - listitem [ref=f2273e63]:
+                    - link "Semrush One" [ref=f2273e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2273e65]:
+                    - link "기능" [ref=f2273e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2273e67]:
+                    - link "가격" [ref=f2273e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2273e69]:
+                    - link "Semrush 비교" [ref=f2273e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2273e71]:
+                    - link "성공사례" [ref=f2273e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2273e73]:
+                    - link "통계 자료 및 수치" [ref=f2273e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2273e75]:
+                    - link "제휴 프로그램" [ref=f2273e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2273e77]:
+                - paragraph [ref=f2273e78]: 추가 도구
+                - list [ref=f2273e79]:
+                  - listitem [ref=f2273e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2273e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2273e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2273e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2273e84]:
+                    - link "엔터프라이즈 SI" [ref=f2273e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2273e86]:
+                    - link "Insights24" [ref=f2273e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2273e88]:
+                    - link "Mfour" [ref=f2273e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2273e90]:
+                    - link "App Center" [ref=f2273e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2273e92]:
+                    - link "상위 웹사이트" [ref=f2273e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2273e94]:
+                    - link "무료 도구" [ref=f2273e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2273e96]:
+                    - link "Sensor" [ref=f2273e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2273e98]:
+                - paragraph [ref=f2273e99]: 회사
+                - list [ref=f2273e100]:
+                  - listitem [ref=f2273e101]:
+                    - link "회사 정보" [ref=f2273e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2273e103]:
+                    - link "뉴스" [ref=f2273e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2273e105]:
+                    - link "지원 가능 직무" [ref=f2273e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2273e107]:
+                    - link "파트너" [ref=f2273e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2273e109]:
+                    - link "Semrush Select" [ref=f2273e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2273e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2273e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2273e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2273e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2273e115]:
+                    - link "문의하기" [ref=f2273e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2273e117]:
+                - generic [ref=f2273e118]:
+                  - paragraph [ref=f2273e119]: 지원
+                  - list [ref=f2273e120]:
+                    - listitem [ref=f2273e121]:
+                      - link "지식 베이스" [ref=f2273e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2273e123]:
+                      - link "아카데미" [ref=f2273e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2273e125]:
+                      - link "Semrush API" [ref=f2273e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2273e127]:
+                  - paragraph [ref=f2273e128]: 업계 뉴스
+                  - list [ref=f2273e129]:
+                    - listitem [ref=f2273e130]:
+                      - link "Semrush 블로그" [ref=f2273e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2273e132]:
+                      - link "웨비나" [ref=f2273e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2273e134]:
+                      - link "앰배서더 프로그램" [ref=f2273e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2273e136]:
+              - list [ref=f2273e137]:
+                - listitem [ref=f2273e138]:
+                  - link "Semrush linkedin" [ref=f2273e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2273e140]:
+                  - link "Semrush instagram" [ref=f2273e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2273e142]:
+                  - link "Semrush tiktok" [ref=f2273e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2273e144]:
+                  - link "Semrush youtube" [ref=f2273e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2273e146]:
+                  - link "Semrush facebook" [ref=f2273e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2273e148]:
+                  - link "Semrush twitter" [ref=f2273e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2273e150]:
+                - link "Adobe" [ref=f2273e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2273e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2273e154]:
+              - listitem [ref=f2273e155]:
+                - link "개인정보처리방침" [ref=f2273e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2273e157]:
+                - link "서비스 약관" [ref=f2273e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2273e159]:
+                - link "쿠키 설정" [ref=f2273e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2273e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2273e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2273e165] [cursor=pointer]:
+    - img [ref=f2273e167]
+    - generic:
+      - img

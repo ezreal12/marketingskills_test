@@ -1,0 +1,813 @@
+- generic [active] [ref=f748e1]:
+  - generic [ref=f748e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f748e4]
+    - generic [ref=f748e5]:
+      - main [ref=f748e6]:
+        - generic [ref=f748e8]:
+          - generic [ref=f748e10]:
+            - generic [ref=f748e11]:
+              - link "Go to Semrush home" [ref=f748e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f748e13]
+              - navigation [ref=f748e15]:
+                - link "My apps" [ref=f748e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f748e18]: My apps
+                - link "Store" [ref=f748e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f748e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f748e22]:
+              - link "Exploding Topics" [ref=f748e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f748e25]: Exploding Topics
+            - generic [ref=f748e26]:
+              - link "User manual" [ref=f748e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f748e28]:
+                  - img
+                  - generic [ref=f748e29]: User manual
+              - button "Send feedback" [ref=f748e30] [cursor=pointer]:
+                - generic [ref=f748e31]:
+                  - img
+                  - generic [ref=f748e32]: Send feedback
+              - button "Open the app settings menu" [ref=f748e33] [cursor=pointer]:
+                - img [ref=f748e35]
+          - iframe [ref=f748e38]:
+            - generic [ref=f749e81]:
+              - generic [ref=f749e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f749e83]:
+                  - link [ref=f749e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f749e85]
+                  - link "Dashboard" [ref=f749e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f749e105]
+                    - generic [ref=f749e109]: Dashboard
+                  - link "Trend Tracking" [ref=f749e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f749e112]
+                    - generic [ref=f749e120]: Trend Tracking
+                  - link "Trends Database" [ref=f749e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f749e123]
+                    - generic [ref=f749e128]: Trends Database
+                    - img [ref=f749e129]
+                  - link "TikTok Insights BETA" [ref=f749e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f749e133]
+                    - generic [ref=f749e137]: TikTok Insights
+                    - generic [ref=f749e138]: BETA
+                  - link "Trend Analysis" [ref=f749e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f749e141]
+                    - generic [ref=f749e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f749e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f749e148]
+                    - generic [ref=f749e151]: Trending Startups
+                  - link "Trending Products" [ref=f749e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f749e154]
+                    - generic [ref=f749e161]: Trending Products
+                  - link "Meta Trends" [ref=f749e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f749e164]
+                    - generic [ref=f749e168]: Meta Trends
+                  - link "Reports Library" [ref=f749e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f749e171]
+                    - generic [ref=f749e178]: Reports Library
+                  - link "API Access" [ref=f749e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f749e181]
+                    - generic [ref=f749e185]: API Access
+              - generic [ref=f749e186]:
+                - generic [ref=f749e187]:
+                  - link "Database" [ref=f749e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f749e189]: /
+                  - generic [ref=f749e190]: Retail
+                - generic [ref=f749e191]:
+                  - generic [ref=f749e192]: Retail Topics
+                  - button "Export Trend Data to CSV" [ref=f749e194] [cursor=pointer]:
+                    - img [ref=f749e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f749e199]:
+                  - generic [ref=f749e200]:
+                    - generic [ref=f749e201]: Sort By
+                    - generic [ref=f749e206] [cursor=pointer]:
+                      - generic [ref=f749e207]: Growth
+                      - img [ref=f749e208]
+                  - generic [ref=f749e210]:
+                    - generic [ref=f749e211]: Timeframe
+                    - generic [ref=f749e216] [cursor=pointer]:
+                      - generic [ref=f749e217]: 5 years
+                      - img [ref=f749e218]
+                  - generic [ref=f749e220]:
+                    - generic [ref=f749e221]: Growth
+                    - generic [ref=f749e226] [cursor=pointer]:
+                      - generic [ref=f749e227]: exploding
+                      - img [ref=f749e228]
+                  - generic [ref=f749e230]:
+                    - generic [ref=f749e231]: Type
+                    - generic [ref=f749e236] [cursor=pointer]:
+                      - generic [ref=f749e237]: brands
+                      - img [ref=f749e238]
+                  - generic [ref=f749e240]:
+                    - generic [ref=f749e241]: Volatility
+                    - generic [ref=f749e246] [cursor=pointer]:
+                      - generic [ref=f749e247]: Volatile + Stable
+                      - img [ref=f749e248]
+                - generic [ref=f749e251]:
+                  - link "Ridepanda 1.9K Volume +99X+ Growth Company that offers leasing and purchase programs for e-bikes and e-scooters, primarily targeting companies for employee benefits. Ridepanda provides comprehensive plans that include theft insurance, regular preventative maintenance, and labor for repairs, differentiating itself by offering a hassle-free, sustainable transportation solution. The target demographic includes companies looking to provide eco-friendly commuting options for their employees. Track Topic" [ref=f749e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ridepanda
+                    - link "Ridepanda 1.9K Volume +99X+ Growth Company that offers leasing and purchase programs for e-bikes and e-scooters, primarily targeting companies for employee benefits. Ridepanda provides comprehensive plans that include theft insurance, regular preventative maintenance, and labor for repairs, differentiating itself by offering a hassle-free, sustainable transportation solution. The target demographic includes companies looking to provide eco-friendly commuting options for their employees. Track Topic" [ref=f749e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ridepanda
+                      - generic [ref=f749e255]:
+                        - generic [ref=f749e256]:
+                          - generic [ref=f749e258]: Ridepanda
+                          - generic [ref=f749e261]:
+                            - generic [ref=f749e262]:
+                              - generic [ref=f749e263]: 1.9K
+                              - generic [ref=f749e264]: Volume
+                            - generic [ref=f749e265]:
+                              - generic [ref=f749e266]: +99X+
+                              - generic [ref=f749e267]: Growth
+                        - generic [ref=f749e271]:
+                          - generic [ref=f749e272]: Company that offers leasing and purchase programs for e-bikes and e-scooters, primarily targeting companies for employee benefits. Ridepanda provides comprehensive plans that include theft insurance, regular preventative maintenance, and labor for repairs, differentiating itself by offering a hassle-free, sustainable transportation solution. The target demographic includes companies looking to provide eco-friendly commuting options for their employees.
+                          - generic [ref=f749e276]: Track Topic
+                  - 'link "refundid 3.6K Volume +99X+ Growth Customer-focused fintech solution that provides instant refunds on eCommerce purchases. Refundid aims to revolutionize online shopping by ensuring customers can shop worry-free and feel protected, addressing one of the most pressing challenges in e-commerce: the refund process. This service is particularly beneficial for online shoppers who seek a hassle-free and secure shopping experience. Track Topic" [ref=f749e278] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/refundid
+                    - 'link "refundid 3.6K Volume +99X+ Growth Customer-focused fintech solution that provides instant refunds on eCommerce purchases. Refundid aims to revolutionize online shopping by ensuring customers can shop worry-free and feel protected, addressing one of the most pressing challenges in e-commerce: the refund process. This service is particularly beneficial for online shoppers who seek a hassle-free and secure shopping experience. Track Topic" [ref=f749e279]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/refundid
+                      - generic [ref=f749e280]:
+                        - generic [ref=f749e281]:
+                          - generic [ref=f749e283]: refundid
+                          - generic [ref=f749e286]:
+                            - generic [ref=f749e287]:
+                              - generic [ref=f749e288]: 3.6K
+                              - generic [ref=f749e289]: Volume
+                            - generic [ref=f749e290]:
+                              - generic [ref=f749e291]: +99X+
+                              - generic [ref=f749e292]: Growth
+                        - generic [ref=f749e296]:
+                          - generic [ref=f749e297]: "Customer-focused fintech solution that provides instant refunds on eCommerce purchases. Refundid aims to revolutionize online shopping by ensuring customers can shop worry-free and feel protected, addressing one of the most pressing challenges in e-commerce: the refund process. This service is particularly beneficial for online shoppers who seek a hassle-free and secure shopping experience."
+                          - generic [ref=f749e301]: Track Topic
+                  - 'link "Elorea 22.2K Volume +9400% Growth Brand founded with the mission to capture the essence of Korea through high-quality, thoughtfully designed products and experiences. Elorea offers unisex products featuring four distinct scent categories: floral, woody, fresh, and more, differentiating itself by reflecting the soul of Korea in its offerings. The brand primarily targets individuals who appreciate unique, culturally inspired fragrances and high-quality design. Track Topic" [ref=f749e303] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/elorea
+                    - 'link "Elorea 22.2K Volume +9400% Growth Brand founded with the mission to capture the essence of Korea through high-quality, thoughtfully designed products and experiences. Elorea offers unisex products featuring four distinct scent categories: floral, woody, fresh, and more, differentiating itself by reflecting the soul of Korea in its offerings. The brand primarily targets individuals who appreciate unique, culturally inspired fragrances and high-quality design. Track Topic" [ref=f749e304]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/elorea
+                      - generic [ref=f749e305]:
+                        - generic [ref=f749e306]:
+                          - generic [ref=f749e308]: Elorea
+                          - generic [ref=f749e311]:
+                            - generic [ref=f749e312]:
+                              - generic [ref=f749e313]: 22.2K
+                              - generic [ref=f749e314]: Volume
+                            - generic [ref=f749e315]:
+                              - generic [ref=f749e316]: +9400%
+                              - generic [ref=f749e317]: Growth
+                        - generic [ref=f749e321]:
+                          - generic [ref=f749e322]: "Brand founded with the mission to capture the essence of Korea through high-quality, thoughtfully designed products and experiences. Elorea offers unisex products featuring four distinct scent categories: floral, woody, fresh, and more, differentiating itself by reflecting the soul of Korea in its offerings. The brand primarily targets individuals who appreciate unique, culturally inspired fragrances and high-quality design."
+                          - generic [ref=f749e326]: Track Topic
+                  - link "Driffle 49.5K Volume +9300% Growth E-commerce company founded in 2021 that specializes in offering digital gaming products, including games, gift cards, and downloadable content (DLCs). Driffle differentiates itself by providing a wide range of digital gaming products with a focus on convenience and accessibility for gamers. The primary target demographic includes gamers and digital content consumers looking for a reliable source of gaming products and related digital content. Track Topic" [ref=f749e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/driffle
+                    - link "Driffle 49.5K Volume +9300% Growth E-commerce company founded in 2021 that specializes in offering digital gaming products, including games, gift cards, and downloadable content (DLCs). Driffle differentiates itself by providing a wide range of digital gaming products with a focus on convenience and accessibility for gamers. The primary target demographic includes gamers and digital content consumers looking for a reliable source of gaming products and related digital content. Track Topic" [ref=f749e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/driffle
+                      - generic [ref=f749e330]:
+                        - generic [ref=f749e331]:
+                          - generic [ref=f749e333]: Driffle
+                          - generic [ref=f749e336]:
+                            - generic [ref=f749e337]:
+                              - generic [ref=f749e338]: 49.5K
+                              - generic [ref=f749e339]: Volume
+                            - generic [ref=f749e340]:
+                              - generic [ref=f749e341]: +9300%
+                              - generic [ref=f749e342]: Growth
+                        - generic [ref=f749e346]:
+                          - generic [ref=f749e347]: E-commerce company founded in 2021 that specializes in offering digital gaming products, including games, gift cards, and downloadable content (DLCs). Driffle differentiates itself by providing a wide range of digital gaming products with a focus on convenience and accessibility for gamers. The primary target demographic includes gamers and digital content consumers looking for a reliable source of gaming products and related digital content.
+                          - generic [ref=f749e351]: Track Topic
+                  - link "Fwee 90.5K Volume +9300% Growth Brand offering modern makeup products, including versatile blushes and non-sticky lip glosses, designed for buildability and blendability. Fwee differentiates itself by focusing on products that allow for easy layering and seamless blending, catering to a wide range of makeup styles and preferences. The brand primarily targets makeup enthusiasts and individuals seeking customizable and user-friendly cosmetic products. Track Topic" [ref=f749e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fwee
+                    - link "Fwee 90.5K Volume +9300% Growth Brand offering modern makeup products, including versatile blushes and non-sticky lip glosses, designed for buildability and blendability. Fwee differentiates itself by focusing on products that allow for easy layering and seamless blending, catering to a wide range of makeup styles and preferences. The brand primarily targets makeup enthusiasts and individuals seeking customizable and user-friendly cosmetic products. Track Topic" [ref=f749e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fwee
+                      - generic [ref=f749e355]:
+                        - generic [ref=f749e356]:
+                          - generic [ref=f749e358]: Fwee
+                          - generic [ref=f749e361]:
+                            - generic [ref=f749e362]:
+                              - generic [ref=f749e363]: 90.5K
+                              - generic [ref=f749e364]: Volume
+                            - generic [ref=f749e365]:
+                              - generic [ref=f749e366]: +9300%
+                              - generic [ref=f749e367]: Growth
+                        - generic [ref=f749e371]:
+                          - generic [ref=f749e372]: Brand offering modern makeup products, including versatile blushes and non-sticky lip glosses, designed for buildability and blendability. Fwee differentiates itself by focusing on products that allow for easy layering and seamless blending, catering to a wide range of makeup styles and preferences. The brand primarily targets makeup enthusiasts and individuals seeking customizable and user-friendly cosmetic products.
+                          - generic [ref=f749e376]: Track Topic
+                  - link "Moonkie 22.2K Volume +9300% Growth Brand specializing in Montessori toys and educational products for young children, offering various gift sets and sensory toys. Moonkie's products are designed to promote sensory observation and exploration, differentiating themselves by adhering to Montessori principles that encourage independent learning and development. The target demographic includes parents and educators seeking high-quality, educational toys for early childhood development. Track Topic" [ref=f749e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/moonkie
+                    - link "Moonkie 22.2K Volume +9300% Growth Brand specializing in Montessori toys and educational products for young children, offering various gift sets and sensory toys. Moonkie's products are designed to promote sensory observation and exploration, differentiating themselves by adhering to Montessori principles that encourage independent learning and development. The target demographic includes parents and educators seeking high-quality, educational toys for early childhood development. Track Topic" [ref=f749e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/moonkie
+                      - generic [ref=f749e380]:
+                        - generic [ref=f749e381]:
+                          - generic [ref=f749e383]: Moonkie
+                          - generic [ref=f749e386]:
+                            - generic [ref=f749e387]:
+                              - generic [ref=f749e388]: 22.2K
+                              - generic [ref=f749e389]: Volume
+                            - generic [ref=f749e390]:
+                              - generic [ref=f749e391]: +9300%
+                              - generic [ref=f749e392]: Growth
+                        - generic [ref=f749e396]:
+                          - generic [ref=f749e397]: Brand specializing in Montessori toys and educational products for young children, offering various gift sets and sensory toys. Moonkie's products are designed to promote sensory observation and exploration, differentiating themselves by adhering to Montessori principles that encourage independent learning and development. The target demographic includes parents and educators seeking high-quality, educational toys for early childhood development.
+                          - generic [ref=f749e401]: Track Topic
+                  - link "pudolla 880 Volume +8900% Growth Brand specializing in men's athletic wear, particularly running and workout shorts. Pudolla's products are designed to be lightweight, quick-drying, and often feature zipper pockets, differentiating them from competitors by focusing on functionality and convenience. The target demographic includes active men seeking durable and practical athletic wear for running and workouts. Track Topic" [ref=f749e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pudolla
+                    - link "pudolla 880 Volume +8900% Growth Brand specializing in men's athletic wear, particularly running and workout shorts. Pudolla's products are designed to be lightweight, quick-drying, and often feature zipper pockets, differentiating them from competitors by focusing on functionality and convenience. The target demographic includes active men seeking durable and practical athletic wear for running and workouts. Track Topic" [ref=f749e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pudolla
+                      - generic [ref=f749e405]:
+                        - generic [ref=f749e406]:
+                          - generic [ref=f749e408]: pudolla
+                          - generic [ref=f749e411]:
+                            - generic [ref=f749e412]:
+                              - generic [ref=f749e413]: "880"
+                              - generic [ref=f749e414]: Volume
+                            - generic [ref=f749e415]:
+                              - generic [ref=f749e416]: +8900%
+                              - generic [ref=f749e417]: Growth
+                        - generic [ref=f749e421]:
+                          - generic [ref=f749e422]: Brand specializing in men's athletic wear, particularly running and workout shorts. Pudolla's products are designed to be lightweight, quick-drying, and often feature zipper pockets, differentiating them from competitors by focusing on functionality and convenience. The target demographic includes active men seeking durable and practical athletic wear for running and workouts.
+                          - generic [ref=f749e426]: Track Topic
+                  - link "Air Premia 90.5K Volume +7300% Growth South Korean airline that focuses on both international and domestic services, with a particular emphasis on long-haul routes. Air Premia differentiates itself by offering a hybrid service model that combines low-cost carrier pricing with full-service amenities, aiming to provide a comfortable and affordable travel experience. The airline primarily targets budget-conscious travelers and business passengers seeking cost-effective yet comfortable long-haul flight options. Track Topic" [ref=f749e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/air-premia
+                    - link "Air Premia 90.5K Volume +7300% Growth South Korean airline that focuses on both international and domestic services, with a particular emphasis on long-haul routes. Air Premia differentiates itself by offering a hybrid service model that combines low-cost carrier pricing with full-service amenities, aiming to provide a comfortable and affordable travel experience. The airline primarily targets budget-conscious travelers and business passengers seeking cost-effective yet comfortable long-haul flight options. Track Topic" [ref=f749e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/air-premia
+                      - generic [ref=f749e430]:
+                        - generic [ref=f749e431]:
+                          - generic [ref=f749e433]: Air Premia
+                          - generic [ref=f749e436]:
+                            - generic [ref=f749e437]:
+                              - generic [ref=f749e438]: 90.5K
+                              - generic [ref=f749e439]: Volume
+                            - generic [ref=f749e440]:
+                              - generic [ref=f749e441]: +7300%
+                              - generic [ref=f749e442]: Growth
+                        - generic [ref=f749e446]:
+                          - generic [ref=f749e447]: South Korean airline that focuses on both international and domestic services, with a particular emphasis on long-haul routes. Air Premia differentiates itself by offering a hybrid service model that combines low-cost carrier pricing with full-service amenities, aiming to provide a comfortable and affordable travel experience. The airline primarily targets budget-conscious travelers and business passengers seeking cost-effective yet comfortable long-haul flight options.
+                          - generic [ref=f749e451]: Track Topic
+                  - link "Allmatters 1K Volume +6900% Growth Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options. Track Topic" [ref=f749e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/allmatters
+                    - link "Allmatters 1K Volume +6900% Growth Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options. Track Topic" [ref=f749e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/allmatters
+                      - generic [ref=f749e455]:
+                        - generic [ref=f749e456]:
+                          - generic [ref=f749e458]: Allmatters
+                          - generic [ref=f749e461]:
+                            - generic [ref=f749e462]:
+                              - generic [ref=f749e463]: 1K
+                              - generic [ref=f749e464]: Volume
+                            - generic [ref=f749e465]:
+                              - generic [ref=f749e466]: +6900%
+                              - generic [ref=f749e467]: Growth
+                        - generic [ref=f749e471]:
+                          - generic [ref=f749e472]: Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options.
+                          - generic [ref=f749e476]: Track Topic
+                  - link "Beauty of joseon 823K Volume +6800% Growth Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin. Track Topic" [ref=f749e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beauty-of-joseon
+                    - link "Beauty of joseon 823K Volume +6800% Growth Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin. Track Topic" [ref=f749e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beauty-of-joseon
+                      - generic [ref=f749e480]:
+                        - generic [ref=f749e481]:
+                          - generic [ref=f749e483]: Beauty of joseon
+                          - generic [ref=f749e486]:
+                            - generic [ref=f749e487]:
+                              - generic [ref=f749e488]: 823K
+                              - generic [ref=f749e489]: Volume
+                            - generic [ref=f749e490]:
+                              - generic [ref=f749e491]: +6800%
+                              - generic [ref=f749e492]: Growth
+                        - generic [ref=f749e496]:
+                          - generic [ref=f749e497]: Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin.
+                          - generic [ref=f749e501]: Track Topic
+                  - link "Holbrook pickleball 3.6K Volume +6800% Growth The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport. Track Topic" [ref=f749e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/holbrook-pickleball
+                    - link "Holbrook pickleball 3.6K Volume +6800% Growth The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport. Track Topic" [ref=f749e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/holbrook-pickleball
+                      - generic [ref=f749e505]:
+                        - generic [ref=f749e506]:
+                          - generic [ref=f749e508]: Holbrook pickleball
+                          - generic [ref=f749e511]:
+                            - generic [ref=f749e512]:
+                              - generic [ref=f749e513]: 3.6K
+                              - generic [ref=f749e514]: Volume
+                            - generic [ref=f749e515]:
+                              - generic [ref=f749e516]: +6800%
+                              - generic [ref=f749e517]: Growth
+                        - generic [ref=f749e521]:
+                          - generic [ref=f749e522]: The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport.
+                          - generic [ref=f749e526]: Track Topic
+                  - link "Rarebird coffee 12.1K Volume +6700% Growth A small specialty coffee roaster and bakery located in Falls Church, Virginia, known for its seasonal espresso drinks, sandwiches, and baked goods. It distinguishes itself by celebrating the differences in both coffee and people, offering a comfortable space for sharing high-quality coffee and food. The target demographic includes coffee enthusiasts and local residents seeking a cozy environment to enjoy specialty coffee and baked goods. Track Topic" [ref=f749e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rarebird-coffee-gsvJZzm5
+                    - link "Rarebird coffee 12.1K Volume +6700% Growth A small specialty coffee roaster and bakery located in Falls Church, Virginia, known for its seasonal espresso drinks, sandwiches, and baked goods. It distinguishes itself by celebrating the differences in both coffee and people, offering a comfortable space for sharing high-quality coffee and food. The target demographic includes coffee enthusiasts and local residents seeking a cozy environment to enjoy specialty coffee and baked goods. Track Topic" [ref=f749e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rarebird-coffee-gsvJZzm5
+                      - generic [ref=f749e530]:
+                        - generic [ref=f749e531]:
+                          - generic [ref=f749e533]: Rarebird coffee
+                          - generic [ref=f749e536]:
+                            - generic [ref=f749e537]:
+                              - generic [ref=f749e538]: 12.1K
+                              - generic [ref=f749e539]: Volume
+                            - generic [ref=f749e540]:
+                              - generic [ref=f749e541]: +6700%
+                              - generic [ref=f749e542]: Growth
+                        - generic [ref=f749e546]:
+                          - generic [ref=f749e547]: A small specialty coffee roaster and bakery located in Falls Church, Virginia, known for its seasonal espresso drinks, sandwiches, and baked goods. It distinguishes itself by celebrating the differences in both coffee and people, offering a comfortable space for sharing high-quality coffee and food. The target demographic includes coffee enthusiasts and local residents seeking a cozy environment to enjoy specialty coffee and baked goods.
+                          - generic [ref=f749e551]: Track Topic
+                  - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f749e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                    - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f749e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                      - generic [ref=f749e555]:
+                        - generic [ref=f749e556]:
+                          - generic [ref=f749e558]: momcozy
+                          - generic [ref=f749e561]:
+                            - generic [ref=f749e562]:
+                              - generic [ref=f749e563]: 368K
+                              - generic [ref=f749e564]: Volume
+                            - generic [ref=f749e565]:
+                              - generic [ref=f749e566]: +6700%
+                              - generic [ref=f749e567]: Growth
+                        - generic [ref=f749e571]:
+                          - generic [ref=f749e572]: Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products.
+                          - generic [ref=f749e576]: Track Topic
+                  - link "yeoreo 40.5K Volume +6700% Growth Brand specializing in women's gym wear, including leggings, shorts, tops, and other workout and yoga apparel. Yeoreo differentiates itself by promoting trendy and fashionable gym wear through its online store and social media presence, particularly on TikTok. The brand primarily targets women who are looking for stylish and functional workout clothing. Track Topic" [ref=f749e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yeoreo
+                    - link "yeoreo 40.5K Volume +6700% Growth Brand specializing in women's gym wear, including leggings, shorts, tops, and other workout and yoga apparel. Yeoreo differentiates itself by promoting trendy and fashionable gym wear through its online store and social media presence, particularly on TikTok. The brand primarily targets women who are looking for stylish and functional workout clothing. Track Topic" [ref=f749e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yeoreo
+                      - generic [ref=f749e580]:
+                        - generic [ref=f749e581]:
+                          - generic [ref=f749e583]: yeoreo
+                          - generic [ref=f749e586]:
+                            - generic [ref=f749e587]:
+                              - generic [ref=f749e588]: 40.5K
+                              - generic [ref=f749e589]: Volume
+                            - generic [ref=f749e590]:
+                              - generic [ref=f749e591]: +6700%
+                              - generic [ref=f749e592]: Growth
+                        - generic [ref=f749e596]:
+                          - generic [ref=f749e597]: Brand specializing in women's gym wear, including leggings, shorts, tops, and other workout and yoga apparel. Yeoreo differentiates itself by promoting trendy and fashionable gym wear through its online store and social media presence, particularly on TikTok. The brand primarily targets women who are looking for stylish and functional workout clothing.
+                          - generic [ref=f749e601]: Track Topic
+                  - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f749e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/owala
+                    - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f749e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/owala
+                      - generic [ref=f749e605]:
+                        - generic [ref=f749e606]:
+                          - generic [ref=f749e608]: Owala
+                          - generic [ref=f749e611]:
+                            - generic [ref=f749e612]:
+                              - generic [ref=f749e613]: 2.24M
+                              - generic [ref=f749e614]: Volume
+                            - generic [ref=f749e615]:
+                              - generic [ref=f749e616]: +6600%
+                              - generic [ref=f749e617]: Growth
+                        - generic [ref=f749e621]:
+                          - generic [ref=f749e622]: Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use.
+                          - generic [ref=f749e626]: Track Topic
+                  - link "Wolfbox 49.5K Volume +6500% Growth Brand offering advanced dash cams and smart rearview mirrors for vehicles, featuring high-resolution cameras, touch screens, and additional functionalities like night vision and parking monitoring. Wolfbox differentiates itself by integrating multiple features into a single device, enhancing both safety and convenience for drivers. The primary target demographic includes vehicle owners seeking enhanced security and advanced monitoring capabilities for their cars. Track Topic" [ref=f749e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wolfbox
+                    - link "Wolfbox 49.5K Volume +6500% Growth Brand offering advanced dash cams and smart rearview mirrors for vehicles, featuring high-resolution cameras, touch screens, and additional functionalities like night vision and parking monitoring. Wolfbox differentiates itself by integrating multiple features into a single device, enhancing both safety and convenience for drivers. The primary target demographic includes vehicle owners seeking enhanced security and advanced monitoring capabilities for their cars. Track Topic" [ref=f749e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wolfbox
+                      - generic [ref=f749e630]:
+                        - generic [ref=f749e631]:
+                          - generic [ref=f749e633]: Wolfbox
+                          - generic [ref=f749e636]:
+                            - generic [ref=f749e637]:
+                              - generic [ref=f749e638]: 49.5K
+                              - generic [ref=f749e639]: Volume
+                            - generic [ref=f749e640]:
+                              - generic [ref=f749e641]: +6500%
+                              - generic [ref=f749e642]: Growth
+                        - generic [ref=f749e646]:
+                          - generic [ref=f749e647]: Brand offering advanced dash cams and smart rearview mirrors for vehicles, featuring high-resolution cameras, touch screens, and additional functionalities like night vision and parking monitoring. Wolfbox differentiates itself by integrating multiple features into a single device, enhancing both safety and convenience for drivers. The primary target demographic includes vehicle owners seeking enhanced security and advanced monitoring capabilities for their cars.
+                          - generic [ref=f749e651]: Track Topic
+                  - link "Nuphy 74K Volume +6400% Growth Company specializing in wireless mechanical keyboards, offering products like the Air75 V2, Air96, and Halo75 V2. These keyboards are distinguished by their customizable features, high ratings, and wireless capabilities, providing a premium typing experience. The target demographic includes tech enthusiasts, gamers, and professionals seeking high-quality, customizable keyboard solutions. Track Topic" [ref=f749e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nuphy
+                    - link "Nuphy 74K Volume +6400% Growth Company specializing in wireless mechanical keyboards, offering products like the Air75 V2, Air96, and Halo75 V2. These keyboards are distinguished by their customizable features, high ratings, and wireless capabilities, providing a premium typing experience. The target demographic includes tech enthusiasts, gamers, and professionals seeking high-quality, customizable keyboard solutions. Track Topic" [ref=f749e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nuphy
+                      - generic [ref=f749e655]:
+                        - generic [ref=f749e656]:
+                          - generic [ref=f749e658]: Nuphy
+                          - generic [ref=f749e661]:
+                            - generic [ref=f749e662]:
+                              - generic [ref=f749e663]: 74K
+                              - generic [ref=f749e664]: Volume
+                            - generic [ref=f749e665]:
+                              - generic [ref=f749e666]: +6400%
+                              - generic [ref=f749e667]: Growth
+                        - generic [ref=f749e671]:
+                          - generic [ref=f749e672]: Company specializing in wireless mechanical keyboards, offering products like the Air75 V2, Air96, and Halo75 V2. These keyboards are distinguished by their customizable features, high ratings, and wireless capabilities, providing a premium typing experience. The target demographic includes tech enthusiasts, gamers, and professionals seeking high-quality, customizable keyboard solutions.
+                          - generic [ref=f749e676]: Track Topic
+                  - link "Rascals diapers 40.5K Volume +6200% Growth Rascals is a baby care brand specializing in premium diapers, training pants, and wipes, founded in 2016 by Louise Taylor in New Zealand. The company offers products engineered with six core innovations, including ultra-absorbent materials and a unique Hydrolock Core™ technology, to provide up to 12 hours of leak protection while being gentle on sensitive skin. Rascals primarily caters to parents seeking high-quality, affordable, and dermatologist-tested diapering solutions for their children Track Topic" [ref=f749e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rascals-diapers-T4HKKW2w
+                    - link "Rascals diapers 40.5K Volume +6200% Growth Rascals is a baby care brand specializing in premium diapers, training pants, and wipes, founded in 2016 by Louise Taylor in New Zealand. The company offers products engineered with six core innovations, including ultra-absorbent materials and a unique Hydrolock Core™ technology, to provide up to 12 hours of leak protection while being gentle on sensitive skin. Rascals primarily caters to parents seeking high-quality, affordable, and dermatologist-tested diapering solutions for their children Track Topic" [ref=f749e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rascals-diapers-T4HKKW2w
+                      - generic [ref=f749e680]:
+                        - generic [ref=f749e681]:
+                          - generic [ref=f749e683]: Rascals diapers
+                          - generic [ref=f749e686]:
+                            - generic [ref=f749e687]:
+                              - generic [ref=f749e688]: 40.5K
+                              - generic [ref=f749e689]: Volume
+                            - generic [ref=f749e690]:
+                              - generic [ref=f749e691]: +6200%
+                              - generic [ref=f749e692]: Growth
+                        - generic [ref=f749e696]:
+                          - generic [ref=f749e697]: Rascals is a baby care brand specializing in premium diapers, training pants, and wipes, founded in 2016 by Louise Taylor in New Zealand. The company offers products engineered with six core innovations, including ultra-absorbent materials and a unique Hydrolock Core™ technology, to provide up to 12 hours of leak protection while being gentle on sensitive skin. Rascals primarily caters to parents seeking high-quality, affordable, and dermatologist-tested diapering solutions for their children
+                          - generic [ref=f749e701]: Track Topic
+                  - link "Shokz 450K Volume +6100% Growth A company founded in 2011 in New York, specializing in bone conduction technology. It focuses on enhancing user experience and advancing bone conduction technology, with innovations like PremiumPitch+ and LeakSlayer, and holds over 200 patents globally. The target demographic includes athletes, outdoor enthusiasts, and individuals seeking an alternative to traditional headphones. Track Topic" [ref=f749e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shokz
+                    - link "Shokz 450K Volume +6100% Growth A company founded in 2011 in New York, specializing in bone conduction technology. It focuses on enhancing user experience and advancing bone conduction technology, with innovations like PremiumPitch+ and LeakSlayer, and holds over 200 patents globally. The target demographic includes athletes, outdoor enthusiasts, and individuals seeking an alternative to traditional headphones. Track Topic" [ref=f749e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shokz
+                      - generic [ref=f749e705]:
+                        - generic [ref=f749e706]:
+                          - generic [ref=f749e708]: Shokz
+                          - generic [ref=f749e711]:
+                            - generic [ref=f749e712]:
+                              - generic [ref=f749e713]: 450K
+                              - generic [ref=f749e714]: Volume
+                            - generic [ref=f749e715]:
+                              - generic [ref=f749e716]: +6100%
+                              - generic [ref=f749e717]: Growth
+                        - generic [ref=f749e721]:
+                          - generic [ref=f749e722]: A company founded in 2011 in New York, specializing in bone conduction technology. It focuses on enhancing user experience and advancing bone conduction technology, with innovations like PremiumPitch+ and LeakSlayer, and holds over 200 patents globally. The target demographic includes athletes, outdoor enthusiasts, and individuals seeking an alternative to traditional headphones.
+                          - generic [ref=f749e726]: Track Topic
+                  - link "returngo 1.3K Volume +5600% Growth Company that powers an open post-purchase system designed to optimize returns and exchanges. ReturnGO aims to reduce the costs and inefficiencies associated with returns, providing value to customers, merchants, and the environment by streamlining the return process. The primary target demographic includes e-commerce businesses and retailers looking to enhance their return management systems and improve customer satisfaction. Track Topic" [ref=f749e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/returngo
+                    - link "returngo 1.3K Volume +5600% Growth Company that powers an open post-purchase system designed to optimize returns and exchanges. ReturnGO aims to reduce the costs and inefficiencies associated with returns, providing value to customers, merchants, and the environment by streamlining the return process. The primary target demographic includes e-commerce businesses and retailers looking to enhance their return management systems and improve customer satisfaction. Track Topic" [ref=f749e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/returngo
+                      - generic [ref=f749e730]:
+                        - generic [ref=f749e731]:
+                          - generic [ref=f749e733]: returngo
+                          - generic [ref=f749e736]:
+                            - generic [ref=f749e737]:
+                              - generic [ref=f749e738]: 1.3K
+                              - generic [ref=f749e739]: Volume
+                            - generic [ref=f749e740]:
+                              - generic [ref=f749e741]: +5600%
+                              - generic [ref=f749e742]: Growth
+                        - generic [ref=f749e746]:
+                          - generic [ref=f749e747]: Company that powers an open post-purchase system designed to optimize returns and exchanges. ReturnGO aims to reduce the costs and inefficiencies associated with returns, providing value to customers, merchants, and the environment by streamlining the return process. The primary target demographic includes e-commerce businesses and retailers looking to enhance their return management systems and improve customer satisfaction.
+                          - generic [ref=f749e751]: Track Topic
+                  - link "evoretro 2.9K Volume +5200% Growth Company specializing in affordable video game accessories and collector products. Evoretro offers a range of items including USB controllers, toys, box protectors, and binders designed to protect, store, organize, and display valuable trading cards, differentiating itself with a focus on affordability and collector needs. The target demographic includes video game enthusiasts and collectors seeking cost-effective solutions for their gaming and collectible storage needs. Track Topic" [ref=f749e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/evoretro
+                    - link "evoretro 2.9K Volume +5200% Growth Company specializing in affordable video game accessories and collector products. Evoretro offers a range of items including USB controllers, toys, box protectors, and binders designed to protect, store, organize, and display valuable trading cards, differentiating itself with a focus on affordability and collector needs. The target demographic includes video game enthusiasts and collectors seeking cost-effective solutions for their gaming and collectible storage needs. Track Topic" [ref=f749e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/evoretro
+                      - generic [ref=f749e755]:
+                        - generic [ref=f749e756]:
+                          - generic [ref=f749e758]: evoretro
+                          - generic [ref=f749e761]:
+                            - generic [ref=f749e762]:
+                              - generic [ref=f749e763]: 2.9K
+                              - generic [ref=f749e764]: Volume
+                            - generic [ref=f749e765]:
+                              - generic [ref=f749e766]: +5200%
+                              - generic [ref=f749e767]: Growth
+                        - generic [ref=f749e771]:
+                          - generic [ref=f749e772]: Company specializing in affordable video game accessories and collector products. Evoretro offers a range of items including USB controllers, toys, box protectors, and binders designed to protect, store, organize, and display valuable trading cards, differentiating itself with a focus on affordability and collector needs. The target demographic includes video game enthusiasts and collectors seeking cost-effective solutions for their gaming and collectible storage needs.
+                          - generic [ref=f749e776]: Track Topic
+                  - link "Whatnot 1.22M Volume +4800% Growth Live shopping marketplace enabling users to shop, sell, and connect across diverse product categories such as coins, sneakers, and fashion. Whatnot differentiates itself by offering a dynamic, interactive shopping experience through live streaming, fostering community engagement and real-time transactions. It primarily targets collectors, enthusiasts, and consumers interested in unique and niche products, providing a platform for both buyers and sellers to interact directly. Track Topic" [ref=f749e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/whatnot
+                    - link "Whatnot 1.22M Volume +4800% Growth Live shopping marketplace enabling users to shop, sell, and connect across diverse product categories such as coins, sneakers, and fashion. Whatnot differentiates itself by offering a dynamic, interactive shopping experience through live streaming, fostering community engagement and real-time transactions. It primarily targets collectors, enthusiasts, and consumers interested in unique and niche products, providing a platform for both buyers and sellers to interact directly. Track Topic" [ref=f749e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/whatnot
+                      - generic [ref=f749e780]:
+                        - generic [ref=f749e781]:
+                          - generic [ref=f749e783]: Whatnot
+                          - generic [ref=f749e786]:
+                            - generic [ref=f749e787]:
+                              - generic [ref=f749e788]: 1.22M
+                              - generic [ref=f749e789]: Volume
+                            - generic [ref=f749e790]:
+                              - generic [ref=f749e791]: +4800%
+                              - generic [ref=f749e792]: Growth
+                        - generic [ref=f749e796]:
+                          - generic [ref=f749e797]: Live shopping marketplace enabling users to shop, sell, and connect across diverse product categories such as coins, sneakers, and fashion. Whatnot differentiates itself by offering a dynamic, interactive shopping experience through live streaming, fostering community engagement and real-time transactions. It primarily targets collectors, enthusiasts, and consumers interested in unique and niche products, providing a platform for both buyers and sellers to interact directly.
+                          - generic [ref=f749e801]: Track Topic
+                  - link "vevor 1.22M Volume +3900% Growth Supplier of a wide range of equipment and tools, established in 2007 and based in Shanghai, China. Vevor offers products including forestry tools, hydroponic gardening supplies, pots, planters, fishing equipment, and construction equipment, distinguishing itself with a diverse product range available in retail stores. The company's offerings are targeted at both professional and amateur users in various industries such as construction, gardening, and fishing. Track Topic" [ref=f749e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vevor
+                    - link "vevor 1.22M Volume +3900% Growth Supplier of a wide range of equipment and tools, established in 2007 and based in Shanghai, China. Vevor offers products including forestry tools, hydroponic gardening supplies, pots, planters, fishing equipment, and construction equipment, distinguishing itself with a diverse product range available in retail stores. The company's offerings are targeted at both professional and amateur users in various industries such as construction, gardening, and fishing. Track Topic" [ref=f749e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vevor
+                      - generic [ref=f749e805]:
+                        - generic [ref=f749e806]:
+                          - generic [ref=f749e808]: vevor
+                          - generic [ref=f749e811]:
+                            - generic [ref=f749e812]:
+                              - generic [ref=f749e813]: 1.22M
+                              - generic [ref=f749e814]: Volume
+                            - generic [ref=f749e815]:
+                              - generic [ref=f749e816]: +3900%
+                              - generic [ref=f749e817]: Growth
+                        - generic [ref=f749e821]:
+                          - generic [ref=f749e822]: Supplier of a wide range of equipment and tools, established in 2007 and based in Shanghai, China. Vevor offers products including forestry tools, hydroponic gardening supplies, pots, planters, fishing equipment, and construction equipment, distinguishing itself with a diverse product range available in retail stores. The company's offerings are targeted at both professional and amateur users in various industries such as construction, gardening, and fishing.
+                          - generic [ref=f749e826]: Track Topic
+                  - link "Raspberry AI 12.1K Volume +3600% Growth Raspberry AI is a generative AI platform tailored for fashion creatives, enabling users to transform sketches into photorealistic renderings, generate seamless prints, and produce AI-driven lifestyle photography. The platform offers tools such as precise editing, infinite colorways, technical drawings, and background generation, streamlining the design process and enhancing creative output. Raspberry AI primarily serves fashion designers, brands, and creative teams seeking to accelerate product design and visualization through advanced AI capabilities. Track Topic" [ref=f749e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/raspberry-ai
+                    - link "Raspberry AI 12.1K Volume +3600% Growth Raspberry AI is a generative AI platform tailored for fashion creatives, enabling users to transform sketches into photorealistic renderings, generate seamless prints, and produce AI-driven lifestyle photography. The platform offers tools such as precise editing, infinite colorways, technical drawings, and background generation, streamlining the design process and enhancing creative output. Raspberry AI primarily serves fashion designers, brands, and creative teams seeking to accelerate product design and visualization through advanced AI capabilities. Track Topic" [ref=f749e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/raspberry-ai
+                      - generic [ref=f749e830]:
+                        - generic [ref=f749e831]:
+                          - generic [ref=f749e833]: Raspberry AI
+                          - generic [ref=f749e836]:
+                            - generic [ref=f749e837]:
+                              - generic [ref=f749e838]: 12.1K
+                              - generic [ref=f749e839]: Volume
+                            - generic [ref=f749e840]:
+                              - generic [ref=f749e841]: +3600%
+                              - generic [ref=f749e842]: Growth
+                        - generic [ref=f749e846]:
+                          - generic [ref=f749e847]: Raspberry AI is a generative AI platform tailored for fashion creatives, enabling users to transform sketches into photorealistic renderings, generate seamless prints, and produce AI-driven lifestyle photography. The platform offers tools such as precise editing, infinite colorways, technical drawings, and background generation, streamlining the design process and enhancing creative output. Raspberry AI primarily serves fashion designers, brands, and creative teams seeking to accelerate product design and visualization through advanced AI capabilities.
+                          - generic [ref=f749e851]: Track Topic
+                  - link "Codeage 14.8K Volume +3000% Growth Company specializing in nutritional supplements aimed at improving overall health and well-being. Codeage differentiates itself by offering high-quality ingredients and a wide selection of unique formulas, including multi-collagen protein powders, liposomal NAD+ supplements, and multivitamins for men. The target demographic includes health-conscious individuals seeking premium dietary supplements to enhance their wellness routines. Track Topic" [ref=f749e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/codeage
+                    - link "Codeage 14.8K Volume +3000% Growth Company specializing in nutritional supplements aimed at improving overall health and well-being. Codeage differentiates itself by offering high-quality ingredients and a wide selection of unique formulas, including multi-collagen protein powders, liposomal NAD+ supplements, and multivitamins for men. The target demographic includes health-conscious individuals seeking premium dietary supplements to enhance their wellness routines. Track Topic" [ref=f749e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/codeage
+                      - generic [ref=f749e855]:
+                        - generic [ref=f749e856]:
+                          - generic [ref=f749e858]: Codeage
+                          - generic [ref=f749e861]:
+                            - generic [ref=f749e862]:
+                              - generic [ref=f749e863]: 14.8K
+                              - generic [ref=f749e864]: Volume
+                            - generic [ref=f749e865]:
+                              - generic [ref=f749e866]: +3000%
+                              - generic [ref=f749e867]: Growth
+                        - generic [ref=f749e871]:
+                          - generic [ref=f749e872]: Company specializing in nutritional supplements aimed at improving overall health and well-being. Codeage differentiates itself by offering high-quality ingredients and a wide selection of unique formulas, including multi-collagen protein powders, liposomal NAD+ supplements, and multivitamins for men. The target demographic includes health-conscious individuals seeking premium dietary supplements to enhance their wellness routines.
+                          - generic [ref=f749e876]: Track Topic
+                  - link "Databricks lakehouse 2.4K Volume +3000% Growth The Databricks Lakehouse is a data management architecture that combines the best features of data lakes and data warehouses. It provides a unified platform for data engineering, data science, and business analytics, offering scalability, high performance, and flexibility for various data types and workloads. This architecture is particularly beneficial for organizations that require seamless data integration, advanced analytics, and collaborative data processing environments. Track Topic" [ref=f749e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/databricks-lakehouse
+                    - link "Databricks lakehouse 2.4K Volume +3000% Growth The Databricks Lakehouse is a data management architecture that combines the best features of data lakes and data warehouses. It provides a unified platform for data engineering, data science, and business analytics, offering scalability, high performance, and flexibility for various data types and workloads. This architecture is particularly beneficial for organizations that require seamless data integration, advanced analytics, and collaborative data processing environments. Track Topic" [ref=f749e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/databricks-lakehouse
+                      - generic [ref=f749e880]:
+                        - generic [ref=f749e881]:
+                          - generic [ref=f749e883]: Databricks lakehouse
+                          - generic [ref=f749e886]:
+                            - generic [ref=f749e887]:
+                              - generic [ref=f749e888]: 2.4K
+                              - generic [ref=f749e889]: Volume
+                            - generic [ref=f749e890]:
+                              - generic [ref=f749e891]: +3000%
+                              - generic [ref=f749e892]: Growth
+                        - generic [ref=f749e896]:
+                          - generic [ref=f749e897]: The Databricks Lakehouse is a data management architecture that combines the best features of data lakes and data warehouses. It provides a unified platform for data engineering, data science, and business analytics, offering scalability, high performance, and flexibility for various data types and workloads. This architecture is particularly beneficial for organizations that require seamless data integration, advanced analytics, and collaborative data processing environments.
+                          - generic [ref=f749e901]: Track Topic
+                  - link "Yunzii 27.1K Volume +3000% Growth A company founded in 2018 by keyboard enthusiasts with professional experience in industrial design and keyboards. Specializing in mechanical keyboards, Yunzii offers a variety of products including wireless, hot-swappable, and RGB gaming keyboards, with popular models like the YUNZII X75 PRO, YUNZII YZ87, and YUNZII X71. Their products are targeted at gamers, tech enthusiasts, and professionals seeking high-quality, customizable keyboard options. Track Topic" [ref=f749e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yunzii
+                    - link "Yunzii 27.1K Volume +3000% Growth A company founded in 2018 by keyboard enthusiasts with professional experience in industrial design and keyboards. Specializing in mechanical keyboards, Yunzii offers a variety of products including wireless, hot-swappable, and RGB gaming keyboards, with popular models like the YUNZII X75 PRO, YUNZII YZ87, and YUNZII X71. Their products are targeted at gamers, tech enthusiasts, and professionals seeking high-quality, customizable keyboard options. Track Topic" [ref=f749e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yunzii
+                      - generic [ref=f749e905]:
+                        - generic [ref=f749e906]:
+                          - generic [ref=f749e908]: Yunzii
+                          - generic [ref=f749e911]:
+                            - generic [ref=f749e912]:
+                              - generic [ref=f749e913]: 27.1K
+                              - generic [ref=f749e914]: Volume
+                            - generic [ref=f749e915]:
+                              - generic [ref=f749e916]: +3000%
+                              - generic [ref=f749e917]: Growth
+                        - generic [ref=f749e921]:
+                          - generic [ref=f749e922]: A company founded in 2018 by keyboard enthusiasts with professional experience in industrial design and keyboards. Specializing in mechanical keyboards, Yunzii offers a variety of products including wireless, hot-swappable, and RGB gaming keyboards, with popular models like the YUNZII X75 PRO, YUNZII YZ87, and YUNZII X71. Their products are targeted at gamers, tech enthusiasts, and professionals seeking high-quality, customizable keyboard options.
+                          - generic [ref=f749e926]: Track Topic
+                  - link "koolmore 1.9K Volume +2900% Growth Company specializing in commercial refrigeration equipment and kitchen appliances, founded by friends from the food industry in Brooklyn, New York. Koolmore differentiates itself by offering a wide range of products and services, including warranty registration, service appointments, and dealer opportunities, catering specifically to the food and beverage industry. The primary target demographic includes businesses in the food and beverage sector seeking reliable and high-quality commercial kitchen solutions. Track Topic" [ref=f749e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/koolmore
+                    - link "koolmore 1.9K Volume +2900% Growth Company specializing in commercial refrigeration equipment and kitchen appliances, founded by friends from the food industry in Brooklyn, New York. Koolmore differentiates itself by offering a wide range of products and services, including warranty registration, service appointments, and dealer opportunities, catering specifically to the food and beverage industry. The primary target demographic includes businesses in the food and beverage sector seeking reliable and high-quality commercial kitchen solutions. Track Topic" [ref=f749e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/koolmore
+                      - generic [ref=f749e930]:
+                        - generic [ref=f749e931]:
+                          - generic [ref=f749e933]: koolmore
+                          - generic [ref=f749e936]:
+                            - generic [ref=f749e937]:
+                              - generic [ref=f749e938]: 1.9K
+                              - generic [ref=f749e939]: Volume
+                            - generic [ref=f749e940]:
+                              - generic [ref=f749e941]: +2900%
+                              - generic [ref=f749e942]: Growth
+                        - generic [ref=f749e946]:
+                          - generic [ref=f749e947]: Company specializing in commercial refrigeration equipment and kitchen appliances, founded by friends from the food industry in Brooklyn, New York. Koolmore differentiates itself by offering a wide range of products and services, including warranty registration, service appointments, and dealer opportunities, catering specifically to the food and beverage industry. The primary target demographic includes businesses in the food and beverage sector seeking reliable and high-quality commercial kitchen solutions.
+                          - generic [ref=f749e951]: Track Topic
+                  - link "Tower 28 Beauty 4.4K Volume +2800% Growth A beauty brand that offers a variety of skincare and makeup products, including the Tower 28 Essentials Set, SOS Daily Rescue Facial Spray, and SOS Intensive Rescue Serum. Tower 28 Beauty differentiates itself with high customer ratings, a 30-day return policy, and occasional discounts, emphasizing clean and effective formulations. The brand primarily targets individuals seeking high-quality, reliable skincare and makeup solutions with a focus on sensitive skin. Track Topic" [ref=f749e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tower-28-beauty
+                    - link "Tower 28 Beauty 4.4K Volume +2800% Growth A beauty brand that offers a variety of skincare and makeup products, including the Tower 28 Essentials Set, SOS Daily Rescue Facial Spray, and SOS Intensive Rescue Serum. Tower 28 Beauty differentiates itself with high customer ratings, a 30-day return policy, and occasional discounts, emphasizing clean and effective formulations. The brand primarily targets individuals seeking high-quality, reliable skincare and makeup solutions with a focus on sensitive skin. Track Topic" [ref=f749e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tower-28-beauty
+                      - generic [ref=f749e955]:
+                        - generic [ref=f749e956]:
+                          - generic [ref=f749e958]: Tower 28 Beauty
+                          - generic [ref=f749e961]:
+                            - generic [ref=f749e962]:
+                              - generic [ref=f749e963]: 4.4K
+                              - generic [ref=f749e964]: Volume
+                            - generic [ref=f749e965]:
+                              - generic [ref=f749e966]: +2800%
+                              - generic [ref=f749e967]: Growth
+                        - generic [ref=f749e971]:
+                          - generic [ref=f749e972]: A beauty brand that offers a variety of skincare and makeup products, including the Tower 28 Essentials Set, SOS Daily Rescue Facial Spray, and SOS Intensive Rescue Serum. Tower 28 Beauty differentiates itself with high customer ratings, a 30-day return policy, and occasional discounts, emphasizing clean and effective formulations. The brand primarily targets individuals seeking high-quality, reliable skincare and makeup solutions with a focus on sensitive skin.
+                          - generic [ref=f749e976]: Track Topic
+                  - link "Nutricost 74K Volume +2700% Growth Company that offers a variety of dietary supplements, including protein, vitamin, and mineral supplements. Nutricost differentiates itself by providing high-quality, affordable supplements that cater to various health needs and deficiencies, supporting muscle building, recovery, and essential bodily functions. The target demographic includes fitness enthusiasts, individuals with specific nutritional deficiencies, and those seeking to improve their overall health and wellness. Track Topic" [ref=f749e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nutricost
+                    - link "Nutricost 74K Volume +2700% Growth Company that offers a variety of dietary supplements, including protein, vitamin, and mineral supplements. Nutricost differentiates itself by providing high-quality, affordable supplements that cater to various health needs and deficiencies, supporting muscle building, recovery, and essential bodily functions. The target demographic includes fitness enthusiasts, individuals with specific nutritional deficiencies, and those seeking to improve their overall health and wellness. Track Topic" [ref=f749e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nutricost
+                      - generic [ref=f749e980]:
+                        - generic [ref=f749e981]:
+                          - generic [ref=f749e983]: Nutricost
+                          - generic [ref=f749e986]:
+                            - generic [ref=f749e987]:
+                              - generic [ref=f749e988]: 74K
+                              - generic [ref=f749e989]: Volume
+                            - generic [ref=f749e990]:
+                              - generic [ref=f749e991]: +2700%
+                              - generic [ref=f749e992]: Growth
+                        - generic [ref=f749e996]:
+                          - generic [ref=f749e997]: Company that offers a variety of dietary supplements, including protein, vitamin, and mineral supplements. Nutricost differentiates itself by providing high-quality, affordable supplements that cater to various health needs and deficiencies, supporting muscle building, recovery, and essential bodily functions. The target demographic includes fitness enthusiasts, individuals with specific nutritional deficiencies, and those seeking to improve their overall health and wellness.
+                          - generic [ref=f749e1001]: Track Topic
+                - generic [ref=f749e1003]:
+                  - generic [ref=f749e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f749e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f749e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f749e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f749e1008]
+              - contentinfo [ref=f749e1010]:
+                - paragraph [ref=f749e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f748e39]:
+          - list "유용한 링크" [ref=f748e41]:
+            - listitem [ref=f748e42]:
+              - link "쿠키 설정" [ref=f748e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f748e44]:
+              - link "법률 정보" [ref=f748e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f748e46]:
+              - link "문의하기" [ref=f748e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f748e48] [cursor=pointer]
+        - contentinfo [ref=f748e53]:
+          - generic [ref=f748e54]:
+            - generic [ref=f748e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f748e56]
+              - paragraph [ref=f748e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f748e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f748e59]:
+              - generic [ref=f748e60]:
+                - paragraph [ref=f748e61]: Semrush
+                - list [ref=f748e62]:
+                  - listitem [ref=f748e63]:
+                    - link "Semrush One" [ref=f748e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f748e65]:
+                    - link "기능" [ref=f748e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f748e67]:
+                    - link "가격" [ref=f748e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f748e69]:
+                    - link "Semrush 비교" [ref=f748e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f748e71]:
+                    - link "성공사례" [ref=f748e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f748e73]:
+                    - link "통계 자료 및 수치" [ref=f748e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f748e75]:
+                    - link "제휴 프로그램" [ref=f748e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f748e77]:
+                - paragraph [ref=f748e78]: 추가 도구
+                - list [ref=f748e79]:
+                  - listitem [ref=f748e80]:
+                    - link "엔터프라이즈 SEO" [ref=f748e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e82]:
+                    - link "엔터프라이즈 AIO" [ref=f748e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f748e84]:
+                    - link "엔터프라이즈 SI" [ref=f748e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f748e86]:
+                    - link "Insights24" [ref=f748e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e88]:
+                    - link "Mfour" [ref=f748e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e90]:
+                    - link "App Center" [ref=f748e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e92]:
+                    - link "상위 웹사이트" [ref=f748e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e94]:
+                    - link "무료 도구" [ref=f748e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e96]:
+                    - link "Sensor" [ref=f748e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f748e98]:
+                - paragraph [ref=f748e99]: 회사
+                - list [ref=f748e100]:
+                  - listitem [ref=f748e101]:
+                    - link "회사 정보" [ref=f748e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f748e103]:
+                    - link "뉴스" [ref=f748e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f748e105]:
+                    - link "지원 가능 직무" [ref=f748e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f748e107]:
+                    - link "파트너" [ref=f748e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f748e109]:
+                    - link "Semrush Select" [ref=f748e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f748e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f748e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f748e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f748e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f748e115]:
+                    - link "문의하기" [ref=f748e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f748e117]:
+                - generic [ref=f748e118]:
+                  - paragraph [ref=f748e119]: 지원
+                  - list [ref=f748e120]:
+                    - listitem [ref=f748e121]:
+                      - link "지식 베이스" [ref=f748e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f748e123]:
+                      - link "아카데미" [ref=f748e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f748e125]:
+                      - link "Semrush API" [ref=f748e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f748e127]:
+                  - paragraph [ref=f748e128]: 업계 뉴스
+                  - list [ref=f748e129]:
+                    - listitem [ref=f748e130]:
+                      - link "Semrush 블로그" [ref=f748e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f748e132]:
+                      - link "웨비나" [ref=f748e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f748e134]:
+                      - link "앰배서더 프로그램" [ref=f748e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f748e136]:
+              - list [ref=f748e137]:
+                - listitem [ref=f748e138]:
+                  - link "Semrush linkedin" [ref=f748e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f748e140]:
+                  - link "Semrush instagram" [ref=f748e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f748e142]:
+                  - link "Semrush tiktok" [ref=f748e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f748e144]:
+                  - link "Semrush youtube" [ref=f748e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f748e146]:
+                  - link "Semrush facebook" [ref=f748e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f748e148]:
+                  - link "Semrush twitter" [ref=f748e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f748e150]:
+                - link "Adobe" [ref=f748e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f748e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f748e154]:
+              - listitem [ref=f748e155]:
+                - link "개인정보처리방침" [ref=f748e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f748e157]:
+                - link "서비스 약관" [ref=f748e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f748e159]:
+                - link "쿠키 설정" [ref=f748e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f748e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f748e164]:
+    
+  - button "Open Intercom Messenger" [ref=f748e165] [cursor=pointer]:
+    - img [ref=f748e167]
+    - generic:
+      - img

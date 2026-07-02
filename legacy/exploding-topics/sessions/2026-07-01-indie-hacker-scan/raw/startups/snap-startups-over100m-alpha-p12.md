@@ -1,0 +1,1067 @@
+- generic [active] [ref=f2938e1]:
+  - generic [ref=f2938e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2938e4]
+    - generic [ref=f2938e5]:
+      - main [ref=f2938e6]:
+        - generic [ref=f2938e8]:
+          - generic [ref=f2938e10]:
+            - generic [ref=f2938e11]:
+              - link "Go to Semrush home" [ref=f2938e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2938e13]
+              - navigation [ref=f2938e15]:
+                - link "My apps" [ref=f2938e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2938e18]: My apps
+                - link "Store" [ref=f2938e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2938e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2938e22]:
+              - link "Exploding Topics" [ref=f2938e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2938e25]: Exploding Topics
+            - generic [ref=f2938e26]:
+              - link "User manual" [ref=f2938e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2938e28]:
+                  - img
+                  - generic [ref=f2938e29]: User manual
+              - button "Send feedback" [ref=f2938e30] [cursor=pointer]:
+                - generic [ref=f2938e31]:
+                  - img
+                  - generic [ref=f2938e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2938e33] [cursor=pointer]:
+                - img [ref=f2938e35]
+          - iframe [ref=f2938e38]:
+            - generic [ref=f2939e81]:
+              - generic [ref=f2939e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2939e83]:
+                  - link [ref=f2939e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2939e85]
+                  - link "Dashboard" [ref=f2939e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2939e105]
+                    - generic [ref=f2939e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2939e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2939e112]
+                    - generic [ref=f2939e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2939e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2939e123]
+                    - generic [ref=f2939e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2939e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2939e131]
+                    - generic [ref=f2939e135]: TikTok Insights
+                    - generic [ref=f2939e136]: BETA
+                  - link "Trend Analysis" [ref=f2939e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2939e139]
+                    - generic [ref=f2939e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2939e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2939e146]
+                    - generic [ref=f2939e149]: Trending Startups
+                    - img [ref=f2939e150]
+                  - link "Trending Products" [ref=f2939e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2939e154]
+                    - generic [ref=f2939e161]: Trending Products
+                  - link "Meta Trends" [ref=f2939e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2939e164]
+                    - generic [ref=f2939e168]: Meta Trends
+                  - link "Reports Library" [ref=f2939e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2939e171]
+                    - generic [ref=f2939e178]: Reports Library
+                  - link "API Access" [ref=f2939e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2939e181]
+                    - generic [ref=f2939e185]: API Access
+              - generic [ref=f2939e186]:
+                - generic [ref=f2939e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f2939e189] [cursor=pointer]:
+                    - img [ref=f2939e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f2939e196]:
+                  - generic [ref=f2939e197]:
+                    - generic [ref=f2939e198]: TIMEFRAME
+                    - generic [ref=f2939e200] [cursor=pointer]:
+                      - generic [ref=f2939e201]: 5 years
+                      - img [ref=f2939e202]
+                  - generic [ref=f2939e204]:
+                    - generic [ref=f2939e205]: category
+                    - generic [ref=f2939e207] [cursor=pointer]:
+                      - generic [ref=f2939e208]: All
+                      - img [ref=f2939e209]
+                  - generic [ref=f2939e211]:
+                    - generic [ref=f2939e212]: Growth
+                    - generic [ref=f2939e214] [cursor=pointer]:
+                      - generic [ref=f2939e215]: all
+                      - img [ref=f2939e216]
+                  - generic [ref=f2939e218]:
+                    - generic [ref=f2939e219]: Volume
+                    - generic [ref=f2939e221] [cursor=pointer]:
+                      - generic [ref=f2939e222]: all
+                      - img [ref=f2939e223]
+                  - generic [ref=f2939e225]:
+                    - generic [ref=f2939e226]: TOTAL FUNDING
+                    - generic [ref=f2939e228] [cursor=pointer]:
+                      - generic [ref=f2939e229]: Over $100M
+                      - img [ref=f2939e230]
+                  - generic [ref=f2939e232]:
+                    - generic [ref=f2939e233]: LATEST ROUND
+                    - generic [ref=f2939e235] [cursor=pointer]:
+                      - generic [ref=f2939e236]: all
+                      - img [ref=f2939e237]
+                  - generic [ref=f2939e239]:
+                    - generic [ref=f2939e240]: NO. EMPLOYEES
+                    - generic [ref=f2939e242] [cursor=pointer]:
+                      - generic [ref=f2939e243]: all
+                      - img [ref=f2939e244]
+                  - generic [ref=f2939e246]:
+                    - generic [ref=f2939e247]: LOCATION
+                    - generic [ref=f2939e249] [cursor=pointer]:
+                      - generic [ref=f2939e250]: all
+                      - img [ref=f2939e251]
+                - generic [ref=f2939e253]:
+                  - table [ref=f2939e254] [cursor=pointer]:
+                    - rowgroup [ref=f2939e255]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f2939e256]:
+                        - columnheader "Company Name" [ref=f2939e257]:
+                          - generic [ref=f2939e258]:
+                            - generic [ref=f2939e260]: Company Name
+                            - img [ref=f2939e262]
+                        - columnheader "Growth" [ref=f2939e264]:
+                          - generic [ref=f2939e265]:
+                            - generic [ref=f2939e267]: Growth
+                            - img [ref=f2939e270]
+                            - img [ref=f2939e273]
+                        - columnheader "Volume" [ref=f2939e275]:
+                          - generic [ref=f2939e276]:
+                            - generic [ref=f2939e278]: Volume
+                            - img [ref=f2939e281]
+                            - img [ref=f2939e284]
+                        - columnheader "Total Funding" [ref=f2939e286]:
+                          - generic [ref=f2939e287]:
+                            - generic [ref=f2939e289]: Total Funding
+                            - img [ref=f2939e291]
+                        - columnheader "Latest Round" [ref=f2939e293]:
+                          - generic [ref=f2939e294]:
+                            - generic [ref=f2939e296]: Latest Round
+                            - img [ref=f2939e298]
+                        - columnheader "No. Employees" [ref=f2939e300]:
+                          - generic [ref=f2939e301]:
+                            - generic [ref=f2939e303]: No. Employees
+                            - img [ref=f2939e305]
+                        - columnheader "Categories" [ref=f2939e307]
+                    - rowgroup [ref=f2939e308]:
+                      - row "Liquid death Liquid Death is a beverage company that offers mountain water products packaged in aluminum cans, aiming to promote sustainability and reduce plastic waste. Founded in 2017 by Mike Cessario, a former creative director at Netflix, the brand utilizes edgy marketing strategies to appeal to a younger demographic. Liquid Death's product line includes still and sparkling waters, as well as flavored variants like Mango Chainsaw and Severed Lime. The company targets environmentally conscious consumers seeking alternatives to traditional bottled water, combining hydration with a commitment to environmental responsibility. +146% 301K $267.6M Undisclosed 251-500 Food & Beverage Lifestyle & Culture Beverages" [ref=f2939e309]:
+                        - cell "Liquid death Liquid Death is a beverage company that offers mountain water products packaged in aluminum cans, aiming to promote sustainability and reduce plastic waste. Founded in 2017 by Mike Cessario, a former creative director at Netflix, the brand utilizes edgy marketing strategies to appeal to a younger demographic. Liquid Death's product line includes still and sparkling waters, as well as flavored variants like Mango Chainsaw and Severed Lime. The company targets environmentally conscious consumers seeking alternatives to traditional bottled water, combining hydration with a commitment to environmental responsibility." [ref=f2939e310]:
+                          - generic [ref=f2939e311]:
+                            - img [ref=f2939e313]
+                            - generic [ref=f2939e314]:
+                              - generic [ref=f2939e315]: Liquid death
+                              - generic [ref=f2939e316]: Liquid Death is a beverage company that offers mountain water products packaged in aluminum cans, aiming to promote sustainability and reduce plastic waste. Founded in 2017 by Mike Cessario, a former creative director at Netflix, the brand utilizes edgy marketing strategies to appeal to a younger demographic. Liquid Death's product line includes still and sparkling waters, as well as flavored variants like Mango Chainsaw and Severed Lime. The company targets environmentally conscious consumers seeking alternatives to traditional bottled water, combining hydration with a commitment to environmental responsibility.
+                        - cell "+146%" [ref=f2939e317]:
+                          - generic [ref=f2939e319]: +146%
+                        - cell "301K" [ref=f2939e322]:
+                          - generic [ref=f2939e323]: 301K
+                        - cell "$267.6M" [ref=f2939e324]:
+                          - generic [ref=f2939e325]: $267.6M
+                        - cell "Undisclosed" [ref=f2939e326]:
+                          - generic [ref=f2939e327]: Undisclosed
+                        - cell "251-500" [ref=f2939e328]:
+                          - generic [ref=f2939e329]: 251-500
+                        - cell "Food & Beverage Lifestyle & Culture Beverages" [ref=f2939e330]:
+                          - generic [ref=f2939e331]:
+                            - text: Food & Beverage
+                            - text: Lifestyle & Culture
+                            - text: Beverages
+                          - link [ref=f2939e332]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/liquid-death-Cr2rwa4x
+                      - row "Livekit Realtime platform enabling developers to integrate video, voice, and data capabilities into their applications. Built on WebRTC, it supports a wide range of frontend and backend platforms, offering robust and scalable communication solutions. Livekit is ideal for developers and businesses looking to enhance their applications with real-time communication features. +4900% 60.5K $174.5M - 101-250 Technology Software Programming" [ref=f2939e333]:
+                        - cell "Livekit Realtime platform enabling developers to integrate video, voice, and data capabilities into their applications. Built on WebRTC, it supports a wide range of frontend and backend platforms, offering robust and scalable communication solutions. Livekit is ideal for developers and businesses looking to enhance their applications with real-time communication features." [ref=f2939e334]:
+                          - generic [ref=f2939e335]:
+                            - img [ref=f2939e337]
+                            - generic [ref=f2939e338]:
+                              - generic [ref=f2939e339]: Livekit
+                              - generic [ref=f2939e340]: Realtime platform enabling developers to integrate video, voice, and data capabilities into their applications. Built on WebRTC, it supports a wide range of frontend and backend platforms, offering robust and scalable communication solutions. Livekit is ideal for developers and businesses looking to enhance their applications with real-time communication features.
+                        - cell "+4900%" [ref=f2939e341]:
+                          - generic [ref=f2939e343]: +4900%
+                        - cell "60.5K" [ref=f2939e346]:
+                          - generic [ref=f2939e347]: 60.5K
+                        - cell "$174.5M" [ref=f2939e348]:
+                          - generic [ref=f2939e349]: $174.5M
+                        - cell "-" [ref=f2939e350]:
+                          - generic [ref=f2939e351]: "-"
+                        - cell "101-250" [ref=f2939e352]:
+                          - generic [ref=f2939e353]: 101-250
+                        - cell "Technology Software Programming" [ref=f2939e354]:
+                          - generic [ref=f2939e355]:
+                            - text: Technology
+                            - text: Software
+                            - text: Programming
+                          - link [ref=f2939e356]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/livekit
+                      - row "Loadsmart Logistics service company that leverages cutting-edge technology and industry expertise to deliver optimized, reliable, and transparent logistics solutions. The company focuses on transforming the logistics landscape by using advanced technology to streamline and improve the efficiency of freight transportation, offering services such as digital freight brokerage, transportation management, and supply chain optimization. Loadsmart primarily serves businesses seeking efficient and transparent logistics solutions to enhance their supply chain operations. +132% 4.4K $346.4M Series D 501-1000 Business Technology Software" [ref=f2939e357]:
+                        - cell "Loadsmart Logistics service company that leverages cutting-edge technology and industry expertise to deliver optimized, reliable, and transparent logistics solutions. The company focuses on transforming the logistics landscape by using advanced technology to streamline and improve the efficiency of freight transportation, offering services such as digital freight brokerage, transportation management, and supply chain optimization. Loadsmart primarily serves businesses seeking efficient and transparent logistics solutions to enhance their supply chain operations." [ref=f2939e358]:
+                          - generic [ref=f2939e359]:
+                            - img [ref=f2939e361]
+                            - generic [ref=f2939e362]:
+                              - generic [ref=f2939e363]: Loadsmart
+                              - generic [ref=f2939e364]: Logistics service company that leverages cutting-edge technology and industry expertise to deliver optimized, reliable, and transparent logistics solutions. The company focuses on transforming the logistics landscape by using advanced technology to streamline and improve the efficiency of freight transportation, offering services such as digital freight brokerage, transportation management, and supply chain optimization. Loadsmart primarily serves businesses seeking efficient and transparent logistics solutions to enhance their supply chain operations.
+                        - cell "+132%" [ref=f2939e365]:
+                          - generic [ref=f2939e367]: +132%
+                        - cell "4.4K" [ref=f2939e370]:
+                          - generic [ref=f2939e371]: 4.4K
+                        - cell "$346.4M" [ref=f2939e372]:
+                          - generic [ref=f2939e373]: $346.4M
+                        - cell "Series D" [ref=f2939e374]:
+                          - generic [ref=f2939e375]: Series D
+                        - cell "501-1000" [ref=f2939e376]:
+                          - generic [ref=f2939e377]: 501-1000
+                        - cell "Business Technology Software" [ref=f2939e378]:
+                          - generic [ref=f2939e379]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2939e380]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/loadsmart
+                      - row "loanDepot loanDepot.com, LLC is a financial services company that offers a range of loan products, including debt consolidation, home improvement, small business, consumer, and mortgage loans. The company differentiates itself by providing a streamlined online application process and competitive interest rates, aiming to simplify the borrowing experience for its customers. loanDepot primarily serves individuals and businesses in the United States seeking various types of loans for personal or commercial purposes. +2% 110K $681.9M Public 5001-10000 Business Finance Banking" [ref=f2939e381]:
+                        - cell "loanDepot loanDepot.com, LLC is a financial services company that offers a range of loan products, including debt consolidation, home improvement, small business, consumer, and mortgage loans. The company differentiates itself by providing a streamlined online application process and competitive interest rates, aiming to simplify the borrowing experience for its customers. loanDepot primarily serves individuals and businesses in the United States seeking various types of loans for personal or commercial purposes." [ref=f2939e382]:
+                          - generic [ref=f2939e383]:
+                            - img [ref=f2939e385]
+                            - generic [ref=f2939e386]:
+                              - generic [ref=f2939e387]: loanDepot
+                              - generic [ref=f2939e388]: loanDepot.com, LLC is a financial services company that offers a range of loan products, including debt consolidation, home improvement, small business, consumer, and mortgage loans. The company differentiates itself by providing a streamlined online application process and competitive interest rates, aiming to simplify the borrowing experience for its customers. loanDepot primarily serves individuals and businesses in the United States seeking various types of loans for personal or commercial purposes.
+                        - cell "+2%" [ref=f2939e389]:
+                          - generic [ref=f2939e391]: +2%
+                        - cell "110K" [ref=f2939e394]:
+                          - generic [ref=f2939e395]: 110K
+                        - cell "$681.9M" [ref=f2939e396]:
+                          - generic [ref=f2939e397]: $681.9M
+                        - cell "Public" [ref=f2939e398]:
+                          - generic [ref=f2939e399]: Public
+                        - cell "5001-10000" [ref=f2939e400]:
+                          - generic [ref=f2939e401]: 5001-10000
+                        - cell "Business Finance Banking" [ref=f2939e402]:
+                          - generic [ref=f2939e403]:
+                            - text: Business
+                            - text: Finance
+                            - text: Banking
+                          - link [ref=f2939e404]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/loandepot
+                      - row "Locus Robotics Company that provides robotic process automation solutions for warehouses using mobile, autonomous robots to improve productivity and order accuracy. Locus Robotics differentiates itself by offering scalable and flexible robotic systems that can be easily integrated into existing warehouse operations, enhancing efficiency and reducing labor costs. The primary target demographic includes warehouse operators and logistics companies seeking to optimize their fulfillment processes and improve operational efficiency. +522% 8.1K $416M Series F 251-500 Business Technology Industry" [ref=f2939e405]:
+                        - cell "Locus Robotics Company that provides robotic process automation solutions for warehouses using mobile, autonomous robots to improve productivity and order accuracy. Locus Robotics differentiates itself by offering scalable and flexible robotic systems that can be easily integrated into existing warehouse operations, enhancing efficiency and reducing labor costs. The primary target demographic includes warehouse operators and logistics companies seeking to optimize their fulfillment processes and improve operational efficiency." [ref=f2939e406]:
+                          - generic [ref=f2939e407]:
+                            - img [ref=f2939e409]
+                            - generic [ref=f2939e410]:
+                              - generic [ref=f2939e411]: Locus Robotics
+                              - generic [ref=f2939e412]: Company that provides robotic process automation solutions for warehouses using mobile, autonomous robots to improve productivity and order accuracy. Locus Robotics differentiates itself by offering scalable and flexible robotic systems that can be easily integrated into existing warehouse operations, enhancing efficiency and reducing labor costs. The primary target demographic includes warehouse operators and logistics companies seeking to optimize their fulfillment processes and improve operational efficiency.
+                        - cell "+522%" [ref=f2939e413]:
+                          - generic [ref=f2939e415]: +522%
+                        - cell "8.1K" [ref=f2939e418]:
+                          - generic [ref=f2939e419]: 8.1K
+                        - cell "$416M" [ref=f2939e420]:
+                          - generic [ref=f2939e421]: $416M
+                        - cell "Series F" [ref=f2939e422]:
+                          - generic [ref=f2939e423]: Series F
+                        - cell "251-500" [ref=f2939e424]:
+                          - generic [ref=f2939e425]: 251-500
+                        - cell "Business Technology Industry" [ref=f2939e426]:
+                          - generic [ref=f2939e427]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2939e428]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/locus-robotics
+                      - row "LogicMonitor Cloud-based infrastructure monitoring platform designed to provide comprehensive visibility into the performance and health of an organization's IT infrastructure. It offers monitoring for networks, servers, applications, storage, and cloud services, using a combination of agent-based and agentless techniques to collect data and provide features such as alerting, reporting, and dashboards. LogicMonitor is primarily used by IT operations teams, DevOps, and managed service providers (MSPs) to ensure the reliability and performance of their IT infrastructure. +196% 14.8K $942.9M Debt Financing 1001-5000 Business Technology Software" [ref=f2939e429]:
+                        - cell "LogicMonitor Cloud-based infrastructure monitoring platform designed to provide comprehensive visibility into the performance and health of an organization's IT infrastructure. It offers monitoring for networks, servers, applications, storage, and cloud services, using a combination of agent-based and agentless techniques to collect data and provide features such as alerting, reporting, and dashboards. LogicMonitor is primarily used by IT operations teams, DevOps, and managed service providers (MSPs) to ensure the reliability and performance of their IT infrastructure." [ref=f2939e430]:
+                          - generic [ref=f2939e431]:
+                            - img [ref=f2939e433]
+                            - generic [ref=f2939e434]:
+                              - generic [ref=f2939e435]: LogicMonitor
+                              - generic [ref=f2939e436]: Cloud-based infrastructure monitoring platform designed to provide comprehensive visibility into the performance and health of an organization's IT infrastructure. It offers monitoring for networks, servers, applications, storage, and cloud services, using a combination of agent-based and agentless techniques to collect data and provide features such as alerting, reporting, and dashboards. LogicMonitor is primarily used by IT operations teams, DevOps, and managed service providers (MSPs) to ensure the reliability and performance of their IT infrastructure.
+                        - cell "+196%" [ref=f2939e437]:
+                          - generic [ref=f2939e439]: +196%
+                        - cell "14.8K" [ref=f2939e442]:
+                          - generic [ref=f2939e443]: 14.8K
+                        - cell "$942.9M" [ref=f2939e444]:
+                          - generic [ref=f2939e445]: $942.9M
+                        - cell "Debt Financing" [ref=f2939e446]:
+                          - generic [ref=f2939e447]: Debt Financing
+                        - cell "1001-5000" [ref=f2939e448]:
+                          - generic [ref=f2939e449]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2939e450]:
+                          - generic [ref=f2939e451]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2939e452]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/logicmonitor
+                      - row "Longpath technologies Oil field equipment supplier based in Boulder, Colorado, specializing in advanced continuous monitoring technology for emissions management. The company differentiates itself by providing innovative solutions that help reduce emissions and improve environmental compliance in the oil and gas industry. LongPath Technologies primarily serves oil and gas companies looking to enhance their emissions monitoring and management capabilities. +3400% 590 $373.4M Debt Financing 101-250 Business Technology Industry" [ref=f2939e453]:
+                        - cell "Longpath technologies Oil field equipment supplier based in Boulder, Colorado, specializing in advanced continuous monitoring technology for emissions management. The company differentiates itself by providing innovative solutions that help reduce emissions and improve environmental compliance in the oil and gas industry. LongPath Technologies primarily serves oil and gas companies looking to enhance their emissions monitoring and management capabilities." [ref=f2939e454]:
+                          - generic [ref=f2939e455]:
+                            - img [ref=f2939e457]
+                            - generic [ref=f2939e458]:
+                              - generic [ref=f2939e459]: Longpath technologies
+                              - generic [ref=f2939e460]: Oil field equipment supplier based in Boulder, Colorado, specializing in advanced continuous monitoring technology for emissions management. The company differentiates itself by providing innovative solutions that help reduce emissions and improve environmental compliance in the oil and gas industry. LongPath Technologies primarily serves oil and gas companies looking to enhance their emissions monitoring and management capabilities.
+                        - cell "+3400%" [ref=f2939e461]:
+                          - generic [ref=f2939e463]: +3400%
+                        - cell "590" [ref=f2939e466]:
+                          - generic [ref=f2939e467]: "590"
+                        - cell "$373.4M" [ref=f2939e468]:
+                          - generic [ref=f2939e469]: $373.4M
+                        - cell "Debt Financing" [ref=f2939e470]:
+                          - generic [ref=f2939e471]: Debt Financing
+                        - cell "101-250" [ref=f2939e472]:
+                          - generic [ref=f2939e473]: 101-250
+                        - cell "Business Technology Industry" [ref=f2939e474]:
+                          - generic [ref=f2939e475]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2939e476]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/longpath-technologies
+                      - row "Lovable Lovable.dev is an AI-powered platform that enables users to create full-stack web applications by simply describing their ideas in natural language. It automates the development process, generating functional applications instantly and allowing for real-time edits, integrations, and deployment, thereby streamlining the traditional coding workflow. This platform is particularly beneficial for non-technical entrepreneurs, product designers, and developers seeking rapid prototyping and efficient application development +878% 2.74M $545M Series B 101-250 Technology Artificial Intelligence Automation" [ref=f2939e477]:
+                        - cell "Lovable Lovable.dev is an AI-powered platform that enables users to create full-stack web applications by simply describing their ideas in natural language. It automates the development process, generating functional applications instantly and allowing for real-time edits, integrations, and deployment, thereby streamlining the traditional coding workflow. This platform is particularly beneficial for non-technical entrepreneurs, product designers, and developers seeking rapid prototyping and efficient application development" [ref=f2939e478]:
+                          - generic [ref=f2939e479]:
+                            - img [ref=f2939e481]
+                            - generic [ref=f2939e482]:
+                              - generic [ref=f2939e483]: Lovable
+                              - generic [ref=f2939e484]: Lovable.dev is an AI-powered platform that enables users to create full-stack web applications by simply describing their ideas in natural language. It automates the development process, generating functional applications instantly and allowing for real-time edits, integrations, and deployment, thereby streamlining the traditional coding workflow. This platform is particularly beneficial for non-technical entrepreneurs, product designers, and developers seeking rapid prototyping and efficient application development
+                        - cell "+878%" [ref=f2939e485]:
+                          - generic [ref=f2939e487]: +878%
+                        - cell "2.74M" [ref=f2939e490]:
+                          - generic [ref=f2939e491]: 2.74M
+                        - cell "$545M" [ref=f2939e492]:
+                          - generic [ref=f2939e493]: $545M
+                        - cell "Series B" [ref=f2939e494]:
+                          - generic [ref=f2939e495]: Series B
+                        - cell "101-250" [ref=f2939e496]:
+                          - generic [ref=f2939e497]: 101-250
+                        - cell "Technology Artificial Intelligence Automation" [ref=f2939e498]:
+                          - generic [ref=f2939e499]:
+                            - text: Technology
+                            - text: Artificial Intelligence
+                            - text: Automation
+                          - link [ref=f2939e500]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lovable
+                      - row "Lucidspark Collaborative online whiteboard platform designed to facilitate brainstorming and creative thinking. It offers a variety of features such as templates, freehand drawing, sticky notes, and an infinite canvas, allowing users to spread out and present their ideas effectively. The platform is particularly useful for creative brainstorming activities and team collaboration, helping teams organize thoughts, vote on ideas, and focus on specific tasks in real-time. +56% 18.1K $670.4M Secondary Market 1001-5000 Business Technology Software" [ref=f2939e501]:
+                        - cell "Lucidspark Collaborative online whiteboard platform designed to facilitate brainstorming and creative thinking. It offers a variety of features such as templates, freehand drawing, sticky notes, and an infinite canvas, allowing users to spread out and present their ideas effectively. The platform is particularly useful for creative brainstorming activities and team collaboration, helping teams organize thoughts, vote on ideas, and focus on specific tasks in real-time." [ref=f2939e502]:
+                          - generic [ref=f2939e503]:
+                            - img [ref=f2939e505]
+                            - generic [ref=f2939e506]:
+                              - generic [ref=f2939e507]: Lucidspark
+                              - generic [ref=f2939e508]: Collaborative online whiteboard platform designed to facilitate brainstorming and creative thinking. It offers a variety of features such as templates, freehand drawing, sticky notes, and an infinite canvas, allowing users to spread out and present their ideas effectively. The platform is particularly useful for creative brainstorming activities and team collaboration, helping teams organize thoughts, vote on ideas, and focus on specific tasks in real-time.
+                        - cell "+56%" [ref=f2939e509]:
+                          - generic [ref=f2939e511]: +56%
+                        - cell "18.1K" [ref=f2939e514]:
+                          - generic [ref=f2939e515]: 18.1K
+                        - cell "$670.4M" [ref=f2939e516]:
+                          - generic [ref=f2939e517]: $670.4M
+                        - cell "Secondary Market" [ref=f2939e518]:
+                          - generic [ref=f2939e519]: Secondary Market
+                        - cell "1001-5000" [ref=f2939e520]:
+                          - generic [ref=f2939e521]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2939e522]:
+                          - generic [ref=f2939e523]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2939e524]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lucidspark
+                      - row "Luma ai A technology company that has introduced an AI video generator called 'Dream Machine,' aimed at making generative AI video creation more accessible and realistic. The 'Dream Machine' differentiates itself by providing advanced AI capabilities that enhance the realism and accessibility of video content creation, attracting significant attention and traffic. This product is particularly beneficial for content creators, marketers, and businesses looking to leverage AI for high-quality video production. +1400% 550K $157.3M Series B 101-250 Business Technology Artificial Intelligence" [ref=f2939e525]:
+                        - cell "Luma ai A technology company that has introduced an AI video generator called 'Dream Machine,' aimed at making generative AI video creation more accessible and realistic. The 'Dream Machine' differentiates itself by providing advanced AI capabilities that enhance the realism and accessibility of video content creation, attracting significant attention and traffic. This product is particularly beneficial for content creators, marketers, and businesses looking to leverage AI for high-quality video production." [ref=f2939e526]:
+                          - generic [ref=f2939e527]:
+                            - img [ref=f2939e529]
+                            - generic [ref=f2939e530]:
+                              - generic [ref=f2939e531]: Luma ai
+                              - generic [ref=f2939e532]: A technology company that has introduced an AI video generator called 'Dream Machine,' aimed at making generative AI video creation more accessible and realistic. The 'Dream Machine' differentiates itself by providing advanced AI capabilities that enhance the realism and accessibility of video content creation, attracting significant attention and traffic. This product is particularly beneficial for content creators, marketers, and businesses looking to leverage AI for high-quality video production.
+                        - cell "+1400%" [ref=f2939e533]:
+                          - generic [ref=f2939e535]: +1400%
+                        - cell "550K" [ref=f2939e538]:
+                          - generic [ref=f2939e539]: 550K
+                        - cell "$157.3M" [ref=f2939e540]:
+                          - generic [ref=f2939e541]: $157.3M
+                        - cell "Series B" [ref=f2939e542]:
+                          - generic [ref=f2939e543]: Series B
+                        - cell "101-250" [ref=f2939e544]:
+                          - generic [ref=f2939e545]: 101-250
+                        - cell "Business Technology Artificial Intelligence" [ref=f2939e546]:
+                          - generic [ref=f2939e547]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2939e548]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/luma-ai
+                      - row "Lumafield Lumafield is a company specializing in industrial X-ray computed tomography (CT) and AI-driven inspection solutions for engineers. Their product lineup includes the Neptune CT scanner, which provides high-resolution 3D X-ray imaging to detect hidden features and flaws, and the Voyager cloud-based analysis software, enabling collaborative inspection and analysis. These tools are particularly beneficial for professionals in industries such as aerospace, automotive, and consumer goods, aiming to enhance product development and quality assurance through advanced non-destructive testing methods +5400% 4.4K $192.5M Debt Financing 101-250 Business Manufacturing Design" [ref=f2939e549]:
+                        - cell "Lumafield Lumafield is a company specializing in industrial X-ray computed tomography (CT) and AI-driven inspection solutions for engineers. Their product lineup includes the Neptune CT scanner, which provides high-resolution 3D X-ray imaging to detect hidden features and flaws, and the Voyager cloud-based analysis software, enabling collaborative inspection and analysis. These tools are particularly beneficial for professionals in industries such as aerospace, automotive, and consumer goods, aiming to enhance product development and quality assurance through advanced non-destructive testing methods" [ref=f2939e550]:
+                          - generic [ref=f2939e551]:
+                            - img [ref=f2939e553]
+                            - generic [ref=f2939e554]:
+                              - generic [ref=f2939e555]: Lumafield
+                              - generic [ref=f2939e556]: Lumafield is a company specializing in industrial X-ray computed tomography (CT) and AI-driven inspection solutions for engineers. Their product lineup includes the Neptune CT scanner, which provides high-resolution 3D X-ray imaging to detect hidden features and flaws, and the Voyager cloud-based analysis software, enabling collaborative inspection and analysis. These tools are particularly beneficial for professionals in industries such as aerospace, automotive, and consumer goods, aiming to enhance product development and quality assurance through advanced non-destructive testing methods
+                        - cell "+5400%" [ref=f2939e557]:
+                          - generic [ref=f2939e559]: +5400%
+                        - cell "4.4K" [ref=f2939e562]:
+                          - generic [ref=f2939e563]: 4.4K
+                        - cell "$192.5M" [ref=f2939e564]:
+                          - generic [ref=f2939e565]: $192.5M
+                        - cell "Debt Financing" [ref=f2939e566]:
+                          - generic [ref=f2939e567]: Debt Financing
+                        - cell "101-250" [ref=f2939e568]:
+                          - generic [ref=f2939e569]: 101-250
+                        - cell "Business Manufacturing Design" [ref=f2939e570]:
+                          - generic [ref=f2939e571]:
+                            - text: Business
+                            - text: Manufacturing
+                            - text: Design
+                          - link [ref=f2939e572]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lumafield
+                      - row "Luminance Luminance is a UK-based legal technology company that provides artificial intelligence solutions for contract analysis, negotiation, and eDiscovery. Its proprietary Legal-Grade™ AI platform, developed by experts from the University of Cambridge, utilizes a 'mixture of experts' approach to automate and enhance various aspects of legal document processing, distinguishing itself by its ability to understand documents conceptually and operate across multiple languages . Luminance primarily serves law firms and corporate legal departments seeking to improve efficiency and accuracy in legal workflows +116% 40.5K $138.2M Series C 251-500 Business Technology Science" [ref=f2939e573]:
+                        - cell "Luminance Luminance is a UK-based legal technology company that provides artificial intelligence solutions for contract analysis, negotiation, and eDiscovery. Its proprietary Legal-Grade™ AI platform, developed by experts from the University of Cambridge, utilizes a 'mixture of experts' approach to automate and enhance various aspects of legal document processing, distinguishing itself by its ability to understand documents conceptually and operate across multiple languages . Luminance primarily serves law firms and corporate legal departments seeking to improve efficiency and accuracy in legal workflows" [ref=f2939e574]:
+                          - generic [ref=f2939e575]:
+                            - img [ref=f2939e577]
+                            - generic [ref=f2939e578]:
+                              - generic [ref=f2939e579]: Luminance
+                              - generic [ref=f2939e580]: Luminance is a UK-based legal technology company that provides artificial intelligence solutions for contract analysis, negotiation, and eDiscovery. Its proprietary Legal-Grade™ AI platform, developed by experts from the University of Cambridge, utilizes a 'mixture of experts' approach to automate and enhance various aspects of legal document processing, distinguishing itself by its ability to understand documents conceptually and operate across multiple languages . Luminance primarily serves law firms and corporate legal departments seeking to improve efficiency and accuracy in legal workflows
+                        - cell "+116%" [ref=f2939e581]:
+                          - generic [ref=f2939e583]: +116%
+                        - cell "40.5K" [ref=f2939e586]:
+                          - generic [ref=f2939e587]: 40.5K
+                        - cell "$138.2M" [ref=f2939e588]:
+                          - generic [ref=f2939e589]: $138.2M
+                        - cell "Series C" [ref=f2939e590]:
+                          - generic [ref=f2939e591]: Series C
+                        - cell "251-500" [ref=f2939e592]:
+                          - generic [ref=f2939e593]: 251-500
+                        - cell "Business Technology Science" [ref=f2939e594]:
+                          - generic [ref=f2939e595]:
+                            - text: Business
+                            - text: Technology
+                            - text: Science
+                          - link [ref=f2939e596]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/luminance
+                      - row "lusha Platform for B2B sales and marketing professionals to find accurate contact and company information. It offers tools for lead generation, data enrichment, and sales prospecting, with a database that includes millions of business profiles and contact details, enhancing sales and marketing efforts. The platform is known for its user-friendly interface and integration capabilities with various CRM systems, targeting sales and marketing professionals seeking to improve their outreach and data accuracy. +353% 201K $245M Series B 251-500 Business Technology Software" [ref=f2939e597]:
+                        - cell "lusha Platform for B2B sales and marketing professionals to find accurate contact and company information. It offers tools for lead generation, data enrichment, and sales prospecting, with a database that includes millions of business profiles and contact details, enhancing sales and marketing efforts. The platform is known for its user-friendly interface and integration capabilities with various CRM systems, targeting sales and marketing professionals seeking to improve their outreach and data accuracy." [ref=f2939e598]:
+                          - generic [ref=f2939e599]:
+                            - img [ref=f2939e601]
+                            - generic [ref=f2939e602]:
+                              - generic [ref=f2939e603]: lusha
+                              - generic [ref=f2939e604]: Platform for B2B sales and marketing professionals to find accurate contact and company information. It offers tools for lead generation, data enrichment, and sales prospecting, with a database that includes millions of business profiles and contact details, enhancing sales and marketing efforts. The platform is known for its user-friendly interface and integration capabilities with various CRM systems, targeting sales and marketing professionals seeking to improve their outreach and data accuracy.
+                        - cell "+353%" [ref=f2939e605]:
+                          - generic [ref=f2939e607]: +353%
+                        - cell "201K" [ref=f2939e610]:
+                          - generic [ref=f2939e611]: 201K
+                        - cell "$245M" [ref=f2939e612]:
+                          - generic [ref=f2939e613]: $245M
+                        - cell "Series B" [ref=f2939e614]:
+                          - generic [ref=f2939e615]: Series B
+                        - cell "251-500" [ref=f2939e616]:
+                          - generic [ref=f2939e617]: 251-500
+                        - cell "Business Technology Software" [ref=f2939e618]:
+                          - generic [ref=f2939e619]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2939e620]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lusha
+                      - row "Lykos therapeutics Lykos Therapeutics, formerly known as MAPS Public Benefit Corporation (MAPS PBC), is a public benefit corporation focused on developing MDMA-assisted therapy for post-traumatic stress disorder (PTSD). Established in 2014 as a subsidiary of the Multidisciplinary Association for Psychedelic Studies (MAPS), the company rebranded to Lykos Therapeutics in January 2024 to reflect its evolving mission. Lykos Therapeutics primarily serves individuals suffering from PTSD, aiming to provide innovative, evidence-based therapeutic options to improve mental health outcomes +1400% 880 $100M Series B 101-250 Health & Wellness Pharma Healthcare" [ref=f2939e621]:
+                        - cell "Lykos therapeutics Lykos Therapeutics, formerly known as MAPS Public Benefit Corporation (MAPS PBC), is a public benefit corporation focused on developing MDMA-assisted therapy for post-traumatic stress disorder (PTSD). Established in 2014 as a subsidiary of the Multidisciplinary Association for Psychedelic Studies (MAPS), the company rebranded to Lykos Therapeutics in January 2024 to reflect its evolving mission. Lykos Therapeutics primarily serves individuals suffering from PTSD, aiming to provide innovative, evidence-based therapeutic options to improve mental health outcomes" [ref=f2939e622]:
+                          - generic [ref=f2939e623]:
+                            - img [ref=f2939e625]
+                            - generic [ref=f2939e626]:
+                              - generic [ref=f2939e627]: Lykos therapeutics
+                              - generic [ref=f2939e628]: Lykos Therapeutics, formerly known as MAPS Public Benefit Corporation (MAPS PBC), is a public benefit corporation focused on developing MDMA-assisted therapy for post-traumatic stress disorder (PTSD). Established in 2014 as a subsidiary of the Multidisciplinary Association for Psychedelic Studies (MAPS), the company rebranded to Lykos Therapeutics in January 2024 to reflect its evolving mission. Lykos Therapeutics primarily serves individuals suffering from PTSD, aiming to provide innovative, evidence-based therapeutic options to improve mental health outcomes
+                        - cell "+1400%" [ref=f2939e629]:
+                          - generic [ref=f2939e631]: +1400%
+                        - cell "880" [ref=f2939e634]:
+                          - generic [ref=f2939e635]: "880"
+                        - cell "$100M" [ref=f2939e636]:
+                          - generic [ref=f2939e637]: $100M
+                        - cell "Series B" [ref=f2939e638]:
+                          - generic [ref=f2939e639]: Series B
+                        - cell "101-250" [ref=f2939e640]:
+                          - generic [ref=f2939e641]: 101-250
+                        - cell "Health & Wellness Pharma Healthcare" [ref=f2939e642]:
+                          - generic [ref=f2939e643]:
+                            - text: Health & Wellness
+                            - text: Pharma
+                            - text: Healthcare
+                          - link [ref=f2939e644]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lykos-therapeutics-TeAEwyh2
+                      - row "Lyra Health Healthcare company specializing in transforming behavioral health care through the integration of technology and human touch. Lyra Health differentiates itself by offering personalized mental health care solutions, including therapy and coaching, through a digital platform that enhances accessibility and effectiveness. The primary beneficiaries of Lyra Health's services are individuals seeking mental health support and employers looking to provide comprehensive mental health benefits to their employees. +343% 40.5K $910.1M - 1001-5000 Business Health & Wellness Healthcare" [ref=f2939e645]:
+                        - cell "Lyra Health Healthcare company specializing in transforming behavioral health care through the integration of technology and human touch. Lyra Health differentiates itself by offering personalized mental health care solutions, including therapy and coaching, through a digital platform that enhances accessibility and effectiveness. The primary beneficiaries of Lyra Health's services are individuals seeking mental health support and employers looking to provide comprehensive mental health benefits to their employees." [ref=f2939e646]:
+                          - generic [ref=f2939e647]:
+                            - img [ref=f2939e649]
+                            - generic [ref=f2939e650]:
+                              - generic [ref=f2939e651]: Lyra Health
+                              - generic [ref=f2939e652]: Healthcare company specializing in transforming behavioral health care through the integration of technology and human touch. Lyra Health differentiates itself by offering personalized mental health care solutions, including therapy and coaching, through a digital platform that enhances accessibility and effectiveness. The primary beneficiaries of Lyra Health's services are individuals seeking mental health support and employers looking to provide comprehensive mental health benefits to their employees.
+                        - cell "+343%" [ref=f2939e653]:
+                          - generic [ref=f2939e655]: +343%
+                        - cell "40.5K" [ref=f2939e658]:
+                          - generic [ref=f2939e659]: 40.5K
+                        - cell "$910.1M" [ref=f2939e660]:
+                          - generic [ref=f2939e661]: $910.1M
+                        - cell "-" [ref=f2939e662]:
+                          - generic [ref=f2939e663]: "-"
+                        - cell "1001-5000" [ref=f2939e664]:
+                          - generic [ref=f2939e665]: 1001-5000
+                        - cell "Business Health & Wellness Healthcare" [ref=f2939e666]:
+                          - generic [ref=f2939e667]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Healthcare
+                          - link [ref=f2939e668]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lyra-health
+                      - row "Mach industries Mach Industries encompasses various companies, including a machine shop, an aerospace company, and a logistics service, each operating in distinct sectors. The machine shop in Houston, TX, specializes in precision machining, the aerospace company in Huntington Beach, CA, focuses on aerospace innovations, and the logistics service in Austin, TX, provides comprehensive logistics solutions. These companies cater to industries requiring specialized manufacturing, aerospace advancements, and efficient logistics management, respectively. +5500% 40.5K $484.7M - 251-500 Business Lifestyle & Culture Marketing" [ref=f2939e669]:
+                        - cell "Mach industries Mach Industries encompasses various companies, including a machine shop, an aerospace company, and a logistics service, each operating in distinct sectors. The machine shop in Houston, TX, specializes in precision machining, the aerospace company in Huntington Beach, CA, focuses on aerospace innovations, and the logistics service in Austin, TX, provides comprehensive logistics solutions. These companies cater to industries requiring specialized manufacturing, aerospace advancements, and efficient logistics management, respectively." [ref=f2939e670]:
+                          - generic [ref=f2939e671]:
+                            - img [ref=f2939e673]
+                            - generic [ref=f2939e674]:
+                              - generic [ref=f2939e675]: Mach industries
+                              - generic [ref=f2939e676]: Mach Industries encompasses various companies, including a machine shop, an aerospace company, and a logistics service, each operating in distinct sectors. The machine shop in Houston, TX, specializes in precision machining, the aerospace company in Huntington Beach, CA, focuses on aerospace innovations, and the logistics service in Austin, TX, provides comprehensive logistics solutions. These companies cater to industries requiring specialized manufacturing, aerospace advancements, and efficient logistics management, respectively.
+                        - cell "+5500%" [ref=f2939e677]:
+                          - generic [ref=f2939e679]: +5500%
+                        - cell "40.5K" [ref=f2939e682]:
+                          - generic [ref=f2939e683]: 40.5K
+                        - cell "$484.7M" [ref=f2939e684]:
+                          - generic [ref=f2939e685]: $484.7M
+                        - cell "-" [ref=f2939e686]:
+                          - generic [ref=f2939e687]: "-"
+                        - cell "251-500" [ref=f2939e688]:
+                          - generic [ref=f2939e689]: 251-500
+                        - cell "Business Lifestyle & Culture Marketing" [ref=f2939e690]:
+                          - generic [ref=f2939e691]:
+                            - text: Business
+                            - text: Lifestyle & Culture
+                            - text: Marketing
+                          - link [ref=f2939e692]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/mach-industries-Qa8wDeDu
+                      - row "Magic ai Tool that allows users to input documents and websites, enabling the AI to answer questions based on that information. It is user-friendly and requires no coding to get started, with a free initial offering, distinguishing itself by its accessibility and ease of use for non-technical users. Magic AI is particularly beneficial for individuals and businesses seeking to leverage AI for information retrieval and question answering without the need for technical expertise. +7700% 60.5K $466.2M - 1-10 Technology Lifestyle & Culture Software" [ref=f2939e693]:
+                        - cell "Magic ai Tool that allows users to input documents and websites, enabling the AI to answer questions based on that information. It is user-friendly and requires no coding to get started, with a free initial offering, distinguishing itself by its accessibility and ease of use for non-technical users. Magic AI is particularly beneficial for individuals and businesses seeking to leverage AI for information retrieval and question answering without the need for technical expertise." [ref=f2939e694]:
+                          - generic [ref=f2939e695]:
+                            - img [ref=f2939e697]
+                            - generic [ref=f2939e698]:
+                              - generic [ref=f2939e699]: Magic ai
+                              - generic [ref=f2939e700]: Tool that allows users to input documents and websites, enabling the AI to answer questions based on that information. It is user-friendly and requires no coding to get started, with a free initial offering, distinguishing itself by its accessibility and ease of use for non-technical users. Magic AI is particularly beneficial for individuals and businesses seeking to leverage AI for information retrieval and question answering without the need for technical expertise.
+                        - cell "+7700%" [ref=f2939e701]:
+                          - generic [ref=f2939e703]: +7700%
+                        - cell "60.5K" [ref=f2939e706]:
+                          - generic [ref=f2939e707]: 60.5K
+                        - cell "$466.2M" [ref=f2939e708]:
+                          - generic [ref=f2939e709]: $466.2M
+                        - cell "-" [ref=f2939e710]:
+                          - generic [ref=f2939e711]: "-"
+                        - cell "1-10" [ref=f2939e712]:
+                          - generic [ref=f2939e713]: 1-10
+                        - cell "Technology Lifestyle & Culture Software" [ref=f2939e714]:
+                          - generic [ref=f2939e715]:
+                            - text: Technology
+                            - text: Lifestyle & Culture
+                            - text: Software
+                          - link [ref=f2939e716]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/magic-ai-4GzNpStc
+                      - row "MaintainX MaintainX is an operations management platform that digitizes workflows such as maintenance, safety procedures, inspections, and work orders for frontline teams. It differentiates itself by offering real-time mobile collaboration, asset tracking, analytics, and a user-friendly interface designed to replace paper-based processes and improve operational efficiency. Its target audience includes manufacturing plants, facilities teams, utilities, hospitality operations, and any organization managing recurring maintenance and frontline workflows. +1000% 49.5K $254M Series D 501-1000 Business Workplace Technology" [ref=f2939e717]:
+                        - cell "MaintainX MaintainX is an operations management platform that digitizes workflows such as maintenance, safety procedures, inspections, and work orders for frontline teams. It differentiates itself by offering real-time mobile collaboration, asset tracking, analytics, and a user-friendly interface designed to replace paper-based processes and improve operational efficiency. Its target audience includes manufacturing plants, facilities teams, utilities, hospitality operations, and any organization managing recurring maintenance and frontline workflows." [ref=f2939e718]:
+                          - generic [ref=f2939e719]:
+                            - img [ref=f2939e721]
+                            - generic [ref=f2939e722]:
+                              - generic [ref=f2939e723]: MaintainX
+                              - generic [ref=f2939e724]: MaintainX is an operations management platform that digitizes workflows such as maintenance, safety procedures, inspections, and work orders for frontline teams. It differentiates itself by offering real-time mobile collaboration, asset tracking, analytics, and a user-friendly interface designed to replace paper-based processes and improve operational efficiency. Its target audience includes manufacturing plants, facilities teams, utilities, hospitality operations, and any organization managing recurring maintenance and frontline workflows.
+                        - cell "+1000%" [ref=f2939e725]:
+                          - generic [ref=f2939e727]: +1000%
+                        - cell "49.5K" [ref=f2939e730]:
+                          - generic [ref=f2939e731]: 49.5K
+                        - cell "$254M" [ref=f2939e732]:
+                          - generic [ref=f2939e733]: $254M
+                        - cell "Series D" [ref=f2939e734]:
+                          - generic [ref=f2939e735]: Series D
+                        - cell "501-1000" [ref=f2939e736]:
+                          - generic [ref=f2939e737]: 501-1000
+                        - cell "Business Workplace Technology" [ref=f2939e738]:
+                          - generic [ref=f2939e739]:
+                            - text: Business
+                            - text: Workplace
+                            - text: Technology
+                          - link [ref=f2939e740]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/maintainx
+                      - row "Mapbox Mapbox is a provider of custom online maps for websites and applications. It offers a range of tools and services for developers to integrate maps and location-based features into their applications, including highly customizable maps, SDKs, APIs, and advanced data visualization techniques. Mapbox is primarily targeted at developers and businesses seeking to enhance their applications with robust mapping and geolocation capabilities. +164% 165K $639.5M - 501-1000 Business Technology Software" [ref=f2939e741]:
+                        - cell "Mapbox Mapbox is a provider of custom online maps for websites and applications. It offers a range of tools and services for developers to integrate maps and location-based features into their applications, including highly customizable maps, SDKs, APIs, and advanced data visualization techniques. Mapbox is primarily targeted at developers and businesses seeking to enhance their applications with robust mapping and geolocation capabilities." [ref=f2939e742]:
+                          - generic [ref=f2939e743]:
+                            - img [ref=f2939e745]
+                            - generic [ref=f2939e746]:
+                              - generic [ref=f2939e747]: Mapbox
+                              - generic [ref=f2939e748]: Mapbox is a provider of custom online maps for websites and applications. It offers a range of tools and services for developers to integrate maps and location-based features into their applications, including highly customizable maps, SDKs, APIs, and advanced data visualization techniques. Mapbox is primarily targeted at developers and businesses seeking to enhance their applications with robust mapping and geolocation capabilities.
+                        - cell "+164%" [ref=f2939e749]:
+                          - generic [ref=f2939e751]: +164%
+                        - cell "165K" [ref=f2939e754]:
+                          - generic [ref=f2939e755]: 165K
+                        - cell "$639.5M" [ref=f2939e756]:
+                          - generic [ref=f2939e757]: $639.5M
+                        - cell "-" [ref=f2939e758]:
+                          - generic [ref=f2939e759]: "-"
+                        - cell "501-1000" [ref=f2939e760]:
+                          - generic [ref=f2939e761]: 501-1000
+                        - cell "Business Technology Software" [ref=f2939e762]:
+                          - generic [ref=f2939e763]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2939e764]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/mapbox
+                      - row "Marshmallow insurance Financial services company specializing in car insurance, particularly for newcomers to the UK. Marshmallow offers fully comprehensive coverage and uses a pricing model that considers a customer's driving history from any country, differentiating it from traditional insurers. The target demographic includes expatriates and immigrants seeking accessible and inclusive car insurance options. +88% 33.1K $116.2M Series B 101-250 Business Finance Industry" [ref=f2939e765]:
+                        - cell "Marshmallow insurance Financial services company specializing in car insurance, particularly for newcomers to the UK. Marshmallow offers fully comprehensive coverage and uses a pricing model that considers a customer's driving history from any country, differentiating it from traditional insurers. The target demographic includes expatriates and immigrants seeking accessible and inclusive car insurance options." [ref=f2939e766]:
+                          - generic [ref=f2939e767]:
+                            - img [ref=f2939e769]
+                            - generic [ref=f2939e770]:
+                              - generic [ref=f2939e771]: Marshmallow insurance
+                              - generic [ref=f2939e772]: Financial services company specializing in car insurance, particularly for newcomers to the UK. Marshmallow offers fully comprehensive coverage and uses a pricing model that considers a customer's driving history from any country, differentiating it from traditional insurers. The target demographic includes expatriates and immigrants seeking accessible and inclusive car insurance options.
+                        - cell "+88%" [ref=f2939e773]:
+                          - generic [ref=f2939e775]: +88%
+                        - cell "33.1K" [ref=f2939e778]:
+                          - generic [ref=f2939e779]: 33.1K
+                        - cell "$116.2M" [ref=f2939e780]:
+                          - generic [ref=f2939e781]: $116.2M
+                        - cell "Series B" [ref=f2939e782]:
+                          - generic [ref=f2939e783]: Series B
+                        - cell "101-250" [ref=f2939e784]:
+                          - generic [ref=f2939e785]: 101-250
+                        - cell "Business Finance Industry" [ref=f2939e786]:
+                          - generic [ref=f2939e787]:
+                            - text: Business
+                            - text: Finance
+                            - text: Industry
+                          - link [ref=f2939e788]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/marshmallow-insurance
+                      - row "Matillion etl ETL/ELT tool designed specifically for cloud database platforms such as Snowflake, Delta Lake on Databricks, Amazon Redshift, Google BigQuery, and Azure Synapse Analytics. It features a modern, browser-based user interface and offers powerful, push-down ETL/ELT functionality, enabling efficient data transformation and loading processes. Matillion ETL is targeted at data engineers and analysts who require robust and scalable data integration solutions for cloud-based data warehousing. +117% 1.3K $310.3M Venture Round 501-1000 Business Technology Software" [ref=f2939e789]:
+                        - cell "Matillion etl ETL/ELT tool designed specifically for cloud database platforms such as Snowflake, Delta Lake on Databricks, Amazon Redshift, Google BigQuery, and Azure Synapse Analytics. It features a modern, browser-based user interface and offers powerful, push-down ETL/ELT functionality, enabling efficient data transformation and loading processes. Matillion ETL is targeted at data engineers and analysts who require robust and scalable data integration solutions for cloud-based data warehousing." [ref=f2939e790]:
+                          - generic [ref=f2939e791]:
+                            - img [ref=f2939e793]
+                            - generic [ref=f2939e794]:
+                              - generic [ref=f2939e795]: Matillion etl
+                              - generic [ref=f2939e796]: ETL/ELT tool designed specifically for cloud database platforms such as Snowflake, Delta Lake on Databricks, Amazon Redshift, Google BigQuery, and Azure Synapse Analytics. It features a modern, browser-based user interface and offers powerful, push-down ETL/ELT functionality, enabling efficient data transformation and loading processes. Matillion ETL is targeted at data engineers and analysts who require robust and scalable data integration solutions for cloud-based data warehousing.
+                        - cell "+117%" [ref=f2939e797]:
+                          - generic [ref=f2939e799]: +117%
+                        - cell "1.3K" [ref=f2939e802]:
+                          - generic [ref=f2939e803]: 1.3K
+                        - cell "$310.3M" [ref=f2939e804]:
+                          - generic [ref=f2939e805]: $310.3M
+                        - cell "Venture Round" [ref=f2939e806]:
+                          - generic [ref=f2939e807]: Venture Round
+                        - cell "501-1000" [ref=f2939e808]:
+                          - generic [ref=f2939e809]: 501-1000
+                        - cell "Business Technology Software" [ref=f2939e810]:
+                          - generic [ref=f2939e811]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2939e812]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/matillion-etl
+                      - row "Meati Consumer goods company specializing in fungi-based meat alternatives. Utilizing proprietary, clean technologies, the company creates nutrient-dense, plant-based meat products that offer a sustainable and healthy alternative to traditional meat. Meati Foods primarily targets health-conscious consumers and those seeking environmentally friendly food options. +15% 4.4K $374.4M Series C 251-500 Business Food & Beverage Lifestyle & Culture" [ref=f2939e813]:
+                        - cell "Meati Consumer goods company specializing in fungi-based meat alternatives. Utilizing proprietary, clean technologies, the company creates nutrient-dense, plant-based meat products that offer a sustainable and healthy alternative to traditional meat. Meati Foods primarily targets health-conscious consumers and those seeking environmentally friendly food options." [ref=f2939e814]:
+                          - generic [ref=f2939e815]:
+                            - img [ref=f2939e817]
+                            - generic [ref=f2939e818]:
+                              - generic [ref=f2939e819]: Meati
+                              - generic [ref=f2939e820]: Consumer goods company specializing in fungi-based meat alternatives. Utilizing proprietary, clean technologies, the company creates nutrient-dense, plant-based meat products that offer a sustainable and healthy alternative to traditional meat. Meati Foods primarily targets health-conscious consumers and those seeking environmentally friendly food options.
+                        - cell "+15%" [ref=f2939e821]:
+                          - generic [ref=f2939e823]: +15%
+                        - cell "4.4K" [ref=f2939e826]:
+                          - generic [ref=f2939e827]: 4.4K
+                        - cell "$374.4M" [ref=f2939e828]:
+                          - generic [ref=f2939e829]: $374.4M
+                        - cell "Series C" [ref=f2939e830]:
+                          - generic [ref=f2939e831]: Series C
+                        - cell "251-500" [ref=f2939e832]:
+                          - generic [ref=f2939e833]: 251-500
+                        - cell "Business Food & Beverage Lifestyle & Culture" [ref=f2939e834]:
+                          - generic [ref=f2939e835]:
+                            - text: Business
+                            - text: Food & Beverage
+                            - text: Lifestyle & Culture
+                          - link [ref=f2939e836]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/meati
+                      - row "Medtronic A global healthcare solutions company that operates in more than 150 countries and employs over 95,000 people. Known for innovating solutions that treat over 70 health conditions, including Parkinson's disease and diabetes, the company has a history of significant milestones such as the development of a prosthetic heart valve and the introduction of implantable cardioverter defibrillators. Medtronic primarily serves healthcare providers and patients seeking advanced medical technologies and therapies to improve health outcomes. +43% 301K $9.1B Public 10000+ Business Technology Health & Wellness" [ref=f2939e837]:
+                        - cell "Medtronic A global healthcare solutions company that operates in more than 150 countries and employs over 95,000 people. Known for innovating solutions that treat over 70 health conditions, including Parkinson's disease and diabetes, the company has a history of significant milestones such as the development of a prosthetic heart valve and the introduction of implantable cardioverter defibrillators. Medtronic primarily serves healthcare providers and patients seeking advanced medical technologies and therapies to improve health outcomes." [ref=f2939e838]:
+                          - generic [ref=f2939e839]:
+                            - img [ref=f2939e841]
+                            - generic [ref=f2939e842]:
+                              - generic [ref=f2939e843]: Medtronic
+                              - generic [ref=f2939e844]: A global healthcare solutions company that operates in more than 150 countries and employs over 95,000 people. Known for innovating solutions that treat over 70 health conditions, including Parkinson's disease and diabetes, the company has a history of significant milestones such as the development of a prosthetic heart valve and the introduction of implantable cardioverter defibrillators. Medtronic primarily serves healthcare providers and patients seeking advanced medical technologies and therapies to improve health outcomes.
+                        - cell "+43%" [ref=f2939e845]:
+                          - generic [ref=f2939e847]: +43%
+                        - cell "301K" [ref=f2939e850]:
+                          - generic [ref=f2939e851]: 301K
+                        - cell "$9.1B" [ref=f2939e852]:
+                          - generic [ref=f2939e853]: $9.1B
+                        - cell "Public" [ref=f2939e854]:
+                          - generic [ref=f2939e855]: Public
+                        - cell "10000+" [ref=f2939e856]:
+                          - generic [ref=f2939e857]: 10000+
+                        - cell "Business Technology Health & Wellness" [ref=f2939e858]:
+                          - generic [ref=f2939e859]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2939e860]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/medtronic
+                      - row "Meetelise MeetElise is an AI-powered assistant designed to streamline communication and operations in the real estate industry. It facilitates interactions with prospects and residents, schedules tours, markets properties, and manages various operational tasks, thereby enhancing efficiency and customer engagement. MeetElise primarily benefits property managers, leasing agents, and real estate professionals seeking to optimize their workflow and improve client relations. +3400% 1K $391.9M - 251-500 Business Technology Software" [ref=f2939e861]:
+                        - cell "Meetelise MeetElise is an AI-powered assistant designed to streamline communication and operations in the real estate industry. It facilitates interactions with prospects and residents, schedules tours, markets properties, and manages various operational tasks, thereby enhancing efficiency and customer engagement. MeetElise primarily benefits property managers, leasing agents, and real estate professionals seeking to optimize their workflow and improve client relations." [ref=f2939e862]:
+                          - generic [ref=f2939e863]:
+                            - img [ref=f2939e865]
+                            - generic [ref=f2939e866]:
+                              - generic [ref=f2939e867]: Meetelise
+                              - generic [ref=f2939e868]: MeetElise is an AI-powered assistant designed to streamline communication and operations in the real estate industry. It facilitates interactions with prospects and residents, schedules tours, markets properties, and manages various operational tasks, thereby enhancing efficiency and customer engagement. MeetElise primarily benefits property managers, leasing agents, and real estate professionals seeking to optimize their workflow and improve client relations.
+                        - cell "+3400%" [ref=f2939e869]:
+                          - generic [ref=f2939e871]: +3400%
+                        - cell "1K" [ref=f2939e874]:
+                          - generic [ref=f2939e875]: 1K
+                        - cell "$391.9M" [ref=f2939e876]:
+                          - generic [ref=f2939e877]: $391.9M
+                        - cell "-" [ref=f2939e878]:
+                          - generic [ref=f2939e879]: "-"
+                        - cell "251-500" [ref=f2939e880]:
+                          - generic [ref=f2939e881]: 251-500
+                        - cell "Business Technology Software" [ref=f2939e882]:
+                          - generic [ref=f2939e883]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2939e884]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/meetelise
+                      - row "Metagenomi Biotechnology company based in Emeryville, California, focused on discovering breakthrough gene editing systems for curing genetic diseases. Founded in 2018 by metagenomics researchers from UC Berkeley, the company uses metagenomics to unlock microbial evolution and identify novel nucleases with unique gene editing capabilities. Metagenomi aims to develop innovative in vivo and ex vivo therapeutics to transform the landscape of cell and gene therapies, primarily targeting patients with genetic disorders. +750% 1.6K $456.9M Public 101-250 Technology Health & Wellness Industry" [ref=f2939e885]:
+                        - cell "Metagenomi Biotechnology company based in Emeryville, California, focused on discovering breakthrough gene editing systems for curing genetic diseases. Founded in 2018 by metagenomics researchers from UC Berkeley, the company uses metagenomics to unlock microbial evolution and identify novel nucleases with unique gene editing capabilities. Metagenomi aims to develop innovative in vivo and ex vivo therapeutics to transform the landscape of cell and gene therapies, primarily targeting patients with genetic disorders." [ref=f2939e886]:
+                          - generic [ref=f2939e887]:
+                            - img [ref=f2939e889]
+                            - generic [ref=f2939e890]:
+                              - generic [ref=f2939e891]: Metagenomi
+                              - generic [ref=f2939e892]: Biotechnology company based in Emeryville, California, focused on discovering breakthrough gene editing systems for curing genetic diseases. Founded in 2018 by metagenomics researchers from UC Berkeley, the company uses metagenomics to unlock microbial evolution and identify novel nucleases with unique gene editing capabilities. Metagenomi aims to develop innovative in vivo and ex vivo therapeutics to transform the landscape of cell and gene therapies, primarily targeting patients with genetic disorders.
+                        - cell "+750%" [ref=f2939e893]:
+                          - generic [ref=f2939e895]: +750%
+                        - cell "1.6K" [ref=f2939e898]:
+                          - generic [ref=f2939e899]: 1.6K
+                        - cell "$456.9M" [ref=f2939e900]:
+                          - generic [ref=f2939e901]: $456.9M
+                        - cell "Public" [ref=f2939e902]:
+                          - generic [ref=f2939e903]: Public
+                        - cell "101-250" [ref=f2939e904]:
+                          - generic [ref=f2939e905]: 101-250
+                        - cell "Technology Health & Wellness Industry" [ref=f2939e906]:
+                          - generic [ref=f2939e907]:
+                            - text: Technology
+                            - text: Health & Wellness
+                            - text: Industry
+                          - link [ref=f2939e908]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/metagenomi
+                      - row "MindTickle Company that provides software solutions focused on sales readiness. The platform helps identify and drive effective sales behaviors, create programs to quickly reinforce knowledge, and analyze how this knowledge translates into sales meetings, differentiating itself with comprehensive analytics and training tools. MindTickle primarily targets sales teams and organizations looking to enhance their sales effectiveness and readiness. +129% 14.8K $281.3M Series E 501-1000 Business Technology Productivity" [ref=f2939e909]:
+                        - cell "MindTickle Company that provides software solutions focused on sales readiness. The platform helps identify and drive effective sales behaviors, create programs to quickly reinforce knowledge, and analyze how this knowledge translates into sales meetings, differentiating itself with comprehensive analytics and training tools. MindTickle primarily targets sales teams and organizations looking to enhance their sales effectiveness and readiness." [ref=f2939e910]:
+                          - generic [ref=f2939e911]:
+                            - img [ref=f2939e913]
+                            - generic [ref=f2939e914]:
+                              - generic [ref=f2939e915]: MindTickle
+                              - generic [ref=f2939e916]: Company that provides software solutions focused on sales readiness. The platform helps identify and drive effective sales behaviors, create programs to quickly reinforce knowledge, and analyze how this knowledge translates into sales meetings, differentiating itself with comprehensive analytics and training tools. MindTickle primarily targets sales teams and organizations looking to enhance their sales effectiveness and readiness.
+                        - cell "+129%" [ref=f2939e917]:
+                          - generic [ref=f2939e919]: +129%
+                        - cell "14.8K" [ref=f2939e922]:
+                          - generic [ref=f2939e923]: 14.8K
+                        - cell "$281.3M" [ref=f2939e924]:
+                          - generic [ref=f2939e925]: $281.3M
+                        - cell "Series E" [ref=f2939e926]:
+                          - generic [ref=f2939e927]: Series E
+                        - cell "501-1000" [ref=f2939e928]:
+                          - generic [ref=f2939e929]: 501-1000
+                        - cell "Business Technology Productivity" [ref=f2939e930]:
+                          - generic [ref=f2939e931]:
+                            - text: Business
+                            - text: Technology
+                            - text: Productivity
+                          - link [ref=f2939e932]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/mindtickle
+                      - row "Mistral Mistral AI is a French artificial intelligence startup founded in April 2023 by former researchers from Google DeepMind and Meta. The company specializes in developing open-source large language models (LLMs) and has released several models, including Mistral 7B and Mixtral 8x7B, which are designed to be efficient and customizable for various applications. Mistral AI primarily serves developers, enterprises, and researchers seeking advanced, transparent, and adaptable AI solutions for tasks such as natural language processing, code generation, and conversational assistance. +95% 823K $4B Debt Financing 501-1000 Technology Artificial Intelligence Programming" [ref=f2939e933]:
+                        - cell "Mistral Mistral AI is a French artificial intelligence startup founded in April 2023 by former researchers from Google DeepMind and Meta. The company specializes in developing open-source large language models (LLMs) and has released several models, including Mistral 7B and Mixtral 8x7B, which are designed to be efficient and customizable for various applications. Mistral AI primarily serves developers, enterprises, and researchers seeking advanced, transparent, and adaptable AI solutions for tasks such as natural language processing, code generation, and conversational assistance." [ref=f2939e934]:
+                          - generic [ref=f2939e935]:
+                            - img [ref=f2939e937]
+                            - generic [ref=f2939e938]:
+                              - generic [ref=f2939e939]: Mistral
+                              - generic [ref=f2939e940]: Mistral AI is a French artificial intelligence startup founded in April 2023 by former researchers from Google DeepMind and Meta. The company specializes in developing open-source large language models (LLMs) and has released several models, including Mistral 7B and Mixtral 8x7B, which are designed to be efficient and customizable for various applications. Mistral AI primarily serves developers, enterprises, and researchers seeking advanced, transparent, and adaptable AI solutions for tasks such as natural language processing, code generation, and conversational assistance.
+                        - cell "+95%" [ref=f2939e941]:
+                          - generic [ref=f2939e943]: +95%
+                        - cell "823K" [ref=f2939e946]:
+                          - generic [ref=f2939e947]: 823K
+                        - cell "$4B" [ref=f2939e948]:
+                          - generic [ref=f2939e949]: $4B
+                        - cell "Debt Financing" [ref=f2939e950]:
+                          - generic [ref=f2939e951]: Debt Financing
+                        - cell "501-1000" [ref=f2939e952]:
+                          - generic [ref=f2939e953]: 501-1000
+                        - cell "Technology Artificial Intelligence Programming" [ref=f2939e954]:
+                          - generic [ref=f2939e955]:
+                            - text: Technology
+                            - text: Artificial Intelligence
+                            - text: Programming
+                          - link [ref=f2939e956]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/mistral
+                      - row "Mobile Premier League A leading mobile eSports platform that allows users to participate in both free and paid competitions across a wide range of games. It offers over 60 games in various categories, including fantasy sports, sports games, puzzles, casual games, and board games, distinguishing itself with a diverse game selection and competitive environment. The platform is popular among gamers looking for a trusted and engaging mobile gaming experience, particularly in the US. +317% 6.6K $390.5M Venture Round 501-1000 Technology Entertainment Gaming" [ref=f2939e957]:
+                        - cell "Mobile Premier League A leading mobile eSports platform that allows users to participate in both free and paid competitions across a wide range of games. It offers over 60 games in various categories, including fantasy sports, sports games, puzzles, casual games, and board games, distinguishing itself with a diverse game selection and competitive environment. The platform is popular among gamers looking for a trusted and engaging mobile gaming experience, particularly in the US." [ref=f2939e958]:
+                          - generic [ref=f2939e959]:
+                            - img [ref=f2939e961]
+                            - generic [ref=f2939e962]:
+                              - generic [ref=f2939e963]: Mobile Premier League
+                              - generic [ref=f2939e964]: A leading mobile eSports platform that allows users to participate in both free and paid competitions across a wide range of games. It offers over 60 games in various categories, including fantasy sports, sports games, puzzles, casual games, and board games, distinguishing itself with a diverse game selection and competitive environment. The platform is popular among gamers looking for a trusted and engaging mobile gaming experience, particularly in the US.
+                        - cell "+317%" [ref=f2939e965]:
+                          - generic [ref=f2939e967]: +317%
+                        - cell "6.6K" [ref=f2939e970]:
+                          - generic [ref=f2939e971]: 6.6K
+                        - cell "$390.5M" [ref=f2939e972]:
+                          - generic [ref=f2939e973]: $390.5M
+                        - cell "Venture Round" [ref=f2939e974]:
+                          - generic [ref=f2939e975]: Venture Round
+                        - cell "501-1000" [ref=f2939e976]:
+                          - generic [ref=f2939e977]: 501-1000
+                        - cell "Technology Entertainment Gaming" [ref=f2939e978]:
+                          - generic [ref=f2939e979]:
+                            - text: Technology
+                            - text: Entertainment
+                            - text: Gaming
+                          - link [ref=f2939e980]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/mobile-premier-league
+                      - row "Modern treasury Company that automates the full cycle of money movement for businesses, offering products that facilitate payment initiation, approvals, and reconciliation. Modern Treasury differentiates itself by providing both a web app and an API, enabling businesses to monitor and reconcile payments efficiently and with ease. The company's services are primarily targeted at businesses looking to streamline their financial operations and enhance transparency in money movement. +1633% 3.6K $183M - 101-250 Business Technology Finance" [ref=f2939e981]:
+                        - cell "Modern treasury Company that automates the full cycle of money movement for businesses, offering products that facilitate payment initiation, approvals, and reconciliation. Modern Treasury differentiates itself by providing both a web app and an API, enabling businesses to monitor and reconcile payments efficiently and with ease. The company's services are primarily targeted at businesses looking to streamline their financial operations and enhance transparency in money movement." [ref=f2939e982]:
+                          - generic [ref=f2939e983]:
+                            - img [ref=f2939e985]
+                            - generic [ref=f2939e986]:
+                              - generic [ref=f2939e987]: Modern treasury
+                              - generic [ref=f2939e988]: Company that automates the full cycle of money movement for businesses, offering products that facilitate payment initiation, approvals, and reconciliation. Modern Treasury differentiates itself by providing both a web app and an API, enabling businesses to monitor and reconcile payments efficiently and with ease. The company's services are primarily targeted at businesses looking to streamline their financial operations and enhance transparency in money movement.
+                        - cell "+1633%" [ref=f2939e989]:
+                          - generic [ref=f2939e991]: +1633%
+                        - cell "3.6K" [ref=f2939e994]:
+                          - generic [ref=f2939e995]: 3.6K
+                        - cell "$183M" [ref=f2939e996]:
+                          - generic [ref=f2939e997]: $183M
+                        - cell "-" [ref=f2939e998]:
+                          - generic [ref=f2939e999]: "-"
+                        - cell "101-250" [ref=f2939e1000]:
+                          - generic [ref=f2939e1001]: 101-250
+                        - cell "Business Technology Finance" [ref=f2939e1002]:
+                          - generic [ref=f2939e1003]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2939e1004]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/modern-treasury
+                      - row "Moengage Cross-platform omnichannel marketing tool designed to help marketers deliver a comprehensive customer experience and drive engagement across multiple channels. MoEngage differentiates itself by offering advanced analytics, personalized messaging, and automation capabilities, enabling marketers to create targeted campaigns and optimize customer interactions. The platform is primarily aimed at digital marketers and businesses seeking to enhance customer engagement and retention through data-driven strategies. +277% 22.2K $457.7M - 501-1000 Business Technology Software" [ref=f2939e1005]:
+                        - cell "Moengage Cross-platform omnichannel marketing tool designed to help marketers deliver a comprehensive customer experience and drive engagement across multiple channels. MoEngage differentiates itself by offering advanced analytics, personalized messaging, and automation capabilities, enabling marketers to create targeted campaigns and optimize customer interactions. The platform is primarily aimed at digital marketers and businesses seeking to enhance customer engagement and retention through data-driven strategies." [ref=f2939e1006]:
+                          - generic [ref=f2939e1007]:
+                            - img [ref=f2939e1009]
+                            - generic [ref=f2939e1010]:
+                              - generic [ref=f2939e1011]: Moengage
+                              - generic [ref=f2939e1012]: Cross-platform omnichannel marketing tool designed to help marketers deliver a comprehensive customer experience and drive engagement across multiple channels. MoEngage differentiates itself by offering advanced analytics, personalized messaging, and automation capabilities, enabling marketers to create targeted campaigns and optimize customer interactions. The platform is primarily aimed at digital marketers and businesses seeking to enhance customer engagement and retention through data-driven strategies.
+                        - cell "+277%" [ref=f2939e1013]:
+                          - generic [ref=f2939e1015]: +277%
+                        - cell "22.2K" [ref=f2939e1018]:
+                          - generic [ref=f2939e1019]: 22.2K
+                        - cell "$457.7M" [ref=f2939e1020]:
+                          - generic [ref=f2939e1021]: $457.7M
+                        - cell "-" [ref=f2939e1022]:
+                          - generic [ref=f2939e1023]: "-"
+                        - cell "501-1000" [ref=f2939e1024]:
+                          - generic [ref=f2939e1025]: 501-1000
+                        - cell "Business Technology Software" [ref=f2939e1026]:
+                          - generic [ref=f2939e1027]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2939e1028]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/moengage
+                  - generic [ref=f2939e1029]:
+                    - link "Previous" [ref=f2939e1030] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m-alphabetical?page=11
+                      - generic [ref=f2939e1031]:
+                        - img [ref=f2939e1032]
+                        - generic [ref=f2939e1034]: Previous
+                    - generic [ref=f2939e1035]: Page 12 of 23
+                    - link "Next" [ref=f2939e1036] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m-alphabetical?page=13
+                      - generic [ref=f2939e1037]:
+                        - generic [ref=f2939e1038]: Next
+                        - img [ref=f2939e1039]
+              - contentinfo [ref=f2939e1041]:
+                - paragraph [ref=f2939e1042]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2938e39]:
+          - list "유용한 링크" [ref=f2938e41]:
+            - listitem [ref=f2938e42]:
+              - link "쿠키 설정" [ref=f2938e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2938e44]:
+              - link "법률 정보" [ref=f2938e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2938e46]:
+              - link "문의하기" [ref=f2938e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2938e48] [cursor=pointer]
+        - contentinfo [ref=f2938e53]:
+          - generic [ref=f2938e54]:
+            - generic [ref=f2938e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2938e56]
+              - paragraph [ref=f2938e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2938e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2938e59]:
+              - generic [ref=f2938e60]:
+                - paragraph [ref=f2938e61]: Semrush
+                - list [ref=f2938e62]:
+                  - listitem [ref=f2938e63]:
+                    - link "Semrush One" [ref=f2938e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2938e65]:
+                    - link "기능" [ref=f2938e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2938e67]:
+                    - link "가격" [ref=f2938e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2938e69]:
+                    - link "Semrush 비교" [ref=f2938e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2938e71]:
+                    - link "성공사례" [ref=f2938e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2938e73]:
+                    - link "통계 자료 및 수치" [ref=f2938e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2938e75]:
+                    - link "제휴 프로그램" [ref=f2938e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2938e77]:
+                - paragraph [ref=f2938e78]: 추가 도구
+                - list [ref=f2938e79]:
+                  - listitem [ref=f2938e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2938e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2938e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2938e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2938e84]:
+                    - link "엔터프라이즈 SI" [ref=f2938e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2938e86]:
+                    - link "Insights24" [ref=f2938e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2938e88]:
+                    - link "Mfour" [ref=f2938e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2938e90]:
+                    - link "App Center" [ref=f2938e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2938e92]:
+                    - link "상위 웹사이트" [ref=f2938e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2938e94]:
+                    - link "무료 도구" [ref=f2938e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2938e96]:
+                    - link "Sensor" [ref=f2938e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2938e98]:
+                - paragraph [ref=f2938e99]: 회사
+                - list [ref=f2938e100]:
+                  - listitem [ref=f2938e101]:
+                    - link "회사 정보" [ref=f2938e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2938e103]:
+                    - link "뉴스" [ref=f2938e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2938e105]:
+                    - link "지원 가능 직무" [ref=f2938e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2938e107]:
+                    - link "파트너" [ref=f2938e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2938e109]:
+                    - link "Semrush Select" [ref=f2938e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2938e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2938e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2938e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2938e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2938e115]:
+                    - link "문의하기" [ref=f2938e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2938e117]:
+                - generic [ref=f2938e118]:
+                  - paragraph [ref=f2938e119]: 지원
+                  - list [ref=f2938e120]:
+                    - listitem [ref=f2938e121]:
+                      - link "지식 베이스" [ref=f2938e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2938e123]:
+                      - link "아카데미" [ref=f2938e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2938e125]:
+                      - link "Semrush API" [ref=f2938e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2938e127]:
+                  - paragraph [ref=f2938e128]: 업계 뉴스
+                  - list [ref=f2938e129]:
+                    - listitem [ref=f2938e130]:
+                      - link "Semrush 블로그" [ref=f2938e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2938e132]:
+                      - link "웨비나" [ref=f2938e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2938e134]:
+                      - link "앰배서더 프로그램" [ref=f2938e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2938e136]:
+              - list [ref=f2938e137]:
+                - listitem [ref=f2938e138]:
+                  - link "Semrush linkedin" [ref=f2938e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2938e140]:
+                  - link "Semrush instagram" [ref=f2938e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2938e142]:
+                  - link "Semrush tiktok" [ref=f2938e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2938e144]:
+                  - link "Semrush youtube" [ref=f2938e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2938e146]:
+                  - link "Semrush facebook" [ref=f2938e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2938e148]:
+                  - link "Semrush twitter" [ref=f2938e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2938e150]:
+                - link "Adobe" [ref=f2938e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2938e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2938e154]:
+              - listitem [ref=f2938e155]:
+                - link "개인정보처리방침" [ref=f2938e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2938e157]:
+                - link "서비스 약관" [ref=f2938e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2938e159]:
+                - link "쿠키 설정" [ref=f2938e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2938e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2938e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2938e165] [cursor=pointer]:
+    - img [ref=f2938e167]
+    - generic:
+      - img

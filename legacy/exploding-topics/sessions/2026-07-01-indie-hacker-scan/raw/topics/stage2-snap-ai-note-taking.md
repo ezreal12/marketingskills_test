@@ -1,0 +1,470 @@
+- generic [active] [ref=f162e1]:
+  - generic [ref=f162e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f162e4]
+    - generic [ref=f162e5]:
+      - main [ref=f162e6]:
+        - generic [ref=f162e8]:
+          - generic [ref=f162e10]:
+            - generic [ref=f162e11]:
+              - link "Go to Semrush home" [ref=f162e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f162e13]
+              - navigation [ref=f162e15]:
+                - link "My apps" [ref=f162e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f162e18]: My apps
+                - link "Store" [ref=f162e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f162e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f162e22]:
+              - link "Exploding Topics" [ref=f162e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f162e25]: Exploding Topics
+            - generic [ref=f162e26]:
+              - link "User manual" [ref=f162e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f162e28]:
+                  - img
+                  - generic [ref=f162e29]: User manual
+              - button "Send feedback" [ref=f162e30] [cursor=pointer]:
+                - generic [ref=f162e31]:
+                  - img
+                  - generic [ref=f162e32]: Send feedback
+              - button "Open the app settings menu" [ref=f162e33] [cursor=pointer]:
+                - img [ref=f162e35]
+          - iframe [ref=f162e38]:
+            - generic [ref=f163e81]:
+              - generic [ref=f163e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f163e83]:
+                  - link [ref=f163e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f163e85]
+                  - link "Dashboard" [ref=f163e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f163e105]
+                    - generic [ref=f163e109]: Dashboard
+                  - link "Trend Tracking" [ref=f163e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f163e112]
+                    - generic [ref=f163e120]: Trend Tracking
+                  - link "Trends Database" [ref=f163e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f163e123]
+                    - generic [ref=f163e128]: Trends Database
+                    - img [ref=f163e129]
+                  - link "TikTok Insights BETA" [ref=f163e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f163e133]
+                    - generic [ref=f163e137]: TikTok Insights
+                    - generic [ref=f163e138]: BETA
+                  - link "Trend Analysis" [ref=f163e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f163e141]
+                    - generic [ref=f163e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f163e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f163e148]
+                    - generic [ref=f163e151]: Trending Startups
+                  - link "Trending Products" [ref=f163e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f163e154]
+                    - generic [ref=f163e161]: Trending Products
+                  - link "Meta Trends" [ref=f163e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f163e164]
+                    - generic [ref=f163e168]: Meta Trends
+                  - link "Reports Library" [ref=f163e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f163e171]
+                    - generic [ref=f163e178]: Reports Library
+                  - link "API Access" [ref=f163e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f163e181]
+                    - generic [ref=f163e185]: API Access
+              - generic [ref=f163e187]:
+                - generic [ref=f163e189]:
+                  - heading "Ai note taking" [level=1] [ref=f163e191]
+                  - generic [ref=f163e192]:
+                    - button "Export To CSV" [ref=f163e194] [cursor=pointer]:
+                      - img [ref=f163e195]
+                      - text: Export To CSV
+                    - generic [ref=f163e201] [cursor=pointer]: Track Topic
+                - generic [ref=f163e202]:
+                  - generic [ref=f163e205]:
+                    - generic [ref=f163e206]:
+                      - button "5 years" [ref=f163e209] [cursor=pointer]:
+                        - generic [ref=f163e210]: 5 years
+                        - img [ref=f163e211]
+                      - generic [ref=f163e214]:
+                        - generic [ref=f163e215] [cursor=pointer]:
+                          - paragraph [ref=f163e216]:
+                            - img [ref=f163e217]
+                          - paragraph [ref=f163e219]: Forecast
+                          - generic [ref=f163e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f163e224]
+                    - generic [ref=f163e228]:
+                      - generic [ref=f163e229]:
+                        - generic [ref=f163e230]: 49.5K
+                        - generic [ref=f163e231]:
+                          - text: Volume
+                          - img [ref=f163e232]
+                      - generic [ref=f163e234]:
+                        - generic [ref=f163e235]: +6100%
+                        - generic [ref=f163e236]:
+                          - text: Growth
+                          - img [ref=f163e237]
+                  - generic [ref=f163e243]:
+                    - generic [ref=f163e244]:
+                      - text: About the Topic
+                      - img [ref=f163e247]
+                    - paragraph [ref=f163e251]: Tools that leverage natural language processing and machine learning to assist users in capturing, organizing, and retrieving information efficiently. These tools offer features such as automatic transcription, summarization, action item identification, search and retrieval, integration with other tools, and collaboration, differentiating them from traditional note-taking methods. AI note-taking tools are particularly beneficial for professionals, students, and teams who need to manage large volumes of information and enhance productivity.
+                  - generic [ref=f163e252]:
+                    - generic [ref=f163e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f163e254]
+                    - generic [ref=f163e257]:
+                      - img [ref=f163e260]
+                      - img [ref=f163e268]
+                      - img [ref=f163e275]
+                      - img [ref=f163e282]
+                      - img [ref=f163e290]
+                      - img [ref=f163e298]
+                      - img [ref=f163e305]
+                      - img [ref=f163e313]
+                    - generic [ref=f163e318]:
+                      - button [ref=f163e319] [cursor=pointer]:
+                        - img [ref=f163e320]
+                      - generic [ref=f163e324]:
+                        - generic:
+                          - img [ref=f163e327]
+                          - img [ref=f163e331]
+                          - img [ref=f163e334]
+                          - img [ref=f163e337]
+                          - img [ref=f163e341]
+                          - img [ref=f163e345]
+                          - img [ref=f163e348]
+                          - img [ref=f163e352]
+                  - generic [ref=f163e354]:
+                    - generic [ref=f163e355]: Key Indicators
+                    - generic [ref=f163e357]:
+                      - generic [ref=f163e358]:
+                        - heading "Growth" [level=6] [ref=f163e359]:
+                          - text: Growth
+                          - img [ref=f163e362]
+                        - list [ref=f163e364]:
+                          - listitem [ref=f163e365]:
+                            - generic [ref=f163e366]: Exploding
+                          - listitem [ref=f163e367]:
+                            - generic [ref=f163e368]: Regular
+                          - listitem [ref=f163e369]:
+                            - generic [ref=f163e370]: Peaked
+                      - generic [ref=f163e371]:
+                        - heading "Speed" [level=6] [ref=f163e372]:
+                          - text: Speed
+                          - img [ref=f163e375]
+                        - list [ref=f163e377]:
+                          - listitem [ref=f163e378]:
+                            - generic [ref=f163e379]: Exponential
+                          - listitem [ref=f163e380]:
+                            - generic [ref=f163e381]: Constant
+                          - listitem [ref=f163e382]:
+                            - generic [ref=f163e383]: Stationary
+                      - generic [ref=f163e384]:
+                        - heading "Seasonality" [level=6] [ref=f163e385]:
+                          - text: Seasonality
+                          - img [ref=f163e388]
+                        - list [ref=f163e390]:
+                          - listitem [ref=f163e391]:
+                            - generic [ref=f163e392]: High
+                          - listitem [ref=f163e393]:
+                            - generic [ref=f163e394]: Medium
+                          - listitem [ref=f163e395]:
+                            - generic [ref=f163e396]: Low
+                      - generic [ref=f163e397]:
+                        - heading "Volatility" [level=6] [ref=f163e398]:
+                          - text: Volatility
+                          - img [ref=f163e401]
+                        - list [ref=f163e403]:
+                          - listitem [ref=f163e404]:
+                            - generic [ref=f163e405]: High
+                          - listitem [ref=f163e406]:
+                            - generic [ref=f163e407]: Average
+                          - listitem [ref=f163e408]:
+                            - generic [ref=f163e409]: Low
+                      - generic [ref=f163e410]:
+                        - heading "Sentiment" [level=6] [ref=f163e411]:
+                          - text: Sentiment
+                          - img [ref=f163e414]
+                        - list [ref=f163e416]:
+                          - listitem [ref=f163e417]:
+                            - generic [ref=f163e418]: Positive
+                          - listitem [ref=f163e419]:
+                            - generic [ref=f163e420]: Neutral
+                          - listitem [ref=f163e421]:
+                            - generic [ref=f163e422]: Negative
+                      - generic [ref=f163e423]:
+                        - heading "Forecast" [level=6] [ref=f163e424]:
+                          - text: Forecast
+                          - img [ref=f163e427]
+                        - list [ref=f163e429]:
+                          - listitem [ref=f163e430]:
+                            - generic [ref=f163e431]: Growing
+                          - listitem [ref=f163e432]:
+                            - generic [ref=f163e433]: Stationary
+                          - listitem [ref=f163e434]:
+                            - generic [ref=f163e435]: Declining
+                  - generic [ref=f163e436]:
+                    - generic [ref=f163e438]:
+                      - img [ref=f163e440]
+                      - generic [ref=f163e445]: Related Trends
+                    - generic [ref=f163e448]:
+                      - generic [ref=f163e449]:
+                        - link "ai note taking device +233%" [ref=f163e450] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taking%20device&geo=ALL
+                          - generic [ref=f163e451]:
+                            - generic [ref=f163e452]: ai note taking device
+                            - generic [ref=f163e460]: +233%
+                        - link "ai note taking pen +600%" [ref=f163e461] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taking%20pen&geo=ALL
+                          - generic [ref=f163e462]:
+                            - generic [ref=f163e463]: ai note taking pen
+                            - generic [ref=f163e471]: +600%
+                        - link "ai note taking app for lectures +50%" [ref=f163e472] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taking%20app%20for%20lectures&geo=ALL
+                          - generic [ref=f163e473]:
+                            - generic [ref=f163e474]: ai note taking app for lectures
+                            - generic [ref=f163e482]: +50%
+                        - link "ai note taking recorder +33%" [ref=f163e483] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taking%20recorder&geo=ALL
+                          - generic [ref=f163e484]:
+                            - generic [ref=f163e485]: ai note taking recorder
+                            - generic [ref=f163e493]: +33%
+                        - link "ai note taking tablet +133%" [ref=f163e494] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taking%20tablet&geo=ALL
+                          - generic [ref=f163e495]:
+                            - generic [ref=f163e496]: ai note taking tablet
+                            - generic [ref=f163e504]: +133%
+                        - link "ai note taking app for iphone +29%" [ref=f163e505] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taking%20app%20for%20iphone&geo=ALL
+                          - generic [ref=f163e506]:
+                            - generic [ref=f163e507]: ai note taking app for iphone
+                            - generic [ref=f163e515]: +29%
+                        - link "best ai note taking device +488%" [ref=f163e516] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20ai%20note%20taking%20device&geo=ALL
+                          - generic [ref=f163e517]:
+                            - generic [ref=f163e518]: best ai note taking device
+                            - generic [ref=f163e526]: +488%
+                        - link "best ai note taking app 2025 +900%" [ref=f163e527] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20ai%20note%20taking%20app%202025&geo=ALL
+                          - generic [ref=f163e528]:
+                            - generic [ref=f163e529]: best ai note taking app 2025
+                            - generic [ref=f163e537]: +900%
+                        - link "ai note taking app for android +67%" [ref=f163e538] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taking%20app%20for%20android&geo=ALL
+                          - generic [ref=f163e539]:
+                            - generic [ref=f163e540]: ai note taking app for android
+                            - generic [ref=f163e548]: +67%
+                        - link "ai note taker for students +22%" [ref=f163e549] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taker%20for%20students&geo=ALL
+                          - generic [ref=f163e550]:
+                            - generic [ref=f163e551]: ai note taker for students
+                            - generic [ref=f163e559]: +22%
+                        - link "ai meeting note taker device +100%" [ref=f163e560] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20meeting%20note%20taker%20device&geo=ALL
+                          - generic [ref=f163e561]:
+                            - generic [ref=f163e562]: ai meeting note taker device
+                            - generic [ref=f163e570]: +100%
+                        - link "ai note taker +22%" [ref=f163e571] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taker&geo=ALL
+                          - generic [ref=f163e572]:
+                            - generic [ref=f163e573]: ai note taker
+                            - generic [ref=f163e581]: +22%
+                        - link "ai note taking healthcare +900%" [ref=f163e582] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taking%20healthcare&geo=ALL
+                          - generic [ref=f163e583]:
+                            - generic [ref=f163e584]: ai note taking healthcare
+                            - generic [ref=f163e592]: +900%
+                        - link "ai note taker hipaa compliant +150%" [ref=f163e593] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20note%20taker%20hipaa%20compliant&geo=ALL
+                          - generic [ref=f163e594]:
+                            - generic [ref=f163e595]: ai note taker hipaa compliant
+                            - generic [ref=f163e603]: +150%
+                      - generic [ref=f163e604]:
+                        - generic [ref=f163e605]: Page 1 of 4
+                        - generic [ref=f163e606] [cursor=pointer]:
+                          - generic [ref=f163e607]: Next
+                          - img [ref=f163e608]
+              - contentinfo [ref=f163e610]:
+                - paragraph [ref=f163e611]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f162e39]:
+          - list "유용한 링크" [ref=f162e41]:
+            - listitem [ref=f162e42]:
+              - link "쿠키 설정" [ref=f162e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f162e44]:
+              - link "법률 정보" [ref=f162e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f162e46]:
+              - link "문의하기" [ref=f162e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f162e48] [cursor=pointer]
+        - contentinfo [ref=f162e53]:
+          - generic [ref=f162e54]:
+            - generic [ref=f162e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f162e56]
+              - paragraph [ref=f162e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f162e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f162e59]:
+              - generic [ref=f162e60]:
+                - paragraph [ref=f162e61]: Semrush
+                - list [ref=f162e62]:
+                  - listitem [ref=f162e63]:
+                    - link "Semrush One" [ref=f162e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f162e65]:
+                    - link "기능" [ref=f162e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f162e67]:
+                    - link "가격" [ref=f162e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f162e69]:
+                    - link "Semrush 비교" [ref=f162e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f162e71]:
+                    - link "성공사례" [ref=f162e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f162e73]:
+                    - link "통계 자료 및 수치" [ref=f162e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f162e75]:
+                    - link "제휴 프로그램" [ref=f162e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f162e77]:
+                - paragraph [ref=f162e78]: 추가 도구
+                - list [ref=f162e79]:
+                  - listitem [ref=f162e80]:
+                    - link "엔터프라이즈 SEO" [ref=f162e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f162e82]:
+                    - link "엔터프라이즈 AIO" [ref=f162e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f162e84]:
+                    - link "엔터프라이즈 SI" [ref=f162e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f162e86]:
+                    - link "Insights24" [ref=f162e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f162e88]:
+                    - link "Mfour" [ref=f162e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f162e90]:
+                    - link "App Center" [ref=f162e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f162e92]:
+                    - link "상위 웹사이트" [ref=f162e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f162e94]:
+                    - link "무료 도구" [ref=f162e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f162e96]:
+                    - link "Sensor" [ref=f162e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f162e98]:
+                - paragraph [ref=f162e99]: 회사
+                - list [ref=f162e100]:
+                  - listitem [ref=f162e101]:
+                    - link "회사 정보" [ref=f162e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f162e103]:
+                    - link "뉴스" [ref=f162e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f162e105]:
+                    - link "지원 가능 직무" [ref=f162e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f162e107]:
+                    - link "파트너" [ref=f162e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f162e109]:
+                    - link "Semrush Select" [ref=f162e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f162e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f162e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f162e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f162e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f162e115]:
+                    - link "문의하기" [ref=f162e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f162e117]:
+                - generic [ref=f162e118]:
+                  - paragraph [ref=f162e119]: 지원
+                  - list [ref=f162e120]:
+                    - listitem [ref=f162e121]:
+                      - link "지식 베이스" [ref=f162e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f162e123]:
+                      - link "아카데미" [ref=f162e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f162e125]:
+                      - link "Semrush API" [ref=f162e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f162e127]:
+                  - paragraph [ref=f162e128]: 업계 뉴스
+                  - list [ref=f162e129]:
+                    - listitem [ref=f162e130]:
+                      - link "Semrush 블로그" [ref=f162e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f162e132]:
+                      - link "웨비나" [ref=f162e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f162e134]:
+                      - link "앰배서더 프로그램" [ref=f162e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f162e136]:
+              - list [ref=f162e137]:
+                - listitem [ref=f162e138]:
+                  - link "Semrush linkedin" [ref=f162e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f162e140]:
+                  - link "Semrush instagram" [ref=f162e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f162e142]:
+                  - link "Semrush tiktok" [ref=f162e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f162e144]:
+                  - link "Semrush youtube" [ref=f162e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f162e146]:
+                  - link "Semrush facebook" [ref=f162e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f162e148]:
+                  - link "Semrush twitter" [ref=f162e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f162e150]:
+                - link "Adobe" [ref=f162e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f162e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f162e154]:
+              - listitem [ref=f162e155]:
+                - link "개인정보처리방침" [ref=f162e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f162e157]:
+                - link "서비스 약관" [ref=f162e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f162e159]:
+                - link "쿠키 설정" [ref=f162e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f162e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f162e164]:
+    
+  - button "Open Intercom Messenger" [ref=f162e165] [cursor=pointer]:
+    - img [ref=f162e167]
+    - generic:
+      - img

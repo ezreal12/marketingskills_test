@@ -1,0 +1,520 @@
+- generic [active] [ref=f2773e1]:
+  - generic [ref=f2773e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2773e4]
+    - generic [ref=f2773e5]:
+      - main [ref=f2773e6]:
+        - generic [ref=f2773e8]:
+          - generic [ref=f2773e10]:
+            - generic [ref=f2773e11]:
+              - link "Go to Semrush home" [ref=f2773e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2773e13]
+              - navigation [ref=f2773e15]:
+                - link "My apps" [ref=f2773e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2773e18]: My apps
+                - link "Store" [ref=f2773e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2773e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2773e22]:
+              - link "Exploding Topics" [ref=f2773e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2773e25]: Exploding Topics
+            - generic [ref=f2773e26]:
+              - link "User manual" [ref=f2773e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2773e28]:
+                  - img
+                  - generic [ref=f2773e29]: User manual
+              - button "Send feedback" [ref=f2773e30] [cursor=pointer]:
+                - generic [ref=f2773e31]:
+                  - img
+                  - generic [ref=f2773e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2773e33] [cursor=pointer]:
+                - img [ref=f2773e35]
+          - iframe [ref=f2773e38]:
+            - generic [ref=f2774e81]:
+              - generic [ref=f2774e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2774e83]:
+                  - link [ref=f2774e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2774e85]
+                  - link "Dashboard" [ref=f2774e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2774e105]
+                    - generic [ref=f2774e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2774e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2774e112]
+                    - generic [ref=f2774e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2774e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2774e123]
+                    - generic [ref=f2774e128]: Trends Database
+                    - img [ref=f2774e129]
+                  - link "TikTok Insights BETA" [ref=f2774e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2774e133]
+                    - generic [ref=f2774e137]: TikTok Insights
+                    - generic [ref=f2774e138]: BETA
+                  - link "Trend Analysis" [ref=f2774e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2774e141]
+                    - generic [ref=f2774e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2774e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2774e148]
+                    - generic [ref=f2774e151]: Trending Startups
+                  - link "Trending Products" [ref=f2774e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2774e154]
+                    - generic [ref=f2774e161]: Trending Products
+                  - link "Meta Trends" [ref=f2774e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2774e164]
+                    - generic [ref=f2774e168]: Meta Trends
+                  - link "Reports Library" [ref=f2774e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2774e171]
+                    - generic [ref=f2774e178]: Reports Library
+                  - link "API Access" [ref=f2774e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2774e181]
+                    - generic [ref=f2774e185]: API Access
+              - generic [ref=f2774e187]:
+                - generic [ref=f2774e189]:
+                  - heading "Quantization" [level=1] [ref=f2774e191]
+                  - generic [ref=f2774e192]:
+                    - button "Export To CSV" [ref=f2774e194] [cursor=pointer]:
+                      - img [ref=f2774e195]
+                      - text: Export To CSV
+                    - generic [ref=f2774e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2774e202]:
+                  - generic [ref=f2774e205]:
+                    - generic [ref=f2774e206]:
+                      - button "5 years" [ref=f2774e209] [cursor=pointer]:
+                        - generic [ref=f2774e210]: 5 years
+                        - img [ref=f2774e211]
+                      - generic [ref=f2774e214]:
+                        - generic [ref=f2774e215] [cursor=pointer]:
+                          - paragraph [ref=f2774e216]:
+                            - img [ref=f2774e217]
+                          - paragraph [ref=f2774e219]: Forecast
+                          - generic [ref=f2774e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2774e224]
+                    - generic [ref=f2774e228]:
+                      - generic [ref=f2774e229]:
+                        - generic [ref=f2774e230]: 33.1K
+                        - generic [ref=f2774e231]:
+                          - text: Volume
+                          - img [ref=f2774e232]
+                      - generic [ref=f2774e234]:
+                        - generic [ref=f2774e235]: +1820%
+                        - generic [ref=f2774e236]:
+                          - text: Growth
+                          - img [ref=f2774e237]
+                  - generic [ref=f2774e243]:
+                    - generic [ref=f2774e244]:
+                      - text: About the Topic
+                      - img [ref=f2774e247]
+                    - paragraph [ref=f2774e251]: Quantization is a process that involves converting a continuous range of values into a finite range of discrete values, applicable in various fields such as physics, signal processing, and machine learning. In physics, it refers to the transition from classical to quantum mechanics, where certain properties take on discrete values; in signal processing, it is crucial for digitizing analog signals; and in machine learning, it reduces the precision of model parameters to improve computational efficiency. This concept is particularly beneficial for applications requiring efficient data representation and processing, such as digital communications and resource-constrained computing environments.
+                  - generic [ref=f2774e252]:
+                    - generic [ref=f2774e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2774e254]
+                    - generic [ref=f2774e257]:
+                      - img [ref=f2774e260]
+                      - img [ref=f2774e268]
+                      - img [ref=f2774e275]
+                      - img [ref=f2774e282]
+                      - img [ref=f2774e290]
+                      - img [ref=f2774e298]
+                      - img [ref=f2774e305]
+                      - img [ref=f2774e313]
+                    - generic [ref=f2774e318]:
+                      - button [ref=f2774e319] [cursor=pointer]:
+                        - img [ref=f2774e320]
+                      - generic [ref=f2774e324]:
+                        - generic:
+                          - img [ref=f2774e327]
+                          - img [ref=f2774e331]
+                          - img [ref=f2774e334]
+                          - img [ref=f2774e337]
+                          - img [ref=f2774e341]
+                          - img [ref=f2774e345]
+                          - img [ref=f2774e348]
+                          - img [ref=f2774e352]
+                  - generic [ref=f2774e354]:
+                    - generic [ref=f2774e355]: Key Indicators
+                    - generic [ref=f2774e357]:
+                      - generic [ref=f2774e358]:
+                        - heading "Growth" [level=6] [ref=f2774e359]:
+                          - text: Growth
+                          - img [ref=f2774e362]
+                        - list [ref=f2774e364]:
+                          - listitem [ref=f2774e365]:
+                            - generic [ref=f2774e366]: Exploding
+                          - listitem [ref=f2774e367]:
+                            - generic [ref=f2774e368]: Regular
+                          - listitem [ref=f2774e369]:
+                            - generic [ref=f2774e370]: Peaked
+                      - generic [ref=f2774e371]:
+                        - heading "Speed" [level=6] [ref=f2774e372]:
+                          - text: Speed
+                          - img [ref=f2774e375]
+                        - list [ref=f2774e377]:
+                          - listitem [ref=f2774e378]:
+                            - generic [ref=f2774e379]: Exponential
+                          - listitem [ref=f2774e380]:
+                            - generic [ref=f2774e381]: Constant
+                          - listitem [ref=f2774e382]:
+                            - generic [ref=f2774e383]: Stationary
+                      - generic [ref=f2774e384]:
+                        - heading "Seasonality" [level=6] [ref=f2774e385]:
+                          - text: Seasonality
+                          - img [ref=f2774e388]
+                        - list [ref=f2774e390]:
+                          - listitem [ref=f2774e391]:
+                            - generic [ref=f2774e392]: High
+                          - listitem [ref=f2774e393]:
+                            - generic [ref=f2774e394]: Medium
+                          - listitem [ref=f2774e395]:
+                            - generic [ref=f2774e396]: Low
+                      - generic [ref=f2774e397]:
+                        - heading "Volatility" [level=6] [ref=f2774e398]:
+                          - text: Volatility
+                          - img [ref=f2774e401]
+                        - list [ref=f2774e403]:
+                          - listitem [ref=f2774e404]:
+                            - generic [ref=f2774e405]: High
+                          - listitem [ref=f2774e406]:
+                            - generic [ref=f2774e407]: Average
+                          - listitem [ref=f2774e408]:
+                            - generic [ref=f2774e409]: Low
+                      - generic [ref=f2774e410]:
+                        - heading "Sentiment" [level=6] [ref=f2774e411]:
+                          - text: Sentiment
+                          - img [ref=f2774e414]
+                        - list [ref=f2774e416]:
+                          - listitem [ref=f2774e417]:
+                            - generic [ref=f2774e418]: Positive
+                          - listitem [ref=f2774e419]:
+                            - generic [ref=f2774e420]: Neutral
+                          - listitem [ref=f2774e421]:
+                            - generic [ref=f2774e422]: Negative
+                      - generic [ref=f2774e423]:
+                        - heading "Forecast" [level=6] [ref=f2774e424]:
+                          - text: Forecast
+                          - img [ref=f2774e427]
+                        - list [ref=f2774e429]:
+                          - listitem [ref=f2774e430]:
+                            - generic [ref=f2774e431]: Growing
+                          - listitem [ref=f2774e432]:
+                            - generic [ref=f2774e433]: Stationary
+                          - listitem [ref=f2774e434]:
+                            - generic [ref=f2774e435]: Declining
+                  - generic [ref=f2774e436]:
+                    - generic [ref=f2774e437]: Categories
+                    - generic [ref=f2774e439]:
+                      - link "Technology" [ref=f2774e440] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/technology-topics
+                      - link "software" [ref=f2774e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/software-topics
+                      - link "Artificial Intelligence" [ref=f2774e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/ai-topics
+                      - link "telecommunication" [ref=f2774e443] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/telecommunication-topics
+                      - link "Programming" [ref=f2774e444] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/programming-topics
+                  - generic [ref=f2774e445]:
+                    - generic [ref=f2774e446]: Related Topics
+                    - link "Machine translation +614% 12.1K" [ref=f2774e450] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/machine-translation
+                      - generic [ref=f2774e451]:
+                        - generic [ref=f2774e452]: Machine translation
+                        - generic [ref=f2774e457]:
+                          - generic [ref=f2774e459]: +614%
+                          - generic [ref=f2774e461]: 12.1K
+                    - link "Machine learning model +643% 12.1K" [ref=f2774e465] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/machine-learning-model
+                      - generic [ref=f2774e466]:
+                        - generic [ref=f2774e467]: Machine learning model
+                        - generic [ref=f2774e472]:
+                          - generic [ref=f2774e474]: +643%
+                          - generic [ref=f2774e476]: 12.1K
+                    - link "Machine learning engineer +575% 27.1K" [ref=f2774e480] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/machine-learning-engineer
+                      - generic [ref=f2774e481]:
+                        - generic [ref=f2774e482]: Machine learning engineer
+                        - generic [ref=f2774e487]:
+                          - generic [ref=f2774e489]: +575%
+                          - generic [ref=f2774e491]: 27.1K
+                    - link "Machine learning +269% 823K" [ref=f2774e495] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/machine-learning
+                      - generic [ref=f2774e496]:
+                        - generic [ref=f2774e497]: Machine learning
+                        - generic [ref=f2774e502]:
+                          - generic [ref=f2774e504]: +269%
+                          - generic [ref=f2774e506]: 823K
+                    - link "Machine to Machine Economy +1800% 140" [ref=f2774e510] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/machine-to-machine-economy
+                      - generic [ref=f2774e511]:
+                        - generic [ref=f2774e512]: Machine to Machine Economy
+                        - generic [ref=f2774e517]:
+                          - generic [ref=f2774e519]: +1800%
+                          - generic [ref=f2774e521]: "140"
+                  - generic [ref=f2774e523]:
+                    - generic [ref=f2774e525]:
+                      - img [ref=f2774e527]
+                      - generic [ref=f2774e532]: Related Trends
+                    - generic [ref=f2774e535]:
+                      - generic [ref=f2774e536]:
+                        - link "quantization explained +57%" [ref=f2774e537] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20explained&geo=ALL
+                          - generic [ref=f2774e538]:
+                            - generic [ref=f2774e539]: quantization explained
+                            - generic [ref=f2774e547]: +57%
+                        - link "quantization in llms +120%" [ref=f2774e548] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20in%20llms&geo=ALL
+                          - generic [ref=f2774e549]:
+                            - generic [ref=f2774e550]: quantization in llms
+                            - generic [ref=f2774e558]: +120%
+                        - link "quantization of charge +22%" [ref=f2774e559] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20of%20charge&geo=ALL
+                          - generic [ref=f2774e560]:
+                            - generic [ref=f2774e561]: quantization of charge
+                            - generic [ref=f2774e569]: +22%
+                        - link "quantization of electric charge +14%" [ref=f2774e570] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20of%20electric%20charge&geo=ALL
+                          - generic [ref=f2774e571]:
+                            - generic [ref=f2774e572]: quantization of electric charge
+                            - generic [ref=f2774e580]: +14%
+                        - link "quantization ai +53%" [ref=f2774e581] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20ai&geo=ALL
+                          - generic [ref=f2774e582]:
+                            - generic [ref=f2774e583]: quantization ai
+                            - generic [ref=f2774e591]: +53%
+                        - link "time quantization alight motion +50%" [ref=f2774e592] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=time%20quantization%20alight%20motion&geo=ALL
+                          - generic [ref=f2774e593]:
+                            - generic [ref=f2774e594]: time quantization alight motion
+                            - generic [ref=f2774e602]: +50%
+                        - link "quantization of charge definition +125%" [ref=f2774e603] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20of%20charge%20definition&geo=ALL
+                          - generic [ref=f2774e604]:
+                            - generic [ref=f2774e605]: quantization of charge definition
+                            - generic [ref=f2774e613]: +125%
+                        - link "quantization of charge formula +127%" [ref=f2774e614] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20of%20charge%20formula&geo=ALL
+                          - generic [ref=f2774e615]:
+                            - generic [ref=f2774e616]: quantization of charge formula
+                            - generic [ref=f2774e624]: +127%
+                        - link "quantization compression +50%" [ref=f2774e625] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20compression&geo=ALL
+                          - generic [ref=f2774e626]:
+                            - generic [ref=f2774e627]: quantization compression
+                            - generic [ref=f2774e635]: +50%
+                        - link "quantization explained +57%" [ref=f2774e636] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20explained&geo=ALL
+                          - generic [ref=f2774e637]:
+                            - generic [ref=f2774e638]: quantization explained
+                            - generic [ref=f2774e646]: +57%
+                        - link "quantization in llms +120%" [ref=f2774e647] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20in%20llms&geo=ALL
+                          - generic [ref=f2774e648]:
+                            - generic [ref=f2774e649]: quantization in llms
+                            - generic [ref=f2774e657]: +120%
+                        - link "quantization of charge +22%" [ref=f2774e658] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20of%20charge&geo=ALL
+                          - generic [ref=f2774e659]:
+                            - generic [ref=f2774e660]: quantization of charge
+                            - generic [ref=f2774e668]: +22%
+                        - link "quantization of electric charge +14%" [ref=f2774e669] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20of%20electric%20charge&geo=ALL
+                          - generic [ref=f2774e670]:
+                            - generic [ref=f2774e671]: quantization of electric charge
+                            - generic [ref=f2774e679]: +14%
+                        - link "quantization ai +53%" [ref=f2774e680] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=quantization%20ai&geo=ALL
+                          - generic [ref=f2774e681]:
+                            - generic [ref=f2774e682]: quantization ai
+                            - generic [ref=f2774e690]: +53%
+                      - generic [ref=f2774e691]:
+                        - generic [ref=f2774e692]: Page 1 of 4
+                        - generic [ref=f2774e693] [cursor=pointer]:
+                          - generic [ref=f2774e694]: Next
+                          - img [ref=f2774e695]
+              - contentinfo [ref=f2774e697]:
+                - paragraph [ref=f2774e698]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2773e39]:
+          - list "유용한 링크" [ref=f2773e41]:
+            - listitem [ref=f2773e42]:
+              - link "쿠키 설정" [ref=f2773e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2773e44]:
+              - link "법률 정보" [ref=f2773e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2773e46]:
+              - link "문의하기" [ref=f2773e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2773e48] [cursor=pointer]
+        - contentinfo [ref=f2773e53]:
+          - generic [ref=f2773e54]:
+            - generic [ref=f2773e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2773e56]
+              - paragraph [ref=f2773e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2773e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2773e59]:
+              - generic [ref=f2773e60]:
+                - paragraph [ref=f2773e61]: Semrush
+                - list [ref=f2773e62]:
+                  - listitem [ref=f2773e63]:
+                    - link "Semrush One" [ref=f2773e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2773e65]:
+                    - link "기능" [ref=f2773e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2773e67]:
+                    - link "가격" [ref=f2773e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2773e69]:
+                    - link "Semrush 비교" [ref=f2773e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2773e71]:
+                    - link "성공사례" [ref=f2773e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2773e73]:
+                    - link "통계 자료 및 수치" [ref=f2773e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2773e75]:
+                    - link "제휴 프로그램" [ref=f2773e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2773e77]:
+                - paragraph [ref=f2773e78]: 추가 도구
+                - list [ref=f2773e79]:
+                  - listitem [ref=f2773e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2773e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2773e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2773e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2773e84]:
+                    - link "엔터프라이즈 SI" [ref=f2773e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2773e86]:
+                    - link "Insights24" [ref=f2773e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2773e88]:
+                    - link "Mfour" [ref=f2773e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2773e90]:
+                    - link "App Center" [ref=f2773e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2773e92]:
+                    - link "상위 웹사이트" [ref=f2773e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2773e94]:
+                    - link "무료 도구" [ref=f2773e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2773e96]:
+                    - link "Sensor" [ref=f2773e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2773e98]:
+                - paragraph [ref=f2773e99]: 회사
+                - list [ref=f2773e100]:
+                  - listitem [ref=f2773e101]:
+                    - link "회사 정보" [ref=f2773e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2773e103]:
+                    - link "뉴스" [ref=f2773e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2773e105]:
+                    - link "지원 가능 직무" [ref=f2773e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2773e107]:
+                    - link "파트너" [ref=f2773e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2773e109]:
+                    - link "Semrush Select" [ref=f2773e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2773e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2773e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2773e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2773e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2773e115]:
+                    - link "문의하기" [ref=f2773e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2773e117]:
+                - generic [ref=f2773e118]:
+                  - paragraph [ref=f2773e119]: 지원
+                  - list [ref=f2773e120]:
+                    - listitem [ref=f2773e121]:
+                      - link "지식 베이스" [ref=f2773e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2773e123]:
+                      - link "아카데미" [ref=f2773e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2773e125]:
+                      - link "Semrush API" [ref=f2773e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2773e127]:
+                  - paragraph [ref=f2773e128]: 업계 뉴스
+                  - list [ref=f2773e129]:
+                    - listitem [ref=f2773e130]:
+                      - link "Semrush 블로그" [ref=f2773e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2773e132]:
+                      - link "웨비나" [ref=f2773e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2773e134]:
+                      - link "앰배서더 프로그램" [ref=f2773e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2773e136]:
+              - list [ref=f2773e137]:
+                - listitem [ref=f2773e138]:
+                  - link "Semrush linkedin" [ref=f2773e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2773e140]:
+                  - link "Semrush instagram" [ref=f2773e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2773e142]:
+                  - link "Semrush tiktok" [ref=f2773e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2773e144]:
+                  - link "Semrush youtube" [ref=f2773e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2773e146]:
+                  - link "Semrush facebook" [ref=f2773e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2773e148]:
+                  - link "Semrush twitter" [ref=f2773e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2773e150]:
+                - link "Adobe" [ref=f2773e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2773e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2773e154]:
+              - listitem [ref=f2773e155]:
+                - link "개인정보처리방침" [ref=f2773e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2773e157]:
+                - link "서비스 약관" [ref=f2773e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2773e159]:
+                - link "쿠키 설정" [ref=f2773e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2773e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2773e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2773e165] [cursor=pointer]:
+    - img [ref=f2773e167]
+    - generic:
+      - img

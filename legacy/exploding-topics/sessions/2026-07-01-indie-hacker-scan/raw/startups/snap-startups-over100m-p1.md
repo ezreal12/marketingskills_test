@@ -1,0 +1,1062 @@
+- generic [active] [ref=f2905e1]:
+  - generic [ref=f2905e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2905e4]
+    - generic [ref=f2905e5]:
+      - main [ref=f2905e6]:
+        - generic [ref=f2905e8]:
+          - generic [ref=f2905e10]:
+            - generic [ref=f2905e11]:
+              - link "Go to Semrush home" [ref=f2905e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2905e13]
+              - navigation [ref=f2905e15]:
+                - link "My apps" [ref=f2905e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2905e18]: My apps
+                - link "Store" [ref=f2905e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2905e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2905e22]:
+              - link "Exploding Topics" [ref=f2905e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2905e25]: Exploding Topics
+            - generic [ref=f2905e26]:
+              - link "User manual" [ref=f2905e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2905e28]:
+                  - img
+                  - generic [ref=f2905e29]: User manual
+              - button "Send feedback" [ref=f2905e30] [cursor=pointer]:
+                - generic [ref=f2905e31]:
+                  - img
+                  - generic [ref=f2905e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2905e33] [cursor=pointer]:
+                - img [ref=f2905e35]
+          - iframe [ref=f2905e38]:
+            - generic [ref=f2906e81]:
+              - generic [ref=f2906e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2906e83]:
+                  - link [ref=f2906e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2906e85]
+                  - link "Dashboard" [ref=f2906e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2906e105]
+                    - generic [ref=f2906e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2906e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2906e112]
+                    - generic [ref=f2906e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2906e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2906e123]
+                    - generic [ref=f2906e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2906e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2906e131]
+                    - generic [ref=f2906e135]: TikTok Insights
+                    - generic [ref=f2906e136]: BETA
+                  - link "Trend Analysis" [ref=f2906e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2906e139]
+                    - generic [ref=f2906e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2906e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2906e146]
+                    - generic [ref=f2906e149]: Trending Startups
+                    - img [ref=f2906e150]
+                  - link "Trending Products" [ref=f2906e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2906e154]
+                    - generic [ref=f2906e161]: Trending Products
+                  - link "Meta Trends" [ref=f2906e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2906e164]
+                    - generic [ref=f2906e168]: Meta Trends
+                  - link "Reports Library" [ref=f2906e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2906e171]
+                    - generic [ref=f2906e178]: Reports Library
+                  - link "API Access" [ref=f2906e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2906e181]
+                    - generic [ref=f2906e185]: API Access
+              - generic [ref=f2906e186]:
+                - generic [ref=f2906e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f2906e189] [cursor=pointer]:
+                    - img [ref=f2906e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f2906e196]:
+                  - generic [ref=f2906e197]:
+                    - generic [ref=f2906e198]: TIMEFRAME
+                    - generic [ref=f2906e200] [cursor=pointer]:
+                      - generic [ref=f2906e201]: 5 years
+                      - img [ref=f2906e202]
+                  - generic [ref=f2906e204]:
+                    - generic [ref=f2906e205]: category
+                    - generic [ref=f2906e207] [cursor=pointer]:
+                      - generic [ref=f2906e208]: All
+                      - img [ref=f2906e209]
+                  - generic [ref=f2906e211]:
+                    - generic [ref=f2906e212]: Growth
+                    - generic [ref=f2906e214] [cursor=pointer]:
+                      - generic [ref=f2906e215]: all
+                      - img [ref=f2906e216]
+                  - generic [ref=f2906e218]:
+                    - generic [ref=f2906e219]: Volume
+                    - generic [ref=f2906e221] [cursor=pointer]:
+                      - generic [ref=f2906e222]: all
+                      - img [ref=f2906e223]
+                  - generic [ref=f2906e225]:
+                    - generic [ref=f2906e226]: TOTAL FUNDING
+                    - generic [ref=f2906e228] [cursor=pointer]:
+                      - generic [ref=f2906e229]: Over $100M
+                      - img [ref=f2906e230]
+                  - generic [ref=f2906e232]:
+                    - generic [ref=f2906e233]: LATEST ROUND
+                    - generic [ref=f2906e235] [cursor=pointer]:
+                      - generic [ref=f2906e236]: all
+                      - img [ref=f2906e237]
+                  - generic [ref=f2906e239]:
+                    - generic [ref=f2906e240]: NO. EMPLOYEES
+                    - generic [ref=f2906e242] [cursor=pointer]:
+                      - generic [ref=f2906e243]: all
+                      - img [ref=f2906e244]
+                  - generic [ref=f2906e246]:
+                    - generic [ref=f2906e247]: LOCATION
+                    - generic [ref=f2906e249] [cursor=pointer]:
+                      - generic [ref=f2906e250]: all
+                      - img [ref=f2906e251]
+                - generic [ref=f2906e253]:
+                  - table [ref=f2906e254] [cursor=pointer]:
+                    - rowgroup [ref=f2906e255]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f2906e256]:
+                        - columnheader "Company Name" [ref=f2906e257]:
+                          - generic [ref=f2906e258]:
+                            - generic [ref=f2906e260]: Company Name
+                            - img [ref=f2906e262]
+                        - columnheader "Growth" [ref=f2906e264]:
+                          - generic [ref=f2906e265]:
+                            - generic [ref=f2906e267]: Growth
+                            - img [ref=f2906e270]
+                            - img [ref=f2906e273]
+                        - columnheader "Volume" [ref=f2906e275]:
+                          - generic [ref=f2906e276]:
+                            - generic [ref=f2906e278]: Volume
+                            - img [ref=f2906e281]
+                            - img [ref=f2906e284]
+                        - columnheader "Total Funding" [ref=f2906e286]:
+                          - generic [ref=f2906e287]:
+                            - generic [ref=f2906e289]: Total Funding
+                            - img [ref=f2906e291]
+                        - columnheader "Latest Round" [ref=f2906e293]:
+                          - generic [ref=f2906e294]:
+                            - generic [ref=f2906e296]: Latest Round
+                            - img [ref=f2906e298]
+                        - columnheader "No. Employees" [ref=f2906e300]:
+                          - generic [ref=f2906e301]:
+                            - generic [ref=f2906e303]: No. Employees
+                            - img [ref=f2906e305]
+                        - columnheader "Categories" [ref=f2906e307]
+                    - rowgroup [ref=f2906e308]:
+                      - row "Coralogix Ltd. SaaS platform that analyzes log, metric, and security data in real-time using machine learning to streamline delivery and maintenance processes for software providers. The company offers a unique data streaming pipeline that analyzes operational and security events in real-time, providing long-term trend analysis and insights. Coralogix Ltd. primarily serves software providers and IT teams looking to enhance their operational efficiency and security monitoring capabilities. +99X+ 9.9K $353M - 501-1000 Business Technology Software" [ref=f2906e309]:
+                        - cell "Coralogix Ltd. SaaS platform that analyzes log, metric, and security data in real-time using machine learning to streamline delivery and maintenance processes for software providers. The company offers a unique data streaming pipeline that analyzes operational and security events in real-time, providing long-term trend analysis and insights. Coralogix Ltd. primarily serves software providers and IT teams looking to enhance their operational efficiency and security monitoring capabilities." [ref=f2906e310]:
+                          - generic [ref=f2906e311]:
+                            - img [ref=f2906e313]
+                            - generic [ref=f2906e314]:
+                              - generic [ref=f2906e315]: Coralogix Ltd.
+                              - generic [ref=f2906e316]: SaaS platform that analyzes log, metric, and security data in real-time using machine learning to streamline delivery and maintenance processes for software providers. The company offers a unique data streaming pipeline that analyzes operational and security events in real-time, providing long-term trend analysis and insights. Coralogix Ltd. primarily serves software providers and IT teams looking to enhance their operational efficiency and security monitoring capabilities.
+                        - cell "+99X+" [ref=f2906e317]:
+                          - generic [ref=f2906e319]: +99X+
+                        - cell "9.9K" [ref=f2906e322]:
+                          - generic [ref=f2906e323]: 9.9K
+                        - cell "$353M" [ref=f2906e324]:
+                          - generic [ref=f2906e325]: $353M
+                        - cell "-" [ref=f2906e326]:
+                          - generic [ref=f2906e327]: "-"
+                        - cell "501-1000" [ref=f2906e328]:
+                          - generic [ref=f2906e329]: 501-1000
+                        - cell "Business Technology Software" [ref=f2906e330]:
+                          - generic [ref=f2906e331]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e332]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/coralogix-ltd
+                      - row "Starcloud Company specializing in the design and deployment of data centers in space, leveraging advanced technology for enhanced data processing capabilities. Starcloud differentiates itself through its innovative approach to utilizing space environments for data storage and processing, offering unique solutions for latency reduction and data security. The company's services primarily benefit large enterprises and organizations seeking cutting-edge data management solutions with a focus on scalability and security. +99X+ 14.8K $200M Series A 11-50 Business Technology Design" [ref=f2906e333]:
+                        - cell "Starcloud Company specializing in the design and deployment of data centers in space, leveraging advanced technology for enhanced data processing capabilities. Starcloud differentiates itself through its innovative approach to utilizing space environments for data storage and processing, offering unique solutions for latency reduction and data security. The company's services primarily benefit large enterprises and organizations seeking cutting-edge data management solutions with a focus on scalability and security." [ref=f2906e334]:
+                          - generic [ref=f2906e335]:
+                            - img [ref=f2906e337]
+                            - generic [ref=f2906e338]:
+                              - generic [ref=f2906e339]: Starcloud
+                              - generic [ref=f2906e340]: Company specializing in the design and deployment of data centers in space, leveraging advanced technology for enhanced data processing capabilities. Starcloud differentiates itself through its innovative approach to utilizing space environments for data storage and processing, offering unique solutions for latency reduction and data security. The company's services primarily benefit large enterprises and organizations seeking cutting-edge data management solutions with a focus on scalability and security.
+                        - cell "+99X+" [ref=f2906e341]:
+                          - generic [ref=f2906e343]: +99X+
+                        - cell "14.8K" [ref=f2906e346]:
+                          - generic [ref=f2906e347]: 14.8K
+                        - cell "$200M" [ref=f2906e348]:
+                          - generic [ref=f2906e349]: $200M
+                        - cell "Series A" [ref=f2906e350]:
+                          - generic [ref=f2906e351]: Series A
+                        - cell "11-50" [ref=f2906e352]:
+                          - generic [ref=f2906e353]: 11-50
+                        - cell "Business Technology Design" [ref=f2906e354]:
+                          - generic [ref=f2906e355]:
+                            - text: Business
+                            - text: Technology
+                            - text: Design
+                          - link [ref=f2906e356]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/starcloud
+                      - row "Cloaked app Privacy-focused tool designed to help users manage and control the sharing of their personal information. It provides protection against spammers and scammers by allowing users to create and use temporary, disposable contact information. The app is particularly beneficial for individuals concerned about privacy and security in digital communications. +99X+ 12.1K $404M Series B 101-250 Technology Software Cybersecurity" [ref=f2906e357]:
+                        - cell "Cloaked app Privacy-focused tool designed to help users manage and control the sharing of their personal information. It provides protection against spammers and scammers by allowing users to create and use temporary, disposable contact information. The app is particularly beneficial for individuals concerned about privacy and security in digital communications." [ref=f2906e358]:
+                          - generic [ref=f2906e359]:
+                            - img [ref=f2906e361]
+                            - generic [ref=f2906e362]:
+                              - generic [ref=f2906e363]: Cloaked app
+                              - generic [ref=f2906e364]: Privacy-focused tool designed to help users manage and control the sharing of their personal information. It provides protection against spammers and scammers by allowing users to create and use temporary, disposable contact information. The app is particularly beneficial for individuals concerned about privacy and security in digital communications.
+                        - cell "+99X+" [ref=f2906e365]:
+                          - generic [ref=f2906e367]: +99X+
+                        - cell "12.1K" [ref=f2906e370]:
+                          - generic [ref=f2906e371]: 12.1K
+                        - cell "$404M" [ref=f2906e372]:
+                          - generic [ref=f2906e373]: $404M
+                        - cell "Series B" [ref=f2906e374]:
+                          - generic [ref=f2906e375]: Series B
+                        - cell "101-250" [ref=f2906e376]:
+                          - generic [ref=f2906e377]: 101-250
+                        - cell "Technology Software Cybersecurity" [ref=f2906e378]:
+                          - generic [ref=f2906e379]:
+                            - text: Technology
+                            - text: Software
+                            - text: Cybersecurity
+                          - link [ref=f2906e380]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/cloaked-app
+                      - row "Sardine ai Platform designed to enhance enterprise risk and fraud workflows, helping organizations consolidate vendors and improve operational efficiency through the use of artificial intelligence. It differentiates itself by integrating AI to streamline processes, reduce fraud, and optimize vendor management, thereby increasing overall efficiency and security. The primary target demographic includes enterprises seeking to improve their risk management and fraud detection capabilities through advanced technological solutions. +99X+ 2.4K $170M - 101-250 Business Technology Finance" [ref=f2906e381]:
+                        - cell "Sardine ai Platform designed to enhance enterprise risk and fraud workflows, helping organizations consolidate vendors and improve operational efficiency through the use of artificial intelligence. It differentiates itself by integrating AI to streamline processes, reduce fraud, and optimize vendor management, thereby increasing overall efficiency and security. The primary target demographic includes enterprises seeking to improve their risk management and fraud detection capabilities through advanced technological solutions." [ref=f2906e382]:
+                          - generic [ref=f2906e383]:
+                            - img [ref=f2906e385]
+                            - generic [ref=f2906e386]:
+                              - generic [ref=f2906e387]: Sardine ai
+                              - generic [ref=f2906e388]: Platform designed to enhance enterprise risk and fraud workflows, helping organizations consolidate vendors and improve operational efficiency through the use of artificial intelligence. It differentiates itself by integrating AI to streamline processes, reduce fraud, and optimize vendor management, thereby increasing overall efficiency and security. The primary target demographic includes enterprises seeking to improve their risk management and fraud detection capabilities through advanced technological solutions.
+                        - cell "+99X+" [ref=f2906e389]:
+                          - generic [ref=f2906e391]: +99X+
+                        - cell "2.4K" [ref=f2906e394]:
+                          - generic [ref=f2906e395]: 2.4K
+                        - cell "$170M" [ref=f2906e396]:
+                          - generic [ref=f2906e397]: $170M
+                        - cell "-" [ref=f2906e398]:
+                          - generic [ref=f2906e399]: "-"
+                        - cell "101-250" [ref=f2906e400]:
+                          - generic [ref=f2906e401]: 101-250
+                        - cell "Business Technology Finance" [ref=f2906e402]:
+                          - generic [ref=f2906e403]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2906e404]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/sardine-ai
+                      - row "Spellbook ai Tool that integrates with Microsoft Word to assist users in drafting and reviewing documents more efficiently. It reduces the need for switching tabs and copying and pasting by providing seamless integration and functionality within the Word environment. This tool is particularly beneficial for professionals and individuals who frequently work with documents and seek to enhance their productivity and workflow efficiency. +99X+ 4.4K $120.9M Debt Financing 101-250 Business Technology Software" [ref=f2906e405]:
+                        - cell "Spellbook ai Tool that integrates with Microsoft Word to assist users in drafting and reviewing documents more efficiently. It reduces the need for switching tabs and copying and pasting by providing seamless integration and functionality within the Word environment. This tool is particularly beneficial for professionals and individuals who frequently work with documents and seek to enhance their productivity and workflow efficiency." [ref=f2906e406]:
+                          - generic [ref=f2906e407]:
+                            - img [ref=f2906e409]
+                            - generic [ref=f2906e410]:
+                              - generic [ref=f2906e411]: Spellbook ai
+                              - generic [ref=f2906e412]: Tool that integrates with Microsoft Word to assist users in drafting and reviewing documents more efficiently. It reduces the need for switching tabs and copying and pasting by providing seamless integration and functionality within the Word environment. This tool is particularly beneficial for professionals and individuals who frequently work with documents and seek to enhance their productivity and workflow efficiency.
+                        - cell "+99X+" [ref=f2906e413]:
+                          - generic [ref=f2906e415]: +99X+
+                        - cell "4.4K" [ref=f2906e418]:
+                          - generic [ref=f2906e419]: 4.4K
+                        - cell "$120.9M" [ref=f2906e420]:
+                          - generic [ref=f2906e421]: $120.9M
+                        - cell "Debt Financing" [ref=f2906e422]:
+                          - generic [ref=f2906e423]: Debt Financing
+                        - cell "101-250" [ref=f2906e424]:
+                          - generic [ref=f2906e425]: 101-250
+                        - cell "Business Technology Software" [ref=f2906e426]:
+                          - generic [ref=f2906e427]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e428]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/spellbook-ai-MwsQ3hXS
+                      - row "Petfolk Founded in 2019 by experienced veterinarians, this company is dedicated to providing world-class veterinary care. It differentiates itself by offering comprehensive and personalized pet healthcare services, utilizing modern technology to enhance the veterinary experience. The primary target demographic includes pet owners seeking high-quality, accessible, and innovative veterinary services for their animals. +9700% 12.1K $151M Series C 101-250 Pets Company Health & Wellness" [ref=f2906e429]:
+                        - cell "Petfolk Founded in 2019 by experienced veterinarians, this company is dedicated to providing world-class veterinary care. It differentiates itself by offering comprehensive and personalized pet healthcare services, utilizing modern technology to enhance the veterinary experience. The primary target demographic includes pet owners seeking high-quality, accessible, and innovative veterinary services for their animals." [ref=f2906e430]:
+                          - generic [ref=f2906e431]:
+                            - img [ref=f2906e433]
+                            - generic [ref=f2906e434]:
+                              - generic [ref=f2906e435]: Petfolk
+                              - generic [ref=f2906e436]: Founded in 2019 by experienced veterinarians, this company is dedicated to providing world-class veterinary care. It differentiates itself by offering comprehensive and personalized pet healthcare services, utilizing modern technology to enhance the veterinary experience. The primary target demographic includes pet owners seeking high-quality, accessible, and innovative veterinary services for their animals.
+                        - cell "+9700%" [ref=f2906e437]:
+                          - generic [ref=f2906e439]: +9700%
+                        - cell "12.1K" [ref=f2906e442]:
+                          - generic [ref=f2906e443]: 12.1K
+                        - cell "$151M" [ref=f2906e444]:
+                          - generic [ref=f2906e445]: $151M
+                        - cell "Series C" [ref=f2906e446]:
+                          - generic [ref=f2906e447]: Series C
+                        - cell "101-250" [ref=f2906e448]:
+                          - generic [ref=f2906e449]: 101-250
+                        - cell "Pets Company Health & Wellness" [ref=f2906e450]:
+                          - generic [ref=f2906e451]:
+                            - text: Pets
+                            - text: Company
+                            - text: Health & Wellness
+                          - link [ref=f2906e452]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/petfolk
+                      - row "Cyera Data security company that enables businesses to discover and classify their data, protect it from exposure, and maintain resilience. Cyera provides deep context on data and applies continuous controls to ensure cyber-resilience and compliance, differentiating itself with its comprehensive approach to data security. The primary target demographic includes enterprises and organizations seeking robust data protection and compliance solutions. +9700% 22.2K $1.7B - 1001-5000 Business Technology Software" [ref=f2906e453]:
+                        - cell "Cyera Data security company that enables businesses to discover and classify their data, protect it from exposure, and maintain resilience. Cyera provides deep context on data and applies continuous controls to ensure cyber-resilience and compliance, differentiating itself with its comprehensive approach to data security. The primary target demographic includes enterprises and organizations seeking robust data protection and compliance solutions." [ref=f2906e454]:
+                          - generic [ref=f2906e455]:
+                            - img [ref=f2906e457]
+                            - generic [ref=f2906e458]:
+                              - generic [ref=f2906e459]: Cyera
+                              - generic [ref=f2906e460]: Data security company that enables businesses to discover and classify their data, protect it from exposure, and maintain resilience. Cyera provides deep context on data and applies continuous controls to ensure cyber-resilience and compliance, differentiating itself with its comprehensive approach to data security. The primary target demographic includes enterprises and organizations seeking robust data protection and compliance solutions.
+                        - cell "+9700%" [ref=f2906e461]:
+                          - generic [ref=f2906e463]: +9700%
+                        - cell "22.2K" [ref=f2906e466]:
+                          - generic [ref=f2906e467]: 22.2K
+                        - cell "$1.7B" [ref=f2906e468]:
+                          - generic [ref=f2906e469]: $1.7B
+                        - cell "-" [ref=f2906e470]:
+                          - generic [ref=f2906e471]: "-"
+                        - cell "1001-5000" [ref=f2906e472]:
+                          - generic [ref=f2906e473]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2906e474]:
+                          - generic [ref=f2906e475]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e476]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/cyera
+                      - row "Distyl Distyl AI is a platform that transforms customer and operational data into natural-language insights by pairing large language models with automated data modeling. It differentiates itself by automatically structuring enterprise data and generating AI-driven analytics, allowing organizations to query their data conversationally without manual dashboard building or complex engineering. Its target audience includes business teams, data analysts, and enterprise organizations seeking faster, more accessible, and AI-powered decision-making. +9600% 2.4K $202M Series B 101-250 Business Technology Artificial Intelligence" [ref=f2906e477]:
+                        - cell "Distyl Distyl AI is a platform that transforms customer and operational data into natural-language insights by pairing large language models with automated data modeling. It differentiates itself by automatically structuring enterprise data and generating AI-driven analytics, allowing organizations to query their data conversationally without manual dashboard building or complex engineering. Its target audience includes business teams, data analysts, and enterprise organizations seeking faster, more accessible, and AI-powered decision-making." [ref=f2906e478]:
+                          - generic [ref=f2906e479]:
+                            - img [ref=f2906e481]
+                            - generic [ref=f2906e482]:
+                              - generic [ref=f2906e483]: Distyl
+                              - generic [ref=f2906e484]: Distyl AI is a platform that transforms customer and operational data into natural-language insights by pairing large language models with automated data modeling. It differentiates itself by automatically structuring enterprise data and generating AI-driven analytics, allowing organizations to query their data conversationally without manual dashboard building or complex engineering. Its target audience includes business teams, data analysts, and enterprise organizations seeking faster, more accessible, and AI-powered decision-making.
+                        - cell "+9600%" [ref=f2906e485]:
+                          - generic [ref=f2906e487]: +9600%
+                        - cell "2.4K" [ref=f2906e490]:
+                          - generic [ref=f2906e491]: 2.4K
+                        - cell "$202M" [ref=f2906e492]:
+                          - generic [ref=f2906e493]: $202M
+                        - cell "Series B" [ref=f2906e494]:
+                          - generic [ref=f2906e495]: Series B
+                        - cell "101-250" [ref=f2906e496]:
+                          - generic [ref=f2906e497]: 101-250
+                        - cell "Business Technology Artificial Intelligence" [ref=f2906e498]:
+                          - generic [ref=f2906e499]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2906e500]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/distyl
+                      - row "Xpanceo +9500% 2.4K $290M Series A 51-100 Technology Health & Wellness Entertainment" [ref=f2906e501]:
+                        - cell "Xpanceo" [ref=f2906e502]:
+                          - generic [ref=f2906e503]:
+                            - img [ref=f2906e505]
+                            - generic [ref=f2906e507]: Xpanceo
+                        - cell "+9500%" [ref=f2906e508]:
+                          - generic [ref=f2906e510]: +9500%
+                        - cell "2.4K" [ref=f2906e513]:
+                          - generic [ref=f2906e514]: 2.4K
+                        - cell "$290M" [ref=f2906e515]:
+                          - generic [ref=f2906e516]: $290M
+                        - cell "Series A" [ref=f2906e517]:
+                          - generic [ref=f2906e518]: Series A
+                        - cell "51-100" [ref=f2906e519]:
+                          - generic [ref=f2906e520]: 51-100
+                        - cell "Technology Health & Wellness Entertainment" [ref=f2906e521]:
+                          - generic [ref=f2906e522]:
+                            - text: Technology
+                            - text: Health & Wellness
+                            - text: Entertainment
+                          - link [ref=f2906e523]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/xpanceo-sGBdJfNw
+                      - row "Baseten Baseten is an AI infrastructure platform that enables developers to deploy, scale, and manage machine-learning models for production applications. It differentiates itself by offering serverless GPU hosting, model optimization tools, and a streamlined deployment workflow that reduces the complexity of running high-performance AI systems. Its target audience includes developers, ML engineers, and companies building AI-powered products that require reliable, scalable model serving. +9400% 22.2K $585M Series D 101-250 Business Technology Artificial Intelligence" [ref=f2906e524]:
+                        - cell "Baseten Baseten is an AI infrastructure platform that enables developers to deploy, scale, and manage machine-learning models for production applications. It differentiates itself by offering serverless GPU hosting, model optimization tools, and a streamlined deployment workflow that reduces the complexity of running high-performance AI systems. Its target audience includes developers, ML engineers, and companies building AI-powered products that require reliable, scalable model serving." [ref=f2906e525]:
+                          - generic [ref=f2906e526]:
+                            - img [ref=f2906e528]
+                            - generic [ref=f2906e529]:
+                              - generic [ref=f2906e530]: Baseten
+                              - generic [ref=f2906e531]: Baseten is an AI infrastructure platform that enables developers to deploy, scale, and manage machine-learning models for production applications. It differentiates itself by offering serverless GPU hosting, model optimization tools, and a streamlined deployment workflow that reduces the complexity of running high-performance AI systems. Its target audience includes developers, ML engineers, and companies building AI-powered products that require reliable, scalable model serving.
+                        - cell "+9400%" [ref=f2906e532]:
+                          - generic [ref=f2906e534]: +9400%
+                        - cell "22.2K" [ref=f2906e537]:
+                          - generic [ref=f2906e538]: 22.2K
+                        - cell "$585M" [ref=f2906e539]:
+                          - generic [ref=f2906e540]: $585M
+                        - cell "Series D" [ref=f2906e541]:
+                          - generic [ref=f2906e542]: Series D
+                        - cell "101-250" [ref=f2906e543]:
+                          - generic [ref=f2906e544]: 101-250
+                        - cell "Business Technology Artificial Intelligence" [ref=f2906e545]:
+                          - generic [ref=f2906e546]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2906e547]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/baseten
+                      - row "Ninjaone A company that provides IT management solutions, particularly focusing on remote monitoring and management (RMM) and endpoint management. Their platform is designed to help IT professionals manage and support their IT infrastructure more efficiently. NinjaOne's solutions are often used by managed service providers (MSPs) and internal IT teams to streamline operations, improve service delivery, and enhance security. +8900% 60.5K $761.5M - 1001-5000 Startup Automation Software" [ref=f2906e548]:
+                        - cell "Ninjaone A company that provides IT management solutions, particularly focusing on remote monitoring and management (RMM) and endpoint management. Their platform is designed to help IT professionals manage and support their IT infrastructure more efficiently. NinjaOne's solutions are often used by managed service providers (MSPs) and internal IT teams to streamline operations, improve service delivery, and enhance security." [ref=f2906e549]:
+                          - generic [ref=f2906e550]:
+                            - img [ref=f2906e552]
+                            - generic [ref=f2906e553]:
+                              - generic [ref=f2906e554]: Ninjaone
+                              - generic [ref=f2906e555]: A company that provides IT management solutions, particularly focusing on remote monitoring and management (RMM) and endpoint management. Their platform is designed to help IT professionals manage and support their IT infrastructure more efficiently. NinjaOne's solutions are often used by managed service providers (MSPs) and internal IT teams to streamline operations, improve service delivery, and enhance security.
+                        - cell "+8900%" [ref=f2906e556]:
+                          - generic [ref=f2906e558]: +8900%
+                        - cell "60.5K" [ref=f2906e561]:
+                          - generic [ref=f2906e562]: 60.5K
+                        - cell "$761.5M" [ref=f2906e563]:
+                          - generic [ref=f2906e564]: $761.5M
+                        - cell "-" [ref=f2906e565]:
+                          - generic [ref=f2906e566]: "-"
+                        - cell "1001-5000" [ref=f2906e567]:
+                          - generic [ref=f2906e568]: 1001-5000
+                        - cell "Startup Automation Software" [ref=f2906e569]:
+                          - generic [ref=f2906e570]:
+                            - text: Startup
+                            - text: Automation
+                            - text: Software
+                          - link [ref=f2906e571]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/ninjaone
+                      - row "Quera computing A company specializing in neutral-atom quantum computing, QuEra Computing is recognized for its advancements and leadership in the quantum computing sector. It differentiates itself by focusing on scalable quantum processors that leverage neutral atoms, which are considered promising for achieving high levels of quantum coherence and control. The company's innovations primarily benefit researchers, developers, and industries seeking to harness quantum computing for complex problem-solving and computational advancements. +8800% 1.6K $247M Series B 101-250 Technology Science Artificial Intelligence" [ref=f2906e572]:
+                        - cell "Quera computing A company specializing in neutral-atom quantum computing, QuEra Computing is recognized for its advancements and leadership in the quantum computing sector. It differentiates itself by focusing on scalable quantum processors that leverage neutral atoms, which are considered promising for achieving high levels of quantum coherence and control. The company's innovations primarily benefit researchers, developers, and industries seeking to harness quantum computing for complex problem-solving and computational advancements." [ref=f2906e573]:
+                          - generic [ref=f2906e574]:
+                            - img [ref=f2906e576]
+                            - generic [ref=f2906e577]:
+                              - generic [ref=f2906e578]: Quera computing
+                              - generic [ref=f2906e579]: A company specializing in neutral-atom quantum computing, QuEra Computing is recognized for its advancements and leadership in the quantum computing sector. It differentiates itself by focusing on scalable quantum processors that leverage neutral atoms, which are considered promising for achieving high levels of quantum coherence and control. The company's innovations primarily benefit researchers, developers, and industries seeking to harness quantum computing for complex problem-solving and computational advancements.
+                        - cell "+8800%" [ref=f2906e580]:
+                          - generic [ref=f2906e582]: +8800%
+                        - cell "1.6K" [ref=f2906e585]:
+                          - generic [ref=f2906e586]: 1.6K
+                        - cell "$247M" [ref=f2906e587]:
+                          - generic [ref=f2906e588]: $247M
+                        - cell "Series B" [ref=f2906e589]:
+                          - generic [ref=f2906e590]: Series B
+                        - cell "101-250" [ref=f2906e591]:
+                          - generic [ref=f2906e592]: 101-250
+                        - cell "Technology Science Artificial Intelligence" [ref=f2906e593]:
+                          - generic [ref=f2906e594]:
+                            - text: Technology
+                            - text: Science
+                            - text: Artificial Intelligence
+                          - link [ref=f2906e595]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/quera-computing-csH4YDkc
+                      - row "OpenEvidence OpenEvidence is an AI platform that provides evidence-based medical insights by analyzing vast amounts of scientific literature to support clinical decision-making. It differentiates itself by using automation and large language models to synthesize medical research into clear, up-to-date conclusions that clinicians can trust at the point of care. Its target audience includes healthcare providers, medical researchers, and clinical teams seeking reliable, data-driven medical guidance. +8800% 270 $735M Series D 11-50 Health & Wellness Healthcare Pharma" [ref=f2906e596]:
+                        - cell "OpenEvidence OpenEvidence is an AI platform that provides evidence-based medical insights by analyzing vast amounts of scientific literature to support clinical decision-making. It differentiates itself by using automation and large language models to synthesize medical research into clear, up-to-date conclusions that clinicians can trust at the point of care. Its target audience includes healthcare providers, medical researchers, and clinical teams seeking reliable, data-driven medical guidance." [ref=f2906e597]:
+                          - generic [ref=f2906e598]:
+                            - img [ref=f2906e600]
+                            - generic [ref=f2906e601]:
+                              - generic [ref=f2906e602]: OpenEvidence
+                              - generic [ref=f2906e603]: OpenEvidence is an AI platform that provides evidence-based medical insights by analyzing vast amounts of scientific literature to support clinical decision-making. It differentiates itself by using automation and large language models to synthesize medical research into clear, up-to-date conclusions that clinicians can trust at the point of care. Its target audience includes healthcare providers, medical researchers, and clinical teams seeking reliable, data-driven medical guidance.
+                        - cell "+8800%" [ref=f2906e604]:
+                          - generic [ref=f2906e606]: +8800%
+                        - cell "270" [ref=f2906e609]:
+                          - generic [ref=f2906e610]: "270"
+                        - cell "$735M" [ref=f2906e611]:
+                          - generic [ref=f2906e612]: $735M
+                        - cell "Series D" [ref=f2906e613]:
+                          - generic [ref=f2906e614]: Series D
+                        - cell "11-50" [ref=f2906e615]:
+                          - generic [ref=f2906e616]: 11-50
+                        - cell "Health & Wellness Healthcare Pharma" [ref=f2906e617]:
+                          - generic [ref=f2906e618]:
+                            - text: Health & Wellness
+                            - text: Healthcare
+                            - text: Pharma
+                          - link [ref=f2906e619]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/openevidence
+                      - row "Constrafor SaaS and fintech company focused on the construction industry, aiming to enhance productivity and cost-efficiency for general contractors (GCs) and subcontractors. It streamlines essential back-office tasks and financial transactions, differentiating itself by offering specialized tools tailored to the construction sector's unique needs. The primary beneficiaries are general contractors and subcontractors seeking to improve operational efficiency and financial management. +8400% 1K $377.8M Series A 51-100 Business Technology Finance" [ref=f2906e620]:
+                        - cell "Constrafor SaaS and fintech company focused on the construction industry, aiming to enhance productivity and cost-efficiency for general contractors (GCs) and subcontractors. It streamlines essential back-office tasks and financial transactions, differentiating itself by offering specialized tools tailored to the construction sector's unique needs. The primary beneficiaries are general contractors and subcontractors seeking to improve operational efficiency and financial management." [ref=f2906e621]:
+                          - generic [ref=f2906e622]:
+                            - img [ref=f2906e624]
+                            - generic [ref=f2906e625]:
+                              - generic [ref=f2906e626]: Constrafor
+                              - generic [ref=f2906e627]: SaaS and fintech company focused on the construction industry, aiming to enhance productivity and cost-efficiency for general contractors (GCs) and subcontractors. It streamlines essential back-office tasks and financial transactions, differentiating itself by offering specialized tools tailored to the construction sector's unique needs. The primary beneficiaries are general contractors and subcontractors seeking to improve operational efficiency and financial management.
+                        - cell "+8400%" [ref=f2906e628]:
+                          - generic [ref=f2906e630]: +8400%
+                        - cell "1K" [ref=f2906e633]:
+                          - generic [ref=f2906e634]: 1K
+                        - cell "$377.8M" [ref=f2906e635]:
+                          - generic [ref=f2906e636]: $377.8M
+                        - cell "Series A" [ref=f2906e637]:
+                          - generic [ref=f2906e638]: Series A
+                        - cell "51-100" [ref=f2906e639]:
+                          - generic [ref=f2906e640]: 51-100
+                        - cell "Business Technology Finance" [ref=f2906e641]:
+                          - generic [ref=f2906e642]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2906e643]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/constrafor
+                      - row "Posthog Comprehensive product analytics platform that includes features such as session replay, feature flags, A/B testing, and surveys. PostHog allows users to autocapture events using a JavaScript snippet and configure custom events, providing detailed insights into user behavior and identifying drop-offs in user flows. It is primarily targeted at product managers, developers, and data analysts looking to improve onboarding processes and enhance user experience. +8200% 110K $107.1M Series D 101-250 Business Technology Software" [ref=f2906e644]:
+                        - cell "Posthog Comprehensive product analytics platform that includes features such as session replay, feature flags, A/B testing, and surveys. PostHog allows users to autocapture events using a JavaScript snippet and configure custom events, providing detailed insights into user behavior and identifying drop-offs in user flows. It is primarily targeted at product managers, developers, and data analysts looking to improve onboarding processes and enhance user experience." [ref=f2906e645]:
+                          - generic [ref=f2906e646]:
+                            - img [ref=f2906e648]
+                            - generic [ref=f2906e649]:
+                              - generic [ref=f2906e650]: Posthog
+                              - generic [ref=f2906e651]: Comprehensive product analytics platform that includes features such as session replay, feature flags, A/B testing, and surveys. PostHog allows users to autocapture events using a JavaScript snippet and configure custom events, providing detailed insights into user behavior and identifying drop-offs in user flows. It is primarily targeted at product managers, developers, and data analysts looking to improve onboarding processes and enhance user experience.
+                        - cell "+8200%" [ref=f2906e652]:
+                          - generic [ref=f2906e654]: +8200%
+                        - cell "110K" [ref=f2906e657]:
+                          - generic [ref=f2906e658]: 110K
+                        - cell "$107.1M" [ref=f2906e659]:
+                          - generic [ref=f2906e660]: $107.1M
+                        - cell "Series D" [ref=f2906e661]:
+                          - generic [ref=f2906e662]: Series D
+                        - cell "101-250" [ref=f2906e663]:
+                          - generic [ref=f2906e664]: 101-250
+                        - cell "Business Technology Software" [ref=f2906e665]:
+                          - generic [ref=f2906e666]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e667]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/posthog
+                      - row "Cyberhaven Cyberhaven is a data security platform that protects sensitive information by tracing how data moves across applications, devices, and users in real time. It differentiates itself through its data lineage–based approach, which allows it to detect insider threats, data exfiltration, and policy violations with far greater context than traditional DLP tools. Its target audience includes enterprises, security teams, and regulated organizations that require high-visibility, behavior-aware protection for critical data. +8200% 6.6K $250M Series D 101-250 Cybersecurity Technology Artificial Intelligence" [ref=f2906e668]:
+                        - cell "Cyberhaven Cyberhaven is a data security platform that protects sensitive information by tracing how data moves across applications, devices, and users in real time. It differentiates itself through its data lineage–based approach, which allows it to detect insider threats, data exfiltration, and policy violations with far greater context than traditional DLP tools. Its target audience includes enterprises, security teams, and regulated organizations that require high-visibility, behavior-aware protection for critical data." [ref=f2906e669]:
+                          - generic [ref=f2906e670]:
+                            - img [ref=f2906e672]
+                            - generic [ref=f2906e673]:
+                              - generic [ref=f2906e674]: Cyberhaven
+                              - generic [ref=f2906e675]: Cyberhaven is a data security platform that protects sensitive information by tracing how data moves across applications, devices, and users in real time. It differentiates itself through its data lineage–based approach, which allows it to detect insider threats, data exfiltration, and policy violations with far greater context than traditional DLP tools. Its target audience includes enterprises, security teams, and regulated organizations that require high-visibility, behavior-aware protection for critical data.
+                        - cell "+8200%" [ref=f2906e676]:
+                          - generic [ref=f2906e678]: +8200%
+                        - cell "6.6K" [ref=f2906e681]:
+                          - generic [ref=f2906e682]: 6.6K
+                        - cell "$250M" [ref=f2906e683]:
+                          - generic [ref=f2906e684]: $250M
+                        - cell "Series D" [ref=f2906e685]:
+                          - generic [ref=f2906e686]: Series D
+                        - cell "101-250" [ref=f2906e687]:
+                          - generic [ref=f2906e688]: 101-250
+                        - cell "Cybersecurity Technology Artificial Intelligence" [ref=f2906e689]:
+                          - generic [ref=f2906e690]:
+                            - text: Cybersecurity
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2906e691]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/cyberhaven
+                      - row "Field AI FieldAI is a robotics and embodied-AI company that builds a “universal robot brain” — software enabling different kinds of robots (wheeled, legged, humanoid, aerial, etc.) to navigate, perceive, and operate autonomously in real-world, unstructured environments. Its core innovation, the Field Foundation Models (FFMs), embed physics-aware reasoning and risk-sensitive decision-making so robots can work without GPS, pre-mapped routes or extensive prior training. FieldAI targets industries such as construction, energy, mining, manufacturing, urban delivery, and any enterprise needing large-scale, versatile robot deployments +8000% 9.9K $405M - 11-50 Robotics Artificial Intelligence Technology" [ref=f2906e692]:
+                        - cell "Field AI FieldAI is a robotics and embodied-AI company that builds a “universal robot brain” — software enabling different kinds of robots (wheeled, legged, humanoid, aerial, etc.) to navigate, perceive, and operate autonomously in real-world, unstructured environments. Its core innovation, the Field Foundation Models (FFMs), embed physics-aware reasoning and risk-sensitive decision-making so robots can work without GPS, pre-mapped routes or extensive prior training. FieldAI targets industries such as construction, energy, mining, manufacturing, urban delivery, and any enterprise needing large-scale, versatile robot deployments" [ref=f2906e693]:
+                          - generic [ref=f2906e694]:
+                            - img [ref=f2906e696]
+                            - generic [ref=f2906e697]:
+                              - generic [ref=f2906e698]: Field AI
+                              - generic [ref=f2906e699]: FieldAI is a robotics and embodied-AI company that builds a “universal robot brain” — software enabling different kinds of robots (wheeled, legged, humanoid, aerial, etc.) to navigate, perceive, and operate autonomously in real-world, unstructured environments. Its core innovation, the Field Foundation Models (FFMs), embed physics-aware reasoning and risk-sensitive decision-making so robots can work without GPS, pre-mapped routes or extensive prior training. FieldAI targets industries such as construction, energy, mining, manufacturing, urban delivery, and any enterprise needing large-scale, versatile robot deployments
+                        - cell "+8000%" [ref=f2906e700]:
+                          - generic [ref=f2906e702]: +8000%
+                        - cell "9.9K" [ref=f2906e705]:
+                          - generic [ref=f2906e706]: 9.9K
+                        - cell "$405M" [ref=f2906e707]:
+                          - generic [ref=f2906e708]: $405M
+                        - cell "-" [ref=f2906e709]:
+                          - generic [ref=f2906e710]: "-"
+                        - cell "11-50" [ref=f2906e711]:
+                          - generic [ref=f2906e712]: 11-50
+                        - cell "Robotics Artificial Intelligence Technology" [ref=f2906e713]:
+                          - generic [ref=f2906e714]:
+                            - text: Robotics
+                            - text: Artificial Intelligence
+                            - text: Technology
+                          - link [ref=f2906e715]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/field-ai
+                      - row "Kalshi Kalshi Inc. is a U.S.-based financial exchange and prediction market that offers event contracts. Launched in July 2021, it allows users to trade on the outcome of real-world events, differentiating itself by not overseeing election contracts. The platform primarily targets individuals interested in financial trading and prediction markets. +7800% 1.22M $2.5B - 251-500 Business Finance Investing" [ref=f2906e716]:
+                        - cell "Kalshi Kalshi Inc. is a U.S.-based financial exchange and prediction market that offers event contracts. Launched in July 2021, it allows users to trade on the outcome of real-world events, differentiating itself by not overseeing election contracts. The platform primarily targets individuals interested in financial trading and prediction markets." [ref=f2906e717]:
+                          - generic [ref=f2906e718]:
+                            - img [ref=f2906e720]
+                            - generic [ref=f2906e721]:
+                              - generic [ref=f2906e722]: Kalshi
+                              - generic [ref=f2906e723]: Kalshi Inc. is a U.S.-based financial exchange and prediction market that offers event contracts. Launched in July 2021, it allows users to trade on the outcome of real-world events, differentiating itself by not overseeing election contracts. The platform primarily targets individuals interested in financial trading and prediction markets.
+                        - cell "+7800%" [ref=f2906e724]:
+                          - generic [ref=f2906e726]: +7800%
+                        - cell "1.22M" [ref=f2906e729]:
+                          - generic [ref=f2906e730]: 1.22M
+                        - cell "$2.5B" [ref=f2906e731]:
+                          - generic [ref=f2906e732]: $2.5B
+                        - cell "-" [ref=f2906e733]:
+                          - generic [ref=f2906e734]: "-"
+                        - cell "251-500" [ref=f2906e735]:
+                          - generic [ref=f2906e736]: 251-500
+                        - cell "Business Finance Investing" [ref=f2906e737]:
+                          - generic [ref=f2906e738]:
+                            - text: Business
+                            - text: Finance
+                            - text: Investing
+                          - link [ref=f2906e739]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kalshi
+                      - row "Scapia Scapia is a fintech and travel-focused company that offers a credit card and mobile app designed to simplify travel spending and rewards for consumers. The platform combines travel benefits, expense tracking, and reward redemption into a unified experience, differentiating itself through zero forex markup, travel-centric perks, and a mobile-first user experience tailored for frequent travelers. Scapia primarily targets digitally savvy consumers, young professionals, and travelers seeking flexible financial products optimized for travel and lifestyle spending. +7700% 450K $135M - 51-100 Technology Finance Banking" [ref=f2906e740]:
+                        - cell "Scapia Scapia is a fintech and travel-focused company that offers a credit card and mobile app designed to simplify travel spending and rewards for consumers. The platform combines travel benefits, expense tracking, and reward redemption into a unified experience, differentiating itself through zero forex markup, travel-centric perks, and a mobile-first user experience tailored for frequent travelers. Scapia primarily targets digitally savvy consumers, young professionals, and travelers seeking flexible financial products optimized for travel and lifestyle spending." [ref=f2906e741]:
+                          - generic [ref=f2906e742]:
+                            - img [ref=f2906e744]
+                            - generic [ref=f2906e745]:
+                              - generic [ref=f2906e746]: Scapia
+                              - generic [ref=f2906e747]: Scapia is a fintech and travel-focused company that offers a credit card and mobile app designed to simplify travel spending and rewards for consumers. The platform combines travel benefits, expense tracking, and reward redemption into a unified experience, differentiating itself through zero forex markup, travel-centric perks, and a mobile-first user experience tailored for frequent travelers. Scapia primarily targets digitally savvy consumers, young professionals, and travelers seeking flexible financial products optimized for travel and lifestyle spending.
+                        - cell "+7700%" [ref=f2906e748]:
+                          - generic [ref=f2906e750]: +7700%
+                        - cell "450K" [ref=f2906e753]:
+                          - generic [ref=f2906e754]: 450K
+                        - cell "$135M" [ref=f2906e755]:
+                          - generic [ref=f2906e756]: $135M
+                        - cell "-" [ref=f2906e757]:
+                          - generic [ref=f2906e758]: "-"
+                        - cell "51-100" [ref=f2906e759]:
+                          - generic [ref=f2906e760]: 51-100
+                        - cell "Technology Finance Banking" [ref=f2906e761]:
+                          - generic [ref=f2906e762]:
+                            - text: Technology
+                            - text: Finance
+                            - text: Banking
+                          - link [ref=f2906e763]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/scapia
+                      - row "Magic ai Tool that allows users to input documents and websites, enabling the AI to answer questions based on that information. It is user-friendly and requires no coding to get started, with a free initial offering, distinguishing itself by its accessibility and ease of use for non-technical users. Magic AI is particularly beneficial for individuals and businesses seeking to leverage AI for information retrieval and question answering without the need for technical expertise. +7700% 60.5K $466.2M - 1-10 Technology Lifestyle & Culture Software" [ref=f2906e764]:
+                        - cell "Magic ai Tool that allows users to input documents and websites, enabling the AI to answer questions based on that information. It is user-friendly and requires no coding to get started, with a free initial offering, distinguishing itself by its accessibility and ease of use for non-technical users. Magic AI is particularly beneficial for individuals and businesses seeking to leverage AI for information retrieval and question answering without the need for technical expertise." [ref=f2906e765]:
+                          - generic [ref=f2906e766]:
+                            - img [ref=f2906e768]
+                            - generic [ref=f2906e769]:
+                              - generic [ref=f2906e770]: Magic ai
+                              - generic [ref=f2906e771]: Tool that allows users to input documents and websites, enabling the AI to answer questions based on that information. It is user-friendly and requires no coding to get started, with a free initial offering, distinguishing itself by its accessibility and ease of use for non-technical users. Magic AI is particularly beneficial for individuals and businesses seeking to leverage AI for information retrieval and question answering without the need for technical expertise.
+                        - cell "+7700%" [ref=f2906e772]:
+                          - generic [ref=f2906e774]: +7700%
+                        - cell "60.5K" [ref=f2906e777]:
+                          - generic [ref=f2906e778]: 60.5K
+                        - cell "$466.2M" [ref=f2906e779]:
+                          - generic [ref=f2906e780]: $466.2M
+                        - cell "-" [ref=f2906e781]:
+                          - generic [ref=f2906e782]: "-"
+                        - cell "1-10" [ref=f2906e783]:
+                          - generic [ref=f2906e784]: 1-10
+                        - cell "Technology Lifestyle & Culture Software" [ref=f2906e785]:
+                          - generic [ref=f2906e786]:
+                            - text: Technology
+                            - text: Lifestyle & Culture
+                            - text: Software
+                          - link [ref=f2906e787]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/magic-ai-4GzNpStc
+                      - row "Suno ai Generative artificial intelligence music creation program designed to generate realistic songs that combine vocals and instrumentation, or are purely instrumental. Developed by Suno, Inc, it aims to make music creation accessible to everyone, distinguishing itself with its user-friendly interface and advanced AI capabilities. Suno AI primarily targets musicians, composers, and hobbyists looking to create high-quality music with minimal effort. +7700% 5M $375M Series B 101-250 Business Technology Entertainment" [ref=f2906e788]:
+                        - cell "Suno ai Generative artificial intelligence music creation program designed to generate realistic songs that combine vocals and instrumentation, or are purely instrumental. Developed by Suno, Inc, it aims to make music creation accessible to everyone, distinguishing itself with its user-friendly interface and advanced AI capabilities. Suno AI primarily targets musicians, composers, and hobbyists looking to create high-quality music with minimal effort." [ref=f2906e789]:
+                          - generic [ref=f2906e790]:
+                            - img [ref=f2906e792]
+                            - generic [ref=f2906e793]:
+                              - generic [ref=f2906e794]: Suno ai
+                              - generic [ref=f2906e795]: Generative artificial intelligence music creation program designed to generate realistic songs that combine vocals and instrumentation, or are purely instrumental. Developed by Suno, Inc, it aims to make music creation accessible to everyone, distinguishing itself with its user-friendly interface and advanced AI capabilities. Suno AI primarily targets musicians, composers, and hobbyists looking to create high-quality music with minimal effort.
+                        - cell "+7700%" [ref=f2906e796]:
+                          - generic [ref=f2906e798]: +7700%
+                        - cell "5M" [ref=f2906e801]:
+                          - generic [ref=f2906e802]: 5M
+                        - cell "$375M" [ref=f2906e803]:
+                          - generic [ref=f2906e804]: $375M
+                        - cell "Series B" [ref=f2906e805]:
+                          - generic [ref=f2906e806]: Series B
+                        - cell "101-250" [ref=f2906e807]:
+                          - generic [ref=f2906e808]: 101-250
+                        - cell "Business Technology Entertainment" [ref=f2906e809]:
+                          - generic [ref=f2906e810]:
+                            - text: Business
+                            - text: Technology
+                            - text: Entertainment
+                          - link [ref=f2906e811]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/suno-ai
+                      - row "Voyah Premium electric vehicle brand from China, launched by Dongfeng Motor Corporation (DFM). It focuses on producing high-end electric vehicles, differentiating itself with advanced technology and luxury features. The brand primarily targets affluent consumers and environmentally conscious individuals seeking premium electric mobility solutions. +7600% 135K $702.2M Public 1001-5000 Automotive Manufacturing Sustainability" [ref=f2906e812]:
+                        - cell "Voyah Premium electric vehicle brand from China, launched by Dongfeng Motor Corporation (DFM). It focuses on producing high-end electric vehicles, differentiating itself with advanced technology and luxury features. The brand primarily targets affluent consumers and environmentally conscious individuals seeking premium electric mobility solutions." [ref=f2906e813]:
+                          - generic [ref=f2906e814]:
+                            - img [ref=f2906e816]
+                            - generic [ref=f2906e817]:
+                              - generic [ref=f2906e818]: Voyah
+                              - generic [ref=f2906e819]: Premium electric vehicle brand from China, launched by Dongfeng Motor Corporation (DFM). It focuses on producing high-end electric vehicles, differentiating itself with advanced technology and luxury features. The brand primarily targets affluent consumers and environmentally conscious individuals seeking premium electric mobility solutions.
+                        - cell "+7600%" [ref=f2906e820]:
+                          - generic [ref=f2906e822]: +7600%
+                        - cell "135K" [ref=f2906e825]:
+                          - generic [ref=f2906e826]: 135K
+                        - cell "$702.2M" [ref=f2906e827]:
+                          - generic [ref=f2906e828]: $702.2M
+                        - cell "Public" [ref=f2906e829]:
+                          - generic [ref=f2906e830]: Public
+                        - cell "1001-5000" [ref=f2906e831]:
+                          - generic [ref=f2906e832]: 1001-5000
+                        - cell "Automotive Manufacturing Sustainability" [ref=f2906e833]:
+                          - generic [ref=f2906e834]:
+                            - text: Automotive
+                            - text: Manufacturing
+                            - text: Sustainability
+                          - link [ref=f2906e835]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/voyah
+                      - row "Xreal A prominent company in the field of consumer augmented reality glasses, recognized for its significant market presence by units sold. Founded in 2017, it specializes in AR technology, offering innovative solutions that enhance visual experiences through wearable devices. The products are primarily targeted at tech enthusiasts and consumers interested in immersive augmented reality experiences. +7400% 74K $291M Series D 501-1000 Technology Virtual & Augmented Reality Business" [ref=f2906e836]:
+                        - cell "Xreal A prominent company in the field of consumer augmented reality glasses, recognized for its significant market presence by units sold. Founded in 2017, it specializes in AR technology, offering innovative solutions that enhance visual experiences through wearable devices. The products are primarily targeted at tech enthusiasts and consumers interested in immersive augmented reality experiences." [ref=f2906e837]:
+                          - generic [ref=f2906e838]:
+                            - img [ref=f2906e840]
+                            - generic [ref=f2906e841]:
+                              - generic [ref=f2906e842]: Xreal
+                              - generic [ref=f2906e843]: A prominent company in the field of consumer augmented reality glasses, recognized for its significant market presence by units sold. Founded in 2017, it specializes in AR technology, offering innovative solutions that enhance visual experiences through wearable devices. The products are primarily targeted at tech enthusiasts and consumers interested in immersive augmented reality experiences.
+                        - cell "+7400%" [ref=f2906e844]:
+                          - generic [ref=f2906e846]: +7400%
+                        - cell "74K" [ref=f2906e849]:
+                          - generic [ref=f2906e850]: 74K
+                        - cell "$291M" [ref=f2906e851]:
+                          - generic [ref=f2906e852]: $291M
+                        - cell "Series D" [ref=f2906e853]:
+                          - generic [ref=f2906e854]: Series D
+                        - cell "501-1000" [ref=f2906e855]:
+                          - generic [ref=f2906e856]: 501-1000
+                        - cell "Technology Virtual & Augmented Reality Business" [ref=f2906e857]:
+                          - generic [ref=f2906e858]:
+                            - text: Technology
+                            - text: Virtual & Augmented Reality
+                            - text: Business
+                          - link [ref=f2906e859]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/xreal-EZcCaTQ5
+                      - row "7ai Security-focused solutions provider aimed at assisting security leaders by minimizing decision-making complexity and reducing operational noise. The company differentiates itself by offering streamlined security operations, enhancing efficiency and effectiveness in managing security tasks. Its services are primarily targeted at security professionals and organizations seeking to optimize their security operations and decision-making processes. +7300% 5.4K $166M Series A 101-250 Business Technology Cybersecurity" [ref=f2906e860]:
+                        - cell "7ai Security-focused solutions provider aimed at assisting security leaders by minimizing decision-making complexity and reducing operational noise. The company differentiates itself by offering streamlined security operations, enhancing efficiency and effectiveness in managing security tasks. Its services are primarily targeted at security professionals and organizations seeking to optimize their security operations and decision-making processes." [ref=f2906e861]:
+                          - generic [ref=f2906e862]:
+                            - img [ref=f2906e864]
+                            - generic [ref=f2906e865]:
+                              - generic [ref=f2906e866]: 7ai
+                              - generic [ref=f2906e867]: Security-focused solutions provider aimed at assisting security leaders by minimizing decision-making complexity and reducing operational noise. The company differentiates itself by offering streamlined security operations, enhancing efficiency and effectiveness in managing security tasks. Its services are primarily targeted at security professionals and organizations seeking to optimize their security operations and decision-making processes.
+                        - cell "+7300%" [ref=f2906e868]:
+                          - generic [ref=f2906e870]: +7300%
+                        - cell "5.4K" [ref=f2906e873]:
+                          - generic [ref=f2906e874]: 5.4K
+                        - cell "$166M" [ref=f2906e875]:
+                          - generic [ref=f2906e876]: $166M
+                        - cell "Series A" [ref=f2906e877]:
+                          - generic [ref=f2906e878]: Series A
+                        - cell "101-250" [ref=f2906e879]:
+                          - generic [ref=f2906e880]: 101-250
+                        - cell "Business Technology Cybersecurity" [ref=f2906e881]:
+                          - generic [ref=f2906e882]:
+                            - text: Business
+                            - text: Technology
+                            - text: Cybersecurity
+                          - link [ref=f2906e883]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/7ai-hjSnB4CT
+                      - row "tailscale Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups. +7200% 1M $276.3M - 101-250 Business Technology Software" [ref=f2906e884]:
+                        - cell "tailscale Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups." [ref=f2906e885]:
+                          - generic [ref=f2906e886]:
+                            - img [ref=f2906e888]
+                            - generic [ref=f2906e889]:
+                              - generic [ref=f2906e890]: tailscale
+                              - generic [ref=f2906e891]: Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups.
+                        - cell "+7200%" [ref=f2906e892]:
+                          - generic [ref=f2906e894]: +7200%
+                        - cell "1M" [ref=f2906e897]:
+                          - generic [ref=f2906e898]: 1M
+                        - cell "$276.3M" [ref=f2906e899]:
+                          - generic [ref=f2906e900]: $276.3M
+                        - cell "-" [ref=f2906e901]:
+                          - generic [ref=f2906e902]: "-"
+                        - cell "101-250" [ref=f2906e903]:
+                          - generic [ref=f2906e904]: 101-250
+                        - cell "Business Technology Software" [ref=f2906e905]:
+                          - generic [ref=f2906e906]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e907]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/tailscale
+                      - row "Assetwatch Company specializing in predictive maintenance for industrial plants, utilizing cloud-based software to preemptively address machine issues. Assetwatch's platform monitors various conditions and components, offering a comprehensive view of asset health to prevent downtime and enhance operational efficiency. The service is primarily targeted at industrial facilities seeking to optimize maintenance processes and reduce unexpected equipment failures. +7200% 4.4K $165M - 251-500 Business Technology Manufacturing" [ref=f2906e908]:
+                        - cell "Assetwatch Company specializing in predictive maintenance for industrial plants, utilizing cloud-based software to preemptively address machine issues. Assetwatch's platform monitors various conditions and components, offering a comprehensive view of asset health to prevent downtime and enhance operational efficiency. The service is primarily targeted at industrial facilities seeking to optimize maintenance processes and reduce unexpected equipment failures." [ref=f2906e909]:
+                          - generic [ref=f2906e910]:
+                            - img [ref=f2906e912]
+                            - generic [ref=f2906e913]:
+                              - generic [ref=f2906e914]: Assetwatch
+                              - generic [ref=f2906e915]: Company specializing in predictive maintenance for industrial plants, utilizing cloud-based software to preemptively address machine issues. Assetwatch's platform monitors various conditions and components, offering a comprehensive view of asset health to prevent downtime and enhance operational efficiency. The service is primarily targeted at industrial facilities seeking to optimize maintenance processes and reduce unexpected equipment failures.
+                        - cell "+7200%" [ref=f2906e916]:
+                          - generic [ref=f2906e918]: +7200%
+                        - cell "4.4K" [ref=f2906e921]:
+                          - generic [ref=f2906e922]: 4.4K
+                        - cell "$165M" [ref=f2906e923]:
+                          - generic [ref=f2906e924]: $165M
+                        - cell "-" [ref=f2906e925]:
+                          - generic [ref=f2906e926]: "-"
+                        - cell "251-500" [ref=f2906e927]:
+                          - generic [ref=f2906e928]: 251-500
+                        - cell "Business Technology Manufacturing" [ref=f2906e929]:
+                          - generic [ref=f2906e930]:
+                            - text: Business
+                            - text: Technology
+                            - text: Manufacturing
+                          - link [ref=f2906e931]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/assetwatch-NyCRzw2q
+                      - row "Genspark Genspark.ai is an AI platform that generates consolidated “Sparkpages” that provide synthesized answers, context, and analysis instead of traditional search-style result lists. It differentiates itself by coordinating multiple specialized AI agents to perform tasks such as research, content creation, data analysis, and workflow automation within a unified workspace. Its primary audience includes professionals, researchers, and teams seeking faster, more automated ways to gather information and complete multi-step digital tasks. +7200% 823K $435M Series B 11-50 Artificial Intelligence Technology Social Media" [ref=f2906e932]:
+                        - cell "Genspark Genspark.ai is an AI platform that generates consolidated “Sparkpages” that provide synthesized answers, context, and analysis instead of traditional search-style result lists. It differentiates itself by coordinating multiple specialized AI agents to perform tasks such as research, content creation, data analysis, and workflow automation within a unified workspace. Its primary audience includes professionals, researchers, and teams seeking faster, more automated ways to gather information and complete multi-step digital tasks." [ref=f2906e933]:
+                          - generic [ref=f2906e934]:
+                            - img [ref=f2906e936]
+                            - generic [ref=f2906e937]:
+                              - generic [ref=f2906e938]: Genspark
+                              - generic [ref=f2906e939]: Genspark.ai is an AI platform that generates consolidated “Sparkpages” that provide synthesized answers, context, and analysis instead of traditional search-style result lists. It differentiates itself by coordinating multiple specialized AI agents to perform tasks such as research, content creation, data analysis, and workflow automation within a unified workspace. Its primary audience includes professionals, researchers, and teams seeking faster, more automated ways to gather information and complete multi-step digital tasks.
+                        - cell "+7200%" [ref=f2906e940]:
+                          - generic [ref=f2906e942]: +7200%
+                        - cell "823K" [ref=f2906e945]:
+                          - generic [ref=f2906e946]: 823K
+                        - cell "$435M" [ref=f2906e947]:
+                          - generic [ref=f2906e948]: $435M
+                        - cell "Series B" [ref=f2906e949]:
+                          - generic [ref=f2906e950]: Series B
+                        - cell "11-50" [ref=f2906e951]:
+                          - generic [ref=f2906e952]: 11-50
+                        - cell "Artificial Intelligence Technology Social Media" [ref=f2906e953]:
+                          - generic [ref=f2906e954]:
+                            - text: Artificial Intelligence
+                            - text: Technology
+                            - text: Social Media
+                          - link [ref=f2906e955]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/genspark
+                      - row "Agentic AI Corporation Bright Data is a web data platform that offers tools and infrastructure for large-scale online data collection and analysis. It distinguishes itself with a global proxy network, AI-ready datasets, and customizable APIs and scrapers that enable real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and developers seeking reliable data solutions for business intelligence, market analysis, and AI training. +7200% 20 $200M Private Equity 1-10 Artificial Intelligence Technology Business" [ref=f2906e956]:
+                        - cell "Agentic AI Corporation Bright Data is a web data platform that offers tools and infrastructure for large-scale online data collection and analysis. It distinguishes itself with a global proxy network, AI-ready datasets, and customizable APIs and scrapers that enable real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and developers seeking reliable data solutions for business intelligence, market analysis, and AI training." [ref=f2906e957]:
+                          - generic [ref=f2906e958]:
+                            - img [ref=f2906e960]
+                            - generic [ref=f2906e961]:
+                              - generic [ref=f2906e962]: Agentic AI Corporation
+                              - generic [ref=f2906e963]: Bright Data is a web data platform that offers tools and infrastructure for large-scale online data collection and analysis. It distinguishes itself with a global proxy network, AI-ready datasets, and customizable APIs and scrapers that enable real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and developers seeking reliable data solutions for business intelligence, market analysis, and AI training.
+                        - cell "+7200%" [ref=f2906e964]:
+                          - generic [ref=f2906e966]: +7200%
+                        - cell "20" [ref=f2906e969]:
+                          - generic [ref=f2906e970]: "20"
+                        - cell "$200M" [ref=f2906e971]:
+                          - generic [ref=f2906e972]: $200M
+                        - cell "Private Equity" [ref=f2906e973]:
+                          - generic [ref=f2906e974]: Private Equity
+                        - cell "1-10" [ref=f2906e975]:
+                          - generic [ref=f2906e976]: 1-10
+                        - cell "Artificial Intelligence Technology Business" [ref=f2906e977]:
+                          - generic [ref=f2906e978]:
+                            - text: Artificial Intelligence
+                            - text: Technology
+                            - text: Business
+                          - link [ref=f2906e979]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/agentic-ai-corporation
+                      - row "Foretellix Foretellix is a company that provides safety-driven verification and validation solutions for Automated Driving Systems (ADS) and Advanced Driver Assistance Systems (ADAS). The company differentiates itself by focusing on ensuring the safety and reliability of automated driving technologies through comprehensive testing and validation processes. Foretellix primarily targets automotive manufacturers and technology developers who are working on advanced driving systems and require robust safety assurance. +7100% 880 $132.5M Series C 101-250 Business Technology Software" [ref=f2906e980]:
+                        - cell "Foretellix Foretellix is a company that provides safety-driven verification and validation solutions for Automated Driving Systems (ADS) and Advanced Driver Assistance Systems (ADAS). The company differentiates itself by focusing on ensuring the safety and reliability of automated driving technologies through comprehensive testing and validation processes. Foretellix primarily targets automotive manufacturers and technology developers who are working on advanced driving systems and require robust safety assurance." [ref=f2906e981]:
+                          - generic [ref=f2906e982]:
+                            - img [ref=f2906e984]
+                            - generic [ref=f2906e985]:
+                              - generic [ref=f2906e986]: Foretellix
+                              - generic [ref=f2906e987]: Foretellix is a company that provides safety-driven verification and validation solutions for Automated Driving Systems (ADS) and Advanced Driver Assistance Systems (ADAS). The company differentiates itself by focusing on ensuring the safety and reliability of automated driving technologies through comprehensive testing and validation processes. Foretellix primarily targets automotive manufacturers and technology developers who are working on advanced driving systems and require robust safety assurance.
+                        - cell "+7100%" [ref=f2906e988]:
+                          - generic [ref=f2906e990]: +7100%
+                        - cell "880" [ref=f2906e993]:
+                          - generic [ref=f2906e994]: "880"
+                        - cell "$132.5M" [ref=f2906e995]:
+                          - generic [ref=f2906e996]: $132.5M
+                        - cell "Series C" [ref=f2906e997]:
+                          - generic [ref=f2906e998]: Series C
+                        - cell "101-250" [ref=f2906e999]:
+                          - generic [ref=f2906e1000]: 101-250
+                        - cell "Business Technology Software" [ref=f2906e1001]:
+                          - generic [ref=f2906e1002]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1003]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/foretellix
+                      - row "Span.IO Span.IO, Inc. is a San Francisco-based company that develops energy equipment and solutions aimed at enabling the rapid adoption of renewable energy. The company differentiates itself by providing an intuitive home energy management interface that facilitates the electrification and decarbonization of homes. Span.IO primarily targets homeowners and businesses looking to transition to renewable energy sources and improve their energy management systems. +7100% 1K $394.2M - 101-250 Technology Industry Artificial Intelligence" [ref=f2906e1004]:
+                        - cell "Span.IO Span.IO, Inc. is a San Francisco-based company that develops energy equipment and solutions aimed at enabling the rapid adoption of renewable energy. The company differentiates itself by providing an intuitive home energy management interface that facilitates the electrification and decarbonization of homes. Span.IO primarily targets homeowners and businesses looking to transition to renewable energy sources and improve their energy management systems." [ref=f2906e1005]:
+                          - generic [ref=f2906e1006]:
+                            - img [ref=f2906e1008]
+                            - generic [ref=f2906e1009]:
+                              - generic [ref=f2906e1010]: Span.IO
+                              - generic [ref=f2906e1011]: Span.IO, Inc. is a San Francisco-based company that develops energy equipment and solutions aimed at enabling the rapid adoption of renewable energy. The company differentiates itself by providing an intuitive home energy management interface that facilitates the electrification and decarbonization of homes. Span.IO primarily targets homeowners and businesses looking to transition to renewable energy sources and improve their energy management systems.
+                        - cell "+7100%" [ref=f2906e1012]:
+                          - generic [ref=f2906e1014]: +7100%
+                        - cell "1K" [ref=f2906e1017]:
+                          - generic [ref=f2906e1018]: 1K
+                        - cell "$394.2M" [ref=f2906e1019]:
+                          - generic [ref=f2906e1020]: $394.2M
+                        - cell "-" [ref=f2906e1021]:
+                          - generic [ref=f2906e1022]: "-"
+                        - cell "101-250" [ref=f2906e1023]:
+                          - generic [ref=f2906e1024]: 101-250
+                        - cell "Technology Industry Artificial Intelligence" [ref=f2906e1025]:
+                          - generic [ref=f2906e1026]:
+                            - text: Technology
+                            - text: Industry
+                            - text: Artificial Intelligence
+                          - link [ref=f2906e1027]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/spanio
+                  - generic [ref=f2906e1028]:
+                    - link [ref=f2906e1029] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m
+                    - generic [ref=f2906e1030]: Page 1 of 23
+                    - link "Next" [ref=f2906e1031] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m?page=2
+                      - generic [ref=f2906e1032]:
+                        - generic [ref=f2906e1033]: Next
+                        - img [ref=f2906e1034]
+              - contentinfo [ref=f2906e1036]:
+                - paragraph [ref=f2906e1037]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2905e39]:
+          - list "유용한 링크" [ref=f2905e41]:
+            - listitem [ref=f2905e42]:
+              - link "쿠키 설정" [ref=f2905e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2905e44]:
+              - link "법률 정보" [ref=f2905e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2905e46]:
+              - link "문의하기" [ref=f2905e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2905e48] [cursor=pointer]
+        - contentinfo [ref=f2905e53]:
+          - generic [ref=f2905e54]:
+            - generic [ref=f2905e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2905e56]
+              - paragraph [ref=f2905e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2905e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2905e59]:
+              - generic [ref=f2905e60]:
+                - paragraph [ref=f2905e61]: Semrush
+                - list [ref=f2905e62]:
+                  - listitem [ref=f2905e63]:
+                    - link "Semrush One" [ref=f2905e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2905e65]:
+                    - link "기능" [ref=f2905e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2905e67]:
+                    - link "가격" [ref=f2905e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2905e69]:
+                    - link "Semrush 비교" [ref=f2905e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2905e71]:
+                    - link "성공사례" [ref=f2905e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2905e73]:
+                    - link "통계 자료 및 수치" [ref=f2905e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2905e75]:
+                    - link "제휴 프로그램" [ref=f2905e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2905e77]:
+                - paragraph [ref=f2905e78]: 추가 도구
+                - list [ref=f2905e79]:
+                  - listitem [ref=f2905e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2905e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2905e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2905e84]:
+                    - link "엔터프라이즈 SI" [ref=f2905e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2905e86]:
+                    - link "Insights24" [ref=f2905e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e88]:
+                    - link "Mfour" [ref=f2905e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e90]:
+                    - link "App Center" [ref=f2905e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e92]:
+                    - link "상위 웹사이트" [ref=f2905e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e94]:
+                    - link "무료 도구" [ref=f2905e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e96]:
+                    - link "Sensor" [ref=f2905e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2905e98]:
+                - paragraph [ref=f2905e99]: 회사
+                - list [ref=f2905e100]:
+                  - listitem [ref=f2905e101]:
+                    - link "회사 정보" [ref=f2905e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2905e103]:
+                    - link "뉴스" [ref=f2905e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2905e105]:
+                    - link "지원 가능 직무" [ref=f2905e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2905e107]:
+                    - link "파트너" [ref=f2905e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2905e109]:
+                    - link "Semrush Select" [ref=f2905e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2905e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2905e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2905e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2905e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2905e115]:
+                    - link "문의하기" [ref=f2905e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2905e117]:
+                - generic [ref=f2905e118]:
+                  - paragraph [ref=f2905e119]: 지원
+                  - list [ref=f2905e120]:
+                    - listitem [ref=f2905e121]:
+                      - link "지식 베이스" [ref=f2905e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2905e123]:
+                      - link "아카데미" [ref=f2905e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2905e125]:
+                      - link "Semrush API" [ref=f2905e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2905e127]:
+                  - paragraph [ref=f2905e128]: 업계 뉴스
+                  - list [ref=f2905e129]:
+                    - listitem [ref=f2905e130]:
+                      - link "Semrush 블로그" [ref=f2905e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2905e132]:
+                      - link "웨비나" [ref=f2905e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2905e134]:
+                      - link "앰배서더 프로그램" [ref=f2905e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2905e136]:
+              - list [ref=f2905e137]:
+                - listitem [ref=f2905e138]:
+                  - link "Semrush linkedin" [ref=f2905e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2905e140]:
+                  - link "Semrush instagram" [ref=f2905e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2905e142]:
+                  - link "Semrush tiktok" [ref=f2905e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2905e144]:
+                  - link "Semrush youtube" [ref=f2905e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2905e146]:
+                  - link "Semrush facebook" [ref=f2905e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2905e148]:
+                  - link "Semrush twitter" [ref=f2905e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2905e150]:
+                - link "Adobe" [ref=f2905e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2905e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2905e154]:
+              - listitem [ref=f2905e155]:
+                - link "개인정보처리방침" [ref=f2905e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2905e157]:
+                - link "서비스 약관" [ref=f2905e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2905e159]:
+                - link "쿠키 설정" [ref=f2905e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2905e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2905e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2905e165] [cursor=pointer]:
+    - img [ref=f2905e167]
+    - generic:
+      - img

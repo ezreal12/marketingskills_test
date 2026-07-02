@@ -1,0 +1,352 @@
+- generic [active] [ref=f1237e1]:
+  - generic [ref=f1237e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1237e4]
+    - generic [ref=f1237e5]:
+      - main [ref=f1237e6]:
+        - generic [ref=f1237e8]:
+          - generic [ref=f1237e10]:
+            - generic [ref=f1237e11]:
+              - link "Go to Semrush home" [ref=f1237e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1237e13]
+              - navigation [ref=f1237e15]:
+                - link "My apps" [ref=f1237e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1237e18]: My apps
+                - link "Store" [ref=f1237e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1237e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1237e22]:
+              - link "Exploding Topics" [ref=f1237e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1237e25]: Exploding Topics
+            - generic [ref=f1237e26]:
+              - link "User manual" [ref=f1237e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1237e28]:
+                  - img
+                  - generic [ref=f1237e29]: User manual
+              - button "Send feedback" [ref=f1237e30] [cursor=pointer]:
+                - generic [ref=f1237e31]:
+                  - img
+                  - generic [ref=f1237e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1237e33] [cursor=pointer]:
+                - img [ref=f1237e35]
+          - iframe [ref=f1237e38]:
+            - generic [ref=f1238e81]:
+              - generic [ref=f1238e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1238e83]:
+                  - link [ref=f1238e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1238e85]
+                  - link "Dashboard" [ref=f1238e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1238e105]
+                    - generic [ref=f1238e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1238e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1238e112]
+                    - generic [ref=f1238e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1238e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1238e123]
+                    - generic [ref=f1238e128]: Trends Database
+                    - img [ref=f1238e129]
+                  - link "TikTok Insights BETA" [ref=f1238e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1238e133]
+                    - generic [ref=f1238e137]: TikTok Insights
+                    - generic [ref=f1238e138]: BETA
+                  - link "Trend Analysis" [ref=f1238e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1238e141]
+                    - generic [ref=f1238e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1238e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1238e148]
+                    - generic [ref=f1238e151]: Trending Startups
+                  - link "Trending Products" [ref=f1238e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1238e154]
+                    - generic [ref=f1238e161]: Trending Products
+                  - link "Meta Trends" [ref=f1238e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1238e164]
+                    - generic [ref=f1238e168]: Meta Trends
+                  - link "Reports Library" [ref=f1238e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1238e171]
+                    - generic [ref=f1238e178]: Reports Library
+                  - link "API Access" [ref=f1238e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1238e181]
+                    - generic [ref=f1238e185]: API Access
+              - generic [ref=f1238e186]:
+                - generic [ref=f1238e187]:
+                  - link "Database" [ref=f1238e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1238e189]: /
+                  - generic [ref=f1238e190]: Legal
+                - generic [ref=f1238e191]:
+                  - generic [ref=f1238e192]: Legal Topics
+                  - button "Export Trend Data to CSV" [ref=f1238e194] [cursor=pointer]:
+                    - img [ref=f1238e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1238e199]:
+                  - generic [ref=f1238e200]:
+                    - generic [ref=f1238e201]: Sort By
+                    - generic [ref=f1238e206] [cursor=pointer]:
+                      - generic [ref=f1238e207]: Discovered Date
+                      - img [ref=f1238e208]
+                  - generic [ref=f1238e210]:
+                    - generic [ref=f1238e211]: Timeframe
+                    - generic [ref=f1238e216] [cursor=pointer]:
+                      - generic [ref=f1238e217]: 5 years
+                      - img [ref=f1238e218]
+                  - generic [ref=f1238e220]:
+                    - generic [ref=f1238e221]: Growth
+                    - generic [ref=f1238e226] [cursor=pointer]:
+                      - generic [ref=f1238e227]: regular
+                      - img [ref=f1238e228]
+                  - generic [ref=f1238e230]:
+                    - generic [ref=f1238e231]: Type
+                    - generic [ref=f1238e236] [cursor=pointer]:
+                      - generic [ref=f1238e237]: non-brands
+                      - img [ref=f1238e238]
+                  - generic [ref=f1238e240]:
+                    - generic [ref=f1238e241]: Volatility
+                    - generic [ref=f1238e246] [cursor=pointer]:
+                      - generic [ref=f1238e247]: Volatile + Stable
+                      - img [ref=f1238e248]
+                - generic [ref=f1238e251]:
+                  - link "Unconscious bias training 6.6K Volume +13% Growth Training program aimed at helping individuals recognize and mitigate implicit biases that can influence behavior and decision-making. It typically involves educating participants about the existence and impact of unconscious biases, helping them identify their own biases, and providing strategies to reduce their influence. This training is beneficial for organizations and individuals seeking to create a more inclusive and equitable environment. Track Topic" [ref=f1238e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/unconscious-bias-training
+                    - link "Unconscious bias training 6.6K Volume +13% Growth Training program aimed at helping individuals recognize and mitigate implicit biases that can influence behavior and decision-making. It typically involves educating participants about the existence and impact of unconscious biases, helping them identify their own biases, and providing strategies to reduce their influence. This training is beneficial for organizations and individuals seeking to create a more inclusive and equitable environment. Track Topic" [ref=f1238e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unconscious-bias-training
+                      - generic [ref=f1238e255]:
+                        - generic [ref=f1238e256]:
+                          - generic [ref=f1238e258]: Unconscious bias training
+                          - generic [ref=f1238e261]:
+                            - generic [ref=f1238e262]:
+                              - generic [ref=f1238e263]: 6.6K
+                              - generic [ref=f1238e264]: Volume
+                            - generic [ref=f1238e265]:
+                              - generic [ref=f1238e266]: +13%
+                              - generic [ref=f1238e267]: Growth
+                        - generic [ref=f1238e271]:
+                          - generic [ref=f1238e272]: Training program aimed at helping individuals recognize and mitigate implicit biases that can influence behavior and decision-making. It typically involves educating participants about the existence and impact of unconscious biases, helping them identify their own biases, and providing strategies to reduce their influence. This training is beneficial for organizations and individuals seeking to create a more inclusive and equitable environment.
+                          - generic [ref=f1238e276]: Track Topic
+                  - link "Criminal defenses 4.4K Volume +42% Growth Strategies used by defendants to challenge the validity of the prosecution's case in criminal trials. These defenses include claims of innocence, alibi, self-defense, insanity, duress, entrapment, mistake of fact, intoxication, and necessity, each with specific legal standards and requirements. Criminal defenses are employed to either negate elements of the crime or justify the defendant's actions, benefiting individuals accused of criminal conduct. Track Topic" [ref=f1238e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/criminal-defenses
+                    - link "Criminal defenses 4.4K Volume +42% Growth Strategies used by defendants to challenge the validity of the prosecution's case in criminal trials. These defenses include claims of innocence, alibi, self-defense, insanity, duress, entrapment, mistake of fact, intoxication, and necessity, each with specific legal standards and requirements. Criminal defenses are employed to either negate elements of the crime or justify the defendant's actions, benefiting individuals accused of criminal conduct. Track Topic" [ref=f1238e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/criminal-defenses
+                      - generic [ref=f1238e280]:
+                        - generic [ref=f1238e281]:
+                          - generic [ref=f1238e283]: Criminal defenses
+                          - generic [ref=f1238e286]:
+                            - generic [ref=f1238e287]:
+                              - generic [ref=f1238e288]: 4.4K
+                              - generic [ref=f1238e289]: Volume
+                            - generic [ref=f1238e290]:
+                              - generic [ref=f1238e291]: +42%
+                              - generic [ref=f1238e292]: Growth
+                        - generic [ref=f1238e296]:
+                          - generic [ref=f1238e297]: Strategies used by defendants to challenge the validity of the prosecution's case in criminal trials. These defenses include claims of innocence, alibi, self-defense, insanity, duress, entrapment, mistake of fact, intoxication, and necessity, each with specific legal standards and requirements. Criminal defenses are employed to either negate elements of the crime or justify the defendant's actions, benefiting individuals accused of criminal conduct.
+                          - generic [ref=f1238e301]: Track Topic
+                  - link "Paid Family Leave 27.1K Volume +52% Growth Benefit program that provides employees with paid time off to care for a new child, a seriously ill family member, or to address certain military family needs. The specifics of Paid Family Leave (PFL) can vary by country and even by state or region within a country, offering different durations and compensation levels. This program primarily benefits working parents, caregivers, and military families who require time off for personal or family-related reasons. Track Topic" [ref=f1238e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/paid-family-leave
+                    - link "Paid Family Leave 27.1K Volume +52% Growth Benefit program that provides employees with paid time off to care for a new child, a seriously ill family member, or to address certain military family needs. The specifics of Paid Family Leave (PFL) can vary by country and even by state or region within a country, offering different durations and compensation levels. This program primarily benefits working parents, caregivers, and military families who require time off for personal or family-related reasons. Track Topic" [ref=f1238e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/paid-family-leave
+                      - generic [ref=f1238e305]:
+                        - generic [ref=f1238e306]:
+                          - generic [ref=f1238e308]: Paid Family Leave
+                          - generic [ref=f1238e311]:
+                            - generic [ref=f1238e312]:
+                              - generic [ref=f1238e313]: 27.1K
+                              - generic [ref=f1238e314]: Volume
+                            - generic [ref=f1238e315]:
+                              - generic [ref=f1238e316]: +52%
+                              - generic [ref=f1238e317]: Growth
+                        - generic [ref=f1238e321]:
+                          - generic [ref=f1238e322]: Benefit program that provides employees with paid time off to care for a new child, a seriously ill family member, or to address certain military family needs. The specifics of Paid Family Leave (PFL) can vary by country and even by state or region within a country, offering different durations and compensation levels. This program primarily benefits working parents, caregivers, and military families who require time off for personal or family-related reasons.
+                          - generic [ref=f1238e326]: Track Topic
+                - generic [ref=f1238e328]:
+                  - link [ref=f1238e329] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/legal-regular-topics-by-discovered-date?brands=false
+                    - img [ref=f1238e330]
+                  - link "1" [ref=f1238e332] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/legal-regular-topics-by-discovered-date?brands=false
+                  - generic [ref=f1238e333] [cursor=pointer]: "2"
+              - contentinfo [ref=f1238e334]:
+                - paragraph [ref=f1238e335]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1237e39]:
+          - list "유용한 링크" [ref=f1237e41]:
+            - listitem [ref=f1237e42]:
+              - link "쿠키 설정" [ref=f1237e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1237e44]:
+              - link "법률 정보" [ref=f1237e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1237e46]:
+              - link "문의하기" [ref=f1237e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1237e48] [cursor=pointer]
+        - contentinfo [ref=f1237e53]:
+          - generic [ref=f1237e54]:
+            - generic [ref=f1237e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1237e56]
+              - paragraph [ref=f1237e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1237e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1237e59]:
+              - generic [ref=f1237e60]:
+                - paragraph [ref=f1237e61]: Semrush
+                - list [ref=f1237e62]:
+                  - listitem [ref=f1237e63]:
+                    - link "Semrush One" [ref=f1237e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1237e65]:
+                    - link "기능" [ref=f1237e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1237e67]:
+                    - link "가격" [ref=f1237e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1237e69]:
+                    - link "Semrush 비교" [ref=f1237e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1237e71]:
+                    - link "성공사례" [ref=f1237e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1237e73]:
+                    - link "통계 자료 및 수치" [ref=f1237e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1237e75]:
+                    - link "제휴 프로그램" [ref=f1237e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1237e77]:
+                - paragraph [ref=f1237e78]: 추가 도구
+                - list [ref=f1237e79]:
+                  - listitem [ref=f1237e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1237e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1237e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1237e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1237e84]:
+                    - link "엔터프라이즈 SI" [ref=f1237e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1237e86]:
+                    - link "Insights24" [ref=f1237e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1237e88]:
+                    - link "Mfour" [ref=f1237e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1237e90]:
+                    - link "App Center" [ref=f1237e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1237e92]:
+                    - link "상위 웹사이트" [ref=f1237e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1237e94]:
+                    - link "무료 도구" [ref=f1237e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1237e96]:
+                    - link "Sensor" [ref=f1237e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1237e98]:
+                - paragraph [ref=f1237e99]: 회사
+                - list [ref=f1237e100]:
+                  - listitem [ref=f1237e101]:
+                    - link "회사 정보" [ref=f1237e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1237e103]:
+                    - link "뉴스" [ref=f1237e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1237e105]:
+                    - link "지원 가능 직무" [ref=f1237e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1237e107]:
+                    - link "파트너" [ref=f1237e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1237e109]:
+                    - link "Semrush Select" [ref=f1237e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1237e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1237e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1237e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1237e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1237e115]:
+                    - link "문의하기" [ref=f1237e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1237e117]:
+                - generic [ref=f1237e118]:
+                  - paragraph [ref=f1237e119]: 지원
+                  - list [ref=f1237e120]:
+                    - listitem [ref=f1237e121]:
+                      - link "지식 베이스" [ref=f1237e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1237e123]:
+                      - link "아카데미" [ref=f1237e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1237e125]:
+                      - link "Semrush API" [ref=f1237e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1237e127]:
+                  - paragraph [ref=f1237e128]: 업계 뉴스
+                  - list [ref=f1237e129]:
+                    - listitem [ref=f1237e130]:
+                      - link "Semrush 블로그" [ref=f1237e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1237e132]:
+                      - link "웨비나" [ref=f1237e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1237e134]:
+                      - link "앰배서더 프로그램" [ref=f1237e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1237e136]:
+              - list [ref=f1237e137]:
+                - listitem [ref=f1237e138]:
+                  - link "Semrush linkedin" [ref=f1237e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1237e140]:
+                  - link "Semrush instagram" [ref=f1237e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1237e142]:
+                  - link "Semrush tiktok" [ref=f1237e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1237e144]:
+                  - link "Semrush youtube" [ref=f1237e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1237e146]:
+                  - link "Semrush facebook" [ref=f1237e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1237e148]:
+                  - link "Semrush twitter" [ref=f1237e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1237e150]:
+                - link "Adobe" [ref=f1237e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1237e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1237e154]:
+              - listitem [ref=f1237e155]:
+                - link "개인정보처리방침" [ref=f1237e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1237e157]:
+                - link "서비스 약관" [ref=f1237e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1237e159]:
+                - link "쿠키 설정" [ref=f1237e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1237e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1237e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1237e165] [cursor=pointer]:
+    - img [ref=f1237e167]
+    - generic:
+      - img

@@ -1,0 +1,470 @@
+- generic [active] [ref=f2465e1]:
+  - generic [ref=f2465e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2465e4]
+    - generic [ref=f2465e5]:
+      - main [ref=f2465e6]:
+        - generic [ref=f2465e8]:
+          - generic [ref=f2465e10]:
+            - generic [ref=f2465e11]:
+              - link "Go to Semrush home" [ref=f2465e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2465e13]
+              - navigation [ref=f2465e15]:
+                - link "My apps" [ref=f2465e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2465e18]: My apps
+                - link "Store" [ref=f2465e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2465e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2465e22]:
+              - link "Exploding Topics" [ref=f2465e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2465e25]: Exploding Topics
+            - generic [ref=f2465e26]:
+              - link "User manual" [ref=f2465e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2465e28]:
+                  - img
+                  - generic [ref=f2465e29]: User manual
+              - button "Send feedback" [ref=f2465e30] [cursor=pointer]:
+                - generic [ref=f2465e31]:
+                  - img
+                  - generic [ref=f2465e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2465e33] [cursor=pointer]:
+                - img [ref=f2465e35]
+          - iframe [ref=f2465e38]:
+            - generic [ref=f2466e81]:
+              - generic [ref=f2466e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2466e83]:
+                  - link [ref=f2466e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2466e85]
+                  - link "Dashboard" [ref=f2466e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2466e105]
+                    - generic [ref=f2466e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2466e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2466e112]
+                    - generic [ref=f2466e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2466e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2466e123]
+                    - generic [ref=f2466e128]: Trends Database
+                    - img [ref=f2466e129]
+                  - link "TikTok Insights BETA" [ref=f2466e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2466e133]
+                    - generic [ref=f2466e137]: TikTok Insights
+                    - generic [ref=f2466e138]: BETA
+                  - link "Trend Analysis" [ref=f2466e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2466e141]
+                    - generic [ref=f2466e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2466e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2466e148]
+                    - generic [ref=f2466e151]: Trending Startups
+                  - link "Trending Products" [ref=f2466e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2466e154]
+                    - generic [ref=f2466e161]: Trending Products
+                  - link "Meta Trends" [ref=f2466e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2466e164]
+                    - generic [ref=f2466e168]: Meta Trends
+                  - link "Reports Library" [ref=f2466e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2466e171]
+                    - generic [ref=f2466e178]: Reports Library
+                  - link "API Access" [ref=f2466e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2466e181]
+                    - generic [ref=f2466e185]: API Access
+              - generic [ref=f2466e187]:
+                - generic [ref=f2466e189]:
+                  - heading "Interior AI" [level=1] [ref=f2466e191]
+                  - generic [ref=f2466e192]:
+                    - button "Export To CSV" [ref=f2466e194] [cursor=pointer]:
+                      - img [ref=f2466e195]
+                      - text: Export To CSV
+                    - generic [ref=f2466e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2466e202]:
+                  - generic [ref=f2466e205]:
+                    - generic [ref=f2466e206]:
+                      - button "5 years" [ref=f2466e209] [cursor=pointer]:
+                        - generic [ref=f2466e210]: 5 years
+                        - img [ref=f2466e211]
+                      - generic [ref=f2466e214]:
+                        - generic [ref=f2466e215] [cursor=pointer]:
+                          - paragraph [ref=f2466e216]:
+                            - img [ref=f2466e217]
+                          - paragraph [ref=f2466e219]: Forecast
+                          - generic [ref=f2466e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2466e224]
+                    - generic [ref=f2466e228]:
+                      - generic [ref=f2466e229]:
+                        - generic [ref=f2466e230]: 27.1K
+                        - generic [ref=f2466e231]:
+                          - text: Volume
+                          - img [ref=f2466e232]
+                      - generic [ref=f2466e234]:
+                        - generic [ref=f2466e235]: +4600%
+                        - generic [ref=f2466e236]:
+                          - text: Growth
+                          - img [ref=f2466e237]
+                  - generic [ref=f2466e243]:
+                    - generic [ref=f2466e244]:
+                      - text: About the Topic
+                      - img [ref=f2466e247]
+                    - paragraph [ref=f2466e251]: Interior AI is a concept that leverages artificial intelligence to design and optimize interior spaces for aesthetic appeal, functionality, and personalization. Using algorithms, machine learning, and data analysis, Interior AI provides tailored recommendations or complete design solutions based on user preferences, spatial constraints, and design trends, distinguishing itself by its speed and ability to adapt to various styles and needs. The concept primarily targets homeowners, interior designers, and real estate professionals seeking efficient, innovative, and cost-effective solutions for interior design.
+                  - generic [ref=f2466e252]:
+                    - generic [ref=f2466e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2466e254]
+                    - generic [ref=f2466e257]:
+                      - img [ref=f2466e260]
+                      - img [ref=f2466e268]
+                      - img [ref=f2466e275]
+                      - img [ref=f2466e282]
+                      - img [ref=f2466e290]
+                      - img [ref=f2466e298]
+                      - img [ref=f2466e305]
+                      - img [ref=f2466e313]
+                    - generic [ref=f2466e318]:
+                      - button [ref=f2466e319] [cursor=pointer]:
+                        - img [ref=f2466e320]
+                      - generic [ref=f2466e324]:
+                        - generic:
+                          - img [ref=f2466e327]
+                          - img [ref=f2466e331]
+                          - img [ref=f2466e334]
+                          - img [ref=f2466e337]
+                          - img [ref=f2466e341]
+                          - img [ref=f2466e345]
+                          - img [ref=f2466e348]
+                          - img [ref=f2466e352]
+                  - generic [ref=f2466e354]:
+                    - generic [ref=f2466e355]: Key Indicators
+                    - generic [ref=f2466e357]:
+                      - generic [ref=f2466e358]:
+                        - heading "Growth" [level=6] [ref=f2466e359]:
+                          - text: Growth
+                          - img [ref=f2466e362]
+                        - list [ref=f2466e364]:
+                          - listitem [ref=f2466e365]:
+                            - generic [ref=f2466e366]: Exploding
+                          - listitem [ref=f2466e367]:
+                            - generic [ref=f2466e368]: Regular
+                          - listitem [ref=f2466e369]:
+                            - generic [ref=f2466e370]: Peaked
+                      - generic [ref=f2466e371]:
+                        - heading "Speed" [level=6] [ref=f2466e372]:
+                          - text: Speed
+                          - img [ref=f2466e375]
+                        - list [ref=f2466e377]:
+                          - listitem [ref=f2466e378]:
+                            - generic [ref=f2466e379]: Exponential
+                          - listitem [ref=f2466e380]:
+                            - generic [ref=f2466e381]: Constant
+                          - listitem [ref=f2466e382]:
+                            - generic [ref=f2466e383]: Stationary
+                      - generic [ref=f2466e384]:
+                        - heading "Seasonality" [level=6] [ref=f2466e385]:
+                          - text: Seasonality
+                          - img [ref=f2466e388]
+                        - list [ref=f2466e390]:
+                          - listitem [ref=f2466e391]:
+                            - generic [ref=f2466e392]: High
+                          - listitem [ref=f2466e393]:
+                            - generic [ref=f2466e394]: Medium
+                          - listitem [ref=f2466e395]:
+                            - generic [ref=f2466e396]: Low
+                      - generic [ref=f2466e397]:
+                        - heading "Volatility" [level=6] [ref=f2466e398]:
+                          - text: Volatility
+                          - img [ref=f2466e401]
+                        - list [ref=f2466e403]:
+                          - listitem [ref=f2466e404]:
+                            - generic [ref=f2466e405]: High
+                          - listitem [ref=f2466e406]:
+                            - generic [ref=f2466e407]: Average
+                          - listitem [ref=f2466e408]:
+                            - generic [ref=f2466e409]: Low
+                      - generic [ref=f2466e410]:
+                        - heading "Sentiment" [level=6] [ref=f2466e411]:
+                          - text: Sentiment
+                          - img [ref=f2466e414]
+                        - list [ref=f2466e416]:
+                          - listitem [ref=f2466e417]:
+                            - generic [ref=f2466e418]: Positive
+                          - listitem [ref=f2466e419]:
+                            - generic [ref=f2466e420]: Neutral
+                          - listitem [ref=f2466e421]:
+                            - generic [ref=f2466e422]: Negative
+                      - generic [ref=f2466e423]:
+                        - heading "Forecast" [level=6] [ref=f2466e424]:
+                          - text: Forecast
+                          - img [ref=f2466e427]
+                        - list [ref=f2466e429]:
+                          - listitem [ref=f2466e430]:
+                            - generic [ref=f2466e431]: Growing
+                          - listitem [ref=f2466e432]:
+                            - generic [ref=f2466e433]: Stationary
+                          - listitem [ref=f2466e434]:
+                            - generic [ref=f2466e435]: Declining
+                  - generic [ref=f2466e436]:
+                    - generic [ref=f2466e438]:
+                      - img [ref=f2466e440]
+                      - generic [ref=f2466e445]: Related Trends
+                    - generic [ref=f2466e448]:
+                      - generic [ref=f2466e449]:
+                        - link "interior ai app +24%" [ref=f2466e450] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=interior%20ai%20app&geo=ALL
+                          - generic [ref=f2466e451]:
+                            - generic [ref=f2466e452]: interior ai app
+                            - generic [ref=f2466e460]: +24%
+                        - link "interior ai app review +1900%" [ref=f2466e461] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=interior%20ai%20app%20review&geo=ALL
+                          - generic [ref=f2466e462]:
+                            - generic [ref=f2466e463]: interior ai app review
+                            - generic [ref=f2466e471]: +1900%
+                        - link "interior ai free online +143%" [ref=f2466e472] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=interior%20ai%20free%20online&geo=ALL
+                          - generic [ref=f2466e473]:
+                            - generic [ref=f2466e474]: interior ai free online
+                            - generic [ref=f2466e482]: +143%
+                        - link "ai interior design from floor plan +50%" [ref=f2466e483] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20interior%20design%20from%20floor%20plan&geo=ALL
+                          - generic [ref=f2466e484]:
+                            - generic [ref=f2466e485]: ai interior design from floor plan
+                            - generic [ref=f2466e493]: +50%
+                        - link "inside an ai data center +967%" [ref=f2466e494] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=inside%20an%20ai%20data%20center&geo=ALL
+                          - generic [ref=f2466e495]:
+                            - generic [ref=f2466e496]: inside an ai data center
+                            - generic [ref=f2466e504]: +967%
+                        - link "interior design ai video +1900%" [ref=f2466e505] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=interior%20design%20ai%20video&geo=ALL
+                          - generic [ref=f2466e506]:
+                            - generic [ref=f2466e507]: interior design ai video
+                            - generic [ref=f2466e515]: +1900%
+                        - link "ai interior design tutorial +900%" [ref=f2466e516] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20interior%20design%20tutorial&geo=ALL
+                          - generic [ref=f2466e517]:
+                            - generic [ref=f2466e518]: ai interior design tutorial
+                            - generic [ref=f2466e526]: +900%
+                        - link "ai interior design prompt +250%" [ref=f2466e527] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20interior%20design%20prompt&geo=ALL
+                          - generic [ref=f2466e528]:
+                            - generic [ref=f2466e529]: ai interior design prompt
+                            - generic [ref=f2466e537]: +250%
+                        - link "best interior ai +75%" [ref=f2466e538] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20interior%20ai&geo=ALL
+                          - generic [ref=f2466e539]:
+                            - generic [ref=f2466e540]: best interior ai
+                            - generic [ref=f2466e548]: +75%
+                        - link "interior design render ai +22%" [ref=f2466e549] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=interior%20design%20render%20ai&geo=ALL
+                          - generic [ref=f2466e550]:
+                            - generic [ref=f2466e551]: interior design render ai
+                            - generic [ref=f2466e559]: +22%
+                        - link "ai home interior design free app +50%" [ref=f2466e560] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20home%20interior%20design%20free%20app&geo=ALL
+                          - generic [ref=f2466e561]:
+                            - generic [ref=f2466e562]: ai home interior design free app
+                            - generic [ref=f2466e570]: +50%
+                        - link "ai home interior design app +50%" [ref=f2466e571] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20home%20interior%20design%20app&geo=ALL
+                          - generic [ref=f2466e572]:
+                            - generic [ref=f2466e573]: ai home interior design app
+                            - generic [ref=f2466e581]: +50%
+                        - link "interior ai home design +250%" [ref=f2466e582] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=interior%20ai%20home%20design&geo=ALL
+                          - generic [ref=f2466e583]:
+                            - generic [ref=f2466e584]: interior ai home design
+                            - generic [ref=f2466e592]: +250%
+                        - link "ai interior house design +100%" [ref=f2466e593] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20interior%20house%20design&geo=ALL
+                          - generic [ref=f2466e594]:
+                            - generic [ref=f2466e595]: ai interior house design
+                            - generic [ref=f2466e603]: +100%
+                      - generic [ref=f2466e604]:
+                        - generic [ref=f2466e605]: Page 1 of 4
+                        - generic [ref=f2466e606] [cursor=pointer]:
+                          - generic [ref=f2466e607]: Next
+                          - img [ref=f2466e608]
+              - contentinfo [ref=f2466e610]:
+                - paragraph [ref=f2466e611]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2465e39]:
+          - list "유용한 링크" [ref=f2465e41]:
+            - listitem [ref=f2465e42]:
+              - link "쿠키 설정" [ref=f2465e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2465e44]:
+              - link "법률 정보" [ref=f2465e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2465e46]:
+              - link "문의하기" [ref=f2465e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2465e48] [cursor=pointer]
+        - contentinfo [ref=f2465e53]:
+          - generic [ref=f2465e54]:
+            - generic [ref=f2465e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2465e56]
+              - paragraph [ref=f2465e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2465e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2465e59]:
+              - generic [ref=f2465e60]:
+                - paragraph [ref=f2465e61]: Semrush
+                - list [ref=f2465e62]:
+                  - listitem [ref=f2465e63]:
+                    - link "Semrush One" [ref=f2465e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2465e65]:
+                    - link "기능" [ref=f2465e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2465e67]:
+                    - link "가격" [ref=f2465e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2465e69]:
+                    - link "Semrush 비교" [ref=f2465e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2465e71]:
+                    - link "성공사례" [ref=f2465e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2465e73]:
+                    - link "통계 자료 및 수치" [ref=f2465e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2465e75]:
+                    - link "제휴 프로그램" [ref=f2465e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2465e77]:
+                - paragraph [ref=f2465e78]: 추가 도구
+                - list [ref=f2465e79]:
+                  - listitem [ref=f2465e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2465e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2465e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2465e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2465e84]:
+                    - link "엔터프라이즈 SI" [ref=f2465e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2465e86]:
+                    - link "Insights24" [ref=f2465e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2465e88]:
+                    - link "Mfour" [ref=f2465e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2465e90]:
+                    - link "App Center" [ref=f2465e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2465e92]:
+                    - link "상위 웹사이트" [ref=f2465e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2465e94]:
+                    - link "무료 도구" [ref=f2465e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2465e96]:
+                    - link "Sensor" [ref=f2465e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2465e98]:
+                - paragraph [ref=f2465e99]: 회사
+                - list [ref=f2465e100]:
+                  - listitem [ref=f2465e101]:
+                    - link "회사 정보" [ref=f2465e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2465e103]:
+                    - link "뉴스" [ref=f2465e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2465e105]:
+                    - link "지원 가능 직무" [ref=f2465e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2465e107]:
+                    - link "파트너" [ref=f2465e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2465e109]:
+                    - link "Semrush Select" [ref=f2465e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2465e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2465e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2465e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2465e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2465e115]:
+                    - link "문의하기" [ref=f2465e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2465e117]:
+                - generic [ref=f2465e118]:
+                  - paragraph [ref=f2465e119]: 지원
+                  - list [ref=f2465e120]:
+                    - listitem [ref=f2465e121]:
+                      - link "지식 베이스" [ref=f2465e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2465e123]:
+                      - link "아카데미" [ref=f2465e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2465e125]:
+                      - link "Semrush API" [ref=f2465e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2465e127]:
+                  - paragraph [ref=f2465e128]: 업계 뉴스
+                  - list [ref=f2465e129]:
+                    - listitem [ref=f2465e130]:
+                      - link "Semrush 블로그" [ref=f2465e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2465e132]:
+                      - link "웨비나" [ref=f2465e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2465e134]:
+                      - link "앰배서더 프로그램" [ref=f2465e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2465e136]:
+              - list [ref=f2465e137]:
+                - listitem [ref=f2465e138]:
+                  - link "Semrush linkedin" [ref=f2465e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2465e140]:
+                  - link "Semrush instagram" [ref=f2465e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2465e142]:
+                  - link "Semrush tiktok" [ref=f2465e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2465e144]:
+                  - link "Semrush youtube" [ref=f2465e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2465e146]:
+                  - link "Semrush facebook" [ref=f2465e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2465e148]:
+                  - link "Semrush twitter" [ref=f2465e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2465e150]:
+                - link "Adobe" [ref=f2465e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2465e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2465e154]:
+              - listitem [ref=f2465e155]:
+                - link "개인정보처리방침" [ref=f2465e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2465e157]:
+                - link "서비스 약관" [ref=f2465e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2465e159]:
+                - link "쿠키 설정" [ref=f2465e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2465e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2465e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2465e165] [cursor=pointer]:
+    - img [ref=f2465e167]
+    - generic:
+      - img

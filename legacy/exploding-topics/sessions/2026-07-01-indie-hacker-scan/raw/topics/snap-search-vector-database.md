@@ -1,0 +1,490 @@
+- generic [ref=f2608e1]:
+  - generic [ref=f2608e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2608e4]
+    - generic [ref=f2608e5]:
+      - main [ref=f2608e6]:
+        - generic [ref=f2608e8]:
+          - generic [ref=f2608e10]:
+            - generic [ref=f2608e11]:
+              - link "Go to Semrush home" [ref=f2608e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2608e13]
+              - navigation [ref=f2608e15]:
+                - link "My apps" [ref=f2608e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2608e18]: My apps
+                - link "Store" [ref=f2608e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2608e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2608e22]:
+              - link "Exploding Topics" [ref=f2608e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2608e25]: Exploding Topics
+            - generic [ref=f2608e26]:
+              - link "User manual" [ref=f2608e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2608e28]:
+                  - img
+                  - generic [ref=f2608e29]: User manual
+              - button "Send feedback" [ref=f2608e30] [cursor=pointer]:
+                - generic [ref=f2608e31]:
+                  - img
+                  - generic [ref=f2608e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2608e33] [cursor=pointer]:
+                - img [ref=f2608e35]
+          - iframe [active] [ref=f2608e38]:
+            - generic [ref=f2609e81]:
+              - generic [ref=f2609e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2609e83]:
+                  - link [ref=f2609e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2609e85]
+                  - link "Dashboard" [ref=f2609e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2609e105]
+                    - generic [ref=f2609e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2609e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2609e112]
+                    - generic [ref=f2609e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2609e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2609e123]
+                    - generic [ref=f2609e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2609e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2609e131]
+                    - generic [ref=f2609e135]: TikTok Insights
+                    - generic [ref=f2609e136]: BETA
+                  - link "Trend Analysis" [ref=f2609e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2609e139]
+                    - generic [ref=f2609e143]: Trend Analysis
+                    - img [ref=f2609e144]
+                  - link "Trending Startups" [ref=f2609e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2609e148]
+                    - generic [ref=f2609e151]: Trending Startups
+                  - link "Trending Products" [ref=f2609e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2609e154]
+                    - generic [ref=f2609e161]: Trending Products
+                  - link "Meta Trends" [ref=f2609e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2609e164]
+                    - generic [ref=f2609e168]: Meta Trends
+                  - link "Reports Library" [ref=f2609e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2609e171]
+                    - generic [ref=f2609e178]: Reports Library
+                  - link "API Access" [ref=f2609e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2609e181]
+                    - generic [ref=f2609e185]: API Access
+              - generic [ref=f2609e225]:
+                - generic [ref=f2609e187]:
+                  - generic [ref=f2609e188]: Trend Analysis
+                  - generic [ref=f2609e190]:
+                    - generic [ref=f2609e191] [cursor=pointer]:
+                      - img [ref=f2609e192]
+                      - button "vector database" [ref=f2609e226]:
+                        - textbox "Search for any topic" [ref=f2609e196]: vector database
+                    - generic [ref=f2609e197]:
+                      - button "Worldwide" [ref=f2609e199] [cursor=pointer]:
+                        - generic [ref=f2609e200]:
+                          - img [ref=f2609e201]
+                          - generic [ref=f2609e204]: Worldwide
+                        - img [ref=f2609e206]
+                      - generic [ref=f2609e207]: Search
+                  - generic [ref=f2609e273]:
+                    - generic [ref=f2609e274]: 499/500
+                    - paragraph [ref=f2609e275]: Analyses remaining
+                    - paragraph [ref=f2609e276]: Refreshes in 31 days
+                - generic [ref=f2609e228]:
+                  - generic [ref=f2609e277]:
+                    - link "Vector database 5 years 60.5K Volume +2700% Growth A specialized database designed to efficiently store, index, and query high-dimensional vector data, often utilized in machine learning and AI applications for tasks like similarity search. It differentiates itself by providing optimized performance for handling large-scale vector data, enabling rapid retrieval and analysis of complex datasets. The primary users of vector databases are data scientists and AI researchers who require efficient data management solutions for high-dimensional data processing. regular Track Topic" [ref=f2609e281] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vector-database-bBMuSRJy
+                      - generic [ref=f2609e282]:
+                        - generic [ref=f2609e283]:
+                          - generic [ref=f2609e285]: Vector database
+                          - generic [ref=f2609e286]:
+                            - button "5 years" [ref=f2609e289]:
+                              - generic [ref=f2609e290]: 5 years
+                              - img [ref=f2609e291]
+                            - generic [ref=f2609e294]:
+                              - generic [ref=f2609e295]:
+                                - generic [ref=f2609e296]: 60.5K
+                                - generic [ref=f2609e297]: Volume
+                              - generic [ref=f2609e298]:
+                                - generic [ref=f2609e299]: +2700%
+                                - generic [ref=f2609e300]: Growth
+                        - generic [ref=f2609e304]:
+                          - generic [ref=f2609e305]: A specialized database designed to efficiently store, index, and query high-dimensional vector data, often utilized in machine learning and AI applications for tasks like similarity search. It differentiates itself by providing optimized performance for handling large-scale vector data, enabling rapid retrieval and analysis of complex datasets. The primary users of vector databases are data scientists and AI researchers who require efficient data management solutions for high-dimensional data processing.
+                          - generic [ref=f2609e306]:
+                            - generic [ref=f2609e310]: regular
+                            - generic [ref=f2609e313]: Track Topic
+                    - generic [ref=f2609e315]:
+                      - generic [ref=f2609e316]:
+                        - text: Channel Breakdown
+                        - img [ref=f2609e317]
+                      - generic [ref=f2609e320]:
+                        - img [ref=f2609e323]
+                        - img [ref=f2609e331]
+                        - img [ref=f2609e338]
+                        - img [ref=f2609e345]
+                        - img [ref=f2609e353]
+                        - img [ref=f2609e361]
+                        - img [ref=f2609e368]
+                        - img [ref=f2609e376]
+                  - generic [ref=f2609e382]:
+                    - generic [ref=f2609e383]:
+                      - generic [ref=f2609e384]:
+                        - img [ref=f2609e385]
+                        - generic [ref=f2609e390]: Related Trends
+                      - button "Export Related Trends Data" [ref=f2609e392] [cursor=pointer]:
+                        - img [ref=f2609e393]
+                        - text: Export Related Trends Data
+                    - generic [ref=f2609e396]:
+                      - table [ref=f2609e397]:
+                        - rowgroup [ref=f2609e398]:
+                          - row "Topic Growth (1 Year) Volume (1 Month) Track" [ref=f2609e399]:
+                            - columnheader "Topic" [ref=f2609e400]:
+                              - generic [ref=f2609e401]:
+                                - text: Topic
+                                - img [ref=f2609e404]
+                            - columnheader "Growth (1 Year)" [ref=f2609e406]:
+                              - generic [ref=f2609e408]:
+                                - generic [ref=f2609e411] [cursor=pointer]: Growth (1 Year)
+                                - img [ref=f2609e415]
+                                - button [ref=f2609e419] [cursor=pointer]:
+                                  - img [ref=f2609e421]
+                            - columnheader "Volume (1 Month)" [ref=f2609e422]:
+                              - generic [ref=f2609e424]:
+                                - generic [ref=f2609e427] [cursor=pointer]: Volume (1 Month)
+                                - img [ref=f2609e431]
+                                - button [ref=f2609e435] [cursor=pointer]:
+                                  - img [ref=f2609e437]
+                            - columnheader "Track" [ref=f2609e438]:
+                              - generic [ref=f2609e439]: Track
+                        - rowgroup [ref=f2609e440]:
+                          - row "vector database indexing +24% 260 Track Topic" [ref=f2609e441]:
+                            - cell "vector database indexing" [ref=f2609e442]:
+                              - generic [ref=f2609e443]: vector database indexing
+                            - cell "+24%" [ref=f2609e444]:
+                              - paragraph [ref=f2609e446]: +24%
+                            - cell "260" [ref=f2609e449]:
+                              - generic [ref=f2609e450]: "260"
+                            - cell "Track Topic" [ref=f2609e451]:
+                              - generic [ref=f2609e454] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e455]
+                          - row "vector database for rag +81% 2.9K Track Topic" [ref=f2609e457]:
+                            - cell "vector database for rag" [ref=f2609e458]:
+                              - generic [ref=f2609e459]: vector database for rag
+                            - cell "+81%" [ref=f2609e460]:
+                              - paragraph [ref=f2609e462]: +81%
+                            - cell "2.9K" [ref=f2609e465]:
+                              - generic [ref=f2609e466]: 2.9K
+                            - cell "Track Topic" [ref=f2609e467]:
+                              - generic [ref=f2609e470] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e471]
+                          - row "vector database meaning +86% 260 Track Topic" [ref=f2609e473]:
+                            - cell "vector database meaning" [ref=f2609e474]:
+                              - generic [ref=f2609e475]: vector database meaning
+                            - cell "+86%" [ref=f2609e476]:
+                              - paragraph [ref=f2609e478]: +86%
+                            - cell "260" [ref=f2609e481]:
+                              - generic [ref=f2609e482]: "260"
+                            - cell "Track Topic" [ref=f2609e483]:
+                              - generic [ref=f2609e486] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e487]
+                          - row "vector database chromadb +250% 70 Track Topic" [ref=f2609e489]:
+                            - cell "vector database chromadb" [ref=f2609e490]:
+                              - generic [ref=f2609e491]: vector database chromadb
+                            - cell "+250%" [ref=f2609e492]:
+                              - paragraph [ref=f2609e494]: +250%
+                            - cell "70" [ref=f2609e497]:
+                              - generic [ref=f2609e498]: "70"
+                            - cell "Track Topic" [ref=f2609e499]:
+                              - generic [ref=f2609e502] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e503]
+                          - row "vector database chunking +100% 20 Track Topic" [ref=f2609e505]:
+                            - cell "vector database chunking" [ref=f2609e506]:
+                              - generic [ref=f2609e507]: vector database chunking
+                            - cell "+100%" [ref=f2609e508]:
+                              - paragraph [ref=f2609e510]: +100%
+                            - cell "20" [ref=f2609e513]:
+                              - generic [ref=f2609e514]: "20"
+                            - cell "Track Topic" [ref=f2609e515]:
+                              - generic [ref=f2609e518] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e519]
+                          - row "vector database crash course +900% 10 Track Topic" [ref=f2609e521]:
+                            - cell "vector database crash course" [ref=f2609e522]:
+                              - generic [ref=f2609e523]: vector database crash course
+                            - cell "+900%" [ref=f2609e524]:
+                              - paragraph [ref=f2609e526]: +900%
+                            - cell "10" [ref=f2609e529]:
+                              - generic [ref=f2609e530]: "10"
+                            - cell "Track Topic" [ref=f2609e531]:
+                              - generic [ref=f2609e534] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e535]
+                          - row "vector database and rag +29% 90 Track Topic" [ref=f2609e537]:
+                            - cell "vector database and rag" [ref=f2609e538]:
+                              - generic [ref=f2609e539]: vector database and rag
+                            - cell "+29%" [ref=f2609e540]:
+                              - paragraph [ref=f2609e542]: +29%
+                            - cell "90" [ref=f2609e545]:
+                              - generic [ref=f2609e546]: "90"
+                            - cell "Track Topic" [ref=f2609e547]:
+                              - generic [ref=f2609e550] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e551]
+                          - row "vector database algorithms +67% 50 Track Topic" [ref=f2609e553]:
+                            - cell "vector database algorithms" [ref=f2609e554]:
+                              - generic [ref=f2609e555]: vector database algorithms
+                            - cell "+67%" [ref=f2609e556]:
+                              - paragraph [ref=f2609e558]: +67%
+                            - cell "50" [ref=f2609e561]:
+                              - generic [ref=f2609e562]: "50"
+                            - cell "Track Topic" [ref=f2609e563]:
+                              - generic [ref=f2609e566] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e567]
+                          - row "vector database for ai +50% 480 Track Topic" [ref=f2609e569]:
+                            - cell "vector database for ai" [ref=f2609e570]:
+                              - generic [ref=f2609e571]: vector database for ai
+                            - cell "+50%" [ref=f2609e572]:
+                              - paragraph [ref=f2609e574]: +50%
+                            - cell "480" [ref=f2609e577]:
+                              - generic [ref=f2609e578]: "480"
+                            - cell "Track Topic" [ref=f2609e579]:
+                              - generic [ref=f2609e582] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e583]
+                          - row "vector database for rag open source +80% 90 Track Topic" [ref=f2609e585]:
+                            - cell "vector database for rag open source" [ref=f2609e586]:
+                              - generic [ref=f2609e587]: vector database for rag open source
+                            - cell "+80%" [ref=f2609e588]:
+                              - paragraph [ref=f2609e590]: +80%
+                            - cell "90" [ref=f2609e593]:
+                              - generic [ref=f2609e594]: "90"
+                            - cell "Track Topic" [ref=f2609e595]:
+                              - generic [ref=f2609e598] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e599]
+                          - row "vector database fundamentals +900% 10 Track Topic" [ref=f2609e601]:
+                            - cell "vector database fundamentals" [ref=f2609e602]:
+                              - generic [ref=f2609e603]: vector database fundamentals
+                            - cell "+900%" [ref=f2609e604]:
+                              - paragraph [ref=f2609e606]: +900%
+                            - cell "10" [ref=f2609e609]:
+                              - generic [ref=f2609e610]: "10"
+                            - cell "Track Topic" [ref=f2609e611]:
+                              - generic [ref=f2609e614] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e615]
+                          - row "vector database explanation +1900% 20 Track Topic" [ref=f2609e617]:
+                            - cell "vector database explanation" [ref=f2609e618]:
+                              - generic [ref=f2609e619]: vector database explanation
+                            - cell "+1900%" [ref=f2609e620]:
+                              - paragraph [ref=f2609e622]: +1900%
+                            - cell "20" [ref=f2609e625]:
+                              - generic [ref=f2609e626]: "20"
+                            - cell "Track Topic" [ref=f2609e627]:
+                              - generic [ref=f2609e630] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e631]
+                          - row "vector database hnsw +100% 20 Track Topic" [ref=f2609e633]:
+                            - cell "vector database hnsw" [ref=f2609e634]:
+                              - generic [ref=f2609e635]: vector database hnsw
+                            - cell "+100%" [ref=f2609e636]:
+                              - paragraph [ref=f2609e638]: +100%
+                            - cell "20" [ref=f2609e641]:
+                              - generic [ref=f2609e642]: "20"
+                            - cell "Track Topic" [ref=f2609e643]:
+                              - generic [ref=f2609e646] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f2609e647]
+                      - generic [ref=f2609e649]:
+                        - generic [ref=f2609e650]: Page 1 of 7
+                        - generic [ref=f2609e651] [cursor=pointer]:
+                          - generic [ref=f2609e652]: Next
+                          - img [ref=f2609e653]
+              - contentinfo [ref=f2609e213]:
+                - paragraph [ref=f2609e214]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2608e39]:
+          - list "유용한 링크" [ref=f2608e41]:
+            - listitem [ref=f2608e42]:
+              - link "쿠키 설정" [ref=f2608e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2608e44]:
+              - link "법률 정보" [ref=f2608e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2608e46]:
+              - link "문의하기" [ref=f2608e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2608e48] [cursor=pointer]
+        - contentinfo [ref=f2608e53]:
+          - generic [ref=f2608e54]:
+            - generic [ref=f2608e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2608e56]
+              - paragraph [ref=f2608e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2608e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2608e59]:
+              - generic [ref=f2608e60]:
+                - paragraph [ref=f2608e61]: Semrush
+                - list [ref=f2608e62]:
+                  - listitem [ref=f2608e63]:
+                    - link "Semrush One" [ref=f2608e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2608e65]:
+                    - link "기능" [ref=f2608e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2608e67]:
+                    - link "가격" [ref=f2608e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2608e69]:
+                    - link "Semrush 비교" [ref=f2608e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2608e71]:
+                    - link "성공사례" [ref=f2608e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2608e73]:
+                    - link "통계 자료 및 수치" [ref=f2608e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2608e75]:
+                    - link "제휴 프로그램" [ref=f2608e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2608e77]:
+                - paragraph [ref=f2608e78]: 추가 도구
+                - list [ref=f2608e79]:
+                  - listitem [ref=f2608e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2608e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2608e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2608e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2608e84]:
+                    - link "엔터프라이즈 SI" [ref=f2608e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2608e86]:
+                    - link "Insights24" [ref=f2608e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2608e88]:
+                    - link "Mfour" [ref=f2608e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2608e90]:
+                    - link "App Center" [ref=f2608e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2608e92]:
+                    - link "상위 웹사이트" [ref=f2608e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2608e94]:
+                    - link "무료 도구" [ref=f2608e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2608e96]:
+                    - link "Sensor" [ref=f2608e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2608e98]:
+                - paragraph [ref=f2608e99]: 회사
+                - list [ref=f2608e100]:
+                  - listitem [ref=f2608e101]:
+                    - link "회사 정보" [ref=f2608e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2608e103]:
+                    - link "뉴스" [ref=f2608e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2608e105]:
+                    - link "지원 가능 직무" [ref=f2608e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2608e107]:
+                    - link "파트너" [ref=f2608e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2608e109]:
+                    - link "Semrush Select" [ref=f2608e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2608e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2608e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2608e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2608e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2608e115]:
+                    - link "문의하기" [ref=f2608e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2608e117]:
+                - generic [ref=f2608e118]:
+                  - paragraph [ref=f2608e119]: 지원
+                  - list [ref=f2608e120]:
+                    - listitem [ref=f2608e121]:
+                      - link "지식 베이스" [ref=f2608e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2608e123]:
+                      - link "아카데미" [ref=f2608e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2608e125]:
+                      - link "Semrush API" [ref=f2608e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2608e127]:
+                  - paragraph [ref=f2608e128]: 업계 뉴스
+                  - list [ref=f2608e129]:
+                    - listitem [ref=f2608e130]:
+                      - link "Semrush 블로그" [ref=f2608e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2608e132]:
+                      - link "웨비나" [ref=f2608e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2608e134]:
+                      - link "앰배서더 프로그램" [ref=f2608e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2608e136]:
+              - list [ref=f2608e137]:
+                - listitem [ref=f2608e138]:
+                  - link "Semrush linkedin" [ref=f2608e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2608e140]:
+                  - link "Semrush instagram" [ref=f2608e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2608e142]:
+                  - link "Semrush tiktok" [ref=f2608e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2608e144]:
+                  - link "Semrush youtube" [ref=f2608e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2608e146]:
+                  - link "Semrush facebook" [ref=f2608e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2608e148]:
+                  - link "Semrush twitter" [ref=f2608e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2608e150]:
+                - link "Adobe" [ref=f2608e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2608e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2608e154]:
+              - listitem [ref=f2608e155]:
+                - link "개인정보처리방침" [ref=f2608e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2608e157]:
+                - link "서비스 약관" [ref=f2608e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2608e159]:
+                - link "쿠키 설정" [ref=f2608e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2608e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2608e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2608e165] [cursor=pointer]:
+    - img [ref=f2608e167]
+    - generic:
+      - img

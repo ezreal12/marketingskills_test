@@ -1,0 +1,518 @@
+- generic [active] [ref=f2530e1]:
+  - generic [ref=f2530e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2530e4]
+    - generic [ref=f2530e5]:
+      - main [ref=f2530e6]:
+        - generic [ref=f2530e8]:
+          - generic [ref=f2530e10]:
+            - generic [ref=f2530e11]:
+              - link "Go to Semrush home" [ref=f2530e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2530e13]
+              - navigation [ref=f2530e15]:
+                - link "My apps" [ref=f2530e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2530e18]: My apps
+                - link "Store" [ref=f2530e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2530e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2530e22]:
+              - link "Exploding Topics" [ref=f2530e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2530e25]: Exploding Topics
+            - generic [ref=f2530e26]:
+              - link "User manual" [ref=f2530e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2530e28]:
+                  - img
+                  - generic [ref=f2530e29]: User manual
+              - button "Send feedback" [ref=f2530e30] [cursor=pointer]:
+                - generic [ref=f2530e31]:
+                  - img
+                  - generic [ref=f2530e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2530e33] [cursor=pointer]:
+                - img [ref=f2530e35]
+          - iframe [ref=f2530e38]:
+            - generic [ref=f2531e3]:
+              - generic [ref=f2531e4]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2531e5]:
+                  - link [ref=f2531e6] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2531e7]
+                  - link "Dashboard" [ref=f2531e25] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2531e27]
+                    - generic [ref=f2531e31]: Dashboard
+                  - link "Trend Tracking" [ref=f2531e32] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2531e34]
+                    - generic [ref=f2531e42]: Trend Tracking
+                  - link "Trends Database" [ref=f2531e43] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2531e45]
+                    - generic [ref=f2531e50]: Trends Database
+                    - img [ref=f2531e51]
+                  - link "TikTok Insights BETA" [ref=f2531e53] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2531e55]
+                    - generic [ref=f2531e59]: TikTok Insights
+                    - generic [ref=f2531e60]: BETA
+                  - link "Trend Analysis" [ref=f2531e61] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2531e63]
+                    - generic [ref=f2531e67]: Trend Analysis
+                  - link "Trending Startups" [ref=f2531e68] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2531e70]
+                    - generic [ref=f2531e73]: Trending Startups
+                  - link "Trending Products" [ref=f2531e74] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2531e76]
+                    - generic [ref=f2531e83]: Trending Products
+                  - link "Meta Trends" [ref=f2531e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2531e86]
+                    - generic [ref=f2531e90]: Meta Trends
+                  - link "Reports Library" [ref=f2531e91] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2531e93]
+                    - generic [ref=f2531e100]: Reports Library
+                  - link "API Access" [ref=f2531e101] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2531e103]
+                    - generic [ref=f2531e107]: API Access
+              - generic [ref=f2531e109]:
+                - generic [ref=f2531e482]:
+                  - heading "Ai personal trainer" [level=1] [ref=f2531e484]
+                  - generic [ref=f2531e485]:
+                    - button "Export To CSV" [ref=f2531e487] [cursor=pointer]:
+                      - img [ref=f2531e488]
+                      - text: Export To CSV
+                    - generic [ref=f2531e494] [cursor=pointer]: Track Topic
+                - generic [ref=f2531e110]:
+                  - generic [ref=f2531e497]:
+                    - generic [ref=f2531e498]:
+                      - button "5 years" [ref=f2531e501] [cursor=pointer]:
+                        - generic [ref=f2531e502]: 5 years
+                        - img [ref=f2531e503]
+                      - generic [ref=f2531e506]:
+                        - generic [ref=f2531e507] [cursor=pointer]:
+                          - paragraph [ref=f2531e508]:
+                            - img [ref=f2531e509]
+                          - paragraph [ref=f2531e511]: Forecast
+                          - generic [ref=f2531e512]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2531e516]
+                    - generic [ref=f2531e520]:
+                      - generic [ref=f2531e521]:
+                        - generic [ref=f2531e522]: 1.9K
+                        - generic [ref=f2531e523]:
+                          - text: Volume
+                          - img [ref=f2531e524]
+                      - generic [ref=f2531e526]:
+                        - generic [ref=f2531e527]: +6800%
+                        - generic [ref=f2531e528]:
+                          - text: Growth
+                          - img [ref=f2531e529]
+                  - generic [ref=f2531e138]:
+                    - generic [ref=f2531e139]:
+                      - text: About the Topic
+                      - img [ref=f2531e142]
+                    - paragraph [ref=f2531e535]: Digital platforms in 2023 that utilize artificial intelligence to deliver personalized fitness coaching. These platforms analyze users' movements to create customized workout plans, enhancing accessibility and automation in exercise routines. AI personal trainers are designed for fitness enthusiasts seeking tailored guidance, real-time feedback, and progress tracking, often integrating with wearable devices for improved accuracy.
+                  - generic [ref=f2531e536]:
+                    - generic [ref=f2531e537]:
+                      - text: Channel Breakdown
+                      - img [ref=f2531e538]
+                    - generic [ref=f2531e541]:
+                      - img [ref=f2531e544]
+                      - img [ref=f2531e552]
+                      - img [ref=f2531e559]
+                      - img [ref=f2531e566]
+                      - img [ref=f2531e574]
+                      - img [ref=f2531e582]
+                      - img [ref=f2531e589]
+                      - img [ref=f2531e597]
+                    - generic [ref=f2531e602]:
+                      - button [ref=f2531e603] [cursor=pointer]:
+                        - img [ref=f2531e604]
+                      - generic [ref=f2531e608]:
+                        - generic:
+                          - img [ref=f2531e611]
+                          - img [ref=f2531e615]
+                          - img [ref=f2531e618]
+                          - img [ref=f2531e621]
+                          - img [ref=f2531e625]
+                          - img [ref=f2531e629]
+                          - img [ref=f2531e632]
+                          - img [ref=f2531e636]
+                  - generic [ref=f2531e200]:
+                    - generic [ref=f2531e201]: Key Indicators
+                    - generic [ref=f2531e203]:
+                      - generic [ref=f2531e204]:
+                        - heading "Growth" [level=6] [ref=f2531e205]:
+                          - text: Growth
+                          - img [ref=f2531e208]
+                        - list [ref=f2531e210]:
+                          - listitem [ref=f2531e211]:
+                            - generic [ref=f2531e212]: Exploding
+                          - listitem [ref=f2531e213]:
+                            - generic [ref=f2531e214]: Regular
+                          - listitem [ref=f2531e215]:
+                            - generic [ref=f2531e216]: Peaked
+                      - generic [ref=f2531e217]:
+                        - heading "Speed" [level=6] [ref=f2531e218]:
+                          - text: Speed
+                          - img [ref=f2531e221]
+                        - list [ref=f2531e223]:
+                          - listitem [ref=f2531e224]:
+                            - generic [ref=f2531e225]: Exponential
+                          - listitem [ref=f2531e226]:
+                            - generic [ref=f2531e227]: Constant
+                          - listitem [ref=f2531e228]:
+                            - generic [ref=f2531e229]: Stationary
+                      - generic [ref=f2531e230]:
+                        - heading "Seasonality" [level=6] [ref=f2531e231]:
+                          - text: Seasonality
+                          - img [ref=f2531e234]
+                        - list [ref=f2531e236]:
+                          - listitem [ref=f2531e237]:
+                            - generic [ref=f2531e238]: High
+                          - listitem [ref=f2531e239]:
+                            - generic [ref=f2531e240]: Medium
+                          - listitem [ref=f2531e241]:
+                            - generic [ref=f2531e242]: Low
+                      - generic [ref=f2531e243]:
+                        - heading "Volatility" [level=6] [ref=f2531e244]:
+                          - text: Volatility
+                          - img [ref=f2531e247]
+                        - list [ref=f2531e249]:
+                          - listitem [ref=f2531e250]:
+                            - generic [ref=f2531e251]: High
+                          - listitem [ref=f2531e252]:
+                            - generic [ref=f2531e253]: Average
+                          - listitem [ref=f2531e254]:
+                            - generic [ref=f2531e255]: Low
+                      - generic [ref=f2531e256]:
+                        - heading "Sentiment" [level=6] [ref=f2531e257]:
+                          - text: Sentiment
+                          - img [ref=f2531e260]
+                        - list [ref=f2531e262]:
+                          - listitem [ref=f2531e263]:
+                            - generic [ref=f2531e264]: Positive
+                          - listitem [ref=f2531e265]:
+                            - generic [ref=f2531e266]: Neutral
+                          - listitem [ref=f2531e267]:
+                            - generic [ref=f2531e268]: Negative
+                      - generic [ref=f2531e269]:
+                        - heading "Forecast" [level=6] [ref=f2531e270]:
+                          - text: Forecast
+                          - img [ref=f2531e273]
+                        - list [ref=f2531e275]:
+                          - listitem [ref=f2531e276]:
+                            - generic [ref=f2531e277]: Growing
+                          - listitem [ref=f2531e278]:
+                            - generic [ref=f2531e279]: Stationary
+                          - listitem [ref=f2531e280]:
+                            - generic [ref=f2531e281]: Declining
+                  - generic [ref=f2531e638]:
+                    - generic [ref=f2531e639]: Categories
+                    - generic [ref=f2531e641]:
+                      - link "Technology" [ref=f2531e642] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/technology-topics
+                      - link "Health & Wellness" [ref=f2531e643] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/health-topics
+                      - link "software" [ref=f2531e644] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/software-topics
+                      - link "Artificial Intelligence" [ref=f2531e645] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/ai-topics
+                      - link "Fitness & Exercise" [ref=f2531e646] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/fitness-topics
+                      - link "Automation" [ref=f2531e647] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/automation-topics
+                  - generic [ref=f2531e648]:
+                    - generic [ref=f2531e649]: Related Topics
+                    - link "Mental gym +450% 1K" [ref=f2531e653] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mental-gym
+                      - generic [ref=f2531e654]:
+                        - generic [ref=f2531e655]: Mental gym
+                        - generic [ref=f2531e660]:
+                          - generic [ref=f2531e662]: +450%
+                          - generic [ref=f2531e664]: 1K
+                    - link "Smart resistance system +7600% 0-100" [ref=f2531e668] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-resistance-system
+                      - generic [ref=f2531e669]:
+                        - generic [ref=f2531e670]: Smart resistance system
+                        - generic [ref=f2531e675]:
+                          - generic [ref=f2531e677]: +7600%
+                          - generic [ref=f2531e679]: 0-100
+                    - link "Wellyx +2300% 590" [ref=f2531e683] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wellyx
+                      - generic [ref=f2531e684]:
+                        - generic [ref=f2531e685]: Wellyx
+                        - generic [ref=f2531e690]:
+                          - generic [ref=f2531e692]: +2300%
+                          - generic [ref=f2531e694]: "590"
+                    - link "Smart home gym +1450% 14.8K" [ref=f2531e698] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-home-gym
+                      - generic [ref=f2531e699]:
+                        - generic [ref=f2531e700]: Smart home gym
+                        - generic [ref=f2531e705]:
+                          - generic [ref=f2531e707]: +1450%
+                          - generic [ref=f2531e709]: 14.8K
+                    - link "Trained by JP +136% 5.4K" [ref=f2531e713] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/trained-by-jp
+                      - generic [ref=f2531e714]:
+                        - generic [ref=f2531e715]: Trained by JP
+                        - generic [ref=f2531e720]:
+                          - generic [ref=f2531e722]: +136%
+                          - generic [ref=f2531e724]: 5.4K
+                  - generic [ref=f2531e726]:
+                    - generic [ref=f2531e728]:
+                      - img [ref=f2531e730]
+                      - generic [ref=f2531e735]: Related Trends
+                    - generic [ref=f2531e738]:
+                      - generic [ref=f2531e739]:
+                        - link "ai personal trainer and nutritionist +900%" [ref=f2531e740] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20personal%20trainer%20and%20nutritionist&geo=ALL
+                          - generic [ref=f2531e741]:
+                            - generic [ref=f2531e742]: ai personal trainer and nutritionist
+                            - generic [ref=f2531e750]: +900%
+                        - link "ai personal trainer app free +900%" [ref=f2531e751] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20personal%20trainer%20app%20free&geo=ALL
+                          - generic [ref=f2531e752]:
+                            - generic [ref=f2531e753]: ai personal trainer app free
+                            - generic [ref=f2531e761]: +900%
+                        - link "best ai personal trainer +27%" [ref=f2531e762] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20ai%20personal%20trainer&geo=ALL
+                          - generic [ref=f2531e763]:
+                            - generic [ref=f2531e764]: best ai personal trainer
+                            - generic [ref=f2531e772]: +27%
+                        - link "ai fitness trainer firefly +900%" [ref=f2531e773] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20fitness%20trainer%20firefly&geo=ALL
+                          - generic [ref=f2531e774]:
+                            - generic [ref=f2531e775]: ai fitness trainer firefly
+                            - generic [ref=f2531e783]: +900%
+                        - link "free ai gym trainer app +100%" [ref=f2531e784] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=free%20ai%20gym%20trainer%20app&geo=ALL
+                          - generic [ref=f2531e785]:
+                            - generic [ref=f2531e786]: free ai gym trainer app
+                            - generic [ref=f2531e794]: +100%
+                        - link "bodbot ai personal trainer apk +75%" [ref=f2531e795] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=bodbot%20ai%20personal%20trainer%20apk&geo=ALL
+                          - generic [ref=f2531e796]:
+                            - generic [ref=f2531e797]: bodbot ai personal trainer apk
+                            - generic [ref=f2531e805]: +75%
+                        - link "bodbot ai personal trainer review +50%" [ref=f2531e806] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=bodbot%20ai%20personal%20trainer%20review&geo=ALL
+                          - generic [ref=f2531e807]:
+                            - generic [ref=f2531e808]: bodbot ai personal trainer review
+                            - generic [ref=f2531e816]: +50%
+                        - link "ai personal coach app +1900%" [ref=f2531e817] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20personal%20coach%20app&geo=ALL
+                          - generic [ref=f2531e818]:
+                            - generic [ref=f2531e819]: ai personal coach app
+                            - generic [ref=f2531e827]: +1900%
+                        - link "ai trainer salary +22%" [ref=f2531e828] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20trainer%20salary&geo=ALL
+                          - generic [ref=f2531e829]:
+                            - generic [ref=f2531e830]: ai trainer salary
+                            - generic [ref=f2531e838]: +22%
+                        - link "ai personal development coach +900%" [ref=f2531e839] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20personal%20development%20coach&geo=ALL
+                          - generic [ref=f2531e840]:
+                            - generic [ref=f2531e841]: ai personal development coach
+                            - generic [ref=f2531e849]: +900%
+                        - link "personal trainer gym +124%" [ref=f2531e850] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=personal%20trainer%20gym&geo=ALL
+                          - generic [ref=f2531e851]:
+                            - generic [ref=f2531e852]: personal trainer gym
+                            - generic [ref=f2531e860]: +124%
+                        - link "ai personal gym trainer +900%" [ref=f2531e861] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20personal%20gym%20trainer&geo=ALL
+                          - generic [ref=f2531e862]:
+                            - generic [ref=f2531e863]: ai personal gym trainer
+                            - generic [ref=f2531e871]: +900%
+                        - link "personal trainer be like +300%" [ref=f2531e872] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=personal%20trainer%20be%20like&geo=ALL
+                          - generic [ref=f2531e873]:
+                            - generic [ref=f2531e874]: personal trainer be like
+                            - generic [ref=f2531e882]: +300%
+                        - link "ai prompt for personal trainer +900%" [ref=f2531e883] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20prompt%20for%20personal%20trainer&geo=ALL
+                          - generic [ref=f2531e884]:
+                            - generic [ref=f2531e885]: ai prompt for personal trainer
+                            - generic [ref=f2531e893]: +900%
+                      - generic [ref=f2531e894]:
+                        - generic [ref=f2531e895]: Page 1 of 2
+                        - generic [ref=f2531e896] [cursor=pointer]:
+                          - generic [ref=f2531e897]: Next
+                          - img [ref=f2531e898]
+              - contentinfo [ref=f2531e479]:
+                - paragraph [ref=f2531e480]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2530e39]:
+          - list "유용한 링크" [ref=f2530e41]:
+            - listitem [ref=f2530e42]:
+              - link "쿠키 설정" [ref=f2530e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2530e44]:
+              - link "법률 정보" [ref=f2530e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2530e46]:
+              - link "문의하기" [ref=f2530e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2530e48] [cursor=pointer]
+        - contentinfo [ref=f2530e53]:
+          - generic [ref=f2530e54]:
+            - generic [ref=f2530e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2530e56]
+              - paragraph [ref=f2530e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2530e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2530e59]:
+              - generic [ref=f2530e60]:
+                - paragraph [ref=f2530e61]: Semrush
+                - list [ref=f2530e62]:
+                  - listitem [ref=f2530e63]:
+                    - link "Semrush One" [ref=f2530e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2530e65]:
+                    - link "기능" [ref=f2530e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2530e67]:
+                    - link "가격" [ref=f2530e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2530e69]:
+                    - link "Semrush 비교" [ref=f2530e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2530e71]:
+                    - link "성공사례" [ref=f2530e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2530e73]:
+                    - link "통계 자료 및 수치" [ref=f2530e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2530e75]:
+                    - link "제휴 프로그램" [ref=f2530e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2530e77]:
+                - paragraph [ref=f2530e78]: 추가 도구
+                - list [ref=f2530e79]:
+                  - listitem [ref=f2530e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2530e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2530e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2530e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2530e84]:
+                    - link "엔터프라이즈 SI" [ref=f2530e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2530e86]:
+                    - link "Insights24" [ref=f2530e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2530e88]:
+                    - link "Mfour" [ref=f2530e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2530e90]:
+                    - link "App Center" [ref=f2530e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2530e92]:
+                    - link "상위 웹사이트" [ref=f2530e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2530e94]:
+                    - link "무료 도구" [ref=f2530e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2530e96]:
+                    - link "Sensor" [ref=f2530e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2530e98]:
+                - paragraph [ref=f2530e99]: 회사
+                - list [ref=f2530e100]:
+                  - listitem [ref=f2530e101]:
+                    - link "회사 정보" [ref=f2530e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2530e103]:
+                    - link "뉴스" [ref=f2530e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2530e105]:
+                    - link "지원 가능 직무" [ref=f2530e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2530e107]:
+                    - link "파트너" [ref=f2530e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2530e109]:
+                    - link "Semrush Select" [ref=f2530e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2530e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2530e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2530e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2530e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2530e115]:
+                    - link "문의하기" [ref=f2530e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2530e117]:
+                - generic [ref=f2530e118]:
+                  - paragraph [ref=f2530e119]: 지원
+                  - list [ref=f2530e120]:
+                    - listitem [ref=f2530e121]:
+                      - link "지식 베이스" [ref=f2530e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2530e123]:
+                      - link "아카데미" [ref=f2530e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2530e125]:
+                      - link "Semrush API" [ref=f2530e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2530e127]:
+                  - paragraph [ref=f2530e128]: 업계 뉴스
+                  - list [ref=f2530e129]:
+                    - listitem [ref=f2530e130]:
+                      - link "Semrush 블로그" [ref=f2530e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2530e132]:
+                      - link "웨비나" [ref=f2530e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2530e134]:
+                      - link "앰배서더 프로그램" [ref=f2530e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2530e136]:
+              - list [ref=f2530e137]:
+                - listitem [ref=f2530e138]:
+                  - link "Semrush linkedin" [ref=f2530e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2530e140]:
+                  - link "Semrush instagram" [ref=f2530e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2530e142]:
+                  - link "Semrush tiktok" [ref=f2530e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2530e144]:
+                  - link "Semrush youtube" [ref=f2530e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2530e146]:
+                  - link "Semrush facebook" [ref=f2530e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2530e148]:
+                  - link "Semrush twitter" [ref=f2530e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2530e150]:
+                - link "Adobe" [ref=f2530e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2530e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2530e154]:
+              - listitem [ref=f2530e155]:
+                - link "개인정보처리방침" [ref=f2530e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2530e157]:
+                - link "서비스 약관" [ref=f2530e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2530e159]:
+                - link "쿠키 설정" [ref=f2530e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2530e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2530e164]:
+    

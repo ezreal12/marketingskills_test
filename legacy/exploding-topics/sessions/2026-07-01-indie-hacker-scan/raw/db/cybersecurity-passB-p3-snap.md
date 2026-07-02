@@ -1,0 +1,575 @@
+- generic [active] [ref=f1094e1]:
+  - generic [ref=f1094e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1094e4]
+    - generic [ref=f1094e5]:
+      - main [ref=f1094e6]:
+        - generic [ref=f1094e8]:
+          - generic [ref=f1094e10]:
+            - generic [ref=f1094e11]:
+              - link "Go to Semrush home" [ref=f1094e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1094e13]
+              - navigation [ref=f1094e15]:
+                - link "My apps" [ref=f1094e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1094e18]: My apps
+                - link "Store" [ref=f1094e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1094e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1094e22]:
+              - link "Exploding Topics" [ref=f1094e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1094e25]: Exploding Topics
+            - generic [ref=f1094e26]:
+              - link "User manual" [ref=f1094e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1094e28]:
+                  - img
+                  - generic [ref=f1094e29]: User manual
+              - button "Send feedback" [ref=f1094e30] [cursor=pointer]:
+                - generic [ref=f1094e31]:
+                  - img
+                  - generic [ref=f1094e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1094e33] [cursor=pointer]:
+                - img [ref=f1094e35]
+          - iframe [ref=f1094e38]:
+            - generic [ref=f1095e81]:
+              - generic [ref=f1095e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1095e83]:
+                  - link [ref=f1095e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1095e85]
+                  - link "Dashboard" [ref=f1095e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1095e105]
+                    - generic [ref=f1095e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1095e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1095e112]
+                    - generic [ref=f1095e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1095e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1095e123]
+                    - generic [ref=f1095e128]: Trends Database
+                    - img [ref=f1095e129]
+                  - link "TikTok Insights BETA" [ref=f1095e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1095e133]
+                    - generic [ref=f1095e137]: TikTok Insights
+                    - generic [ref=f1095e138]: BETA
+                  - link "Trend Analysis" [ref=f1095e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1095e141]
+                    - generic [ref=f1095e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1095e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1095e148]
+                    - generic [ref=f1095e151]: Trending Startups
+                  - link "Trending Products" [ref=f1095e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1095e154]
+                    - generic [ref=f1095e161]: Trending Products
+                  - link "Meta Trends" [ref=f1095e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1095e164]
+                    - generic [ref=f1095e168]: Meta Trends
+                  - link "Reports Library" [ref=f1095e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1095e171]
+                    - generic [ref=f1095e178]: Reports Library
+                  - link "API Access" [ref=f1095e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1095e181]
+                    - generic [ref=f1095e185]: API Access
+              - generic [ref=f1095e186]:
+                - generic [ref=f1095e187]:
+                  - link "Database" [ref=f1095e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1095e189]: /
+                  - generic [ref=f1095e190]: Cybersecurity
+                - generic [ref=f1095e191]:
+                  - generic [ref=f1095e192]: Cybersecurity Topics
+                  - button "Export Trend Data to CSV" [ref=f1095e194] [cursor=pointer]:
+                    - img [ref=f1095e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1095e199]:
+                  - generic [ref=f1095e200]:
+                    - generic [ref=f1095e201]: Sort By
+                    - generic [ref=f1095e206] [cursor=pointer]:
+                      - generic [ref=f1095e207]: Discovered Date
+                      - img [ref=f1095e208]
+                  - generic [ref=f1095e210]:
+                    - generic [ref=f1095e211]: Timeframe
+                    - generic [ref=f1095e216] [cursor=pointer]:
+                      - generic [ref=f1095e217]: 5 years
+                      - img [ref=f1095e218]
+                  - generic [ref=f1095e220]:
+                    - generic [ref=f1095e221]: Growth
+                    - generic [ref=f1095e226] [cursor=pointer]:
+                      - generic [ref=f1095e227]: regular
+                      - img [ref=f1095e228]
+                  - generic [ref=f1095e230]:
+                    - generic [ref=f1095e231]: Type
+                    - generic [ref=f1095e236] [cursor=pointer]:
+                      - generic [ref=f1095e237]: non-brands
+                      - img [ref=f1095e238]
+                  - generic [ref=f1095e240]:
+                    - generic [ref=f1095e241]: Volatility
+                    - generic [ref=f1095e246] [cursor=pointer]:
+                      - generic [ref=f1095e247]: Volatile + Stable
+                      - img [ref=f1095e248]
+                - generic [ref=f1095e251]:
+                  - link "vpc 74K Volume +58% Growth A Virtual Private Cloud (VPC) is a private cloud computing environment hosted within a public cloud infrastructure. It offers enhanced security and isolation by utilizing private IP addresses, subnets, and virtual communication constructs such as VPNs, allowing users to manage their own virtual network. VPCs are particularly beneficial for businesses and organizations that require secure, scalable, and flexible cloud resources while maintaining control over their network configurations. Track Topic" [ref=f1095e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vpc
+                    - link "vpc 74K Volume +58% Growth A Virtual Private Cloud (VPC) is a private cloud computing environment hosted within a public cloud infrastructure. It offers enhanced security and isolation by utilizing private IP addresses, subnets, and virtual communication constructs such as VPNs, allowing users to manage their own virtual network. VPCs are particularly beneficial for businesses and organizations that require secure, scalable, and flexible cloud resources while maintaining control over their network configurations. Track Topic" [ref=f1095e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vpc
+                      - generic [ref=f1095e255]:
+                        - generic [ref=f1095e256]:
+                          - generic [ref=f1095e258]: vpc
+                          - generic [ref=f1095e261]:
+                            - generic [ref=f1095e262]:
+                              - generic [ref=f1095e263]: 74K
+                              - generic [ref=f1095e264]: Volume
+                            - generic [ref=f1095e265]:
+                              - generic [ref=f1095e266]: +58%
+                              - generic [ref=f1095e267]: Growth
+                        - generic [ref=f1095e271]:
+                          - generic [ref=f1095e272]: A Virtual Private Cloud (VPC) is a private cloud computing environment hosted within a public cloud infrastructure. It offers enhanced security and isolation by utilizing private IP addresses, subnets, and virtual communication constructs such as VPNs, allowing users to manage their own virtual network. VPCs are particularly beneficial for businesses and organizations that require secure, scalable, and flexible cloud resources while maintaining control over their network configurations.
+                          - generic [ref=f1095e276]: Track Topic
+                  - link "opensnitch 5.4K Volume +283% Growth Interactive application firewall for GNU/Linux systems, inspired by Little Snitch. It enables users to monitor and control outgoing network connections made by applications on their system, enhancing security and privacy. OpenSnitch is particularly useful for users who want granular control over their network traffic and increased awareness of application behaviors. Track Topic" [ref=f1095e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/opensnitch
+                    - link "opensnitch 5.4K Volume +283% Growth Interactive application firewall for GNU/Linux systems, inspired by Little Snitch. It enables users to monitor and control outgoing network connections made by applications on their system, enhancing security and privacy. OpenSnitch is particularly useful for users who want granular control over their network traffic and increased awareness of application behaviors. Track Topic" [ref=f1095e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/opensnitch
+                      - generic [ref=f1095e280]:
+                        - generic [ref=f1095e281]:
+                          - generic [ref=f1095e283]: opensnitch
+                          - generic [ref=f1095e286]:
+                            - generic [ref=f1095e287]:
+                              - generic [ref=f1095e288]: 5.4K
+                              - generic [ref=f1095e289]: Volume
+                            - generic [ref=f1095e290]:
+                              - generic [ref=f1095e291]: +283%
+                              - generic [ref=f1095e292]: Growth
+                        - generic [ref=f1095e296]:
+                          - generic [ref=f1095e297]: Interactive application firewall for GNU/Linux systems, inspired by Little Snitch. It enables users to monitor and control outgoing network connections made by applications on their system, enhancing security and privacy. OpenSnitch is particularly useful for users who want granular control over their network traffic and increased awareness of application behaviors.
+                          - generic [ref=f1095e301]: Track Topic
+                  - link "bcrypt 40.5K Volume +300% Growth Password hashing function designed by Niels Provos and David Mazières, based on the Blowfish cipher. It is widely used for securely storing passwords, incorporating features like adaptive hashing and salt to protect against rainbow table attacks and brute-force attempts. Bcrypt is particularly beneficial for developers and security professionals seeking robust password protection mechanisms. Track Topic" [ref=f1095e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bcrypt
+                    - link "bcrypt 40.5K Volume +300% Growth Password hashing function designed by Niels Provos and David Mazières, based on the Blowfish cipher. It is widely used for securely storing passwords, incorporating features like adaptive hashing and salt to protect against rainbow table attacks and brute-force attempts. Bcrypt is particularly beneficial for developers and security professionals seeking robust password protection mechanisms. Track Topic" [ref=f1095e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bcrypt
+                      - generic [ref=f1095e305]:
+                        - generic [ref=f1095e306]:
+                          - generic [ref=f1095e308]: bcrypt
+                          - generic [ref=f1095e311]:
+                            - generic [ref=f1095e312]:
+                              - generic [ref=f1095e313]: 40.5K
+                              - generic [ref=f1095e314]: Volume
+                            - generic [ref=f1095e315]:
+                              - generic [ref=f1095e316]: +300%
+                              - generic [ref=f1095e317]: Growth
+                        - generic [ref=f1095e321]:
+                          - generic [ref=f1095e322]: Password hashing function designed by Niels Provos and David Mazières, based on the Blowfish cipher. It is widely used for securely storing passwords, incorporating features like adaptive hashing and salt to protect against rainbow table attacks and brute-force attempts. Bcrypt is particularly beneficial for developers and security professionals seeking robust password protection mechanisms.
+                          - generic [ref=f1095e326]: Track Topic
+                  - link "Threat 246K Volume +170% Growth In cybersecurity, a threat refers to any situation or occurrence that can negatively impact a business's operations, functions, brand, reputation, or perceived image. This includes dangers such as ransomware, phishing attacks, malware, and other forms of cyber attacks, which can lead to data breaches, financial loss, and operational disruptions. The primary target demographic for understanding and mitigating cybersecurity threats includes IT professionals, business leaders, and cybersecurity experts who are responsible for protecting organizational assets and ensuring data security. Track Topic" [ref=f1095e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/threat
+                    - link "Threat 246K Volume +170% Growth In cybersecurity, a threat refers to any situation or occurrence that can negatively impact a business's operations, functions, brand, reputation, or perceived image. This includes dangers such as ransomware, phishing attacks, malware, and other forms of cyber attacks, which can lead to data breaches, financial loss, and operational disruptions. The primary target demographic for understanding and mitigating cybersecurity threats includes IT professionals, business leaders, and cybersecurity experts who are responsible for protecting organizational assets and ensuring data security. Track Topic" [ref=f1095e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/threat
+                      - generic [ref=f1095e330]:
+                        - generic [ref=f1095e331]:
+                          - generic [ref=f1095e333]: Threat
+                          - generic [ref=f1095e336]:
+                            - generic [ref=f1095e337]:
+                              - generic [ref=f1095e338]: 246K
+                              - generic [ref=f1095e339]: Volume
+                            - generic [ref=f1095e340]:
+                              - generic [ref=f1095e341]: +170%
+                              - generic [ref=f1095e342]: Growth
+                        - generic [ref=f1095e346]:
+                          - generic [ref=f1095e347]: In cybersecurity, a threat refers to any situation or occurrence that can negatively impact a business's operations, functions, brand, reputation, or perceived image. This includes dangers such as ransomware, phishing attacks, malware, and other forms of cyber attacks, which can lead to data breaches, financial loss, and operational disruptions. The primary target demographic for understanding and mitigating cybersecurity threats includes IT professionals, business leaders, and cybersecurity experts who are responsible for protecting organizational assets and ensuring data security.
+                          - generic [ref=f1095e351]: Track Topic
+                  - link "scammer 90.5K Volume +7% Growth Individuals or groups who engage in fraudulent activities to deceive people and steal their money, personal information, or other valuable assets. They use various tactics, such as phishing emails, fake websites, phone calls, and social engineering, to trick their victims. Scammers often exploit people's trust, fear, or greed to achieve their goals. Track Topic" [ref=f1095e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scammer
+                    - link "scammer 90.5K Volume +7% Growth Individuals or groups who engage in fraudulent activities to deceive people and steal their money, personal information, or other valuable assets. They use various tactics, such as phishing emails, fake websites, phone calls, and social engineering, to trick their victims. Scammers often exploit people's trust, fear, or greed to achieve their goals. Track Topic" [ref=f1095e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scammer
+                      - generic [ref=f1095e355]:
+                        - generic [ref=f1095e356]:
+                          - generic [ref=f1095e358]: scammer
+                          - generic [ref=f1095e361]:
+                            - generic [ref=f1095e362]:
+                              - generic [ref=f1095e363]: 90.5K
+                              - generic [ref=f1095e364]: Volume
+                            - generic [ref=f1095e365]:
+                              - generic [ref=f1095e366]: +7%
+                              - generic [ref=f1095e367]: Growth
+                        - generic [ref=f1095e371]:
+                          - generic [ref=f1095e372]: Individuals or groups who engage in fraudulent activities to deceive people and steal their money, personal information, or other valuable assets. They use various tactics, such as phishing emails, fake websites, phone calls, and social engineering, to trick their victims. Scammers often exploit people's trust, fear, or greed to achieve their goals.
+                          - generic [ref=f1095e376]: Track Topic
+                  - link "gatekeeping 165K Volume +40% Growth Gatekeeping refers to the process by which information, access, or resources are controlled and filtered by a person or group. This concept is used in various contexts such as media, sociology, healthcare, online communities, and cultural industries, influencing public perception, social roles, access to opportunities, and the availability of cultural products. Gatekeeping can affect anyone seeking access to information, resources, or opportunities, and its impact can be both positive and negative, including maintaining quality and standards or leading to exclusion and bias. Track Topic" [ref=f1095e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gatekeeping
+                    - link "gatekeeping 165K Volume +40% Growth Gatekeeping refers to the process by which information, access, or resources are controlled and filtered by a person or group. This concept is used in various contexts such as media, sociology, healthcare, online communities, and cultural industries, influencing public perception, social roles, access to opportunities, and the availability of cultural products. Gatekeeping can affect anyone seeking access to information, resources, or opportunities, and its impact can be both positive and negative, including maintaining quality and standards or leading to exclusion and bias. Track Topic" [ref=f1095e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gatekeeping
+                      - generic [ref=f1095e380]:
+                        - generic [ref=f1095e381]:
+                          - generic [ref=f1095e383]: gatekeeping
+                          - generic [ref=f1095e386]:
+                            - generic [ref=f1095e387]:
+                              - generic [ref=f1095e388]: 165K
+                              - generic [ref=f1095e389]: Volume
+                            - generic [ref=f1095e390]:
+                              - generic [ref=f1095e391]: +40%
+                              - generic [ref=f1095e392]: Growth
+                        - generic [ref=f1095e396]:
+                          - generic [ref=f1095e397]: Gatekeeping refers to the process by which information, access, or resources are controlled and filtered by a person or group. This concept is used in various contexts such as media, sociology, healthcare, online communities, and cultural industries, influencing public perception, social roles, access to opportunities, and the availability of cultural products. Gatekeeping can affect anyone seeking access to information, resources, or opportunities, and its impact can be both positive and negative, including maintaining quality and standards or leading to exclusion and bias.
+                          - generic [ref=f1095e401]: Track Topic
+                  - link "pcileech 1.3K Volume +156% Growth Tool used for Direct Memory Access (DMA) attacks, allowing an attacker to read and write to the memory of a target system by exploiting the DMA capabilities of certain hardware interfaces, such as PCI Express (PCIe). PCILeech can be used for various purposes, including memory forensics, security research, and potentially malicious activities like bypassing operating system security mechanisms. It is primarily utilized by security researchers and professionals who require deep access to system memory for analysis or testing purposes. Track Topic" [ref=f1095e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pcileech
+                    - link "pcileech 1.3K Volume +156% Growth Tool used for Direct Memory Access (DMA) attacks, allowing an attacker to read and write to the memory of a target system by exploiting the DMA capabilities of certain hardware interfaces, such as PCI Express (PCIe). PCILeech can be used for various purposes, including memory forensics, security research, and potentially malicious activities like bypassing operating system security mechanisms. It is primarily utilized by security researchers and professionals who require deep access to system memory for analysis or testing purposes. Track Topic" [ref=f1095e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pcileech
+                      - generic [ref=f1095e405]:
+                        - generic [ref=f1095e406]:
+                          - generic [ref=f1095e408]: pcileech
+                          - generic [ref=f1095e411]:
+                            - generic [ref=f1095e412]:
+                              - generic [ref=f1095e413]: 1.3K
+                              - generic [ref=f1095e414]: Volume
+                            - generic [ref=f1095e415]:
+                              - generic [ref=f1095e416]: +156%
+                              - generic [ref=f1095e417]: Growth
+                        - generic [ref=f1095e421]:
+                          - generic [ref=f1095e422]: Tool used for Direct Memory Access (DMA) attacks, allowing an attacker to read and write to the memory of a target system by exploiting the DMA capabilities of certain hardware interfaces, such as PCI Express (PCIe). PCILeech can be used for various purposes, including memory forensics, security research, and potentially malicious activities like bypassing operating system security mechanisms. It is primarily utilized by security researchers and professionals who require deep access to system memory for analysis or testing purposes.
+                          - generic [ref=f1095e426]: Track Topic
+                  - link "scoutsuite 1.9K Volume +50% Growth Open-source multi-cloud security-auditing tool designed to assess the security posture of cloud environments. ScoutSuite leverages APIs provided by cloud service providers to collect configuration data, enabling manual inspection and identification of potential security risks. It is primarily used by security professionals and organizations seeking to enhance their cloud security measures. Track Topic" [ref=f1095e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scoutsuite
+                    - link "scoutsuite 1.9K Volume +50% Growth Open-source multi-cloud security-auditing tool designed to assess the security posture of cloud environments. ScoutSuite leverages APIs provided by cloud service providers to collect configuration data, enabling manual inspection and identification of potential security risks. It is primarily used by security professionals and organizations seeking to enhance their cloud security measures. Track Topic" [ref=f1095e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scoutsuite
+                      - generic [ref=f1095e430]:
+                        - generic [ref=f1095e431]:
+                          - generic [ref=f1095e433]: scoutsuite
+                          - generic [ref=f1095e436]:
+                            - generic [ref=f1095e437]:
+                              - generic [ref=f1095e438]: 1.9K
+                              - generic [ref=f1095e439]: Volume
+                            - generic [ref=f1095e440]:
+                              - generic [ref=f1095e441]: +50%
+                              - generic [ref=f1095e442]: Growth
+                        - generic [ref=f1095e446]:
+                          - generic [ref=f1095e447]: Open-source multi-cloud security-auditing tool designed to assess the security posture of cloud environments. ScoutSuite leverages APIs provided by cloud service providers to collect configuration data, enabling manual inspection and identification of potential security risks. It is primarily used by security professionals and organizations seeking to enhance their cloud security measures.
+                          - generic [ref=f1095e451]: Track Topic
+                  - link "Open-source intelligence 74K Volume +7200% Growth The process of collecting and analyzing publicly available information to support decision-making. This information can be sourced from media, internet, public government data, academic publications, and commercial data, providing valuable insights without the need for covert operations or classified information. OSINT is utilized in fields such as national security, law enforcement, business intelligence, and competitive analysis. Track Topic" [ref=f1095e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/open-source-intelligence
+                    - link "Open-source intelligence 74K Volume +7200% Growth The process of collecting and analyzing publicly available information to support decision-making. This information can be sourced from media, internet, public government data, academic publications, and commercial data, providing valuable insights without the need for covert operations or classified information. OSINT is utilized in fields such as national security, law enforcement, business intelligence, and competitive analysis. Track Topic" [ref=f1095e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/open-source-intelligence
+                      - generic [ref=f1095e455]:
+                        - generic [ref=f1095e456]:
+                          - generic [ref=f1095e458]: Open-source intelligence
+                          - generic [ref=f1095e461]:
+                            - generic [ref=f1095e462]:
+                              - generic [ref=f1095e463]: 74K
+                              - generic [ref=f1095e464]: Volume
+                            - generic [ref=f1095e465]:
+                              - generic [ref=f1095e466]: +7200%
+                              - generic [ref=f1095e467]: Growth
+                        - generic [ref=f1095e471]:
+                          - generic [ref=f1095e472]: The process of collecting and analyzing publicly available information to support decision-making. This information can be sourced from media, internet, public government data, academic publications, and commercial data, providing valuable insights without the need for covert operations or classified information. OSINT is utilized in fields such as national security, law enforcement, business intelligence, and competitive analysis.
+                          - generic [ref=f1095e476]: Track Topic
+                  - link "dynamodb 40.5K Volume +44% Growth Amazon DynamoDB is a fully managed NoSQL database service provided by Amazon Web Services (AWS). It offers fast and predictable performance with seamless scalability, making it suitable for applications requiring consistent, single-digit millisecond response times. DynamoDB is primarily targeted at developers and businesses needing a reliable, scalable database solution for high-performance applications. Track Topic" [ref=f1095e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dynamodb
+                    - link "dynamodb 40.5K Volume +44% Growth Amazon DynamoDB is a fully managed NoSQL database service provided by Amazon Web Services (AWS). It offers fast and predictable performance with seamless scalability, making it suitable for applications requiring consistent, single-digit millisecond response times. DynamoDB is primarily targeted at developers and businesses needing a reliable, scalable database solution for high-performance applications. Track Topic" [ref=f1095e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dynamodb
+                      - generic [ref=f1095e480]:
+                        - generic [ref=f1095e481]:
+                          - generic [ref=f1095e483]: dynamodb
+                          - generic [ref=f1095e486]:
+                            - generic [ref=f1095e487]:
+                              - generic [ref=f1095e488]: 40.5K
+                              - generic [ref=f1095e489]: Volume
+                            - generic [ref=f1095e490]:
+                              - generic [ref=f1095e491]: +44%
+                              - generic [ref=f1095e492]: Growth
+                        - generic [ref=f1095e496]:
+                          - generic [ref=f1095e497]: Amazon DynamoDB is a fully managed NoSQL database service provided by Amazon Web Services (AWS). It offers fast and predictable performance with seamless scalability, making it suitable for applications requiring consistent, single-digit millisecond response times. DynamoDB is primarily targeted at developers and businesses needing a reliable, scalable database solution for high-performance applications.
+                          - generic [ref=f1095e501]: Track Topic
+                  - link "Aws console 450K Volume +65% Growth Web-based interface for accessing and managing Amazon Web Services. It provides a user-friendly way to interact with AWS services, including computing power, storage options, and networking capabilities, and offers features like resource management, billing, and security tools. The AWS Management Console is primarily used by IT professionals, developers, and businesses to efficiently manage their cloud infrastructure. Track Topic" [ref=f1095e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/aws-console
+                    - link "Aws console 450K Volume +65% Growth Web-based interface for accessing and managing Amazon Web Services. It provides a user-friendly way to interact with AWS services, including computing power, storage options, and networking capabilities, and offers features like resource management, billing, and security tools. The AWS Management Console is primarily used by IT professionals, developers, and businesses to efficiently manage their cloud infrastructure. Track Topic" [ref=f1095e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/aws-console
+                      - generic [ref=f1095e505]:
+                        - generic [ref=f1095e506]:
+                          - generic [ref=f1095e508]: Aws console
+                          - generic [ref=f1095e511]:
+                            - generic [ref=f1095e512]:
+                              - generic [ref=f1095e513]: 450K
+                              - generic [ref=f1095e514]: Volume
+                            - generic [ref=f1095e515]:
+                              - generic [ref=f1095e516]: +65%
+                              - generic [ref=f1095e517]: Growth
+                        - generic [ref=f1095e521]:
+                          - generic [ref=f1095e522]: Web-based interface for accessing and managing Amazon Web Services. It provides a user-friendly way to interact with AWS services, including computing power, storage options, and networking capabilities, and offers features like resource management, billing, and security tools. The AWS Management Console is primarily used by IT professionals, developers, and businesses to efficiently manage their cloud infrastructure.
+                          - generic [ref=f1095e526]: Track Topic
+                  - link "Ethical Hacking 74K Volume +8% Growth Ethical hacking, also known as penetration testing or white-hat hacking, involves legally breaking into computers and devices to test an organization's defenses. It is a crucial aspect of cybersecurity, aimed at identifying vulnerabilities that could be exploited by malicious hackers, thereby helping to improve security by finding and fixing weaknesses before they can be exploited. Ethical hacking primarily benefits organizations seeking to enhance their cybersecurity measures and protect sensitive information from potential threats. Track Topic" [ref=f1095e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ethical-hacking
+                    - link "Ethical Hacking 74K Volume +8% Growth Ethical hacking, also known as penetration testing or white-hat hacking, involves legally breaking into computers and devices to test an organization's defenses. It is a crucial aspect of cybersecurity, aimed at identifying vulnerabilities that could be exploited by malicious hackers, thereby helping to improve security by finding and fixing weaknesses before they can be exploited. Ethical hacking primarily benefits organizations seeking to enhance their cybersecurity measures and protect sensitive information from potential threats. Track Topic" [ref=f1095e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ethical-hacking
+                      - generic [ref=f1095e530]:
+                        - generic [ref=f1095e531]:
+                          - generic [ref=f1095e533]: Ethical Hacking
+                          - generic [ref=f1095e536]:
+                            - generic [ref=f1095e537]:
+                              - generic [ref=f1095e538]: 74K
+                              - generic [ref=f1095e539]: Volume
+                            - generic [ref=f1095e540]:
+                              - generic [ref=f1095e541]: +8%
+                              - generic [ref=f1095e542]: Growth
+                        - generic [ref=f1095e546]:
+                          - generic [ref=f1095e547]: Ethical hacking, also known as penetration testing or white-hat hacking, involves legally breaking into computers and devices to test an organization's defenses. It is a crucial aspect of cybersecurity, aimed at identifying vulnerabilities that could be exploited by malicious hackers, thereby helping to improve security by finding and fixing weaknesses before they can be exploited. Ethical hacking primarily benefits organizations seeking to enhance their cybersecurity measures and protect sensitive information from potential threats.
+                          - generic [ref=f1095e551]: Track Topic
+                  - link "Ai cybersecurity 12.1K Volume +3800% Growth The use of artificial intelligence to improve the detection, response, and prevention of cyber threats. AI cybersecurity systems analyze extensive security data, including network traffic logs and user behavior, to identify and mitigate vulnerabilities in real-time, offering a proactive approach to threat management. This technology is particularly beneficial for security professionals and organizations seeking to enhance their cybersecurity measures and stay ahead of potential attacks. Track Topic" [ref=f1095e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-cybersecurity
+                    - link "Ai cybersecurity 12.1K Volume +3800% Growth The use of artificial intelligence to improve the detection, response, and prevention of cyber threats. AI cybersecurity systems analyze extensive security data, including network traffic logs and user behavior, to identify and mitigate vulnerabilities in real-time, offering a proactive approach to threat management. This technology is particularly beneficial for security professionals and organizations seeking to enhance their cybersecurity measures and stay ahead of potential attacks. Track Topic" [ref=f1095e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-cybersecurity
+                      - generic [ref=f1095e555]:
+                        - generic [ref=f1095e556]:
+                          - generic [ref=f1095e558]: Ai cybersecurity
+                          - generic [ref=f1095e561]:
+                            - generic [ref=f1095e562]:
+                              - generic [ref=f1095e563]: 12.1K
+                              - generic [ref=f1095e564]: Volume
+                            - generic [ref=f1095e565]:
+                              - generic [ref=f1095e566]: +3800%
+                              - generic [ref=f1095e567]: Growth
+                        - generic [ref=f1095e571]:
+                          - generic [ref=f1095e572]: The use of artificial intelligence to improve the detection, response, and prevention of cyber threats. AI cybersecurity systems analyze extensive security data, including network traffic logs and user behavior, to identify and mitigate vulnerabilities in real-time, offering a proactive approach to threat management. This technology is particularly beneficial for security professionals and organizations seeking to enhance their cybersecurity measures and stay ahead of potential attacks.
+                          - generic [ref=f1095e576]: Track Topic
+                  - link "Penetration test 74K Volume +60% Growth Simulated cyber attack against a computer system, network, or web application to identify security vulnerabilities that an attacker could exploit. The process involves various stages, including planning, reconnaissance, scanning, gaining access, maintaining access, and analysis/reporting, and can be conducted manually or automated with software applications. Penetration testing is primarily targeted at organizations seeking to improve their security posture by identifying and mitigating potential security weaknesses. Track Topic" [ref=f1095e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/penetration-test
+                    - link "Penetration test 74K Volume +60% Growth Simulated cyber attack against a computer system, network, or web application to identify security vulnerabilities that an attacker could exploit. The process involves various stages, including planning, reconnaissance, scanning, gaining access, maintaining access, and analysis/reporting, and can be conducted manually or automated with software applications. Penetration testing is primarily targeted at organizations seeking to improve their security posture by identifying and mitigating potential security weaknesses. Track Topic" [ref=f1095e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/penetration-test
+                      - generic [ref=f1095e580]:
+                        - generic [ref=f1095e581]:
+                          - generic [ref=f1095e583]: Penetration test
+                          - generic [ref=f1095e586]:
+                            - generic [ref=f1095e587]:
+                              - generic [ref=f1095e588]: 74K
+                              - generic [ref=f1095e589]: Volume
+                            - generic [ref=f1095e590]:
+                              - generic [ref=f1095e591]: +60%
+                              - generic [ref=f1095e592]: Growth
+                        - generic [ref=f1095e596]:
+                          - generic [ref=f1095e597]: Simulated cyber attack against a computer system, network, or web application to identify security vulnerabilities that an attacker could exploit. The process involves various stages, including planning, reconnaissance, scanning, gaining access, maintaining access, and analysis/reporting, and can be conducted manually or automated with software applications. Penetration testing is primarily targeted at organizations seeking to improve their security posture by identifying and mitigating potential security weaknesses.
+                          - generic [ref=f1095e601]: Track Topic
+                  - link "Advance-fee scam 1K Volume +3000% Growth An advance-fee scam is a type of fraud where the victim is promised a significant sum of money or a valuable item in return for a small upfront payment. The scammer typically disappears or continues to ask for more money under various pretexts once the initial fee is paid, but the promised reward never materializes. This scam targets individuals who are enticed by the prospect of a large financial gain or valuable item. Track Topic" [ref=f1095e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/advance-fee-scam
+                    - link "Advance-fee scam 1K Volume +3000% Growth An advance-fee scam is a type of fraud where the victim is promised a significant sum of money or a valuable item in return for a small upfront payment. The scammer typically disappears or continues to ask for more money under various pretexts once the initial fee is paid, but the promised reward never materializes. This scam targets individuals who are enticed by the prospect of a large financial gain or valuable item. Track Topic" [ref=f1095e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/advance-fee-scam
+                      - generic [ref=f1095e605]:
+                        - generic [ref=f1095e606]:
+                          - generic [ref=f1095e608]: Advance-fee scam
+                          - generic [ref=f1095e611]:
+                            - generic [ref=f1095e612]:
+                              - generic [ref=f1095e613]: 1K
+                              - generic [ref=f1095e614]: Volume
+                            - generic [ref=f1095e615]:
+                              - generic [ref=f1095e616]: +3000%
+                              - generic [ref=f1095e617]: Growth
+                        - generic [ref=f1095e621]:
+                          - generic [ref=f1095e622]: An advance-fee scam is a type of fraud where the victim is promised a significant sum of money or a valuable item in return for a small upfront payment. The scammer typically disappears or continues to ask for more money under various pretexts once the initial fee is paid, but the promised reward never materializes. This scam targets individuals who are enticed by the prospect of a large financial gain or valuable item.
+                          - generic [ref=f1095e626]: Track Topic
+                  - link "Virtual private network 7.48M Volume +100% Growth A service that allows users to connect to the internet through a secure, encrypted tunnel, protecting their online activities from being monitored. VPNs provide privacy and security by masking the user's IP address and encrypting all data sent and received, making it difficult for third parties to intercept or track online activities. This service is particularly beneficial for individuals seeking to protect sensitive data, bypass geographic restrictions, and enhance online privacy and anonymity. Track Topic" [ref=f1095e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/virtual-private-network
+                    - link "Virtual private network 7.48M Volume +100% Growth A service that allows users to connect to the internet through a secure, encrypted tunnel, protecting their online activities from being monitored. VPNs provide privacy and security by masking the user's IP address and encrypting all data sent and received, making it difficult for third parties to intercept or track online activities. This service is particularly beneficial for individuals seeking to protect sensitive data, bypass geographic restrictions, and enhance online privacy and anonymity. Track Topic" [ref=f1095e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/virtual-private-network
+                      - generic [ref=f1095e630]:
+                        - generic [ref=f1095e631]:
+                          - generic [ref=f1095e633]: Virtual private network
+                          - generic [ref=f1095e636]:
+                            - generic [ref=f1095e637]:
+                              - generic [ref=f1095e638]: 7.48M
+                              - generic [ref=f1095e639]: Volume
+                            - generic [ref=f1095e640]:
+                              - generic [ref=f1095e641]: +100%
+                              - generic [ref=f1095e642]: Growth
+                        - generic [ref=f1095e646]:
+                          - generic [ref=f1095e647]: A service that allows users to connect to the internet through a secure, encrypted tunnel, protecting their online activities from being monitored. VPNs provide privacy and security by masking the user's IP address and encrypting all data sent and received, making it difficult for third parties to intercept or track online activities. This service is particularly beneficial for individuals seeking to protect sensitive data, bypass geographic restrictions, and enhance online privacy and anonymity.
+                          - generic [ref=f1095e651]: Track Topic
+                - generic [ref=f1095e653]:
+                  - link [ref=f1095e654] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f1095e655]
+                  - link "1" [ref=f1095e657] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-regular-topics-by-discovered-date?brands=false
+                  - link "2" [ref=f1095e658] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-regular-topics-by-discovered-date?page=2&brands=false
+                  - generic [ref=f1095e659] [cursor=pointer]: "3"
+              - contentinfo [ref=f1095e660]:
+                - paragraph [ref=f1095e661]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1094e39]:
+          - list "유용한 링크" [ref=f1094e41]:
+            - listitem [ref=f1094e42]:
+              - link "쿠키 설정" [ref=f1094e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1094e44]:
+              - link "법률 정보" [ref=f1094e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1094e46]:
+              - link "문의하기" [ref=f1094e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1094e48] [cursor=pointer]
+        - contentinfo [ref=f1094e53]:
+          - generic [ref=f1094e54]:
+            - generic [ref=f1094e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1094e56]
+              - paragraph [ref=f1094e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1094e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1094e59]:
+              - generic [ref=f1094e60]:
+                - paragraph [ref=f1094e61]: Semrush
+                - list [ref=f1094e62]:
+                  - listitem [ref=f1094e63]:
+                    - link "Semrush One" [ref=f1094e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1094e65]:
+                    - link "기능" [ref=f1094e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1094e67]:
+                    - link "가격" [ref=f1094e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1094e69]:
+                    - link "Semrush 비교" [ref=f1094e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1094e71]:
+                    - link "성공사례" [ref=f1094e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1094e73]:
+                    - link "통계 자료 및 수치" [ref=f1094e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1094e75]:
+                    - link "제휴 프로그램" [ref=f1094e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1094e77]:
+                - paragraph [ref=f1094e78]: 추가 도구
+                - list [ref=f1094e79]:
+                  - listitem [ref=f1094e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1094e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1094e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1094e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1094e84]:
+                    - link "엔터프라이즈 SI" [ref=f1094e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1094e86]:
+                    - link "Insights24" [ref=f1094e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1094e88]:
+                    - link "Mfour" [ref=f1094e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1094e90]:
+                    - link "App Center" [ref=f1094e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1094e92]:
+                    - link "상위 웹사이트" [ref=f1094e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1094e94]:
+                    - link "무료 도구" [ref=f1094e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1094e96]:
+                    - link "Sensor" [ref=f1094e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1094e98]:
+                - paragraph [ref=f1094e99]: 회사
+                - list [ref=f1094e100]:
+                  - listitem [ref=f1094e101]:
+                    - link "회사 정보" [ref=f1094e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1094e103]:
+                    - link "뉴스" [ref=f1094e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1094e105]:
+                    - link "지원 가능 직무" [ref=f1094e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1094e107]:
+                    - link "파트너" [ref=f1094e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1094e109]:
+                    - link "Semrush Select" [ref=f1094e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1094e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1094e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1094e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1094e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1094e115]:
+                    - link "문의하기" [ref=f1094e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1094e117]:
+                - generic [ref=f1094e118]:
+                  - paragraph [ref=f1094e119]: 지원
+                  - list [ref=f1094e120]:
+                    - listitem [ref=f1094e121]:
+                      - link "지식 베이스" [ref=f1094e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1094e123]:
+                      - link "아카데미" [ref=f1094e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1094e125]:
+                      - link "Semrush API" [ref=f1094e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1094e127]:
+                  - paragraph [ref=f1094e128]: 업계 뉴스
+                  - list [ref=f1094e129]:
+                    - listitem [ref=f1094e130]:
+                      - link "Semrush 블로그" [ref=f1094e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1094e132]:
+                      - link "웨비나" [ref=f1094e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1094e134]:
+                      - link "앰배서더 프로그램" [ref=f1094e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1094e136]:
+              - list [ref=f1094e137]:
+                - listitem [ref=f1094e138]:
+                  - link "Semrush linkedin" [ref=f1094e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1094e140]:
+                  - link "Semrush instagram" [ref=f1094e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1094e142]:
+                  - link "Semrush tiktok" [ref=f1094e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1094e144]:
+                  - link "Semrush youtube" [ref=f1094e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1094e146]:
+                  - link "Semrush facebook" [ref=f1094e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1094e148]:
+                  - link "Semrush twitter" [ref=f1094e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1094e150]:
+                - link "Adobe" [ref=f1094e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1094e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1094e154]:
+              - listitem [ref=f1094e155]:
+                - link "개인정보처리방침" [ref=f1094e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1094e157]:
+                - link "서비스 약관" [ref=f1094e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1094e159]:
+                - link "쿠키 설정" [ref=f1094e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1094e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1094e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1094e165] [cursor=pointer]:
+    - img [ref=f1094e167]
+    - generic:
+      - img

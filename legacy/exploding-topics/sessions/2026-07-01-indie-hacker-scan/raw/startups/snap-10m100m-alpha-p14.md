@@ -1,0 +1,1067 @@
+- generic [active] [ref=f2971e1]:
+  - generic [ref=f2971e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2971e4]
+    - generic [ref=f2971e5]:
+      - main [ref=f2971e6]:
+        - generic [ref=f2971e8]:
+          - generic [ref=f2971e10]:
+            - generic [ref=f2971e11]:
+              - link "Go to Semrush home" [ref=f2971e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2971e13]
+              - navigation [ref=f2971e15]:
+                - link "My apps" [ref=f2971e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2971e18]: My apps
+                - link "Store" [ref=f2971e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2971e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2971e22]:
+              - link "Exploding Topics" [ref=f2971e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2971e25]: Exploding Topics
+            - generic [ref=f2971e26]:
+              - link "User manual" [ref=f2971e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2971e28]:
+                  - img
+                  - generic [ref=f2971e29]: User manual
+              - button "Send feedback" [ref=f2971e30] [cursor=pointer]:
+                - generic [ref=f2971e31]:
+                  - img
+                  - generic [ref=f2971e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2971e33] [cursor=pointer]:
+                - img [ref=f2971e35]
+          - iframe [ref=f2971e38]:
+            - generic [ref=f2972e81]:
+              - generic [ref=f2972e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2972e83]:
+                  - link [ref=f2972e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2972e85]
+                  - link "Dashboard" [ref=f2972e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2972e105]
+                    - generic [ref=f2972e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2972e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2972e112]
+                    - generic [ref=f2972e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2972e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2972e123]
+                    - generic [ref=f2972e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2972e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2972e131]
+                    - generic [ref=f2972e135]: TikTok Insights
+                    - generic [ref=f2972e136]: BETA
+                  - link "Trend Analysis" [ref=f2972e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2972e139]
+                    - generic [ref=f2972e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2972e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2972e146]
+                    - generic [ref=f2972e149]: Trending Startups
+                    - img [ref=f2972e150]
+                  - link "Trending Products" [ref=f2972e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2972e154]
+                    - generic [ref=f2972e161]: Trending Products
+                  - link "Meta Trends" [ref=f2972e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2972e164]
+                    - generic [ref=f2972e168]: Meta Trends
+                  - link "Reports Library" [ref=f2972e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2972e171]
+                    - generic [ref=f2972e178]: Reports Library
+                  - link "API Access" [ref=f2972e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2972e181]
+                    - generic [ref=f2972e185]: API Access
+              - generic [ref=f2972e186]:
+                - generic [ref=f2972e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f2972e189] [cursor=pointer]:
+                    - img [ref=f2972e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f2972e196]:
+                  - generic [ref=f2972e197]:
+                    - generic [ref=f2972e198]: TIMEFRAME
+                    - generic [ref=f2972e200] [cursor=pointer]:
+                      - generic [ref=f2972e201]: 5 years
+                      - img [ref=f2972e202]
+                  - generic [ref=f2972e204]:
+                    - generic [ref=f2972e205]: category
+                    - generic [ref=f2972e207] [cursor=pointer]:
+                      - generic [ref=f2972e208]: All
+                      - img [ref=f2972e209]
+                  - generic [ref=f2972e211]:
+                    - generic [ref=f2972e212]: Growth
+                    - generic [ref=f2972e214] [cursor=pointer]:
+                      - generic [ref=f2972e215]: all
+                      - img [ref=f2972e216]
+                  - generic [ref=f2972e218]:
+                    - generic [ref=f2972e219]: Volume
+                    - generic [ref=f2972e221] [cursor=pointer]:
+                      - generic [ref=f2972e222]: all
+                      - img [ref=f2972e223]
+                  - generic [ref=f2972e225]:
+                    - generic [ref=f2972e226]: TOTAL FUNDING
+                    - generic [ref=f2972e228] [cursor=pointer]:
+                      - generic [ref=f2972e229]: $10M - $100M
+                      - img [ref=f2972e230]
+                  - generic [ref=f2972e232]:
+                    - generic [ref=f2972e233]: LATEST ROUND
+                    - generic [ref=f2972e235] [cursor=pointer]:
+                      - generic [ref=f2972e236]: all
+                      - img [ref=f2972e237]
+                  - generic [ref=f2972e239]:
+                    - generic [ref=f2972e240]: NO. EMPLOYEES
+                    - generic [ref=f2972e242] [cursor=pointer]:
+                      - generic [ref=f2972e243]: all
+                      - img [ref=f2972e244]
+                  - generic [ref=f2972e246]:
+                    - generic [ref=f2972e247]: LOCATION
+                    - generic [ref=f2972e249] [cursor=pointer]:
+                      - generic [ref=f2972e250]: all
+                      - img [ref=f2972e251]
+                - generic [ref=f2972e253]:
+                  - table [ref=f2972e254] [cursor=pointer]:
+                    - rowgroup [ref=f2972e255]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f2972e256]:
+                        - columnheader "Company Name" [ref=f2972e257]:
+                          - generic [ref=f2972e258]:
+                            - generic [ref=f2972e260]: Company Name
+                            - img [ref=f2972e262]
+                        - columnheader "Growth" [ref=f2972e264]:
+                          - generic [ref=f2972e265]:
+                            - generic [ref=f2972e267]: Growth
+                            - img [ref=f2972e270]
+                            - img [ref=f2972e273]
+                        - columnheader "Volume" [ref=f2972e275]:
+                          - generic [ref=f2972e276]:
+                            - generic [ref=f2972e278]: Volume
+                            - img [ref=f2972e281]
+                            - img [ref=f2972e284]
+                        - columnheader "Total Funding" [ref=f2972e286]:
+                          - generic [ref=f2972e287]:
+                            - generic [ref=f2972e289]: Total Funding
+                            - img [ref=f2972e291]
+                        - columnheader "Latest Round" [ref=f2972e293]:
+                          - generic [ref=f2972e294]:
+                            - generic [ref=f2972e296]: Latest Round
+                            - img [ref=f2972e298]
+                        - columnheader "No. Employees" [ref=f2972e300]:
+                          - generic [ref=f2972e301]:
+                            - generic [ref=f2972e303]: No. Employees
+                            - img [ref=f2972e305]
+                        - columnheader "Categories" [ref=f2972e307]
+                    - rowgroup [ref=f2972e308]:
+                      - row "Legit Security Legit Security is a company specializing in Application Security Posture Management (ASPM). Their platform enhances vulnerability management, asset discovery, and secures developer environments throughout the Software Development Life Cycle (SDLC), differentiating itself by providing comprehensive security solutions tailored for modern development practices. The primary target demographic includes organizations and enterprises seeking to bolster their application security and protect their software development processes from potential threats. +200% 880 $73.5M Series B 51-100 Business Technology Cybersecurity" [ref=f2972e309]:
+                        - cell "Legit Security Legit Security is a company specializing in Application Security Posture Management (ASPM). Their platform enhances vulnerability management, asset discovery, and secures developer environments throughout the Software Development Life Cycle (SDLC), differentiating itself by providing comprehensive security solutions tailored for modern development practices. The primary target demographic includes organizations and enterprises seeking to bolster their application security and protect their software development processes from potential threats." [ref=f2972e310]:
+                          - generic [ref=f2972e311]:
+                            - img [ref=f2972e313]
+                            - generic [ref=f2972e314]:
+                              - generic [ref=f2972e315]: Legit Security
+                              - generic [ref=f2972e316]: Legit Security is a company specializing in Application Security Posture Management (ASPM). Their platform enhances vulnerability management, asset discovery, and secures developer environments throughout the Software Development Life Cycle (SDLC), differentiating itself by providing comprehensive security solutions tailored for modern development practices. The primary target demographic includes organizations and enterprises seeking to bolster their application security and protect their software development processes from potential threats.
+                        - cell "+200%" [ref=f2972e317]:
+                          - generic [ref=f2972e319]: +200%
+                        - cell "880" [ref=f2972e322]:
+                          - generic [ref=f2972e323]: "880"
+                        - cell "$73.5M" [ref=f2972e324]:
+                          - generic [ref=f2972e325]: $73.5M
+                        - cell "Series B" [ref=f2972e326]:
+                          - generic [ref=f2972e327]: Series B
+                        - cell "51-100" [ref=f2972e328]:
+                          - generic [ref=f2972e329]: 51-100
+                        - cell "Business Technology Cybersecurity" [ref=f2972e330]:
+                          - generic [ref=f2972e331]:
+                            - text: Business
+                            - text: Technology
+                            - text: Cybersecurity
+                          - link [ref=f2972e332]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/legit-security
+                      - row "Lens protocol Decentralized social graph built on the Polygon blockchain, utilizing NFTs and smart contracts. Lens Protocol offers a permissionless and composable framework, enabling the creation of social media platforms within the Web3 space, differentiating itself by leveraging blockchain technology for enhanced security and user control. It primarily targets developers and entrepreneurs looking to build decentralized social media applications and users interested in Web3 social experiences. +4400% 1.9K $46M Undisclosed 101-250 Technology Blockchain Social Media" [ref=f2972e333]:
+                        - cell "Lens protocol Decentralized social graph built on the Polygon blockchain, utilizing NFTs and smart contracts. Lens Protocol offers a permissionless and composable framework, enabling the creation of social media platforms within the Web3 space, differentiating itself by leveraging blockchain technology for enhanced security and user control. It primarily targets developers and entrepreneurs looking to build decentralized social media applications and users interested in Web3 social experiences." [ref=f2972e334]:
+                          - generic [ref=f2972e335]:
+                            - img [ref=f2972e337]
+                            - generic [ref=f2972e338]:
+                              - generic [ref=f2972e339]: Lens protocol
+                              - generic [ref=f2972e340]: Decentralized social graph built on the Polygon blockchain, utilizing NFTs and smart contracts. Lens Protocol offers a permissionless and composable framework, enabling the creation of social media platforms within the Web3 space, differentiating itself by leveraging blockchain technology for enhanced security and user control. It primarily targets developers and entrepreneurs looking to build decentralized social media applications and users interested in Web3 social experiences.
+                        - cell "+4400%" [ref=f2972e341]:
+                          - generic [ref=f2972e343]: +4400%
+                        - cell "1.9K" [ref=f2972e346]:
+                          - generic [ref=f2972e347]: 1.9K
+                        - cell "$46M" [ref=f2972e348]:
+                          - generic [ref=f2972e349]: $46M
+                        - cell "Undisclosed" [ref=f2972e350]:
+                          - generic [ref=f2972e351]: Undisclosed
+                        - cell "101-250" [ref=f2972e352]:
+                          - generic [ref=f2972e353]: 101-250
+                        - cell "Technology Blockchain Social Media" [ref=f2972e354]:
+                          - generic [ref=f2972e355]:
+                            - text: Technology
+                            - text: Blockchain
+                            - text: Social Media
+                          - link [ref=f2972e356]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lens-protocol
+                      - row "Lesser Evil Snacks An American snack company founded in 2004, Lesser Evil Snacks produces a variety of packaged snack products, including pre-popped popcorn and extruded snacks. The company differentiates itself by promoting its products as healthy alternatives, focusing on clean ingredients and guilt-free snacking. Lesser Evil Snacks primarily targets health-conscious consumers looking for tasty yet nutritious snack options. +314% 8.1K $14.3M Series A 101-250 Business Food & Beverage Ecommerce" [ref=f2972e357]:
+                        - cell "Lesser Evil Snacks An American snack company founded in 2004, Lesser Evil Snacks produces a variety of packaged snack products, including pre-popped popcorn and extruded snacks. The company differentiates itself by promoting its products as healthy alternatives, focusing on clean ingredients and guilt-free snacking. Lesser Evil Snacks primarily targets health-conscious consumers looking for tasty yet nutritious snack options." [ref=f2972e358]:
+                          - generic [ref=f2972e359]:
+                            - img [ref=f2972e361]
+                            - generic [ref=f2972e362]:
+                              - generic [ref=f2972e363]: Lesser Evil Snacks
+                              - generic [ref=f2972e364]: An American snack company founded in 2004, Lesser Evil Snacks produces a variety of packaged snack products, including pre-popped popcorn and extruded snacks. The company differentiates itself by promoting its products as healthy alternatives, focusing on clean ingredients and guilt-free snacking. Lesser Evil Snacks primarily targets health-conscious consumers looking for tasty yet nutritious snack options.
+                        - cell "+314%" [ref=f2972e365]:
+                          - generic [ref=f2972e367]: +314%
+                        - cell "8.1K" [ref=f2972e370]:
+                          - generic [ref=f2972e371]: 8.1K
+                        - cell "$14.3M" [ref=f2972e372]:
+                          - generic [ref=f2972e373]: $14.3M
+                        - cell "Series A" [ref=f2972e374]:
+                          - generic [ref=f2972e375]: Series A
+                        - cell "101-250" [ref=f2972e376]:
+                          - generic [ref=f2972e377]: 101-250
+                        - cell "Business Food & Beverage Ecommerce" [ref=f2972e378]:
+                          - generic [ref=f2972e379]:
+                            - text: Business
+                            - text: Food & Beverage
+                            - text: Ecommerce
+                          - link [ref=f2972e380]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lesser-evil-snacks
+                      - row "Level AI Conversational intelligence and customer experience platform that combines human and machine intelligence to provide real-time insights. It aims to empower customer service agents and transform the customer service experience by enhancing performance and customer satisfaction, differentiating itself through advanced AI-driven analytics and real-time feedback. Level AI primarily targets customer service teams and organizations looking to improve their customer support operations and overall customer satisfaction. +5800% 9.9K $74.4M - 101-250 Business Technology Artificial Intelligence" [ref=f2972e381]:
+                        - cell "Level AI Conversational intelligence and customer experience platform that combines human and machine intelligence to provide real-time insights. It aims to empower customer service agents and transform the customer service experience by enhancing performance and customer satisfaction, differentiating itself through advanced AI-driven analytics and real-time feedback. Level AI primarily targets customer service teams and organizations looking to improve their customer support operations and overall customer satisfaction." [ref=f2972e382]:
+                          - generic [ref=f2972e383]:
+                            - img [ref=f2972e385]
+                            - generic [ref=f2972e386]:
+                              - generic [ref=f2972e387]: Level AI
+                              - generic [ref=f2972e388]: Conversational intelligence and customer experience platform that combines human and machine intelligence to provide real-time insights. It aims to empower customer service agents and transform the customer service experience by enhancing performance and customer satisfaction, differentiating itself through advanced AI-driven analytics and real-time feedback. Level AI primarily targets customer service teams and organizations looking to improve their customer support operations and overall customer satisfaction.
+                        - cell "+5800%" [ref=f2972e389]:
+                          - generic [ref=f2972e391]: +5800%
+                        - cell "9.9K" [ref=f2972e394]:
+                          - generic [ref=f2972e395]: 9.9K
+                        - cell "$74.4M" [ref=f2972e396]:
+                          - generic [ref=f2972e397]: $74.4M
+                        - cell "-" [ref=f2972e398]:
+                          - generic [ref=f2972e399]: "-"
+                        - cell "101-250" [ref=f2972e400]:
+                          - generic [ref=f2972e401]: 101-250
+                        - cell "Business Technology Artificial Intelligence" [ref=f2972e402]:
+                          - generic [ref=f2972e403]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2972e404]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/level-ai
+                      - row "Levels health Company that offers real-time metabolic data through devices such as continuous glucose monitors (CGMs). These devices provide immediate feedback on how an individual's body responds to various foods and lifestyle choices, helping users optimize their diet and routines for personal health goals. Levels Health primarily targets health-conscious individuals looking to improve their metabolic health and make informed dietary and lifestyle decisions. +210% 6.6K $67M - 11-50 Business Technology Health & Wellness" [ref=f2972e405]:
+                        - cell "Levels health Company that offers real-time metabolic data through devices such as continuous glucose monitors (CGMs). These devices provide immediate feedback on how an individual's body responds to various foods and lifestyle choices, helping users optimize their diet and routines for personal health goals. Levels Health primarily targets health-conscious individuals looking to improve their metabolic health and make informed dietary and lifestyle decisions." [ref=f2972e406]:
+                          - generic [ref=f2972e407]:
+                            - img [ref=f2972e409]
+                            - generic [ref=f2972e410]:
+                              - generic [ref=f2972e411]: Levels health
+                              - generic [ref=f2972e412]: Company that offers real-time metabolic data through devices such as continuous glucose monitors (CGMs). These devices provide immediate feedback on how an individual's body responds to various foods and lifestyle choices, helping users optimize their diet and routines for personal health goals. Levels Health primarily targets health-conscious individuals looking to improve their metabolic health and make informed dietary and lifestyle decisions.
+                        - cell "+210%" [ref=f2972e413]:
+                          - generic [ref=f2972e415]: +210%
+                        - cell "6.6K" [ref=f2972e418]:
+                          - generic [ref=f2972e419]: 6.6K
+                        - cell "$67M" [ref=f2972e420]:
+                          - generic [ref=f2972e421]: $67M
+                        - cell "-" [ref=f2972e422]:
+                          - generic [ref=f2972e423]: "-"
+                        - cell "11-50" [ref=f2972e424]:
+                          - generic [ref=f2972e425]: 11-50
+                        - cell "Business Technology Health & Wellness" [ref=f2972e426]:
+                          - generic [ref=f2972e427]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2972e428]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/levels-health
+                      - row "Levity ai Software company based in Berlin, Germany, offering a no-code AI workflow automation platform. This platform enables non-technical users to create AI-powered workflow automations without the need for coding, thereby streamlining tasks such as sales, orders, and tracking to maximize efficiency. Levity AI primarily targets businesses looking to enhance operational efficiency through automated processes. +2100% 480 $10M Seed 11-50 Business Technology Software" [ref=f2972e429]:
+                        - cell "Levity ai Software company based in Berlin, Germany, offering a no-code AI workflow automation platform. This platform enables non-technical users to create AI-powered workflow automations without the need for coding, thereby streamlining tasks such as sales, orders, and tracking to maximize efficiency. Levity AI primarily targets businesses looking to enhance operational efficiency through automated processes." [ref=f2972e430]:
+                          - generic [ref=f2972e431]:
+                            - img [ref=f2972e433]
+                            - generic [ref=f2972e434]:
+                              - generic [ref=f2972e435]: Levity ai
+                              - generic [ref=f2972e436]: Software company based in Berlin, Germany, offering a no-code AI workflow automation platform. This platform enables non-technical users to create AI-powered workflow automations without the need for coding, thereby streamlining tasks such as sales, orders, and tracking to maximize efficiency. Levity AI primarily targets businesses looking to enhance operational efficiency through automated processes.
+                        - cell "+2100%" [ref=f2972e437]:
+                          - generic [ref=f2972e439]: +2100%
+                        - cell "480" [ref=f2972e442]:
+                          - generic [ref=f2972e443]: "480"
+                        - cell "$10M" [ref=f2972e444]:
+                          - generic [ref=f2972e445]: $10M
+                        - cell "Seed" [ref=f2972e446]:
+                          - generic [ref=f2972e447]: Seed
+                        - cell "11-50" [ref=f2972e448]:
+                          - generic [ref=f2972e449]: 11-50
+                        - cell "Business Technology Software" [ref=f2972e450]:
+                          - generic [ref=f2972e451]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2972e452]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/levity-ai
+                      - row "Lexly Leading legal tech company based in Scandinavia, pioneering in the legal technology sector. Lexly aims to make legal security accessible to everyone by offering various legal services and solutions, leveraging technology to simplify and democratize access to legal assistance. The primary target demographic includes individuals and businesses seeking affordable and accessible legal support. +73% 6.6K $33.9M Series B 51-100 Business Technology Software" [ref=f2972e453]:
+                        - cell "Lexly Leading legal tech company based in Scandinavia, pioneering in the legal technology sector. Lexly aims to make legal security accessible to everyone by offering various legal services and solutions, leveraging technology to simplify and democratize access to legal assistance. The primary target demographic includes individuals and businesses seeking affordable and accessible legal support." [ref=f2972e454]:
+                          - generic [ref=f2972e455]:
+                            - img [ref=f2972e457]
+                            - generic [ref=f2972e458]:
+                              - generic [ref=f2972e459]: Lexly
+                              - generic [ref=f2972e460]: Leading legal tech company based in Scandinavia, pioneering in the legal technology sector. Lexly aims to make legal security accessible to everyone by offering various legal services and solutions, leveraging technology to simplify and democratize access to legal assistance. The primary target demographic includes individuals and businesses seeking affordable and accessible legal support.
+                        - cell "+73%" [ref=f2972e461]:
+                          - generic [ref=f2972e463]: +73%
+                        - cell "6.6K" [ref=f2972e466]:
+                          - generic [ref=f2972e467]: 6.6K
+                        - cell "$33.9M" [ref=f2972e468]:
+                          - generic [ref=f2972e469]: $33.9M
+                        - cell "Series B" [ref=f2972e470]:
+                          - generic [ref=f2972e471]: Series B
+                        - cell "51-100" [ref=f2972e472]:
+                          - generic [ref=f2972e473]: 51-100
+                        - cell "Business Technology Software" [ref=f2972e474]:
+                          - generic [ref=f2972e475]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2972e476]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lexly
+                      - row "light ai Light AI is an artificial intelligence health-tech company developing smartphone-based diagnostic tools to distinguish between bacterial and viral infections at the point of care. Its patented platform applies AI algorithms to images of the throat (initially targeting Group A Streptococcus) and, in pre‑FDA validation, achieved 96–97% accuracy and a 100% negative predictive value, positioning it as a rapid, non-invasive alternative to traditional swab tests . The company, a public entity headquartered in Vancouver, BC, primarily serves healthcare professionals, clinicians, and patients in need of quick diagnostic support, with an upcoming consumer-facing wellness app planned for commercial release in Q3 2025 +8400% 9.9K $36.6M Public 11-50 Technology Health & Wellness Science" [ref=f2972e477]:
+                        - cell "light ai Light AI is an artificial intelligence health-tech company developing smartphone-based diagnostic tools to distinguish between bacterial and viral infections at the point of care. Its patented platform applies AI algorithms to images of the throat (initially targeting Group A Streptococcus) and, in pre‑FDA validation, achieved 96–97% accuracy and a 100% negative predictive value, positioning it as a rapid, non-invasive alternative to traditional swab tests . The company, a public entity headquartered in Vancouver, BC, primarily serves healthcare professionals, clinicians, and patients in need of quick diagnostic support, with an upcoming consumer-facing wellness app planned for commercial release in Q3 2025" [ref=f2972e478]:
+                          - generic [ref=f2972e479]:
+                            - img [ref=f2972e481]
+                            - generic [ref=f2972e482]:
+                              - generic [ref=f2972e483]: light ai
+                              - generic [ref=f2972e484]: Light AI is an artificial intelligence health-tech company developing smartphone-based diagnostic tools to distinguish between bacterial and viral infections at the point of care. Its patented platform applies AI algorithms to images of the throat (initially targeting Group A Streptococcus) and, in pre‑FDA validation, achieved 96–97% accuracy and a 100% negative predictive value, positioning it as a rapid, non-invasive alternative to traditional swab tests . The company, a public entity headquartered in Vancouver, BC, primarily serves healthcare professionals, clinicians, and patients in need of quick diagnostic support, with an upcoming consumer-facing wellness app planned for commercial release in Q3 2025
+                        - cell "+8400%" [ref=f2972e485]:
+                          - generic [ref=f2972e487]: +8400%
+                        - cell "9.9K" [ref=f2972e490]:
+                          - generic [ref=f2972e491]: 9.9K
+                        - cell "$36.6M" [ref=f2972e492]:
+                          - generic [ref=f2972e493]: $36.6M
+                        - cell "Public" [ref=f2972e494]:
+                          - generic [ref=f2972e495]: Public
+                        - cell "11-50" [ref=f2972e496]:
+                          - generic [ref=f2972e497]: 11-50
+                        - cell "Technology Health & Wellness Science" [ref=f2972e498]:
+                          - generic [ref=f2972e499]:
+                            - text: Technology
+                            - text: Health & Wellness
+                            - text: Science
+                          - link [ref=f2972e500]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/light-ai
+                      - row "Limitless AI Limitless AI offers a personalized AI tool designed to enhance productivity by recording, transcribing, and summarizing conversations, whether in meetings or everyday life. The platform supports various devices, including wearables like the Limitless Pendant, which captures and organizes spoken interactions seamlessly. It is targeted at professionals and individuals looking to improve memory, focus, and organization in their daily tasks. +7300% 5.4K $27.8M Series A 11-50 Technology Artificial Intelligence Software" [ref=f2972e501]:
+                        - cell "Limitless AI Limitless AI offers a personalized AI tool designed to enhance productivity by recording, transcribing, and summarizing conversations, whether in meetings or everyday life. The platform supports various devices, including wearables like the Limitless Pendant, which captures and organizes spoken interactions seamlessly. It is targeted at professionals and individuals looking to improve memory, focus, and organization in their daily tasks." [ref=f2972e502]:
+                          - generic [ref=f2972e503]:
+                            - img [ref=f2972e505]
+                            - generic [ref=f2972e506]:
+                              - generic [ref=f2972e507]: Limitless AI
+                              - generic [ref=f2972e508]: Limitless AI offers a personalized AI tool designed to enhance productivity by recording, transcribing, and summarizing conversations, whether in meetings or everyday life. The platform supports various devices, including wearables like the Limitless Pendant, which captures and organizes spoken interactions seamlessly. It is targeted at professionals and individuals looking to improve memory, focus, and organization in their daily tasks.
+                        - cell "+7300%" [ref=f2972e509]:
+                          - generic [ref=f2972e511]: +7300%
+                        - cell "5.4K" [ref=f2972e514]:
+                          - generic [ref=f2972e515]: 5.4K
+                        - cell "$27.8M" [ref=f2972e516]:
+                          - generic [ref=f2972e517]: $27.8M
+                        - cell "Series A" [ref=f2972e518]:
+                          - generic [ref=f2972e519]: Series A
+                        - cell "11-50" [ref=f2972e520]:
+                          - generic [ref=f2972e521]: 11-50
+                        - cell "Technology Artificial Intelligence Software" [ref=f2972e522]:
+                          - generic [ref=f2972e523]:
+                            - text: Technology
+                            - text: Artificial Intelligence
+                            - text: Software
+                          - link [ref=f2972e524]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/limitless-ai
+                      - row "linearity Linearity is a design software company focused on providing intuitive and powerful graphic design tools. Their flagship product, Linearity Curve, offers a vector-based design platform with real-time collaboration features, allowing users to create scalable graphics efficiently. Linearity targets creative professionals, including graphic designers and marketers, seeking an easy-to-use yet robust tool for digital illustration and branding. +100% 12.1K $32M Series A 51-100 Design Art Startup" [ref=f2972e525]:
+                        - cell "linearity Linearity is a design software company focused on providing intuitive and powerful graphic design tools. Their flagship product, Linearity Curve, offers a vector-based design platform with real-time collaboration features, allowing users to create scalable graphics efficiently. Linearity targets creative professionals, including graphic designers and marketers, seeking an easy-to-use yet robust tool for digital illustration and branding." [ref=f2972e526]:
+                          - generic [ref=f2972e527]:
+                            - img [ref=f2972e529]
+                            - generic [ref=f2972e530]:
+                              - generic [ref=f2972e531]: linearity
+                              - generic [ref=f2972e532]: Linearity is a design software company focused on providing intuitive and powerful graphic design tools. Their flagship product, Linearity Curve, offers a vector-based design platform with real-time collaboration features, allowing users to create scalable graphics efficiently. Linearity targets creative professionals, including graphic designers and marketers, seeking an easy-to-use yet robust tool for digital illustration and branding.
+                        - cell "+100%" [ref=f2972e533]:
+                          - generic [ref=f2972e535]: +100%
+                        - cell "12.1K" [ref=f2972e538]:
+                          - generic [ref=f2972e539]: 12.1K
+                        - cell "$32M" [ref=f2972e540]:
+                          - generic [ref=f2972e541]: $32M
+                        - cell "Series A" [ref=f2972e542]:
+                          - generic [ref=f2972e543]: Series A
+                        - cell "51-100" [ref=f2972e544]:
+                          - generic [ref=f2972e545]: 51-100
+                        - cell "Design Art Startup" [ref=f2972e546]:
+                          - generic [ref=f2972e547]:
+                            - text: Design
+                            - text: Art
+                            - text: Startup
+                          - link [ref=f2972e548]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/linearity
+                      - row "lineleap Mobile application that enables customers to purchase line-skip passes, drinks, cover charges, and event tickets at numerous nightlife venues across the United States. LineLeap differentiates itself by offering a convenient, all-in-one platform for accessing these services directly from users' phones, while also providing venues with tools to generate new revenue streams and market to their customers. The app primarily targets nightlife enthusiasts and venue operators looking to enhance their customer experience and operational efficiency. +700% 9.9K $30.7M Undisclosed 101-250 Business Technology Entertainment" [ref=f2972e549]:
+                        - cell "lineleap Mobile application that enables customers to purchase line-skip passes, drinks, cover charges, and event tickets at numerous nightlife venues across the United States. LineLeap differentiates itself by offering a convenient, all-in-one platform for accessing these services directly from users' phones, while also providing venues with tools to generate new revenue streams and market to their customers. The app primarily targets nightlife enthusiasts and venue operators looking to enhance their customer experience and operational efficiency." [ref=f2972e550]:
+                          - generic [ref=f2972e551]:
+                            - img [ref=f2972e553]
+                            - generic [ref=f2972e554]:
+                              - generic [ref=f2972e555]: lineleap
+                              - generic [ref=f2972e556]: Mobile application that enables customers to purchase line-skip passes, drinks, cover charges, and event tickets at numerous nightlife venues across the United States. LineLeap differentiates itself by offering a convenient, all-in-one platform for accessing these services directly from users' phones, while also providing venues with tools to generate new revenue streams and market to their customers. The app primarily targets nightlife enthusiasts and venue operators looking to enhance their customer experience and operational efficiency.
+                        - cell "+700%" [ref=f2972e557]:
+                          - generic [ref=f2972e559]: +700%
+                        - cell "9.9K" [ref=f2972e562]:
+                          - generic [ref=f2972e563]: 9.9K
+                        - cell "$30.7M" [ref=f2972e564]:
+                          - generic [ref=f2972e565]: $30.7M
+                        - cell "Undisclosed" [ref=f2972e566]:
+                          - generic [ref=f2972e567]: Undisclosed
+                        - cell "101-250" [ref=f2972e568]:
+                          - generic [ref=f2972e569]: 101-250
+                        - cell "Business Technology Entertainment" [ref=f2972e570]:
+                          - generic [ref=f2972e571]:
+                            - text: Business
+                            - text: Technology
+                            - text: Entertainment
+                          - link [ref=f2972e572]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lineleap
+                      - row "linkby Linkby Pty Ltd is a company founded in 2018 that specializes in turning content into sales by connecting high-quality content creators with premium advertisers. Utilizing a cost-per-click model, Linkby helps brands increase their visibility and fame by ensuring their content reaches a wider audience. The service is particularly beneficial for brands and advertisers looking to enhance their online presence and drive sales through effective content marketing strategies. +4000% 3.6K $21.2M Series B 51-100 Business Technology Software" [ref=f2972e573]:
+                        - cell "linkby Linkby Pty Ltd is a company founded in 2018 that specializes in turning content into sales by connecting high-quality content creators with premium advertisers. Utilizing a cost-per-click model, Linkby helps brands increase their visibility and fame by ensuring their content reaches a wider audience. The service is particularly beneficial for brands and advertisers looking to enhance their online presence and drive sales through effective content marketing strategies." [ref=f2972e574]:
+                          - generic [ref=f2972e575]:
+                            - img [ref=f2972e577]
+                            - generic [ref=f2972e578]:
+                              - generic [ref=f2972e579]: linkby
+                              - generic [ref=f2972e580]: Linkby Pty Ltd is a company founded in 2018 that specializes in turning content into sales by connecting high-quality content creators with premium advertisers. Utilizing a cost-per-click model, Linkby helps brands increase their visibility and fame by ensuring their content reaches a wider audience. The service is particularly beneficial for brands and advertisers looking to enhance their online presence and drive sales through effective content marketing strategies.
+                        - cell "+4000%" [ref=f2972e581]:
+                          - generic [ref=f2972e583]: +4000%
+                        - cell "3.6K" [ref=f2972e586]:
+                          - generic [ref=f2972e587]: 3.6K
+                        - cell "$21.2M" [ref=f2972e588]:
+                          - generic [ref=f2972e589]: $21.2M
+                        - cell "Series B" [ref=f2972e590]:
+                          - generic [ref=f2972e591]: Series B
+                        - cell "51-100" [ref=f2972e592]:
+                          - generic [ref=f2972e593]: 51-100
+                        - cell "Business Technology Software" [ref=f2972e594]:
+                          - generic [ref=f2972e595]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2972e596]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/linkby
+                      - row "Liquibase An open-source database schema change management tool designed to help developers and database administrators manage database schema changes in a controlled and automated manner. It offers features such as tracking, versioning, and deploying database schema changes through change logs and change sets, with support for rollback and integration with various CI/CD systems. Liquibase is particularly useful for teams looking to streamline their database change management processes and ensure consistency across different environments. +42% 27.1K $27M - 51-100 Technology Software Programming" [ref=f2972e597]:
+                        - cell "Liquibase An open-source database schema change management tool designed to help developers and database administrators manage database schema changes in a controlled and automated manner. It offers features such as tracking, versioning, and deploying database schema changes through change logs and change sets, with support for rollback and integration with various CI/CD systems. Liquibase is particularly useful for teams looking to streamline their database change management processes and ensure consistency across different environments." [ref=f2972e598]:
+                          - generic [ref=f2972e599]:
+                            - img [ref=f2972e601]
+                            - generic [ref=f2972e602]:
+                              - generic [ref=f2972e603]: Liquibase
+                              - generic [ref=f2972e604]: An open-source database schema change management tool designed to help developers and database administrators manage database schema changes in a controlled and automated manner. It offers features such as tracking, versioning, and deploying database schema changes through change logs and change sets, with support for rollback and integration with various CI/CD systems. Liquibase is particularly useful for teams looking to streamline their database change management processes and ensure consistency across different environments.
+                        - cell "+42%" [ref=f2972e605]:
+                          - generic [ref=f2972e607]: +42%
+                        - cell "27.1K" [ref=f2972e610]:
+                          - generic [ref=f2972e611]: 27.1K
+                        - cell "$27M" [ref=f2972e612]:
+                          - generic [ref=f2972e613]: $27M
+                        - cell "-" [ref=f2972e614]:
+                          - generic [ref=f2972e615]: "-"
+                        - cell "51-100" [ref=f2972e616]:
+                          - generic [ref=f2972e617]: 51-100
+                        - cell "Technology Software Programming" [ref=f2972e618]:
+                          - generic [ref=f2972e619]:
+                            - text: Technology
+                            - text: Software
+                            - text: Programming
+                          - link [ref=f2972e620]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/liquibase
+                      - row "Liquid wind Company specializing in developing commercial-scale electrofuel facilities that convert carbon dioxide emissions and green hydrogen into green methanol. Liquid Wind differentiates itself by designing, financing, building, and managing plants that produce carbon-neutral fuel, contributing to the reduction of greenhouse gas emissions and promoting sustainable energy solutions. The company's target demographic includes industries and businesses seeking sustainable and carbon-neutral fuel alternatives to reduce their environmental impact. +250% 1K $87.7M Grant 101-250 Business Technology Industry" [ref=f2972e621]:
+                        - cell "Liquid wind Company specializing in developing commercial-scale electrofuel facilities that convert carbon dioxide emissions and green hydrogen into green methanol. Liquid Wind differentiates itself by designing, financing, building, and managing plants that produce carbon-neutral fuel, contributing to the reduction of greenhouse gas emissions and promoting sustainable energy solutions. The company's target demographic includes industries and businesses seeking sustainable and carbon-neutral fuel alternatives to reduce their environmental impact." [ref=f2972e622]:
+                          - generic [ref=f2972e623]:
+                            - img [ref=f2972e625]
+                            - generic [ref=f2972e626]:
+                              - generic [ref=f2972e627]: Liquid wind
+                              - generic [ref=f2972e628]: Company specializing in developing commercial-scale electrofuel facilities that convert carbon dioxide emissions and green hydrogen into green methanol. Liquid Wind differentiates itself by designing, financing, building, and managing plants that produce carbon-neutral fuel, contributing to the reduction of greenhouse gas emissions and promoting sustainable energy solutions. The company's target demographic includes industries and businesses seeking sustainable and carbon-neutral fuel alternatives to reduce their environmental impact.
+                        - cell "+250%" [ref=f2972e629]:
+                          - generic [ref=f2972e631]: +250%
+                        - cell "1K" [ref=f2972e634]:
+                          - generic [ref=f2972e635]: 1K
+                        - cell "$87.7M" [ref=f2972e636]:
+                          - generic [ref=f2972e637]: $87.7M
+                        - cell "Grant" [ref=f2972e638]:
+                          - generic [ref=f2972e639]: Grant
+                        - cell "101-250" [ref=f2972e640]:
+                          - generic [ref=f2972e641]: 101-250
+                        - cell "Business Technology Industry" [ref=f2972e642]:
+                          - generic [ref=f2972e643]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2972e644]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/liquid-wind
+                      - row "localstack Tool that provides a local testing and development environment for AWS cloud services. It allows developers to simulate AWS services on their local machine using Docker, which can be useful for development, testing, and integration purposes without incurring costs or needing an internet connection. LocalStack is primarily targeted at developers and teams looking to speed up the development process and facilitate offline development. +200% 33.1K $28.2M Series A 51-100 Technology Software Artificial Intelligence" [ref=f2972e645]:
+                        - cell "localstack Tool that provides a local testing and development environment for AWS cloud services. It allows developers to simulate AWS services on their local machine using Docker, which can be useful for development, testing, and integration purposes without incurring costs or needing an internet connection. LocalStack is primarily targeted at developers and teams looking to speed up the development process and facilitate offline development." [ref=f2972e646]:
+                          - generic [ref=f2972e647]:
+                            - img [ref=f2972e649]
+                            - generic [ref=f2972e650]:
+                              - generic [ref=f2972e651]: localstack
+                              - generic [ref=f2972e652]: Tool that provides a local testing and development environment for AWS cloud services. It allows developers to simulate AWS services on their local machine using Docker, which can be useful for development, testing, and integration purposes without incurring costs or needing an internet connection. LocalStack is primarily targeted at developers and teams looking to speed up the development process and facilitate offline development.
+                        - cell "+200%" [ref=f2972e653]:
+                          - generic [ref=f2972e655]: +200%
+                        - cell "33.1K" [ref=f2972e658]:
+                          - generic [ref=f2972e659]: 33.1K
+                        - cell "$28.2M" [ref=f2972e660]:
+                          - generic [ref=f2972e661]: $28.2M
+                        - cell "Series A" [ref=f2972e662]:
+                          - generic [ref=f2972e663]: Series A
+                        - cell "51-100" [ref=f2972e664]:
+                          - generic [ref=f2972e665]: 51-100
+                        - cell "Technology Software Artificial Intelligence" [ref=f2972e666]:
+                          - generic [ref=f2972e667]:
+                            - text: Technology
+                            - text: Software
+                            - text: Artificial Intelligence
+                          - link [ref=f2972e668]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/localstack
+                      - row "Logically ai Logically is a British technology company specializing in combating misinformation and disinformation through a combination of advanced artificial intelligence and human expertise. Founded in 2017 by Lyric Jain, the company operates from offices in the UK, US, and India, offering services such as threat intelligence, fact-checking, and content verification. Logically's solutions are utilized by governments, enterprises, and digital platforms aiming to maintain resilience, protect credibility, and engage effectively with their audiences. +4300% 4.4K $36.7M Series A 101-250 Business Technology Artificial Intelligence" [ref=f2972e669]:
+                        - cell "Logically ai Logically is a British technology company specializing in combating misinformation and disinformation through a combination of advanced artificial intelligence and human expertise. Founded in 2017 by Lyric Jain, the company operates from offices in the UK, US, and India, offering services such as threat intelligence, fact-checking, and content verification. Logically's solutions are utilized by governments, enterprises, and digital platforms aiming to maintain resilience, protect credibility, and engage effectively with their audiences." [ref=f2972e670]:
+                          - generic [ref=f2972e671]:
+                            - img [ref=f2972e673]
+                            - generic [ref=f2972e674]:
+                              - generic [ref=f2972e675]: Logically ai
+                              - generic [ref=f2972e676]: Logically is a British technology company specializing in combating misinformation and disinformation through a combination of advanced artificial intelligence and human expertise. Founded in 2017 by Lyric Jain, the company operates from offices in the UK, US, and India, offering services such as threat intelligence, fact-checking, and content verification. Logically's solutions are utilized by governments, enterprises, and digital platforms aiming to maintain resilience, protect credibility, and engage effectively with their audiences.
+                        - cell "+4300%" [ref=f2972e677]:
+                          - generic [ref=f2972e679]: +4300%
+                        - cell "4.4K" [ref=f2972e682]:
+                          - generic [ref=f2972e683]: 4.4K
+                        - cell "$36.7M" [ref=f2972e684]:
+                          - generic [ref=f2972e685]: $36.7M
+                        - cell "Series A" [ref=f2972e686]:
+                          - generic [ref=f2972e687]: Series A
+                        - cell "101-250" [ref=f2972e688]:
+                          - generic [ref=f2972e689]: 101-250
+                        - cell "Business Technology Artificial Intelligence" [ref=f2972e690]:
+                          - generic [ref=f2972e691]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2972e692]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/logically-ai-2bnNhbnn
+                      - row "LogRocket Tool designed to help developers understand user engagement and behavior on websites and mobile apps. It offers features such as session replay, performance monitoring, error tracking, user experience analytics, and integration with other tools, providing comprehensive insights into user interactions and application performance. LogRocket is particularly useful for developers and product teams aiming to enhance user experience and troubleshoot issues effectively. +175% 9.9K $55M Series C 251-500 Business Technology Software" [ref=f2972e693]:
+                        - cell "LogRocket Tool designed to help developers understand user engagement and behavior on websites and mobile apps. It offers features such as session replay, performance monitoring, error tracking, user experience analytics, and integration with other tools, providing comprehensive insights into user interactions and application performance. LogRocket is particularly useful for developers and product teams aiming to enhance user experience and troubleshoot issues effectively." [ref=f2972e694]:
+                          - generic [ref=f2972e695]:
+                            - img [ref=f2972e697]
+                            - generic [ref=f2972e698]:
+                              - generic [ref=f2972e699]: LogRocket
+                              - generic [ref=f2972e700]: Tool designed to help developers understand user engagement and behavior on websites and mobile apps. It offers features such as session replay, performance monitoring, error tracking, user experience analytics, and integration with other tools, providing comprehensive insights into user interactions and application performance. LogRocket is particularly useful for developers and product teams aiming to enhance user experience and troubleshoot issues effectively.
+                        - cell "+175%" [ref=f2972e701]:
+                          - generic [ref=f2972e703]: +175%
+                        - cell "9.9K" [ref=f2972e706]:
+                          - generic [ref=f2972e707]: 9.9K
+                        - cell "$55M" [ref=f2972e708]:
+                          - generic [ref=f2972e709]: $55M
+                        - cell "Series C" [ref=f2972e710]:
+                          - generic [ref=f2972e711]: Series C
+                        - cell "251-500" [ref=f2972e712]:
+                          - generic [ref=f2972e713]: 251-500
+                        - cell "Business Technology Software" [ref=f2972e714]:
+                          - generic [ref=f2972e715]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2972e716]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/logrocket
+                      - row "Lokalise Cloud-based localization and translation management system designed for agile teams. It offers features such as centralized translation management, automated workflows, real-time collaboration, quality assurance tools, extensive API and SDK support, in-context editing, custom workflows, and robust reporting and analytics, which help streamline the localization process and improve translation accuracy. Lokalise is primarily targeted at businesses and development teams seeking efficient and accurate localization solutions to enhance their global reach. +217% 12.1K $56M Series B 251-500 Business Technology Software" [ref=f2972e717]:
+                        - cell "Lokalise Cloud-based localization and translation management system designed for agile teams. It offers features such as centralized translation management, automated workflows, real-time collaboration, quality assurance tools, extensive API and SDK support, in-context editing, custom workflows, and robust reporting and analytics, which help streamline the localization process and improve translation accuracy. Lokalise is primarily targeted at businesses and development teams seeking efficient and accurate localization solutions to enhance their global reach." [ref=f2972e718]:
+                          - generic [ref=f2972e719]:
+                            - img [ref=f2972e721]
+                            - generic [ref=f2972e722]:
+                              - generic [ref=f2972e723]: Lokalise
+                              - generic [ref=f2972e724]: Cloud-based localization and translation management system designed for agile teams. It offers features such as centralized translation management, automated workflows, real-time collaboration, quality assurance tools, extensive API and SDK support, in-context editing, custom workflows, and robust reporting and analytics, which help streamline the localization process and improve translation accuracy. Lokalise is primarily targeted at businesses and development teams seeking efficient and accurate localization solutions to enhance their global reach.
+                        - cell "+217%" [ref=f2972e725]:
+                          - generic [ref=f2972e727]: +217%
+                        - cell "12.1K" [ref=f2972e730]:
+                          - generic [ref=f2972e731]: 12.1K
+                        - cell "$56M" [ref=f2972e732]:
+                          - generic [ref=f2972e733]: $56M
+                        - cell "Series B" [ref=f2972e734]:
+                          - generic [ref=f2972e735]: Series B
+                        - cell "251-500" [ref=f2972e736]:
+                          - generic [ref=f2972e737]: 251-500
+                        - cell "Business Technology Software" [ref=f2972e738]:
+                          - generic [ref=f2972e739]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2972e740]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lokalise
+                      - row "Losant A Cincinnati, Ohio-based company that provides enterprise-level IoT software for application enablement. Founded in October 2015, it offers an easy-to-use and powerful Enterprise IoT Platform designed to help teams quickly build real-time connected solutions, differentiating itself with its user-friendly interface and robust capabilities. The primary target demographic includes businesses and organizations looking to implement IoT solutions efficiently and effectively. +63% 720 $19.5M Debt Financing 11-50 Business Technology Software" [ref=f2972e741]:
+                        - cell "Losant A Cincinnati, Ohio-based company that provides enterprise-level IoT software for application enablement. Founded in October 2015, it offers an easy-to-use and powerful Enterprise IoT Platform designed to help teams quickly build real-time connected solutions, differentiating itself with its user-friendly interface and robust capabilities. The primary target demographic includes businesses and organizations looking to implement IoT solutions efficiently and effectively." [ref=f2972e742]:
+                          - generic [ref=f2972e743]:
+                            - img [ref=f2972e745]
+                            - generic [ref=f2972e746]:
+                              - generic [ref=f2972e747]: Losant
+                              - generic [ref=f2972e748]: A Cincinnati, Ohio-based company that provides enterprise-level IoT software for application enablement. Founded in October 2015, it offers an easy-to-use and powerful Enterprise IoT Platform designed to help teams quickly build real-time connected solutions, differentiating itself with its user-friendly interface and robust capabilities. The primary target demographic includes businesses and organizations looking to implement IoT solutions efficiently and effectively.
+                        - cell "+63%" [ref=f2972e749]:
+                          - generic [ref=f2972e751]: +63%
+                        - cell "720" [ref=f2972e754]:
+                          - generic [ref=f2972e755]: "720"
+                        - cell "$19.5M" [ref=f2972e756]:
+                          - generic [ref=f2972e757]: $19.5M
+                        - cell "Debt Financing" [ref=f2972e758]:
+                          - generic [ref=f2972e759]: Debt Financing
+                        - cell "11-50" [ref=f2972e760]:
+                          - generic [ref=f2972e761]: 11-50
+                        - cell "Business Technology Software" [ref=f2972e762]:
+                          - generic [ref=f2972e763]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2972e764]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/losant
+                      - row "Lucid link LucidLink is a company that provides fast and secure collaboration solutions for creative teams, allowing efficient work with large files across various locations. The platform differentiates itself by offering real-time access to cloud-stored files, which enhances productivity and streamlines workflows for distributed teams. LucidLink primarily targets creative professionals and teams who require seamless and secure file sharing and collaboration capabilities. +880% 18.1K $39.6M Series B 51-100 Business Technology Software" [ref=f2972e765]:
+                        - cell "Lucid link LucidLink is a company that provides fast and secure collaboration solutions for creative teams, allowing efficient work with large files across various locations. The platform differentiates itself by offering real-time access to cloud-stored files, which enhances productivity and streamlines workflows for distributed teams. LucidLink primarily targets creative professionals and teams who require seamless and secure file sharing and collaboration capabilities." [ref=f2972e766]:
+                          - generic [ref=f2972e767]:
+                            - img [ref=f2972e769]
+                            - generic [ref=f2972e770]:
+                              - generic [ref=f2972e771]: Lucid link
+                              - generic [ref=f2972e772]: LucidLink is a company that provides fast and secure collaboration solutions for creative teams, allowing efficient work with large files across various locations. The platform differentiates itself by offering real-time access to cloud-stored files, which enhances productivity and streamlines workflows for distributed teams. LucidLink primarily targets creative professionals and teams who require seamless and secure file sharing and collaboration capabilities.
+                        - cell "+880%" [ref=f2972e773]:
+                          - generic [ref=f2972e775]: +880%
+                        - cell "18.1K" [ref=f2972e778]:
+                          - generic [ref=f2972e779]: 18.1K
+                        - cell "$39.6M" [ref=f2972e780]:
+                          - generic [ref=f2972e781]: $39.6M
+                        - cell "Series B" [ref=f2972e782]:
+                          - generic [ref=f2972e783]: Series B
+                        - cell "51-100" [ref=f2972e784]:
+                          - generic [ref=f2972e785]: 51-100
+                        - cell "Business Technology Software" [ref=f2972e786]:
+                          - generic [ref=f2972e787]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2972e788]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lucid-link
+                      - row "Lucky saint Highly-rated alcohol-free beer brand in the UK, known for its superior taste and being left unfiltered for maximum flavor. Lucky Saint differentiates itself by offering a full-bodied, flavorful beer experience without the alcohol, making it a popular choice among those seeking a healthier lifestyle or those who prefer non-alcoholic beverages. The brand primarily targets health-conscious consumers and individuals who enjoy the taste of beer but wish to avoid alcohol. +152% 14.8K $11.9M Non Equity Assistance 11-50 Business Food & Beverage Retail" [ref=f2972e789]:
+                        - cell "Lucky saint Highly-rated alcohol-free beer brand in the UK, known for its superior taste and being left unfiltered for maximum flavor. Lucky Saint differentiates itself by offering a full-bodied, flavorful beer experience without the alcohol, making it a popular choice among those seeking a healthier lifestyle or those who prefer non-alcoholic beverages. The brand primarily targets health-conscious consumers and individuals who enjoy the taste of beer but wish to avoid alcohol." [ref=f2972e790]:
+                          - generic [ref=f2972e791]:
+                            - img [ref=f2972e793]
+                            - generic [ref=f2972e794]:
+                              - generic [ref=f2972e795]: Lucky saint
+                              - generic [ref=f2972e796]: Highly-rated alcohol-free beer brand in the UK, known for its superior taste and being left unfiltered for maximum flavor. Lucky Saint differentiates itself by offering a full-bodied, flavorful beer experience without the alcohol, making it a popular choice among those seeking a healthier lifestyle or those who prefer non-alcoholic beverages. The brand primarily targets health-conscious consumers and individuals who enjoy the taste of beer but wish to avoid alcohol.
+                        - cell "+152%" [ref=f2972e797]:
+                          - generic [ref=f2972e799]: +152%
+                        - cell "14.8K" [ref=f2972e802]:
+                          - generic [ref=f2972e803]: 14.8K
+                        - cell "$11.9M" [ref=f2972e804]:
+                          - generic [ref=f2972e805]: $11.9M
+                        - cell "Non Equity Assistance" [ref=f2972e806]:
+                          - generic [ref=f2972e807]: Non Equity Assistance
+                        - cell "11-50" [ref=f2972e808]:
+                          - generic [ref=f2972e809]: 11-50
+                        - cell "Business Food & Beverage Retail" [ref=f2972e810]:
+                          - generic [ref=f2972e811]:
+                            - text: Business
+                            - text: Food & Beverage
+                            - text: Retail
+                          - link [ref=f2972e812]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lucky-saint
+                      - row "Lyfegen A global Software-as-a-Service (SaaS) company based in Basel, Switzerland, focusing on enabling value-based healthcare through its network platform. The platform facilitates healthcare insurances, pharmaceutical companies, MedTech firms, and hospitals in establishing and executing value-based and outcome-based contracts for services and therapies with efficiency, trust, and transparency. Lyfegen primarily targets industry leaders in the healthcare sector aiming to transform healthcare delivery. +3000% 720 $16.5M Series A 51-100 Business Technology Health & Wellness" [ref=f2972e813]:
+                        - cell "Lyfegen A global Software-as-a-Service (SaaS) company based in Basel, Switzerland, focusing on enabling value-based healthcare through its network platform. The platform facilitates healthcare insurances, pharmaceutical companies, MedTech firms, and hospitals in establishing and executing value-based and outcome-based contracts for services and therapies with efficiency, trust, and transparency. Lyfegen primarily targets industry leaders in the healthcare sector aiming to transform healthcare delivery." [ref=f2972e814]:
+                          - generic [ref=f2972e815]:
+                            - img [ref=f2972e817]
+                            - generic [ref=f2972e818]:
+                              - generic [ref=f2972e819]: Lyfegen
+                              - generic [ref=f2972e820]: A global Software-as-a-Service (SaaS) company based in Basel, Switzerland, focusing on enabling value-based healthcare through its network platform. The platform facilitates healthcare insurances, pharmaceutical companies, MedTech firms, and hospitals in establishing and executing value-based and outcome-based contracts for services and therapies with efficiency, trust, and transparency. Lyfegen primarily targets industry leaders in the healthcare sector aiming to transform healthcare delivery.
+                        - cell "+3000%" [ref=f2972e821]:
+                          - generic [ref=f2972e823]: +3000%
+                        - cell "720" [ref=f2972e826]:
+                          - generic [ref=f2972e827]: "720"
+                        - cell "$16.5M" [ref=f2972e828]:
+                          - generic [ref=f2972e829]: $16.5M
+                        - cell "Series A" [ref=f2972e830]:
+                          - generic [ref=f2972e831]: Series A
+                        - cell "51-100" [ref=f2972e832]:
+                          - generic [ref=f2972e833]: 51-100
+                        - cell "Business Technology Health & Wellness" [ref=f2972e834]:
+                          - generic [ref=f2972e835]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2972e836]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lyfegen
+                      - row "Lyka pet food Lyka pet food is a brand that offers fresh, homemade dog food delivered directly from their Australian kitchen to customers' doors. The brand uses high-quality ingredients such as beef mince, beef heart, purple sweet potato, broccoli, carrot, kale, sardines, beef liver, and psyllium seed husk to create nutritious meals aimed at enhancing dogs' health and well-being. Lyka pet food primarily targets dog owners who are looking for premium, nutritious, and convenient meal options for their pets. +152% 18.1K $38.6M Series B 11-50 Business Food & Beverage Lifestyle & Culture" [ref=f2972e837]:
+                        - cell "Lyka pet food Lyka pet food is a brand that offers fresh, homemade dog food delivered directly from their Australian kitchen to customers' doors. The brand uses high-quality ingredients such as beef mince, beef heart, purple sweet potato, broccoli, carrot, kale, sardines, beef liver, and psyllium seed husk to create nutritious meals aimed at enhancing dogs' health and well-being. Lyka pet food primarily targets dog owners who are looking for premium, nutritious, and convenient meal options for their pets." [ref=f2972e838]:
+                          - generic [ref=f2972e839]:
+                            - img [ref=f2972e841]
+                            - generic [ref=f2972e842]:
+                              - generic [ref=f2972e843]: Lyka pet food
+                              - generic [ref=f2972e844]: Lyka pet food is a brand that offers fresh, homemade dog food delivered directly from their Australian kitchen to customers' doors. The brand uses high-quality ingredients such as beef mince, beef heart, purple sweet potato, broccoli, carrot, kale, sardines, beef liver, and psyllium seed husk to create nutritious meals aimed at enhancing dogs' health and well-being. Lyka pet food primarily targets dog owners who are looking for premium, nutritious, and convenient meal options for their pets.
+                        - cell "+152%" [ref=f2972e845]:
+                          - generic [ref=f2972e847]: +152%
+                        - cell "18.1K" [ref=f2972e850]:
+                          - generic [ref=f2972e851]: 18.1K
+                        - cell "$38.6M" [ref=f2972e852]:
+                          - generic [ref=f2972e853]: $38.6M
+                        - cell "Series B" [ref=f2972e854]:
+                          - generic [ref=f2972e855]: Series B
+                        - cell "11-50" [ref=f2972e856]:
+                          - generic [ref=f2972e857]: 11-50
+                        - cell "Business Food & Beverage Lifestyle & Culture" [ref=f2972e858]:
+                          - generic [ref=f2972e859]:
+                            - text: Business
+                            - text: Food & Beverage
+                            - text: Lifestyle & Culture
+                          - link [ref=f2972e860]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lyka-pet-food
+                      - row "Lykos therapeutics Lykos Therapeutics, formerly known as MAPS Public Benefit Corporation (MAPS PBC), is a public benefit corporation focused on developing MDMA-assisted therapy for post-traumatic stress disorder (PTSD). Established in 2014 as a subsidiary of the Multidisciplinary Association for Psychedelic Studies (MAPS), the company rebranded to Lykos Therapeutics in January 2024 to reflect its evolving mission. Lykos Therapeutics primarily serves individuals suffering from PTSD, aiming to provide innovative, evidence-based therapeutic options to improve mental health outcomes +1400% 880 $100M Series B 101-250 Health & Wellness Pharma Healthcare" [ref=f2972e861]:
+                        - cell "Lykos therapeutics Lykos Therapeutics, formerly known as MAPS Public Benefit Corporation (MAPS PBC), is a public benefit corporation focused on developing MDMA-assisted therapy for post-traumatic stress disorder (PTSD). Established in 2014 as a subsidiary of the Multidisciplinary Association for Psychedelic Studies (MAPS), the company rebranded to Lykos Therapeutics in January 2024 to reflect its evolving mission. Lykos Therapeutics primarily serves individuals suffering from PTSD, aiming to provide innovative, evidence-based therapeutic options to improve mental health outcomes" [ref=f2972e862]:
+                          - generic [ref=f2972e863]:
+                            - img [ref=f2972e865]
+                            - generic [ref=f2972e866]:
+                              - generic [ref=f2972e867]: Lykos therapeutics
+                              - generic [ref=f2972e868]: Lykos Therapeutics, formerly known as MAPS Public Benefit Corporation (MAPS PBC), is a public benefit corporation focused on developing MDMA-assisted therapy for post-traumatic stress disorder (PTSD). Established in 2014 as a subsidiary of the Multidisciplinary Association for Psychedelic Studies (MAPS), the company rebranded to Lykos Therapeutics in January 2024 to reflect its evolving mission. Lykos Therapeutics primarily serves individuals suffering from PTSD, aiming to provide innovative, evidence-based therapeutic options to improve mental health outcomes
+                        - cell "+1400%" [ref=f2972e869]:
+                          - generic [ref=f2972e871]: +1400%
+                        - cell "880" [ref=f2972e874]:
+                          - generic [ref=f2972e875]: "880"
+                        - cell "$100M" [ref=f2972e876]:
+                          - generic [ref=f2972e877]: $100M
+                        - cell "Series B" [ref=f2972e878]:
+                          - generic [ref=f2972e879]: Series B
+                        - cell "101-250" [ref=f2972e880]:
+                          - generic [ref=f2972e881]: 101-250
+                        - cell "Health & Wellness Pharma Healthcare" [ref=f2972e882]:
+                          - generic [ref=f2972e883]:
+                            - text: Health & Wellness
+                            - text: Pharma
+                            - text: Healthcare
+                          - link [ref=f2972e884]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lykos-therapeutics-TeAEwyh2
+                      - row "Lyndra Clinical-stage biopharmaceutical company based in Watertown, Massachusetts, focused on developing long-acting oral therapies. Utilizing its proprietary LYNX™ drug delivery platform, the company aims to transform standard oral medications into weekly or monthly doses, potentially improving patient adherence and outcomes. The primary beneficiaries of Lyndra Therapeutics' innovations are patients requiring consistent medication regimens, healthcare providers, and the broader pharmaceutical industry. +31% 210 $60.5M Series C 101-250 Business Health & Wellness Science" [ref=f2972e885]:
+                        - cell "Lyndra Clinical-stage biopharmaceutical company based in Watertown, Massachusetts, focused on developing long-acting oral therapies. Utilizing its proprietary LYNX™ drug delivery platform, the company aims to transform standard oral medications into weekly or monthly doses, potentially improving patient adherence and outcomes. The primary beneficiaries of Lyndra Therapeutics' innovations are patients requiring consistent medication regimens, healthcare providers, and the broader pharmaceutical industry." [ref=f2972e886]:
+                          - generic [ref=f2972e887]:
+                            - img [ref=f2972e889]
+                            - generic [ref=f2972e890]:
+                              - generic [ref=f2972e891]: Lyndra
+                              - generic [ref=f2972e892]: Clinical-stage biopharmaceutical company based in Watertown, Massachusetts, focused on developing long-acting oral therapies. Utilizing its proprietary LYNX™ drug delivery platform, the company aims to transform standard oral medications into weekly or monthly doses, potentially improving patient adherence and outcomes. The primary beneficiaries of Lyndra Therapeutics' innovations are patients requiring consistent medication regimens, healthcare providers, and the broader pharmaceutical industry.
+                        - cell "+31%" [ref=f2972e893]:
+                          - generic [ref=f2972e895]: +31%
+                        - cell "210" [ref=f2972e898]:
+                          - generic [ref=f2972e899]: "210"
+                        - cell "$60.5M" [ref=f2972e900]:
+                          - generic [ref=f2972e901]: $60.5M
+                        - cell "Series C" [ref=f2972e902]:
+                          - generic [ref=f2972e903]: Series C
+                        - cell "101-250" [ref=f2972e904]:
+                          - generic [ref=f2972e905]: 101-250
+                        - cell "Business Health & Wellness Science" [ref=f2972e906]:
+                          - generic [ref=f2972e907]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Science
+                          - link [ref=f2972e908]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lyndra
+                      - row "Machine eye Intelligent safety system developed by Machine Eye Technology Limited for agricultural and industrial machinery. This system enhances operational safety by acting as a safety net, utilizing advanced technology to prevent accidents and improve overall safety standards in these environments. The primary beneficiaries of this technology are operators and workers in agricultural and industrial sectors who require enhanced safety measures. +350% 170 $75M Grant 1-10 Business Technology Industry" [ref=f2972e909]:
+                        - cell "Machine eye Intelligent safety system developed by Machine Eye Technology Limited for agricultural and industrial machinery. This system enhances operational safety by acting as a safety net, utilizing advanced technology to prevent accidents and improve overall safety standards in these environments. The primary beneficiaries of this technology are operators and workers in agricultural and industrial sectors who require enhanced safety measures." [ref=f2972e910]:
+                          - generic [ref=f2972e911]:
+                            - img [ref=f2972e913]
+                            - generic [ref=f2972e914]:
+                              - generic [ref=f2972e915]: Machine eye
+                              - generic [ref=f2972e916]: Intelligent safety system developed by Machine Eye Technology Limited for agricultural and industrial machinery. This system enhances operational safety by acting as a safety net, utilizing advanced technology to prevent accidents and improve overall safety standards in these environments. The primary beneficiaries of this technology are operators and workers in agricultural and industrial sectors who require enhanced safety measures.
+                        - cell "+350%" [ref=f2972e917]:
+                          - generic [ref=f2972e919]: +350%
+                        - cell "170" [ref=f2972e922]:
+                          - generic [ref=f2972e923]: "170"
+                        - cell "$75M" [ref=f2972e924]:
+                          - generic [ref=f2972e925]: $75M
+                        - cell "Grant" [ref=f2972e926]:
+                          - generic [ref=f2972e927]: Grant
+                        - cell "1-10" [ref=f2972e928]:
+                          - generic [ref=f2972e929]: 1-10
+                        - cell "Business Technology Industry" [ref=f2972e930]:
+                          - generic [ref=f2972e931]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2972e932]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/machine-eye
+                      - row "Made by nacho Pet food company specializing in premium cat food products. Made by Nacho offers a range of wet and dry cat food, as well as snacks, made from high-quality ingredients like cage-free chicken, grass-fed beef, and sustainably sourced salmon, ensuring nutritionally balanced meals tailored to cats' health needs and preferences. The brand primarily targets cat owners seeking high-quality, nutritious, and palatable food options for their pets. +220% 1.9K $14M Series A 11-50 Business Food & Beverage Lifestyle & Culture" [ref=f2972e933]:
+                        - cell "Made by nacho Pet food company specializing in premium cat food products. Made by Nacho offers a range of wet and dry cat food, as well as snacks, made from high-quality ingredients like cage-free chicken, grass-fed beef, and sustainably sourced salmon, ensuring nutritionally balanced meals tailored to cats' health needs and preferences. The brand primarily targets cat owners seeking high-quality, nutritious, and palatable food options for their pets." [ref=f2972e934]:
+                          - generic [ref=f2972e935]:
+                            - img [ref=f2972e937]
+                            - generic [ref=f2972e938]:
+                              - generic [ref=f2972e939]: Made by nacho
+                              - generic [ref=f2972e940]: Pet food company specializing in premium cat food products. Made by Nacho offers a range of wet and dry cat food, as well as snacks, made from high-quality ingredients like cage-free chicken, grass-fed beef, and sustainably sourced salmon, ensuring nutritionally balanced meals tailored to cats' health needs and preferences. The brand primarily targets cat owners seeking high-quality, nutritious, and palatable food options for their pets.
+                        - cell "+220%" [ref=f2972e941]:
+                          - generic [ref=f2972e943]: +220%
+                        - cell "1.9K" [ref=f2972e946]:
+                          - generic [ref=f2972e947]: 1.9K
+                        - cell "$14M" [ref=f2972e948]:
+                          - generic [ref=f2972e949]: $14M
+                        - cell "Series A" [ref=f2972e950]:
+                          - generic [ref=f2972e951]: Series A
+                        - cell "11-50" [ref=f2972e952]:
+                          - generic [ref=f2972e953]: 11-50
+                        - cell "Business Food & Beverage Lifestyle & Culture" [ref=f2972e954]:
+                          - generic [ref=f2972e955]:
+                            - text: Business
+                            - text: Food & Beverage
+                            - text: Lifestyle & Culture
+                          - link [ref=f2972e956]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/made-by-nacho
+                      - row "MADE Renovation Company specializing in bathroom renovations, providing a comprehensive service that includes design, architectural planning, ordering materials, permitting, project support, and construction. MADE Renovation differentiates itself by offering a streamlined and hassle-free renovation experience, managing all aspects of the project from start to finish. The company's services are primarily targeted at homeowners looking for a convenient and professional solution to upgrade their bathrooms. +246% 170 $42M Debt Financing 11-50 Business Home Industry" [ref=f2972e957]:
+                        - cell "MADE Renovation Company specializing in bathroom renovations, providing a comprehensive service that includes design, architectural planning, ordering materials, permitting, project support, and construction. MADE Renovation differentiates itself by offering a streamlined and hassle-free renovation experience, managing all aspects of the project from start to finish. The company's services are primarily targeted at homeowners looking for a convenient and professional solution to upgrade their bathrooms." [ref=f2972e958]:
+                          - generic [ref=f2972e959]:
+                            - img [ref=f2972e961]
+                            - generic [ref=f2972e962]:
+                              - generic [ref=f2972e963]: MADE Renovation
+                              - generic [ref=f2972e964]: Company specializing in bathroom renovations, providing a comprehensive service that includes design, architectural planning, ordering materials, permitting, project support, and construction. MADE Renovation differentiates itself by offering a streamlined and hassle-free renovation experience, managing all aspects of the project from start to finish. The company's services are primarily targeted at homeowners looking for a convenient and professional solution to upgrade their bathrooms.
+                        - cell "+246%" [ref=f2972e965]:
+                          - generic [ref=f2972e967]: +246%
+                        - cell "170" [ref=f2972e970]:
+                          - generic [ref=f2972e971]: "170"
+                        - cell "$42M" [ref=f2972e972]:
+                          - generic [ref=f2972e973]: $42M
+                        - cell "Debt Financing" [ref=f2972e974]:
+                          - generic [ref=f2972e975]: Debt Financing
+                        - cell "11-50" [ref=f2972e976]:
+                          - generic [ref=f2972e977]: 11-50
+                        - cell "Business Home Industry" [ref=f2972e978]:
+                          - generic [ref=f2972e979]:
+                            - text: Business
+                            - text: Home
+                            - text: Industry
+                          - link [ref=f2972e980]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/made-renovation
+                      - row "MadKudu Software company that provides a no-code platform designed to help product-led growth (PLG) companies leverage data and science to enhance their strategies. MadKudu differentiates itself by offering advanced predictive analytics and customer insights, enabling businesses to optimize their marketing and sales efforts effectively. The platform is primarily targeted at PLG companies looking to improve their growth strategies through data-driven decision-making. +146% 880 $27.1M Series A 11-50 Business Technology Software" [ref=f2972e981]:
+                        - cell "MadKudu Software company that provides a no-code platform designed to help product-led growth (PLG) companies leverage data and science to enhance their strategies. MadKudu differentiates itself by offering advanced predictive analytics and customer insights, enabling businesses to optimize their marketing and sales efforts effectively. The platform is primarily targeted at PLG companies looking to improve their growth strategies through data-driven decision-making." [ref=f2972e982]:
+                          - generic [ref=f2972e983]:
+                            - img [ref=f2972e985]
+                            - generic [ref=f2972e986]:
+                              - generic [ref=f2972e987]: MadKudu
+                              - generic [ref=f2972e988]: Software company that provides a no-code platform designed to help product-led growth (PLG) companies leverage data and science to enhance their strategies. MadKudu differentiates itself by offering advanced predictive analytics and customer insights, enabling businesses to optimize their marketing and sales efforts effectively. The platform is primarily targeted at PLG companies looking to improve their growth strategies through data-driven decision-making.
+                        - cell "+146%" [ref=f2972e989]:
+                          - generic [ref=f2972e991]: +146%
+                        - cell "880" [ref=f2972e994]:
+                          - generic [ref=f2972e995]: "880"
+                        - cell "$27.1M" [ref=f2972e996]:
+                          - generic [ref=f2972e997]: $27.1M
+                        - cell "Series A" [ref=f2972e998]:
+                          - generic [ref=f2972e999]: Series A
+                        - cell "11-50" [ref=f2972e1000]:
+                          - generic [ref=f2972e1001]: 11-50
+                        - cell "Business Technology Software" [ref=f2972e1002]:
+                          - generic [ref=f2972e1003]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2972e1004]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/madkudu
+                      - row "Maev A nutrition company that specializes in creating meticulously researched and thoughtfully designed wellness products for dogs. The company offers daily vitamins and raw food, all of which are human-grade, complete and balanced, and formulated by veterinary nutritionists, differentiating itself with USDA-certified raw beef or chicken products that are flash-frozen to maintain quality. Maev primarily targets dog owners who are seeking high-quality, scientifically formulated nutrition for their pets. +350% 8.1K $19M Series A 11-50 Business Health & Wellness Lifestyle & Culture" [ref=f2972e1005]:
+                        - cell "Maev A nutrition company that specializes in creating meticulously researched and thoughtfully designed wellness products for dogs. The company offers daily vitamins and raw food, all of which are human-grade, complete and balanced, and formulated by veterinary nutritionists, differentiating itself with USDA-certified raw beef or chicken products that are flash-frozen to maintain quality. Maev primarily targets dog owners who are seeking high-quality, scientifically formulated nutrition for their pets." [ref=f2972e1006]:
+                          - generic [ref=f2972e1007]:
+                            - img [ref=f2972e1009]
+                            - generic [ref=f2972e1010]:
+                              - generic [ref=f2972e1011]: Maev
+                              - generic [ref=f2972e1012]: A nutrition company that specializes in creating meticulously researched and thoughtfully designed wellness products for dogs. The company offers daily vitamins and raw food, all of which are human-grade, complete and balanced, and formulated by veterinary nutritionists, differentiating itself with USDA-certified raw beef or chicken products that are flash-frozen to maintain quality. Maev primarily targets dog owners who are seeking high-quality, scientifically formulated nutrition for their pets.
+                        - cell "+350%" [ref=f2972e1013]:
+                          - generic [ref=f2972e1015]: +350%
+                        - cell "8.1K" [ref=f2972e1018]:
+                          - generic [ref=f2972e1019]: 8.1K
+                        - cell "$19M" [ref=f2972e1020]:
+                          - generic [ref=f2972e1021]: $19M
+                        - cell "Series A" [ref=f2972e1022]:
+                          - generic [ref=f2972e1023]: Series A
+                        - cell "11-50" [ref=f2972e1024]:
+                          - generic [ref=f2972e1025]: 11-50
+                        - cell "Business Health & Wellness Lifestyle & Culture" [ref=f2972e1026]:
+                          - generic [ref=f2972e1027]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Lifestyle & Culture
+                          - link [ref=f2972e1028]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/maev
+                  - generic [ref=f2972e1029]:
+                    - link "Previous" [ref=f2972e1030] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-10m-100m-alphabetical?page=13
+                      - generic [ref=f2972e1031]:
+                        - img [ref=f2972e1032]
+                        - generic [ref=f2972e1034]: Previous
+                    - generic [ref=f2972e1035]: Page 14 of 28
+                    - link "Next" [ref=f2972e1036] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-10m-100m-alphabetical?page=15
+                      - generic [ref=f2972e1037]:
+                        - generic [ref=f2972e1038]: Next
+                        - img [ref=f2972e1039]
+              - contentinfo [ref=f2972e1041]:
+                - paragraph [ref=f2972e1042]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2971e39]:
+          - list "유용한 링크" [ref=f2971e41]:
+            - listitem [ref=f2971e42]:
+              - link "쿠키 설정" [ref=f2971e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2971e44]:
+              - link "법률 정보" [ref=f2971e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2971e46]:
+              - link "문의하기" [ref=f2971e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2971e48] [cursor=pointer]
+        - contentinfo [ref=f2971e53]:
+          - generic [ref=f2971e54]:
+            - generic [ref=f2971e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2971e56]
+              - paragraph [ref=f2971e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2971e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2971e59]:
+              - generic [ref=f2971e60]:
+                - paragraph [ref=f2971e61]: Semrush
+                - list [ref=f2971e62]:
+                  - listitem [ref=f2971e63]:
+                    - link "Semrush One" [ref=f2971e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2971e65]:
+                    - link "기능" [ref=f2971e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2971e67]:
+                    - link "가격" [ref=f2971e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2971e69]:
+                    - link "Semrush 비교" [ref=f2971e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2971e71]:
+                    - link "성공사례" [ref=f2971e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2971e73]:
+                    - link "통계 자료 및 수치" [ref=f2971e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2971e75]:
+                    - link "제휴 프로그램" [ref=f2971e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2971e77]:
+                - paragraph [ref=f2971e78]: 추가 도구
+                - list [ref=f2971e79]:
+                  - listitem [ref=f2971e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2971e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2971e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2971e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2971e84]:
+                    - link "엔터프라이즈 SI" [ref=f2971e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2971e86]:
+                    - link "Insights24" [ref=f2971e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2971e88]:
+                    - link "Mfour" [ref=f2971e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2971e90]:
+                    - link "App Center" [ref=f2971e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2971e92]:
+                    - link "상위 웹사이트" [ref=f2971e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2971e94]:
+                    - link "무료 도구" [ref=f2971e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2971e96]:
+                    - link "Sensor" [ref=f2971e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2971e98]:
+                - paragraph [ref=f2971e99]: 회사
+                - list [ref=f2971e100]:
+                  - listitem [ref=f2971e101]:
+                    - link "회사 정보" [ref=f2971e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2971e103]:
+                    - link "뉴스" [ref=f2971e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2971e105]:
+                    - link "지원 가능 직무" [ref=f2971e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2971e107]:
+                    - link "파트너" [ref=f2971e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2971e109]:
+                    - link "Semrush Select" [ref=f2971e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2971e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2971e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2971e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2971e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2971e115]:
+                    - link "문의하기" [ref=f2971e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2971e117]:
+                - generic [ref=f2971e118]:
+                  - paragraph [ref=f2971e119]: 지원
+                  - list [ref=f2971e120]:
+                    - listitem [ref=f2971e121]:
+                      - link "지식 베이스" [ref=f2971e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2971e123]:
+                      - link "아카데미" [ref=f2971e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2971e125]:
+                      - link "Semrush API" [ref=f2971e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2971e127]:
+                  - paragraph [ref=f2971e128]: 업계 뉴스
+                  - list [ref=f2971e129]:
+                    - listitem [ref=f2971e130]:
+                      - link "Semrush 블로그" [ref=f2971e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2971e132]:
+                      - link "웨비나" [ref=f2971e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2971e134]:
+                      - link "앰배서더 프로그램" [ref=f2971e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2971e136]:
+              - list [ref=f2971e137]:
+                - listitem [ref=f2971e138]:
+                  - link "Semrush linkedin" [ref=f2971e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2971e140]:
+                  - link "Semrush instagram" [ref=f2971e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2971e142]:
+                  - link "Semrush tiktok" [ref=f2971e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2971e144]:
+                  - link "Semrush youtube" [ref=f2971e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2971e146]:
+                  - link "Semrush facebook" [ref=f2971e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2971e148]:
+                  - link "Semrush twitter" [ref=f2971e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2971e150]:
+                - link "Adobe" [ref=f2971e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2971e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2971e154]:
+              - listitem [ref=f2971e155]:
+                - link "개인정보처리방침" [ref=f2971e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2971e157]:
+                - link "서비스 약관" [ref=f2971e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2971e159]:
+                - link "쿠키 설정" [ref=f2971e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2971e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2971e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2971e165] [cursor=pointer]:
+    - img [ref=f2971e167]
+    - generic:
+      - img

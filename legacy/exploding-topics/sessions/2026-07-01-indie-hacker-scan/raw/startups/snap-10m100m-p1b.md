@@ -1,0 +1,1064 @@
+- generic [ref=f2949e1]:
+  - generic [ref=f2949e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2949e4]
+    - generic [ref=f2949e5]:
+      - main [ref=f2949e6]:
+        - generic [ref=f2949e8]:
+          - generic [ref=f2949e10]:
+            - generic [ref=f2949e11]:
+              - link "Go to Semrush home" [ref=f2949e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2949e13]
+              - navigation [ref=f2949e15]:
+                - link "My apps" [ref=f2949e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2949e18]: My apps
+                - link "Store" [ref=f2949e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2949e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2949e22]:
+              - link "Exploding Topics" [ref=f2949e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2949e25]: Exploding Topics
+            - generic [ref=f2949e26]:
+              - link "User manual" [ref=f2949e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2949e28]:
+                  - img
+                  - generic [ref=f2949e29]: User manual
+              - button "Send feedback" [ref=f2949e30] [cursor=pointer]:
+                - generic [ref=f2949e31]:
+                  - img
+                  - generic [ref=f2949e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2949e33] [cursor=pointer]:
+                - img [ref=f2949e35]
+          - iframe [active] [ref=f2949e38]:
+            - generic [ref=f2950e81]:
+              - generic [ref=f2950e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2950e83]:
+                  - link [ref=f2950e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2950e85]
+                  - link "Dashboard" [ref=f2950e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2950e105]
+                    - generic [ref=f2950e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2950e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2950e112]
+                    - generic [ref=f2950e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2950e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2950e123]
+                    - generic [ref=f2950e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2950e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2950e131]
+                    - generic [ref=f2950e135]: TikTok Insights
+                    - generic [ref=f2950e136]: BETA
+                  - link "Trend Analysis" [ref=f2950e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2950e139]
+                    - generic [ref=f2950e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2950e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2950e146]
+                    - generic [ref=f2950e149]: Trending Startups
+                    - img [ref=f2950e150]
+                  - link "Trending Products" [ref=f2950e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2950e154]
+                    - generic [ref=f2950e161]: Trending Products
+                  - link "Meta Trends" [ref=f2950e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2950e164]
+                    - generic [ref=f2950e168]: Meta Trends
+                  - link "Reports Library" [ref=f2950e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2950e171]
+                    - generic [ref=f2950e178]: Reports Library
+                  - link "API Access" [ref=f2950e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2950e181]
+                    - generic [ref=f2950e185]: API Access
+              - generic [ref=f2950e186]:
+                - generic [ref=f2950e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f2950e189] [cursor=pointer]:
+                    - img [ref=f2950e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f2950e196]:
+                  - generic [ref=f2950e197]:
+                    - generic [ref=f2950e198]: TIMEFRAME
+                    - generic [ref=f2950e200] [cursor=pointer]:
+                      - generic [ref=f2950e201]: 5 years
+                      - img [ref=f2950e202]
+                  - generic [ref=f2950e204]:
+                    - generic [ref=f2950e205]: category
+                    - generic [ref=f2950e207] [cursor=pointer]:
+                      - generic [ref=f2950e208]: All
+                      - img [ref=f2950e209]
+                  - generic [ref=f2950e211]:
+                    - generic [ref=f2950e212]: Growth
+                    - generic [ref=f2950e214] [cursor=pointer]:
+                      - generic [ref=f2950e215]: all
+                      - img [ref=f2950e216]
+                  - generic [ref=f2950e218]:
+                    - generic [ref=f2950e219]: Volume
+                    - generic [ref=f2950e221] [cursor=pointer]:
+                      - generic [ref=f2950e222]: all
+                      - img [ref=f2950e223]
+                  - generic [ref=f2950e225]:
+                    - generic [ref=f2950e226]: TOTAL FUNDING
+                    - generic [ref=f2950e228] [cursor=pointer]:
+                      - generic [ref=f2950e229]: $10M - $100M
+                      - img [ref=f2950e230]
+                  - generic [ref=f2950e232]:
+                    - generic [ref=f2950e233]: LATEST ROUND
+                    - generic [ref=f2950e235] [cursor=pointer]:
+                      - generic [ref=f2950e236]: all
+                      - img [ref=f2950e237]
+                  - generic [ref=f2950e239]:
+                    - generic [ref=f2950e240]: NO. EMPLOYEES
+                    - generic [ref=f2950e242] [cursor=pointer]:
+                      - generic [ref=f2950e243]: all
+                      - img [ref=f2950e244]
+                  - generic [ref=f2950e246]:
+                    - generic [ref=f2950e247]: LOCATION
+                    - generic [ref=f2950e249] [cursor=pointer]:
+                      - generic [ref=f2950e250]: all
+                      - img [ref=f2950e251]
+                - generic [ref=f2950e1836]:
+                  - table [ref=f2950e1837] [cursor=pointer]:
+                    - rowgroup [ref=f2950e1838]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f2950e1839]:
+                        - columnheader "Company Name" [ref=f2950e1840]:
+                          - generic [ref=f2950e1841]:
+                            - generic [ref=f2950e1843]: Company Name
+                            - img [ref=f2950e1845]
+                        - columnheader "Growth" [ref=f2950e1847]:
+                          - generic [ref=f2950e1848]:
+                            - generic [ref=f2950e1850]: Growth
+                            - img [ref=f2950e1853]
+                            - img [ref=f2950e1856]
+                        - columnheader "Volume" [ref=f2950e1858]:
+                          - generic [ref=f2950e1859]:
+                            - generic [ref=f2950e1861]: Volume
+                            - img [ref=f2950e1864]
+                            - img [ref=f2950e1867]
+                        - columnheader "Total Funding" [ref=f2950e1869]:
+                          - generic [ref=f2950e1870]:
+                            - generic [ref=f2950e1872]: Total Funding
+                            - img [ref=f2950e1874]
+                        - columnheader "Latest Round" [ref=f2950e1876]:
+                          - generic [ref=f2950e1877]:
+                            - generic [ref=f2950e1879]: Latest Round
+                            - img [ref=f2950e1881]
+                        - columnheader "No. Employees" [ref=f2950e1883]:
+                          - generic [ref=f2950e1884]:
+                            - generic [ref=f2950e1886]: No. Employees
+                            - img [ref=f2950e1888]
+                        - columnheader "Categories" [ref=f2950e1890]
+                    - rowgroup [ref=f2950e1891]:
+                      - row "Descript Software tool primarily used for audio and video editing, offering features such as transcription, screen recording, and multitrack editing. Known for its user-friendly interface and innovative features like the ability to edit audio by editing text, Descript is popular among podcasters, video creators, and content producers. It also includes collaboration tools, making it suitable for team projects. +933% 823K $100M Series C 101-250 Technology Entertainment Software" [ref=f2950e1892]:
+                        - cell "Descript Software tool primarily used for audio and video editing, offering features such as transcription, screen recording, and multitrack editing. Known for its user-friendly interface and innovative features like the ability to edit audio by editing text, Descript is popular among podcasters, video creators, and content producers. It also includes collaboration tools, making it suitable for team projects." [ref=f2950e1893]:
+                          - generic [ref=f2950e1894]:
+                            - img [ref=f2950e1896]
+                            - generic [ref=f2950e1897]:
+                              - generic [ref=f2950e1898]: Descript
+                              - generic [ref=f2950e1899]: Software tool primarily used for audio and video editing, offering features such as transcription, screen recording, and multitrack editing. Known for its user-friendly interface and innovative features like the ability to edit audio by editing text, Descript is popular among podcasters, video creators, and content producers. It also includes collaboration tools, making it suitable for team projects.
+                        - cell "+933%" [ref=f2950e1900]:
+                          - generic [ref=f2950e1902]: +933%
+                        - cell "823K" [ref=f2950e1905]:
+                          - generic [ref=f2950e1906]: 823K
+                        - cell "$100M" [ref=f2950e1907]:
+                          - generic [ref=f2950e1908]: $100M
+                        - cell "Series C" [ref=f2950e1909]:
+                          - generic [ref=f2950e1910]: Series C
+                        - cell "101-250" [ref=f2950e1911]:
+                          - generic [ref=f2950e1912]: 101-250
+                        - cell "Technology Entertainment Software" [ref=f2950e1913]:
+                          - generic [ref=f2950e1914]:
+                            - text: Technology
+                            - text: Entertainment
+                            - text: Software
+                          - link [ref=f2950e1915]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/descript-1-hHqBMR9J
+                      - row "Skyflow Software company based in Palo Alto, California, specializing in data privacy and security solutions. The company offers a platform designed to help businesses securely manage sensitive consumer data, differentiating itself with advanced encryption and tokenization technologies. Skyflow primarily targets enterprises and organizations that handle large volumes of sensitive data and require robust privacy and security measures. +2400% 6.6K $100M - 11-50 Business Technology Software" [ref=f2950e1916]:
+                        - cell "Skyflow Software company based in Palo Alto, California, specializing in data privacy and security solutions. The company offers a platform designed to help businesses securely manage sensitive consumer data, differentiating itself with advanced encryption and tokenization technologies. Skyflow primarily targets enterprises and organizations that handle large volumes of sensitive data and require robust privacy and security measures." [ref=f2950e1917]:
+                          - generic [ref=f2950e1918]:
+                            - img [ref=f2950e1920]
+                            - generic [ref=f2950e1921]:
+                              - generic [ref=f2950e1922]: Skyflow
+                              - generic [ref=f2950e1923]: Software company based in Palo Alto, California, specializing in data privacy and security solutions. The company offers a platform designed to help businesses securely manage sensitive consumer data, differentiating itself with advanced encryption and tokenization technologies. Skyflow primarily targets enterprises and organizations that handle large volumes of sensitive data and require robust privacy and security measures.
+                        - cell "+2400%" [ref=f2950e1924]:
+                          - generic [ref=f2950e1926]: +2400%
+                        - cell "6.6K" [ref=f2950e1929]:
+                          - generic [ref=f2950e1930]: 6.6K
+                        - cell "$100M" [ref=f2950e1931]:
+                          - generic [ref=f2950e1932]: $100M
+                        - cell "-" [ref=f2950e1933]:
+                          - generic [ref=f2950e1934]: "-"
+                        - cell "11-50" [ref=f2950e1935]:
+                          - generic [ref=f2950e1936]: 11-50
+                        - cell "Business Technology Software" [ref=f2950e1937]:
+                          - generic [ref=f2950e1938]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2950e1939]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/skyflow
+                      - row "Substrate Substrate is a software platform designed to help teams build AI-powered applications by providing tools for data management, model integration, and workflow automation. It differentiates itself by offering a unified environment that streamlines how organizations structure data, connect models, and operationalize AI features without requiring complex infrastructure work. Its target audience includes product teams, engineers, and enterprises seeking to develop and maintain AI-driven products more efficiently. +394% 110K $100M - 101-250 Manufacturing Technology Programming" [ref=f2950e1940]:
+                        - cell "Substrate Substrate is a software platform designed to help teams build AI-powered applications by providing tools for data management, model integration, and workflow automation. It differentiates itself by offering a unified environment that streamlines how organizations structure data, connect models, and operationalize AI features without requiring complex infrastructure work. Its target audience includes product teams, engineers, and enterprises seeking to develop and maintain AI-driven products more efficiently." [ref=f2950e1941]:
+                          - generic [ref=f2950e1942]:
+                            - img [ref=f2950e1944]
+                            - generic [ref=f2950e1945]:
+                              - generic [ref=f2950e1946]: Substrate
+                              - generic [ref=f2950e1947]: Substrate is a software platform designed to help teams build AI-powered applications by providing tools for data management, model integration, and workflow automation. It differentiates itself by offering a unified environment that streamlines how organizations structure data, connect models, and operationalize AI features without requiring complex infrastructure work. Its target audience includes product teams, engineers, and enterprises seeking to develop and maintain AI-driven products more efficiently.
+                        - cell "+394%" [ref=f2950e1948]:
+                          - generic [ref=f2950e1950]: +394%
+                        - cell "110K" [ref=f2950e1953]:
+                          - generic [ref=f2950e1954]: 110K
+                        - cell "$100M" [ref=f2950e1955]:
+                          - generic [ref=f2950e1956]: $100M
+                        - cell "-" [ref=f2950e1957]:
+                          - generic [ref=f2950e1958]: "-"
+                        - cell "101-250" [ref=f2950e1959]:
+                          - generic [ref=f2950e1960]: 101-250
+                        - cell "Manufacturing Technology Programming" [ref=f2950e1961]:
+                          - generic [ref=f2950e1962]:
+                            - text: Manufacturing
+                            - text: Technology
+                            - text: Programming
+                          - link [ref=f2950e1963]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/substrate
+                      - row "DoiT International Global technology company specializing in providing intelligent software and multi-cloud expertise to digital native organizations. The company focuses on simplifying and automating cloud usage, offering services in analytics, optimization, and governance of cloud architecture, differentiating itself through its deep expertise in multi-cloud environments. DoiT International primarily targets organizations looking to solve essential and complex cloud challenges efficiently. +263% 1.3K $100M Series A 501-1000 Business Technology Software" [ref=f2950e1964]:
+                        - cell "DoiT International Global technology company specializing in providing intelligent software and multi-cloud expertise to digital native organizations. The company focuses on simplifying and automating cloud usage, offering services in analytics, optimization, and governance of cloud architecture, differentiating itself through its deep expertise in multi-cloud environments. DoiT International primarily targets organizations looking to solve essential and complex cloud challenges efficiently." [ref=f2950e1965]:
+                          - generic [ref=f2950e1966]:
+                            - img [ref=f2950e1968]
+                            - generic [ref=f2950e1969]:
+                              - generic [ref=f2950e1970]: DoiT International
+                              - generic [ref=f2950e1971]: Global technology company specializing in providing intelligent software and multi-cloud expertise to digital native organizations. The company focuses on simplifying and automating cloud usage, offering services in analytics, optimization, and governance of cloud architecture, differentiating itself through its deep expertise in multi-cloud environments. DoiT International primarily targets organizations looking to solve essential and complex cloud challenges efficiently.
+                        - cell "+263%" [ref=f2950e1972]:
+                          - generic [ref=f2950e1974]: +263%
+                        - cell "1.3K" [ref=f2950e1977]:
+                          - generic [ref=f2950e1978]: 1.3K
+                        - cell "$100M" [ref=f2950e1979]:
+                          - generic [ref=f2950e1980]: $100M
+                        - cell "Series A" [ref=f2950e1981]:
+                          - generic [ref=f2950e1982]: Series A
+                        - cell "501-1000" [ref=f2950e1983]:
+                          - generic [ref=f2950e1984]: 501-1000
+                        - cell "Business Technology Software" [ref=f2950e1985]:
+                          - generic [ref=f2950e1986]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2950e1987]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/doit-international
+                      - row "Tamara app Financial technology platform that allows users to shop and pay later, simplifying the shopping process with quick sign-up and deferred payments. The app is user-friendly, Sharia-compliant, and does not charge late fees, differentiating it from other buy-now-pay-later services. It primarily targets consumers seeking flexible and hassle-free payment solutions. +900% 5.4K $100M Series B 251-500 Business Technology Finance" [ref=f2950e1988]:
+                        - cell "Tamara app Financial technology platform that allows users to shop and pay later, simplifying the shopping process with quick sign-up and deferred payments. The app is user-friendly, Sharia-compliant, and does not charge late fees, differentiating it from other buy-now-pay-later services. It primarily targets consumers seeking flexible and hassle-free payment solutions." [ref=f2950e1989]:
+                          - generic [ref=f2950e1990]:
+                            - img [ref=f2950e1992]
+                            - generic [ref=f2950e1993]:
+                              - generic [ref=f2950e1994]: Tamara app
+                              - generic [ref=f2950e1995]: Financial technology platform that allows users to shop and pay later, simplifying the shopping process with quick sign-up and deferred payments. The app is user-friendly, Sharia-compliant, and does not charge late fees, differentiating it from other buy-now-pay-later services. It primarily targets consumers seeking flexible and hassle-free payment solutions.
+                        - cell "+900%" [ref=f2950e1996]:
+                          - generic [ref=f2950e1998]: +900%
+                        - cell "5.4K" [ref=f2950e2001]:
+                          - generic [ref=f2950e2002]: 5.4K
+                        - cell "$100M" [ref=f2950e2003]:
+                          - generic [ref=f2950e2004]: $100M
+                        - cell "Series B" [ref=f2950e2005]:
+                          - generic [ref=f2950e2006]: Series B
+                        - cell "251-500" [ref=f2950e2007]:
+                          - generic [ref=f2950e2008]: 251-500
+                        - cell "Business Technology Finance" [ref=f2950e2009]:
+                          - generic [ref=f2950e2010]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2950e2011]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/tamara-app
+                      - row "Lykos therapeutics Lykos Therapeutics, formerly known as MAPS Public Benefit Corporation (MAPS PBC), is a public benefit corporation focused on developing MDMA-assisted therapy for post-traumatic stress disorder (PTSD). Established in 2014 as a subsidiary of the Multidisciplinary Association for Psychedelic Studies (MAPS), the company rebranded to Lykos Therapeutics in January 2024 to reflect its evolving mission. Lykos Therapeutics primarily serves individuals suffering from PTSD, aiming to provide innovative, evidence-based therapeutic options to improve mental health outcomes +1400% 880 $100M Series B 101-250 Health & Wellness Pharma Healthcare" [ref=f2950e2012]:
+                        - cell "Lykos therapeutics Lykos Therapeutics, formerly known as MAPS Public Benefit Corporation (MAPS PBC), is a public benefit corporation focused on developing MDMA-assisted therapy for post-traumatic stress disorder (PTSD). Established in 2014 as a subsidiary of the Multidisciplinary Association for Psychedelic Studies (MAPS), the company rebranded to Lykos Therapeutics in January 2024 to reflect its evolving mission. Lykos Therapeutics primarily serves individuals suffering from PTSD, aiming to provide innovative, evidence-based therapeutic options to improve mental health outcomes" [ref=f2950e2013]:
+                          - generic [ref=f2950e2014]:
+                            - img [ref=f2950e2016]
+                            - generic [ref=f2950e2017]:
+                              - generic [ref=f2950e2018]: Lykos therapeutics
+                              - generic [ref=f2950e2019]: Lykos Therapeutics, formerly known as MAPS Public Benefit Corporation (MAPS PBC), is a public benefit corporation focused on developing MDMA-assisted therapy for post-traumatic stress disorder (PTSD). Established in 2014 as a subsidiary of the Multidisciplinary Association for Psychedelic Studies (MAPS), the company rebranded to Lykos Therapeutics in January 2024 to reflect its evolving mission. Lykos Therapeutics primarily serves individuals suffering from PTSD, aiming to provide innovative, evidence-based therapeutic options to improve mental health outcomes
+                        - cell "+1400%" [ref=f2950e2020]:
+                          - generic [ref=f2950e2022]: +1400%
+                        - cell "880" [ref=f2950e2025]:
+                          - generic [ref=f2950e2026]: "880"
+                        - cell "$100M" [ref=f2950e2027]:
+                          - generic [ref=f2950e2028]: $100M
+                        - cell "Series B" [ref=f2950e2029]:
+                          - generic [ref=f2950e2030]: Series B
+                        - cell "101-250" [ref=f2950e2031]:
+                          - generic [ref=f2950e2032]: 101-250
+                        - cell "Health & Wellness Pharma Healthcare" [ref=f2950e2033]:
+                          - generic [ref=f2950e2034]:
+                            - text: Health & Wellness
+                            - text: Pharma
+                            - text: Healthcare
+                          - link [ref=f2950e2035]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lykos-therapeutics-TeAEwyh2
+                      - row "Tala Health Tala Health is a healthcare technology company focused on developing digital tools that improve access to personalized chronic disease management, particularly in metabolic and behavioral health. It differentiates itself by combining clinical expertise with AI-driven insights to deliver individualized care plans, remote monitoring, and continuous support that help patients manage long-term conditions more effectively. Its target audience includes individuals with chronic health needs, healthcare providers, and organizations seeking scalable, tech-enabled care solutions. +1860% 260 $100M Seed 1-10 Health & Wellness Technology Business" [ref=f2950e2036]:
+                        - cell "Tala Health Tala Health is a healthcare technology company focused on developing digital tools that improve access to personalized chronic disease management, particularly in metabolic and behavioral health. It differentiates itself by combining clinical expertise with AI-driven insights to deliver individualized care plans, remote monitoring, and continuous support that help patients manage long-term conditions more effectively. Its target audience includes individuals with chronic health needs, healthcare providers, and organizations seeking scalable, tech-enabled care solutions." [ref=f2950e2037]:
+                          - generic [ref=f2950e2038]:
+                            - img [ref=f2950e2040]
+                            - generic [ref=f2950e2041]:
+                              - generic [ref=f2950e2042]: Tala Health
+                              - generic [ref=f2950e2043]: Tala Health is a healthcare technology company focused on developing digital tools that improve access to personalized chronic disease management, particularly in metabolic and behavioral health. It differentiates itself by combining clinical expertise with AI-driven insights to deliver individualized care plans, remote monitoring, and continuous support that help patients manage long-term conditions more effectively. Its target audience includes individuals with chronic health needs, healthcare providers, and organizations seeking scalable, tech-enabled care solutions.
+                        - cell "+1860%" [ref=f2950e2044]:
+                          - generic [ref=f2950e2046]: +1860%
+                        - cell "260" [ref=f2950e2049]:
+                          - generic [ref=f2950e2050]: "260"
+                        - cell "$100M" [ref=f2950e2051]:
+                          - generic [ref=f2950e2052]: $100M
+                        - cell "Seed" [ref=f2950e2053]:
+                          - generic [ref=f2950e2054]: Seed
+                        - cell "1-10" [ref=f2950e2055]:
+                          - generic [ref=f2950e2056]: 1-10
+                        - cell "Health & Wellness Technology Business" [ref=f2950e2057]:
+                          - generic [ref=f2950e2058]:
+                            - text: Health & Wellness
+                            - text: Technology
+                            - text: Business
+                          - link [ref=f2950e2059]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/tala-health
+                      - row "Plainsight Company specializing in vision AI, providing solutions that connect cameras to a Vision Intelligence Filter for business-relevant insights. Plainsight Technologies differentiates itself by leveraging advanced computer vision and deep learning techniques to deliver actionable data and enhance operational efficiency. The primary target demographic includes businesses and industries seeking to implement AI-driven visual analytics for improved decision-making and operational performance. +300% 6.6K $100M Series B 11-50 Business Technology Artificial Intelligence" [ref=f2950e2060]:
+                        - cell "Plainsight Company specializing in vision AI, providing solutions that connect cameras to a Vision Intelligence Filter for business-relevant insights. Plainsight Technologies differentiates itself by leveraging advanced computer vision and deep learning techniques to deliver actionable data and enhance operational efficiency. The primary target demographic includes businesses and industries seeking to implement AI-driven visual analytics for improved decision-making and operational performance." [ref=f2950e2061]:
+                          - generic [ref=f2950e2062]:
+                            - img [ref=f2950e2064]
+                            - generic [ref=f2950e2065]:
+                              - generic [ref=f2950e2066]: Plainsight
+                              - generic [ref=f2950e2067]: Company specializing in vision AI, providing solutions that connect cameras to a Vision Intelligence Filter for business-relevant insights. Plainsight Technologies differentiates itself by leveraging advanced computer vision and deep learning techniques to deliver actionable data and enhance operational efficiency. The primary target demographic includes businesses and industries seeking to implement AI-driven visual analytics for improved decision-making and operational performance.
+                        - cell "+300%" [ref=f2950e2068]:
+                          - generic [ref=f2950e2070]: +300%
+                        - cell "6.6K" [ref=f2950e2073]:
+                          - generic [ref=f2950e2074]: 6.6K
+                        - cell "$100M" [ref=f2950e2075]:
+                          - generic [ref=f2950e2076]: $100M
+                        - cell "Series B" [ref=f2950e2077]:
+                          - generic [ref=f2950e2078]: Series B
+                        - cell "11-50" [ref=f2950e2079]:
+                          - generic [ref=f2950e2080]: 11-50
+                        - cell "Business Technology Artificial Intelligence" [ref=f2950e2081]:
+                          - generic [ref=f2950e2082]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2950e2083]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/plainsight
+                      - row "Zero Networks A software company based in Tel Aviv, Israel, specializing in network security. The platform focuses on simplifying segmentation to protect organizations by creating a protective bubble around every asset using adaptive multi-factor authentication (MFA) to block ransomware and advanced attacks, allowing IT staff to focus on other tasks without the need for professional services. The primary target demographic includes IT departments and security professionals seeking automated and effective network security solutions. +550% 3.6K $99.9M - 101-250 Business Technology Software" [ref=f2950e2084]:
+                        - cell "Zero Networks A software company based in Tel Aviv, Israel, specializing in network security. The platform focuses on simplifying segmentation to protect organizations by creating a protective bubble around every asset using adaptive multi-factor authentication (MFA) to block ransomware and advanced attacks, allowing IT staff to focus on other tasks without the need for professional services. The primary target demographic includes IT departments and security professionals seeking automated and effective network security solutions." [ref=f2950e2085]:
+                          - generic [ref=f2950e2086]:
+                            - img [ref=f2950e2088]
+                            - generic [ref=f2950e2089]:
+                              - generic [ref=f2950e2090]: Zero Networks
+                              - generic [ref=f2950e2091]: A software company based in Tel Aviv, Israel, specializing in network security. The platform focuses on simplifying segmentation to protect organizations by creating a protective bubble around every asset using adaptive multi-factor authentication (MFA) to block ransomware and advanced attacks, allowing IT staff to focus on other tasks without the need for professional services. The primary target demographic includes IT departments and security professionals seeking automated and effective network security solutions.
+                        - cell "+550%" [ref=f2950e2092]:
+                          - generic [ref=f2950e2094]: +550%
+                        - cell "3.6K" [ref=f2950e2097]:
+                          - generic [ref=f2950e2098]: 3.6K
+                        - cell "$99.9M" [ref=f2950e2099]:
+                          - generic [ref=f2950e2100]: $99.9M
+                        - cell "-" [ref=f2950e2101]:
+                          - generic [ref=f2950e2102]: "-"
+                        - cell "101-250" [ref=f2950e2103]:
+                          - generic [ref=f2950e2104]: 101-250
+                        - cell "Business Technology Software" [ref=f2950e2105]:
+                          - generic [ref=f2950e2106]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2950e2107]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/zero-networks
+                      - row "Roboflow Framework designed to facilitate the creation of computer vision models without the need for hand-labeling images. It leverages large, slow foundation models to train smaller, faster supervised models, streamlining the process of developing and deploying computer vision applications. Roboflow is particularly beneficial for developers and businesses looking to implement efficient and scalable computer vision solutions. +3700% 201K $99.7M Series B 11-50 Business Technology Artificial Intelligence" [ref=f2950e2108]:
+                        - cell "Roboflow Framework designed to facilitate the creation of computer vision models without the need for hand-labeling images. It leverages large, slow foundation models to train smaller, faster supervised models, streamlining the process of developing and deploying computer vision applications. Roboflow is particularly beneficial for developers and businesses looking to implement efficient and scalable computer vision solutions." [ref=f2950e2109]:
+                          - generic [ref=f2950e2110]:
+                            - img [ref=f2950e2112]
+                            - generic [ref=f2950e2113]:
+                              - generic [ref=f2950e2114]: Roboflow
+                              - generic [ref=f2950e2115]: Framework designed to facilitate the creation of computer vision models without the need for hand-labeling images. It leverages large, slow foundation models to train smaller, faster supervised models, streamlining the process of developing and deploying computer vision applications. Roboflow is particularly beneficial for developers and businesses looking to implement efficient and scalable computer vision solutions.
+                        - cell "+3700%" [ref=f2950e2116]:
+                          - generic [ref=f2950e2118]: +3700%
+                        - cell "201K" [ref=f2950e2121]:
+                          - generic [ref=f2950e2122]: 201K
+                        - cell "$99.7M" [ref=f2950e2123]:
+                          - generic [ref=f2950e2124]: $99.7M
+                        - cell "Series B" [ref=f2950e2125]:
+                          - generic [ref=f2950e2126]: Series B
+                        - cell "11-50" [ref=f2950e2127]:
+                          - generic [ref=f2950e2128]: 11-50
+                        - cell "Business Technology Artificial Intelligence" [ref=f2950e2129]:
+                          - generic [ref=f2950e2130]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2950e2131]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/roboflow
+                      - row "Ooma A company that provides a range of services aimed at creating smart workplaces and homes. Ooma Inc. offers communications, monitoring, security, automation, productivity, and networking infrastructure applications, differentiating itself with comprehensive solutions for both residential and business environments. The target demographic includes homeowners and businesses seeking integrated smart technology solutions to enhance security, productivity, and connectivity. +32% 74K $98.4M Public 1001-5000 Business Technology Home" [ref=f2950e2132]:
+                        - cell "Ooma A company that provides a range of services aimed at creating smart workplaces and homes. Ooma Inc. offers communications, monitoring, security, automation, productivity, and networking infrastructure applications, differentiating itself with comprehensive solutions for both residential and business environments. The target demographic includes homeowners and businesses seeking integrated smart technology solutions to enhance security, productivity, and connectivity." [ref=f2950e2133]:
+                          - generic [ref=f2950e2134]:
+                            - img [ref=f2950e2136]
+                            - generic [ref=f2950e2137]:
+                              - generic [ref=f2950e2138]: Ooma
+                              - generic [ref=f2950e2139]: A company that provides a range of services aimed at creating smart workplaces and homes. Ooma Inc. offers communications, monitoring, security, automation, productivity, and networking infrastructure applications, differentiating itself with comprehensive solutions for both residential and business environments. The target demographic includes homeowners and businesses seeking integrated smart technology solutions to enhance security, productivity, and connectivity.
+                        - cell "+32%" [ref=f2950e2140]:
+                          - generic [ref=f2950e2142]: +32%
+                        - cell "74K" [ref=f2950e2145]:
+                          - generic [ref=f2950e2146]: 74K
+                        - cell "$98.4M" [ref=f2950e2147]:
+                          - generic [ref=f2950e2148]: $98.4M
+                        - cell "Public" [ref=f2950e2149]:
+                          - generic [ref=f2950e2150]: Public
+                        - cell "1001-5000" [ref=f2950e2151]:
+                          - generic [ref=f2950e2152]: 1001-5000
+                        - cell "Business Technology Home" [ref=f2950e2153]:
+                          - generic [ref=f2950e2154]:
+                            - text: Business
+                            - text: Technology
+                            - text: Home
+                          - link [ref=f2950e2155]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/ooma
+                      - row "Overwolf Software platform that enables developers to create extensions for video games, enhancing the gaming experience. Overwolf provides a marketplace where these extensions can be accessed and utilized by gamers, offering a range of functionalities from in-game overlays to performance tracking. The platform primarily targets game developers and gamers looking to enrich their gaming sessions with additional features and tools. +58% 110K $97.2M Series D 101-250 Business Technology Software" [ref=f2950e2156]:
+                        - cell "Overwolf Software platform that enables developers to create extensions for video games, enhancing the gaming experience. Overwolf provides a marketplace where these extensions can be accessed and utilized by gamers, offering a range of functionalities from in-game overlays to performance tracking. The platform primarily targets game developers and gamers looking to enrich their gaming sessions with additional features and tools." [ref=f2950e2157]:
+                          - generic [ref=f2950e2158]:
+                            - img [ref=f2950e2160]
+                            - generic [ref=f2950e2161]:
+                              - generic [ref=f2950e2162]: Overwolf
+                              - generic [ref=f2950e2163]: Software platform that enables developers to create extensions for video games, enhancing the gaming experience. Overwolf provides a marketplace where these extensions can be accessed and utilized by gamers, offering a range of functionalities from in-game overlays to performance tracking. The platform primarily targets game developers and gamers looking to enrich their gaming sessions with additional features and tools.
+                        - cell "+58%" [ref=f2950e2164]:
+                          - generic [ref=f2950e2166]: +58%
+                        - cell "110K" [ref=f2950e2169]:
+                          - generic [ref=f2950e2170]: 110K
+                        - cell "$97.2M" [ref=f2950e2171]:
+                          - generic [ref=f2950e2172]: $97.2M
+                        - cell "Series D" [ref=f2950e2173]:
+                          - generic [ref=f2950e2174]: Series D
+                        - cell "101-250" [ref=f2950e2175]:
+                          - generic [ref=f2950e2176]: 101-250
+                        - cell "Business Technology Software" [ref=f2950e2177]:
+                          - generic [ref=f2950e2178]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2950e2179]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/overwolf
+                      - row "Endowus Online wealth management and digital advisor platform that allows users to invest their CPF, SRS, and cash savings. It provides financial planning and portfolio management services, differentiating itself by offering a comprehensive approach to managing various types of savings and investments. Endowus primarily serves customers in Singapore and Hong Kong, targeting individuals seeking professional financial advice and investment management solutions. +31% 18.1K $96.8M Venture Round 101-250 Business Finance Investing" [ref=f2950e2180]:
+                        - cell "Endowus Online wealth management and digital advisor platform that allows users to invest their CPF, SRS, and cash savings. It provides financial planning and portfolio management services, differentiating itself by offering a comprehensive approach to managing various types of savings and investments. Endowus primarily serves customers in Singapore and Hong Kong, targeting individuals seeking professional financial advice and investment management solutions." [ref=f2950e2181]:
+                          - generic [ref=f2950e2182]:
+                            - img [ref=f2950e2184]
+                            - generic [ref=f2950e2185]:
+                              - generic [ref=f2950e2186]: Endowus
+                              - generic [ref=f2950e2187]: Online wealth management and digital advisor platform that allows users to invest their CPF, SRS, and cash savings. It provides financial planning and portfolio management services, differentiating itself by offering a comprehensive approach to managing various types of savings and investments. Endowus primarily serves customers in Singapore and Hong Kong, targeting individuals seeking professional financial advice and investment management solutions.
+                        - cell "+31%" [ref=f2950e2188]:
+                          - generic [ref=f2950e2190]: +31%
+                        - cell "18.1K" [ref=f2950e2193]:
+                          - generic [ref=f2950e2194]: 18.1K
+                        - cell "$96.8M" [ref=f2950e2195]:
+                          - generic [ref=f2950e2196]: $96.8M
+                        - cell "Venture Round" [ref=f2950e2197]:
+                          - generic [ref=f2950e2198]: Venture Round
+                        - cell "101-250" [ref=f2950e2199]:
+                          - generic [ref=f2950e2200]: 101-250
+                        - cell "Business Finance Investing" [ref=f2950e2201]:
+                          - generic [ref=f2950e2202]:
+                            - text: Business
+                            - text: Finance
+                            - text: Investing
+                          - link [ref=f2950e2203]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/endowus
+                      - row "SheerID Company that designs and develops application software focused on identity verification solutions. Their platform enables retailers and associations to offer targeted discounts and special offers online by verifying the identities of eligible customers, differentiating itself through its robust and secure verification processes. SheerID primarily serves customers in the United States, including retailers and organizations looking to provide exclusive offers to specific groups. +310% 110K $96M Private Equity 101-250 Business Technology Industry" [ref=f2950e2204]:
+                        - cell "SheerID Company that designs and develops application software focused on identity verification solutions. Their platform enables retailers and associations to offer targeted discounts and special offers online by verifying the identities of eligible customers, differentiating itself through its robust and secure verification processes. SheerID primarily serves customers in the United States, including retailers and organizations looking to provide exclusive offers to specific groups." [ref=f2950e2205]:
+                          - generic [ref=f2950e2206]:
+                            - img [ref=f2950e2208]
+                            - generic [ref=f2950e2209]:
+                              - generic [ref=f2950e2210]: SheerID
+                              - generic [ref=f2950e2211]: Company that designs and develops application software focused on identity verification solutions. Their platform enables retailers and associations to offer targeted discounts and special offers online by verifying the identities of eligible customers, differentiating itself through its robust and secure verification processes. SheerID primarily serves customers in the United States, including retailers and organizations looking to provide exclusive offers to specific groups.
+                        - cell "+310%" [ref=f2950e2212]:
+                          - generic [ref=f2950e2214]: +310%
+                        - cell "110K" [ref=f2950e2217]:
+                          - generic [ref=f2950e2218]: 110K
+                        - cell "$96M" [ref=f2950e2219]:
+                          - generic [ref=f2950e2220]: $96M
+                        - cell "Private Equity" [ref=f2950e2221]:
+                          - generic [ref=f2950e2222]: Private Equity
+                        - cell "101-250" [ref=f2950e2223]:
+                          - generic [ref=f2950e2224]: 101-250
+                        - cell "Business Technology Industry" [ref=f2950e2225]:
+                          - generic [ref=f2950e2226]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2950e2227]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/sheerid
+                      - row "Aspire food group A North American company specializing in raising and processing crickets into all-natural, sustainable, superfood ingredients. These ingredients are nutritionally comparable to, or superior to, traditional livestock, cell-cultured, and plant-based alternatives, providing a sustainable and scalable solution to the growing global demand for food and raw materials. The company primarily targets environmentally conscious consumers and industries seeking sustainable food and raw material sources. +6500% 480 $95.7M Grant 51-100 Business Food & Beverage Industry" [ref=f2950e2228]:
+                        - cell "Aspire food group A North American company specializing in raising and processing crickets into all-natural, sustainable, superfood ingredients. These ingredients are nutritionally comparable to, or superior to, traditional livestock, cell-cultured, and plant-based alternatives, providing a sustainable and scalable solution to the growing global demand for food and raw materials. The company primarily targets environmentally conscious consumers and industries seeking sustainable food and raw material sources." [ref=f2950e2229]:
+                          - generic [ref=f2950e2230]:
+                            - img [ref=f2950e2232]
+                            - generic [ref=f2950e2233]:
+                              - generic [ref=f2950e2234]: Aspire food group
+                              - generic [ref=f2950e2235]: A North American company specializing in raising and processing crickets into all-natural, sustainable, superfood ingredients. These ingredients are nutritionally comparable to, or superior to, traditional livestock, cell-cultured, and plant-based alternatives, providing a sustainable and scalable solution to the growing global demand for food and raw materials. The company primarily targets environmentally conscious consumers and industries seeking sustainable food and raw material sources.
+                        - cell "+6500%" [ref=f2950e2236]:
+                          - generic [ref=f2950e2238]: +6500%
+                        - cell "480" [ref=f2950e2241]:
+                          - generic [ref=f2950e2242]: "480"
+                        - cell "$95.7M" [ref=f2950e2243]:
+                          - generic [ref=f2950e2244]: $95.7M
+                        - cell "Grant" [ref=f2950e2245]:
+                          - generic [ref=f2950e2246]: Grant
+                        - cell "51-100" [ref=f2950e2247]:
+                          - generic [ref=f2950e2248]: 51-100
+                        - cell "Business Food & Beverage Industry" [ref=f2950e2249]:
+                          - generic [ref=f2950e2250]:
+                            - text: Business
+                            - text: Food & Beverage
+                            - text: Industry
+                          - link [ref=f2950e2251]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aspire-food-group
+                      - row "Sylvera London-based company offering comprehensive carbon data services. Sylvera leverages advanced technology and a global team of experts in fields like machine learning, earth observation, and carbon policy to measure carbon and provide ratings and insights, distinguishing itself through its end-to-end approach. The company's services are primarily targeted at businesses and organizations seeking reliable carbon measurement and insights to support their sustainability goals. +230% 3.6K $95.4M Undisclosed 101-250 Business Industry Lifestyle & Culture" [ref=f2950e2252]:
+                        - cell "Sylvera London-based company offering comprehensive carbon data services. Sylvera leverages advanced technology and a global team of experts in fields like machine learning, earth observation, and carbon policy to measure carbon and provide ratings and insights, distinguishing itself through its end-to-end approach. The company's services are primarily targeted at businesses and organizations seeking reliable carbon measurement and insights to support their sustainability goals." [ref=f2950e2253]:
+                          - generic [ref=f2950e2254]:
+                            - img [ref=f2950e2256]
+                            - generic [ref=f2950e2257]:
+                              - generic [ref=f2950e2258]: Sylvera
+                              - generic [ref=f2950e2259]: London-based company offering comprehensive carbon data services. Sylvera leverages advanced technology and a global team of experts in fields like machine learning, earth observation, and carbon policy to measure carbon and provide ratings and insights, distinguishing itself through its end-to-end approach. The company's services are primarily targeted at businesses and organizations seeking reliable carbon measurement and insights to support their sustainability goals.
+                        - cell "+230%" [ref=f2950e2260]:
+                          - generic [ref=f2950e2262]: +230%
+                        - cell "3.6K" [ref=f2950e2265]:
+                          - generic [ref=f2950e2266]: 3.6K
+                        - cell "$95.4M" [ref=f2950e2267]:
+                          - generic [ref=f2950e2268]: $95.4M
+                        - cell "Undisclosed" [ref=f2950e2269]:
+                          - generic [ref=f2950e2270]: Undisclosed
+                        - cell "101-250" [ref=f2950e2271]:
+                          - generic [ref=f2950e2272]: 101-250
+                        - cell "Business Industry Lifestyle & Culture" [ref=f2950e2273]:
+                          - generic [ref=f2950e2274]:
+                            - text: Business
+                            - text: Industry
+                            - text: Lifestyle & Culture
+                          - link [ref=f2950e2275]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/sylvera
+                      - row "Monarch app The Monarch app is a comprehensive financial optimization platform designed to assist users in managing their finances effectively. It provides features such as budgeting, expense tracking, financial goal setting, and investment tracking, all within a user-friendly interface available on both web and mobile platforms. The app primarily targets individuals and families looking to achieve their financial goals through detailed financial planning and insights. +1400% 8.1K $94.8M Series B 101-250 Technology Finance Personal Finance" [ref=f2950e2276]:
+                        - cell "Monarch app The Monarch app is a comprehensive financial optimization platform designed to assist users in managing their finances effectively. It provides features such as budgeting, expense tracking, financial goal setting, and investment tracking, all within a user-friendly interface available on both web and mobile platforms. The app primarily targets individuals and families looking to achieve their financial goals through detailed financial planning and insights." [ref=f2950e2277]:
+                          - generic [ref=f2950e2278]:
+                            - img [ref=f2950e2280]
+                            - generic [ref=f2950e2281]:
+                              - generic [ref=f2950e2282]: Monarch app
+                              - generic [ref=f2950e2283]: The Monarch app is a comprehensive financial optimization platform designed to assist users in managing their finances effectively. It provides features such as budgeting, expense tracking, financial goal setting, and investment tracking, all within a user-friendly interface available on both web and mobile platforms. The app primarily targets individuals and families looking to achieve their financial goals through detailed financial planning and insights.
+                        - cell "+1400%" [ref=f2950e2284]:
+                          - generic [ref=f2950e2286]: +1400%
+                        - cell "8.1K" [ref=f2950e2289]:
+                          - generic [ref=f2950e2290]: 8.1K
+                        - cell "$94.8M" [ref=f2950e2291]:
+                          - generic [ref=f2950e2292]: $94.8M
+                        - cell "Series B" [ref=f2950e2293]:
+                          - generic [ref=f2950e2294]: Series B
+                        - cell "101-250" [ref=f2950e2295]:
+                          - generic [ref=f2950e2296]: 101-250
+                        - cell "Technology Finance Personal Finance" [ref=f2950e2297]:
+                          - generic [ref=f2950e2298]:
+                            - text: Technology
+                            - text: Finance
+                            - text: Personal Finance
+                          - link [ref=f2950e2299]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/monarch-app
+                      - row "Clipboard Health Technology-focused company in the healthcare sector that provides a platform to connect healthcare professionals with open shifts at various healthcare facilities. The platform offers flexibility and freedom for healthcare professionals while providing efficient staffing solutions for healthcare facilities, differentiating itself through its user-friendly interface and real-time shift matching. Clipboard Health primarily targets healthcare professionals seeking flexible work opportunities and healthcare facilities in need of reliable staffing solutions. +490% 18.1K $94.1M Series C 501-1000 Business Technology Health & Wellness" [ref=f2950e2300]:
+                        - cell "Clipboard Health Technology-focused company in the healthcare sector that provides a platform to connect healthcare professionals with open shifts at various healthcare facilities. The platform offers flexibility and freedom for healthcare professionals while providing efficient staffing solutions for healthcare facilities, differentiating itself through its user-friendly interface and real-time shift matching. Clipboard Health primarily targets healthcare professionals seeking flexible work opportunities and healthcare facilities in need of reliable staffing solutions." [ref=f2950e2301]:
+                          - generic [ref=f2950e2302]:
+                            - img [ref=f2950e2304]
+                            - generic [ref=f2950e2305]:
+                              - generic [ref=f2950e2306]: Clipboard Health
+                              - generic [ref=f2950e2307]: Technology-focused company in the healthcare sector that provides a platform to connect healthcare professionals with open shifts at various healthcare facilities. The platform offers flexibility and freedom for healthcare professionals while providing efficient staffing solutions for healthcare facilities, differentiating itself through its user-friendly interface and real-time shift matching. Clipboard Health primarily targets healthcare professionals seeking flexible work opportunities and healthcare facilities in need of reliable staffing solutions.
+                        - cell "+490%" [ref=f2950e2308]:
+                          - generic [ref=f2950e2310]: +490%
+                        - cell "18.1K" [ref=f2950e2313]:
+                          - generic [ref=f2950e2314]: 18.1K
+                        - cell "$94.1M" [ref=f2950e2315]:
+                          - generic [ref=f2950e2316]: $94.1M
+                        - cell "Series C" [ref=f2950e2317]:
+                          - generic [ref=f2950e2318]: Series C
+                        - cell "501-1000" [ref=f2950e2319]:
+                          - generic [ref=f2950e2320]: 501-1000
+                        - cell "Business Technology Health & Wellness" [ref=f2950e2321]:
+                          - generic [ref=f2950e2322]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2950e2323]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/clipboard-health
+                      - row "Ox security A company that focuses on cybersecurity solutions, particularly in the realm of software supply chain security. They aim to help organizations secure their software development lifecycle by providing tools and services that identify and mitigate vulnerabilities in the software supply chain. This includes ensuring the integrity of code, managing dependencies, and protecting against potential threats that could compromise software products. +1250% 6.6K $94M Series B 101-250 Business Technology Cybersecurity" [ref=f2950e2324]:
+                        - cell "Ox security A company that focuses on cybersecurity solutions, particularly in the realm of software supply chain security. They aim to help organizations secure their software development lifecycle by providing tools and services that identify and mitigate vulnerabilities in the software supply chain. This includes ensuring the integrity of code, managing dependencies, and protecting against potential threats that could compromise software products." [ref=f2950e2325]:
+                          - generic [ref=f2950e2326]:
+                            - img [ref=f2950e2328]
+                            - generic [ref=f2950e2329]:
+                              - generic [ref=f2950e2330]: Ox security
+                              - generic [ref=f2950e2331]: A company that focuses on cybersecurity solutions, particularly in the realm of software supply chain security. They aim to help organizations secure their software development lifecycle by providing tools and services that identify and mitigate vulnerabilities in the software supply chain. This includes ensuring the integrity of code, managing dependencies, and protecting against potential threats that could compromise software products.
+                        - cell "+1250%" [ref=f2950e2332]:
+                          - generic [ref=f2950e2334]: +1250%
+                        - cell "6.6K" [ref=f2950e2337]:
+                          - generic [ref=f2950e2338]: 6.6K
+                        - cell "$94M" [ref=f2950e2339]:
+                          - generic [ref=f2950e2340]: $94M
+                        - cell "Series B" [ref=f2950e2341]:
+                          - generic [ref=f2950e2342]: Series B
+                        - cell "101-250" [ref=f2950e2343]:
+                          - generic [ref=f2950e2344]: 101-250
+                        - cell "Business Technology Cybersecurity" [ref=f2950e2345]:
+                          - generic [ref=f2950e2346]:
+                            - text: Business
+                            - text: Technology
+                            - text: Cybersecurity
+                          - link [ref=f2950e2347]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/ox-security-CM8zDFfM
+                      - row "Birdeye Birdeye is a reputation management and customer experience platform designed to help businesses improve their online presence and build stronger customer relationships. It offers features such as review generation, social listening, surveys, and messaging, enabling businesses to monitor and respond to customer feedback across multiple channels. Birdeye primarily serves small to medium-sized businesses and enterprises looking to enhance their brand reputation, customer satisfaction, and engagement. +417% 49.5K $93M Series C 1001-5000 Technology Artificial Intelligence Business" [ref=f2950e2348]:
+                        - cell "Birdeye Birdeye is a reputation management and customer experience platform designed to help businesses improve their online presence and build stronger customer relationships. It offers features such as review generation, social listening, surveys, and messaging, enabling businesses to monitor and respond to customer feedback across multiple channels. Birdeye primarily serves small to medium-sized businesses and enterprises looking to enhance their brand reputation, customer satisfaction, and engagement." [ref=f2950e2349]:
+                          - generic [ref=f2950e2350]:
+                            - img [ref=f2950e2352]
+                            - generic [ref=f2950e2353]:
+                              - generic [ref=f2950e2354]: Birdeye
+                              - generic [ref=f2950e2355]: Birdeye is a reputation management and customer experience platform designed to help businesses improve their online presence and build stronger customer relationships. It offers features such as review generation, social listening, surveys, and messaging, enabling businesses to monitor and respond to customer feedback across multiple channels. Birdeye primarily serves small to medium-sized businesses and enterprises looking to enhance their brand reputation, customer satisfaction, and engagement.
+                        - cell "+417%" [ref=f2950e2356]:
+                          - generic [ref=f2950e2358]: +417%
+                        - cell "49.5K" [ref=f2950e2361]:
+                          - generic [ref=f2950e2362]: 49.5K
+                        - cell "$93M" [ref=f2950e2363]:
+                          - generic [ref=f2950e2364]: $93M
+                        - cell "Series C" [ref=f2950e2365]:
+                          - generic [ref=f2950e2366]: Series C
+                        - cell "1001-5000" [ref=f2950e2367]:
+                          - generic [ref=f2950e2368]: 1001-5000
+                        - cell "Technology Artificial Intelligence Business" [ref=f2950e2369]:
+                          - generic [ref=f2950e2370]:
+                            - text: Technology
+                            - text: Artificial Intelligence
+                            - text: Business
+                          - link [ref=f2950e2371]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/birdeye
+                      - row "Spot AI Company that develops advanced AI camera systems aimed at enhancing workplace safety and operational efficiency for businesses. Spot AI differentiates itself by leveraging expertise from former engineers of Cisco Meraki, Samsara, and Stanford to create intelligent, user-friendly surveillance solutions. The primary target demographic includes businesses seeking to improve safety protocols and streamline operations through innovative camera technology. +2100% 6.6K $93M Series B 101-250 Business Technology Artificial Intelligence" [ref=f2950e2372]:
+                        - cell "Spot AI Company that develops advanced AI camera systems aimed at enhancing workplace safety and operational efficiency for businesses. Spot AI differentiates itself by leveraging expertise from former engineers of Cisco Meraki, Samsara, and Stanford to create intelligent, user-friendly surveillance solutions. The primary target demographic includes businesses seeking to improve safety protocols and streamline operations through innovative camera technology." [ref=f2950e2373]:
+                          - generic [ref=f2950e2374]:
+                            - img [ref=f2950e2376]
+                            - generic [ref=f2950e2377]:
+                              - generic [ref=f2950e2378]: Spot AI
+                              - generic [ref=f2950e2379]: Company that develops advanced AI camera systems aimed at enhancing workplace safety and operational efficiency for businesses. Spot AI differentiates itself by leveraging expertise from former engineers of Cisco Meraki, Samsara, and Stanford to create intelligent, user-friendly surveillance solutions. The primary target demographic includes businesses seeking to improve safety protocols and streamline operations through innovative camera technology.
+                        - cell "+2100%" [ref=f2950e2380]:
+                          - generic [ref=f2950e2382]: +2100%
+                        - cell "6.6K" [ref=f2950e2385]:
+                          - generic [ref=f2950e2386]: 6.6K
+                        - cell "$93M" [ref=f2950e2387]:
+                          - generic [ref=f2950e2388]: $93M
+                        - cell "Series B" [ref=f2950e2389]:
+                          - generic [ref=f2950e2390]: Series B
+                        - cell "101-250" [ref=f2950e2391]:
+                          - generic [ref=f2950e2392]: 101-250
+                        - cell "Business Technology Artificial Intelligence" [ref=f2950e2393]:
+                          - generic [ref=f2950e2394]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2950e2395]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/spot-ai
+                      - row "Oneof Mass-consumer Web3 company aiming to connect non-crypto-native fans to iconic brands, artists, and athletes. Built on the Tezos and Polygon blockchains, Oneof is a green NFT platform focused on music, sports, and lifestyle, offering affordable NFTs that can be purchased with various payment methods. It targets fans of music, sports, and lifestyle who are interested in digital collectibles and NFTs. +91% 27.1K $92.7M Convertable Note 51-100 Business Technology Entertainment" [ref=f2950e2396]:
+                        - cell "Oneof Mass-consumer Web3 company aiming to connect non-crypto-native fans to iconic brands, artists, and athletes. Built on the Tezos and Polygon blockchains, Oneof is a green NFT platform focused on music, sports, and lifestyle, offering affordable NFTs that can be purchased with various payment methods. It targets fans of music, sports, and lifestyle who are interested in digital collectibles and NFTs." [ref=f2950e2397]:
+                          - generic [ref=f2950e2398]:
+                            - img [ref=f2950e2400]
+                            - generic [ref=f2950e2401]:
+                              - generic [ref=f2950e2402]: Oneof
+                              - generic [ref=f2950e2403]: Mass-consumer Web3 company aiming to connect non-crypto-native fans to iconic brands, artists, and athletes. Built on the Tezos and Polygon blockchains, Oneof is a green NFT platform focused on music, sports, and lifestyle, offering affordable NFTs that can be purchased with various payment methods. It targets fans of music, sports, and lifestyle who are interested in digital collectibles and NFTs.
+                        - cell "+91%" [ref=f2950e2404]:
+                          - generic [ref=f2950e2406]: +91%
+                        - cell "27.1K" [ref=f2950e2409]:
+                          - generic [ref=f2950e2410]: 27.1K
+                        - cell "$92.7M" [ref=f2950e2411]:
+                          - generic [ref=f2950e2412]: $92.7M
+                        - cell "Convertable Note" [ref=f2950e2413]:
+                          - generic [ref=f2950e2414]: Convertable Note
+                        - cell "51-100" [ref=f2950e2415]:
+                          - generic [ref=f2950e2416]: 51-100
+                        - cell "Business Technology Entertainment" [ref=f2950e2417]:
+                          - generic [ref=f2950e2418]:
+                            - text: Business
+                            - text: Technology
+                            - text: Entertainment
+                          - link [ref=f2950e2419]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/oneof
+                      - row "Tomorrow health Healthcare company focused on providing exceptional home-based care for patients and their families. Tomorrow Health partners with physicians, insurers, and home-based care providers to enhance the patient experience and improve the quality and reliability of home healthcare services. The primary beneficiaries of Tomorrow Health's services are patients requiring home-based medical care and their families. +586% 3.6K $92.5M Series B 101-250 Healthcare Home Technology" [ref=f2950e2420]:
+                        - cell "Tomorrow health Healthcare company focused on providing exceptional home-based care for patients and their families. Tomorrow Health partners with physicians, insurers, and home-based care providers to enhance the patient experience and improve the quality and reliability of home healthcare services. The primary beneficiaries of Tomorrow Health's services are patients requiring home-based medical care and their families." [ref=f2950e2421]:
+                          - generic [ref=f2950e2422]:
+                            - img [ref=f2950e2424]
+                            - generic [ref=f2950e2425]:
+                              - generic [ref=f2950e2426]: Tomorrow health
+                              - generic [ref=f2950e2427]: Healthcare company focused on providing exceptional home-based care for patients and their families. Tomorrow Health partners with physicians, insurers, and home-based care providers to enhance the patient experience and improve the quality and reliability of home healthcare services. The primary beneficiaries of Tomorrow Health's services are patients requiring home-based medical care and their families.
+                        - cell "+586%" [ref=f2950e2428]:
+                          - generic [ref=f2950e2430]: +586%
+                        - cell "3.6K" [ref=f2950e2433]:
+                          - generic [ref=f2950e2434]: 3.6K
+                        - cell "$92.5M" [ref=f2950e2435]:
+                          - generic [ref=f2950e2436]: $92.5M
+                        - cell "Series B" [ref=f2950e2437]:
+                          - generic [ref=f2950e2438]: Series B
+                        - cell "101-250" [ref=f2950e2439]:
+                          - generic [ref=f2950e2440]: 101-250
+                        - cell "Healthcare Home Technology" [ref=f2950e2441]:
+                          - generic [ref=f2950e2442]:
+                            - text: Healthcare
+                            - text: Home
+                            - text: Technology
+                          - link [ref=f2950e2443]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/tomorrow-health
+                      - row "FreightWaves A fast-growing enterprise SaaS company that provides data and analytics for the global freight market. Founded in 2016, it is the leading supply chain intelligence platform, used by over one million professionals and more than 500 global enterprises, offering insights and analytics to help businesses make informed decisions in the freight and logistics industry. FreightWaves primarily serves professionals and enterprises in the freight and logistics sector seeking comprehensive data and analytics solutions. +350% 22.2K $92.4M Private Equity 251-500 Business Technology Supply Chain & Logistics" [ref=f2950e2444]:
+                        - cell "FreightWaves A fast-growing enterprise SaaS company that provides data and analytics for the global freight market. Founded in 2016, it is the leading supply chain intelligence platform, used by over one million professionals and more than 500 global enterprises, offering insights and analytics to help businesses make informed decisions in the freight and logistics industry. FreightWaves primarily serves professionals and enterprises in the freight and logistics sector seeking comprehensive data and analytics solutions." [ref=f2950e2445]:
+                          - generic [ref=f2950e2446]:
+                            - img [ref=f2950e2448]
+                            - generic [ref=f2950e2449]:
+                              - generic [ref=f2950e2450]: FreightWaves
+                              - generic [ref=f2950e2451]: A fast-growing enterprise SaaS company that provides data and analytics for the global freight market. Founded in 2016, it is the leading supply chain intelligence platform, used by over one million professionals and more than 500 global enterprises, offering insights and analytics to help businesses make informed decisions in the freight and logistics industry. FreightWaves primarily serves professionals and enterprises in the freight and logistics sector seeking comprehensive data and analytics solutions.
+                        - cell "+350%" [ref=f2950e2452]:
+                          - generic [ref=f2950e2454]: +350%
+                        - cell "22.2K" [ref=f2950e2457]:
+                          - generic [ref=f2950e2458]: 22.2K
+                        - cell "$92.4M" [ref=f2950e2459]:
+                          - generic [ref=f2950e2460]: $92.4M
+                        - cell "Private Equity" [ref=f2950e2461]:
+                          - generic [ref=f2950e2462]: Private Equity
+                        - cell "251-500" [ref=f2950e2463]:
+                          - generic [ref=f2950e2464]: 251-500
+                        - cell "Business Technology Supply Chain & Logistics" [ref=f2950e2465]:
+                          - generic [ref=f2950e2466]:
+                            - text: Business
+                            - text: Technology
+                            - text: Supply Chain & Logistics
+                          - link [ref=f2950e2467]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/freightwaves-inc
+                      - row "Nivoda Company focused on addressing inefficiencies in diamond trading by streamlining the sourcing process. Nivoda differentiates itself by helping businesses increase sales and margins while removing the operational burden of sourcing diamonds, regardless of the business's size or location. The primary target demographic includes jewelry retailers and diamond traders seeking to optimize their supply chain and improve profitability. +1525% 18.1K $92M Debt Financing 251-500 Business Fashion Industry" [ref=f2950e2468]:
+                        - cell "Nivoda Company focused on addressing inefficiencies in diamond trading by streamlining the sourcing process. Nivoda differentiates itself by helping businesses increase sales and margins while removing the operational burden of sourcing diamonds, regardless of the business's size or location. The primary target demographic includes jewelry retailers and diamond traders seeking to optimize their supply chain and improve profitability." [ref=f2950e2469]:
+                          - generic [ref=f2950e2470]:
+                            - img [ref=f2950e2472]
+                            - generic [ref=f2950e2473]:
+                              - generic [ref=f2950e2474]: Nivoda
+                              - generic [ref=f2950e2475]: Company focused on addressing inefficiencies in diamond trading by streamlining the sourcing process. Nivoda differentiates itself by helping businesses increase sales and margins while removing the operational burden of sourcing diamonds, regardless of the business's size or location. The primary target demographic includes jewelry retailers and diamond traders seeking to optimize their supply chain and improve profitability.
+                        - cell "+1525%" [ref=f2950e2476]:
+                          - generic [ref=f2950e2478]: +1525%
+                        - cell "18.1K" [ref=f2950e2481]:
+                          - generic [ref=f2950e2482]: 18.1K
+                        - cell "$92M" [ref=f2950e2483]:
+                          - generic [ref=f2950e2484]: $92M
+                        - cell "Debt Financing" [ref=f2950e2485]:
+                          - generic [ref=f2950e2486]: Debt Financing
+                        - cell "251-500" [ref=f2950e2487]:
+                          - generic [ref=f2950e2488]: 251-500
+                        - cell "Business Fashion Industry" [ref=f2950e2489]:
+                          - generic [ref=f2950e2490]:
+                            - text: Business
+                            - text: Fashion
+                            - text: Industry
+                          - link [ref=f2950e2491]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/nivoda
+                      - row "Planful Financial planning and analysis (FP&A) software company that offers solutions for budgeting, forecasting, reporting, and financial consolidation. The platform aims to streamline financial processes and enhance decision-making through automation and real-time data insights, differentiating itself by serving over 1,350 customers, including notable names like 23andMe, Bose, and the Boston Red Sox. Planful primarily targets businesses seeking to accelerate cycle times, increase productivity, and improve financial accuracy. +140% 6.6K $91.8M Venture Round 251-500 Business Technology Software" [ref=f2950e2492]:
+                        - cell "Planful Financial planning and analysis (FP&A) software company that offers solutions for budgeting, forecasting, reporting, and financial consolidation. The platform aims to streamline financial processes and enhance decision-making through automation and real-time data insights, differentiating itself by serving over 1,350 customers, including notable names like 23andMe, Bose, and the Boston Red Sox. Planful primarily targets businesses seeking to accelerate cycle times, increase productivity, and improve financial accuracy." [ref=f2950e2493]:
+                          - generic [ref=f2950e2494]:
+                            - img [ref=f2950e2496]
+                            - generic [ref=f2950e2497]:
+                              - generic [ref=f2950e2498]: Planful
+                              - generic [ref=f2950e2499]: Financial planning and analysis (FP&A) software company that offers solutions for budgeting, forecasting, reporting, and financial consolidation. The platform aims to streamline financial processes and enhance decision-making through automation and real-time data insights, differentiating itself by serving over 1,350 customers, including notable names like 23andMe, Bose, and the Boston Red Sox. Planful primarily targets businesses seeking to accelerate cycle times, increase productivity, and improve financial accuracy.
+                        - cell "+140%" [ref=f2950e2500]:
+                          - generic [ref=f2950e2502]: +140%
+                        - cell "6.6K" [ref=f2950e2505]:
+                          - generic [ref=f2950e2506]: 6.6K
+                        - cell "$91.8M" [ref=f2950e2507]:
+                          - generic [ref=f2950e2508]: $91.8M
+                        - cell "Venture Round" [ref=f2950e2509]:
+                          - generic [ref=f2950e2510]: Venture Round
+                        - cell "251-500" [ref=f2950e2511]:
+                          - generic [ref=f2950e2512]: 251-500
+                        - cell "Business Technology Software" [ref=f2950e2513]:
+                          - generic [ref=f2950e2514]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2950e2515]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/planful
+                      - row "Atom Computing A company focused on building quantum computers using nuclear spin qubits formed from arrays of optically-trapped neutral atoms. They utilize lasers to cool, trap, and control their qubits wirelessly, with their prototype platform, Phoenix, leveraging the power of 100 qubits for innovative quantum algorithm development. Atom Computing primarily targets researchers and organizations involved in quantum computing and advanced computational research. +1225% 6.6K $91.2M Undisclosed 101-250 Business Technology Artificial Intelligence" [ref=f2950e2516]:
+                        - cell "Atom Computing A company focused on building quantum computers using nuclear spin qubits formed from arrays of optically-trapped neutral atoms. They utilize lasers to cool, trap, and control their qubits wirelessly, with their prototype platform, Phoenix, leveraging the power of 100 qubits for innovative quantum algorithm development. Atom Computing primarily targets researchers and organizations involved in quantum computing and advanced computational research." [ref=f2950e2517]:
+                          - generic [ref=f2950e2518]:
+                            - img [ref=f2950e2520]
+                            - generic [ref=f2950e2521]:
+                              - generic [ref=f2950e2522]: Atom Computing
+                              - generic [ref=f2950e2523]: A company focused on building quantum computers using nuclear spin qubits formed from arrays of optically-trapped neutral atoms. They utilize lasers to cool, trap, and control their qubits wirelessly, with their prototype platform, Phoenix, leveraging the power of 100 qubits for innovative quantum algorithm development. Atom Computing primarily targets researchers and organizations involved in quantum computing and advanced computational research.
+                        - cell "+1225%" [ref=f2950e2524]:
+                          - generic [ref=f2950e2526]: +1225%
+                        - cell "6.6K" [ref=f2950e2529]:
+                          - generic [ref=f2950e2530]: 6.6K
+                        - cell "$91.2M" [ref=f2950e2531]:
+                          - generic [ref=f2950e2532]: $91.2M
+                        - cell "Undisclosed" [ref=f2950e2533]:
+                          - generic [ref=f2950e2534]: Undisclosed
+                        - cell "101-250" [ref=f2950e2535]:
+                          - generic [ref=f2950e2536]: 101-250
+                        - cell "Business Technology Artificial Intelligence" [ref=f2950e2537]:
+                          - generic [ref=f2950e2538]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2950e2539]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/atom-computing
+                      - row "PlanRadar Software company offering a platform for digital documentation, communication, and reporting in the construction, facility management, and real estate sectors. The platform enhances project management efficiency by providing real-time updates, task tracking, and comprehensive reporting tools, differentiating itself with its user-friendly interface and robust feature set. PlanRadar primarily serves professionals in construction, facility management, and real estate who require streamlined project oversight and improved communication workflows. +100% 22.2K $91.2M Series B 101-250 Business Technology Industry" [ref=f2950e2540]:
+                        - cell "PlanRadar Software company offering a platform for digital documentation, communication, and reporting in the construction, facility management, and real estate sectors. The platform enhances project management efficiency by providing real-time updates, task tracking, and comprehensive reporting tools, differentiating itself with its user-friendly interface and robust feature set. PlanRadar primarily serves professionals in construction, facility management, and real estate who require streamlined project oversight and improved communication workflows." [ref=f2950e2541]:
+                          - generic [ref=f2950e2542]:
+                            - img [ref=f2950e2544]
+                            - generic [ref=f2950e2545]:
+                              - generic [ref=f2950e2546]: PlanRadar
+                              - generic [ref=f2950e2547]: Software company offering a platform for digital documentation, communication, and reporting in the construction, facility management, and real estate sectors. The platform enhances project management efficiency by providing real-time updates, task tracking, and comprehensive reporting tools, differentiating itself with its user-friendly interface and robust feature set. PlanRadar primarily serves professionals in construction, facility management, and real estate who require streamlined project oversight and improved communication workflows.
+                        - cell "+100%" [ref=f2950e2548]:
+                          - generic [ref=f2950e2550]: +100%
+                        - cell "22.2K" [ref=f2950e2553]:
+                          - generic [ref=f2950e2554]: 22.2K
+                        - cell "$91.2M" [ref=f2950e2555]:
+                          - generic [ref=f2950e2556]: $91.2M
+                        - cell "Series B" [ref=f2950e2557]:
+                          - generic [ref=f2950e2558]: Series B
+                        - cell "101-250" [ref=f2950e2559]:
+                          - generic [ref=f2950e2560]: 101-250
+                        - cell "Business Technology Industry" [ref=f2950e2561]:
+                          - generic [ref=f2950e2562]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f2950e2563]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/planradar
+                      - row "Diligent Robotics An AI company based in Austin, Texas, that develops robotic assistants to aid healthcare workers with routine tasks. Diligent Robotics differentiates itself by creating robots like Moxi, which are designed to handle logistical tasks in hospitals, thereby allowing healthcare professionals to dedicate more time to patient care. The primary beneficiaries of Diligent Robotics' innovations are healthcare workers and hospital administrators seeking to improve efficiency and patient care quality. +5700% 2.4K $90.8M Venture Round 101-250 Business Technology Health & Wellness" [ref=f2950e2564]:
+                        - cell "Diligent Robotics An AI company based in Austin, Texas, that develops robotic assistants to aid healthcare workers with routine tasks. Diligent Robotics differentiates itself by creating robots like Moxi, which are designed to handle logistical tasks in hospitals, thereby allowing healthcare professionals to dedicate more time to patient care. The primary beneficiaries of Diligent Robotics' innovations are healthcare workers and hospital administrators seeking to improve efficiency and patient care quality." [ref=f2950e2565]:
+                          - generic [ref=f2950e2566]:
+                            - img [ref=f2950e2568]
+                            - generic [ref=f2950e2569]:
+                              - generic [ref=f2950e2570]: Diligent Robotics
+                              - generic [ref=f2950e2571]: An AI company based in Austin, Texas, that develops robotic assistants to aid healthcare workers with routine tasks. Diligent Robotics differentiates itself by creating robots like Moxi, which are designed to handle logistical tasks in hospitals, thereby allowing healthcare professionals to dedicate more time to patient care. The primary beneficiaries of Diligent Robotics' innovations are healthcare workers and hospital administrators seeking to improve efficiency and patient care quality.
+                        - cell "+5700%" [ref=f2950e2572]:
+                          - generic [ref=f2950e2574]: +5700%
+                        - cell "2.4K" [ref=f2950e2577]:
+                          - generic [ref=f2950e2578]: 2.4K
+                        - cell "$90.8M" [ref=f2950e2579]:
+                          - generic [ref=f2950e2580]: $90.8M
+                        - cell "Venture Round" [ref=f2950e2581]:
+                          - generic [ref=f2950e2582]: Venture Round
+                        - cell "101-250" [ref=f2950e2583]:
+                          - generic [ref=f2950e2584]: 101-250
+                        - cell "Business Technology Health & Wellness" [ref=f2950e2585]:
+                          - generic [ref=f2950e2586]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2950e2587]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/diligent-robotics
+                      - row "Permitflow PermitFlow is a construction permitting software platform designed to streamline the permit application and management process for builders and owners. By digitizing and automating tasks such as permit research, preparation, submission, and tracking, it reduces manual effort and accelerates approval timelines. This platform is particularly beneficial for developers, contractors, architects, and permit expediters seeking efficient solutions to navigate complex permitting procedures across various municipalities. +6100% 5.4K $90.5M Series B 51-100 Construction Technology Insurance" [ref=f2950e2588]:
+                        - cell "Permitflow PermitFlow is a construction permitting software platform designed to streamline the permit application and management process for builders and owners. By digitizing and automating tasks such as permit research, preparation, submission, and tracking, it reduces manual effort and accelerates approval timelines. This platform is particularly beneficial for developers, contractors, architects, and permit expediters seeking efficient solutions to navigate complex permitting procedures across various municipalities." [ref=f2950e2589]:
+                          - generic [ref=f2950e2590]:
+                            - img [ref=f2950e2592]
+                            - generic [ref=f2950e2593]:
+                              - generic [ref=f2950e2594]: Permitflow
+                              - generic [ref=f2950e2595]: PermitFlow is a construction permitting software platform designed to streamline the permit application and management process for builders and owners. By digitizing and automating tasks such as permit research, preparation, submission, and tracking, it reduces manual effort and accelerates approval timelines. This platform is particularly beneficial for developers, contractors, architects, and permit expediters seeking efficient solutions to navigate complex permitting procedures across various municipalities.
+                        - cell "+6100%" [ref=f2950e2596]:
+                          - generic [ref=f2950e2598]: +6100%
+                        - cell "5.4K" [ref=f2950e2601]:
+                          - generic [ref=f2950e2602]: 5.4K
+                        - cell "$90.5M" [ref=f2950e2603]:
+                          - generic [ref=f2950e2604]: $90.5M
+                        - cell "Series B" [ref=f2950e2605]:
+                          - generic [ref=f2950e2606]: Series B
+                        - cell "51-100" [ref=f2950e2607]:
+                          - generic [ref=f2950e2608]: 51-100
+                        - cell "Construction Technology Insurance" [ref=f2950e2609]:
+                          - generic [ref=f2950e2610]:
+                            - text: Construction
+                            - text: Technology
+                            - text: Insurance
+                          - link [ref=f2950e2611]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/permitflow
+                  - generic [ref=f2950e2612]:
+                    - link [ref=f2950e2613] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-10m-100m-highest-total-funding
+                    - generic [ref=f2950e2614]: Page 1 of 28
+                    - link "Next" [ref=f2950e2615] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-10m-100m-highest-total-funding?page=2
+                      - generic [ref=f2950e2616]:
+                        - generic [ref=f2950e2617]: Next
+                        - img [ref=f2950e2618]
+              - contentinfo [ref=f2950e1037]:
+                - paragraph [ref=f2950e1038]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2949e39]:
+          - list "유용한 링크" [ref=f2949e41]:
+            - listitem [ref=f2949e42]:
+              - link "쿠키 설정" [ref=f2949e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2949e44]:
+              - link "법률 정보" [ref=f2949e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2949e46]:
+              - link "문의하기" [ref=f2949e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2949e48] [cursor=pointer]
+        - contentinfo [ref=f2949e53]:
+          - generic [ref=f2949e54]:
+            - generic [ref=f2949e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2949e56]
+              - paragraph [ref=f2949e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2949e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2949e59]:
+              - generic [ref=f2949e60]:
+                - paragraph [ref=f2949e61]: Semrush
+                - list [ref=f2949e62]:
+                  - listitem [ref=f2949e63]:
+                    - link "Semrush One" [ref=f2949e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2949e65]:
+                    - link "기능" [ref=f2949e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2949e67]:
+                    - link "가격" [ref=f2949e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2949e69]:
+                    - link "Semrush 비교" [ref=f2949e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2949e71]:
+                    - link "성공사례" [ref=f2949e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2949e73]:
+                    - link "통계 자료 및 수치" [ref=f2949e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2949e75]:
+                    - link "제휴 프로그램" [ref=f2949e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2949e77]:
+                - paragraph [ref=f2949e78]: 추가 도구
+                - list [ref=f2949e79]:
+                  - listitem [ref=f2949e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2949e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2949e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2949e84]:
+                    - link "엔터프라이즈 SI" [ref=f2949e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2949e86]:
+                    - link "Insights24" [ref=f2949e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e88]:
+                    - link "Mfour" [ref=f2949e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e90]:
+                    - link "App Center" [ref=f2949e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e92]:
+                    - link "상위 웹사이트" [ref=f2949e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e94]:
+                    - link "무료 도구" [ref=f2949e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2949e96]:
+                    - link "Sensor" [ref=f2949e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2949e98]:
+                - paragraph [ref=f2949e99]: 회사
+                - list [ref=f2949e100]:
+                  - listitem [ref=f2949e101]:
+                    - link "회사 정보" [ref=f2949e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2949e103]:
+                    - link "뉴스" [ref=f2949e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2949e105]:
+                    - link "지원 가능 직무" [ref=f2949e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2949e107]:
+                    - link "파트너" [ref=f2949e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2949e109]:
+                    - link "Semrush Select" [ref=f2949e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2949e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2949e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2949e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2949e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2949e115]:
+                    - link "문의하기" [ref=f2949e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2949e117]:
+                - generic [ref=f2949e118]:
+                  - paragraph [ref=f2949e119]: 지원
+                  - list [ref=f2949e120]:
+                    - listitem [ref=f2949e121]:
+                      - link "지식 베이스" [ref=f2949e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2949e123]:
+                      - link "아카데미" [ref=f2949e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2949e125]:
+                      - link "Semrush API" [ref=f2949e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2949e127]:
+                  - paragraph [ref=f2949e128]: 업계 뉴스
+                  - list [ref=f2949e129]:
+                    - listitem [ref=f2949e130]:
+                      - link "Semrush 블로그" [ref=f2949e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2949e132]:
+                      - link "웨비나" [ref=f2949e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2949e134]:
+                      - link "앰배서더 프로그램" [ref=f2949e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2949e136]:
+              - list [ref=f2949e137]:
+                - listitem [ref=f2949e138]:
+                  - link "Semrush linkedin" [ref=f2949e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2949e140]:
+                  - link "Semrush instagram" [ref=f2949e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2949e142]:
+                  - link "Semrush tiktok" [ref=f2949e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2949e144]:
+                  - link "Semrush youtube" [ref=f2949e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2949e146]:
+                  - link "Semrush facebook" [ref=f2949e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2949e148]:
+                  - link "Semrush twitter" [ref=f2949e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2949e150]:
+                - link "Adobe" [ref=f2949e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2949e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2949e154]:
+              - listitem [ref=f2949e155]:
+                - link "개인정보처리방침" [ref=f2949e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2949e157]:
+                - link "서비스 약관" [ref=f2949e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2949e159]:
+                - link "쿠키 설정" [ref=f2949e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2949e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2949e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2949e165] [cursor=pointer]:
+    - img [ref=f2949e167]
+    - generic:
+      - img

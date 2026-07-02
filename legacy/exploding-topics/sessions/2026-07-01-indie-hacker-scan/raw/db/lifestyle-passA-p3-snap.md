@@ -1,0 +1,820 @@
+- generic [active] [ref=f704e1]:
+  - generic [ref=f704e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f704e4]
+    - generic [ref=f704e5]:
+      - main [ref=f704e6]:
+        - generic [ref=f704e8]:
+          - generic [ref=f704e10]:
+            - generic [ref=f704e11]:
+              - link "Go to Semrush home" [ref=f704e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f704e13]
+              - navigation [ref=f704e15]:
+                - link "My apps" [ref=f704e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f704e18]: My apps
+                - link "Store" [ref=f704e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f704e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f704e22]:
+              - link "Exploding Topics" [ref=f704e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f704e25]: Exploding Topics
+            - generic [ref=f704e26]:
+              - link "User manual" [ref=f704e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f704e28]:
+                  - img
+                  - generic [ref=f704e29]: User manual
+              - button "Send feedback" [ref=f704e30] [cursor=pointer]:
+                - generic [ref=f704e31]:
+                  - img
+                  - generic [ref=f704e32]: Send feedback
+              - button "Open the app settings menu" [ref=f704e33] [cursor=pointer]:
+                - img [ref=f704e35]
+          - iframe [ref=f704e38]:
+            - generic [ref=f705e81]:
+              - generic [ref=f705e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f705e83]:
+                  - link [ref=f705e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f705e85]
+                  - link "Dashboard" [ref=f705e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f705e105]
+                    - generic [ref=f705e109]: Dashboard
+                  - link "Trend Tracking" [ref=f705e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f705e112]
+                    - generic [ref=f705e120]: Trend Tracking
+                  - link "Trends Database" [ref=f705e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f705e123]
+                    - generic [ref=f705e128]: Trends Database
+                    - img [ref=f705e129]
+                  - link "TikTok Insights BETA" [ref=f705e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f705e133]
+                    - generic [ref=f705e137]: TikTok Insights
+                    - generic [ref=f705e138]: BETA
+                  - link "Trend Analysis" [ref=f705e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f705e141]
+                    - generic [ref=f705e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f705e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f705e148]
+                    - generic [ref=f705e151]: Trending Startups
+                  - link "Trending Products" [ref=f705e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f705e154]
+                    - generic [ref=f705e161]: Trending Products
+                  - link "Meta Trends" [ref=f705e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f705e164]
+                    - generic [ref=f705e168]: Meta Trends
+                  - link "Reports Library" [ref=f705e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f705e171]
+                    - generic [ref=f705e178]: Reports Library
+                  - link "API Access" [ref=f705e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f705e181]
+                    - generic [ref=f705e185]: API Access
+              - generic [ref=f705e186]:
+                - generic [ref=f705e187]:
+                  - link "Database" [ref=f705e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f705e189]: /
+                  - generic [ref=f705e190]: Lifestyle & Culture
+                - generic [ref=f705e191]:
+                  - generic [ref=f705e192]: Lifestyle & Culture Topics
+                  - button "Export Trend Data to CSV" [ref=f705e194] [cursor=pointer]:
+                    - img [ref=f705e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f705e199]:
+                  - generic [ref=f705e200]:
+                    - generic [ref=f705e201]: Sort By
+                    - generic [ref=f705e206] [cursor=pointer]:
+                      - generic [ref=f705e207]: Growth
+                      - img [ref=f705e208]
+                  - generic [ref=f705e210]:
+                    - generic [ref=f705e211]: Timeframe
+                    - generic [ref=f705e216] [cursor=pointer]:
+                      - generic [ref=f705e217]: 5 years
+                      - img [ref=f705e218]
+                  - generic [ref=f705e220]:
+                    - generic [ref=f705e221]: Growth
+                    - generic [ref=f705e226] [cursor=pointer]:
+                      - generic [ref=f705e227]: exploding
+                      - img [ref=f705e228]
+                  - generic [ref=f705e230]:
+                    - generic [ref=f705e231]: Type
+                    - generic [ref=f705e236] [cursor=pointer]:
+                      - generic [ref=f705e237]: brands
+                      - img [ref=f705e238]
+                  - generic [ref=f705e240]:
+                    - generic [ref=f705e241]: Volatility
+                    - generic [ref=f705e246] [cursor=pointer]:
+                      - generic [ref=f705e247]: Volatile + Stable
+                      - img [ref=f705e248]
+                - generic [ref=f705e251]:
+                  - link "Nautilus Data 70 Volume +1467% Growth Company operating in the data center technology sector, specializing in innovative water cooling technology. Their solutions aim to reduce power usage, decrease air pollution, lower greenhouse gas emissions, and eliminate water consumption, differentiating them from traditional data center cooling methods. Nautilus Data Technologies serves a global customer base, primarily targeting businesses seeking sustainable and efficient data center operations. Track Topic" [ref=f705e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nautilus-data
+                    - link "Nautilus Data 70 Volume +1467% Growth Company operating in the data center technology sector, specializing in innovative water cooling technology. Their solutions aim to reduce power usage, decrease air pollution, lower greenhouse gas emissions, and eliminate water consumption, differentiating them from traditional data center cooling methods. Nautilus Data Technologies serves a global customer base, primarily targeting businesses seeking sustainable and efficient data center operations. Track Topic" [ref=f705e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nautilus-data
+                      - generic [ref=f705e255]:
+                        - generic [ref=f705e256]:
+                          - generic [ref=f705e258]: Nautilus Data
+                          - generic [ref=f705e261]:
+                            - generic [ref=f705e262]:
+                              - generic [ref=f705e263]: "70"
+                              - generic [ref=f705e264]: Volume
+                            - generic [ref=f705e265]:
+                              - generic [ref=f705e266]: +1467%
+                              - generic [ref=f705e267]: Growth
+                        - generic [ref=f705e271]:
+                          - generic [ref=f705e272]: Company operating in the data center technology sector, specializing in innovative water cooling technology. Their solutions aim to reduce power usage, decrease air pollution, lower greenhouse gas emissions, and eliminate water consumption, differentiating them from traditional data center cooling methods. Nautilus Data Technologies serves a global customer base, primarily targeting businesses seeking sustainable and efficient data center operations.
+                          - generic [ref=f705e276]: Track Topic
+                  - link "Ostrichpillow 18.1K Volume +1467% Growth The brand offers innovative travel and relaxation products, including uniquely designed pillows and accessories aimed at enhancing comfort and rest in various environments. It differentiates itself with its distinctive designs that cater to the needs of travelers and individuals seeking relaxation solutions. The target demographic includes frequent travelers, office workers, and anyone looking for portable and effective relaxation aids. Track Topic" [ref=f705e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ostrichpillow-5cYPMuMp
+                    - link "Ostrichpillow 18.1K Volume +1467% Growth The brand offers innovative travel and relaxation products, including uniquely designed pillows and accessories aimed at enhancing comfort and rest in various environments. It differentiates itself with its distinctive designs that cater to the needs of travelers and individuals seeking relaxation solutions. The target demographic includes frequent travelers, office workers, and anyone looking for portable and effective relaxation aids. Track Topic" [ref=f705e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ostrichpillow-5cYPMuMp
+                      - generic [ref=f705e280]:
+                        - generic [ref=f705e281]:
+                          - generic [ref=f705e283]: Ostrichpillow
+                          - generic [ref=f705e286]:
+                            - generic [ref=f705e287]:
+                              - generic [ref=f705e288]: 18.1K
+                              - generic [ref=f705e289]: Volume
+                            - generic [ref=f705e290]:
+                              - generic [ref=f705e291]: +1467%
+                              - generic [ref=f705e292]: Growth
+                        - generic [ref=f705e296]:
+                          - generic [ref=f705e297]: The brand offers innovative travel and relaxation products, including uniquely designed pillows and accessories aimed at enhancing comfort and rest in various environments. It differentiates itself with its distinctive designs that cater to the needs of travelers and individuals seeking relaxation solutions. The target demographic includes frequent travelers, office workers, and anyone looking for portable and effective relaxation aids.
+                          - generic [ref=f705e301]: Track Topic
+                  - link "Working Nomads 74K Volume +1450% Growth Platform that offers remote job opportunities for digital nomads, enabling individuals to start their telecommuting careers and work remotely from various locations around the world. Working Nomads differentiates itself by listing a variety of remote job opportunities, including full-time, part-time, and internship positions across different industries, providing a comprehensive resource for remote job seekers. The platform primarily targets digital nomads, remote workers, and individuals seeking flexible work arrangements. Track Topic" [ref=f705e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/working-nomads
+                    - link "Working Nomads 74K Volume +1450% Growth Platform that offers remote job opportunities for digital nomads, enabling individuals to start their telecommuting careers and work remotely from various locations around the world. Working Nomads differentiates itself by listing a variety of remote job opportunities, including full-time, part-time, and internship positions across different industries, providing a comprehensive resource for remote job seekers. The platform primarily targets digital nomads, remote workers, and individuals seeking flexible work arrangements. Track Topic" [ref=f705e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/working-nomads
+                      - generic [ref=f705e305]:
+                        - generic [ref=f705e306]:
+                          - generic [ref=f705e308]: Working Nomads
+                          - generic [ref=f705e311]:
+                            - generic [ref=f705e312]:
+                              - generic [ref=f705e313]: 74K
+                              - generic [ref=f705e314]: Volume
+                            - generic [ref=f705e315]:
+                              - generic [ref=f705e316]: +1450%
+                              - generic [ref=f705e317]: Growth
+                        - generic [ref=f705e321]:
+                          - generic [ref=f705e322]: Platform that offers remote job opportunities for digital nomads, enabling individuals to start their telecommuting careers and work remotely from various locations around the world. Working Nomads differentiates itself by listing a variety of remote job opportunities, including full-time, part-time, and internship positions across different industries, providing a comprehensive resource for remote job seekers. The platform primarily targets digital nomads, remote workers, and individuals seeking flexible work arrangements.
+                          - generic [ref=f705e326]: Track Topic
+                  - link "findhelp 14.8K Volume +1440% Growth Service that assists individuals in locating food assistance, help with paying bills, and other free or reduced-cost programs, including those related to the COVID-19 pandemic. It enables users to search for and connect with support services such as financial assistance, food pantries, medical care, and other forms of aid available in their area across the United States. This service is particularly beneficial for individuals and families in need of financial and social support, especially during times of crisis. Track Topic" [ref=f705e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/findhelp
+                    - link "findhelp 14.8K Volume +1440% Growth Service that assists individuals in locating food assistance, help with paying bills, and other free or reduced-cost programs, including those related to the COVID-19 pandemic. It enables users to search for and connect with support services such as financial assistance, food pantries, medical care, and other forms of aid available in their area across the United States. This service is particularly beneficial for individuals and families in need of financial and social support, especially during times of crisis. Track Topic" [ref=f705e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/findhelp
+                      - generic [ref=f705e330]:
+                        - generic [ref=f705e331]:
+                          - generic [ref=f705e333]: findhelp
+                          - generic [ref=f705e336]:
+                            - generic [ref=f705e337]:
+                              - generic [ref=f705e338]: 14.8K
+                              - generic [ref=f705e339]: Volume
+                            - generic [ref=f705e340]:
+                              - generic [ref=f705e341]: +1440%
+                              - generic [ref=f705e342]: Growth
+                        - generic [ref=f705e346]:
+                          - generic [ref=f705e347]: Service that assists individuals in locating food assistance, help with paying bills, and other free or reduced-cost programs, including those related to the COVID-19 pandemic. It enables users to search for and connect with support services such as financial assistance, food pantries, medical care, and other forms of aid available in their area across the United States. This service is particularly beneficial for individuals and families in need of financial and social support, especially during times of crisis.
+                          - generic [ref=f705e351]: Track Topic
+                  - link "learna 40.5K Volume +1425% Growth Online education platform with over 10 years of experience in delivering flexible and affordable distance learning courses. Learna offers a variety of courses, including diplomas in fields such as clinical psychology, and partners with world-leading institutions to provide high-quality education. The platform is designed for students seeking the convenience of studying at their own pace without a fixed timetable. Track Topic" [ref=f705e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/learna
+                    - link "learna 40.5K Volume +1425% Growth Online education platform with over 10 years of experience in delivering flexible and affordable distance learning courses. Learna offers a variety of courses, including diplomas in fields such as clinical psychology, and partners with world-leading institutions to provide high-quality education. The platform is designed for students seeking the convenience of studying at their own pace without a fixed timetable. Track Topic" [ref=f705e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/learna
+                      - generic [ref=f705e355]:
+                        - generic [ref=f705e356]:
+                          - generic [ref=f705e358]: learna
+                          - generic [ref=f705e361]:
+                            - generic [ref=f705e362]:
+                              - generic [ref=f705e363]: 40.5K
+                              - generic [ref=f705e364]: Volume
+                            - generic [ref=f705e365]:
+                              - generic [ref=f705e366]: +1425%
+                              - generic [ref=f705e367]: Growth
+                        - generic [ref=f705e371]:
+                          - generic [ref=f705e372]: Online education platform with over 10 years of experience in delivering flexible and affordable distance learning courses. Learna offers a variety of courses, including diplomas in fields such as clinical psychology, and partners with world-leading institutions to provide high-quality education. The platform is designed for students seeking the convenience of studying at their own pace without a fixed timetable.
+                          - generic [ref=f705e376]: Track Topic
+                  - link "Packing pro 1.6K Volume +1400% Growth Mobile application designed to help users create and manage packing lists for trips. It allows for the creation of multi-person lists, setting alarms for last-minute additions, and adding weight to each item to help avoid overweight luggage fees, differentiating it from other packing apps. Packing Pro is ideal for family vacations, couple trips, and individuals who want to ensure they pack efficiently and avoid extra luggage fees. Track Topic" [ref=f705e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/packing-pro
+                    - link "Packing pro 1.6K Volume +1400% Growth Mobile application designed to help users create and manage packing lists for trips. It allows for the creation of multi-person lists, setting alarms for last-minute additions, and adding weight to each item to help avoid overweight luggage fees, differentiating it from other packing apps. Packing Pro is ideal for family vacations, couple trips, and individuals who want to ensure they pack efficiently and avoid extra luggage fees. Track Topic" [ref=f705e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/packing-pro
+                      - generic [ref=f705e380]:
+                        - generic [ref=f705e381]:
+                          - generic [ref=f705e383]: Packing pro
+                          - generic [ref=f705e386]:
+                            - generic [ref=f705e387]:
+                              - generic [ref=f705e388]: 1.6K
+                              - generic [ref=f705e389]: Volume
+                            - generic [ref=f705e390]:
+                              - generic [ref=f705e391]: +1400%
+                              - generic [ref=f705e392]: Growth
+                        - generic [ref=f705e396]:
+                          - generic [ref=f705e397]: Mobile application designed to help users create and manage packing lists for trips. It allows for the creation of multi-person lists, setting alarms for last-minute additions, and adding weight to each item to help avoid overweight luggage fees, differentiating it from other packing apps. Packing Pro is ideal for family vacations, couple trips, and individuals who want to ensure they pack efficiently and avoid extra luggage fees.
+                          - generic [ref=f705e401]: Track Topic
+                  - link "Supernova app 2.9K Volume +1367% Growth A leading design system platform that helps users build, mature, and scale their design systems efficiently. It offers powerful documentation and efficient design system management, making it an ideal end-to-end platform for growing design systems. The Supernova app is primarily targeted at designers and developers looking to streamline and enhance their design system workflows. Track Topic" [ref=f705e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/supernova-app
+                    - link "Supernova app 2.9K Volume +1367% Growth A leading design system platform that helps users build, mature, and scale their design systems efficiently. It offers powerful documentation and efficient design system management, making it an ideal end-to-end platform for growing design systems. The Supernova app is primarily targeted at designers and developers looking to streamline and enhance their design system workflows. Track Topic" [ref=f705e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/supernova-app
+                      - generic [ref=f705e405]:
+                        - generic [ref=f705e406]:
+                          - generic [ref=f705e408]: Supernova app
+                          - generic [ref=f705e411]:
+                            - generic [ref=f705e412]:
+                              - generic [ref=f705e413]: 2.9K
+                              - generic [ref=f705e414]: Volume
+                            - generic [ref=f705e415]:
+                              - generic [ref=f705e416]: +1367%
+                              - generic [ref=f705e417]: Growth
+                        - generic [ref=f705e421]:
+                          - generic [ref=f705e422]: A leading design system platform that helps users build, mature, and scale their design systems efficiently. It offers powerful documentation and efficient design system management, making it an ideal end-to-end platform for growing design systems. The Supernova app is primarily targeted at designers and developers looking to streamline and enhance their design system workflows.
+                          - generic [ref=f705e426]: Track Topic
+                  - link "Ravyn 90.5K Volume +1333% Growth Musician known for her intricate and harmonically rich music, often blending elements of R&B, soul, and electronic genres. Her work is distinguished by its unique soundscapes and vocal prowess, setting her apart in the contemporary music scene. Ravyn Lenae's music primarily appeals to fans of innovative and genre-blending R&B and soul music. Track Topic" [ref=f705e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ravyn-yhKvnSM2
+                    - link "Ravyn 90.5K Volume +1333% Growth Musician known for her intricate and harmonically rich music, often blending elements of R&B, soul, and electronic genres. Her work is distinguished by its unique soundscapes and vocal prowess, setting her apart in the contemporary music scene. Ravyn Lenae's music primarily appeals to fans of innovative and genre-blending R&B and soul music. Track Topic" [ref=f705e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ravyn-yhKvnSM2
+                      - generic [ref=f705e430]:
+                        - generic [ref=f705e431]:
+                          - generic [ref=f705e433]: Ravyn
+                          - generic [ref=f705e436]:
+                            - generic [ref=f705e437]:
+                              - generic [ref=f705e438]: 90.5K
+                              - generic [ref=f705e439]: Volume
+                            - generic [ref=f705e440]:
+                              - generic [ref=f705e441]: +1333%
+                              - generic [ref=f705e442]: Growth
+                        - generic [ref=f705e446]:
+                          - generic [ref=f705e447]: Musician known for her intricate and harmonically rich music, often blending elements of R&B, soul, and electronic genres. Her work is distinguished by its unique soundscapes and vocal prowess, setting her apart in the contemporary music scene. Ravyn Lenae's music primarily appeals to fans of innovative and genre-blending R&B and soul music.
+                          - generic [ref=f705e451]: Track Topic
+                  - link "Tweet hunter 3.6K Volume +1329% Growth All-in-one Twitter growth tool designed to help users grow and monetize their Twitter audience. It offers features such as content scheduling, audience engagement, analytics, and growth strategies, differentiating itself by providing a comprehensive suite of tools for Twitter growth. Tweet Hunter is targeted at individuals and businesses looking to expand their reach and influence on Twitter. Track Topic" [ref=f705e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tweet-hunter
+                    - link "Tweet hunter 3.6K Volume +1329% Growth All-in-one Twitter growth tool designed to help users grow and monetize their Twitter audience. It offers features such as content scheduling, audience engagement, analytics, and growth strategies, differentiating itself by providing a comprehensive suite of tools for Twitter growth. Tweet Hunter is targeted at individuals and businesses looking to expand their reach and influence on Twitter. Track Topic" [ref=f705e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tweet-hunter
+                      - generic [ref=f705e455]:
+                        - generic [ref=f705e456]:
+                          - generic [ref=f705e458]: Tweet hunter
+                          - generic [ref=f705e461]:
+                            - generic [ref=f705e462]:
+                              - generic [ref=f705e463]: 3.6K
+                              - generic [ref=f705e464]: Volume
+                            - generic [ref=f705e465]:
+                              - generic [ref=f705e466]: +1329%
+                              - generic [ref=f705e467]: Growth
+                        - generic [ref=f705e471]:
+                          - generic [ref=f705e472]: All-in-one Twitter growth tool designed to help users grow and monetize their Twitter audience. It offers features such as content scheduling, audience engagement, analytics, and growth strategies, differentiating itself by providing a comprehensive suite of tools for Twitter growth. Tweet Hunter is targeted at individuals and businesses looking to expand their reach and influence on Twitter.
+                          - generic [ref=f705e476]: Track Topic
+                  - link "Native pet 22.2K Volume +1300% Growth Company specializing in natural and organic pet supplements, focusing on high-quality, clean-label products for pets, particularly dogs. Native Pet differentiates itself by using simple, natural ingredients without artificial additives or fillers, catering to various health needs such as digestion, joint health, and overall wellness. The target demographic includes pet owners seeking natural and effective supplements to enhance their pets' health and well-being. Track Topic" [ref=f705e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/native-pet-Y7Ys7Xpy
+                    - link "Native pet 22.2K Volume +1300% Growth Company specializing in natural and organic pet supplements, focusing on high-quality, clean-label products for pets, particularly dogs. Native Pet differentiates itself by using simple, natural ingredients without artificial additives or fillers, catering to various health needs such as digestion, joint health, and overall wellness. The target demographic includes pet owners seeking natural and effective supplements to enhance their pets' health and well-being. Track Topic" [ref=f705e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/native-pet-Y7Ys7Xpy
+                      - generic [ref=f705e480]:
+                        - generic [ref=f705e481]:
+                          - generic [ref=f705e483]: Native pet
+                          - generic [ref=f705e486]:
+                            - generic [ref=f705e487]:
+                              - generic [ref=f705e488]: 22.2K
+                              - generic [ref=f705e489]: Volume
+                            - generic [ref=f705e490]:
+                              - generic [ref=f705e491]: +1300%
+                              - generic [ref=f705e492]: Growth
+                        - generic [ref=f705e496]:
+                          - generic [ref=f705e497]: Company specializing in natural and organic pet supplements, focusing on high-quality, clean-label products for pets, particularly dogs. Native Pet differentiates itself by using simple, natural ingredients without artificial additives or fillers, catering to various health needs such as digestion, joint health, and overall wellness. The target demographic includes pet owners seeking natural and effective supplements to enhance their pets' health and well-being.
+                          - generic [ref=f705e501]: Track Topic
+                  - link "Pop & bottle 6.6K Volume +1300% Growth Pop & Bottle is a San Francisco-based company specializing in plant-based, dairy-free beverages, including almond and oat milk lattes, as well as instant cold brew coffee concentrates. Their products are crafted with organic ingredients, free from refined sugars, and aim to offer a nourishing and indulgent coffee experience. Pop & Bottle primarily caters to health-conscious consumers seeking convenient, plant-based alternatives to traditional coffee drinks Track Topic" [ref=f705e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pop-and-bottle-pQzHKjmN
+                    - link "Pop & bottle 6.6K Volume +1300% Growth Pop & Bottle is a San Francisco-based company specializing in plant-based, dairy-free beverages, including almond and oat milk lattes, as well as instant cold brew coffee concentrates. Their products are crafted with organic ingredients, free from refined sugars, and aim to offer a nourishing and indulgent coffee experience. Pop & Bottle primarily caters to health-conscious consumers seeking convenient, plant-based alternatives to traditional coffee drinks Track Topic" [ref=f705e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pop-and-bottle-pQzHKjmN
+                      - generic [ref=f705e505]:
+                        - generic [ref=f705e506]:
+                          - generic [ref=f705e508]: Pop & bottle
+                          - generic [ref=f705e511]:
+                            - generic [ref=f705e512]:
+                              - generic [ref=f705e513]: 6.6K
+                              - generic [ref=f705e514]: Volume
+                            - generic [ref=f705e515]:
+                              - generic [ref=f705e516]: +1300%
+                              - generic [ref=f705e517]: Growth
+                        - generic [ref=f705e521]:
+                          - generic [ref=f705e522]: Pop & Bottle is a San Francisco-based company specializing in plant-based, dairy-free beverages, including almond and oat milk lattes, as well as instant cold brew coffee concentrates. Their products are crafted with organic ingredients, free from refined sugars, and aim to offer a nourishing and indulgent coffee experience. Pop & Bottle primarily caters to health-conscious consumers seeking convenient, plant-based alternatives to traditional coffee drinks
+                          - generic [ref=f705e526]: Track Topic
+                  - link "Spark Paws 27.1K Volume +1300% Growth The company specializes in pet products, particularly known for their stylish and functional pet apparel and accessories. They offer a range of products including dog harnesses, leashes, collars, and clothing designed to be both comfortable and fashionable for pets. The brand is popular among pet owners who are looking for high-quality and aesthetically pleasing products for their pets. Track Topic" [ref=f705e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spark-paws
+                    - link "Spark Paws 27.1K Volume +1300% Growth The company specializes in pet products, particularly known for their stylish and functional pet apparel and accessories. They offer a range of products including dog harnesses, leashes, collars, and clothing designed to be both comfortable and fashionable for pets. The brand is popular among pet owners who are looking for high-quality and aesthetically pleasing products for their pets. Track Topic" [ref=f705e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spark-paws
+                      - generic [ref=f705e530]:
+                        - generic [ref=f705e531]:
+                          - generic [ref=f705e533]: Spark Paws
+                          - generic [ref=f705e536]:
+                            - generic [ref=f705e537]:
+                              - generic [ref=f705e538]: 27.1K
+                              - generic [ref=f705e539]: Volume
+                            - generic [ref=f705e540]:
+                              - generic [ref=f705e541]: +1300%
+                              - generic [ref=f705e542]: Growth
+                        - generic [ref=f705e546]:
+                          - generic [ref=f705e547]: The company specializes in pet products, particularly known for their stylish and functional pet apparel and accessories. They offer a range of products including dog harnesses, leashes, collars, and clothing designed to be both comfortable and fashionable for pets. The brand is popular among pet owners who are looking for high-quality and aesthetically pleasing products for their pets.
+                          - generic [ref=f705e551]: Track Topic
+                  - link "sense-u 5.4K Volume +1300% Growth Brand offering smart baby monitors designed to track a baby's abdominal movement, temperature, rollover, and sleeping position. These devices provide instant audio alerts on smartphones, helping parents monitor their baby's safety and well-being, with some models offering additional features like humidity tracking and base stations for enhanced monitoring. Sense-U products are primarily targeted at parents and caregivers seeking reliable and comprehensive monitoring solutions for their infants. Track Topic" [ref=f705e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sense-u
+                    - link "sense-u 5.4K Volume +1300% Growth Brand offering smart baby monitors designed to track a baby's abdominal movement, temperature, rollover, and sleeping position. These devices provide instant audio alerts on smartphones, helping parents monitor their baby's safety and well-being, with some models offering additional features like humidity tracking and base stations for enhanced monitoring. Sense-U products are primarily targeted at parents and caregivers seeking reliable and comprehensive monitoring solutions for their infants. Track Topic" [ref=f705e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sense-u
+                      - generic [ref=f705e555]:
+                        - generic [ref=f705e556]:
+                          - generic [ref=f705e558]: sense-u
+                          - generic [ref=f705e561]:
+                            - generic [ref=f705e562]:
+                              - generic [ref=f705e563]: 5.4K
+                              - generic [ref=f705e564]: Volume
+                            - generic [ref=f705e565]:
+                              - generic [ref=f705e566]: +1300%
+                              - generic [ref=f705e567]: Growth
+                        - generic [ref=f705e571]:
+                          - generic [ref=f705e572]: Brand offering smart baby monitors designed to track a baby's abdominal movement, temperature, rollover, and sleeping position. These devices provide instant audio alerts on smartphones, helping parents monitor their baby's safety and well-being, with some models offering additional features like humidity tracking and base stations for enhanced monitoring. Sense-U products are primarily targeted at parents and caregivers seeking reliable and comprehensive monitoring solutions for their infants.
+                          - generic [ref=f705e576]: Track Topic
+                  - link "Author clock 2.4K Volume +1233% Growth A device that displays quotes from various authors throughout the day, with over 13,000 quotes available. It adds excitement and intrigue to each minute by showing a different quote at different times, and when multiple quotes are available for a specific time, a different one is randomly chosen each day. The Author Clock is ideal for literature enthusiasts and individuals who appreciate daily inspiration and thought-provoking content. Track Topic" [ref=f705e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/author-clock
+                    - link "Author clock 2.4K Volume +1233% Growth A device that displays quotes from various authors throughout the day, with over 13,000 quotes available. It adds excitement and intrigue to each minute by showing a different quote at different times, and when multiple quotes are available for a specific time, a different one is randomly chosen each day. The Author Clock is ideal for literature enthusiasts and individuals who appreciate daily inspiration and thought-provoking content. Track Topic" [ref=f705e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/author-clock
+                      - generic [ref=f705e580]:
+                        - generic [ref=f705e581]:
+                          - generic [ref=f705e583]: Author clock
+                          - generic [ref=f705e586]:
+                            - generic [ref=f705e587]:
+                              - generic [ref=f705e588]: 2.4K
+                              - generic [ref=f705e589]: Volume
+                            - generic [ref=f705e590]:
+                              - generic [ref=f705e591]: +1233%
+                              - generic [ref=f705e592]: Growth
+                        - generic [ref=f705e596]:
+                          - generic [ref=f705e597]: A device that displays quotes from various authors throughout the day, with over 13,000 quotes available. It adds excitement and intrigue to each minute by showing a different quote at different times, and when multiple quotes are available for a specific time, a different one is randomly chosen each day. The Author Clock is ideal for literature enthusiasts and individuals who appreciate daily inspiration and thought-provoking content.
+                          - generic [ref=f705e601]: Track Topic
+                  - link "Collabstr 33.1K Volume +1220% Growth Platform that connects businesses with influencers and UGC creators across social media platforms like Instagram, TikTok, and YouTube. It differentiates itself by being the world's largest influencer marketplace, offering a wide range of creators for various marketing needs. Collabstr primarily targets businesses and marketers looking to leverage influencer marketing to enhance their brand visibility and engagement. Track Topic" [ref=f705e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/collabstr
+                    - link "Collabstr 33.1K Volume +1220% Growth Platform that connects businesses with influencers and UGC creators across social media platforms like Instagram, TikTok, and YouTube. It differentiates itself by being the world's largest influencer marketplace, offering a wide range of creators for various marketing needs. Collabstr primarily targets businesses and marketers looking to leverage influencer marketing to enhance their brand visibility and engagement. Track Topic" [ref=f705e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/collabstr
+                      - generic [ref=f705e605]:
+                        - generic [ref=f705e606]:
+                          - generic [ref=f705e608]: Collabstr
+                          - generic [ref=f705e611]:
+                            - generic [ref=f705e612]:
+                              - generic [ref=f705e613]: 33.1K
+                              - generic [ref=f705e614]: Volume
+                            - generic [ref=f705e615]:
+                              - generic [ref=f705e616]: +1220%
+                              - generic [ref=f705e617]: Growth
+                        - generic [ref=f705e621]:
+                          - generic [ref=f705e622]: Platform that connects businesses with influencers and UGC creators across social media platforms like Instagram, TikTok, and YouTube. It differentiates itself by being the world's largest influencer marketplace, offering a wide range of creators for various marketing needs. Collabstr primarily targets businesses and marketers looking to leverage influencer marketing to enhance their brand visibility and engagement.
+                          - generic [ref=f705e626]: Track Topic
+                  - link "CATLINK 14.8K Volume +1183% Growth Brand offering self-cleaning cat litter boxes designed to automatically clean cat litter, providing convenience for pet owners. CATLINK distinguishes itself by integrating advanced technology to ensure efficient waste management and odor control, enhancing the ease of maintaining a clean environment for cats. The products are primarily targeted at cat owners seeking a hassle-free solution to litter box maintenance, particularly those with busy lifestyles or multiple cats. Track Topic" [ref=f705e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/catlink
+                    - link "CATLINK 14.8K Volume +1183% Growth Brand offering self-cleaning cat litter boxes designed to automatically clean cat litter, providing convenience for pet owners. CATLINK distinguishes itself by integrating advanced technology to ensure efficient waste management and odor control, enhancing the ease of maintaining a clean environment for cats. The products are primarily targeted at cat owners seeking a hassle-free solution to litter box maintenance, particularly those with busy lifestyles or multiple cats. Track Topic" [ref=f705e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/catlink
+                      - generic [ref=f705e630]:
+                        - generic [ref=f705e631]:
+                          - generic [ref=f705e633]: CATLINK
+                          - generic [ref=f705e636]:
+                            - generic [ref=f705e637]:
+                              - generic [ref=f705e638]: 14.8K
+                              - generic [ref=f705e639]: Volume
+                            - generic [ref=f705e640]:
+                              - generic [ref=f705e641]: +1183%
+                              - generic [ref=f705e642]: Growth
+                        - generic [ref=f705e646]:
+                          - generic [ref=f705e647]: Brand offering self-cleaning cat litter boxes designed to automatically clean cat litter, providing convenience for pet owners. CATLINK distinguishes itself by integrating advanced technology to ensure efficient waste management and odor control, enhancing the ease of maintaining a clean environment for cats. The products are primarily targeted at cat owners seeking a hassle-free solution to litter box maintenance, particularly those with busy lifestyles or multiple cats.
+                          - generic [ref=f705e651]: Track Topic
+                  - link "Supertails 60.5K Volume +1171% Growth Supertails is a company based in India that specializes in pet supplies, offering a wide range of products for cats and dogs. Founded in 2021, it differentiates itself by providing top brands, competitive prices, fast delivery, and easy returns. Supertails primarily targets pet owners looking for quality pet essentials and convenient shopping experiences. Track Topic" [ref=f705e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/supertails
+                    - link "Supertails 60.5K Volume +1171% Growth Supertails is a company based in India that specializes in pet supplies, offering a wide range of products for cats and dogs. Founded in 2021, it differentiates itself by providing top brands, competitive prices, fast delivery, and easy returns. Supertails primarily targets pet owners looking for quality pet essentials and convenient shopping experiences. Track Topic" [ref=f705e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/supertails
+                      - generic [ref=f705e655]:
+                        - generic [ref=f705e656]:
+                          - generic [ref=f705e658]: Supertails
+                          - generic [ref=f705e661]:
+                            - generic [ref=f705e662]:
+                              - generic [ref=f705e663]: 60.5K
+                              - generic [ref=f705e664]: Volume
+                            - generic [ref=f705e665]:
+                              - generic [ref=f705e666]: +1171%
+                              - generic [ref=f705e667]: Growth
+                        - generic [ref=f705e671]:
+                          - generic [ref=f705e672]: Supertails is a company based in India that specializes in pet supplies, offering a wide range of products for cats and dogs. Founded in 2021, it differentiates itself by providing top brands, competitive prices, fast delivery, and easy returns. Supertails primarily targets pet owners looking for quality pet essentials and convenient shopping experiences.
+                          - generic [ref=f705e676]: Track Topic
+                  - link "Cuboai 14.8K Volume +1167% Growth CuboAi is a smart baby monitor that utilizes artificial intelligence to enhance infant safety and sleep monitoring. It offers features such as covered-face and rollover detection, danger zone alerts, cry detection, and sleep analytics, providing parents with real-time notifications and insights into their baby's well-being. CuboAi is primarily designed for parents and caregivers seeking advanced monitoring solutions to ensure their infant's safety and improve sleep quality Track Topic" [ref=f705e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cuboai-APssBQLe
+                    - link "Cuboai 14.8K Volume +1167% Growth CuboAi is a smart baby monitor that utilizes artificial intelligence to enhance infant safety and sleep monitoring. It offers features such as covered-face and rollover detection, danger zone alerts, cry detection, and sleep analytics, providing parents with real-time notifications and insights into their baby's well-being. CuboAi is primarily designed for parents and caregivers seeking advanced monitoring solutions to ensure their infant's safety and improve sleep quality Track Topic" [ref=f705e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cuboai-APssBQLe
+                      - generic [ref=f705e680]:
+                        - generic [ref=f705e681]:
+                          - generic [ref=f705e683]: Cuboai
+                          - generic [ref=f705e686]:
+                            - generic [ref=f705e687]:
+                              - generic [ref=f705e688]: 14.8K
+                              - generic [ref=f705e689]: Volume
+                            - generic [ref=f705e690]:
+                              - generic [ref=f705e691]: +1167%
+                              - generic [ref=f705e692]: Growth
+                        - generic [ref=f705e696]:
+                          - generic [ref=f705e697]: CuboAi is a smart baby monitor that utilizes artificial intelligence to enhance infant safety and sleep monitoring. It offers features such as covered-face and rollover detection, danger zone alerts, cry detection, and sleep analytics, providing parents with real-time notifications and insights into their baby's well-being. CuboAi is primarily designed for parents and caregivers seeking advanced monitoring solutions to ensure their infant's safety and improve sleep quality
+                          - generic [ref=f705e701]: Track Topic
+                  - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f705e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                    - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f705e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                      - generic [ref=f705e705]:
+                        - generic [ref=f705e706]:
+                          - generic [ref=f705e708]: Jellycat
+                          - generic [ref=f705e711]:
+                            - generic [ref=f705e712]:
+                              - generic [ref=f705e713]: 6.12M
+                              - generic [ref=f705e714]: Volume
+                            - generic [ref=f705e715]:
+                              - generic [ref=f705e716]: +1150%
+                              - generic [ref=f705e717]: Growth
+                        - generic [ref=f705e721]:
+                          - generic [ref=f705e722]: London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys.
+                          - generic [ref=f705e726]: Track Topic
+                  - link "Litter-Robot 165K Volume +1125% Growth Self-cleaning, automated litter box designed for cats, incorporating smart technology and odor control features. It differentiates itself by offering convenience and hygiene benefits, particularly for multi-cat households, though it is relatively expensive. The Litter-Robot is ideal for cat owners seeking a low-maintenance, high-tech solution to managing cat waste. Track Topic" [ref=f705e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/litter-robot
+                    - link "Litter-Robot 165K Volume +1125% Growth Self-cleaning, automated litter box designed for cats, incorporating smart technology and odor control features. It differentiates itself by offering convenience and hygiene benefits, particularly for multi-cat households, though it is relatively expensive. The Litter-Robot is ideal for cat owners seeking a low-maintenance, high-tech solution to managing cat waste. Track Topic" [ref=f705e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/litter-robot
+                      - generic [ref=f705e730]:
+                        - generic [ref=f705e731]:
+                          - generic [ref=f705e733]: Litter-Robot
+                          - generic [ref=f705e736]:
+                            - generic [ref=f705e737]:
+                              - generic [ref=f705e738]: 165K
+                              - generic [ref=f705e739]: Volume
+                            - generic [ref=f705e740]:
+                              - generic [ref=f705e741]: +1125%
+                              - generic [ref=f705e742]: Growth
+                        - generic [ref=f705e746]:
+                          - generic [ref=f705e747]: Self-cleaning, automated litter box designed for cats, incorporating smart technology and odor control features. It differentiates itself by offering convenience and hygiene benefits, particularly for multi-cat households, though it is relatively expensive. The Litter-Robot is ideal for cat owners seeking a low-maintenance, high-tech solution to managing cat waste.
+                          - generic [ref=f705e751]: Track Topic
+                  - link "The natural nipple 10 Volume +1100% Growth A company focused on improving infant health through a personalized infant feeding system. This system is designed to mimic the unique shape, feel, and flow preferred by mothers, providing a more natural feeding experience for babies. The primary beneficiaries of this product are infants and their parents seeking a more natural and effective feeding solution. Track Topic" [ref=f705e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-natural-nipple
+                    - link "The natural nipple 10 Volume +1100% Growth A company focused on improving infant health through a personalized infant feeding system. This system is designed to mimic the unique shape, feel, and flow preferred by mothers, providing a more natural feeding experience for babies. The primary beneficiaries of this product are infants and their parents seeking a more natural and effective feeding solution. Track Topic" [ref=f705e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-natural-nipple
+                      - generic [ref=f705e755]:
+                        - generic [ref=f705e756]:
+                          - generic [ref=f705e758]: The natural nipple
+                          - generic [ref=f705e761]:
+                            - generic [ref=f705e762]:
+                              - generic [ref=f705e763]: "10"
+                              - generic [ref=f705e764]: Volume
+                            - generic [ref=f705e765]:
+                              - generic [ref=f705e766]: +1100%
+                              - generic [ref=f705e767]: Growth
+                        - generic [ref=f705e771]:
+                          - generic [ref=f705e772]: A company focused on improving infant health through a personalized infant feeding system. This system is designed to mimic the unique shape, feel, and flow preferred by mothers, providing a more natural feeding experience for babies. The primary beneficiaries of this product are infants and their parents seeking a more natural and effective feeding solution.
+                          - generic [ref=f705e776]: Track Topic
+                  - link "sniffspot 60.5K Volume +1088% Growth Company that offers private dog parks for safe exercise and training. It allows dog owners to rent private spaces where their dogs can play and train in a secure environment, differentiating itself by providing exclusive, safe, and controlled environments for dogs. The service is primarily targeted at dog owners seeking safe and private areas for their pets to exercise and have fun. Track Topic" [ref=f705e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sniffspot
+                    - link "sniffspot 60.5K Volume +1088% Growth Company that offers private dog parks for safe exercise and training. It allows dog owners to rent private spaces where their dogs can play and train in a secure environment, differentiating itself by providing exclusive, safe, and controlled environments for dogs. The service is primarily targeted at dog owners seeking safe and private areas for their pets to exercise and have fun. Track Topic" [ref=f705e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sniffspot
+                      - generic [ref=f705e780]:
+                        - generic [ref=f705e781]:
+                          - generic [ref=f705e783]: sniffspot
+                          - generic [ref=f705e786]:
+                            - generic [ref=f705e787]:
+                              - generic [ref=f705e788]: 60.5K
+                              - generic [ref=f705e789]: Volume
+                            - generic [ref=f705e790]:
+                              - generic [ref=f705e791]: +1088%
+                              - generic [ref=f705e792]: Growth
+                        - generic [ref=f705e796]:
+                          - generic [ref=f705e797]: Company that offers private dog parks for safe exercise and training. It allows dog owners to rent private spaces where their dogs can play and train in a secure environment, differentiating itself by providing exclusive, safe, and controlled environments for dogs. The service is primarily targeted at dog owners seeking safe and private areas for their pets to exercise and have fun.
+                          - generic [ref=f705e801]: Track Topic
+                  - link "uplearn 201K Volume +1075% Growth Educational platform that leverages AI and cognitive science to assist students in achieving high grades, particularly aiming for A* at A Level. Uplearn differentiates itself by claiming that 97% of students who complete its courses attain A*-A grades, providing a structured and efficient learning experience. The platform is primarily targeted at A Level students seeking to maximize their academic performance and secure top grades. Track Topic" [ref=f705e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/uplearn
+                    - link "uplearn 201K Volume +1075% Growth Educational platform that leverages AI and cognitive science to assist students in achieving high grades, particularly aiming for A* at A Level. Uplearn differentiates itself by claiming that 97% of students who complete its courses attain A*-A grades, providing a structured and efficient learning experience. The platform is primarily targeted at A Level students seeking to maximize their academic performance and secure top grades. Track Topic" [ref=f705e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/uplearn
+                      - generic [ref=f705e805]:
+                        - generic [ref=f705e806]:
+                          - generic [ref=f705e808]: uplearn
+                          - generic [ref=f705e811]:
+                            - generic [ref=f705e812]:
+                              - generic [ref=f705e813]: 201K
+                              - generic [ref=f705e814]: Volume
+                            - generic [ref=f705e815]:
+                              - generic [ref=f705e816]: +1075%
+                              - generic [ref=f705e817]: Growth
+                        - generic [ref=f705e821]:
+                          - generic [ref=f705e822]: Educational platform that leverages AI and cognitive science to assist students in achieving high grades, particularly aiming for A* at A Level. Uplearn differentiates itself by claiming that 97% of students who complete its courses attain A*-A grades, providing a structured and efficient learning experience. The platform is primarily targeted at A Level students seeking to maximize their academic performance and secure top grades.
+                          - generic [ref=f705e826]: Track Topic
+                  - link "Saguaro shoes 33.1K Volume +1040% Growth Saguaro is a footwear brand specializing in barefoot and minimalist shoes designed to promote natural foot movement and comfort. Their product line includes various styles such as classic barefoot shoes, casual designs, water shoes, and sandals for men, women, and children, emphasizing flexibility and a close-to-the-ground feel. Saguaro primarily caters to individuals seeking footwear that supports a natural walking experience, including outdoor enthusiasts, athletes, and those interested in foot health and minimalist lifestyles. Track Topic" [ref=f705e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/saguaro-shoes-bzQPn9ub
+                    - link "Saguaro shoes 33.1K Volume +1040% Growth Saguaro is a footwear brand specializing in barefoot and minimalist shoes designed to promote natural foot movement and comfort. Their product line includes various styles such as classic barefoot shoes, casual designs, water shoes, and sandals for men, women, and children, emphasizing flexibility and a close-to-the-ground feel. Saguaro primarily caters to individuals seeking footwear that supports a natural walking experience, including outdoor enthusiasts, athletes, and those interested in foot health and minimalist lifestyles. Track Topic" [ref=f705e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/saguaro-shoes-bzQPn9ub
+                      - generic [ref=f705e830]:
+                        - generic [ref=f705e831]:
+                          - generic [ref=f705e833]: Saguaro shoes
+                          - generic [ref=f705e836]:
+                            - generic [ref=f705e837]:
+                              - generic [ref=f705e838]: 33.1K
+                              - generic [ref=f705e839]: Volume
+                            - generic [ref=f705e840]:
+                              - generic [ref=f705e841]: +1040%
+                              - generic [ref=f705e842]: Growth
+                        - generic [ref=f705e846]:
+                          - generic [ref=f705e847]: Saguaro is a footwear brand specializing in barefoot and minimalist shoes designed to promote natural foot movement and comfort. Their product line includes various styles such as classic barefoot shoes, casual designs, water shoes, and sandals for men, women, and children, emphasizing flexibility and a close-to-the-ground feel. Saguaro primarily caters to individuals seeking footwear that supports a natural walking experience, including outdoor enthusiasts, athletes, and those interested in foot health and minimalist lifestyles.
+                          - generic [ref=f705e851]: Track Topic
+                  - link "Vivaia 246K Volume +1017% Growth Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear. Track Topic" [ref=f705e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vivaia
+                    - link "Vivaia 246K Volume +1017% Growth Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear. Track Topic" [ref=f705e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vivaia
+                      - generic [ref=f705e855]:
+                        - generic [ref=f705e856]:
+                          - generic [ref=f705e858]: Vivaia
+                          - generic [ref=f705e861]:
+                            - generic [ref=f705e862]:
+                              - generic [ref=f705e863]: 246K
+                              - generic [ref=f705e864]: Volume
+                            - generic [ref=f705e865]:
+                              - generic [ref=f705e866]: +1017%
+                              - generic [ref=f705e867]: Growth
+                        - generic [ref=f705e871]:
+                          - generic [ref=f705e872]: Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear.
+                          - generic [ref=f705e876]: Track Topic
+                  - link "Smalls cat food 74K Volume +975% Growth Brand that focuses on providing high-quality, human-grade cat food. It uses primary ingredients like chicken muscle meat, chicken liver, and salmon, which are rich in protein and essential nutrients, along with additional ingredients like green beans, kale, and dried yeast to offer a balanced diet. Smalls cat food is targeted at cat owners seeking a nutritious and wholesome option for their pets. Track Topic" [ref=f705e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smalls-cat-food
+                    - link "Smalls cat food 74K Volume +975% Growth Brand that focuses on providing high-quality, human-grade cat food. It uses primary ingredients like chicken muscle meat, chicken liver, and salmon, which are rich in protein and essential nutrients, along with additional ingredients like green beans, kale, and dried yeast to offer a balanced diet. Smalls cat food is targeted at cat owners seeking a nutritious and wholesome option for their pets. Track Topic" [ref=f705e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smalls-cat-food
+                      - generic [ref=f705e880]:
+                        - generic [ref=f705e881]:
+                          - generic [ref=f705e883]: Smalls cat food
+                          - generic [ref=f705e886]:
+                            - generic [ref=f705e887]:
+                              - generic [ref=f705e888]: 74K
+                              - generic [ref=f705e889]: Volume
+                            - generic [ref=f705e890]:
+                              - generic [ref=f705e891]: +975%
+                              - generic [ref=f705e892]: Growth
+                        - generic [ref=f705e896]:
+                          - generic [ref=f705e897]: Brand that focuses on providing high-quality, human-grade cat food. It uses primary ingredients like chicken muscle meat, chicken liver, and salmon, which are rich in protein and essential nutrients, along with additional ingredients like green beans, kale, and dried yeast to offer a balanced diet. Smalls cat food is targeted at cat owners seeking a nutritious and wholesome option for their pets.
+                          - generic [ref=f705e901]: Track Topic
+                  - link "Better & Better 1.6K Volume +967% Growth Company that offers premium oral care products made with natural, clean, and vegan ingredients. Better & Better differentiates itself by enhancing its products with vitamins for improved oral health, aiming to benefit both health and the environment. The target demographic includes health-conscious individuals seeking eco-friendly and vitamin-enriched oral care solutions. Track Topic" [ref=f705e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/better-and-better
+                    - link "Better & Better 1.6K Volume +967% Growth Company that offers premium oral care products made with natural, clean, and vegan ingredients. Better & Better differentiates itself by enhancing its products with vitamins for improved oral health, aiming to benefit both health and the environment. The target demographic includes health-conscious individuals seeking eco-friendly and vitamin-enriched oral care solutions. Track Topic" [ref=f705e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/better-and-better
+                      - generic [ref=f705e905]:
+                        - generic [ref=f705e906]:
+                          - generic [ref=f705e908]: Better & Better
+                          - generic [ref=f705e911]:
+                            - generic [ref=f705e912]:
+                              - generic [ref=f705e913]: 1.6K
+                              - generic [ref=f705e914]: Volume
+                            - generic [ref=f705e915]:
+                              - generic [ref=f705e916]: +967%
+                              - generic [ref=f705e917]: Growth
+                        - generic [ref=f705e921]:
+                          - generic [ref=f705e922]: Company that offers premium oral care products made with natural, clean, and vegan ingredients. Better & Better differentiates itself by enhancing its products with vitamins for improved oral health, aiming to benefit both health and the environment. The target demographic includes health-conscious individuals seeking eco-friendly and vitamin-enriched oral care solutions.
+                          - generic [ref=f705e926]: Track Topic
+                  - link "Sourcewell 18.1K Volume +950% Growth Self-funded government organization based in Staples, Minnesota, partnering with education, government, and nonprofit entities to enhance student and community success. It offers a cooperative purchasing program that manages solicitation and contracts for its members, providing efficient and cost-effective solutions. The primary beneficiaries are government, education, and nonprofit organizations seeking streamlined procurement processes. Track Topic" [ref=f705e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sourcewell
+                    - link "Sourcewell 18.1K Volume +950% Growth Self-funded government organization based in Staples, Minnesota, partnering with education, government, and nonprofit entities to enhance student and community success. It offers a cooperative purchasing program that manages solicitation and contracts for its members, providing efficient and cost-effective solutions. The primary beneficiaries are government, education, and nonprofit organizations seeking streamlined procurement processes. Track Topic" [ref=f705e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sourcewell
+                      - generic [ref=f705e930]:
+                        - generic [ref=f705e931]:
+                          - generic [ref=f705e933]: Sourcewell
+                          - generic [ref=f705e936]:
+                            - generic [ref=f705e937]:
+                              - generic [ref=f705e938]: 18.1K
+                              - generic [ref=f705e939]: Volume
+                            - generic [ref=f705e940]:
+                              - generic [ref=f705e941]: +950%
+                              - generic [ref=f705e942]: Growth
+                        - generic [ref=f705e946]:
+                          - generic [ref=f705e947]: Self-funded government organization based in Staples, Minnesota, partnering with education, government, and nonprofit entities to enhance student and community success. It offers a cooperative purchasing program that manages solicitation and contracts for its members, providing efficient and cost-effective solutions. The primary beneficiaries are government, education, and nonprofit organizations seeking streamlined procurement processes.
+                          - generic [ref=f705e951]: Track Topic
+                  - link "The 7 virtues 27.1K Volume +933% Growth A Canadian perfume company known for its ethical sourcing and support for communities in conflict-affected areas. The brand differentiates itself by focusing on sustainability and social responsibility, creating fragrances that are both environmentally friendly and socially conscious. The target demographic includes consumers who prioritize ethical consumption and are interested in supporting brands with a positive social impact. Track Topic" [ref=f705e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-7-virtues-EwM5PPp8
+                    - link "The 7 virtues 27.1K Volume +933% Growth A Canadian perfume company known for its ethical sourcing and support for communities in conflict-affected areas. The brand differentiates itself by focusing on sustainability and social responsibility, creating fragrances that are both environmentally friendly and socially conscious. The target demographic includes consumers who prioritize ethical consumption and are interested in supporting brands with a positive social impact. Track Topic" [ref=f705e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-7-virtues-EwM5PPp8
+                      - generic [ref=f705e955]:
+                        - generic [ref=f705e956]:
+                          - generic [ref=f705e958]: The 7 virtues
+                          - generic [ref=f705e961]:
+                            - generic [ref=f705e962]:
+                              - generic [ref=f705e963]: 27.1K
+                              - generic [ref=f705e964]: Volume
+                            - generic [ref=f705e965]:
+                              - generic [ref=f705e966]: +933%
+                              - generic [ref=f705e967]: Growth
+                        - generic [ref=f705e971]:
+                          - generic [ref=f705e972]: A Canadian perfume company known for its ethical sourcing and support for communities in conflict-affected areas. The brand differentiates itself by focusing on sustainability and social responsibility, creating fragrances that are both environmentally friendly and socially conscious. The target demographic includes consumers who prioritize ethical consumption and are interested in supporting brands with a positive social impact.
+                          - generic [ref=f705e976]: Track Topic
+                  - link "Watch Duty 110K Volume +933% Growth Watch Duty is a nonprofit organization that provides real-time alerts and information on nearby wildfires and firefighting efforts. The platform is powered by over 150 volunteers, including active and retired firefighters, dispatchers, and first responders, who monitor radio scanners and official sources around the clock to deliver up-to-date information. Watch Duty primarily serves residents in wildfire-prone areas, offering features such as real-time wildfire maps, evacuation orders, shelter information, and air quality updates to enhance public safety. Track Topic" [ref=f705e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/watch-duty
+                    - link "Watch Duty 110K Volume +933% Growth Watch Duty is a nonprofit organization that provides real-time alerts and information on nearby wildfires and firefighting efforts. The platform is powered by over 150 volunteers, including active and retired firefighters, dispatchers, and first responders, who monitor radio scanners and official sources around the clock to deliver up-to-date information. Watch Duty primarily serves residents in wildfire-prone areas, offering features such as real-time wildfire maps, evacuation orders, shelter information, and air quality updates to enhance public safety. Track Topic" [ref=f705e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/watch-duty
+                      - generic [ref=f705e980]:
+                        - generic [ref=f705e981]:
+                          - generic [ref=f705e983]: Watch Duty
+                          - generic [ref=f705e986]:
+                            - generic [ref=f705e987]:
+                              - generic [ref=f705e988]: 110K
+                              - generic [ref=f705e989]: Volume
+                            - generic [ref=f705e990]:
+                              - generic [ref=f705e991]: +933%
+                              - generic [ref=f705e992]: Growth
+                        - generic [ref=f705e996]:
+                          - generic [ref=f705e997]: Watch Duty is a nonprofit organization that provides real-time alerts and information on nearby wildfires and firefighting efforts. The platform is powered by over 150 volunteers, including active and retired firefighters, dispatchers, and first responders, who monitor radio scanners and official sources around the clock to deliver up-to-date information. Watch Duty primarily serves residents in wildfire-prone areas, offering features such as real-time wildfire maps, evacuation orders, shelter information, and air quality updates to enhance public safety.
+                          - generic [ref=f705e1001]: Track Topic
+                - generic [ref=f705e1003]:
+                  - link [ref=f705e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f705e1005]
+                  - link "1" [ref=f705e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?brands=true
+                  - link "2" [ref=f705e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=2&brands=true
+                  - generic [ref=f705e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f705e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=4&brands=true
+                  - link "5" [ref=f705e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=5&brands=true
+                  - link [ref=f705e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=4&brands=true
+                    - img [ref=f705e1013]
+              - contentinfo [ref=f705e1015]:
+                - paragraph [ref=f705e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f704e39]:
+          - list "유용한 링크" [ref=f704e41]:
+            - listitem [ref=f704e42]:
+              - link "쿠키 설정" [ref=f704e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f704e44]:
+              - link "법률 정보" [ref=f704e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f704e46]:
+              - link "문의하기" [ref=f704e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f704e48] [cursor=pointer]
+        - contentinfo [ref=f704e53]:
+          - generic [ref=f704e54]:
+            - generic [ref=f704e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f704e56]
+              - paragraph [ref=f704e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f704e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f704e59]:
+              - generic [ref=f704e60]:
+                - paragraph [ref=f704e61]: Semrush
+                - list [ref=f704e62]:
+                  - listitem [ref=f704e63]:
+                    - link "Semrush One" [ref=f704e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f704e65]:
+                    - link "기능" [ref=f704e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f704e67]:
+                    - link "가격" [ref=f704e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f704e69]:
+                    - link "Semrush 비교" [ref=f704e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f704e71]:
+                    - link "성공사례" [ref=f704e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f704e73]:
+                    - link "통계 자료 및 수치" [ref=f704e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f704e75]:
+                    - link "제휴 프로그램" [ref=f704e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f704e77]:
+                - paragraph [ref=f704e78]: 추가 도구
+                - list [ref=f704e79]:
+                  - listitem [ref=f704e80]:
+                    - link "엔터프라이즈 SEO" [ref=f704e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f704e82]:
+                    - link "엔터프라이즈 AIO" [ref=f704e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f704e84]:
+                    - link "엔터프라이즈 SI" [ref=f704e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f704e86]:
+                    - link "Insights24" [ref=f704e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f704e88]:
+                    - link "Mfour" [ref=f704e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f704e90]:
+                    - link "App Center" [ref=f704e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f704e92]:
+                    - link "상위 웹사이트" [ref=f704e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f704e94]:
+                    - link "무료 도구" [ref=f704e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f704e96]:
+                    - link "Sensor" [ref=f704e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f704e98]:
+                - paragraph [ref=f704e99]: 회사
+                - list [ref=f704e100]:
+                  - listitem [ref=f704e101]:
+                    - link "회사 정보" [ref=f704e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f704e103]:
+                    - link "뉴스" [ref=f704e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f704e105]:
+                    - link "지원 가능 직무" [ref=f704e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f704e107]:
+                    - link "파트너" [ref=f704e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f704e109]:
+                    - link "Semrush Select" [ref=f704e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f704e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f704e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f704e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f704e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f704e115]:
+                    - link "문의하기" [ref=f704e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f704e117]:
+                - generic [ref=f704e118]:
+                  - paragraph [ref=f704e119]: 지원
+                  - list [ref=f704e120]:
+                    - listitem [ref=f704e121]:
+                      - link "지식 베이스" [ref=f704e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f704e123]:
+                      - link "아카데미" [ref=f704e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f704e125]:
+                      - link "Semrush API" [ref=f704e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f704e127]:
+                  - paragraph [ref=f704e128]: 업계 뉴스
+                  - list [ref=f704e129]:
+                    - listitem [ref=f704e130]:
+                      - link "Semrush 블로그" [ref=f704e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f704e132]:
+                      - link "웨비나" [ref=f704e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f704e134]:
+                      - link "앰배서더 프로그램" [ref=f704e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f704e136]:
+              - list [ref=f704e137]:
+                - listitem [ref=f704e138]:
+                  - link "Semrush linkedin" [ref=f704e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f704e140]:
+                  - link "Semrush instagram" [ref=f704e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f704e142]:
+                  - link "Semrush tiktok" [ref=f704e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f704e144]:
+                  - link "Semrush youtube" [ref=f704e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f704e146]:
+                  - link "Semrush facebook" [ref=f704e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f704e148]:
+                  - link "Semrush twitter" [ref=f704e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f704e150]:
+                - link "Adobe" [ref=f704e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f704e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f704e154]:
+              - listitem [ref=f704e155]:
+                - link "개인정보처리방침" [ref=f704e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f704e157]:
+                - link "서비스 약관" [ref=f704e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f704e159]:
+                - link "쿠키 설정" [ref=f704e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f704e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f704e164]:
+    
+  - button "Open Intercom Messenger" [ref=f704e165] [cursor=pointer]:
+    - img [ref=f704e167]
+    - generic:
+      - img

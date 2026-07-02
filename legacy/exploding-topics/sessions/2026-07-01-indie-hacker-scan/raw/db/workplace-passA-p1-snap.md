@@ -1,0 +1,813 @@
+- generic [active] [ref=f1289e1]:
+  - generic [ref=f1289e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1289e4]
+    - generic [ref=f1289e5]:
+      - main [ref=f1289e6]:
+        - generic [ref=f1289e8]:
+          - generic [ref=f1289e10]:
+            - generic [ref=f1289e11]:
+              - link "Go to Semrush home" [ref=f1289e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1289e13]
+              - navigation [ref=f1289e15]:
+                - link "My apps" [ref=f1289e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1289e18]: My apps
+                - link "Store" [ref=f1289e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1289e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1289e22]:
+              - link "Exploding Topics" [ref=f1289e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1289e25]: Exploding Topics
+            - generic [ref=f1289e26]:
+              - link "User manual" [ref=f1289e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1289e28]:
+                  - img
+                  - generic [ref=f1289e29]: User manual
+              - button "Send feedback" [ref=f1289e30] [cursor=pointer]:
+                - generic [ref=f1289e31]:
+                  - img
+                  - generic [ref=f1289e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1289e33] [cursor=pointer]:
+                - img [ref=f1289e35]
+          - iframe [ref=f1289e38]:
+            - generic [ref=f1290e81]:
+              - generic [ref=f1290e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1290e83]:
+                  - link [ref=f1290e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1290e85]
+                  - link "Dashboard" [ref=f1290e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1290e105]
+                    - generic [ref=f1290e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1290e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1290e112]
+                    - generic [ref=f1290e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1290e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1290e123]
+                    - generic [ref=f1290e128]: Trends Database
+                    - img [ref=f1290e129]
+                  - link "TikTok Insights BETA" [ref=f1290e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1290e133]
+                    - generic [ref=f1290e137]: TikTok Insights
+                    - generic [ref=f1290e138]: BETA
+                  - link "Trend Analysis" [ref=f1290e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1290e141]
+                    - generic [ref=f1290e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1290e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1290e148]
+                    - generic [ref=f1290e151]: Trending Startups
+                  - link "Trending Products" [ref=f1290e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1290e154]
+                    - generic [ref=f1290e161]: Trending Products
+                  - link "Meta Trends" [ref=f1290e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1290e164]
+                    - generic [ref=f1290e168]: Meta Trends
+                  - link "Reports Library" [ref=f1290e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1290e171]
+                    - generic [ref=f1290e178]: Reports Library
+                  - link "API Access" [ref=f1290e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1290e181]
+                    - generic [ref=f1290e185]: API Access
+              - generic [ref=f1290e186]:
+                - generic [ref=f1290e187]:
+                  - link "Database" [ref=f1290e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1290e189]: /
+                  - generic [ref=f1290e190]: Workplace
+                - generic [ref=f1290e191]:
+                  - generic [ref=f1290e192]: Workplace Topics
+                  - button "Export Trend Data to CSV" [ref=f1290e194] [cursor=pointer]:
+                    - img [ref=f1290e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1290e199]:
+                  - generic [ref=f1290e200]:
+                    - generic [ref=f1290e201]: Sort By
+                    - generic [ref=f1290e206] [cursor=pointer]:
+                      - generic [ref=f1290e207]: Growth
+                      - img [ref=f1290e208]
+                  - generic [ref=f1290e210]:
+                    - generic [ref=f1290e211]: Timeframe
+                    - generic [ref=f1290e216] [cursor=pointer]:
+                      - generic [ref=f1290e217]: 5 years
+                      - img [ref=f1290e218]
+                  - generic [ref=f1290e220]:
+                    - generic [ref=f1290e221]: Growth
+                    - generic [ref=f1290e226] [cursor=pointer]:
+                      - generic [ref=f1290e227]: exploding
+                      - img [ref=f1290e228]
+                  - generic [ref=f1290e230]:
+                    - generic [ref=f1290e231]: Type
+                    - generic [ref=f1290e236] [cursor=pointer]:
+                      - generic [ref=f1290e237]: brands
+                      - img [ref=f1290e238]
+                  - generic [ref=f1290e240]:
+                    - generic [ref=f1290e241]: Volatility
+                    - generic [ref=f1290e246] [cursor=pointer]:
+                      - generic [ref=f1290e247]: Volatile + Stable
+                      - img [ref=f1290e248]
+                - generic [ref=f1290e251]:
+                  - link "EvolutionIQ 1.3K Volume +99X+ Growth AI software platform designed to assist injured and disabled individuals in returning to work by guiding examiners and adjusters to the appropriate claims. EvolutionIQ differentiates itself by leveraging advanced machine learning algorithms to streamline the claims process, improving efficiency and accuracy in claim handling. The platform primarily benefits insurance companies, claims adjusters, and injured or disabled individuals seeking a smoother return-to-work process. Track Topic" [ref=f1290e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/evolutioniq
+                    - link "EvolutionIQ 1.3K Volume +99X+ Growth AI software platform designed to assist injured and disabled individuals in returning to work by guiding examiners and adjusters to the appropriate claims. EvolutionIQ differentiates itself by leveraging advanced machine learning algorithms to streamline the claims process, improving efficiency and accuracy in claim handling. The platform primarily benefits insurance companies, claims adjusters, and injured or disabled individuals seeking a smoother return-to-work process. Track Topic" [ref=f1290e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/evolutioniq
+                      - generic [ref=f1290e255]:
+                        - generic [ref=f1290e256]:
+                          - generic [ref=f1290e258]: EvolutionIQ
+                          - generic [ref=f1290e261]:
+                            - generic [ref=f1290e262]:
+                              - generic [ref=f1290e263]: 1.3K
+                              - generic [ref=f1290e264]: Volume
+                            - generic [ref=f1290e265]:
+                              - generic [ref=f1290e266]: +99X+
+                              - generic [ref=f1290e267]: Growth
+                        - generic [ref=f1290e271]:
+                          - generic [ref=f1290e272]: AI software platform designed to assist injured and disabled individuals in returning to work by guiding examiners and adjusters to the appropriate claims. EvolutionIQ differentiates itself by leveraging advanced machine learning algorithms to streamline the claims process, improving efficiency and accuracy in claim handling. The platform primarily benefits insurance companies, claims adjusters, and injured or disabled individuals seeking a smoother return-to-work process.
+                          - generic [ref=f1290e276]: Track Topic
+                  - link "Tiphaus 22.2K Volume +99X+ Growth Software solution designed to automate the calculation and distribution of tips in the hospitality industry. It integrates with POS systems, offers instant deposits, ensures compliance with labor laws, and provides detailed reporting to increase transparency and trust among employees. Tiphaus primarily benefits hospitality businesses and their employees by streamlining tip management and enhancing operational efficiency. Track Topic" [ref=f1290e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tiphaus
+                    - link "Tiphaus 22.2K Volume +99X+ Growth Software solution designed to automate the calculation and distribution of tips in the hospitality industry. It integrates with POS systems, offers instant deposits, ensures compliance with labor laws, and provides detailed reporting to increase transparency and trust among employees. Tiphaus primarily benefits hospitality businesses and their employees by streamlining tip management and enhancing operational efficiency. Track Topic" [ref=f1290e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tiphaus
+                      - generic [ref=f1290e280]:
+                        - generic [ref=f1290e281]:
+                          - generic [ref=f1290e283]: Tiphaus
+                          - generic [ref=f1290e286]:
+                            - generic [ref=f1290e287]:
+                              - generic [ref=f1290e288]: 22.2K
+                              - generic [ref=f1290e289]: Volume
+                            - generic [ref=f1290e290]:
+                              - generic [ref=f1290e291]: +99X+
+                              - generic [ref=f1290e292]: Growth
+                        - generic [ref=f1290e296]:
+                          - generic [ref=f1290e297]: Software solution designed to automate the calculation and distribution of tips in the hospitality industry. It integrates with POS systems, offers instant deposits, ensures compliance with labor laws, and provides detailed reporting to increase transparency and trust among employees. Tiphaus primarily benefits hospitality businesses and their employees by streamlining tip management and enhancing operational efficiency.
+                          - generic [ref=f1290e301]: Track Topic
+                  - link "workwhile 6.6K Volume +9400% Growth Hourly labor technology platform that matches workers to shifts based on their skills, schedule, and location. WorkWhile leverages cognitive science and other technologies to optimize the matching process, ensuring efficient and suitable job placements. This platform primarily benefits hourly workers seeking flexible employment opportunities and employers looking for reliable, skilled labor. Track Topic" [ref=f1290e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/workwhile
+                    - link "workwhile 6.6K Volume +9400% Growth Hourly labor technology platform that matches workers to shifts based on their skills, schedule, and location. WorkWhile leverages cognitive science and other technologies to optimize the matching process, ensuring efficient and suitable job placements. This platform primarily benefits hourly workers seeking flexible employment opportunities and employers looking for reliable, skilled labor. Track Topic" [ref=f1290e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workwhile
+                      - generic [ref=f1290e305]:
+                        - generic [ref=f1290e306]:
+                          - generic [ref=f1290e308]: workwhile
+                          - generic [ref=f1290e311]:
+                            - generic [ref=f1290e312]:
+                              - generic [ref=f1290e313]: 6.6K
+                              - generic [ref=f1290e314]: Volume
+                            - generic [ref=f1290e315]:
+                              - generic [ref=f1290e316]: +9400%
+                              - generic [ref=f1290e317]: Growth
+                        - generic [ref=f1290e321]:
+                          - generic [ref=f1290e322]: Hourly labor technology platform that matches workers to shifts based on their skills, schedule, and location. WorkWhile leverages cognitive science and other technologies to optimize the matching process, ensuring efficient and suitable job placements. This platform primarily benefits hourly workers seeking flexible employment opportunities and employers looking for reliable, skilled labor.
+                          - generic [ref=f1290e326]: Track Topic
+                  - link "Agent AI 301K Volume +7600% Growth Agent.ai is a professional network and marketplace for AI agents, enabling users to build, discover, and deploy autonomous software agents that perform real work. It offers a no-code, drag‑and‑drop platform leveraging frontier LLMs (OpenAI, Google, Anthropic, Mistral) and integrates with various data sources, allowing both technical and non‑technical users to create sophisticated agents . The platform is designed for professionals, businesses, and developers seeking to automate workflows, improve productivity, and tap into the growing agentic AI ecosystem. Sources Track Topic" [ref=f1290e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/agent-ai
+                    - link "Agent AI 301K Volume +7600% Growth Agent.ai is a professional network and marketplace for AI agents, enabling users to build, discover, and deploy autonomous software agents that perform real work. It offers a no-code, drag‑and‑drop platform leveraging frontier LLMs (OpenAI, Google, Anthropic, Mistral) and integrates with various data sources, allowing both technical and non‑technical users to create sophisticated agents . The platform is designed for professionals, businesses, and developers seeking to automate workflows, improve productivity, and tap into the growing agentic AI ecosystem. Sources Track Topic" [ref=f1290e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/agent-ai
+                      - generic [ref=f1290e330]:
+                        - generic [ref=f1290e331]:
+                          - generic [ref=f1290e333]: Agent AI
+                          - generic [ref=f1290e336]:
+                            - generic [ref=f1290e337]:
+                              - generic [ref=f1290e338]: 301K
+                              - generic [ref=f1290e339]: Volume
+                            - generic [ref=f1290e340]:
+                              - generic [ref=f1290e341]: +7600%
+                              - generic [ref=f1290e342]: Growth
+                        - generic [ref=f1290e346]:
+                          - generic [ref=f1290e347]: Agent.ai is a professional network and marketplace for AI agents, enabling users to build, discover, and deploy autonomous software agents that perform real work. It offers a no-code, drag‑and‑drop platform leveraging frontier LLMs (OpenAI, Google, Anthropic, Mistral) and integrates with various data sources, allowing both technical and non‑technical users to create sophisticated agents . The platform is designed for professionals, businesses, and developers seeking to automate workflows, improve productivity, and tap into the growing agentic AI ecosystem. Sources
+                          - generic [ref=f1290e351]: Track Topic
+                  - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f1290e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                    - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f1290e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                      - generic [ref=f1290e355]:
+                        - generic [ref=f1290e356]:
+                          - generic [ref=f1290e358]: Team ai
+                          - generic [ref=f1290e361]:
+                            - generic [ref=f1290e362]:
+                              - generic [ref=f1290e363]: 3.6K
+                              - generic [ref=f1290e364]: Volume
+                            - generic [ref=f1290e365]:
+                              - generic [ref=f1290e366]: +7000%
+                              - generic [ref=f1290e367]: Growth
+                        - generic [ref=f1290e371]:
+                          - generic [ref=f1290e372]: Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities.
+                          - generic [ref=f1290e376]: Track Topic
+                  - link "Growthspace 1K Volume +6600% Growth Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions. Track Topic" [ref=f1290e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/growthspace
+                    - link "Growthspace 1K Volume +6600% Growth Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions. Track Topic" [ref=f1290e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/growthspace
+                      - generic [ref=f1290e380]:
+                        - generic [ref=f1290e381]:
+                          - generic [ref=f1290e383]: Growthspace
+                          - generic [ref=f1290e386]:
+                            - generic [ref=f1290e387]:
+                              - generic [ref=f1290e388]: 1K
+                              - generic [ref=f1290e389]: Volume
+                            - generic [ref=f1290e390]:
+                              - generic [ref=f1290e391]: +6600%
+                              - generic [ref=f1290e392]: Growth
+                        - generic [ref=f1290e396]:
+                          - generic [ref=f1290e397]: Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions.
+                          - generic [ref=f1290e401]: Track Topic
+                  - link "Work AI 12.1K Volume +5400% Growth Comprehensive employee experience app designed to connect frontline, remote, and onsite workforce. It provides mobile access to an internal social media platform, facilitating better communication and engagement among employees. The app is targeted at organizations looking to enhance overall employee experience by offering tools and features that support connectivity and collaboration. Track Topic" [ref=f1290e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/work-ai
+                    - link "Work AI 12.1K Volume +5400% Growth Comprehensive employee experience app designed to connect frontline, remote, and onsite workforce. It provides mobile access to an internal social media platform, facilitating better communication and engagement among employees. The app is targeted at organizations looking to enhance overall employee experience by offering tools and features that support connectivity and collaboration. Track Topic" [ref=f1290e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/work-ai
+                      - generic [ref=f1290e405]:
+                        - generic [ref=f1290e406]:
+                          - generic [ref=f1290e408]: Work AI
+                          - generic [ref=f1290e411]:
+                            - generic [ref=f1290e412]:
+                              - generic [ref=f1290e413]: 12.1K
+                              - generic [ref=f1290e414]: Volume
+                            - generic [ref=f1290e415]:
+                              - generic [ref=f1290e416]: +5400%
+                              - generic [ref=f1290e417]: Growth
+                        - generic [ref=f1290e421]:
+                          - generic [ref=f1290e422]: Comprehensive employee experience app designed to connect frontline, remote, and onsite workforce. It provides mobile access to an internal social media platform, facilitating better communication and engagement among employees. The app is targeted at organizations looking to enhance overall employee experience by offering tools and features that support connectivity and collaboration.
+                          - generic [ref=f1290e426]: Track Topic
+                  - link "Tapcheck 27.1K Volume +4900% Growth Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday. Track Topic" [ref=f1290e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tapcheck
+                    - link "Tapcheck 27.1K Volume +4900% Growth Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday. Track Topic" [ref=f1290e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tapcheck
+                      - generic [ref=f1290e430]:
+                        - generic [ref=f1290e431]:
+                          - generic [ref=f1290e433]: Tapcheck
+                          - generic [ref=f1290e436]:
+                            - generic [ref=f1290e437]:
+                              - generic [ref=f1290e438]: 27.1K
+                              - generic [ref=f1290e439]: Volume
+                            - generic [ref=f1290e440]:
+                              - generic [ref=f1290e441]: +4900%
+                              - generic [ref=f1290e442]: Growth
+                        - generic [ref=f1290e446]:
+                          - generic [ref=f1290e447]: Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday.
+                          - generic [ref=f1290e451]: Track Topic
+                  - link "Visual electric 5.4K Volume +3800% Growth Image generator designed for designers to bring visual concepts to life. It offers tools and features that facilitate the creation of detailed and imaginative visuals, setting it apart from other image generators by focusing on the needs of professional designers. The primary users are graphic designers and creative professionals seeking to enhance their visual projects with innovative and high-quality imagery. Track Topic" [ref=f1290e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/visual-electric-z82Xhgik
+                    - link "Visual electric 5.4K Volume +3800% Growth Image generator designed for designers to bring visual concepts to life. It offers tools and features that facilitate the creation of detailed and imaginative visuals, setting it apart from other image generators by focusing on the needs of professional designers. The primary users are graphic designers and creative professionals seeking to enhance their visual projects with innovative and high-quality imagery. Track Topic" [ref=f1290e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/visual-electric-z82Xhgik
+                      - generic [ref=f1290e455]:
+                        - generic [ref=f1290e456]:
+                          - generic [ref=f1290e458]: Visual electric
+                          - generic [ref=f1290e461]:
+                            - generic [ref=f1290e462]:
+                              - generic [ref=f1290e463]: 5.4K
+                              - generic [ref=f1290e464]: Volume
+                            - generic [ref=f1290e465]:
+                              - generic [ref=f1290e466]: +3800%
+                              - generic [ref=f1290e467]: Growth
+                        - generic [ref=f1290e471]:
+                          - generic [ref=f1290e472]: Image generator designed for designers to bring visual concepts to life. It offers tools and features that facilitate the creation of detailed and imaginative visuals, setting it apart from other image generators by focusing on the needs of professional designers. The primary users are graphic designers and creative professionals seeking to enhance their visual projects with innovative and high-quality imagery.
+                          - generic [ref=f1290e476]: Track Topic
+                  - link "Startup health 1.3K Volume +3700% Growth Global health innovation company founded in 2011 that supports and invests in health tech entrepreneurs. Startup Health differentiates itself by providing a unique ecosystem that includes coaching, community, and access to capital, aiming to accelerate the development of transformative health solutions. The primary beneficiaries are health tech entrepreneurs and startups focused on solving significant health challenges worldwide. Track Topic" [ref=f1290e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/startup-health
+                    - link "Startup health 1.3K Volume +3700% Growth Global health innovation company founded in 2011 that supports and invests in health tech entrepreneurs. Startup Health differentiates itself by providing a unique ecosystem that includes coaching, community, and access to capital, aiming to accelerate the development of transformative health solutions. The primary beneficiaries are health tech entrepreneurs and startups focused on solving significant health challenges worldwide. Track Topic" [ref=f1290e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/startup-health
+                      - generic [ref=f1290e480]:
+                        - generic [ref=f1290e481]:
+                          - generic [ref=f1290e483]: Startup health
+                          - generic [ref=f1290e486]:
+                            - generic [ref=f1290e487]:
+                              - generic [ref=f1290e488]: 1.3K
+                              - generic [ref=f1290e489]: Volume
+                            - generic [ref=f1290e490]:
+                              - generic [ref=f1290e491]: +3700%
+                              - generic [ref=f1290e492]: Growth
+                        - generic [ref=f1290e496]:
+                          - generic [ref=f1290e497]: Global health innovation company founded in 2011 that supports and invests in health tech entrepreneurs. Startup Health differentiates itself by providing a unique ecosystem that includes coaching, community, and access to capital, aiming to accelerate the development of transformative health solutions. The primary beneficiaries are health tech entrepreneurs and startups focused on solving significant health challenges worldwide.
+                          - generic [ref=f1290e501]: Track Topic
+                  - link "Attio 74K Volume +3100% Growth Software company based in London, England, specializing in a customizable and collaborative customer relationship management (CRM) tool. The CRM is data-driven and designed to support collaboration among users, offering features that enhance team productivity and data management. Attio primarily targets businesses and teams looking for a flexible and collaborative CRM solution to improve their customer relationship management processes. Track Topic" [ref=f1290e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/attio
+                    - link "Attio 74K Volume +3100% Growth Software company based in London, England, specializing in a customizable and collaborative customer relationship management (CRM) tool. The CRM is data-driven and designed to support collaboration among users, offering features that enhance team productivity and data management. Attio primarily targets businesses and teams looking for a flexible and collaborative CRM solution to improve their customer relationship management processes. Track Topic" [ref=f1290e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/attio
+                      - generic [ref=f1290e505]:
+                        - generic [ref=f1290e506]:
+                          - generic [ref=f1290e508]: Attio
+                          - generic [ref=f1290e511]:
+                            - generic [ref=f1290e512]:
+                              - generic [ref=f1290e513]: 74K
+                              - generic [ref=f1290e514]: Volume
+                            - generic [ref=f1290e515]:
+                              - generic [ref=f1290e516]: +3100%
+                              - generic [ref=f1290e517]: Growth
+                        - generic [ref=f1290e521]:
+                          - generic [ref=f1290e522]: Software company based in London, England, specializing in a customizable and collaborative customer relationship management (CRM) tool. The CRM is data-driven and designed to support collaboration among users, offering features that enhance team productivity and data management. Attio primarily targets businesses and teams looking for a flexible and collaborative CRM solution to improve their customer relationship management processes.
+                          - generic [ref=f1290e526]: Track Topic
+                  - link "Jamie ai 8.1K Volume +2900% Growth AI-powered note-taking solution that integrates with various meeting tools to streamline the documentation process. It supports over 15 languages and emphasizes user privacy, allowing users to focus on meetings without manual note-taking. Jamie AI is particularly beneficial for professionals and teams seeking efficient and secure ways to manage meeting notes across different languages. Track Topic" [ref=f1290e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jamie-ai-ya6HSYcJ
+                    - link "Jamie ai 8.1K Volume +2900% Growth AI-powered note-taking solution that integrates with various meeting tools to streamline the documentation process. It supports over 15 languages and emphasizes user privacy, allowing users to focus on meetings without manual note-taking. Jamie AI is particularly beneficial for professionals and teams seeking efficient and secure ways to manage meeting notes across different languages. Track Topic" [ref=f1290e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jamie-ai-ya6HSYcJ
+                      - generic [ref=f1290e530]:
+                        - generic [ref=f1290e531]:
+                          - generic [ref=f1290e533]: Jamie ai
+                          - generic [ref=f1290e536]:
+                            - generic [ref=f1290e537]:
+                              - generic [ref=f1290e538]: 8.1K
+                              - generic [ref=f1290e539]: Volume
+                            - generic [ref=f1290e540]:
+                              - generic [ref=f1290e541]: +2900%
+                              - generic [ref=f1290e542]: Growth
+                        - generic [ref=f1290e546]:
+                          - generic [ref=f1290e547]: AI-powered note-taking solution that integrates with various meeting tools to streamline the documentation process. It supports over 15 languages and emphasizes user privacy, allowing users to focus on meetings without manual note-taking. Jamie AI is particularly beneficial for professionals and teams seeking efficient and secure ways to manage meeting notes across different languages.
+                          - generic [ref=f1290e551]: Track Topic
+                  - link "Iflytek 33.1K Volume +2700% Growth A Chinese technology company specializing in artificial intelligence and speech technology, known for its advancements in voice recognition and natural language processing. The company differentiates itself through its innovative AI solutions that enhance communication and interaction across various platforms, providing significant contributions to the fields of education, healthcare, and smart city development. Its products and services primarily target businesses and institutions seeking advanced AI-driven communication tools and solutions. Track Topic" [ref=f1290e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/iflytek
+                    - link "Iflytek 33.1K Volume +2700% Growth A Chinese technology company specializing in artificial intelligence and speech technology, known for its advancements in voice recognition and natural language processing. The company differentiates itself through its innovative AI solutions that enhance communication and interaction across various platforms, providing significant contributions to the fields of education, healthcare, and smart city development. Its products and services primarily target businesses and institutions seeking advanced AI-driven communication tools and solutions. Track Topic" [ref=f1290e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/iflytek
+                      - generic [ref=f1290e555]:
+                        - generic [ref=f1290e556]:
+                          - generic [ref=f1290e558]: Iflytek
+                          - generic [ref=f1290e561]:
+                            - generic [ref=f1290e562]:
+                              - generic [ref=f1290e563]: 33.1K
+                              - generic [ref=f1290e564]: Volume
+                            - generic [ref=f1290e565]:
+                              - generic [ref=f1290e566]: +2700%
+                              - generic [ref=f1290e567]: Growth
+                        - generic [ref=f1290e571]:
+                          - generic [ref=f1290e572]: A Chinese technology company specializing in artificial intelligence and speech technology, known for its advancements in voice recognition and natural language processing. The company differentiates itself through its innovative AI solutions that enhance communication and interaction across various platforms, providing significant contributions to the fields of education, healthcare, and smart city development. Its products and services primarily target businesses and institutions seeking advanced AI-driven communication tools and solutions.
+                          - generic [ref=f1290e576]: Track Topic
+                  - link "Wave ai 14.8K Volume +2500% Growth Wave is an AI-powered note-taking application designed to record, transcribe, and summarize meetings and conversations. It offers features such as effortless audio recording, top-notch transcription with multilingual support, phone call capture with ID recognition, and intelligent summarization with customizable lengths and formats. Wave is primarily targeted at professionals, students, and individuals seeking an efficient tool to capture and organize audio content across various devices. Track Topic" [ref=f1290e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wave-ai-p386NPn6
+                    - link "Wave ai 14.8K Volume +2500% Growth Wave is an AI-powered note-taking application designed to record, transcribe, and summarize meetings and conversations. It offers features such as effortless audio recording, top-notch transcription with multilingual support, phone call capture with ID recognition, and intelligent summarization with customizable lengths and formats. Wave is primarily targeted at professionals, students, and individuals seeking an efficient tool to capture and organize audio content across various devices. Track Topic" [ref=f1290e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wave-ai-p386NPn6
+                      - generic [ref=f1290e580]:
+                        - generic [ref=f1290e581]:
+                          - generic [ref=f1290e583]: Wave ai
+                          - generic [ref=f1290e586]:
+                            - generic [ref=f1290e587]:
+                              - generic [ref=f1290e588]: 14.8K
+                              - generic [ref=f1290e589]: Volume
+                            - generic [ref=f1290e590]:
+                              - generic [ref=f1290e591]: +2500%
+                              - generic [ref=f1290e592]: Growth
+                        - generic [ref=f1290e596]:
+                          - generic [ref=f1290e597]: Wave is an AI-powered note-taking application designed to record, transcribe, and summarize meetings and conversations. It offers features such as effortless audio recording, top-notch transcription with multilingual support, phone call capture with ID recognition, and intelligent summarization with customizable lengths and formats. Wave is primarily targeted at professionals, students, and individuals seeking an efficient tool to capture and organize audio content across various devices.
+                          - generic [ref=f1290e601]: Track Topic
+                  - link "Premier staff 9.9K Volume +1600% Growth Premier Staff is a U.S.-based event staffing agency specializing in providing professional personnel for various events, including corporate functions, private parties, and promotional activities. Founded in 2018 and headquartered in West Hollywood, California, the company offers a diverse range of skilled staff, such as bartenders, brand ambassadors, catering staff, production assistants, and models, ensuring tailored solutions for each client's unique event needs. Premier Staff primarily serves event organizers, corporate clients, and individuals seeking reliable and professional staffing services to enhance their events' success Track Topic" [ref=f1290e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/premier-staff
+                    - link "Premier staff 9.9K Volume +1600% Growth Premier Staff is a U.S.-based event staffing agency specializing in providing professional personnel for various events, including corporate functions, private parties, and promotional activities. Founded in 2018 and headquartered in West Hollywood, California, the company offers a diverse range of skilled staff, such as bartenders, brand ambassadors, catering staff, production assistants, and models, ensuring tailored solutions for each client's unique event needs. Premier Staff primarily serves event organizers, corporate clients, and individuals seeking reliable and professional staffing services to enhance their events' success Track Topic" [ref=f1290e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/premier-staff
+                      - generic [ref=f1290e605]:
+                        - generic [ref=f1290e606]:
+                          - generic [ref=f1290e608]: Premier staff
+                          - generic [ref=f1290e611]:
+                            - generic [ref=f1290e612]:
+                              - generic [ref=f1290e613]: 9.9K
+                              - generic [ref=f1290e614]: Volume
+                            - generic [ref=f1290e615]:
+                              - generic [ref=f1290e616]: +1600%
+                              - generic [ref=f1290e617]: Growth
+                        - generic [ref=f1290e621]:
+                          - generic [ref=f1290e622]: Premier Staff is a U.S.-based event staffing agency specializing in providing professional personnel for various events, including corporate functions, private parties, and promotional activities. Founded in 2018 and headquartered in West Hollywood, California, the company offers a diverse range of skilled staff, such as bartenders, brand ambassadors, catering staff, production assistants, and models, ensuring tailored solutions for each client's unique event needs. Premier Staff primarily serves event organizers, corporate clients, and individuals seeking reliable and professional staffing services to enhance their events' success
+                          - generic [ref=f1290e626]: Track Topic
+                  - link "Sana Labs 9.9K Volume +1450% Growth Software company based in Stockholm, Sweden, specializing in AI-driven learning and knowledge-sharing platforms for fast-moving teams. The company's products facilitate engaging and interactive experiences for team retrospectives, company onboarding, and other purposes, featuring live collaborative sessions, personalized learning through AI, automated administration, progress tracking, and flexible integrations. Sana Labs primarily targets organizations looking to enhance their learning and knowledge access within a single platform. Track Topic" [ref=f1290e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sana-labs
+                    - link "Sana Labs 9.9K Volume +1450% Growth Software company based in Stockholm, Sweden, specializing in AI-driven learning and knowledge-sharing platforms for fast-moving teams. The company's products facilitate engaging and interactive experiences for team retrospectives, company onboarding, and other purposes, featuring live collaborative sessions, personalized learning through AI, automated administration, progress tracking, and flexible integrations. Sana Labs primarily targets organizations looking to enhance their learning and knowledge access within a single platform. Track Topic" [ref=f1290e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sana-labs
+                      - generic [ref=f1290e630]:
+                        - generic [ref=f1290e631]:
+                          - generic [ref=f1290e633]: Sana Labs
+                          - generic [ref=f1290e636]:
+                            - generic [ref=f1290e637]:
+                              - generic [ref=f1290e638]: 9.9K
+                              - generic [ref=f1290e639]: Volume
+                            - generic [ref=f1290e640]:
+                              - generic [ref=f1290e641]: +1450%
+                              - generic [ref=f1290e642]: Growth
+                        - generic [ref=f1290e646]:
+                          - generic [ref=f1290e647]: Software company based in Stockholm, Sweden, specializing in AI-driven learning and knowledge-sharing platforms for fast-moving teams. The company's products facilitate engaging and interactive experiences for team retrospectives, company onboarding, and other purposes, featuring live collaborative sessions, personalized learning through AI, automated administration, progress tracking, and flexible integrations. Sana Labs primarily targets organizations looking to enhance their learning and knowledge access within a single platform.
+                          - generic [ref=f1290e651]: Track Topic
+                  - link "Working Nomads 74K Volume +1450% Growth Platform that offers remote job opportunities for digital nomads, enabling individuals to start their telecommuting careers and work remotely from various locations around the world. Working Nomads differentiates itself by listing a variety of remote job opportunities, including full-time, part-time, and internship positions across different industries, providing a comprehensive resource for remote job seekers. The platform primarily targets digital nomads, remote workers, and individuals seeking flexible work arrangements. Track Topic" [ref=f1290e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/working-nomads
+                    - link "Working Nomads 74K Volume +1450% Growth Platform that offers remote job opportunities for digital nomads, enabling individuals to start their telecommuting careers and work remotely from various locations around the world. Working Nomads differentiates itself by listing a variety of remote job opportunities, including full-time, part-time, and internship positions across different industries, providing a comprehensive resource for remote job seekers. The platform primarily targets digital nomads, remote workers, and individuals seeking flexible work arrangements. Track Topic" [ref=f1290e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/working-nomads
+                      - generic [ref=f1290e655]:
+                        - generic [ref=f1290e656]:
+                          - generic [ref=f1290e658]: Working Nomads
+                          - generic [ref=f1290e661]:
+                            - generic [ref=f1290e662]:
+                              - generic [ref=f1290e663]: 74K
+                              - generic [ref=f1290e664]: Volume
+                            - generic [ref=f1290e665]:
+                              - generic [ref=f1290e666]: +1450%
+                              - generic [ref=f1290e667]: Growth
+                        - generic [ref=f1290e671]:
+                          - generic [ref=f1290e672]: Platform that offers remote job opportunities for digital nomads, enabling individuals to start their telecommuting careers and work remotely from various locations around the world. Working Nomads differentiates itself by listing a variety of remote job opportunities, including full-time, part-time, and internship positions across different industries, providing a comprehensive resource for remote job seekers. The platform primarily targets digital nomads, remote workers, and individuals seeking flexible work arrangements.
+                          - generic [ref=f1290e676]: Track Topic
+                  - link "Fika jobs 70 Volume +1400% Growth Fika Jobs is an AI-powered recruitment platform that enables job seekers to create video-based professional profiles through AI-guided video interviews rather than relying solely on traditional CVs. The platform differentiates itself by transforming interview responses into personalized video profiles and matching candidates with employers based on factors such as skills, ambitions, communication style, and company culture to improve hiring outcomes for both parties. Fika Jobs is designed for job seekers who want to showcase more than their résumé and for employers seeking a more comprehensive and efficient way to identify well-matched candidates. Track Topic" [ref=f1290e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fika-jobs
+                    - link "Fika jobs 70 Volume +1400% Growth Fika Jobs is an AI-powered recruitment platform that enables job seekers to create video-based professional profiles through AI-guided video interviews rather than relying solely on traditional CVs. The platform differentiates itself by transforming interview responses into personalized video profiles and matching candidates with employers based on factors such as skills, ambitions, communication style, and company culture to improve hiring outcomes for both parties. Fika Jobs is designed for job seekers who want to showcase more than their résumé and for employers seeking a more comprehensive and efficient way to identify well-matched candidates. Track Topic" [ref=f1290e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fika-jobs
+                      - generic [ref=f1290e680]:
+                        - generic [ref=f1290e681]:
+                          - generic [ref=f1290e683]: Fika jobs
+                          - generic [ref=f1290e686]:
+                            - generic [ref=f1290e687]:
+                              - generic [ref=f1290e688]: "70"
+                              - generic [ref=f1290e689]: Volume
+                            - generic [ref=f1290e690]:
+                              - generic [ref=f1290e691]: +1400%
+                              - generic [ref=f1290e692]: Growth
+                        - generic [ref=f1290e696]:
+                          - generic [ref=f1290e697]: Fika Jobs is an AI-powered recruitment platform that enables job seekers to create video-based professional profiles through AI-guided video interviews rather than relying solely on traditional CVs. The platform differentiates itself by transforming interview responses into personalized video profiles and matching candidates with employers based on factors such as skills, ambitions, communication style, and company culture to improve hiring outcomes for both parties. Fika Jobs is designed for job seekers who want to showcase more than their résumé and for employers seeking a more comprehensive and efficient way to identify well-matched candidates.
+                          - generic [ref=f1290e701]: Track Topic
+                  - link "Vault Platform 480 Volume +1367% Growth Operating system designed for corporate integrity, helping businesses resolve and prevent misconduct and Environmental, Social, and Governance (ESG) violations. The platform differentiates itself by allowing reporting via a mobile app and resolving issues within a centralized hub, providing a streamlined and efficient approach to managing corporate compliance. Vault Platform is primarily targeted at businesses and organizations seeking to enhance their integrity and compliance frameworks. Track Topic" [ref=f1290e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vault-platform
+                    - link "Vault Platform 480 Volume +1367% Growth Operating system designed for corporate integrity, helping businesses resolve and prevent misconduct and Environmental, Social, and Governance (ESG) violations. The platform differentiates itself by allowing reporting via a mobile app and resolving issues within a centralized hub, providing a streamlined and efficient approach to managing corporate compliance. Vault Platform is primarily targeted at businesses and organizations seeking to enhance their integrity and compliance frameworks. Track Topic" [ref=f1290e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vault-platform
+                      - generic [ref=f1290e705]:
+                        - generic [ref=f1290e706]:
+                          - generic [ref=f1290e708]: Vault Platform
+                          - generic [ref=f1290e711]:
+                            - generic [ref=f1290e712]:
+                              - generic [ref=f1290e713]: "480"
+                              - generic [ref=f1290e714]: Volume
+                            - generic [ref=f1290e715]:
+                              - generic [ref=f1290e716]: +1367%
+                              - generic [ref=f1290e717]: Growth
+                        - generic [ref=f1290e721]:
+                          - generic [ref=f1290e722]: Operating system designed for corporate integrity, helping businesses resolve and prevent misconduct and Environmental, Social, and Governance (ESG) violations. The platform differentiates itself by allowing reporting via a mobile app and resolving issues within a centralized hub, providing a streamlined and efficient approach to managing corporate compliance. Vault Platform is primarily targeted at businesses and organizations seeking to enhance their integrity and compliance frameworks.
+                          - generic [ref=f1290e726]: Track Topic
+                  - link "teamon 1.9K Volume +1367% Growth Brand that emphasizes the use of natural ingredients in its products and has established a significant customer base in Malaysia. Teamon is known for its commitment to quality and natural formulations, which differentiates it from competitors in the market. The brand primarily targets health-conscious consumers who prefer natural and organic products. Track Topic" [ref=f1290e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/teamon
+                    - link "teamon 1.9K Volume +1367% Growth Brand that emphasizes the use of natural ingredients in its products and has established a significant customer base in Malaysia. Teamon is known for its commitment to quality and natural formulations, which differentiates it from competitors in the market. The brand primarily targets health-conscious consumers who prefer natural and organic products. Track Topic" [ref=f1290e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/teamon
+                      - generic [ref=f1290e730]:
+                        - generic [ref=f1290e731]:
+                          - generic [ref=f1290e733]: teamon
+                          - generic [ref=f1290e736]:
+                            - generic [ref=f1290e737]:
+                              - generic [ref=f1290e738]: 1.9K
+                              - generic [ref=f1290e739]: Volume
+                            - generic [ref=f1290e740]:
+                              - generic [ref=f1290e741]: +1367%
+                              - generic [ref=f1290e742]: Growth
+                        - generic [ref=f1290e746]:
+                          - generic [ref=f1290e747]: Brand that emphasizes the use of natural ingredients in its products and has established a significant customer base in Malaysia. Teamon is known for its commitment to quality and natural formulations, which differentiates it from competitors in the market. The brand primarily targets health-conscious consumers who prefer natural and organic products.
+                          - generic [ref=f1290e751]: Track Topic
+                  - link "tidycal 22.2K Volume +1240% Growth TidyCal is an appointment scheduling software that helps users manage and book meetings through a personalized booking interface. It differentiates itself by offering a one-time lifetime payment option, integration with tools like Google Calendar and Zoom, and features such as group bookings and payment collection. TidyCal is primarily aimed at freelancers, consultants, and small businesses seeking a cost-effective and user-friendly scheduling solution. Track Topic" [ref=f1290e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tidycal
+                    - link "tidycal 22.2K Volume +1240% Growth TidyCal is an appointment scheduling software that helps users manage and book meetings through a personalized booking interface. It differentiates itself by offering a one-time lifetime payment option, integration with tools like Google Calendar and Zoom, and features such as group bookings and payment collection. TidyCal is primarily aimed at freelancers, consultants, and small businesses seeking a cost-effective and user-friendly scheduling solution. Track Topic" [ref=f1290e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tidycal
+                      - generic [ref=f1290e755]:
+                        - generic [ref=f1290e756]:
+                          - generic [ref=f1290e758]: tidycal
+                          - generic [ref=f1290e761]:
+                            - generic [ref=f1290e762]:
+                              - generic [ref=f1290e763]: 22.2K
+                              - generic [ref=f1290e764]: Volume
+                            - generic [ref=f1290e765]:
+                              - generic [ref=f1290e766]: +1240%
+                              - generic [ref=f1290e767]: Growth
+                        - generic [ref=f1290e771]:
+                          - generic [ref=f1290e772]: TidyCal is an appointment scheduling software that helps users manage and book meetings through a personalized booking interface. It differentiates itself by offering a one-time lifetime payment option, integration with tools like Google Calendar and Zoom, and features such as group bookings and payment collection. TidyCal is primarily aimed at freelancers, consultants, and small businesses seeking a cost-effective and user-friendly scheduling solution.
+                          - generic [ref=f1290e776]: Track Topic
+                  - link "Threatlocker 22.2K Volume +1200% Growth ThreatLocker is a cybersecurity platform that provides zero-trust endpoint protection through application allowlisting, ringfencing, and granular access control. It differentiates itself by restricting systems to run only explicitly approved applications and behaviors, significantly reducing attack surfaces compared to traditional antivirus or detection-based tools. Its target audience includes IT administrators, managed service providers, and organizations seeking strict, policy-driven security to prevent ransomware and unauthorized system activity. Track Topic" [ref=f1290e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/threatlocker
+                    - link "Threatlocker 22.2K Volume +1200% Growth ThreatLocker is a cybersecurity platform that provides zero-trust endpoint protection through application allowlisting, ringfencing, and granular access control. It differentiates itself by restricting systems to run only explicitly approved applications and behaviors, significantly reducing attack surfaces compared to traditional antivirus or detection-based tools. Its target audience includes IT administrators, managed service providers, and organizations seeking strict, policy-driven security to prevent ransomware and unauthorized system activity. Track Topic" [ref=f1290e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/threatlocker
+                      - generic [ref=f1290e780]:
+                        - generic [ref=f1290e781]:
+                          - generic [ref=f1290e783]: Threatlocker
+                          - generic [ref=f1290e786]:
+                            - generic [ref=f1290e787]:
+                              - generic [ref=f1290e788]: 22.2K
+                              - generic [ref=f1290e789]: Volume
+                            - generic [ref=f1290e790]:
+                              - generic [ref=f1290e791]: +1200%
+                              - generic [ref=f1290e792]: Growth
+                        - generic [ref=f1290e796]:
+                          - generic [ref=f1290e797]: ThreatLocker is a cybersecurity platform that provides zero-trust endpoint protection through application allowlisting, ringfencing, and granular access control. It differentiates itself by restricting systems to run only explicitly approved applications and behaviors, significantly reducing attack surfaces compared to traditional antivirus or detection-based tools. Its target audience includes IT administrators, managed service providers, and organizations seeking strict, policy-driven security to prevent ransomware and unauthorized system activity.
+                          - generic [ref=f1290e801]: Track Topic
+                  - link "Cold Turkey Blocker 27.1K Volume +1167% Growth Productivity tool designed to help users focus by blocking distracting websites, applications, and even the entire internet if necessary. Known for its strict blocking capabilities, it makes it difficult to bypass once set, ensuring users stay on task. This tool is particularly useful for individuals needing to study or focus on work, such as students and professionals seeking to maintain concentration and productivity. Track Topic" [ref=f1290e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cold-turkey-blocker
+                    - link "Cold Turkey Blocker 27.1K Volume +1167% Growth Productivity tool designed to help users focus by blocking distracting websites, applications, and even the entire internet if necessary. Known for its strict blocking capabilities, it makes it difficult to bypass once set, ensuring users stay on task. This tool is particularly useful for individuals needing to study or focus on work, such as students and professionals seeking to maintain concentration and productivity. Track Topic" [ref=f1290e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cold-turkey-blocker
+                      - generic [ref=f1290e805]:
+                        - generic [ref=f1290e806]:
+                          - generic [ref=f1290e808]: Cold Turkey Blocker
+                          - generic [ref=f1290e811]:
+                            - generic [ref=f1290e812]:
+                              - generic [ref=f1290e813]: 27.1K
+                              - generic [ref=f1290e814]: Volume
+                            - generic [ref=f1290e815]:
+                              - generic [ref=f1290e816]: +1167%
+                              - generic [ref=f1290e817]: Growth
+                        - generic [ref=f1290e821]:
+                          - generic [ref=f1290e822]: Productivity tool designed to help users focus by blocking distracting websites, applications, and even the entire internet if necessary. Known for its strict blocking capabilities, it makes it difficult to bypass once set, ensuring users stay on task. This tool is particularly useful for individuals needing to study or focus on work, such as students and professionals seeking to maintain concentration and productivity.
+                          - generic [ref=f1290e826]: Track Topic
+                  - link "Otter ai 550K Volume +1080% Growth Automated transcription service that provides real-time transcription and summarization of conversations. Otter.ai differentiates itself by offering features such as speaker identification, keyword highlights, and integration with various productivity tools, enhancing the efficiency of note-taking and information retrieval. It is particularly useful for professionals, teams, and students who need to transcribe meetings, interviews, and lectures accurately and efficiently. Track Topic" [ref=f1290e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/otter-ai
+                    - link "Otter ai 550K Volume +1080% Growth Automated transcription service that provides real-time transcription and summarization of conversations. Otter.ai differentiates itself by offering features such as speaker identification, keyword highlights, and integration with various productivity tools, enhancing the efficiency of note-taking and information retrieval. It is particularly useful for professionals, teams, and students who need to transcribe meetings, interviews, and lectures accurately and efficiently. Track Topic" [ref=f1290e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/otter-ai
+                      - generic [ref=f1290e830]:
+                        - generic [ref=f1290e831]:
+                          - generic [ref=f1290e833]: Otter ai
+                          - generic [ref=f1290e836]:
+                            - generic [ref=f1290e837]:
+                              - generic [ref=f1290e838]: 550K
+                              - generic [ref=f1290e839]: Volume
+                            - generic [ref=f1290e840]:
+                              - generic [ref=f1290e841]: +1080%
+                              - generic [ref=f1290e842]: Growth
+                        - generic [ref=f1290e846]:
+                          - generic [ref=f1290e847]: Automated transcription service that provides real-time transcription and summarization of conversations. Otter.ai differentiates itself by offering features such as speaker identification, keyword highlights, and integration with various productivity tools, enhancing the efficiency of note-taking and information retrieval. It is particularly useful for professionals, teams, and students who need to transcribe meetings, interviews, and lectures accurately and efficiently.
+                          - generic [ref=f1290e851]: Track Topic
+                  - link "Modern Health 9.9K Volume +1033% Growth Evidence-based, global mental health solution designed for employers. It aims to deliver tangible results, such as lower costs and meaningful outcomes, for both employers and their employees by offering a fully integrated, comprehensive mental health solution. The primary beneficiaries are employers seeking to better support their workforce and improve overall employee well-being. Track Topic" [ref=f1290e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/modern-health
+                    - link "Modern Health 9.9K Volume +1033% Growth Evidence-based, global mental health solution designed for employers. It aims to deliver tangible results, such as lower costs and meaningful outcomes, for both employers and their employees by offering a fully integrated, comprehensive mental health solution. The primary beneficiaries are employers seeking to better support their workforce and improve overall employee well-being. Track Topic" [ref=f1290e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/modern-health
+                      - generic [ref=f1290e855]:
+                        - generic [ref=f1290e856]:
+                          - generic [ref=f1290e858]: Modern Health
+                          - generic [ref=f1290e861]:
+                            - generic [ref=f1290e862]:
+                              - generic [ref=f1290e863]: 9.9K
+                              - generic [ref=f1290e864]: Volume
+                            - generic [ref=f1290e865]:
+                              - generic [ref=f1290e866]: +1033%
+                              - generic [ref=f1290e867]: Growth
+                        - generic [ref=f1290e871]:
+                          - generic [ref=f1290e872]: Evidence-based, global mental health solution designed for employers. It aims to deliver tangible results, such as lower costs and meaningful outcomes, for both employers and their employees by offering a fully integrated, comprehensive mental health solution. The primary beneficiaries are employers seeking to better support their workforce and improve overall employee well-being.
+                          - generic [ref=f1290e876]: Track Topic
+                  - link "Connecteam 110K Volume +975% Growth Cloud-based workforce management company founded in 2016, offering an all-in-one employee app. The app is designed to help businesses communicate, operate, and train their non-desk employees, and is known for its ease of use, customization, and affordability. Connecteam primarily targets businesses with non-desk employees, aiming to streamline their operations and improve internal communication. Track Topic" [ref=f1290e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/connecteam
+                    - link "Connecteam 110K Volume +975% Growth Cloud-based workforce management company founded in 2016, offering an all-in-one employee app. The app is designed to help businesses communicate, operate, and train their non-desk employees, and is known for its ease of use, customization, and affordability. Connecteam primarily targets businesses with non-desk employees, aiming to streamline their operations and improve internal communication. Track Topic" [ref=f1290e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/connecteam
+                      - generic [ref=f1290e880]:
+                        - generic [ref=f1290e881]:
+                          - generic [ref=f1290e883]: Connecteam
+                          - generic [ref=f1290e886]:
+                            - generic [ref=f1290e887]:
+                              - generic [ref=f1290e888]: 110K
+                              - generic [ref=f1290e889]: Volume
+                            - generic [ref=f1290e890]:
+                              - generic [ref=f1290e891]: +975%
+                              - generic [ref=f1290e892]: Growth
+                        - generic [ref=f1290e896]:
+                          - generic [ref=f1290e897]: Cloud-based workforce management company founded in 2016, offering an all-in-one employee app. The app is designed to help businesses communicate, operate, and train their non-desk employees, and is known for its ease of use, customization, and affordability. Connecteam primarily targets businesses with non-desk employees, aiming to streamline their operations and improve internal communication.
+                          - generic [ref=f1290e901]: Track Topic
+                  - link "Aha Ideas 390 Volume +900% Growth Component of the Aha! suite of product management software that focuses on idea management. It allows teams to collect, organize, and prioritize feedback and suggestions from various stakeholders to make informed decisions about product development. Aha Ideas is particularly useful for product managers and development teams seeking to streamline their idea management process and enhance collaboration with stakeholders. Track Topic" [ref=f1290e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/aha-ideas
+                    - link "Aha Ideas 390 Volume +900% Growth Component of the Aha! suite of product management software that focuses on idea management. It allows teams to collect, organize, and prioritize feedback and suggestions from various stakeholders to make informed decisions about product development. Aha Ideas is particularly useful for product managers and development teams seeking to streamline their idea management process and enhance collaboration with stakeholders. Track Topic" [ref=f1290e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/aha-ideas
+                      - generic [ref=f1290e905]:
+                        - generic [ref=f1290e906]:
+                          - generic [ref=f1290e908]: Aha Ideas
+                          - generic [ref=f1290e911]:
+                            - generic [ref=f1290e912]:
+                              - generic [ref=f1290e913]: "390"
+                              - generic [ref=f1290e914]: Volume
+                            - generic [ref=f1290e915]:
+                              - generic [ref=f1290e916]: +900%
+                              - generic [ref=f1290e917]: Growth
+                        - generic [ref=f1290e921]:
+                          - generic [ref=f1290e922]: Component of the Aha! suite of product management software that focuses on idea management. It allows teams to collect, organize, and prioritize feedback and suggestions from various stakeholders to make informed decisions about product development. Aha Ideas is particularly useful for product managers and development teams seeking to streamline their idea management process and enhance collaboration with stakeholders.
+                          - generic [ref=f1290e926]: Track Topic
+                  - link "Levels.fyi 110K Volume +900% Growth Online platform that provides detailed compensation data, allowing users to upload, view, and compare salaries and compensation packages across various job titles and employers. It offers detailed breakdowns by company, level, location, skills, and more, helping individuals gain a more accurate understanding of compensation in their field. The platform is particularly useful for job seekers, employees negotiating salaries, and HR professionals looking to benchmark compensation packages. Track Topic" [ref=f1290e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/levelsfyi
+                    - link "Levels.fyi 110K Volume +900% Growth Online platform that provides detailed compensation data, allowing users to upload, view, and compare salaries and compensation packages across various job titles and employers. It offers detailed breakdowns by company, level, location, skills, and more, helping individuals gain a more accurate understanding of compensation in their field. The platform is particularly useful for job seekers, employees negotiating salaries, and HR professionals looking to benchmark compensation packages. Track Topic" [ref=f1290e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/levelsfyi
+                      - generic [ref=f1290e930]:
+                        - generic [ref=f1290e931]:
+                          - generic [ref=f1290e933]: Levels.fyi
+                          - generic [ref=f1290e936]:
+                            - generic [ref=f1290e937]:
+                              - generic [ref=f1290e938]: 110K
+                              - generic [ref=f1290e939]: Volume
+                            - generic [ref=f1290e940]:
+                              - generic [ref=f1290e941]: +900%
+                              - generic [ref=f1290e942]: Growth
+                        - generic [ref=f1290e946]:
+                          - generic [ref=f1290e947]: Online platform that provides detailed compensation data, allowing users to upload, view, and compare salaries and compensation packages across various job titles and employers. It offers detailed breakdowns by company, level, location, skills, and more, helping individuals gain a more accurate understanding of compensation in their field. The platform is particularly useful for job seekers, employees negotiating salaries, and HR professionals looking to benchmark compensation packages.
+                          - generic [ref=f1290e951]: Track Topic
+                  - link "Bluescape 4.4K Volume +883% Growth Bluescape is a SaaS company that provides a visual collaboration platform designed for remote teamwork. The platform is hardware agnostic and accessible through various devices, enabling users to share information, collaborate, and make decisions more efficiently. Bluescape primarily serves public sector and enterprise teams seeking to enhance their collaborative efforts and streamline decision-making processes. Track Topic" [ref=f1290e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bluescape
+                    - link "Bluescape 4.4K Volume +883% Growth Bluescape is a SaaS company that provides a visual collaboration platform designed for remote teamwork. The platform is hardware agnostic and accessible through various devices, enabling users to share information, collaborate, and make decisions more efficiently. Bluescape primarily serves public sector and enterprise teams seeking to enhance their collaborative efforts and streamline decision-making processes. Track Topic" [ref=f1290e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bluescape
+                      - generic [ref=f1290e955]:
+                        - generic [ref=f1290e956]:
+                          - generic [ref=f1290e958]: Bluescape
+                          - generic [ref=f1290e961]:
+                            - generic [ref=f1290e962]:
+                              - generic [ref=f1290e963]: 4.4K
+                              - generic [ref=f1290e964]: Volume
+                            - generic [ref=f1290e965]:
+                              - generic [ref=f1290e966]: +883%
+                              - generic [ref=f1290e967]: Growth
+                        - generic [ref=f1290e971]:
+                          - generic [ref=f1290e972]: Bluescape is a SaaS company that provides a visual collaboration platform designed for remote teamwork. The platform is hardware agnostic and accessible through various devices, enabling users to share information, collaborate, and make decisions more efficiently. Bluescape primarily serves public sector and enterprise teams seeking to enhance their collaborative efforts and streamline decision-making processes.
+                          - generic [ref=f1290e976]: Track Topic
+                  - link "Lili AI 260 Volume +875% Growth Lili.ai is a company that leverages artificial intelligence and natural language processing to enhance the management of large-scale projects. Their platform is trained specifically on the language of major projects, enabling it to find and track risk mentions, save time by addressing problems early, and quickly locate written mentions of issues for gap analysis or claim memorandum writing. Lili.ai primarily serves organizations involved in complex projects seeking to improve risk monitoring and project claim management Track Topic" [ref=f1290e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lili-ai
+                    - link "Lili AI 260 Volume +875% Growth Lili.ai is a company that leverages artificial intelligence and natural language processing to enhance the management of large-scale projects. Their platform is trained specifically on the language of major projects, enabling it to find and track risk mentions, save time by addressing problems early, and quickly locate written mentions of issues for gap analysis or claim memorandum writing. Lili.ai primarily serves organizations involved in complex projects seeking to improve risk monitoring and project claim management Track Topic" [ref=f1290e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lili-ai
+                      - generic [ref=f1290e980]:
+                        - generic [ref=f1290e981]:
+                          - generic [ref=f1290e983]: Lili AI
+                          - generic [ref=f1290e986]:
+                            - generic [ref=f1290e987]:
+                              - generic [ref=f1290e988]: "260"
+                              - generic [ref=f1290e989]: Volume
+                            - generic [ref=f1290e990]:
+                              - generic [ref=f1290e991]: +875%
+                              - generic [ref=f1290e992]: Growth
+                        - generic [ref=f1290e996]:
+                          - generic [ref=f1290e997]: Lili.ai is a company that leverages artificial intelligence and natural language processing to enhance the management of large-scale projects. Their platform is trained specifically on the language of major projects, enabling it to find and track risk mentions, save time by addressing problems early, and quickly locate written mentions of issues for gap analysis or claim memorandum writing. Lili.ai primarily serves organizations involved in complex projects seeking to improve risk monitoring and project claim management
+                          - generic [ref=f1290e1001]: Track Topic
+                - generic [ref=f1290e1003]:
+                  - generic [ref=f1290e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f1290e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f1290e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f1290e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f1290e1008]
+              - contentinfo [ref=f1290e1010]:
+                - paragraph [ref=f1290e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1289e39]:
+          - list "유용한 링크" [ref=f1289e41]:
+            - listitem [ref=f1289e42]:
+              - link "쿠키 설정" [ref=f1289e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1289e44]:
+              - link "법률 정보" [ref=f1289e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1289e46]:
+              - link "문의하기" [ref=f1289e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1289e48] [cursor=pointer]
+        - contentinfo [ref=f1289e53]:
+          - generic [ref=f1289e54]:
+            - generic [ref=f1289e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1289e56]
+              - paragraph [ref=f1289e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1289e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1289e59]:
+              - generic [ref=f1289e60]:
+                - paragraph [ref=f1289e61]: Semrush
+                - list [ref=f1289e62]:
+                  - listitem [ref=f1289e63]:
+                    - link "Semrush One" [ref=f1289e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1289e65]:
+                    - link "기능" [ref=f1289e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1289e67]:
+                    - link "가격" [ref=f1289e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1289e69]:
+                    - link "Semrush 비교" [ref=f1289e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1289e71]:
+                    - link "성공사례" [ref=f1289e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1289e73]:
+                    - link "통계 자료 및 수치" [ref=f1289e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1289e75]:
+                    - link "제휴 프로그램" [ref=f1289e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1289e77]:
+                - paragraph [ref=f1289e78]: 추가 도구
+                - list [ref=f1289e79]:
+                  - listitem [ref=f1289e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1289e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1289e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1289e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1289e84]:
+                    - link "엔터프라이즈 SI" [ref=f1289e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1289e86]:
+                    - link "Insights24" [ref=f1289e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1289e88]:
+                    - link "Mfour" [ref=f1289e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1289e90]:
+                    - link "App Center" [ref=f1289e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1289e92]:
+                    - link "상위 웹사이트" [ref=f1289e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1289e94]:
+                    - link "무료 도구" [ref=f1289e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1289e96]:
+                    - link "Sensor" [ref=f1289e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1289e98]:
+                - paragraph [ref=f1289e99]: 회사
+                - list [ref=f1289e100]:
+                  - listitem [ref=f1289e101]:
+                    - link "회사 정보" [ref=f1289e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1289e103]:
+                    - link "뉴스" [ref=f1289e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1289e105]:
+                    - link "지원 가능 직무" [ref=f1289e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1289e107]:
+                    - link "파트너" [ref=f1289e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1289e109]:
+                    - link "Semrush Select" [ref=f1289e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1289e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1289e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1289e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1289e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1289e115]:
+                    - link "문의하기" [ref=f1289e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1289e117]:
+                - generic [ref=f1289e118]:
+                  - paragraph [ref=f1289e119]: 지원
+                  - list [ref=f1289e120]:
+                    - listitem [ref=f1289e121]:
+                      - link "지식 베이스" [ref=f1289e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1289e123]:
+                      - link "아카데미" [ref=f1289e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1289e125]:
+                      - link "Semrush API" [ref=f1289e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1289e127]:
+                  - paragraph [ref=f1289e128]: 업계 뉴스
+                  - list [ref=f1289e129]:
+                    - listitem [ref=f1289e130]:
+                      - link "Semrush 블로그" [ref=f1289e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1289e132]:
+                      - link "웨비나" [ref=f1289e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1289e134]:
+                      - link "앰배서더 프로그램" [ref=f1289e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1289e136]:
+              - list [ref=f1289e137]:
+                - listitem [ref=f1289e138]:
+                  - link "Semrush linkedin" [ref=f1289e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1289e140]:
+                  - link "Semrush instagram" [ref=f1289e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1289e142]:
+                  - link "Semrush tiktok" [ref=f1289e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1289e144]:
+                  - link "Semrush youtube" [ref=f1289e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1289e146]:
+                  - link "Semrush facebook" [ref=f1289e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1289e148]:
+                  - link "Semrush twitter" [ref=f1289e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1289e150]:
+                - link "Adobe" [ref=f1289e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1289e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1289e154]:
+              - listitem [ref=f1289e155]:
+                - link "개인정보처리방침" [ref=f1289e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1289e157]:
+                - link "서비스 약관" [ref=f1289e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1289e159]:
+                - link "쿠키 설정" [ref=f1289e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1289e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1289e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1289e165] [cursor=pointer]:
+    - img [ref=f1289e167]
+    - generic:
+      - img

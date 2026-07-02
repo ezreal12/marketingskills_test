@@ -1,0 +1,818 @@
+- generic [active] [ref=f858e1]:
+  - generic [ref=f858e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f858e4]
+    - generic [ref=f858e5]:
+      - main [ref=f858e6]:
+        - generic [ref=f858e8]:
+          - generic [ref=f858e10]:
+            - generic [ref=f858e11]:
+              - link "Go to Semrush home" [ref=f858e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f858e13]
+              - navigation [ref=f858e15]:
+                - link "My apps" [ref=f858e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f858e18]: My apps
+                - link "Store" [ref=f858e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f858e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f858e22]:
+              - link "Exploding Topics" [ref=f858e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f858e25]: Exploding Topics
+            - generic [ref=f858e26]:
+              - link "User manual" [ref=f858e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f858e28]:
+                  - img
+                  - generic [ref=f858e29]: User manual
+              - button "Send feedback" [ref=f858e30] [cursor=pointer]:
+                - generic [ref=f858e31]:
+                  - img
+                  - generic [ref=f858e32]: Send feedback
+              - button "Open the app settings menu" [ref=f858e33] [cursor=pointer]:
+                - img [ref=f858e35]
+          - iframe [ref=f858e38]:
+            - generic [ref=f859e81]:
+              - generic [ref=f859e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f859e83]:
+                  - link [ref=f859e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f859e85]
+                  - link "Dashboard" [ref=f859e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f859e105]
+                    - generic [ref=f859e109]: Dashboard
+                  - link "Trend Tracking" [ref=f859e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f859e112]
+                    - generic [ref=f859e120]: Trend Tracking
+                  - link "Trends Database" [ref=f859e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f859e123]
+                    - generic [ref=f859e128]: Trends Database
+                    - img [ref=f859e129]
+                  - link "TikTok Insights BETA" [ref=f859e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f859e133]
+                    - generic [ref=f859e137]: TikTok Insights
+                    - generic [ref=f859e138]: BETA
+                  - link "Trend Analysis" [ref=f859e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f859e141]
+                    - generic [ref=f859e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f859e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f859e148]
+                    - generic [ref=f859e151]: Trending Startups
+                  - link "Trending Products" [ref=f859e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f859e154]
+                    - generic [ref=f859e161]: Trending Products
+                  - link "Meta Trends" [ref=f859e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f859e164]
+                    - generic [ref=f859e168]: Meta Trends
+                  - link "Reports Library" [ref=f859e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f859e171]
+                    - generic [ref=f859e178]: Reports Library
+                  - link "API Access" [ref=f859e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f859e181]
+                    - generic [ref=f859e185]: API Access
+              - generic [ref=f859e186]:
+                - generic [ref=f859e187]:
+                  - link "Database" [ref=f859e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f859e189]: /
+                  - generic [ref=f859e190]: Productivity
+                - generic [ref=f859e191]:
+                  - generic [ref=f859e192]: Productivity Topics
+                  - button "Export Trend Data to CSV" [ref=f859e194] [cursor=pointer]:
+                    - img [ref=f859e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f859e199]:
+                  - generic [ref=f859e200]:
+                    - generic [ref=f859e201]: Sort By
+                    - generic [ref=f859e206] [cursor=pointer]:
+                      - generic [ref=f859e207]: Discovered Date
+                      - img [ref=f859e208]
+                  - generic [ref=f859e210]:
+                    - generic [ref=f859e211]: Timeframe
+                    - generic [ref=f859e216] [cursor=pointer]:
+                      - generic [ref=f859e217]: 5 years
+                      - img [ref=f859e218]
+                  - generic [ref=f859e220]:
+                    - generic [ref=f859e221]: Growth
+                    - generic [ref=f859e226] [cursor=pointer]:
+                      - generic [ref=f859e227]: regular
+                      - img [ref=f859e228]
+                  - generic [ref=f859e230]:
+                    - generic [ref=f859e231]: Type
+                    - generic [ref=f859e236] [cursor=pointer]:
+                      - generic [ref=f859e237]: non-brands
+                      - img [ref=f859e238]
+                  - generic [ref=f859e240]:
+                    - generic [ref=f859e241]: Volatility
+                    - generic [ref=f859e246] [cursor=pointer]:
+                      - generic [ref=f859e247]: Volatile + Stable
+                      - img [ref=f859e248]
+                - generic [ref=f859e251]:
+                  - link "Acrylic magnetic calendar 90 Volume +800% Growth Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders. Track Topic" [ref=f859e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/acrylic-magnetic-calendar
+                    - link "Acrylic magnetic calendar 90 Volume +800% Growth Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders. Track Topic" [ref=f859e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/acrylic-magnetic-calendar
+                      - generic [ref=f859e255]:
+                        - generic [ref=f859e256]:
+                          - generic [ref=f859e258]: Acrylic magnetic calendar
+                          - generic [ref=f859e261]:
+                            - generic [ref=f859e262]:
+                              - generic [ref=f859e263]: "90"
+                              - generic [ref=f859e264]: Volume
+                            - generic [ref=f859e265]:
+                              - generic [ref=f859e266]: +800%
+                              - generic [ref=f859e267]: Growth
+                        - generic [ref=f859e271]:
+                          - generic [ref=f859e272]: Acrylic magnetic calendars are tools designed to help users keep track of important events and dates. They feature a clear acrylic surface that can be written on with dry-erase markers and are equipped with magnets for easy attachment to metal surfaces like refrigerators or magnetic boards. These calendars are popular for their sleek design and functionality, making them ideal for home or office use to organize schedules and reminders.
+                          - generic [ref=f859e276]: Track Topic
+                  - link "Pomodoro timer 550K Volume +283% Growth A time management tool designed to implement the Pomodoro Technique, which involves working in 25-minute intervals followed by short breaks. The timer helps users maintain focus and productivity by structuring work periods and breaks, thereby reducing mental fatigue. It is particularly beneficial for individuals looking to enhance their time management skills and improve work efficiency. Track Topic" [ref=f859e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pomodoro-timer
+                    - link "Pomodoro timer 550K Volume +283% Growth A time management tool designed to implement the Pomodoro Technique, which involves working in 25-minute intervals followed by short breaks. The timer helps users maintain focus and productivity by structuring work periods and breaks, thereby reducing mental fatigue. It is particularly beneficial for individuals looking to enhance their time management skills and improve work efficiency. Track Topic" [ref=f859e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pomodoro-timer
+                      - generic [ref=f859e280]:
+                        - generic [ref=f859e281]:
+                          - generic [ref=f859e283]: Pomodoro timer
+                          - generic [ref=f859e286]:
+                            - generic [ref=f859e287]:
+                              - generic [ref=f859e288]: 550K
+                              - generic [ref=f859e289]: Volume
+                            - generic [ref=f859e290]:
+                              - generic [ref=f859e291]: +283%
+                              - generic [ref=f859e292]: Growth
+                        - generic [ref=f859e296]:
+                          - generic [ref=f859e297]: A time management tool designed to implement the Pomodoro Technique, which involves working in 25-minute intervals followed by short breaks. The timer helps users maintain focus and productivity by structuring work periods and breaks, thereby reducing mental fatigue. It is particularly beneficial for individuals looking to enhance their time management skills and improve work efficiency.
+                          - generic [ref=f859e301]: Track Topic
+                  - link "Fractional COO 2.9K Volume +7700% Growth An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive. Track Topic" [ref=f859e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-coo
+                    - link "Fractional COO 2.9K Volume +7700% Growth An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive. Track Topic" [ref=f859e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-coo
+                      - generic [ref=f859e305]:
+                        - generic [ref=f859e306]:
+                          - generic [ref=f859e308]: Fractional COO
+                          - generic [ref=f859e311]:
+                            - generic [ref=f859e312]:
+                              - generic [ref=f859e313]: 2.9K
+                              - generic [ref=f859e314]: Volume
+                            - generic [ref=f859e315]:
+                              - generic [ref=f859e316]: +7700%
+                              - generic [ref=f859e317]: Growth
+                        - generic [ref=f859e321]:
+                          - generic [ref=f859e322]: An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive.
+                          - generic [ref=f859e326]: Track Topic
+                  - link "Ai note taking 49.5K Volume +6100% Growth Tools that leverage natural language processing and machine learning to assist users in capturing, organizing, and retrieving information efficiently. These tools offer features such as automatic transcription, summarization, action item identification, search and retrieval, integration with other tools, and collaboration, differentiating them from traditional note-taking methods. AI note-taking tools are particularly beneficial for professionals, students, and teams who need to manage large volumes of information and enhance productivity. Track Topic" [ref=f859e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-note-taking
+                    - link "Ai note taking 49.5K Volume +6100% Growth Tools that leverage natural language processing and machine learning to assist users in capturing, organizing, and retrieving information efficiently. These tools offer features such as automatic transcription, summarization, action item identification, search and retrieval, integration with other tools, and collaboration, differentiating them from traditional note-taking methods. AI note-taking tools are particularly beneficial for professionals, students, and teams who need to manage large volumes of information and enhance productivity. Track Topic" [ref=f859e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-note-taking
+                      - generic [ref=f859e330]:
+                        - generic [ref=f859e331]:
+                          - generic [ref=f859e333]: Ai note taking
+                          - generic [ref=f859e336]:
+                            - generic [ref=f859e337]:
+                              - generic [ref=f859e338]: 49.5K
+                              - generic [ref=f859e339]: Volume
+                            - generic [ref=f859e340]:
+                              - generic [ref=f859e341]: +6100%
+                              - generic [ref=f859e342]: Growth
+                        - generic [ref=f859e346]:
+                          - generic [ref=f859e347]: Tools that leverage natural language processing and machine learning to assist users in capturing, organizing, and retrieving information efficiently. These tools offer features such as automatic transcription, summarization, action item identification, search and retrieval, integration with other tools, and collaboration, differentiating them from traditional note-taking methods. AI note-taking tools are particularly beneficial for professionals, students, and teams who need to manage large volumes of information and enhance productivity.
+                          - generic [ref=f859e351]: Track Topic
+                  - link "Monitor memo board 1K Volume +1500% Growth An innovative tool designed to help keep your workspace organized and clutter-free by attaching to your computer monitor. It provides a convenient space for quick note-taking and often includes features like a built-in phone stand and a dry-erase marker, making it easy to jot down and erase notes as needed. This tool is ideal for individuals who want to maintain a tidy desk while ensuring that important reminders and ideas are always within view. Track Topic" [ref=f859e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/monitor-memo-board
+                    - link "Monitor memo board 1K Volume +1500% Growth An innovative tool designed to help keep your workspace organized and clutter-free by attaching to your computer monitor. It provides a convenient space for quick note-taking and often includes features like a built-in phone stand and a dry-erase marker, making it easy to jot down and erase notes as needed. This tool is ideal for individuals who want to maintain a tidy desk while ensuring that important reminders and ideas are always within view. Track Topic" [ref=f859e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/monitor-memo-board
+                      - generic [ref=f859e355]:
+                        - generic [ref=f859e356]:
+                          - generic [ref=f859e358]: Monitor memo board
+                          - generic [ref=f859e361]:
+                            - generic [ref=f859e362]:
+                              - generic [ref=f859e363]: 1K
+                              - generic [ref=f859e364]: Volume
+                            - generic [ref=f859e365]:
+                              - generic [ref=f859e366]: +1500%
+                              - generic [ref=f859e367]: Growth
+                        - generic [ref=f859e371]:
+                          - generic [ref=f859e372]: An innovative tool designed to help keep your workspace organized and clutter-free by attaching to your computer monitor. It provides a convenient space for quick note-taking and often includes features like a built-in phone stand and a dry-erase marker, making it easy to jot down and erase notes as needed. This tool is ideal for individuals who want to maintain a tidy desk while ensuring that important reminders and ideas are always within view.
+                          - generic [ref=f859e376]: Track Topic
+                  - link "Skincare ingredient checker 14.8K Volume +92% Growth Tool designed to help users analyze the ingredient lists of skincare products by providing science-based explanations of each component. This tool aids in understanding the benefits and potential risks associated with each ingredient, thereby enabling informed decisions about skincare routines. It is particularly useful for individuals who are conscious about the ingredients in their skincare products and seek to avoid harmful substances. Track Topic" [ref=f859e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/skincare-ingredient-checker
+                    - link "Skincare ingredient checker 14.8K Volume +92% Growth Tool designed to help users analyze the ingredient lists of skincare products by providing science-based explanations of each component. This tool aids in understanding the benefits and potential risks associated with each ingredient, thereby enabling informed decisions about skincare routines. It is particularly useful for individuals who are conscious about the ingredients in their skincare products and seek to avoid harmful substances. Track Topic" [ref=f859e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/skincare-ingredient-checker
+                      - generic [ref=f859e380]:
+                        - generic [ref=f859e381]:
+                          - generic [ref=f859e383]: Skincare ingredient checker
+                          - generic [ref=f859e386]:
+                            - generic [ref=f859e387]:
+                              - generic [ref=f859e388]: 14.8K
+                              - generic [ref=f859e389]: Volume
+                            - generic [ref=f859e390]:
+                              - generic [ref=f859e391]: +92%
+                              - generic [ref=f859e392]: Growth
+                        - generic [ref=f859e396]:
+                          - generic [ref=f859e397]: Tool designed to help users analyze the ingredient lists of skincare products by providing science-based explanations of each component. This tool aids in understanding the benefits and potential risks associated with each ingredient, thereby enabling informed decisions about skincare routines. It is particularly useful for individuals who are conscious about the ingredients in their skincare products and seek to avoid harmful substances.
+                          - generic [ref=f859e401]: Track Topic
+                  - link "Domain name 165K Volume +123% Growth A domain name is a human-readable address used to access websites on the internet. It serves as a more memorable alternative to numerical IP addresses, making it easier for users to navigate the web. Domain names are essential for businesses, organizations, and individuals who want to establish an online presence. Track Topic" [ref=f859e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/domain-name
+                    - link "Domain name 165K Volume +123% Growth A domain name is a human-readable address used to access websites on the internet. It serves as a more memorable alternative to numerical IP addresses, making it easier for users to navigate the web. Domain names are essential for businesses, organizations, and individuals who want to establish an online presence. Track Topic" [ref=f859e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/domain-name
+                      - generic [ref=f859e405]:
+                        - generic [ref=f859e406]:
+                          - generic [ref=f859e408]: Domain name
+                          - generic [ref=f859e411]:
+                            - generic [ref=f859e412]:
+                              - generic [ref=f859e413]: 165K
+                              - generic [ref=f859e414]: Volume
+                            - generic [ref=f859e415]:
+                              - generic [ref=f859e416]: +123%
+                              - generic [ref=f859e417]: Growth
+                        - generic [ref=f859e421]:
+                          - generic [ref=f859e422]: A domain name is a human-readable address used to access websites on the internet. It serves as a more memorable alternative to numerical IP addresses, making it easier for users to navigate the web. Domain names are essential for businesses, organizations, and individuals who want to establish an online presence.
+                          - generic [ref=f859e426]: Track Topic
+                  - link "Website hosting 550K Volume +187% Growth Service that allows individuals and organizations to make their website accessible via the World Wide Web. It provides various types of hosting options such as shared, VPS, dedicated, cloud, and managed hosting, each offering different levels of resources, control, and cost. Website hosting is essential for anyone looking to establish an online presence, including businesses, bloggers, and e-commerce platforms. Track Topic" [ref=f859e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/website-hosting
+                    - link "Website hosting 550K Volume +187% Growth Service that allows individuals and organizations to make their website accessible via the World Wide Web. It provides various types of hosting options such as shared, VPS, dedicated, cloud, and managed hosting, each offering different levels of resources, control, and cost. Website hosting is essential for anyone looking to establish an online presence, including businesses, bloggers, and e-commerce platforms. Track Topic" [ref=f859e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/website-hosting
+                      - generic [ref=f859e430]:
+                        - generic [ref=f859e431]:
+                          - generic [ref=f859e433]: Website hosting
+                          - generic [ref=f859e436]:
+                            - generic [ref=f859e437]:
+                              - generic [ref=f859e438]: 550K
+                              - generic [ref=f859e439]: Volume
+                            - generic [ref=f859e440]:
+                              - generic [ref=f859e441]: +187%
+                              - generic [ref=f859e442]: Growth
+                        - generic [ref=f859e446]:
+                          - generic [ref=f859e447]: Service that allows individuals and organizations to make their website accessible via the World Wide Web. It provides various types of hosting options such as shared, VPS, dedicated, cloud, and managed hosting, each offering different levels of resources, control, and cost. Website hosting is essential for anyone looking to establish an online presence, including businesses, bloggers, and e-commerce platforms.
+                          - generic [ref=f859e451]: Track Topic
+                  - link "Low-code development platform 12.1K Volume +5100% Growth A development environment designed to enable the creation of applications with minimal hand-coding, allowing both developers and non-developers to build software more quickly and efficiently. These platforms typically offer a graphical user interface (GUI) for designing applications, featuring drag-and-drop components, pre-built templates, and integrations with various services and databases, which accelerates the development process and reduces the need for extensive programming knowledge. Low-code development platforms are particularly beneficial for businesses looking to develop custom applications, automate workflows, and rapidly prototype solutions tailored to specific organizational needs. Track Topic" [ref=f859e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/low-code-development-platform
+                    - link "Low-code development platform 12.1K Volume +5100% Growth A development environment designed to enable the creation of applications with minimal hand-coding, allowing both developers and non-developers to build software more quickly and efficiently. These platforms typically offer a graphical user interface (GUI) for designing applications, featuring drag-and-drop components, pre-built templates, and integrations with various services and databases, which accelerates the development process and reduces the need for extensive programming knowledge. Low-code development platforms are particularly beneficial for businesses looking to develop custom applications, automate workflows, and rapidly prototype solutions tailored to specific organizational needs. Track Topic" [ref=f859e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/low-code-development-platform
+                      - generic [ref=f859e455]:
+                        - generic [ref=f859e456]:
+                          - generic [ref=f859e458]: Low-code development platform
+                          - generic [ref=f859e461]:
+                            - generic [ref=f859e462]:
+                              - generic [ref=f859e463]: 12.1K
+                              - generic [ref=f859e464]: Volume
+                            - generic [ref=f859e465]:
+                              - generic [ref=f859e466]: +5100%
+                              - generic [ref=f859e467]: Growth
+                        - generic [ref=f859e471]:
+                          - generic [ref=f859e472]: A development environment designed to enable the creation of applications with minimal hand-coding, allowing both developers and non-developers to build software more quickly and efficiently. These platforms typically offer a graphical user interface (GUI) for designing applications, featuring drag-and-drop components, pre-built templates, and integrations with various services and databases, which accelerates the development process and reduces the need for extensive programming knowledge. Low-code development platforms are particularly beneficial for businesses looking to develop custom applications, automate workflows, and rapidly prototype solutions tailored to specific organizational needs.
+                          - generic [ref=f859e476]: Track Topic
+                  - link "Ai meeting assistant 4.4K Volume +4100% Growth Tools designed to enhance productivity and collaboration in meetings by automating various tasks. They offer features such as automated planning and scheduling, recording and transcription, note-taking, real-time insights, and storage and retrieval of meeting data, which streamline the meeting process. AI meeting assistants are particularly beneficial for professionals and teams looking to improve the efficiency and effectiveness of their meetings. Track Topic" [ref=f859e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-meeting-assistant
+                    - link "Ai meeting assistant 4.4K Volume +4100% Growth Tools designed to enhance productivity and collaboration in meetings by automating various tasks. They offer features such as automated planning and scheduling, recording and transcription, note-taking, real-time insights, and storage and retrieval of meeting data, which streamline the meeting process. AI meeting assistants are particularly beneficial for professionals and teams looking to improve the efficiency and effectiveness of their meetings. Track Topic" [ref=f859e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-meeting-assistant
+                      - generic [ref=f859e480]:
+                        - generic [ref=f859e481]:
+                          - generic [ref=f859e483]: Ai meeting assistant
+                          - generic [ref=f859e486]:
+                            - generic [ref=f859e487]:
+                              - generic [ref=f859e488]: 4.4K
+                              - generic [ref=f859e489]: Volume
+                            - generic [ref=f859e490]:
+                              - generic [ref=f859e491]: +4100%
+                              - generic [ref=f859e492]: Growth
+                        - generic [ref=f859e496]:
+                          - generic [ref=f859e497]: Tools designed to enhance productivity and collaboration in meetings by automating various tasks. They offer features such as automated planning and scheduling, recording and transcription, note-taking, real-time insights, and storage and retrieval of meeting data, which streamline the meeting process. AI meeting assistants are particularly beneficial for professionals and teams looking to improve the efficiency and effectiveness of their meetings.
+                          - generic [ref=f859e501]: Track Topic
+                  - link "Laptop for ai 590 Volume +3800% Growth Laptops designed for AI work are equipped with powerful processors, high RAM capacity, and advanced GPUs to handle intensive computational tasks. These features enable efficient processing of large datasets, running complex algorithms, and training machine learning models, which are essential for AI development and research. Such laptops are primarily targeted at data scientists, AI researchers, and professionals in fields requiring high-performance computing capabilities. Track Topic" [ref=f859e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/laptop-for-ai
+                    - link "Laptop for ai 590 Volume +3800% Growth Laptops designed for AI work are equipped with powerful processors, high RAM capacity, and advanced GPUs to handle intensive computational tasks. These features enable efficient processing of large datasets, running complex algorithms, and training machine learning models, which are essential for AI development and research. Such laptops are primarily targeted at data scientists, AI researchers, and professionals in fields requiring high-performance computing capabilities. Track Topic" [ref=f859e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/laptop-for-ai
+                      - generic [ref=f859e505]:
+                        - generic [ref=f859e506]:
+                          - generic [ref=f859e508]: Laptop for ai
+                          - generic [ref=f859e511]:
+                            - generic [ref=f859e512]:
+                              - generic [ref=f859e513]: "590"
+                              - generic [ref=f859e514]: Volume
+                            - generic [ref=f859e515]:
+                              - generic [ref=f859e516]: +3800%
+                              - generic [ref=f859e517]: Growth
+                        - generic [ref=f859e521]:
+                          - generic [ref=f859e522]: Laptops designed for AI work are equipped with powerful processors, high RAM capacity, and advanced GPUs to handle intensive computational tasks. These features enable efficient processing of large datasets, running complex algorithms, and training machine learning models, which are essential for AI development and research. Such laptops are primarily targeted at data scientists, AI researchers, and professionals in fields requiring high-performance computing capabilities.
+                          - generic [ref=f859e526]: Track Topic
+                  - link "Upskill Courses 2.9K Volume +86% Growth Educational programs designed to help individuals expand their existing skill sets. These courses aim to enhance a worker's performance in their current role and potentially advance their career by providing additional skills and knowledge, often through online platforms or in-person training sessions. Upskill courses are particularly beneficial for professionals looking to stay competitive in their field or transition to new roles within their industry. Track Topic" [ref=f859e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/upskill-courses
+                    - link "Upskill Courses 2.9K Volume +86% Growth Educational programs designed to help individuals expand their existing skill sets. These courses aim to enhance a worker's performance in their current role and potentially advance their career by providing additional skills and knowledge, often through online platforms or in-person training sessions. Upskill courses are particularly beneficial for professionals looking to stay competitive in their field or transition to new roles within their industry. Track Topic" [ref=f859e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/upskill-courses
+                      - generic [ref=f859e530]:
+                        - generic [ref=f859e531]:
+                          - generic [ref=f859e533]: Upskill Courses
+                          - generic [ref=f859e536]:
+                            - generic [ref=f859e537]:
+                              - generic [ref=f859e538]: 2.9K
+                              - generic [ref=f859e539]: Volume
+                            - generic [ref=f859e540]:
+                              - generic [ref=f859e541]: +86%
+                              - generic [ref=f859e542]: Growth
+                        - generic [ref=f859e546]:
+                          - generic [ref=f859e547]: Educational programs designed to help individuals expand their existing skill sets. These courses aim to enhance a worker's performance in their current role and potentially advance their career by providing additional skills and knowledge, often through online platforms or in-person training sessions. Upskill courses are particularly beneficial for professionals looking to stay competitive in their field or transition to new roles within their industry.
+                          - generic [ref=f859e551]: Track Topic
+                  - link "Ai Presentation Maker 110K Volume +6400% Growth Tool designed to simplify the process of creating presentations by automating the generation of slides. Users can input their topic and the tool will produce a full 10-slide presentation with well-designed content, effectively acting as a team of designers. This tool is particularly beneficial for professionals, educators, and students who need to create professional presentations quickly and efficiently. Track Topic" [ref=f859e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-presentation-maker
+                    - link "Ai Presentation Maker 110K Volume +6400% Growth Tool designed to simplify the process of creating presentations by automating the generation of slides. Users can input their topic and the tool will produce a full 10-slide presentation with well-designed content, effectively acting as a team of designers. This tool is particularly beneficial for professionals, educators, and students who need to create professional presentations quickly and efficiently. Track Topic" [ref=f859e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-presentation-maker
+                      - generic [ref=f859e555]:
+                        - generic [ref=f859e556]:
+                          - generic [ref=f859e558]: Ai Presentation Maker
+                          - generic [ref=f859e561]:
+                            - generic [ref=f859e562]:
+                              - generic [ref=f859e563]: 110K
+                              - generic [ref=f859e564]: Volume
+                            - generic [ref=f859e565]:
+                              - generic [ref=f859e566]: +6400%
+                              - generic [ref=f859e567]: Growth
+                        - generic [ref=f859e571]:
+                          - generic [ref=f859e572]: Tool designed to simplify the process of creating presentations by automating the generation of slides. Users can input their topic and the tool will produce a full 10-slide presentation with well-designed content, effectively acting as a team of designers. This tool is particularly beneficial for professionals, educators, and students who need to create professional presentations quickly and efficiently.
+                          - generic [ref=f859e576]: Track Topic
+                  - link "Me from Allocate 40 Volume +152% Growth Mobile application designed to provide users with visibility into their work schedules and manage personal data efficiently. It offers features such as real-time schedule updates, shift management, and access to work-related information, differentiating itself with user-friendly interfaces and integration with existing workforce management systems. The app is primarily targeted at employees in various industries who need to keep track of their work schedules and manage their work-life balance effectively. Track Topic" [ref=f859e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/me-from-allocate
+                    - link "Me from Allocate 40 Volume +152% Growth Mobile application designed to provide users with visibility into their work schedules and manage personal data efficiently. It offers features such as real-time schedule updates, shift management, and access to work-related information, differentiating itself with user-friendly interfaces and integration with existing workforce management systems. The app is primarily targeted at employees in various industries who need to keep track of their work schedules and manage their work-life balance effectively. Track Topic" [ref=f859e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/me-from-allocate
+                      - generic [ref=f859e580]:
+                        - generic [ref=f859e581]:
+                          - generic [ref=f859e583]: Me from Allocate
+                          - generic [ref=f859e586]:
+                            - generic [ref=f859e587]:
+                              - generic [ref=f859e588]: "40"
+                              - generic [ref=f859e589]: Volume
+                            - generic [ref=f859e590]:
+                              - generic [ref=f859e591]: +152%
+                              - generic [ref=f859e592]: Growth
+                        - generic [ref=f859e596]:
+                          - generic [ref=f859e597]: Mobile application designed to provide users with visibility into their work schedules and manage personal data efficiently. It offers features such as real-time schedule updates, shift management, and access to work-related information, differentiating itself with user-friendly interfaces and integration with existing workforce management systems. The app is primarily targeted at employees in various industries who need to keep track of their work schedules and manage their work-life balance effectively.
+                          - generic [ref=f859e601]: Track Topic
+                  - link "Hyperfixation 90.5K Volume +1% Growth Intense focus on a particular interest or activity for an extended period of time. This phenomenon is commonly associated with neurodivergent conditions such as ADHD and autism spectrum disorders, where individuals may become deeply engrossed in their interest to the exclusion of other activities or responsibilities. Hyperfixation primarily affects individuals with neurodivergent conditions, impacting their daily routines and responsibilities. Track Topic" [ref=f859e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hyperfixation
+                    - link "Hyperfixation 90.5K Volume +1% Growth Intense focus on a particular interest or activity for an extended period of time. This phenomenon is commonly associated with neurodivergent conditions such as ADHD and autism spectrum disorders, where individuals may become deeply engrossed in their interest to the exclusion of other activities or responsibilities. Hyperfixation primarily affects individuals with neurodivergent conditions, impacting their daily routines and responsibilities. Track Topic" [ref=f859e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hyperfixation
+                      - generic [ref=f859e605]:
+                        - generic [ref=f859e606]:
+                          - generic [ref=f859e608]: Hyperfixation
+                          - generic [ref=f859e611]:
+                            - generic [ref=f859e612]:
+                              - generic [ref=f859e613]: 90.5K
+                              - generic [ref=f859e614]: Volume
+                            - generic [ref=f859e615]:
+                              - generic [ref=f859e616]: +1%
+                              - generic [ref=f859e617]: Growth
+                        - generic [ref=f859e621]:
+                          - generic [ref=f859e622]: Intense focus on a particular interest or activity for an extended period of time. This phenomenon is commonly associated with neurodivergent conditions such as ADHD and autism spectrum disorders, where individuals may become deeply engrossed in their interest to the exclusion of other activities or responsibilities. Hyperfixation primarily affects individuals with neurodivergent conditions, impacting their daily routines and responsibilities.
+                          - generic [ref=f859e626]: Track Topic
+                  - link "Competitive strategy 4.4K Volume +161% Growth Competitive strategy refers to a company's long-term plan to gain a competitive advantage over its industry rivals. It involves analyzing the market environment, identifying the company's strengths and weaknesses, and leveraging these insights to outperform competitors. This strategy is essential for businesses aiming to achieve and sustain a superior market position. Track Topic" [ref=f859e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/competitive-strategy
+                    - link "Competitive strategy 4.4K Volume +161% Growth Competitive strategy refers to a company's long-term plan to gain a competitive advantage over its industry rivals. It involves analyzing the market environment, identifying the company's strengths and weaknesses, and leveraging these insights to outperform competitors. This strategy is essential for businesses aiming to achieve and sustain a superior market position. Track Topic" [ref=f859e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/competitive-strategy
+                      - generic [ref=f859e630]:
+                        - generic [ref=f859e631]:
+                          - generic [ref=f859e633]: Competitive strategy
+                          - generic [ref=f859e636]:
+                            - generic [ref=f859e637]:
+                              - generic [ref=f859e638]: 4.4K
+                              - generic [ref=f859e639]: Volume
+                            - generic [ref=f859e640]:
+                              - generic [ref=f859e641]: +161%
+                              - generic [ref=f859e642]: Growth
+                        - generic [ref=f859e646]:
+                          - generic [ref=f859e647]: Competitive strategy refers to a company's long-term plan to gain a competitive advantage over its industry rivals. It involves analyzing the market environment, identifying the company's strengths and weaknesses, and leveraging these insights to outperform competitors. This strategy is essential for businesses aiming to achieve and sustain a superior market position.
+                          - generic [ref=f859e651]: Track Topic
+                  - link "Pomofocus 60.5K Volume +186% Growth Customizable Pomodoro timer that operates on both desktop and mobile browsers, designed to enhance focus and productivity. Pomofocus implements the Pomodoro Technique, allowing users to set timers for work intervals and breaks, thereby aiding in task management and concentration. It is particularly beneficial for students, writers, coders, and professionals seeking to improve their productivity and time management skills. Track Topic" [ref=f859e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pomofocus
+                    - link "Pomofocus 60.5K Volume +186% Growth Customizable Pomodoro timer that operates on both desktop and mobile browsers, designed to enhance focus and productivity. Pomofocus implements the Pomodoro Technique, allowing users to set timers for work intervals and breaks, thereby aiding in task management and concentration. It is particularly beneficial for students, writers, coders, and professionals seeking to improve their productivity and time management skills. Track Topic" [ref=f859e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pomofocus
+                      - generic [ref=f859e655]:
+                        - generic [ref=f859e656]:
+                          - generic [ref=f859e658]: Pomofocus
+                          - generic [ref=f859e661]:
+                            - generic [ref=f859e662]:
+                              - generic [ref=f859e663]: 60.5K
+                              - generic [ref=f859e664]: Volume
+                            - generic [ref=f859e665]:
+                              - generic [ref=f859e666]: +186%
+                              - generic [ref=f859e667]: Growth
+                        - generic [ref=f859e671]:
+                          - generic [ref=f859e672]: Customizable Pomodoro timer that operates on both desktop and mobile browsers, designed to enhance focus and productivity. Pomofocus implements the Pomodoro Technique, allowing users to set timers for work intervals and breaks, thereby aiding in task management and concentration. It is particularly beneficial for students, writers, coders, and professionals seeking to improve their productivity and time management skills.
+                          - generic [ref=f859e676]: Track Topic
+                  - link "Zeiss 246K Volume +40% Growth A German manufacturer specializing in optical systems, industrial measurements, and medical devices. Known for its high-quality lenses and optical instruments, including microscopes, camera lenses, and binoculars, the company has a long history of innovation in the field of optics. Zeiss primarily serves professionals in scientific research, medical fields, and industrial applications. Track Topic" [ref=f859e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zeiss
+                    - link "Zeiss 246K Volume +40% Growth A German manufacturer specializing in optical systems, industrial measurements, and medical devices. Known for its high-quality lenses and optical instruments, including microscopes, camera lenses, and binoculars, the company has a long history of innovation in the field of optics. Zeiss primarily serves professionals in scientific research, medical fields, and industrial applications. Track Topic" [ref=f859e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zeiss
+                      - generic [ref=f859e680]:
+                        - generic [ref=f859e681]:
+                          - generic [ref=f859e683]: Zeiss
+                          - generic [ref=f859e686]:
+                            - generic [ref=f859e687]:
+                              - generic [ref=f859e688]: 246K
+                              - generic [ref=f859e689]: Volume
+                            - generic [ref=f859e690]:
+                              - generic [ref=f859e691]: +40%
+                              - generic [ref=f859e692]: Growth
+                        - generic [ref=f859e696]:
+                          - generic [ref=f859e697]: A German manufacturer specializing in optical systems, industrial measurements, and medical devices. Known for its high-quality lenses and optical instruments, including microscopes, camera lenses, and binoculars, the company has a long history of innovation in the field of optics. Zeiss primarily serves professionals in scientific research, medical fields, and industrial applications.
+                          - generic [ref=f859e701]: Track Topic
+                  - link "Geographic information system 550K Volume +125% Growth A framework for gathering, managing, and analyzing spatial and geographic data. It integrates various types of data to analyze spatial locations and organize layers of information into visualizations like maps and 3D scenes, providing deeper insights into patterns, relationships, and situations. GIS is beneficial for professionals in urban planning, environmental science, and logistics who require detailed spatial analysis for decision-making. Track Topic" [ref=f859e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/geographic-information-system
+                    - link "Geographic information system 550K Volume +125% Growth A framework for gathering, managing, and analyzing spatial and geographic data. It integrates various types of data to analyze spatial locations and organize layers of information into visualizations like maps and 3D scenes, providing deeper insights into patterns, relationships, and situations. GIS is beneficial for professionals in urban planning, environmental science, and logistics who require detailed spatial analysis for decision-making. Track Topic" [ref=f859e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/geographic-information-system
+                      - generic [ref=f859e705]:
+                        - generic [ref=f859e706]:
+                          - generic [ref=f859e708]: Geographic information system
+                          - generic [ref=f859e711]:
+                            - generic [ref=f859e712]:
+                              - generic [ref=f859e713]: 550K
+                              - generic [ref=f859e714]: Volume
+                            - generic [ref=f859e715]:
+                              - generic [ref=f859e716]: +125%
+                              - generic [ref=f859e717]: Growth
+                        - generic [ref=f859e721]:
+                          - generic [ref=f859e722]: A framework for gathering, managing, and analyzing spatial and geographic data. It integrates various types of data to analyze spatial locations and organize layers of information into visualizations like maps and 3D scenes, providing deeper insights into patterns, relationships, and situations. GIS is beneficial for professionals in urban planning, environmental science, and logistics who require detailed spatial analysis for decision-making.
+                          - generic [ref=f859e726]: Track Topic
+                  - link "Database devops 260 Volume +89% Growth Methodology that integrates database management into the DevOps process, aiming to streamline and enhance the development, deployment, and management of databases. It emphasizes collaboration between development and operations teams to ensure that database changes are as seamless and automated as application code changes, incorporating practices like version control, automated testing, CI/CD pipelines, and performance optimization. This approach benefits organizations looking to reduce errors, speed up release cycles, and improve the overall quality and reliability of their database systems. Track Topic" [ref=f859e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/database-devops
+                    - link "Database devops 260 Volume +89% Growth Methodology that integrates database management into the DevOps process, aiming to streamline and enhance the development, deployment, and management of databases. It emphasizes collaboration between development and operations teams to ensure that database changes are as seamless and automated as application code changes, incorporating practices like version control, automated testing, CI/CD pipelines, and performance optimization. This approach benefits organizations looking to reduce errors, speed up release cycles, and improve the overall quality and reliability of their database systems. Track Topic" [ref=f859e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/database-devops
+                      - generic [ref=f859e730]:
+                        - generic [ref=f859e731]:
+                          - generic [ref=f859e733]: Database devops
+                          - generic [ref=f859e736]:
+                            - generic [ref=f859e737]:
+                              - generic [ref=f859e738]: "260"
+                              - generic [ref=f859e739]: Volume
+                            - generic [ref=f859e740]:
+                              - generic [ref=f859e741]: +89%
+                              - generic [ref=f859e742]: Growth
+                        - generic [ref=f859e746]:
+                          - generic [ref=f859e747]: Methodology that integrates database management into the DevOps process, aiming to streamline and enhance the development, deployment, and management of databases. It emphasizes collaboration between development and operations teams to ensure that database changes are as seamless and automated as application code changes, incorporating practices like version control, automated testing, CI/CD pipelines, and performance optimization. This approach benefits organizations looking to reduce errors, speed up release cycles, and improve the overall quality and reliability of their database systems.
+                          - generic [ref=f859e751]: Track Topic
+                  - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f859e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                    - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f859e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                      - generic [ref=f859e755]:
+                        - generic [ref=f859e756]:
+                          - generic [ref=f859e758]: Mini inkless printer
+                          - generic [ref=f859e761]:
+                            - generic [ref=f859e762]:
+                              - generic [ref=f859e763]: "170"
+                              - generic [ref=f859e764]: Volume
+                            - generic [ref=f859e765]:
+                              - generic [ref=f859e766]: +2000%
+                              - generic [ref=f859e767]: Growth
+                        - generic [ref=f859e771]:
+                          - generic [ref=f859e772]: Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners.
+                          - generic [ref=f859e776]: Track Topic
+                  - link "Enterprise generative ai 260 Volume +2500% Growth Generative artificial intelligence technologies applied within a business context to create various types of content, including text, audio, videos, images, code, and simulations. In an enterprise setting, this form of AI automates tasks such as content creation, simplifies application development, and personalizes customer experiences, thereby enhancing business innovation and growth. Enterprise generative AI primarily benefits businesses looking to improve knowledge management and provide tailored solutions for diverse business needs. Track Topic" [ref=f859e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-generative-ai
+                    - link "Enterprise generative ai 260 Volume +2500% Growth Generative artificial intelligence technologies applied within a business context to create various types of content, including text, audio, videos, images, code, and simulations. In an enterprise setting, this form of AI automates tasks such as content creation, simplifies application development, and personalizes customer experiences, thereby enhancing business innovation and growth. Enterprise generative AI primarily benefits businesses looking to improve knowledge management and provide tailored solutions for diverse business needs. Track Topic" [ref=f859e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-generative-ai
+                      - generic [ref=f859e780]:
+                        - generic [ref=f859e781]:
+                          - generic [ref=f859e783]: Enterprise generative ai
+                          - generic [ref=f859e786]:
+                            - generic [ref=f859e787]:
+                              - generic [ref=f859e788]: "260"
+                              - generic [ref=f859e789]: Volume
+                            - generic [ref=f859e790]:
+                              - generic [ref=f859e791]: +2500%
+                              - generic [ref=f859e792]: Growth
+                        - generic [ref=f859e796]:
+                          - generic [ref=f859e797]: Generative artificial intelligence technologies applied within a business context to create various types of content, including text, audio, videos, images, code, and simulations. In an enterprise setting, this form of AI automates tasks such as content creation, simplifies application development, and personalizes customer experiences, thereby enhancing business innovation and growth. Enterprise generative AI primarily benefits businesses looking to improve knowledge management and provide tailored solutions for diverse business needs.
+                          - generic [ref=f859e801]: Track Topic
+                  - link "Folding power bank 210 Volume +2000% Growth A folding power bank is a portable charging device designed to be compact and easily transportable, often featuring foldable components such as built-in cables or stands. These power banks provide the convenience of on-the-go charging for various electronic devices, including smartphones, tablets, and other gadgets, and are available in different capacities to suit varying power needs. They are particularly useful for individuals who require a reliable and portable power source while traveling or during daily commutes. Track Topic" [ref=f859e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/folding-power-bank
+                    - link "Folding power bank 210 Volume +2000% Growth A folding power bank is a portable charging device designed to be compact and easily transportable, often featuring foldable components such as built-in cables or stands. These power banks provide the convenience of on-the-go charging for various electronic devices, including smartphones, tablets, and other gadgets, and are available in different capacities to suit varying power needs. They are particularly useful for individuals who require a reliable and portable power source while traveling or during daily commutes. Track Topic" [ref=f859e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/folding-power-bank
+                      - generic [ref=f859e805]:
+                        - generic [ref=f859e806]:
+                          - generic [ref=f859e808]: Folding power bank
+                          - generic [ref=f859e811]:
+                            - generic [ref=f859e812]:
+                              - generic [ref=f859e813]: "210"
+                              - generic [ref=f859e814]: Volume
+                            - generic [ref=f859e815]:
+                              - generic [ref=f859e816]: +2000%
+                              - generic [ref=f859e817]: Growth
+                        - generic [ref=f859e821]:
+                          - generic [ref=f859e822]: A folding power bank is a portable charging device designed to be compact and easily transportable, often featuring foldable components such as built-in cables or stands. These power banks provide the convenience of on-the-go charging for various electronic devices, including smartphones, tablets, and other gadgets, and are available in different capacities to suit varying power needs. They are particularly useful for individuals who require a reliable and portable power source while traveling or during daily commutes.
+                          - generic [ref=f859e826]: Track Topic
+                  - link "Prompt tuning 1.6K Volume +2700% Growth Technique used in natural language processing (NLP) to improve the performance of language models by fine-tuning pre-trained models through adjusting prompts or input text. This method enhances tasks like text generation, translation, and question-answering by optimizing the quality of the prompts to better align with desired outputs. It is particularly beneficial for NLP practitioners and researchers aiming to increase the accuracy and relevance of language model responses. Track Topic" [ref=f859e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/prompt-tuning
+                    - link "Prompt tuning 1.6K Volume +2700% Growth Technique used in natural language processing (NLP) to improve the performance of language models by fine-tuning pre-trained models through adjusting prompts or input text. This method enhances tasks like text generation, translation, and question-answering by optimizing the quality of the prompts to better align with desired outputs. It is particularly beneficial for NLP practitioners and researchers aiming to increase the accuracy and relevance of language model responses. Track Topic" [ref=f859e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/prompt-tuning
+                      - generic [ref=f859e830]:
+                        - generic [ref=f859e831]:
+                          - generic [ref=f859e833]: Prompt tuning
+                          - generic [ref=f859e836]:
+                            - generic [ref=f859e837]:
+                              - generic [ref=f859e838]: 1.6K
+                              - generic [ref=f859e839]: Volume
+                            - generic [ref=f859e840]:
+                              - generic [ref=f859e841]: +2700%
+                              - generic [ref=f859e842]: Growth
+                        - generic [ref=f859e846]:
+                          - generic [ref=f859e847]: Technique used in natural language processing (NLP) to improve the performance of language models by fine-tuning pre-trained models through adjusting prompts or input text. This method enhances tasks like text generation, translation, and question-answering by optimizing the quality of the prompts to better align with desired outputs. It is particularly beneficial for NLP practitioners and researchers aiming to increase the accuracy and relevance of language model responses.
+                          - generic [ref=f859e851]: Track Topic
+                  - link "Software Testing 40.5K Volume +95% Growth Software testing is a critical process in the software development lifecycle that involves evaluating and verifying that a software application or system meets the specified requirements and works as intended. It encompasses various types of testing such as manual, automated, unit, integration, system, and acceptance testing, each serving to identify defects and ensure the quality of the software. Software testing is essential for developers, quality assurance teams, and businesses aiming to deliver reliable, secure, and high-performing software products. Track Topic" [ref=f859e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/software-testing
+                    - link "Software Testing 40.5K Volume +95% Growth Software testing is a critical process in the software development lifecycle that involves evaluating and verifying that a software application or system meets the specified requirements and works as intended. It encompasses various types of testing such as manual, automated, unit, integration, system, and acceptance testing, each serving to identify defects and ensure the quality of the software. Software testing is essential for developers, quality assurance teams, and businesses aiming to deliver reliable, secure, and high-performing software products. Track Topic" [ref=f859e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/software-testing
+                      - generic [ref=f859e855]:
+                        - generic [ref=f859e856]:
+                          - generic [ref=f859e858]: Software Testing
+                          - generic [ref=f859e861]:
+                            - generic [ref=f859e862]:
+                              - generic [ref=f859e863]: 40.5K
+                              - generic [ref=f859e864]: Volume
+                            - generic [ref=f859e865]:
+                              - generic [ref=f859e866]: +95%
+                              - generic [ref=f859e867]: Growth
+                        - generic [ref=f859e871]:
+                          - generic [ref=f859e872]: Software testing is a critical process in the software development lifecycle that involves evaluating and verifying that a software application or system meets the specified requirements and works as intended. It encompasses various types of testing such as manual, automated, unit, integration, system, and acceptance testing, each serving to identify defects and ensure the quality of the software. Software testing is essential for developers, quality assurance teams, and businesses aiming to deliver reliable, secure, and high-performing software products.
+                          - generic [ref=f859e876]: Track Topic
+                  - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f859e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                    - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f859e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                      - generic [ref=f859e880]:
+                        - generic [ref=f859e881]:
+                          - generic [ref=f859e883]: scoutly
+                          - generic [ref=f859e886]:
+                            - generic [ref=f859e887]:
+                              - generic [ref=f859e888]: "50"
+                              - generic [ref=f859e889]: Volume
+                            - generic [ref=f859e890]:
+                              - generic [ref=f859e891]: +112%
+                              - generic [ref=f859e892]: Growth
+                        - generic [ref=f859e896]:
+                          - generic [ref=f859e897]: Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling.
+                          - generic [ref=f859e901]: Track Topic
+                  - link "Redshift 60.5K Volume +61% Growth Redshift can refer to an astronomical phenomenon or a data warehousing service. In astronomy, redshift describes the shift of light from distant celestial objects towards the red end of the spectrum, indicating the expansion of the universe. Amazon Redshift, on the other hand, is a fully managed data warehousing service by AWS, designed for running complex queries and data analysis on large datasets, primarily benefiting data analysts and businesses requiring scalable data solutions. Track Topic" [ref=f859e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/redshift
+                    - link "Redshift 60.5K Volume +61% Growth Redshift can refer to an astronomical phenomenon or a data warehousing service. In astronomy, redshift describes the shift of light from distant celestial objects towards the red end of the spectrum, indicating the expansion of the universe. Amazon Redshift, on the other hand, is a fully managed data warehousing service by AWS, designed for running complex queries and data analysis on large datasets, primarily benefiting data analysts and businesses requiring scalable data solutions. Track Topic" [ref=f859e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/redshift
+                      - generic [ref=f859e905]:
+                        - generic [ref=f859e906]:
+                          - generic [ref=f859e908]: Redshift
+                          - generic [ref=f859e911]:
+                            - generic [ref=f859e912]:
+                              - generic [ref=f859e913]: 60.5K
+                              - generic [ref=f859e914]: Volume
+                            - generic [ref=f859e915]:
+                              - generic [ref=f859e916]: +61%
+                              - generic [ref=f859e917]: Growth
+                        - generic [ref=f859e921]:
+                          - generic [ref=f859e922]: Redshift can refer to an astronomical phenomenon or a data warehousing service. In astronomy, redshift describes the shift of light from distant celestial objects towards the red end of the spectrum, indicating the expansion of the universe. Amazon Redshift, on the other hand, is a fully managed data warehousing service by AWS, designed for running complex queries and data analysis on large datasets, primarily benefiting data analysts and businesses requiring scalable data solutions.
+                          - generic [ref=f859e926]: Track Topic
+                  - link "fact-checker 110K Volume +246% Growth A fact-checker is a person or entity that verifies the factual accuracy of statements, reports, and other content. This process can be conducted before or after the content is published or disseminated, ensuring the reliability and truthfulness of the information. Fact-checking is essential for journalists, researchers, and the general public who seek accurate, unbiased analysis of public statements and claims. Track Topic" [ref=f859e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fact-checker
+                    - link "fact-checker 110K Volume +246% Growth A fact-checker is a person or entity that verifies the factual accuracy of statements, reports, and other content. This process can be conducted before or after the content is published or disseminated, ensuring the reliability and truthfulness of the information. Fact-checking is essential for journalists, researchers, and the general public who seek accurate, unbiased analysis of public statements and claims. Track Topic" [ref=f859e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fact-checker
+                      - generic [ref=f859e930]:
+                        - generic [ref=f859e931]:
+                          - generic [ref=f859e933]: fact-checker
+                          - generic [ref=f859e936]:
+                            - generic [ref=f859e937]:
+                              - generic [ref=f859e938]: 110K
+                              - generic [ref=f859e939]: Volume
+                            - generic [ref=f859e940]:
+                              - generic [ref=f859e941]: +246%
+                              - generic [ref=f859e942]: Growth
+                        - generic [ref=f859e946]:
+                          - generic [ref=f859e947]: A fact-checker is a person or entity that verifies the factual accuracy of statements, reports, and other content. This process can be conducted before or after the content is published or disseminated, ensuring the reliability and truthfulness of the information. Fact-checking is essential for journalists, researchers, and the general public who seek accurate, unbiased analysis of public statements and claims.
+                          - generic [ref=f859e951]: Track Topic
+                  - link "Roomies 301K Volume +17% Growth American sitcom television series created by Sy Rosen, which aired on NBC from March 19 until May 15, 1987. The show centers around the comedic interactions between a college student and his much older roommate, exploring themes of generational differences and friendship. Roomies primarily targets viewers who enjoy light-hearted, character-driven comedy series. Track Topic" [ref=f859e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/roomies
+                    - link "Roomies 301K Volume +17% Growth American sitcom television series created by Sy Rosen, which aired on NBC from March 19 until May 15, 1987. The show centers around the comedic interactions between a college student and his much older roommate, exploring themes of generational differences and friendship. Roomies primarily targets viewers who enjoy light-hearted, character-driven comedy series. Track Topic" [ref=f859e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/roomies
+                      - generic [ref=f859e955]:
+                        - generic [ref=f859e956]:
+                          - generic [ref=f859e958]: Roomies
+                          - generic [ref=f859e961]:
+                            - generic [ref=f859e962]:
+                              - generic [ref=f859e963]: 301K
+                              - generic [ref=f859e964]: Volume
+                            - generic [ref=f859e965]:
+                              - generic [ref=f859e966]: +17%
+                              - generic [ref=f859e967]: Growth
+                        - generic [ref=f859e971]:
+                          - generic [ref=f859e972]: American sitcom television series created by Sy Rosen, which aired on NBC from March 19 until May 15, 1987. The show centers around the comedic interactions between a college student and his much older roommate, exploring themes of generational differences and friendship. Roomies primarily targets viewers who enjoy light-hearted, character-driven comedy series.
+                          - generic [ref=f859e976]: Track Topic
+                  - link "Five-step model 90 Volume +4600% Growth Framework used in accounting for revenue recognition, involving a systematic approach to ensure accurate financial reporting. The model includes identifying the contract with a customer, identifying the performance obligations, determining the transaction price, allocating the transaction price to the performance obligations, and recognizing revenue when the performance obligation is satisfied. This model is particularly beneficial for accountants and financial professionals who need to ensure compliance with revenue recognition standards. Track Topic" [ref=f859e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/five-step-model
+                    - link "Five-step model 90 Volume +4600% Growth Framework used in accounting for revenue recognition, involving a systematic approach to ensure accurate financial reporting. The model includes identifying the contract with a customer, identifying the performance obligations, determining the transaction price, allocating the transaction price to the performance obligations, and recognizing revenue when the performance obligation is satisfied. This model is particularly beneficial for accountants and financial professionals who need to ensure compliance with revenue recognition standards. Track Topic" [ref=f859e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/five-step-model
+                      - generic [ref=f859e980]:
+                        - generic [ref=f859e981]:
+                          - generic [ref=f859e983]: Five-step model
+                          - generic [ref=f859e986]:
+                            - generic [ref=f859e987]:
+                              - generic [ref=f859e988]: "90"
+                              - generic [ref=f859e989]: Volume
+                            - generic [ref=f859e990]:
+                              - generic [ref=f859e991]: +4600%
+                              - generic [ref=f859e992]: Growth
+                        - generic [ref=f859e996]:
+                          - generic [ref=f859e997]: Framework used in accounting for revenue recognition, involving a systematic approach to ensure accurate financial reporting. The model includes identifying the contract with a customer, identifying the performance obligations, determining the transaction price, allocating the transaction price to the performance obligations, and recognizing revenue when the performance obligation is satisfied. This model is particularly beneficial for accountants and financial professionals who need to ensure compliance with revenue recognition standards.
+                          - generic [ref=f859e1001]: Track Topic
+                - generic [ref=f859e1003]:
+                  - link [ref=f859e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?brands=false
+                    - img [ref=f859e1005]
+                  - link "1" [ref=f859e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?brands=false
+                  - generic [ref=f859e1008] [cursor=pointer]: "2"
+                  - link "3" [ref=f859e1009] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=3&brands=false
+                  - link "4" [ref=f859e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=4&brands=false
+                  - link [ref=f859e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=3&brands=false
+                    - img [ref=f859e1012]
+              - contentinfo [ref=f859e1014]:
+                - paragraph [ref=f859e1015]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f858e39]:
+          - list "유용한 링크" [ref=f858e41]:
+            - listitem [ref=f858e42]:
+              - link "쿠키 설정" [ref=f858e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f858e44]:
+              - link "법률 정보" [ref=f858e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f858e46]:
+              - link "문의하기" [ref=f858e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f858e48] [cursor=pointer]
+        - contentinfo [ref=f858e53]:
+          - generic [ref=f858e54]:
+            - generic [ref=f858e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f858e56]
+              - paragraph [ref=f858e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f858e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f858e59]:
+              - generic [ref=f858e60]:
+                - paragraph [ref=f858e61]: Semrush
+                - list [ref=f858e62]:
+                  - listitem [ref=f858e63]:
+                    - link "Semrush One" [ref=f858e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f858e65]:
+                    - link "기능" [ref=f858e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f858e67]:
+                    - link "가격" [ref=f858e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f858e69]:
+                    - link "Semrush 비교" [ref=f858e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f858e71]:
+                    - link "성공사례" [ref=f858e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f858e73]:
+                    - link "통계 자료 및 수치" [ref=f858e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f858e75]:
+                    - link "제휴 프로그램" [ref=f858e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f858e77]:
+                - paragraph [ref=f858e78]: 추가 도구
+                - list [ref=f858e79]:
+                  - listitem [ref=f858e80]:
+                    - link "엔터프라이즈 SEO" [ref=f858e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f858e82]:
+                    - link "엔터프라이즈 AIO" [ref=f858e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f858e84]:
+                    - link "엔터프라이즈 SI" [ref=f858e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f858e86]:
+                    - link "Insights24" [ref=f858e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f858e88]:
+                    - link "Mfour" [ref=f858e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f858e90]:
+                    - link "App Center" [ref=f858e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f858e92]:
+                    - link "상위 웹사이트" [ref=f858e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f858e94]:
+                    - link "무료 도구" [ref=f858e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f858e96]:
+                    - link "Sensor" [ref=f858e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f858e98]:
+                - paragraph [ref=f858e99]: 회사
+                - list [ref=f858e100]:
+                  - listitem [ref=f858e101]:
+                    - link "회사 정보" [ref=f858e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f858e103]:
+                    - link "뉴스" [ref=f858e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f858e105]:
+                    - link "지원 가능 직무" [ref=f858e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f858e107]:
+                    - link "파트너" [ref=f858e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f858e109]:
+                    - link "Semrush Select" [ref=f858e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f858e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f858e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f858e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f858e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f858e115]:
+                    - link "문의하기" [ref=f858e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f858e117]:
+                - generic [ref=f858e118]:
+                  - paragraph [ref=f858e119]: 지원
+                  - list [ref=f858e120]:
+                    - listitem [ref=f858e121]:
+                      - link "지식 베이스" [ref=f858e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f858e123]:
+                      - link "아카데미" [ref=f858e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f858e125]:
+                      - link "Semrush API" [ref=f858e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f858e127]:
+                  - paragraph [ref=f858e128]: 업계 뉴스
+                  - list [ref=f858e129]:
+                    - listitem [ref=f858e130]:
+                      - link "Semrush 블로그" [ref=f858e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f858e132]:
+                      - link "웨비나" [ref=f858e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f858e134]:
+                      - link "앰배서더 프로그램" [ref=f858e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f858e136]:
+              - list [ref=f858e137]:
+                - listitem [ref=f858e138]:
+                  - link "Semrush linkedin" [ref=f858e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f858e140]:
+                  - link "Semrush instagram" [ref=f858e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f858e142]:
+                  - link "Semrush tiktok" [ref=f858e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f858e144]:
+                  - link "Semrush youtube" [ref=f858e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f858e146]:
+                  - link "Semrush facebook" [ref=f858e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f858e148]:
+                  - link "Semrush twitter" [ref=f858e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f858e150]:
+                - link "Adobe" [ref=f858e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f858e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f858e154]:
+              - listitem [ref=f858e155]:
+                - link "개인정보처리방침" [ref=f858e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f858e157]:
+                - link "서비스 약관" [ref=f858e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f858e159]:
+                - link "쿠키 설정" [ref=f858e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f858e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f858e164]:
+    
+  - button "Open Intercom Messenger" [ref=f858e165] [cursor=pointer]:
+    - img [ref=f858e167]
+    - generic:
+      - img

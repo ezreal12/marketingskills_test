@@ -1,0 +1,820 @@
+- generic [active] [ref=f176e1]:
+  - generic [ref=f176e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f176e4]
+    - generic [ref=f176e5]:
+      - main [ref=f176e6]:
+        - generic [ref=f176e8]:
+          - generic [ref=f176e10]:
+            - generic [ref=f176e11]:
+              - link "Go to Semrush home" [ref=f176e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f176e13]
+              - navigation [ref=f176e15]:
+                - link "My apps" [ref=f176e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f176e18]: My apps
+                - link "Store" [ref=f176e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f176e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f176e22]:
+              - link "Exploding Topics" [ref=f176e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f176e25]: Exploding Topics
+            - generic [ref=f176e26]:
+              - link "User manual" [ref=f176e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f176e28]:
+                  - img
+                  - generic [ref=f176e29]: User manual
+              - button "Send feedback" [ref=f176e30] [cursor=pointer]:
+                - generic [ref=f176e31]:
+                  - img
+                  - generic [ref=f176e32]: Send feedback
+              - button "Open the app settings menu" [ref=f176e33] [cursor=pointer]:
+                - img [ref=f176e35]
+          - iframe [ref=f176e38]:
+            - generic [ref=f177e81]:
+              - generic [ref=f177e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f177e83]:
+                  - link [ref=f177e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f177e85]
+                  - link "Dashboard" [ref=f177e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f177e105]
+                    - generic [ref=f177e109]: Dashboard
+                  - link "Trend Tracking" [ref=f177e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f177e112]
+                    - generic [ref=f177e120]: Trend Tracking
+                  - link "Trends Database" [ref=f177e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f177e123]
+                    - generic [ref=f177e128]: Trends Database
+                    - img [ref=f177e129]
+                  - link "TikTok Insights BETA" [ref=f177e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f177e133]
+                    - generic [ref=f177e137]: TikTok Insights
+                    - generic [ref=f177e138]: BETA
+                  - link "Trend Analysis" [ref=f177e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f177e141]
+                    - generic [ref=f177e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f177e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f177e148]
+                    - generic [ref=f177e151]: Trending Startups
+                  - link "Trending Products" [ref=f177e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f177e154]
+                    - generic [ref=f177e161]: Trending Products
+                  - link "Meta Trends" [ref=f177e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f177e164]
+                    - generic [ref=f177e168]: Meta Trends
+                  - link "Reports Library" [ref=f177e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f177e171]
+                    - generic [ref=f177e178]: Reports Library
+                  - link "API Access" [ref=f177e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f177e181]
+                    - generic [ref=f177e185]: API Access
+              - generic [ref=f177e186]:
+                - generic [ref=f177e187]:
+                  - link "Database" [ref=f177e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f177e189]: /
+                  - generic [ref=f177e190]: Technology
+                - generic [ref=f177e191]:
+                  - generic [ref=f177e192]: Technology Topics
+                  - button "Export Trend Data to CSV" [ref=f177e194] [cursor=pointer]:
+                    - img [ref=f177e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f177e199]:
+                  - generic [ref=f177e200]:
+                    - generic [ref=f177e201]: Sort By
+                    - generic [ref=f177e206] [cursor=pointer]:
+                      - generic [ref=f177e207]: Discovered Date
+                      - img [ref=f177e208]
+                  - generic [ref=f177e210]:
+                    - generic [ref=f177e211]: Timeframe
+                    - generic [ref=f177e216] [cursor=pointer]:
+                      - generic [ref=f177e217]: 5 years
+                      - img [ref=f177e218]
+                  - generic [ref=f177e220]:
+                    - generic [ref=f177e221]: Growth
+                    - generic [ref=f177e226] [cursor=pointer]:
+                      - generic [ref=f177e227]: regular
+                      - img [ref=f177e228]
+                  - generic [ref=f177e230]:
+                    - generic [ref=f177e231]: Type
+                    - generic [ref=f177e236] [cursor=pointer]:
+                      - generic [ref=f177e237]: non-brands
+                      - img [ref=f177e238]
+                  - generic [ref=f177e240]:
+                    - generic [ref=f177e241]: Volatility
+                    - generic [ref=f177e246] [cursor=pointer]:
+                      - generic [ref=f177e247]: Volatile + Stable
+                      - img [ref=f177e248]
+                - generic [ref=f177e251]:
+                  - link "Geologic hydrogen 1.3K Volume +1900% Growth Naturally occurring hydrogen gas found within the Earth's crust, geologic hydrogen is being explored as a potential clean energy source. It is produced through natural processes such as serpentinization, radiolysis, and within hydrothermal systems or sedimentary basins, offering a sustainable alternative to traditional fossil fuels. The growing interest in geologic hydrogen is primarily driven by energy researchers and industries seeking renewable and environmentally friendly energy solutions. Track Topic" [ref=f177e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/geologic-hydrogen-RaBmmsYc
+                    - link "Geologic hydrogen 1.3K Volume +1900% Growth Naturally occurring hydrogen gas found within the Earth's crust, geologic hydrogen is being explored as a potential clean energy source. It is produced through natural processes such as serpentinization, radiolysis, and within hydrothermal systems or sedimentary basins, offering a sustainable alternative to traditional fossil fuels. The growing interest in geologic hydrogen is primarily driven by energy researchers and industries seeking renewable and environmentally friendly energy solutions. Track Topic" [ref=f177e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/geologic-hydrogen-RaBmmsYc
+                      - generic [ref=f177e255]:
+                        - generic [ref=f177e256]:
+                          - generic [ref=f177e258]: Geologic hydrogen
+                          - generic [ref=f177e261]:
+                            - generic [ref=f177e262]:
+                              - generic [ref=f177e263]: 1.3K
+                              - generic [ref=f177e264]: Volume
+                            - generic [ref=f177e265]:
+                              - generic [ref=f177e266]: +1900%
+                              - generic [ref=f177e267]: Growth
+                        - generic [ref=f177e271]:
+                          - generic [ref=f177e272]: Naturally occurring hydrogen gas found within the Earth's crust, geologic hydrogen is being explored as a potential clean energy source. It is produced through natural processes such as serpentinization, radiolysis, and within hydrothermal systems or sedimentary basins, offering a sustainable alternative to traditional fossil fuels. The growing interest in geologic hydrogen is primarily driven by energy researchers and industries seeking renewable and environmentally friendly energy solutions.
+                          - generic [ref=f177e276]: Track Topic
+                  - link "Balcony solar panels 14.8K Volume +1400% Growth Compact solar energy systems designed for installation on balconies, these panels are ideal for urban environments with limited space. Typically consisting of 2 to 4 panels, they help reduce electricity bills and promote the use of renewable energy by harnessing solar power in small spaces. Balcony solar panels are particularly beneficial for urban dwellers and apartment residents looking to adopt sustainable energy solutions without requiring extensive space. Track Topic" [ref=f177e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/balcony-solar-panels-nMGB9hSH
+                    - link "Balcony solar panels 14.8K Volume +1400% Growth Compact solar energy systems designed for installation on balconies, these panels are ideal for urban environments with limited space. Typically consisting of 2 to 4 panels, they help reduce electricity bills and promote the use of renewable energy by harnessing solar power in small spaces. Balcony solar panels are particularly beneficial for urban dwellers and apartment residents looking to adopt sustainable energy solutions without requiring extensive space. Track Topic" [ref=f177e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/balcony-solar-panels-nMGB9hSH
+                      - generic [ref=f177e280]:
+                        - generic [ref=f177e281]:
+                          - generic [ref=f177e283]: Balcony solar panels
+                          - generic [ref=f177e286]:
+                            - generic [ref=f177e287]:
+                              - generic [ref=f177e288]: 14.8K
+                              - generic [ref=f177e289]: Volume
+                            - generic [ref=f177e290]:
+                              - generic [ref=f177e291]: +1400%
+                              - generic [ref=f177e292]: Growth
+                        - generic [ref=f177e296]:
+                          - generic [ref=f177e297]: Compact solar energy systems designed for installation on balconies, these panels are ideal for urban environments with limited space. Typically consisting of 2 to 4 panels, they help reduce electricity bills and promote the use of renewable energy by harnessing solar power in small spaces. Balcony solar panels are particularly beneficial for urban dwellers and apartment residents looking to adopt sustainable energy solutions without requiring extensive space.
+                          - generic [ref=f177e301]: Track Topic
+                  - link "Ai email security 90 Volume +2000% Growth AI email security leverages artificial intelligence to improve the protection of email systems by identifying and mitigating threats like phishing, business email compromise, and account takeovers. It utilizes machine learning algorithms to analyze communication patterns and detect anomalies, thereby enhancing the ability to block potential security threats before they cause harm. This technology is particularly beneficial for businesses and organizations seeking to safeguard sensitive information and maintain secure communication channels. Track Topic" [ref=f177e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-email-security-Xmg8Hu2t
+                    - link "Ai email security 90 Volume +2000% Growth AI email security leverages artificial intelligence to improve the protection of email systems by identifying and mitigating threats like phishing, business email compromise, and account takeovers. It utilizes machine learning algorithms to analyze communication patterns and detect anomalies, thereby enhancing the ability to block potential security threats before they cause harm. This technology is particularly beneficial for businesses and organizations seeking to safeguard sensitive information and maintain secure communication channels. Track Topic" [ref=f177e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-email-security-Xmg8Hu2t
+                      - generic [ref=f177e305]:
+                        - generic [ref=f177e306]:
+                          - generic [ref=f177e308]: Ai email security
+                          - generic [ref=f177e311]:
+                            - generic [ref=f177e312]:
+                              - generic [ref=f177e313]: "90"
+                              - generic [ref=f177e314]: Volume
+                            - generic [ref=f177e315]:
+                              - generic [ref=f177e316]: +2000%
+                              - generic [ref=f177e317]: Growth
+                        - generic [ref=f177e321]:
+                          - generic [ref=f177e322]: AI email security leverages artificial intelligence to improve the protection of email systems by identifying and mitigating threats like phishing, business email compromise, and account takeovers. It utilizes machine learning algorithms to analyze communication patterns and detect anomalies, thereby enhancing the ability to block potential security threats before they cause harm. This technology is particularly beneficial for businesses and organizations seeking to safeguard sensitive information and maintain secure communication channels.
+                          - generic [ref=f177e326]: Track Topic
+                  - link "Ai predictive maintenance 1K Volume +2300% Growth AI predictive maintenance involves using artificial intelligence and machine learning algorithms to predict when equipment or machinery is likely to fail or require maintenance. This approach helps in reducing downtime, optimizing maintenance schedules, and extending the lifespan of equipment by addressing issues before they lead to significant failures. It is particularly beneficial for industries with heavy machinery and equipment, such as manufacturing, transportation, and energy sectors, where minimizing unexpected breakdowns is crucial. Track Topic" [ref=f177e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-predictive-maintenance-LSs86Ea8
+                    - link "Ai predictive maintenance 1K Volume +2300% Growth AI predictive maintenance involves using artificial intelligence and machine learning algorithms to predict when equipment or machinery is likely to fail or require maintenance. This approach helps in reducing downtime, optimizing maintenance schedules, and extending the lifespan of equipment by addressing issues before they lead to significant failures. It is particularly beneficial for industries with heavy machinery and equipment, such as manufacturing, transportation, and energy sectors, where minimizing unexpected breakdowns is crucial. Track Topic" [ref=f177e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-predictive-maintenance-LSs86Ea8
+                      - generic [ref=f177e330]:
+                        - generic [ref=f177e331]:
+                          - generic [ref=f177e333]: Ai predictive maintenance
+                          - generic [ref=f177e336]:
+                            - generic [ref=f177e337]:
+                              - generic [ref=f177e338]: 1K
+                              - generic [ref=f177e339]: Volume
+                            - generic [ref=f177e340]:
+                              - generic [ref=f177e341]: +2300%
+                              - generic [ref=f177e342]: Growth
+                        - generic [ref=f177e346]:
+                          - generic [ref=f177e347]: AI predictive maintenance involves using artificial intelligence and machine learning algorithms to predict when equipment or machinery is likely to fail or require maintenance. This approach helps in reducing downtime, optimizing maintenance schedules, and extending the lifespan of equipment by addressing issues before they lead to significant failures. It is particularly beneficial for industries with heavy machinery and equipment, such as manufacturing, transportation, and energy sectors, where minimizing unexpected breakdowns is crucial.
+                          - generic [ref=f177e351]: Track Topic
+                  - link "Ai chips 12.1K Volume +2100% Growth Specialized hardware designed to accelerate artificial intelligence applications, particularly machine learning tasks. These chips are optimized for processing large amounts of data and performing complex calculations quickly and efficiently, with various types including GPUs, TPUs, FPGAs, ASICs, and neuromorphic chips. They are used in applications such as data centers, autonomous vehicles, robotics, and consumer electronics, benefiting industries that require high computational power for AI technologies. Track Topic" [ref=f177e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-chips-KhiXqLKx
+                    - link "Ai chips 12.1K Volume +2100% Growth Specialized hardware designed to accelerate artificial intelligence applications, particularly machine learning tasks. These chips are optimized for processing large amounts of data and performing complex calculations quickly and efficiently, with various types including GPUs, TPUs, FPGAs, ASICs, and neuromorphic chips. They are used in applications such as data centers, autonomous vehicles, robotics, and consumer electronics, benefiting industries that require high computational power for AI technologies. Track Topic" [ref=f177e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-chips-KhiXqLKx
+                      - generic [ref=f177e355]:
+                        - generic [ref=f177e356]:
+                          - generic [ref=f177e358]: Ai chips
+                          - generic [ref=f177e361]:
+                            - generic [ref=f177e362]:
+                              - generic [ref=f177e363]: 12.1K
+                              - generic [ref=f177e364]: Volume
+                            - generic [ref=f177e365]:
+                              - generic [ref=f177e366]: +2100%
+                              - generic [ref=f177e367]: Growth
+                        - generic [ref=f177e371]:
+                          - generic [ref=f177e372]: Specialized hardware designed to accelerate artificial intelligence applications, particularly machine learning tasks. These chips are optimized for processing large amounts of data and performing complex calculations quickly and efficiently, with various types including GPUs, TPUs, FPGAs, ASICs, and neuromorphic chips. They are used in applications such as data centers, autonomous vehicles, robotics, and consumer electronics, benefiting industries that require high computational power for AI technologies.
+                          - generic [ref=f177e376]: Track Topic
+                  - link "AI data center 74K Volume +2300% Growth Specialized facilities designed to support the computing needs of artificial intelligence applications. They are equipped with high-performance hardware, such as GPUs and TPUs, to handle the intensive computational tasks required by AI models. These centers often focus on optimizing power efficiency, cooling systems, and network infrastructure to manage the large-scale data processing and storage demands of AI workloads. Track Topic" [ref=f177e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-data-center
+                    - link "AI data center 74K Volume +2300% Growth Specialized facilities designed to support the computing needs of artificial intelligence applications. They are equipped with high-performance hardware, such as GPUs and TPUs, to handle the intensive computational tasks required by AI models. These centers often focus on optimizing power efficiency, cooling systems, and network infrastructure to manage the large-scale data processing and storage demands of AI workloads. Track Topic" [ref=f177e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-data-center
+                      - generic [ref=f177e380]:
+                        - generic [ref=f177e381]:
+                          - generic [ref=f177e383]: AI data center
+                          - generic [ref=f177e386]:
+                            - generic [ref=f177e387]:
+                              - generic [ref=f177e388]: 74K
+                              - generic [ref=f177e389]: Volume
+                            - generic [ref=f177e390]:
+                              - generic [ref=f177e391]: +2300%
+                              - generic [ref=f177e392]: Growth
+                        - generic [ref=f177e396]:
+                          - generic [ref=f177e397]: Specialized facilities designed to support the computing needs of artificial intelligence applications. They are equipped with high-performance hardware, such as GPUs and TPUs, to handle the intensive computational tasks required by AI models. These centers often focus on optimizing power efficiency, cooling systems, and network infrastructure to manage the large-scale data processing and storage demands of AI workloads.
+                          - generic [ref=f177e401]: Track Topic
+                  - link "Gpt4all 27.1K Volume +1900% Growth Open-source initiative aimed at developing language models that can be executed locally, enhancing accessibility to advanced AI technology. It differentiates itself by providing a platform where users can run sophisticated AI models without relying on cloud-based services, thus promoting privacy and reducing dependency on internet connectivity. The project primarily benefits developers, researchers, and tech enthusiasts interested in exploring and utilizing AI capabilities in a more accessible and private manner. Track Topic" [ref=f177e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gpt4all-NTwcMtqx
+                    - link "Gpt4all 27.1K Volume +1900% Growth Open-source initiative aimed at developing language models that can be executed locally, enhancing accessibility to advanced AI technology. It differentiates itself by providing a platform where users can run sophisticated AI models without relying on cloud-based services, thus promoting privacy and reducing dependency on internet connectivity. The project primarily benefits developers, researchers, and tech enthusiasts interested in exploring and utilizing AI capabilities in a more accessible and private manner. Track Topic" [ref=f177e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gpt4all-NTwcMtqx
+                      - generic [ref=f177e405]:
+                        - generic [ref=f177e406]:
+                          - generic [ref=f177e408]: Gpt4all
+                          - generic [ref=f177e411]:
+                            - generic [ref=f177e412]:
+                              - generic [ref=f177e413]: 27.1K
+                              - generic [ref=f177e414]: Volume
+                            - generic [ref=f177e415]:
+                              - generic [ref=f177e416]: +1900%
+                              - generic [ref=f177e417]: Growth
+                        - generic [ref=f177e421]:
+                          - generic [ref=f177e422]: Open-source initiative aimed at developing language models that can be executed locally, enhancing accessibility to advanced AI technology. It differentiates itself by providing a platform where users can run sophisticated AI models without relying on cloud-based services, thus promoting privacy and reducing dependency on internet connectivity. The project primarily benefits developers, researchers, and tech enthusiasts interested in exploring and utilizing AI capabilities in a more accessible and private manner.
+                          - generic [ref=f177e426]: Track Topic
+                  - link "Neural processing unit 3.6K Volume +3700% Growth A specialized hardware component designed to accelerate AI and machine learning tasks by efficiently handling neural network computations. It enhances AI performance in devices like smartphones and tablets by optimizing the processing of complex algorithms and data. The primary beneficiaries of this technology are users of smart devices who require fast and efficient AI capabilities for applications such as image recognition, voice processing, and other AI-driven functionalities. Track Topic" [ref=f177e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/neural-processing-unit-iwKSh6as
+                    - link "Neural processing unit 3.6K Volume +3700% Growth A specialized hardware component designed to accelerate AI and machine learning tasks by efficiently handling neural network computations. It enhances AI performance in devices like smartphones and tablets by optimizing the processing of complex algorithms and data. The primary beneficiaries of this technology are users of smart devices who require fast and efficient AI capabilities for applications such as image recognition, voice processing, and other AI-driven functionalities. Track Topic" [ref=f177e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/neural-processing-unit-iwKSh6as
+                      - generic [ref=f177e430]:
+                        - generic [ref=f177e431]:
+                          - generic [ref=f177e433]: Neural processing unit
+                          - generic [ref=f177e436]:
+                            - generic [ref=f177e437]:
+                              - generic [ref=f177e438]: 3.6K
+                              - generic [ref=f177e439]: Volume
+                            - generic [ref=f177e440]:
+                              - generic [ref=f177e441]: +3700%
+                              - generic [ref=f177e442]: Growth
+                        - generic [ref=f177e446]:
+                          - generic [ref=f177e447]: A specialized hardware component designed to accelerate AI and machine learning tasks by efficiently handling neural network computations. It enhances AI performance in devices like smartphones and tablets by optimizing the processing of complex algorithms and data. The primary beneficiaries of this technology are users of smart devices who require fast and efficient AI capabilities for applications such as image recognition, voice processing, and other AI-driven functionalities.
+                          - generic [ref=f177e451]: Track Topic
+                  - link "Offline ai 9.9K Volume +2900% Growth Artificial intelligence systems that function locally on devices without requiring a constant internet connection. This method improves security, privacy, and regulatory compliance by processing data directly on the device, minimizing the necessity for cloud data transmission. Offline AI is particularly beneficial for users who prioritize data privacy and need AI capabilities in environments with limited or no internet access. Track Topic" [ref=f177e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/offline-ai-ePrdiDJk
+                    - link "Offline ai 9.9K Volume +2900% Growth Artificial intelligence systems that function locally on devices without requiring a constant internet connection. This method improves security, privacy, and regulatory compliance by processing data directly on the device, minimizing the necessity for cloud data transmission. Offline AI is particularly beneficial for users who prioritize data privacy and need AI capabilities in environments with limited or no internet access. Track Topic" [ref=f177e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/offline-ai-ePrdiDJk
+                      - generic [ref=f177e455]:
+                        - generic [ref=f177e456]:
+                          - generic [ref=f177e458]: Offline ai
+                          - generic [ref=f177e461]:
+                            - generic [ref=f177e462]:
+                              - generic [ref=f177e463]: 9.9K
+                              - generic [ref=f177e464]: Volume
+                            - generic [ref=f177e465]:
+                              - generic [ref=f177e466]: +2900%
+                              - generic [ref=f177e467]: Growth
+                        - generic [ref=f177e471]:
+                          - generic [ref=f177e472]: Artificial intelligence systems that function locally on devices without requiring a constant internet connection. This method improves security, privacy, and regulatory compliance by processing data directly on the device, minimizing the necessity for cloud data transmission. Offline AI is particularly beneficial for users who prioritize data privacy and need AI capabilities in environments with limited or no internet access.
+                          - generic [ref=f177e476]: Track Topic
+                  - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f177e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                    - link "Notesnook 18.1K Volume +5800% Growth This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information. Track Topic" [ref=f177e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/notesnook-gnJZFciY
+                      - generic [ref=f177e480]:
+                        - generic [ref=f177e481]:
+                          - generic [ref=f177e483]: Notesnook
+                          - generic [ref=f177e486]:
+                            - generic [ref=f177e487]:
+                              - generic [ref=f177e488]: 18.1K
+                              - generic [ref=f177e489]: Volume
+                            - generic [ref=f177e490]:
+                              - generic [ref=f177e491]: +5800%
+                              - generic [ref=f177e492]: Growth
+                        - generic [ref=f177e496]:
+                          - generic [ref=f177e497]: This is a private note-taking application that emphasizes privacy and security by offering end-to-end encryption for all notes. It allows users to create various types of notes, including text, photo, and color notes, ensuring that their ideas and memos remain secure and private. The app is particularly beneficial for individuals who prioritize data privacy and need a secure platform for storing personal or sensitive information.
+                          - generic [ref=f177e501]: Track Topic
+                  - link "Smartphone wireless mic 320 Volume +2200% Growth A smartphone wireless microphone is a compact audio device designed to capture high-quality sound while offering the convenience of wireless connectivity. It typically features Bluetooth or dedicated transmitters, noise reduction technology, and compatibility with various smartphones and recording apps. This microphone is ideal for content creators, vloggers, and professionals who need portable and reliable audio solutions for videos, interviews, or live streaming. Track Topic" [ref=f177e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smartphone-wireless-mic
+                    - link "Smartphone wireless mic 320 Volume +2200% Growth A smartphone wireless microphone is a compact audio device designed to capture high-quality sound while offering the convenience of wireless connectivity. It typically features Bluetooth or dedicated transmitters, noise reduction technology, and compatibility with various smartphones and recording apps. This microphone is ideal for content creators, vloggers, and professionals who need portable and reliable audio solutions for videos, interviews, or live streaming. Track Topic" [ref=f177e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smartphone-wireless-mic
+                      - generic [ref=f177e505]:
+                        - generic [ref=f177e506]:
+                          - generic [ref=f177e508]: Smartphone wireless mic
+                          - generic [ref=f177e511]:
+                            - generic [ref=f177e512]:
+                              - generic [ref=f177e513]: "320"
+                              - generic [ref=f177e514]: Volume
+                            - generic [ref=f177e515]:
+                              - generic [ref=f177e516]: +2200%
+                              - generic [ref=f177e517]: Growth
+                        - generic [ref=f177e521]:
+                          - generic [ref=f177e522]: A smartphone wireless microphone is a compact audio device designed to capture high-quality sound while offering the convenience of wireless connectivity. It typically features Bluetooth or dedicated transmitters, noise reduction technology, and compatibility with various smartphones and recording apps. This microphone is ideal for content creators, vloggers, and professionals who need portable and reliable audio solutions for videos, interviews, or live streaming.
+                          - generic [ref=f177e526]: Track Topic
+                  - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f177e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                    - link "Smart Standing Desk 260 Volume +1900% Growth A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture. Track Topic" [ref=f177e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-standing-desk
+                      - generic [ref=f177e530]:
+                        - generic [ref=f177e531]:
+                          - generic [ref=f177e533]: Smart Standing Desk
+                          - generic [ref=f177e536]:
+                            - generic [ref=f177e537]:
+                              - generic [ref=f177e538]: "260"
+                              - generic [ref=f177e539]: Volume
+                            - generic [ref=f177e540]:
+                              - generic [ref=f177e541]: +1900%
+                              - generic [ref=f177e542]: Growth
+                        - generic [ref=f177e546]:
+                          - generic [ref=f177e547]: A smart standing desk is an ergonomic workstation that incorporates technology to enhance productivity, comfort, and health during work. It often includes features like height adjustability, memory presets, integrated charging ports, and compatibility with fitness or posture monitoring apps. Smart standing desks are designed for professionals, remote workers, and individuals seeking a healthier and more dynamic workspace to reduce sedentary behavior and improve posture.
+                          - generic [ref=f177e551]: Track Topic
+                  - link "Mini led monitors 27.1K Volume +750% Growth Mini LED monitors utilize smaller light-emitting diodes for backlighting, enhancing contrast and picture quality over standard LED displays. These monitors are often found in high-end models, delivering vibrant and detailed images, and serve as an intermediary technology between traditional LED and OLED displays. They are primarily targeted at consumers seeking superior visual performance, such as gamers, graphic designers, and home theater enthusiasts. Track Topic" [ref=f177e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mini-led-monitors-dW8pR4kZ
+                    - link "Mini led monitors 27.1K Volume +750% Growth Mini LED monitors utilize smaller light-emitting diodes for backlighting, enhancing contrast and picture quality over standard LED displays. These monitors are often found in high-end models, delivering vibrant and detailed images, and serve as an intermediary technology between traditional LED and OLED displays. They are primarily targeted at consumers seeking superior visual performance, such as gamers, graphic designers, and home theater enthusiasts. Track Topic" [ref=f177e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mini-led-monitors-dW8pR4kZ
+                      - generic [ref=f177e555]:
+                        - generic [ref=f177e556]:
+                          - generic [ref=f177e558]: Mini led monitors
+                          - generic [ref=f177e561]:
+                            - generic [ref=f177e562]:
+                              - generic [ref=f177e563]: 27.1K
+                              - generic [ref=f177e564]: Volume
+                            - generic [ref=f177e565]:
+                              - generic [ref=f177e566]: +750%
+                              - generic [ref=f177e567]: Growth
+                        - generic [ref=f177e571]:
+                          - generic [ref=f177e572]: Mini LED monitors utilize smaller light-emitting diodes for backlighting, enhancing contrast and picture quality over standard LED displays. These monitors are often found in high-end models, delivering vibrant and detailed images, and serve as an intermediary technology between traditional LED and OLED displays. They are primarily targeted at consumers seeking superior visual performance, such as gamers, graphic designers, and home theater enthusiasts.
+                          - generic [ref=f177e576]: Track Topic
+                  - link "Digital twin in healthcare 1.3K Volume +1700% Growth Digital twin technology in healthcare involves creating virtual replicas of patients or healthcare systems to simulate and analyze real-world scenarios. This technology aids in personalized medicine and predictive analytics, enhancing healthcare outcomes by allowing for more precise and tailored treatment plans. It primarily benefits healthcare providers and patients seeking improved diagnostic and treatment options through advanced data analysis. Track Topic" [ref=f177e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/digital-twin-in-healthcare-Q9zeJbk3
+                    - link "Digital twin in healthcare 1.3K Volume +1700% Growth Digital twin technology in healthcare involves creating virtual replicas of patients or healthcare systems to simulate and analyze real-world scenarios. This technology aids in personalized medicine and predictive analytics, enhancing healthcare outcomes by allowing for more precise and tailored treatment plans. It primarily benefits healthcare providers and patients seeking improved diagnostic and treatment options through advanced data analysis. Track Topic" [ref=f177e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/digital-twin-in-healthcare-Q9zeJbk3
+                      - generic [ref=f177e580]:
+                        - generic [ref=f177e581]:
+                          - generic [ref=f177e583]: Digital twin in healthcare
+                          - generic [ref=f177e586]:
+                            - generic [ref=f177e587]:
+                              - generic [ref=f177e588]: 1.3K
+                              - generic [ref=f177e589]: Volume
+                            - generic [ref=f177e590]:
+                              - generic [ref=f177e591]: +1700%
+                              - generic [ref=f177e592]: Growth
+                        - generic [ref=f177e596]:
+                          - generic [ref=f177e597]: Digital twin technology in healthcare involves creating virtual replicas of patients or healthcare systems to simulate and analyze real-world scenarios. This technology aids in personalized medicine and predictive analytics, enhancing healthcare outcomes by allowing for more precise and tailored treatment plans. It primarily benefits healthcare providers and patients seeking improved diagnostic and treatment options through advanced data analysis.
+                          - generic [ref=f177e601]: Track Topic
+                  - link "Robotic pants 320 Volume +2100% Growth Robotic pants are wearable robotic devices designed to assist individuals in mobility and physical activity. They use advanced sensors, actuators, and AI to provide support for walking, running, or lifting, and are often used in rehabilitation or to enhance physical capabilities in elderly or physically impaired individuals. Robotic pants are primarily aimed at healthcare patients, individuals with mobility challenges, and those seeking augmented physical performance. Track Topic" [ref=f177e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/robotic-pants
+                    - link "Robotic pants 320 Volume +2100% Growth Robotic pants are wearable robotic devices designed to assist individuals in mobility and physical activity. They use advanced sensors, actuators, and AI to provide support for walking, running, or lifting, and are often used in rehabilitation or to enhance physical capabilities in elderly or physically impaired individuals. Robotic pants are primarily aimed at healthcare patients, individuals with mobility challenges, and those seeking augmented physical performance. Track Topic" [ref=f177e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/robotic-pants
+                      - generic [ref=f177e605]:
+                        - generic [ref=f177e606]:
+                          - generic [ref=f177e608]: Robotic pants
+                          - generic [ref=f177e611]:
+                            - generic [ref=f177e612]:
+                              - generic [ref=f177e613]: "320"
+                              - generic [ref=f177e614]: Volume
+                            - generic [ref=f177e615]:
+                              - generic [ref=f177e616]: +2100%
+                              - generic [ref=f177e617]: Growth
+                        - generic [ref=f177e621]:
+                          - generic [ref=f177e622]: Robotic pants are wearable robotic devices designed to assist individuals in mobility and physical activity. They use advanced sensors, actuators, and AI to provide support for walking, running, or lifting, and are often used in rehabilitation or to enhance physical capabilities in elderly or physically impaired individuals. Robotic pants are primarily aimed at healthcare patients, individuals with mobility challenges, and those seeking augmented physical performance.
+                          - generic [ref=f177e626]: Track Topic
+                  - link "Ai mapping 5.4K Volume +1900% Growth The use of artificial intelligence in mapping enhances the creation and analysis of maps across diverse environments, including indoor, outdoor, underwater, and outer space settings. AI mapping improves the accuracy and efficiency of mapping systems by leveraging advanced AI technologies, which can process large datasets and provide real-time updates. This technology is particularly beneficial for industries and professionals involved in navigation, geospatial analysis, and environmental monitoring. Track Topic" [ref=f177e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-mapping-wtcst5jF
+                    - link "Ai mapping 5.4K Volume +1900% Growth The use of artificial intelligence in mapping enhances the creation and analysis of maps across diverse environments, including indoor, outdoor, underwater, and outer space settings. AI mapping improves the accuracy and efficiency of mapping systems by leveraging advanced AI technologies, which can process large datasets and provide real-time updates. This technology is particularly beneficial for industries and professionals involved in navigation, geospatial analysis, and environmental monitoring. Track Topic" [ref=f177e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-mapping-wtcst5jF
+                      - generic [ref=f177e630]:
+                        - generic [ref=f177e631]:
+                          - generic [ref=f177e633]: Ai mapping
+                          - generic [ref=f177e636]:
+                            - generic [ref=f177e637]:
+                              - generic [ref=f177e638]: 5.4K
+                              - generic [ref=f177e639]: Volume
+                            - generic [ref=f177e640]:
+                              - generic [ref=f177e641]: +1900%
+                              - generic [ref=f177e642]: Growth
+                        - generic [ref=f177e646]:
+                          - generic [ref=f177e647]: The use of artificial intelligence in mapping enhances the creation and analysis of maps across diverse environments, including indoor, outdoor, underwater, and outer space settings. AI mapping improves the accuracy and efficiency of mapping systems by leveraging advanced AI technologies, which can process large datasets and provide real-time updates. This technology is particularly beneficial for industries and professionals involved in navigation, geospatial analysis, and environmental monitoring.
+                          - generic [ref=f177e651]: Track Topic
+                  - link "Lithium-sulfur batteries 4.4K Volume +250% Growth These are a type of rechargeable battery being explored as an alternative to lithium-ion batteries due to their high energy density. They offer the potential for greater energy storage capacity and cost-effectiveness, as sulfur is abundant and inexpensive compared to materials like cobalt and nickel. The primary beneficiaries of this technology would be industries focused on electric vehicles and portable electronics, where weight and cost are critical factors. Track Topic" [ref=f177e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lithium-sulfur-batteries-D4MKET8v
+                    - link "Lithium-sulfur batteries 4.4K Volume +250% Growth These are a type of rechargeable battery being explored as an alternative to lithium-ion batteries due to their high energy density. They offer the potential for greater energy storage capacity and cost-effectiveness, as sulfur is abundant and inexpensive compared to materials like cobalt and nickel. The primary beneficiaries of this technology would be industries focused on electric vehicles and portable electronics, where weight and cost are critical factors. Track Topic" [ref=f177e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lithium-sulfur-batteries-D4MKET8v
+                      - generic [ref=f177e655]:
+                        - generic [ref=f177e656]:
+                          - generic [ref=f177e658]: Lithium-sulfur batteries
+                          - generic [ref=f177e661]:
+                            - generic [ref=f177e662]:
+                              - generic [ref=f177e663]: 4.4K
+                              - generic [ref=f177e664]: Volume
+                            - generic [ref=f177e665]:
+                              - generic [ref=f177e666]: +250%
+                              - generic [ref=f177e667]: Growth
+                        - generic [ref=f177e671]:
+                          - generic [ref=f177e672]: These are a type of rechargeable battery being explored as an alternative to lithium-ion batteries due to their high energy density. They offer the potential for greater energy storage capacity and cost-effectiveness, as sulfur is abundant and inexpensive compared to materials like cobalt and nickel. The primary beneficiaries of this technology would be industries focused on electric vehicles and portable electronics, where weight and cost are critical factors.
+                          - generic [ref=f177e676]: Track Topic
+                  - link "Countik 49.5K Volume +5100% Growth Tool designed to provide real-time follower count updates for TikTok users, known for its speed and accuracy. Countik differentiates itself by offering precise and up-to-date follower statistics, which can be crucial for influencers and marketers to track their social media growth and engagement. The primary users of Countik are TikTok influencers, marketers, and social media managers who require accurate data to analyze their audience reach and engagement metrics. Track Topic" [ref=f177e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/countik-eXhW3zR2
+                    - link "Countik 49.5K Volume +5100% Growth Tool designed to provide real-time follower count updates for TikTok users, known for its speed and accuracy. Countik differentiates itself by offering precise and up-to-date follower statistics, which can be crucial for influencers and marketers to track their social media growth and engagement. The primary users of Countik are TikTok influencers, marketers, and social media managers who require accurate data to analyze their audience reach and engagement metrics. Track Topic" [ref=f177e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/countik-eXhW3zR2
+                      - generic [ref=f177e680]:
+                        - generic [ref=f177e681]:
+                          - generic [ref=f177e683]: Countik
+                          - generic [ref=f177e686]:
+                            - generic [ref=f177e687]:
+                              - generic [ref=f177e688]: 49.5K
+                              - generic [ref=f177e689]: Volume
+                            - generic [ref=f177e690]:
+                              - generic [ref=f177e691]: +5100%
+                              - generic [ref=f177e692]: Growth
+                        - generic [ref=f177e696]:
+                          - generic [ref=f177e697]: Tool designed to provide real-time follower count updates for TikTok users, known for its speed and accuracy. Countik differentiates itself by offering precise and up-to-date follower statistics, which can be crucial for influencers and marketers to track their social media growth and engagement. The primary users of Countik are TikTok influencers, marketers, and social media managers who require accurate data to analyze their audience reach and engagement metrics.
+                          - generic [ref=f177e701]: Track Topic
+                  - link "Tiktok analytics tools 1.9K Volume +1700% Growth Tools designed to provide insights into the performance of content on TikTok by analyzing metrics such as views, engagement, and audience demographics. These analytics tools, including TikTok Pro Analytics and third-party options like Analisa.io, Pentos, and Exolyt, offer detailed reports that help users optimize their content strategy and improve audience engagement. They are primarily used by content creators, marketers, and businesses aiming to enhance their presence and effectiveness on the TikTok platform. Track Topic" [ref=f177e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tiktok-analytics-tools-WBBG4Js3
+                    - link "Tiktok analytics tools 1.9K Volume +1700% Growth Tools designed to provide insights into the performance of content on TikTok by analyzing metrics such as views, engagement, and audience demographics. These analytics tools, including TikTok Pro Analytics and third-party options like Analisa.io, Pentos, and Exolyt, offer detailed reports that help users optimize their content strategy and improve audience engagement. They are primarily used by content creators, marketers, and businesses aiming to enhance their presence and effectiveness on the TikTok platform. Track Topic" [ref=f177e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tiktok-analytics-tools-WBBG4Js3
+                      - generic [ref=f177e705]:
+                        - generic [ref=f177e706]:
+                          - generic [ref=f177e708]: Tiktok analytics tools
+                          - generic [ref=f177e711]:
+                            - generic [ref=f177e712]:
+                              - generic [ref=f177e713]: 1.9K
+                              - generic [ref=f177e714]: Volume
+                            - generic [ref=f177e715]:
+                              - generic [ref=f177e716]: +1700%
+                              - generic [ref=f177e717]: Growth
+                        - generic [ref=f177e721]:
+                          - generic [ref=f177e722]: Tools designed to provide insights into the performance of content on TikTok by analyzing metrics such as views, engagement, and audience demographics. These analytics tools, including TikTok Pro Analytics and third-party options like Analisa.io, Pentos, and Exolyt, offer detailed reports that help users optimize their content strategy and improve audience engagement. They are primarily used by content creators, marketers, and businesses aiming to enhance their presence and effectiveness on the TikTok platform.
+                          - generic [ref=f177e726]: Track Topic
+                  - link "Ai sports predictions 1.9K Volume +3100% Growth AI sports predictions involve using artificial intelligence and machine learning algorithms to analyze data and make predictions about the outcomes of sports events. These systems can process vast amounts of historical data, player statistics, team performance, weather conditions, and other relevant factors to generate predictions. AI sports predictions are used by sports analysts, betting companies, and fans to gain insights into potential game outcomes. Track Topic" [ref=f177e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-sports-predictions-bJcJkRYD
+                    - link "Ai sports predictions 1.9K Volume +3100% Growth AI sports predictions involve using artificial intelligence and machine learning algorithms to analyze data and make predictions about the outcomes of sports events. These systems can process vast amounts of historical data, player statistics, team performance, weather conditions, and other relevant factors to generate predictions. AI sports predictions are used by sports analysts, betting companies, and fans to gain insights into potential game outcomes. Track Topic" [ref=f177e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-sports-predictions-bJcJkRYD
+                      - generic [ref=f177e730]:
+                        - generic [ref=f177e731]:
+                          - generic [ref=f177e733]: Ai sports predictions
+                          - generic [ref=f177e736]:
+                            - generic [ref=f177e737]:
+                              - generic [ref=f177e738]: 1.9K
+                              - generic [ref=f177e739]: Volume
+                            - generic [ref=f177e740]:
+                              - generic [ref=f177e741]: +3100%
+                              - generic [ref=f177e742]: Growth
+                        - generic [ref=f177e746]:
+                          - generic [ref=f177e747]: AI sports predictions involve using artificial intelligence and machine learning algorithms to analyze data and make predictions about the outcomes of sports events. These systems can process vast amounts of historical data, player statistics, team performance, weather conditions, and other relevant factors to generate predictions. AI sports predictions are used by sports analysts, betting companies, and fans to gain insights into potential game outcomes.
+                          - generic [ref=f177e751]: Track Topic
+                  - link "Ai betting bot 590 Volume +2200% Growth An AI betting bot is a sophisticated tool designed to assist sports betting enthusiasts by providing insights and predictions for various sports events. It leverages artificial intelligence to analyze data and make informed predictions, thereby aiding users in making better betting decisions. This tool is primarily targeted at sports bettors looking to enhance their betting strategies through data-driven insights. Track Topic" [ref=f177e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-betting-bot-eravTaDM
+                    - link "Ai betting bot 590 Volume +2200% Growth An AI betting bot is a sophisticated tool designed to assist sports betting enthusiasts by providing insights and predictions for various sports events. It leverages artificial intelligence to analyze data and make informed predictions, thereby aiding users in making better betting decisions. This tool is primarily targeted at sports bettors looking to enhance their betting strategies through data-driven insights. Track Topic" [ref=f177e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-betting-bot-eravTaDM
+                      - generic [ref=f177e755]:
+                        - generic [ref=f177e756]:
+                          - generic [ref=f177e758]: Ai betting bot
+                          - generic [ref=f177e761]:
+                            - generic [ref=f177e762]:
+                              - generic [ref=f177e763]: "590"
+                              - generic [ref=f177e764]: Volume
+                            - generic [ref=f177e765]:
+                              - generic [ref=f177e766]: +2200%
+                              - generic [ref=f177e767]: Growth
+                        - generic [ref=f177e771]:
+                          - generic [ref=f177e772]: An AI betting bot is a sophisticated tool designed to assist sports betting enthusiasts by providing insights and predictions for various sports events. It leverages artificial intelligence to analyze data and make informed predictions, thereby aiding users in making better betting decisions. This tool is primarily targeted at sports bettors looking to enhance their betting strategies through data-driven insights.
+                          - generic [ref=f177e776]: Track Topic
+                  - link "Passkeys 201K Volume +3200% Growth Modern authentication method that replaces traditional passwords with cryptographic keys, enhancing security and user experience by using biometrics or hardware security keys. Passkeys are designed to be phishing-resistant and are supported by major tech companies, offering a more secure and convenient alternative to passwords. This technology primarily benefits users seeking enhanced security and ease of access in digital environments. Track Topic" [ref=f177e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/passkeys-AjrAxDz7
+                    - link "Passkeys 201K Volume +3200% Growth Modern authentication method that replaces traditional passwords with cryptographic keys, enhancing security and user experience by using biometrics or hardware security keys. Passkeys are designed to be phishing-resistant and are supported by major tech companies, offering a more secure and convenient alternative to passwords. This technology primarily benefits users seeking enhanced security and ease of access in digital environments. Track Topic" [ref=f177e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/passkeys-AjrAxDz7
+                      - generic [ref=f177e780]:
+                        - generic [ref=f177e781]:
+                          - generic [ref=f177e783]: Passkeys
+                          - generic [ref=f177e786]:
+                            - generic [ref=f177e787]:
+                              - generic [ref=f177e788]: 201K
+                              - generic [ref=f177e789]: Volume
+                            - generic [ref=f177e790]:
+                              - generic [ref=f177e791]: +3200%
+                              - generic [ref=f177e792]: Growth
+                        - generic [ref=f177e796]:
+                          - generic [ref=f177e797]: Modern authentication method that replaces traditional passwords with cryptographic keys, enhancing security and user experience by using biometrics or hardware security keys. Passkeys are designed to be phishing-resistant and are supported by major tech companies, offering a more secure and convenient alternative to passwords. This technology primarily benefits users seeking enhanced security and ease of access in digital environments.
+                          - generic [ref=f177e801]: Track Topic
+                  - link "Dopamine detox 49.5K Volume +52% Growth A self-help strategy aimed at resetting the brain's reward system by abstaining from activities that provide instant gratification. Although not scientifically proven, it is popular in self-improvement circles for its potential to enhance focus and motivation. This approach primarily appeals to individuals seeking to improve their mental clarity and productivity by reducing dependency on quick-reward activities. Track Topic" [ref=f177e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dopamine-detox-bahgXiiE
+                    - link "Dopamine detox 49.5K Volume +52% Growth A self-help strategy aimed at resetting the brain's reward system by abstaining from activities that provide instant gratification. Although not scientifically proven, it is popular in self-improvement circles for its potential to enhance focus and motivation. This approach primarily appeals to individuals seeking to improve their mental clarity and productivity by reducing dependency on quick-reward activities. Track Topic" [ref=f177e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dopamine-detox-bahgXiiE
+                      - generic [ref=f177e805]:
+                        - generic [ref=f177e806]:
+                          - generic [ref=f177e808]: Dopamine detox
+                          - generic [ref=f177e811]:
+                            - generic [ref=f177e812]:
+                              - generic [ref=f177e813]: 49.5K
+                              - generic [ref=f177e814]: Volume
+                            - generic [ref=f177e815]:
+                              - generic [ref=f177e816]: +52%
+                              - generic [ref=f177e817]: Growth
+                        - generic [ref=f177e821]:
+                          - generic [ref=f177e822]: A self-help strategy aimed at resetting the brain's reward system by abstaining from activities that provide instant gratification. Although not scientifically proven, it is popular in self-improvement circles for its potential to enhance focus and motivation. This approach primarily appeals to individuals seeking to improve their mental clarity and productivity by reducing dependency on quick-reward activities.
+                          - generic [ref=f177e826]: Track Topic
+                  - link "Data security posture management 1.3K Volume +3200% Growth This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place. Track Topic" [ref=f177e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-security-posture-management-dpKDtuAT
+                    - link "Data security posture management 1.3K Volume +3200% Growth This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place. Track Topic" [ref=f177e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-security-posture-management-dpKDtuAT
+                      - generic [ref=f177e830]:
+                        - generic [ref=f177e831]:
+                          - generic [ref=f177e833]: Data security posture management
+                          - generic [ref=f177e836]:
+                            - generic [ref=f177e837]:
+                              - generic [ref=f177e838]: 1.3K
+                              - generic [ref=f177e839]: Volume
+                            - generic [ref=f177e840]:
+                              - generic [ref=f177e841]: +3200%
+                              - generic [ref=f177e842]: Growth
+                        - generic [ref=f177e846]:
+                          - generic [ref=f177e847]: This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place.
+                          - generic [ref=f177e851]: Track Topic
+                  - link "Ai sales agent 3.6K Volume +2500% Growth Tools designed to automate and enhance the sales process by executing tasks, analyzing performance in real-time, and providing data-driven insights. These agents optimize outreach tactics by monitoring metrics such as open rates, engagement levels, and conversion timing, suggesting adjustments to improve overall sales strategy. AI sales agents are primarily targeted at sales teams and businesses looking to increase efficiency and effectiveness in their sales operations. Track Topic" [ref=f177e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-sales-agent-6biQxNdt
+                    - link "Ai sales agent 3.6K Volume +2500% Growth Tools designed to automate and enhance the sales process by executing tasks, analyzing performance in real-time, and providing data-driven insights. These agents optimize outreach tactics by monitoring metrics such as open rates, engagement levels, and conversion timing, suggesting adjustments to improve overall sales strategy. AI sales agents are primarily targeted at sales teams and businesses looking to increase efficiency and effectiveness in their sales operations. Track Topic" [ref=f177e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-sales-agent-6biQxNdt
+                      - generic [ref=f177e855]:
+                        - generic [ref=f177e856]:
+                          - generic [ref=f177e858]: Ai sales agent
+                          - generic [ref=f177e861]:
+                            - generic [ref=f177e862]:
+                              - generic [ref=f177e863]: 3.6K
+                              - generic [ref=f177e864]: Volume
+                            - generic [ref=f177e865]:
+                              - generic [ref=f177e866]: +2500%
+                              - generic [ref=f177e867]: Growth
+                        - generic [ref=f177e871]:
+                          - generic [ref=f177e872]: Tools designed to automate and enhance the sales process by executing tasks, analyzing performance in real-time, and providing data-driven insights. These agents optimize outreach tactics by monitoring metrics such as open rates, engagement levels, and conversion timing, suggesting adjustments to improve overall sales strategy. AI sales agents are primarily targeted at sales teams and businesses looking to increase efficiency and effectiveness in their sales operations.
+                          - generic [ref=f177e876]: Track Topic
+                  - link "Direct lithium extraction 1.3K Volume +400% Growth This innovative technology enhances the efficiency of lithium extraction while reducing water usage and environmental impact, offering a more sustainable solution for the lithium industry. Direct lithium extraction differentiates itself by utilizing advanced techniques to selectively extract lithium from brine resources, minimizing the ecological footprint compared to traditional methods. It primarily benefits industries involved in lithium production and battery manufacturing, as well as environmental advocates seeking greener extraction processes. Track Topic" [ref=f177e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/direct-lithium-extraction-46ShHKX4
+                    - link "Direct lithium extraction 1.3K Volume +400% Growth This innovative technology enhances the efficiency of lithium extraction while reducing water usage and environmental impact, offering a more sustainable solution for the lithium industry. Direct lithium extraction differentiates itself by utilizing advanced techniques to selectively extract lithium from brine resources, minimizing the ecological footprint compared to traditional methods. It primarily benefits industries involved in lithium production and battery manufacturing, as well as environmental advocates seeking greener extraction processes. Track Topic" [ref=f177e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/direct-lithium-extraction-46ShHKX4
+                      - generic [ref=f177e880]:
+                        - generic [ref=f177e881]:
+                          - generic [ref=f177e883]: Direct lithium extraction
+                          - generic [ref=f177e886]:
+                            - generic [ref=f177e887]:
+                              - generic [ref=f177e888]: 1.3K
+                              - generic [ref=f177e889]: Volume
+                            - generic [ref=f177e890]:
+                              - generic [ref=f177e891]: +400%
+                              - generic [ref=f177e892]: Growth
+                        - generic [ref=f177e896]:
+                          - generic [ref=f177e897]: This innovative technology enhances the efficiency of lithium extraction while reducing water usage and environmental impact, offering a more sustainable solution for the lithium industry. Direct lithium extraction differentiates itself by utilizing advanced techniques to selectively extract lithium from brine resources, minimizing the ecological footprint compared to traditional methods. It primarily benefits industries involved in lithium production and battery manufacturing, as well as environmental advocates seeking greener extraction processes.
+                          - generic [ref=f177e901]: Track Topic
+                  - link "Airplane phone holder 2.9K Volume +4200% Growth These are devices designed to securely hold a smartphone in place during a flight, allowing passengers to use their phones hands-free. Airplane phone holders can be attached to the seatback tray table, the seat in front, or other parts of the airplane seat, and are often adjustable to fit different phone sizes and angles for optimal viewing. They are particularly useful for travelers who wish to watch videos, read, or use their phones comfortably during a flight. Track Topic" [ref=f177e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/airplane-phone-holder-jsB54xxZ
+                    - link "Airplane phone holder 2.9K Volume +4200% Growth These are devices designed to securely hold a smartphone in place during a flight, allowing passengers to use their phones hands-free. Airplane phone holders can be attached to the seatback tray table, the seat in front, or other parts of the airplane seat, and are often adjustable to fit different phone sizes and angles for optimal viewing. They are particularly useful for travelers who wish to watch videos, read, or use their phones comfortably during a flight. Track Topic" [ref=f177e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/airplane-phone-holder-jsB54xxZ
+                      - generic [ref=f177e905]:
+                        - generic [ref=f177e906]:
+                          - generic [ref=f177e908]: Airplane phone holder
+                          - generic [ref=f177e911]:
+                            - generic [ref=f177e912]:
+                              - generic [ref=f177e913]: 2.9K
+                              - generic [ref=f177e914]: Volume
+                            - generic [ref=f177e915]:
+                              - generic [ref=f177e916]: +4200%
+                              - generic [ref=f177e917]: Growth
+                        - generic [ref=f177e921]:
+                          - generic [ref=f177e922]: These are devices designed to securely hold a smartphone in place during a flight, allowing passengers to use their phones hands-free. Airplane phone holders can be attached to the seatback tray table, the seat in front, or other parts of the airplane seat, and are often adjustable to fit different phone sizes and angles for optimal viewing. They are particularly useful for travelers who wish to watch videos, read, or use their phones comfortably during a flight.
+                          - generic [ref=f177e926]: Track Topic
+                  - link "Phone Holder 110K Volume +58% Growth An accessory designed to secure a smartphone in a fixed position, facilitating hands-free usage. Phone holders come in various designs and functionalities, such as mounts for cars, stands for desks, and clips for bicycles, providing convenience and safety by allowing easy access to the device while performing other tasks. They are particularly beneficial for drivers, cyclists, and individuals who frequently use their phones for navigation, video calls, or media consumption. Track Topic" [ref=f177e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/phone-holder
+                    - link "Phone Holder 110K Volume +58% Growth An accessory designed to secure a smartphone in a fixed position, facilitating hands-free usage. Phone holders come in various designs and functionalities, such as mounts for cars, stands for desks, and clips for bicycles, providing convenience and safety by allowing easy access to the device while performing other tasks. They are particularly beneficial for drivers, cyclists, and individuals who frequently use their phones for navigation, video calls, or media consumption. Track Topic" [ref=f177e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/phone-holder
+                      - generic [ref=f177e930]:
+                        - generic [ref=f177e931]:
+                          - generic [ref=f177e933]: Phone Holder
+                          - generic [ref=f177e936]:
+                            - generic [ref=f177e937]:
+                              - generic [ref=f177e938]: 110K
+                              - generic [ref=f177e939]: Volume
+                            - generic [ref=f177e940]:
+                              - generic [ref=f177e941]: +58%
+                              - generic [ref=f177e942]: Growth
+                        - generic [ref=f177e946]:
+                          - generic [ref=f177e947]: An accessory designed to secure a smartphone in a fixed position, facilitating hands-free usage. Phone holders come in various designs and functionalities, such as mounts for cars, stands for desks, and clips for bicycles, providing convenience and safety by allowing easy access to the device while performing other tasks. They are particularly beneficial for drivers, cyclists, and individuals who frequently use their phones for navigation, video calls, or media consumption.
+                          - generic [ref=f177e951]: Track Topic
+                  - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f177e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                    - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f177e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                      - generic [ref=f177e955]:
+                        - generic [ref=f177e956]:
+                          - generic [ref=f177e958]: Dual laptop screen extender
+                          - generic [ref=f177e961]:
+                            - generic [ref=f177e962]:
+                              - generic [ref=f177e963]: "720"
+                              - generic [ref=f177e964]: Volume
+                            - generic [ref=f177e965]:
+                              - generic [ref=f177e966]: +4100%
+                              - generic [ref=f177e967]: Growth
+                        - generic [ref=f177e971]:
+                          - generic [ref=f177e972]: A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management.
+                          - generic [ref=f177e976]: Track Topic
+                  - link "Triple laptop screen extender 1K Volume +3900% Growth A portable device designed to expand a laptop's display capabilities by adding additional screens, thereby enhancing productivity through increased display space. These extenders typically feature Full HD displays and are available in various sizes, offering easy connectivity options via HDMI or USB-C. They are particularly beneficial for professionals and students who require multitasking capabilities and a larger workspace on the go. Track Topic" [ref=f177e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/triple-laptop-screen-extender-6CkRM5YM
+                    - link "Triple laptop screen extender 1K Volume +3900% Growth A portable device designed to expand a laptop's display capabilities by adding additional screens, thereby enhancing productivity through increased display space. These extenders typically feature Full HD displays and are available in various sizes, offering easy connectivity options via HDMI or USB-C. They are particularly beneficial for professionals and students who require multitasking capabilities and a larger workspace on the go. Track Topic" [ref=f177e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/triple-laptop-screen-extender-6CkRM5YM
+                      - generic [ref=f177e980]:
+                        - generic [ref=f177e981]:
+                          - generic [ref=f177e983]: Triple laptop screen extender
+                          - generic [ref=f177e986]:
+                            - generic [ref=f177e987]:
+                              - generic [ref=f177e988]: 1K
+                              - generic [ref=f177e989]: Volume
+                            - generic [ref=f177e990]:
+                              - generic [ref=f177e991]: +3900%
+                              - generic [ref=f177e992]: Growth
+                        - generic [ref=f177e996]:
+                          - generic [ref=f177e997]: A portable device designed to expand a laptop's display capabilities by adding additional screens, thereby enhancing productivity through increased display space. These extenders typically feature Full HD displays and are available in various sizes, offering easy connectivity options via HDMI or USB-C. They are particularly beneficial for professionals and students who require multitasking capabilities and a larger workspace on the go.
+                          - generic [ref=f177e1001]: Track Topic
+                - generic [ref=f177e1003]:
+                  - link [ref=f177e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f177e1005]
+                  - link "1" [ref=f177e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?brands=false
+                  - link "2" [ref=f177e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=2&brands=false
+                  - generic [ref=f177e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f177e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=4&brands=false
+                  - link "5" [ref=f177e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=5&brands=false
+                  - link [ref=f177e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=4&brands=false
+                    - img [ref=f177e1013]
+              - contentinfo [ref=f177e1015]:
+                - paragraph [ref=f177e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f176e39]:
+          - list "유용한 링크" [ref=f176e41]:
+            - listitem [ref=f176e42]:
+              - link "쿠키 설정" [ref=f176e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f176e44]:
+              - link "법률 정보" [ref=f176e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f176e46]:
+              - link "문의하기" [ref=f176e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f176e48] [cursor=pointer]
+        - contentinfo [ref=f176e53]:
+          - generic [ref=f176e54]:
+            - generic [ref=f176e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f176e56]
+              - paragraph [ref=f176e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f176e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f176e59]:
+              - generic [ref=f176e60]:
+                - paragraph [ref=f176e61]: Semrush
+                - list [ref=f176e62]:
+                  - listitem [ref=f176e63]:
+                    - link "Semrush One" [ref=f176e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f176e65]:
+                    - link "기능" [ref=f176e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f176e67]:
+                    - link "가격" [ref=f176e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f176e69]:
+                    - link "Semrush 비교" [ref=f176e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f176e71]:
+                    - link "성공사례" [ref=f176e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f176e73]:
+                    - link "통계 자료 및 수치" [ref=f176e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f176e75]:
+                    - link "제휴 프로그램" [ref=f176e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f176e77]:
+                - paragraph [ref=f176e78]: 추가 도구
+                - list [ref=f176e79]:
+                  - listitem [ref=f176e80]:
+                    - link "엔터프라이즈 SEO" [ref=f176e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f176e82]:
+                    - link "엔터프라이즈 AIO" [ref=f176e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f176e84]:
+                    - link "엔터프라이즈 SI" [ref=f176e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f176e86]:
+                    - link "Insights24" [ref=f176e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f176e88]:
+                    - link "Mfour" [ref=f176e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f176e90]:
+                    - link "App Center" [ref=f176e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f176e92]:
+                    - link "상위 웹사이트" [ref=f176e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f176e94]:
+                    - link "무료 도구" [ref=f176e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f176e96]:
+                    - link "Sensor" [ref=f176e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f176e98]:
+                - paragraph [ref=f176e99]: 회사
+                - list [ref=f176e100]:
+                  - listitem [ref=f176e101]:
+                    - link "회사 정보" [ref=f176e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f176e103]:
+                    - link "뉴스" [ref=f176e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f176e105]:
+                    - link "지원 가능 직무" [ref=f176e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f176e107]:
+                    - link "파트너" [ref=f176e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f176e109]:
+                    - link "Semrush Select" [ref=f176e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f176e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f176e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f176e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f176e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f176e115]:
+                    - link "문의하기" [ref=f176e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f176e117]:
+                - generic [ref=f176e118]:
+                  - paragraph [ref=f176e119]: 지원
+                  - list [ref=f176e120]:
+                    - listitem [ref=f176e121]:
+                      - link "지식 베이스" [ref=f176e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f176e123]:
+                      - link "아카데미" [ref=f176e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f176e125]:
+                      - link "Semrush API" [ref=f176e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f176e127]:
+                  - paragraph [ref=f176e128]: 업계 뉴스
+                  - list [ref=f176e129]:
+                    - listitem [ref=f176e130]:
+                      - link "Semrush 블로그" [ref=f176e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f176e132]:
+                      - link "웨비나" [ref=f176e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f176e134]:
+                      - link "앰배서더 프로그램" [ref=f176e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f176e136]:
+              - list [ref=f176e137]:
+                - listitem [ref=f176e138]:
+                  - link "Semrush linkedin" [ref=f176e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f176e140]:
+                  - link "Semrush instagram" [ref=f176e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f176e142]:
+                  - link "Semrush tiktok" [ref=f176e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f176e144]:
+                  - link "Semrush youtube" [ref=f176e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f176e146]:
+                  - link "Semrush facebook" [ref=f176e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f176e148]:
+                  - link "Semrush twitter" [ref=f176e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f176e150]:
+                - link "Adobe" [ref=f176e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f176e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f176e154]:
+              - listitem [ref=f176e155]:
+                - link "개인정보처리방침" [ref=f176e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f176e157]:
+                - link "서비스 약관" [ref=f176e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f176e159]:
+                - link "쿠키 설정" [ref=f176e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f176e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f176e164]:
+    
+  - button "Open Intercom Messenger" [ref=f176e165] [cursor=pointer]:
+    - img [ref=f176e167]
+    - generic:
+      - img

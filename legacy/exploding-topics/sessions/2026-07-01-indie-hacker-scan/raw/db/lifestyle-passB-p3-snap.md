@@ -1,0 +1,820 @@
+- generic [active] [ref=f737e1]:
+  - generic [ref=f737e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f737e4]
+    - generic [ref=f737e5]:
+      - main [ref=f737e6]:
+        - generic [ref=f737e8]:
+          - generic [ref=f737e10]:
+            - generic [ref=f737e11]:
+              - link "Go to Semrush home" [ref=f737e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f737e13]
+              - navigation [ref=f737e15]:
+                - link "My apps" [ref=f737e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f737e18]: My apps
+                - link "Store" [ref=f737e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f737e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f737e22]:
+              - link "Exploding Topics" [ref=f737e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f737e25]: Exploding Topics
+            - generic [ref=f737e26]:
+              - link "User manual" [ref=f737e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f737e28]:
+                  - img
+                  - generic [ref=f737e29]: User manual
+              - button "Send feedback" [ref=f737e30] [cursor=pointer]:
+                - generic [ref=f737e31]:
+                  - img
+                  - generic [ref=f737e32]: Send feedback
+              - button "Open the app settings menu" [ref=f737e33] [cursor=pointer]:
+                - img [ref=f737e35]
+          - iframe [ref=f737e38]:
+            - generic [ref=f738e81]:
+              - generic [ref=f738e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f738e83]:
+                  - link [ref=f738e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f738e85]
+                  - link "Dashboard" [ref=f738e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f738e105]
+                    - generic [ref=f738e109]: Dashboard
+                  - link "Trend Tracking" [ref=f738e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f738e112]
+                    - generic [ref=f738e120]: Trend Tracking
+                  - link "Trends Database" [ref=f738e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f738e123]
+                    - generic [ref=f738e128]: Trends Database
+                    - img [ref=f738e129]
+                  - link "TikTok Insights BETA" [ref=f738e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f738e133]
+                    - generic [ref=f738e137]: TikTok Insights
+                    - generic [ref=f738e138]: BETA
+                  - link "Trend Analysis" [ref=f738e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f738e141]
+                    - generic [ref=f738e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f738e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f738e148]
+                    - generic [ref=f738e151]: Trending Startups
+                  - link "Trending Products" [ref=f738e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f738e154]
+                    - generic [ref=f738e161]: Trending Products
+                  - link "Meta Trends" [ref=f738e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f738e164]
+                    - generic [ref=f738e168]: Meta Trends
+                  - link "Reports Library" [ref=f738e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f738e171]
+                    - generic [ref=f738e178]: Reports Library
+                  - link "API Access" [ref=f738e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f738e181]
+                    - generic [ref=f738e185]: API Access
+              - generic [ref=f738e186]:
+                - generic [ref=f738e187]:
+                  - link "Database" [ref=f738e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f738e189]: /
+                  - generic [ref=f738e190]: Lifestyle & Culture
+                - generic [ref=f738e191]:
+                  - generic [ref=f738e192]: Lifestyle & Culture Topics
+                  - button "Export Trend Data to CSV" [ref=f738e194] [cursor=pointer]:
+                    - img [ref=f738e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f738e199]:
+                  - generic [ref=f738e200]:
+                    - generic [ref=f738e201]: Sort By
+                    - generic [ref=f738e206] [cursor=pointer]:
+                      - generic [ref=f738e207]: Discovered Date
+                      - img [ref=f738e208]
+                  - generic [ref=f738e210]:
+                    - generic [ref=f738e211]: Timeframe
+                    - generic [ref=f738e216] [cursor=pointer]:
+                      - generic [ref=f738e217]: 5 years
+                      - img [ref=f738e218]
+                  - generic [ref=f738e220]:
+                    - generic [ref=f738e221]: Growth
+                    - generic [ref=f738e226] [cursor=pointer]:
+                      - generic [ref=f738e227]: regular
+                      - img [ref=f738e228]
+                  - generic [ref=f738e230]:
+                    - generic [ref=f738e231]: Type
+                    - generic [ref=f738e236] [cursor=pointer]:
+                      - generic [ref=f738e237]: non-brands
+                      - img [ref=f738e238]
+                  - generic [ref=f738e240]:
+                    - generic [ref=f738e241]: Volatility
+                    - generic [ref=f738e246] [cursor=pointer]:
+                      - generic [ref=f738e247]: Volatile + Stable
+                      - img [ref=f738e248]
+                - generic [ref=f738e251]:
+                  - link "Grounding blanket 5.4K Volume +443% Growth A grounding blanket is a therapeutic product designed to connect users with the Earth's natural electrons, which is believed to provide various health benefits. It typically features conductive materials that facilitate this connection, potentially reducing inflammation, alleviating stress, and enhancing sleep quality. The primary users of grounding blankets are individuals seeking alternative health solutions to improve their overall well-being and sleep patterns. Track Topic" [ref=f738e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grounding-blanket-8PsF7T7s
+                    - link "Grounding blanket 5.4K Volume +443% Growth A grounding blanket is a therapeutic product designed to connect users with the Earth's natural electrons, which is believed to provide various health benefits. It typically features conductive materials that facilitate this connection, potentially reducing inflammation, alleviating stress, and enhancing sleep quality. The primary users of grounding blankets are individuals seeking alternative health solutions to improve their overall well-being and sleep patterns. Track Topic" [ref=f738e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grounding-blanket-8PsF7T7s
+                      - generic [ref=f738e255]:
+                        - generic [ref=f738e256]:
+                          - generic [ref=f738e258]: Grounding blanket
+                          - generic [ref=f738e261]:
+                            - generic [ref=f738e262]:
+                              - generic [ref=f738e263]: 5.4K
+                              - generic [ref=f738e264]: Volume
+                            - generic [ref=f738e265]:
+                              - generic [ref=f738e266]: +443%
+                              - generic [ref=f738e267]: Growth
+                        - generic [ref=f738e271]:
+                          - generic [ref=f738e272]: A grounding blanket is a therapeutic product designed to connect users with the Earth's natural electrons, which is believed to provide various health benefits. It typically features conductive materials that facilitate this connection, potentially reducing inflammation, alleviating stress, and enhancing sleep quality. The primary users of grounding blankets are individuals seeking alternative health solutions to improve their overall well-being and sleep patterns.
+                          - generic [ref=f738e276]: Track Topic
+                  - link "Grounding socks 2.4K Volume +3800% Growth These are specialized footwear designed to connect the wearer with the Earth's electrons, potentially offering benefits such as reduced inflammation, stress relief, and improved sleep. Grounding socks are distinguished by their antimicrobial properties and comfort, making them low-maintenance and easy to wear. They are primarily targeted at individuals seeking natural wellness solutions and those interested in alternative health practices. Track Topic" [ref=f738e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grounding-socks-AcxdWYkc
+                    - link "Grounding socks 2.4K Volume +3800% Growth These are specialized footwear designed to connect the wearer with the Earth's electrons, potentially offering benefits such as reduced inflammation, stress relief, and improved sleep. Grounding socks are distinguished by their antimicrobial properties and comfort, making them low-maintenance and easy to wear. They are primarily targeted at individuals seeking natural wellness solutions and those interested in alternative health practices. Track Topic" [ref=f738e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grounding-socks-AcxdWYkc
+                      - generic [ref=f738e280]:
+                        - generic [ref=f738e281]:
+                          - generic [ref=f738e283]: Grounding socks
+                          - generic [ref=f738e286]:
+                            - generic [ref=f738e287]:
+                              - generic [ref=f738e288]: 2.4K
+                              - generic [ref=f738e289]: Volume
+                            - generic [ref=f738e290]:
+                              - generic [ref=f738e291]: +3800%
+                              - generic [ref=f738e292]: Growth
+                        - generic [ref=f738e296]:
+                          - generic [ref=f738e297]: These are specialized footwear designed to connect the wearer with the Earth's electrons, potentially offering benefits such as reduced inflammation, stress relief, and improved sleep. Grounding socks are distinguished by their antimicrobial properties and comfort, making them low-maintenance and easy to wear. They are primarily targeted at individuals seeking natural wellness solutions and those interested in alternative health practices.
+                          - generic [ref=f738e301]: Track Topic
+                  - link "Algae Cooking Oil 27.1K Volume +5200% Growth Derived from algae, this cooking oil is known for its versatility and sustainability. It is distinguished by its high smoke point, making it suitable for various cooking methods, and is rich in omega-3 fatty acids, providing health benefits akin to fish oil. This oil primarily appeals to health-conscious consumers and those seeking environmentally friendly alternatives to traditional cooking oils. Track Topic" [ref=f738e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/algae-cooking-oil
+                    - link "Algae Cooking Oil 27.1K Volume +5200% Growth Derived from algae, this cooking oil is known for its versatility and sustainability. It is distinguished by its high smoke point, making it suitable for various cooking methods, and is rich in omega-3 fatty acids, providing health benefits akin to fish oil. This oil primarily appeals to health-conscious consumers and those seeking environmentally friendly alternatives to traditional cooking oils. Track Topic" [ref=f738e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/algae-cooking-oil
+                      - generic [ref=f738e305]:
+                        - generic [ref=f738e306]:
+                          - generic [ref=f738e308]: Algae Cooking Oil
+                          - generic [ref=f738e311]:
+                            - generic [ref=f738e312]:
+                              - generic [ref=f738e313]: 27.1K
+                              - generic [ref=f738e314]: Volume
+                            - generic [ref=f738e315]:
+                              - generic [ref=f738e316]: +5200%
+                              - generic [ref=f738e317]: Growth
+                        - generic [ref=f738e321]:
+                          - generic [ref=f738e322]: Derived from algae, this cooking oil is known for its versatility and sustainability. It is distinguished by its high smoke point, making it suitable for various cooking methods, and is rich in omega-3 fatty acids, providing health benefits akin to fish oil. This oil primarily appeals to health-conscious consumers and those seeking environmentally friendly alternatives to traditional cooking oils.
+                          - generic [ref=f738e326]: Track Topic
+                  - link "Dopamine detox 49.5K Volume +52% Growth A self-help strategy aimed at resetting the brain's reward system by abstaining from activities that provide instant gratification. Although not scientifically proven, it is popular in self-improvement circles for its potential to enhance focus and motivation. This approach primarily appeals to individuals seeking to improve their mental clarity and productivity by reducing dependency on quick-reward activities. Track Topic" [ref=f738e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dopamine-detox-bahgXiiE
+                    - link "Dopamine detox 49.5K Volume +52% Growth A self-help strategy aimed at resetting the brain's reward system by abstaining from activities that provide instant gratification. Although not scientifically proven, it is popular in self-improvement circles for its potential to enhance focus and motivation. This approach primarily appeals to individuals seeking to improve their mental clarity and productivity by reducing dependency on quick-reward activities. Track Topic" [ref=f738e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dopamine-detox-bahgXiiE
+                      - generic [ref=f738e330]:
+                        - generic [ref=f738e331]:
+                          - generic [ref=f738e333]: Dopamine detox
+                          - generic [ref=f738e336]:
+                            - generic [ref=f738e337]:
+                              - generic [ref=f738e338]: 49.5K
+                              - generic [ref=f738e339]: Volume
+                            - generic [ref=f738e340]:
+                              - generic [ref=f738e341]: +52%
+                              - generic [ref=f738e342]: Growth
+                        - generic [ref=f738e346]:
+                          - generic [ref=f738e347]: A self-help strategy aimed at resetting the brain's reward system by abstaining from activities that provide instant gratification. Although not scientifically proven, it is popular in self-improvement circles for its potential to enhance focus and motivation. This approach primarily appeals to individuals seeking to improve their mental clarity and productivity by reducing dependency on quick-reward activities.
+                          - generic [ref=f738e351]: Track Topic
+                  - link "Seaweed chips 14.8K Volume +84% Growth Snack made from seaweed, offering a healthier alternative to traditional chips due to their nutritional benefits. These chips are available in various flavors and are particularly popular in many regions, especially in Asia, for their unique taste and health advantages. They are primarily targeted at health-conscious consumers seeking nutritious snack options. Track Topic" [ref=f738e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/seaweed-chips
+                    - link "Seaweed chips 14.8K Volume +84% Growth Snack made from seaweed, offering a healthier alternative to traditional chips due to their nutritional benefits. These chips are available in various flavors and are particularly popular in many regions, especially in Asia, for their unique taste and health advantages. They are primarily targeted at health-conscious consumers seeking nutritious snack options. Track Topic" [ref=f738e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/seaweed-chips
+                      - generic [ref=f738e355]:
+                        - generic [ref=f738e356]:
+                          - generic [ref=f738e358]: Seaweed chips
+                          - generic [ref=f738e361]:
+                            - generic [ref=f738e362]:
+                              - generic [ref=f738e363]: 14.8K
+                              - generic [ref=f738e364]: Volume
+                            - generic [ref=f738e365]:
+                              - generic [ref=f738e366]: +84%
+                              - generic [ref=f738e367]: Growth
+                        - generic [ref=f738e371]:
+                          - generic [ref=f738e372]: Snack made from seaweed, offering a healthier alternative to traditional chips due to their nutritional benefits. These chips are available in various flavors and are particularly popular in many regions, especially in Asia, for their unique taste and health advantages. They are primarily targeted at health-conscious consumers seeking nutritious snack options.
+                          - generic [ref=f738e376]: Track Topic
+                  - link "Mofusand blind box 14.8K Volume +3700% Growth This collectible item features a surprise element, offering one of seven possible figures, including six regular and one secret type. The Mofusand blind box is designed to provide excitement and anticipation for collectors, as the specific figure inside is unknown until opened. It primarily appeals to collectors and enthusiasts of surprise toys and figurines, often attracting those who enjoy the thrill of discovering rare or unique items. Track Topic" [ref=f738e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mofusand-blind-box-DzgbQEuy
+                    - link "Mofusand blind box 14.8K Volume +3700% Growth This collectible item features a surprise element, offering one of seven possible figures, including six regular and one secret type. The Mofusand blind box is designed to provide excitement and anticipation for collectors, as the specific figure inside is unknown until opened. It primarily appeals to collectors and enthusiasts of surprise toys and figurines, often attracting those who enjoy the thrill of discovering rare or unique items. Track Topic" [ref=f738e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mofusand-blind-box-DzgbQEuy
+                      - generic [ref=f738e380]:
+                        - generic [ref=f738e381]:
+                          - generic [ref=f738e383]: Mofusand blind box
+                          - generic [ref=f738e386]:
+                            - generic [ref=f738e387]:
+                              - generic [ref=f738e388]: 14.8K
+                              - generic [ref=f738e389]: Volume
+                            - generic [ref=f738e390]:
+                              - generic [ref=f738e391]: +3700%
+                              - generic [ref=f738e392]: Growth
+                        - generic [ref=f738e396]:
+                          - generic [ref=f738e397]: This collectible item features a surprise element, offering one of seven possible figures, including six regular and one secret type. The Mofusand blind box is designed to provide excitement and anticipation for collectors, as the specific figure inside is unknown until opened. It primarily appeals to collectors and enthusiasts of surprise toys and figurines, often attracting those who enjoy the thrill of discovering rare or unique items.
+                          - generic [ref=f738e401]: Track Topic
+                  - link "Silicone face tape 1.6K Volume +2400% Growth Beauty product used to temporarily lift and tighten the skin, often for cosmetic purposes. It is typically used to create a more youthful appearance by smoothing out wrinkles and fine lines, and can be hidden under makeup or hair. The tape is popular for special occasions or photo shoots where a temporary lift is desired. Track Topic" [ref=f738e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/silicone-face-tape-NyAysPxA
+                    - link "Silicone face tape 1.6K Volume +2400% Growth Beauty product used to temporarily lift and tighten the skin, often for cosmetic purposes. It is typically used to create a more youthful appearance by smoothing out wrinkles and fine lines, and can be hidden under makeup or hair. The tape is popular for special occasions or photo shoots where a temporary lift is desired. Track Topic" [ref=f738e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/silicone-face-tape-NyAysPxA
+                      - generic [ref=f738e405]:
+                        - generic [ref=f738e406]:
+                          - generic [ref=f738e408]: Silicone face tape
+                          - generic [ref=f738e411]:
+                            - generic [ref=f738e412]:
+                              - generic [ref=f738e413]: 1.6K
+                              - generic [ref=f738e414]: Volume
+                            - generic [ref=f738e415]:
+                              - generic [ref=f738e416]: +2400%
+                              - generic [ref=f738e417]: Growth
+                        - generic [ref=f738e421]:
+                          - generic [ref=f738e422]: Beauty product used to temporarily lift and tighten the skin, often for cosmetic purposes. It is typically used to create a more youthful appearance by smoothing out wrinkles and fine lines, and can be hidden under makeup or hair. The tape is popular for special occasions or photo shoots where a temporary lift is desired.
+                          - generic [ref=f738e426]: Track Topic
+                  - link "Kinesiology face tape 590 Volume +180% Growth This product is designed to lift and firm the skin, reduce wrinkles, and improve circulation on the face. It is applied in specific patterns and functions similarly to kinesiology tape used in sports medicine, providing support and enhancing blood flow. The primary users of kinesiology face tape are individuals seeking non-invasive methods for facial rejuvenation and improved skin appearance. Track Topic" [ref=f738e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kinesiology-face-tape-XPZ8zQ2x
+                    - link "Kinesiology face tape 590 Volume +180% Growth This product is designed to lift and firm the skin, reduce wrinkles, and improve circulation on the face. It is applied in specific patterns and functions similarly to kinesiology tape used in sports medicine, providing support and enhancing blood flow. The primary users of kinesiology face tape are individuals seeking non-invasive methods for facial rejuvenation and improved skin appearance. Track Topic" [ref=f738e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kinesiology-face-tape-XPZ8zQ2x
+                      - generic [ref=f738e430]:
+                        - generic [ref=f738e431]:
+                          - generic [ref=f738e433]: Kinesiology face tape
+                          - generic [ref=f738e436]:
+                            - generic [ref=f738e437]:
+                              - generic [ref=f738e438]: "590"
+                              - generic [ref=f738e439]: Volume
+                            - generic [ref=f738e440]:
+                              - generic [ref=f738e441]: +180%
+                              - generic [ref=f738e442]: Growth
+                        - generic [ref=f738e446]:
+                          - generic [ref=f738e447]: This product is designed to lift and firm the skin, reduce wrinkles, and improve circulation on the face. It is applied in specific patterns and functions similarly to kinesiology tape used in sports medicine, providing support and enhancing blood flow. The primary users of kinesiology face tape are individuals seeking non-invasive methods for facial rejuvenation and improved skin appearance.
+                          - generic [ref=f738e451]: Track Topic
+                  - link "3D bookmark 1.6K Volume +350% Growth A 3D bookmark is a reading accessory that incorporates three-dimensional designs or effects, creating an illusion of depth and enhancing the visual appeal of the bookmark. These bookmarks often feature themes or images that appear to pop out, making them unique compared to traditional flat bookmarks. They are popular among readers who appreciate artistic and visually engaging tools to mark their place in books. Track Topic" [ref=f738e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/3d-bookmark
+                    - link "3D bookmark 1.6K Volume +350% Growth A 3D bookmark is a reading accessory that incorporates three-dimensional designs or effects, creating an illusion of depth and enhancing the visual appeal of the bookmark. These bookmarks often feature themes or images that appear to pop out, making them unique compared to traditional flat bookmarks. They are popular among readers who appreciate artistic and visually engaging tools to mark their place in books. Track Topic" [ref=f738e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-bookmark
+                      - generic [ref=f738e455]:
+                        - generic [ref=f738e456]:
+                          - generic [ref=f738e458]: 3D bookmark
+                          - generic [ref=f738e461]:
+                            - generic [ref=f738e462]:
+                              - generic [ref=f738e463]: 1.6K
+                              - generic [ref=f738e464]: Volume
+                            - generic [ref=f738e465]:
+                              - generic [ref=f738e466]: +350%
+                              - generic [ref=f738e467]: Growth
+                        - generic [ref=f738e471]:
+                          - generic [ref=f738e472]: A 3D bookmark is a reading accessory that incorporates three-dimensional designs or effects, creating an illusion of depth and enhancing the visual appeal of the bookmark. These bookmarks often feature themes or images that appear to pop out, making them unique compared to traditional flat bookmarks. They are popular among readers who appreciate artistic and visually engaging tools to mark their place in books.
+                          - generic [ref=f738e476]: Track Topic
+                  - link "Bubble name necklace 590 Volume +2500% Growth This personalized jewelry piece features a name in a bubble-style font, crafted from materials such as 18k gold over sterling silver and 925 sterling silver. It is distinguished by its unique font style and customizable nature, allowing individuals to express personal identity or gift a meaningful item. The necklace is popular among those seeking personalized accessories or gifts, appealing to a wide range of demographics who appreciate custom jewelry. Track Topic" [ref=f738e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bubble-name-necklace-beoS34CD
+                    - link "Bubble name necklace 590 Volume +2500% Growth This personalized jewelry piece features a name in a bubble-style font, crafted from materials such as 18k gold over sterling silver and 925 sterling silver. It is distinguished by its unique font style and customizable nature, allowing individuals to express personal identity or gift a meaningful item. The necklace is popular among those seeking personalized accessories or gifts, appealing to a wide range of demographics who appreciate custom jewelry. Track Topic" [ref=f738e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bubble-name-necklace-beoS34CD
+                      - generic [ref=f738e480]:
+                        - generic [ref=f738e481]:
+                          - generic [ref=f738e483]: Bubble name necklace
+                          - generic [ref=f738e486]:
+                            - generic [ref=f738e487]:
+                              - generic [ref=f738e488]: "590"
+                              - generic [ref=f738e489]: Volume
+                            - generic [ref=f738e490]:
+                              - generic [ref=f738e491]: +2500%
+                              - generic [ref=f738e492]: Growth
+                        - generic [ref=f738e496]:
+                          - generic [ref=f738e497]: This personalized jewelry piece features a name in a bubble-style font, crafted from materials such as 18k gold over sterling silver and 925 sterling silver. It is distinguished by its unique font style and customizable nature, allowing individuals to express personal identity or gift a meaningful item. The necklace is popular among those seeking personalized accessories or gifts, appealing to a wide range of demographics who appreciate custom jewelry.
+                          - generic [ref=f738e501]: Track Topic
+                  - link "Airplane phone holder 2.9K Volume +4200% Growth These are devices designed to securely hold a smartphone in place during a flight, allowing passengers to use their phones hands-free. Airplane phone holders can be attached to the seatback tray table, the seat in front, or other parts of the airplane seat, and are often adjustable to fit different phone sizes and angles for optimal viewing. They are particularly useful for travelers who wish to watch videos, read, or use their phones comfortably during a flight. Track Topic" [ref=f738e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/airplane-phone-holder-jsB54xxZ
+                    - link "Airplane phone holder 2.9K Volume +4200% Growth These are devices designed to securely hold a smartphone in place during a flight, allowing passengers to use their phones hands-free. Airplane phone holders can be attached to the seatback tray table, the seat in front, or other parts of the airplane seat, and are often adjustable to fit different phone sizes and angles for optimal viewing. They are particularly useful for travelers who wish to watch videos, read, or use their phones comfortably during a flight. Track Topic" [ref=f738e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/airplane-phone-holder-jsB54xxZ
+                      - generic [ref=f738e505]:
+                        - generic [ref=f738e506]:
+                          - generic [ref=f738e508]: Airplane phone holder
+                          - generic [ref=f738e511]:
+                            - generic [ref=f738e512]:
+                              - generic [ref=f738e513]: 2.9K
+                              - generic [ref=f738e514]: Volume
+                            - generic [ref=f738e515]:
+                              - generic [ref=f738e516]: +4200%
+                              - generic [ref=f738e517]: Growth
+                        - generic [ref=f738e521]:
+                          - generic [ref=f738e522]: These are devices designed to securely hold a smartphone in place during a flight, allowing passengers to use their phones hands-free. Airplane phone holders can be attached to the seatback tray table, the seat in front, or other parts of the airplane seat, and are often adjustable to fit different phone sizes and angles for optimal viewing. They are particularly useful for travelers who wish to watch videos, read, or use their phones comfortably during a flight.
+                          - generic [ref=f738e526]: Track Topic
+                  - link "Phone Holder 110K Volume +58% Growth An accessory designed to secure a smartphone in a fixed position, facilitating hands-free usage. Phone holders come in various designs and functionalities, such as mounts for cars, stands for desks, and clips for bicycles, providing convenience and safety by allowing easy access to the device while performing other tasks. They are particularly beneficial for drivers, cyclists, and individuals who frequently use their phones for navigation, video calls, or media consumption. Track Topic" [ref=f738e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/phone-holder
+                    - link "Phone Holder 110K Volume +58% Growth An accessory designed to secure a smartphone in a fixed position, facilitating hands-free usage. Phone holders come in various designs and functionalities, such as mounts for cars, stands for desks, and clips for bicycles, providing convenience and safety by allowing easy access to the device while performing other tasks. They are particularly beneficial for drivers, cyclists, and individuals who frequently use their phones for navigation, video calls, or media consumption. Track Topic" [ref=f738e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/phone-holder
+                      - generic [ref=f738e530]:
+                        - generic [ref=f738e531]:
+                          - generic [ref=f738e533]: Phone Holder
+                          - generic [ref=f738e536]:
+                            - generic [ref=f738e537]:
+                              - generic [ref=f738e538]: 110K
+                              - generic [ref=f738e539]: Volume
+                            - generic [ref=f738e540]:
+                              - generic [ref=f738e541]: +58%
+                              - generic [ref=f738e542]: Growth
+                        - generic [ref=f738e546]:
+                          - generic [ref=f738e547]: An accessory designed to secure a smartphone in a fixed position, facilitating hands-free usage. Phone holders come in various designs and functionalities, such as mounts for cars, stands for desks, and clips for bicycles, providing convenience and safety by allowing easy access to the device while performing other tasks. They are particularly beneficial for drivers, cyclists, and individuals who frequently use their phones for navigation, video calls, or media consumption.
+                          - generic [ref=f738e551]: Track Topic
+                  - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f738e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                    - link "Dual laptop screen extender 720 Volume +4100% Growth A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management. Track Topic" [ref=f738e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dual-laptop-screen-extender-y7vW3kKX
+                      - generic [ref=f738e555]:
+                        - generic [ref=f738e556]:
+                          - generic [ref=f738e558]: Dual laptop screen extender
+                          - generic [ref=f738e561]:
+                            - generic [ref=f738e562]:
+                              - generic [ref=f738e563]: "720"
+                              - generic [ref=f738e564]: Volume
+                            - generic [ref=f738e565]:
+                              - generic [ref=f738e566]: +4100%
+                              - generic [ref=f738e567]: Growth
+                        - generic [ref=f738e571]:
+                          - generic [ref=f738e572]: A device designed to increase the display area of a laptop by adding additional screens, often featuring full HD displays. These extenders are portable and compatible with various operating systems, providing users with enhanced productivity through expanded screen real estate. They are particularly beneficial for professionals and students who require multiple screens for multitasking and efficient workflow management.
+                          - generic [ref=f738e576]: Track Topic
+                  - link "Jellycat charms 5.4K Volume +4100% Growth Decorative accessories produced by the Jellycat brand, known for their soft and whimsical plush toys. These charms are designed to adorn bags and other personal items, offering a playful and unique touch to everyday accessories. They are popular among individuals who appreciate cute and whimsical designs, particularly fans of the Jellycat brand. Track Topic" [ref=f738e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jellycat-charms-72m8e9zQ
+                    - link "Jellycat charms 5.4K Volume +4100% Growth Decorative accessories produced by the Jellycat brand, known for their soft and whimsical plush toys. These charms are designed to adorn bags and other personal items, offering a playful and unique touch to everyday accessories. They are popular among individuals who appreciate cute and whimsical designs, particularly fans of the Jellycat brand. Track Topic" [ref=f738e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jellycat-charms-72m8e9zQ
+                      - generic [ref=f738e580]:
+                        - generic [ref=f738e581]:
+                          - generic [ref=f738e583]: Jellycat charms
+                          - generic [ref=f738e586]:
+                            - generic [ref=f738e587]:
+                              - generic [ref=f738e588]: 5.4K
+                              - generic [ref=f738e589]: Volume
+                            - generic [ref=f738e590]:
+                              - generic [ref=f738e591]: +4100%
+                              - generic [ref=f738e592]: Growth
+                        - generic [ref=f738e596]:
+                          - generic [ref=f738e597]: Decorative accessories produced by the Jellycat brand, known for their soft and whimsical plush toys. These charms are designed to adorn bags and other personal items, offering a playful and unique touch to everyday accessories. They are popular among individuals who appreciate cute and whimsical designs, particularly fans of the Jellycat brand.
+                          - generic [ref=f738e601]: Track Topic
+                  - link "Crochet charms 2.4K Volume +920% Growth Small decorative items crafted using crochet techniques, often utilized as keychains or bag charms. These charms are distinguished by their variety of shapes and designs, offering a personalized touch to accessories. They primarily appeal to individuals interested in handmade crafts and personalized fashion accessories. Track Topic" [ref=f738e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crochet-charms-bcAkdJfg
+                    - link "Crochet charms 2.4K Volume +920% Growth Small decorative items crafted using crochet techniques, often utilized as keychains or bag charms. These charms are distinguished by their variety of shapes and designs, offering a personalized touch to accessories. They primarily appeal to individuals interested in handmade crafts and personalized fashion accessories. Track Topic" [ref=f738e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crochet-charms-bcAkdJfg
+                      - generic [ref=f738e605]:
+                        - generic [ref=f738e606]:
+                          - generic [ref=f738e608]: Crochet charms
+                          - generic [ref=f738e611]:
+                            - generic [ref=f738e612]:
+                              - generic [ref=f738e613]: 2.4K
+                              - generic [ref=f738e614]: Volume
+                            - generic [ref=f738e615]:
+                              - generic [ref=f738e616]: +920%
+                              - generic [ref=f738e617]: Growth
+                        - generic [ref=f738e621]:
+                          - generic [ref=f738e622]: Small decorative items crafted using crochet techniques, often utilized as keychains or bag charms. These charms are distinguished by their variety of shapes and designs, offering a personalized touch to accessories. They primarily appeal to individuals interested in handmade crafts and personalized fashion accessories.
+                          - generic [ref=f738e626]: Track Topic
+                  - link "Univerbal 2.4K Volume +5400% Growth AI language tutor application designed to assist users in practicing speaking skills across 22 different languages with a non-judgmental conversation partner. It offers a unique value by providing a safe and supportive environment for language learners to improve their conversational abilities without fear of making mistakes. The app is particularly beneficial for language learners seeking to enhance their speaking proficiency in a variety of languages through interactive practice. Track Topic" [ref=f738e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/univerbal-ZKoMxWAA
+                    - link "Univerbal 2.4K Volume +5400% Growth AI language tutor application designed to assist users in practicing speaking skills across 22 different languages with a non-judgmental conversation partner. It offers a unique value by providing a safe and supportive environment for language learners to improve their conversational abilities without fear of making mistakes. The app is particularly beneficial for language learners seeking to enhance their speaking proficiency in a variety of languages through interactive practice. Track Topic" [ref=f738e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/univerbal-ZKoMxWAA
+                      - generic [ref=f738e630]:
+                        - generic [ref=f738e631]:
+                          - generic [ref=f738e633]: Univerbal
+                          - generic [ref=f738e636]:
+                            - generic [ref=f738e637]:
+                              - generic [ref=f738e638]: 2.4K
+                              - generic [ref=f738e639]: Volume
+                            - generic [ref=f738e640]:
+                              - generic [ref=f738e641]: +5400%
+                              - generic [ref=f738e642]: Growth
+                        - generic [ref=f738e646]:
+                          - generic [ref=f738e647]: AI language tutor application designed to assist users in practicing speaking skills across 22 different languages with a non-judgmental conversation partner. It offers a unique value by providing a safe and supportive environment for language learners to improve their conversational abilities without fear of making mistakes. The app is particularly beneficial for language learners seeking to enhance their speaking proficiency in a variety of languages through interactive practice.
+                          - generic [ref=f738e651]: Track Topic
+                  - link "Bubble initial necklace 1.9K Volume +1300% Growth This personalized jewelry piece features a letter pendant with a distinctive 'bubble' or 'puffy' design, often crafted from materials such as gold or gold-plated metals. It stands out as a fashion accessory due to its unique design and customization options, making it a popular choice for personal expression or gifting. The necklace primarily appeals to individuals seeking personalized jewelry that combines style with a personal touch. Track Topic" [ref=f738e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bubble-initial-necklace-c3fnNwnL
+                    - link "Bubble initial necklace 1.9K Volume +1300% Growth This personalized jewelry piece features a letter pendant with a distinctive 'bubble' or 'puffy' design, often crafted from materials such as gold or gold-plated metals. It stands out as a fashion accessory due to its unique design and customization options, making it a popular choice for personal expression or gifting. The necklace primarily appeals to individuals seeking personalized jewelry that combines style with a personal touch. Track Topic" [ref=f738e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bubble-initial-necklace-c3fnNwnL
+                      - generic [ref=f738e655]:
+                        - generic [ref=f738e656]:
+                          - generic [ref=f738e658]: Bubble initial necklace
+                          - generic [ref=f738e661]:
+                            - generic [ref=f738e662]:
+                              - generic [ref=f738e663]: 1.9K
+                              - generic [ref=f738e664]: Volume
+                            - generic [ref=f738e665]:
+                              - generic [ref=f738e666]: +1300%
+                              - generic [ref=f738e667]: Growth
+                        - generic [ref=f738e671]:
+                          - generic [ref=f738e672]: This personalized jewelry piece features a letter pendant with a distinctive 'bubble' or 'puffy' design, often crafted from materials such as gold or gold-plated metals. It stands out as a fashion accessory due to its unique design and customization options, making it a popular choice for personal expression or gifting. The necklace primarily appeals to individuals seeking personalized jewelry that combines style with a personal touch.
+                          - generic [ref=f738e676]: Track Topic
+                  - link "Japandi rug 1.9K Volume +3500% Growth Characterized by minimal and timeless designs, Japandi rugs reflect a blend of Japanese and Scandinavian aesthetics, often featuring neutral colors and natural materials. These rugs provide a harmonious and calming addition to interior spaces, emphasizing simplicity and functionality. Japandi rugs are ideal for individuals who appreciate minimalist design and seek to create a serene and balanced home environment. Track Topic" [ref=f738e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/japandi-rug-PhXDbtwB
+                    - link "Japandi rug 1.9K Volume +3500% Growth Characterized by minimal and timeless designs, Japandi rugs reflect a blend of Japanese and Scandinavian aesthetics, often featuring neutral colors and natural materials. These rugs provide a harmonious and calming addition to interior spaces, emphasizing simplicity and functionality. Japandi rugs are ideal for individuals who appreciate minimalist design and seek to create a serene and balanced home environment. Track Topic" [ref=f738e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/japandi-rug-PhXDbtwB
+                      - generic [ref=f738e680]:
+                        - generic [ref=f738e681]:
+                          - generic [ref=f738e683]: Japandi rug
+                          - generic [ref=f738e686]:
+                            - generic [ref=f738e687]:
+                              - generic [ref=f738e688]: 1.9K
+                              - generic [ref=f738e689]: Volume
+                            - generic [ref=f738e690]:
+                              - generic [ref=f738e691]: +3500%
+                              - generic [ref=f738e692]: Growth
+                        - generic [ref=f738e696]:
+                          - generic [ref=f738e697]: Characterized by minimal and timeless designs, Japandi rugs reflect a blend of Japanese and Scandinavian aesthetics, often featuring neutral colors and natural materials. These rugs provide a harmonious and calming addition to interior spaces, emphasizing simplicity and functionality. Japandi rugs are ideal for individuals who appreciate minimalist design and seek to create a serene and balanced home environment.
+                          - generic [ref=f738e701]: Track Topic
+                  - link "Anabei couch 18.1K Volume +6300% Growth This line of modular, washable sectionals is designed to be pet-friendly and customizable with various configurations and fabric options. Offered by Anabei, these couches stand out due to their flexibility and convenience, including features like free 30-day returns and free shipping. The Anabei couch is ideal for pet owners and individuals seeking versatile and easy-to-maintain furniture solutions. Track Topic" [ref=f738e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/anabei-couch-YX2szimC
+                    - link "Anabei couch 18.1K Volume +6300% Growth This line of modular, washable sectionals is designed to be pet-friendly and customizable with various configurations and fabric options. Offered by Anabei, these couches stand out due to their flexibility and convenience, including features like free 30-day returns and free shipping. The Anabei couch is ideal for pet owners and individuals seeking versatile and easy-to-maintain furniture solutions. Track Topic" [ref=f738e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/anabei-couch-YX2szimC
+                      - generic [ref=f738e705]:
+                        - generic [ref=f738e706]:
+                          - generic [ref=f738e708]: Anabei couch
+                          - generic [ref=f738e711]:
+                            - generic [ref=f738e712]:
+                              - generic [ref=f738e713]: 18.1K
+                              - generic [ref=f738e714]: Volume
+                            - generic [ref=f738e715]:
+                              - generic [ref=f738e716]: +6300%
+                              - generic [ref=f738e717]: Growth
+                        - generic [ref=f738e721]:
+                          - generic [ref=f738e722]: This line of modular, washable sectionals is designed to be pet-friendly and customizable with various configurations and fabric options. Offered by Anabei, these couches stand out due to their flexibility and convenience, including features like free 30-day returns and free shipping. The Anabei couch is ideal for pet owners and individuals seeking versatile and easy-to-maintain furniture solutions.
+                          - generic [ref=f738e726]: Track Topic
+                  - link "Black nail theory 390 Volume +1200% Growth The theory suggests that painting nails in deep dark colors, like black, can enhance the wearer's confidence, elegance, and boldness. It contrasts with the red nail theory, which focuses on attraction, by emphasizing personal empowerment and a sophisticated appearance. This concept primarily appeals to individuals seeking to express a strong, confident identity through their personal style choices. Track Topic" [ref=f738e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/black-nail-theory-Sap5eacH
+                    - link "Black nail theory 390 Volume +1200% Growth The theory suggests that painting nails in deep dark colors, like black, can enhance the wearer's confidence, elegance, and boldness. It contrasts with the red nail theory, which focuses on attraction, by emphasizing personal empowerment and a sophisticated appearance. This concept primarily appeals to individuals seeking to express a strong, confident identity through their personal style choices. Track Topic" [ref=f738e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/black-nail-theory-Sap5eacH
+                      - generic [ref=f738e730]:
+                        - generic [ref=f738e731]:
+                          - generic [ref=f738e733]: Black nail theory
+                          - generic [ref=f738e736]:
+                            - generic [ref=f738e737]:
+                              - generic [ref=f738e738]: "390"
+                              - generic [ref=f738e739]: Volume
+                            - generic [ref=f738e740]:
+                              - generic [ref=f738e741]: +1200%
+                              - generic [ref=f738e742]: Growth
+                        - generic [ref=f738e746]:
+                          - generic [ref=f738e747]: The theory suggests that painting nails in deep dark colors, like black, can enhance the wearer's confidence, elegance, and boldness. It contrasts with the red nail theory, which focuses on attraction, by emphasizing personal empowerment and a sophisticated appearance. This concept primarily appeals to individuals seeking to express a strong, confident identity through their personal style choices.
+                          - generic [ref=f738e751]: Track Topic
+                  - link "Talking Flash Cards 2.4K Volume +4600% Growth Educational toys designed to help toddlers learn sight words and improve their speech. These flash cards are often used in speech therapy and are beneficial for children with autism as sensory toys, providing a multi-sensory learning experience. They are primarily targeted at toddlers aged 1 to 5 years, aiding in their educational and developmental needs. Track Topic" [ref=f738e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/talking-flash-cards
+                    - link "Talking Flash Cards 2.4K Volume +4600% Growth Educational toys designed to help toddlers learn sight words and improve their speech. These flash cards are often used in speech therapy and are beneficial for children with autism as sensory toys, providing a multi-sensory learning experience. They are primarily targeted at toddlers aged 1 to 5 years, aiding in their educational and developmental needs. Track Topic" [ref=f738e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/talking-flash-cards
+                      - generic [ref=f738e755]:
+                        - generic [ref=f738e756]:
+                          - generic [ref=f738e758]: Talking Flash Cards
+                          - generic [ref=f738e761]:
+                            - generic [ref=f738e762]:
+                              - generic [ref=f738e763]: 2.4K
+                              - generic [ref=f738e764]: Volume
+                            - generic [ref=f738e765]:
+                              - generic [ref=f738e766]: +4600%
+                              - generic [ref=f738e767]: Growth
+                        - generic [ref=f738e771]:
+                          - generic [ref=f738e772]: Educational toys designed to help toddlers learn sight words and improve their speech. These flash cards are often used in speech therapy and are beneficial for children with autism as sensory toys, providing a multi-sensory learning experience. They are primarily targeted at toddlers aged 1 to 5 years, aiding in their educational and developmental needs.
+                          - generic [ref=f738e776]: Track Topic
+                  - link "Non toxic diapers 9.9K Volume +582% Growth Diapers designed to be free from harmful chemicals, ensuring safety for babies and the environment. These products are distinguished by their use of organic and eco-friendly materials, avoiding substances like PFAS, which are often found in conventional diapers. Non-toxic diapers are primarily targeted at parents seeking safer, more sustainable diapering options for their infants. Track Topic" [ref=f738e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-diapers-KadaHBWa
+                    - link "Non toxic diapers 9.9K Volume +582% Growth Diapers designed to be free from harmful chemicals, ensuring safety for babies and the environment. These products are distinguished by their use of organic and eco-friendly materials, avoiding substances like PFAS, which are often found in conventional diapers. Non-toxic diapers are primarily targeted at parents seeking safer, more sustainable diapering options for their infants. Track Topic" [ref=f738e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/non-toxic-diapers-KadaHBWa
+                      - generic [ref=f738e780]:
+                        - generic [ref=f738e781]:
+                          - generic [ref=f738e783]: Non toxic diapers
+                          - generic [ref=f738e786]:
+                            - generic [ref=f738e787]:
+                              - generic [ref=f738e788]: 9.9K
+                              - generic [ref=f738e789]: Volume
+                            - generic [ref=f738e790]:
+                              - generic [ref=f738e791]: +582%
+                              - generic [ref=f738e792]: Growth
+                        - generic [ref=f738e796]:
+                          - generic [ref=f738e797]: Diapers designed to be free from harmful chemicals, ensuring safety for babies and the environment. These products are distinguished by their use of organic and eco-friendly materials, avoiding substances like PFAS, which are often found in conventional diapers. Non-toxic diapers are primarily targeted at parents seeking safer, more sustainable diapering options for their infants.
+                          - generic [ref=f738e801]: Track Topic
+                  - link "Beef tallow balm 2.4K Volume +4900% Growth A skincare product derived from rendered beef fat, known for its moisturizing properties. It serves as a natural alternative to commercial lotions and creams, being rich in vitamins A, D, E, and K, and closely resembling the natural oils found in human skin. This balm is particularly favored by individuals seeking natural skincare solutions, especially those with sensitive skin or a preference for products without synthetic ingredients. Track Topic" [ref=f738e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beef-tallow-balm-yu9cQBbQ
+                    - link "Beef tallow balm 2.4K Volume +4900% Growth A skincare product derived from rendered beef fat, known for its moisturizing properties. It serves as a natural alternative to commercial lotions and creams, being rich in vitamins A, D, E, and K, and closely resembling the natural oils found in human skin. This balm is particularly favored by individuals seeking natural skincare solutions, especially those with sensitive skin or a preference for products without synthetic ingredients. Track Topic" [ref=f738e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beef-tallow-balm-yu9cQBbQ
+                      - generic [ref=f738e805]:
+                        - generic [ref=f738e806]:
+                          - generic [ref=f738e808]: Beef tallow balm
+                          - generic [ref=f738e811]:
+                            - generic [ref=f738e812]:
+                              - generic [ref=f738e813]: 2.4K
+                              - generic [ref=f738e814]: Volume
+                            - generic [ref=f738e815]:
+                              - generic [ref=f738e816]: +4900%
+                              - generic [ref=f738e817]: Growth
+                        - generic [ref=f738e821]:
+                          - generic [ref=f738e822]: A skincare product derived from rendered beef fat, known for its moisturizing properties. It serves as a natural alternative to commercial lotions and creams, being rich in vitamins A, D, E, and K, and closely resembling the natural oils found in human skin. This balm is particularly favored by individuals seeking natural skincare solutions, especially those with sensitive skin or a preference for products without synthetic ingredients.
+                          - generic [ref=f738e826]: Track Topic
+                  - link "Beef tallow soap 5.4K Volume +7600% Growth This soap is crafted from rendered beef fat, known for producing hard, long-lasting bars with a creamy lather. It is appreciated for its moisturizing properties, making it a popular choice in natural and traditional soap-making practices. The primary users of this soap are individuals seeking natural skincare products with nourishing and hydrating benefits. Track Topic" [ref=f738e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beef-tallow-soap-hZ7Rhi7w
+                    - link "Beef tallow soap 5.4K Volume +7600% Growth This soap is crafted from rendered beef fat, known for producing hard, long-lasting bars with a creamy lather. It is appreciated for its moisturizing properties, making it a popular choice in natural and traditional soap-making practices. The primary users of this soap are individuals seeking natural skincare products with nourishing and hydrating benefits. Track Topic" [ref=f738e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beef-tallow-soap-hZ7Rhi7w
+                      - generic [ref=f738e830]:
+                        - generic [ref=f738e831]:
+                          - generic [ref=f738e833]: Beef tallow soap
+                          - generic [ref=f738e836]:
+                            - generic [ref=f738e837]:
+                              - generic [ref=f738e838]: 5.4K
+                              - generic [ref=f738e839]: Volume
+                            - generic [ref=f738e840]:
+                              - generic [ref=f738e841]: +7600%
+                              - generic [ref=f738e842]: Growth
+                        - generic [ref=f738e846]:
+                          - generic [ref=f738e847]: This soap is crafted from rendered beef fat, known for producing hard, long-lasting bars with a creamy lather. It is appreciated for its moisturizing properties, making it a popular choice in natural and traditional soap-making practices. The primary users of this soap are individuals seeking natural skincare products with nourishing and hydrating benefits.
+                          - generic [ref=f738e851]: Track Topic
+                  - link "Beef tallow face cream 3.6K Volume +7300% Growth Beef tallow face cream is a skincare product formulated using rendered fat from cattle, valued for its high content of vitamins A, D, E, and K and its similarity to human sebum. It is used to moisturize and nourish the skin, promoting barrier repair and hydration, often incorporating other natural ingredients such as essential oils or herbal extracts. Beef tallow face cream is primarily targeted at individuals seeking natural, animal-based skincare solutions, particularly those with sensitive or dry skin or those following traditional or ancestral wellness practices. Track Topic" [ref=f738e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beef-tallow-face-cream-JteAGSXf
+                    - link "Beef tallow face cream 3.6K Volume +7300% Growth Beef tallow face cream is a skincare product formulated using rendered fat from cattle, valued for its high content of vitamins A, D, E, and K and its similarity to human sebum. It is used to moisturize and nourish the skin, promoting barrier repair and hydration, often incorporating other natural ingredients such as essential oils or herbal extracts. Beef tallow face cream is primarily targeted at individuals seeking natural, animal-based skincare solutions, particularly those with sensitive or dry skin or those following traditional or ancestral wellness practices. Track Topic" [ref=f738e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beef-tallow-face-cream-JteAGSXf
+                      - generic [ref=f738e855]:
+                        - generic [ref=f738e856]:
+                          - generic [ref=f738e858]: Beef tallow face cream
+                          - generic [ref=f738e861]:
+                            - generic [ref=f738e862]:
+                              - generic [ref=f738e863]: 3.6K
+                              - generic [ref=f738e864]: Volume
+                            - generic [ref=f738e865]:
+                              - generic [ref=f738e866]: +7300%
+                              - generic [ref=f738e867]: Growth
+                        - generic [ref=f738e871]:
+                          - generic [ref=f738e872]: Beef tallow face cream is a skincare product formulated using rendered fat from cattle, valued for its high content of vitamins A, D, E, and K and its similarity to human sebum. It is used to moisturize and nourish the skin, promoting barrier repair and hydration, often incorporating other natural ingredients such as essential oils or herbal extracts. Beef tallow face cream is primarily targeted at individuals seeking natural, animal-based skincare solutions, particularly those with sensitive or dry skin or those following traditional or ancestral wellness practices.
+                          - generic [ref=f738e876]: Track Topic
+                  - link "Arenti baby monitor 0-100 Volume +6500% Growth This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children. Track Topic" [ref=f738e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arenti-baby-monitor-DwZhfXtd
+                    - link "Arenti baby monitor 0-100 Volume +6500% Growth This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children. Track Topic" [ref=f738e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arenti-baby-monitor-DwZhfXtd
+                      - generic [ref=f738e880]:
+                        - generic [ref=f738e881]:
+                          - generic [ref=f738e883]: Arenti baby monitor
+                          - generic [ref=f738e886]:
+                            - generic [ref=f738e887]:
+                              - generic [ref=f738e888]: 0-100
+                              - generic [ref=f738e889]: Volume
+                            - generic [ref=f738e890]:
+                              - generic [ref=f738e891]: +6500%
+                              - generic [ref=f738e892]: Growth
+                        - generic [ref=f738e896]:
+                          - generic [ref=f738e897]: This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children.
+                          - generic [ref=f738e901]: Track Topic
+                  - link "Granny square 74K Volume +123% Growth This crochet pattern is a popular motif used to create various items such as blankets and clothing. It is characterized by its square shape and offers versatility in design and color, making it a favorite among crafters. The Granny square appeals to crochet enthusiasts and those interested in handmade crafts, providing a creative outlet for both beginners and experienced crocheters. Track Topic" [ref=f738e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/granny-square-WTbs8iAe
+                    - link "Granny square 74K Volume +123% Growth This crochet pattern is a popular motif used to create various items such as blankets and clothing. It is characterized by its square shape and offers versatility in design and color, making it a favorite among crafters. The Granny square appeals to crochet enthusiasts and those interested in handmade crafts, providing a creative outlet for both beginners and experienced crocheters. Track Topic" [ref=f738e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/granny-square-WTbs8iAe
+                      - generic [ref=f738e905]:
+                        - generic [ref=f738e906]:
+                          - generic [ref=f738e908]: Granny square
+                          - generic [ref=f738e911]:
+                            - generic [ref=f738e912]:
+                              - generic [ref=f738e913]: 74K
+                              - generic [ref=f738e914]: Volume
+                            - generic [ref=f738e915]:
+                              - generic [ref=f738e916]: +123%
+                              - generic [ref=f738e917]: Growth
+                        - generic [ref=f738e921]:
+                          - generic [ref=f738e922]: This crochet pattern is a popular motif used to create various items such as blankets and clothing. It is characterized by its square shape and offers versatility in design and color, making it a favorite among crafters. The Granny square appeals to crochet enthusiasts and those interested in handmade crafts, providing a creative outlet for both beginners and experienced crocheters.
+                          - generic [ref=f738e926]: Track Topic
+                  - link "Tache pistachio milk 8.1K Volume +7100% Growth This is a creamy, barista-formulated blend made from pure pistachios, known for its excellent frothing abilities without added oils or fillers. It differentiates itself by offering a rich, nutty flavor and a smooth texture, making it an ideal choice for coffee and tea enthusiasts seeking a plant-based milk alternative. The product primarily targets individuals looking for a dairy-free option that enhances the taste and texture of their beverages, particularly those who appreciate high-quality, natural ingredients. Track Topic" [ref=f738e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tache-pistachio-milk-1-mtCYP77o
+                    - link "Tache pistachio milk 8.1K Volume +7100% Growth This is a creamy, barista-formulated blend made from pure pistachios, known for its excellent frothing abilities without added oils or fillers. It differentiates itself by offering a rich, nutty flavor and a smooth texture, making it an ideal choice for coffee and tea enthusiasts seeking a plant-based milk alternative. The product primarily targets individuals looking for a dairy-free option that enhances the taste and texture of their beverages, particularly those who appreciate high-quality, natural ingredients. Track Topic" [ref=f738e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tache-pistachio-milk-1-mtCYP77o
+                      - generic [ref=f738e930]:
+                        - generic [ref=f738e931]:
+                          - generic [ref=f738e933]: Tache pistachio milk
+                          - generic [ref=f738e936]:
+                            - generic [ref=f738e937]:
+                              - generic [ref=f738e938]: 8.1K
+                              - generic [ref=f738e939]: Volume
+                            - generic [ref=f738e940]:
+                              - generic [ref=f738e941]: +7100%
+                              - generic [ref=f738e942]: Growth
+                        - generic [ref=f738e946]:
+                          - generic [ref=f738e947]: This is a creamy, barista-formulated blend made from pure pistachios, known for its excellent frothing abilities without added oils or fillers. It differentiates itself by offering a rich, nutty flavor and a smooth texture, making it an ideal choice for coffee and tea enthusiasts seeking a plant-based milk alternative. The product primarily targets individuals looking for a dairy-free option that enhances the taste and texture of their beverages, particularly those who appreciate high-quality, natural ingredients.
+                          - generic [ref=f738e951]: Track Topic
+                  - link "Posture corrector 110K Volume +56% Growth Devices designed to help improve posture by repositioning the back and aligning the spine. They come in various forms, such as braces, sports bras, or electronic devices that use gyroscopes or magnets, and work by increasing awareness of posture and adjusting the shoulders to promote proper alignment. These devices are beneficial for individuals seeking to correct poor posture, alleviate back pain, or improve overall spinal health. Track Topic" [ref=f738e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/posture-corrector-1
+                    - link "Posture corrector 110K Volume +56% Growth Devices designed to help improve posture by repositioning the back and aligning the spine. They come in various forms, such as braces, sports bras, or electronic devices that use gyroscopes or magnets, and work by increasing awareness of posture and adjusting the shoulders to promote proper alignment. These devices are beneficial for individuals seeking to correct poor posture, alleviate back pain, or improve overall spinal health. Track Topic" [ref=f738e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/posture-corrector-1
+                      - generic [ref=f738e955]:
+                        - generic [ref=f738e956]:
+                          - generic [ref=f738e958]: Posture corrector
+                          - generic [ref=f738e961]:
+                            - generic [ref=f738e962]:
+                              - generic [ref=f738e963]: 110K
+                              - generic [ref=f738e964]: Volume
+                            - generic [ref=f738e965]:
+                              - generic [ref=f738e966]: +56%
+                              - generic [ref=f738e967]: Growth
+                        - generic [ref=f738e971]:
+                          - generic [ref=f738e972]: Devices designed to help improve posture by repositioning the back and aligning the spine. They come in various forms, such as braces, sports bras, or electronic devices that use gyroscopes or magnets, and work by increasing awareness of posture and adjusting the shoulders to promote proper alignment. These devices are beneficial for individuals seeking to correct poor posture, alleviate back pain, or improve overall spinal health.
+                          - generic [ref=f738e976]: Track Topic
+                  - link "Bakuchiol eye cream 1.9K Volume +2000% Growth An eye cream formulated with bakuchiol and peptides, aimed at firming the skin, smoothing wrinkles, and hydrating the delicate area around the eyes. It offers a quick-acting solution, typically showing results in about 10 minutes, and is distinguished by its suitability for all skin types. This product is targeted at individuals seeking anti-aging benefits and enhanced skin texture around the eyes. Track Topic" [ref=f738e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bakuchiol-eye-cream-4NqhL3cG
+                    - link "Bakuchiol eye cream 1.9K Volume +2000% Growth An eye cream formulated with bakuchiol and peptides, aimed at firming the skin, smoothing wrinkles, and hydrating the delicate area around the eyes. It offers a quick-acting solution, typically showing results in about 10 minutes, and is distinguished by its suitability for all skin types. This product is targeted at individuals seeking anti-aging benefits and enhanced skin texture around the eyes. Track Topic" [ref=f738e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bakuchiol-eye-cream-4NqhL3cG
+                      - generic [ref=f738e980]:
+                        - generic [ref=f738e981]:
+                          - generic [ref=f738e983]: Bakuchiol eye cream
+                          - generic [ref=f738e986]:
+                            - generic [ref=f738e987]:
+                              - generic [ref=f738e988]: 1.9K
+                              - generic [ref=f738e989]: Volume
+                            - generic [ref=f738e990]:
+                              - generic [ref=f738e991]: +2000%
+                              - generic [ref=f738e992]: Growth
+                        - generic [ref=f738e996]:
+                          - generic [ref=f738e997]: An eye cream formulated with bakuchiol and peptides, aimed at firming the skin, smoothing wrinkles, and hydrating the delicate area around the eyes. It offers a quick-acting solution, typically showing results in about 10 minutes, and is distinguished by its suitability for all skin types. This product is targeted at individuals seeking anti-aging benefits and enhanced skin texture around the eyes.
+                          - generic [ref=f738e1001]: Track Topic
+                - generic [ref=f738e1003]:
+                  - link [ref=f738e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f738e1005]
+                  - link "1" [ref=f738e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?brands=false
+                  - link "2" [ref=f738e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=2&brands=false
+                  - generic [ref=f738e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f738e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=4&brands=false
+                  - link "5" [ref=f738e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=5&brands=false
+                  - link [ref=f738e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=4&brands=false
+                    - img [ref=f738e1013]
+              - contentinfo [ref=f738e1015]:
+                - paragraph [ref=f738e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f737e39]:
+          - list "유용한 링크" [ref=f737e41]:
+            - listitem [ref=f737e42]:
+              - link "쿠키 설정" [ref=f737e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f737e44]:
+              - link "법률 정보" [ref=f737e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f737e46]:
+              - link "문의하기" [ref=f737e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f737e48] [cursor=pointer]
+        - contentinfo [ref=f737e53]:
+          - generic [ref=f737e54]:
+            - generic [ref=f737e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f737e56]
+              - paragraph [ref=f737e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f737e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f737e59]:
+              - generic [ref=f737e60]:
+                - paragraph [ref=f737e61]: Semrush
+                - list [ref=f737e62]:
+                  - listitem [ref=f737e63]:
+                    - link "Semrush One" [ref=f737e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f737e65]:
+                    - link "기능" [ref=f737e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f737e67]:
+                    - link "가격" [ref=f737e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f737e69]:
+                    - link "Semrush 비교" [ref=f737e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f737e71]:
+                    - link "성공사례" [ref=f737e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f737e73]:
+                    - link "통계 자료 및 수치" [ref=f737e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f737e75]:
+                    - link "제휴 프로그램" [ref=f737e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f737e77]:
+                - paragraph [ref=f737e78]: 추가 도구
+                - list [ref=f737e79]:
+                  - listitem [ref=f737e80]:
+                    - link "엔터프라이즈 SEO" [ref=f737e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f737e82]:
+                    - link "엔터프라이즈 AIO" [ref=f737e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f737e84]:
+                    - link "엔터프라이즈 SI" [ref=f737e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f737e86]:
+                    - link "Insights24" [ref=f737e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f737e88]:
+                    - link "Mfour" [ref=f737e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f737e90]:
+                    - link "App Center" [ref=f737e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f737e92]:
+                    - link "상위 웹사이트" [ref=f737e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f737e94]:
+                    - link "무료 도구" [ref=f737e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f737e96]:
+                    - link "Sensor" [ref=f737e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f737e98]:
+                - paragraph [ref=f737e99]: 회사
+                - list [ref=f737e100]:
+                  - listitem [ref=f737e101]:
+                    - link "회사 정보" [ref=f737e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f737e103]:
+                    - link "뉴스" [ref=f737e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f737e105]:
+                    - link "지원 가능 직무" [ref=f737e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f737e107]:
+                    - link "파트너" [ref=f737e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f737e109]:
+                    - link "Semrush Select" [ref=f737e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f737e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f737e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f737e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f737e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f737e115]:
+                    - link "문의하기" [ref=f737e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f737e117]:
+                - generic [ref=f737e118]:
+                  - paragraph [ref=f737e119]: 지원
+                  - list [ref=f737e120]:
+                    - listitem [ref=f737e121]:
+                      - link "지식 베이스" [ref=f737e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f737e123]:
+                      - link "아카데미" [ref=f737e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f737e125]:
+                      - link "Semrush API" [ref=f737e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f737e127]:
+                  - paragraph [ref=f737e128]: 업계 뉴스
+                  - list [ref=f737e129]:
+                    - listitem [ref=f737e130]:
+                      - link "Semrush 블로그" [ref=f737e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f737e132]:
+                      - link "웨비나" [ref=f737e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f737e134]:
+                      - link "앰배서더 프로그램" [ref=f737e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f737e136]:
+              - list [ref=f737e137]:
+                - listitem [ref=f737e138]:
+                  - link "Semrush linkedin" [ref=f737e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f737e140]:
+                  - link "Semrush instagram" [ref=f737e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f737e142]:
+                  - link "Semrush tiktok" [ref=f737e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f737e144]:
+                  - link "Semrush youtube" [ref=f737e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f737e146]:
+                  - link "Semrush facebook" [ref=f737e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f737e148]:
+                  - link "Semrush twitter" [ref=f737e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f737e150]:
+                - link "Adobe" [ref=f737e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f737e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f737e154]:
+              - listitem [ref=f737e155]:
+                - link "개인정보처리방침" [ref=f737e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f737e157]:
+                - link "서비스 약관" [ref=f737e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f737e159]:
+                - link "쿠키 설정" [ref=f737e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f737e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f737e164]:
+    
+  - button "Open Intercom Messenger" [ref=f737e165] [cursor=pointer]:
+    - img [ref=f737e167]
+    - generic:
+      - img

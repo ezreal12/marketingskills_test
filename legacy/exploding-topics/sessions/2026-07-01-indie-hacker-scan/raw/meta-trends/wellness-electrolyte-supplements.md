@@ -1,0 +1,383 @@
+- generic [ref=f1846e1]:
+  - generic [ref=f1846e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1846e4]
+    - generic [ref=f1846e5]:
+      - main [ref=f1846e6]:
+        - generic [ref=f1846e8]:
+          - generic [ref=f1846e10]:
+            - generic [ref=f1846e11]:
+              - link "Go to Semrush home" [ref=f1846e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1846e13]
+              - navigation [ref=f1846e15]:
+                - link "My apps" [ref=f1846e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1846e18]: My apps
+                - link "Store" [ref=f1846e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1846e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1846e22]:
+              - link "Exploding Topics" [ref=f1846e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1846e25]: Exploding Topics
+            - generic [ref=f1846e26]:
+              - link "User manual" [ref=f1846e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1846e28]:
+                  - img
+                  - generic [ref=f1846e29]: User manual
+              - button "Send feedback" [ref=f1846e30] [cursor=pointer]:
+                - generic [ref=f1846e31]:
+                  - img
+                  - generic [ref=f1846e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1846e33] [cursor=pointer]:
+                - img [ref=f1846e35]
+          - iframe [active] [ref=f1846e38]:
+            - generic [ref=f1847e2631]:
+              - generic [ref=f1847e2632]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1847e2633]:
+                  - link [ref=f1847e2634] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1847e2635]
+                  - link "Dashboard" [ref=f1847e2653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1847e2655]
+                    - generic [ref=f1847e2659]: Dashboard
+                  - link "Trend Tracking" [ref=f1847e2660] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1847e2662]
+                    - generic [ref=f1847e2670]: Trend Tracking
+                  - link "Trends Database" [ref=f1847e2671] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1847e2673]
+                    - generic [ref=f1847e2678]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1847e2679] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1847e2681]
+                    - generic [ref=f1847e2685]: TikTok Insights
+                    - generic [ref=f1847e2686]: BETA
+                  - link "Trend Analysis" [ref=f1847e2687] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1847e2689]
+                    - generic [ref=f1847e2693]: Trend Analysis
+                  - link "Trending Startups" [ref=f1847e2694] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1847e2696]
+                    - generic [ref=f1847e2699]: Trending Startups
+                  - link "Trending Products" [ref=f1847e2700] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1847e2702]
+                    - generic [ref=f1847e2709]: Trending Products
+                  - link "Meta Trends" [ref=f1847e2710] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1847e2712]
+                    - generic [ref=f1847e2716]: Meta Trends
+                    - img [ref=f1847e2717]
+                  - link "Reports Library" [ref=f1847e2719] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1847e2721]
+                    - generic [ref=f1847e2728]: Reports Library
+                  - link "API Access" [ref=f1847e2729] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1847e2731]
+                    - generic [ref=f1847e2735]: API Access
+              - generic [ref=f1847e2736]:
+                - generic [ref=f1847e2737]:
+                  - link "All Meta Trends" [ref=f1847e2738] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                  - generic [ref=f1847e2739]: /
+                  - generic [ref=f1847e2740]: Electrolyte Supplements
+                - generic [ref=f1847e2741]:
+                  - text: Electrolyte Supplements
+                  - generic [ref=f1847e2742]:
+                    - generic [ref=f1847e2747]:
+                      - generic [ref=f1847e2748]: Inner Ring
+                      - img [ref=f1847e2750]
+                    - generic [ref=f1847e2753]:
+                      - generic [ref=f1847e2754]: Outer Ring
+                      - img [ref=f1847e2756]
+                - generic [ref=f1847e2758]:
+                  - generic [ref=f1847e2759]:
+                    - generic [ref=f1847e2760]:
+                      - generic [ref=f1847e2762]: Background & Analysis
+                      - generic [ref=f1847e2763]:
+                        - paragraph [ref=f1847e2764]: Electrolyte supplements contain sodium, potassium, magnesium, and a few other minerals that are vital to the body.
+                        - paragraph [ref=f1847e2765]: These minerals are lost when the body sweats excessively. For many years, the typical consumers of electrolyte supplements were athletes, outdoor laborers, and others who exerted themselves.
+                        - paragraph [ref=f1847e2766]: But in recent months, the popularity of electrolyte supplements has exploded.
+                        - paragraph [ref=f1847e2767]: Products in this category are now being marketed to average consumers as a way to avoid dehydration and improve their health.
+                        - paragraph [ref=f1847e2768]: "On TikTok, 67M posts are marked with #electrolytesdrink."
+                        - paragraph [ref=f1847e2769]: In one specific example, consumers in the Indianapolis metro area purchased approximately 248K units of electrolyte powder in 2019. In 2023, that number had jumped to 695K units.
+                        - paragraph [ref=f1847e2770]: According to data from NIQ, unit sales of hydration supplements were up 51% YoY in October 2023. Electrolyte supplements were also up 30% YoY.
+                        - paragraph [ref=f1847e2771]: Overall, the global market for electrolyte mixes is set to top $40B by the end of 2024, a 10% increase over 2023.
+                      - button "Read More" [ref=f1847e2772] [cursor=pointer]:
+                        - generic [ref=f1847e2773]: Read More
+                        - img [ref=f1847e2775]
+                    - generic [ref=f1847e2778]:
+                      - generic [ref=f1847e2780]: Related Meta Trends
+                      - generic [ref=f1847e2781]:
+                        - generic [ref=f1847e2782]:
+                          - link "Physical Product Long Tail" [ref=f1847e2783] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/physical-product-long-tail
+                            - heading "Physical Product Long Tail" [level=4] [ref=f1847e2784]
+                          - link "View Trend" [ref=f1847e2785] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/physical-product-long-tail
+                            - generic [ref=f1847e2786]: View Trend
+                            - img [ref=f1847e2787]
+                        - generic [ref=f1847e2789]:
+                          - link "DTC Self-Care Products" [ref=f1847e2790] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-Self-Care-Products
+                            - heading "DTC Self-Care Products" [level=4] [ref=f1847e2791]
+                          - link "View Trend" [ref=f1847e2792] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-Self-Care-Products
+                            - generic [ref=f1847e2793]: View Trend
+                            - img [ref=f1847e2794]
+                        - generic [ref=f1847e2796]:
+                          - link "TikTok-First Products" [ref=f1847e2797] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-Products
+                            - heading "TikTok-First Products" [level=4] [ref=f1847e2798]
+                          - link "View Trend" [ref=f1847e2799] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-Products
+                            - generic [ref=f1847e2800]: View Trend
+                            - img [ref=f1847e2801]
+                        - generic [ref=f1847e2803]:
+                          - link "Functional Beverages" [ref=f1847e2804] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/functional-beverages
+                            - heading "Functional Beverages" [level=4] [ref=f1847e2805]
+                          - link "View Trend" [ref=f1847e2806] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/functional-beverages
+                            - generic [ref=f1847e2807]: View Trend
+                            - img [ref=f1847e2808]
+                        - generic [ref=f1847e2810]:
+                          - link "Premium Snacks" [ref=f1847e2811] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/premium-snacks
+                            - heading "Premium Snacks" [level=4] [ref=f1847e2812]
+                          - link "View Trend" [ref=f1847e2813] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/premium-snacks
+                            - generic [ref=f1847e2814]: View Trend
+                            - img [ref=f1847e2815]
+                        - generic [ref=f1847e2817]:
+                          - link "Mushrooms Everywhere" [ref=f1847e2818] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mushrooms-everywhere
+                            - heading "Mushrooms Everywhere" [level=4] [ref=f1847e2819]
+                          - link "View Trend" [ref=f1847e2820] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mushrooms-everywhere
+                            - generic [ref=f1847e2821]: View Trend
+                            - img [ref=f1847e2822]
+                        - generic [ref=f1847e2824]:
+                          - link "Coffee Alternatives" [ref=f1847e2825] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/coffee-alternatives
+                            - heading "Coffee Alternatives" [level=4] [ref=f1847e2826]
+                          - link "View Trend" [ref=f1847e2827] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/coffee-alternatives
+                            - generic [ref=f1847e2828]: View Trend
+                            - img [ref=f1847e2829]
+                        - generic [ref=f1847e2831]:
+                          - link "Focus Supplements" [ref=f1847e2832] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/focus-supplements
+                            - heading "Focus Supplements" [level=4] [ref=f1847e2833]
+                          - link "View Trend" [ref=f1847e2834] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/focus-supplements
+                            - generic [ref=f1847e2835]: View Trend
+                            - img [ref=f1847e2836]
+                        - generic [ref=f1847e2838]:
+                          - link "Non-alcoholic alcohol" [ref=f1847e2839] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Non-alcoholic-alcohol
+                            - heading "Non-alcoholic alcohol" [level=4] [ref=f1847e2840]
+                          - link "View Trend" [ref=f1847e2841] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Non-alcoholic-alcohol
+                            - generic [ref=f1847e2842]: View Trend
+                            - img [ref=f1847e2843]
+                  - generic [ref=f1847e2847]:
+                    - img
+                    - generic [ref=f1847e2848]:
+                      - generic [ref=f1847e2849]: Electrolyte Supplements
+                      - generic [ref=f1847e2850]:
+                        - generic [ref=f1847e2852] [cursor=pointer]: Electrolyte mix
+                        - generic [ref=f1847e2854] [cursor=pointer]: Transparent Labs
+                        - generic [ref=f1847e2856] [cursor=pointer]: Electrolyte gummies
+                        - generic [ref=f1847e2858] [cursor=pointer]: Sugar free electrolytes
+                        - generic [ref=f1847e2860] [cursor=pointer]: LMNT
+                        - generic [ref=f1847e2862] [cursor=pointer]: Hydration drops
+                        - generic [ref=f1847e2864] [cursor=pointer]: Electrolyte powder
+                        - generic [ref=f1847e2866] [cursor=pointer]: Liquid iv
+                      - generic [ref=f1847e2867]:
+                        - generic [ref=f1847e2869] [cursor=pointer]: Taste salud
+                        - generic [ref=f1847e2871] [cursor=pointer]: Creatine gummies
+                        - generic [ref=f1847e2873] [cursor=pointer]: Clean simple eats
+                        - generic [ref=f1847e2875] [cursor=pointer]: Just Ingredients
+                        - generic [ref=f1847e2877] [cursor=pointer]: Kiala nutrition
+                        - generic [ref=f1847e2879] [cursor=pointer]: Gorilla mind
+                        - generic [ref=f1847e2881] [cursor=pointer]: Hmb supplement
+              - contentinfo [ref=f1847e2882]:
+                - paragraph [ref=f1847e2883]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1846e39]:
+          - list "유용한 링크" [ref=f1846e41]:
+            - listitem [ref=f1846e42]:
+              - link "쿠키 설정" [ref=f1846e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1846e44]:
+              - link "법률 정보" [ref=f1846e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1846e46]:
+              - link "문의하기" [ref=f1846e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1846e48] [cursor=pointer]
+        - contentinfo [ref=f1846e53]:
+          - generic [ref=f1846e54]:
+            - generic [ref=f1846e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1846e56]
+              - paragraph [ref=f1846e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1846e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1846e59]:
+              - generic [ref=f1846e60]:
+                - paragraph [ref=f1846e61]: Semrush
+                - list [ref=f1846e62]:
+                  - listitem [ref=f1846e63]:
+                    - link "Semrush One" [ref=f1846e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1846e65]:
+                    - link "기능" [ref=f1846e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1846e67]:
+                    - link "가격" [ref=f1846e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1846e69]:
+                    - link "Semrush 비교" [ref=f1846e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1846e71]:
+                    - link "성공사례" [ref=f1846e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1846e73]:
+                    - link "통계 자료 및 수치" [ref=f1846e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1846e75]:
+                    - link "제휴 프로그램" [ref=f1846e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1846e77]:
+                - paragraph [ref=f1846e78]: 추가 도구
+                - list [ref=f1846e79]:
+                  - listitem [ref=f1846e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1846e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1846e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1846e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1846e84]:
+                    - link "엔터프라이즈 SI" [ref=f1846e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1846e86]:
+                    - link "Insights24" [ref=f1846e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1846e88]:
+                    - link "Mfour" [ref=f1846e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1846e90]:
+                    - link "App Center" [ref=f1846e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1846e92]:
+                    - link "상위 웹사이트" [ref=f1846e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1846e94]:
+                    - link "무료 도구" [ref=f1846e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1846e96]:
+                    - link "Sensor" [ref=f1846e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1846e98]:
+                - paragraph [ref=f1846e99]: 회사
+                - list [ref=f1846e100]:
+                  - listitem [ref=f1846e101]:
+                    - link "회사 정보" [ref=f1846e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1846e103]:
+                    - link "뉴스" [ref=f1846e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1846e105]:
+                    - link "지원 가능 직무" [ref=f1846e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1846e107]:
+                    - link "파트너" [ref=f1846e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1846e109]:
+                    - link "Semrush Select" [ref=f1846e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1846e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1846e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1846e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1846e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1846e115]:
+                    - link "문의하기" [ref=f1846e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1846e117]:
+                - generic [ref=f1846e118]:
+                  - paragraph [ref=f1846e119]: 지원
+                  - list [ref=f1846e120]:
+                    - listitem [ref=f1846e121]:
+                      - link "지식 베이스" [ref=f1846e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1846e123]:
+                      - link "아카데미" [ref=f1846e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1846e125]:
+                      - link "Semrush API" [ref=f1846e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1846e127]:
+                  - paragraph [ref=f1846e128]: 업계 뉴스
+                  - list [ref=f1846e129]:
+                    - listitem [ref=f1846e130]:
+                      - link "Semrush 블로그" [ref=f1846e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1846e132]:
+                      - link "웨비나" [ref=f1846e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1846e134]:
+                      - link "앰배서더 프로그램" [ref=f1846e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1846e136]:
+              - list [ref=f1846e137]:
+                - listitem [ref=f1846e138]:
+                  - link "Semrush linkedin" [ref=f1846e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1846e140]:
+                  - link "Semrush instagram" [ref=f1846e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1846e142]:
+                  - link "Semrush tiktok" [ref=f1846e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1846e144]:
+                  - link "Semrush youtube" [ref=f1846e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1846e146]:
+                  - link "Semrush facebook" [ref=f1846e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1846e148]:
+                  - link "Semrush twitter" [ref=f1846e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1846e150]:
+                - link "Adobe" [ref=f1846e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1846e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1846e154]:
+              - listitem [ref=f1846e155]:
+                - link "개인정보처리방침" [ref=f1846e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1846e157]:
+                - link "서비스 약관" [ref=f1846e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1846e159]:
+                - link "쿠키 설정" [ref=f1846e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1846e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1846e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1846e165] [cursor=pointer]:
+    - img [ref=f1846e167]
+    - generic:
+      - img

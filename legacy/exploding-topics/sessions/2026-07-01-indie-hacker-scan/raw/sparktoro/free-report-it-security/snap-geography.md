@@ -1,0 +1,228 @@
+- generic [active] [ref=f92e1]:
+  - generic [ref=f92e2]:
+    - main [ref=f92e3]:
+      - generic [ref=f92e8]:
+        - navigation [ref=f92e12]:
+          - link [ref=f92e13] [cursor=pointer]:
+            - /url: /
+            - img [ref=f92e14]
+          - list [ref=f92e22]:
+            - listitem [ref=f92e23]:
+              - link "Audience Research" [ref=f92e24] [cursor=pointer]:
+                - /url: /product/audience/new
+                - img [ref=f92e25]
+                - text: Audience Research
+            - listitem [ref=f92e27]:
+              - link "Lists" [ref=f92e28] [cursor=pointer]:
+                - /url: /product/lists
+                - img [ref=f92e29]
+                - text: Lists
+            - listitem [ref=f92e31]:
+              - link "Projects" [ref=f92e32] [cursor=pointer]:
+                - /url: /product/projects
+                - img [ref=f92e33]
+                - text: Projects
+            - listitem [ref=f92e35]:
+              - link "Help Hub" [ref=f92e36] [cursor=pointer]:
+                - /url: /product/hub
+                - img [ref=f92e37]
+                - text: Help Hub
+          - generic [ref=f92e42] [cursor=pointer]: S
+        - generic [ref=f92e45]:
+          - generic [ref=f92e48]:
+            - generic [ref=f92e49]:
+              - heading "Audience Research" [level=2] [ref=f92e50]
+              - button "Canadian enterprise IT network security professionals" [ref=f92e140] [cursor=pointer]:
+                - text: Canadian enterprise IT network security professionals
+                - img [ref=f92e55]
+            - link "Create New Report" [ref=f92e58] [cursor=pointer]:
+              - /url: /product/audience/new
+          - tablist [ref=f92e143]:
+            - listitem [ref=f92e144]:
+              - link "Overview" [ref=f92e145] [cursor=pointer]:
+                - /url: /product/report/551634c45962/overview
+                - generic [ref=f92e146]: Overview
+            - listitem [ref=f92e147]:
+              - generic [ref=f92e148] [cursor=pointer]: Demographics
+            - listitem [ref=f92e149]:
+              - generic [ref=f92e150] [cursor=pointer]: Platforms
+            - listitem [ref=f92e151]:
+              - generic [ref=f92e152] [cursor=pointer]: Websites
+            - listitem [ref=f92e153]:
+              - generic [ref=f92e154] [cursor=pointer]: YouTube & Podcasts
+            - listitem [ref=f92e155]:
+              - generic [ref=f92e156] [cursor=pointer]: Keywords & Prompts
+            - listitem [ref=f92e157]:
+              - generic [ref=f92e158] [cursor=pointer]: Social Accounts
+            - listitem [ref=f92e159]:
+              - link "Take Action" [ref=f92e160] [cursor=pointer]:
+                - /url: /product/report/551634c45962/take-action
+                - generic [ref=f92e161]: Take Action
+          - generic [ref=f92e166]:
+            - heading "Geography" [level=2] [ref=f92e168]
+            - generic [ref=f92e170] [cursor=pointer]: Export Demographic Data
+            - generic [ref=f92e174]:
+              - text:    
+              - generic [ref=f92e176]:
+                - generic [ref=f92e179]:
+                  - generic [ref=f92e180]:
+                    - text: Province Distribution
+                    - button "" [ref=f92e182] [cursor=pointer]:
+                      - generic [ref=f92e183]: 
+                      - text: 
+                  - generic [ref=f92e184]:
+                    - generic [ref=f92e186]:
+                      - generic:
+                        - img [ref=f92e187]:
+                          - generic [ref=f92e188]: 0%
+                          - generic [ref=f92e189]: 10%
+                          - generic [ref=f92e190]: 20%
+                          - generic [ref=f92e191]: 30%
+                          - generic [ref=f92e192]: 40%
+                          - generic [ref=f92e193]: 50%
+                          - generic [ref=f92e194]: 60%
+                          - generic [ref=f92e195]: Prince Edward Island
+                          - generic [ref=f92e196]: Newfoundland And Labrador
+                          - generic [ref=f92e197]: New Brunswick
+                          - generic [ref=f92e198]: Saskatchewan
+                          - generic [ref=f92e199]: Nova Scotia
+                          - generic [ref=f92e200]: Manitoba
+                          - generic [ref=f92e201]: Alberta
+                          - generic [ref=f92e202]: Quebec
+                          - generic [ref=f92e203]: British Columbia
+                          - generic [ref=f92e204]: Ontario
+                          - generic [ref=f92e205]: 0.22%
+                          - generic [ref=f92e206]: 0.84%
+                          - generic [ref=f92e207]: 1.26%
+                          - generic [ref=f92e208]: 1.72%
+                          - generic [ref=f92e209]: 2.3%
+                          - generic [ref=f92e210]: 2.44%
+                          - generic [ref=f92e211]: 10.3%
+                          - generic [ref=f92e212]: 10.34%
+                          - generic [ref=f92e213]: 10.98%
+                          - generic [ref=f92e214]: 52.74%
+                        - generic:
+                          - img
+                    - link "Show More" [ref=f92e217] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f92e220]:
+                  - generic [ref=f92e221]:
+                    - text: City Distribution
+                    - button "" [ref=f92e223] [cursor=pointer]:
+                      - generic [ref=f92e224]: 
+                      - text: 
+                  - generic [ref=f92e225]:
+                    - generic [ref=f92e227]:
+                      - generic:
+                        - img [ref=f92e228]:
+                          - generic [ref=f92e229]: 0%
+                          - generic [ref=f92e230]: 5%
+                          - generic [ref=f92e231]: 10%
+                          - generic [ref=f92e232]: 15%
+                          - generic [ref=f92e233]: 20%
+                          - generic [ref=f92e234]: 25%
+                          - generic [ref=f92e235]: Kitchener
+                          - generic [ref=f92e236]: Halifax
+                          - generic [ref=f92e237]: Mississauga
+                          - generic [ref=f92e238]: Winnipeg
+                          - generic [ref=f92e239]: Edmonton
+                          - generic [ref=f92e240]: Vancouver
+                          - generic [ref=f92e241]: Calgary
+                          - generic [ref=f92e242]: Montreal
+                          - generic [ref=f92e243]: Ottawa
+                          - generic [ref=f92e244]: Toronto
+                          - generic [ref=f92e245]: 1.44%
+                          - generic [ref=f92e246]: 1.68%
+                          - generic [ref=f92e247]: 2.08%
+                          - generic [ref=f92e248]: 2.22%
+                          - generic [ref=f92e249]: 2.84%
+                          - generic [ref=f92e250]: 5.92%
+                          - generic [ref=f92e251]: 6.04%
+                          - generic [ref=f92e252]: 7.88%
+                          - generic [ref=f92e253]: 8.92%
+                          - generic [ref=f92e254]: 21.2%
+                        - generic:
+                          - img
+                    - link "Show More" [ref=f92e257] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f92e260]:
+                  - generic [ref=f92e261]:
+                    - text: Country Distribution
+                    - button "" [ref=f92e263] [cursor=pointer]:
+                      - generic [ref=f92e264]: 
+                      - text: 
+                  - generic [ref=f92e267]:
+                    - generic:
+                      - img [ref=f92e268]:
+                        - generic [ref=f92e269]: 0%
+                        - generic [ref=f92e270]: 10%
+                        - generic [ref=f92e271]: 20%
+                        - generic [ref=f92e272]: 30%
+                        - generic [ref=f92e273]: 40%
+                        - generic [ref=f92e274]: 50%
+                        - generic [ref=f92e275]: 60%
+                        - generic [ref=f92e276]: 70%
+                        - generic [ref=f92e277]: 80%
+                        - generic [ref=f92e278]: 90%
+                        - generic [ref=f92e279]: 100%
+                        - generic [ref=f92e280]: Canada
+                        - generic [ref=f92e281]: 100%
+                      - generic:
+                        - img
+              - text:                        
+    - generic [ref=f92e90]:
+      - img "SparkToro Logo" [ref=f92e94]
+      - generic [ref=f92e95]:
+        - generic [ref=f92e96]:
+          - generic [ref=f92e97]: Get in touch with SparkToro
+          - paragraph [ref=f92e98]: "Got questions, want to collaborate, or have feedback? Drop us a line:"
+          - generic [ref=f92e99]: support@sparktoro.com
+        - generic [ref=f92e101]:
+          - list [ref=f92e103]:
+            - listitem [ref=f92e104]:
+              - link "Support" [ref=f92e105] [cursor=pointer]:
+                - /url: /support/
+            - listitem [ref=f92e106]:
+              - link "Resources" [ref=f92e107] [cursor=pointer]:
+                - /url: /resources
+            - listitem [ref=f92e108]:
+              - link "Blog" [ref=f92e109] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=f92e110]:
+              - link "RSS" [ref=f92e111] [cursor=pointer]:
+                - /url: https://sparktoro.com/blog/feed/
+          - list [ref=f92e113]:
+            - listitem [ref=f92e114]:
+              - link "Privacy Policy" [ref=f92e115] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=f92e116]:
+              - link "Terms of Service" [ref=f92e117] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=f92e118]:
+              - link "Do Not Sell My Personal Information" [ref=f92e119] [cursor=pointer]:
+                - /url: /policies/do-not-sell
+            - listitem [ref=f92e120]:
+              - link "CA Privacy Rights" [ref=f92e121] [cursor=pointer]:
+                - /url: /policies/privacy#california-privacy-rights
+          - list [ref=f92e123]:
+            - listitem [ref=f92e124]: Follow Us
+            - listitem [ref=f92e125]:
+              - link "LinkedIn" [ref=f92e126] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sparktoro
+            - listitem [ref=f92e127]:
+              - link "Threads" [ref=f92e128] [cursor=pointer]:
+                - /url: https://www.threads.net/@sparktorohq
+            - listitem [ref=f92e129]:
+              - link "Instagram" [ref=f92e130] [cursor=pointer]:
+                - /url: https://instagram.com/sparktorohq
+            - listitem [ref=f92e131]:
+              - link "Facebook" [ref=f92e132] [cursor=pointer]:
+                - /url: https://facebook.com/sparktoro
+            - listitem [ref=f92e133]:
+              - link "Twitter" [ref=f92e134] [cursor=pointer]:
+                - /url: https://twitter.com/sparktoro
+            - listitem [ref=f92e135]:
+              - link "Mastodon" [ref=f92e136] [cursor=pointer]:
+                - /url: https://mastodon.social/@SparkToro
+      - paragraph [ref=f92e139]: © 2026 SparkToro. All rights reserved.
+  - img [ref=f92e282]

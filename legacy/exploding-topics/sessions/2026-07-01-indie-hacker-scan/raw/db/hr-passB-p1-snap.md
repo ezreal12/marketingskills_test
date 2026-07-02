@@ -1,0 +1,811 @@
+- generic [active] [ref=f1146e1]:
+  - generic [ref=f1146e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1146e4]
+    - generic [ref=f1146e5]:
+      - main [ref=f1146e6]:
+        - generic [ref=f1146e8]:
+          - generic [ref=f1146e10]:
+            - generic [ref=f1146e11]:
+              - link "Go to Semrush home" [ref=f1146e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1146e13]
+              - navigation [ref=f1146e15]:
+                - link "My apps" [ref=f1146e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1146e18]: My apps
+                - link "Store" [ref=f1146e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1146e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1146e22]:
+              - link "Exploding Topics" [ref=f1146e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1146e25]: Exploding Topics
+            - generic [ref=f1146e26]:
+              - link "User manual" [ref=f1146e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1146e28]:
+                  - img
+                  - generic [ref=f1146e29]: User manual
+              - button "Send feedback" [ref=f1146e30] [cursor=pointer]:
+                - generic [ref=f1146e31]:
+                  - img
+                  - generic [ref=f1146e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1146e33] [cursor=pointer]:
+                - img [ref=f1146e35]
+          - iframe [ref=f1146e38]:
+            - generic [ref=f1147e81]:
+              - generic [ref=f1147e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1147e83]:
+                  - link [ref=f1147e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1147e85]
+                  - link "Dashboard" [ref=f1147e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1147e105]
+                    - generic [ref=f1147e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1147e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1147e112]
+                    - generic [ref=f1147e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1147e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1147e123]
+                    - generic [ref=f1147e128]: Trends Database
+                    - img [ref=f1147e129]
+                  - link "TikTok Insights BETA" [ref=f1147e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1147e133]
+                    - generic [ref=f1147e137]: TikTok Insights
+                    - generic [ref=f1147e138]: BETA
+                  - link "Trend Analysis" [ref=f1147e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1147e141]
+                    - generic [ref=f1147e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1147e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1147e148]
+                    - generic [ref=f1147e151]: Trending Startups
+                  - link "Trending Products" [ref=f1147e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1147e154]
+                    - generic [ref=f1147e161]: Trending Products
+                  - link "Meta Trends" [ref=f1147e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1147e164]
+                    - generic [ref=f1147e168]: Meta Trends
+                  - link "Reports Library" [ref=f1147e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1147e171]
+                    - generic [ref=f1147e178]: Reports Library
+                  - link "API Access" [ref=f1147e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1147e181]
+                    - generic [ref=f1147e185]: API Access
+              - generic [ref=f1147e186]:
+                - generic [ref=f1147e187]:
+                  - link "Database" [ref=f1147e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1147e189]: /
+                  - generic [ref=f1147e190]: Human Resources
+                - generic [ref=f1147e191]:
+                  - generic [ref=f1147e192]: Human Resources Topics
+                  - button "Export Trend Data to CSV" [ref=f1147e194] [cursor=pointer]:
+                    - img [ref=f1147e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1147e199]:
+                  - generic [ref=f1147e200]:
+                    - generic [ref=f1147e201]: Sort By
+                    - generic [ref=f1147e206] [cursor=pointer]:
+                      - generic [ref=f1147e207]: Discovered Date
+                      - img [ref=f1147e208]
+                  - generic [ref=f1147e210]:
+                    - generic [ref=f1147e211]: Timeframe
+                    - generic [ref=f1147e216] [cursor=pointer]:
+                      - generic [ref=f1147e217]: 5 years
+                      - img [ref=f1147e218]
+                  - generic [ref=f1147e220]:
+                    - generic [ref=f1147e221]: Growth
+                    - generic [ref=f1147e226] [cursor=pointer]:
+                      - generic [ref=f1147e227]: regular
+                      - img [ref=f1147e228]
+                  - generic [ref=f1147e230]:
+                    - generic [ref=f1147e231]: Type
+                    - generic [ref=f1147e236] [cursor=pointer]:
+                      - generic [ref=f1147e237]: non-brands
+                      - img [ref=f1147e238]
+                  - generic [ref=f1147e240]:
+                    - generic [ref=f1147e241]: Volatility
+                    - generic [ref=f1147e246] [cursor=pointer]:
+                      - generic [ref=f1147e247]: Volatile + Stable
+                      - img [ref=f1147e248]
+                - generic [ref=f1147e251]:
+                  - link "Ai interview practice 5.4K Volume +6200% Growth AI interview practice involves utilizing artificial intelligence tools to simulate job interviews, offering candidates a platform to practice and refine their interview skills. These tools provide personalized feedback and insights, helping users to improve their responses and build confidence in a realistic interview setting. AI interview practice is particularly beneficial for job seekers looking to enhance their interview performance and increase their chances of securing employment. Track Topic" [ref=f1147e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-interview-practice-2S8vwxvv
+                    - link "Ai interview practice 5.4K Volume +6200% Growth AI interview practice involves utilizing artificial intelligence tools to simulate job interviews, offering candidates a platform to practice and refine their interview skills. These tools provide personalized feedback and insights, helping users to improve their responses and build confidence in a realistic interview setting. AI interview practice is particularly beneficial for job seekers looking to enhance their interview performance and increase their chances of securing employment. Track Topic" [ref=f1147e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-interview-practice-2S8vwxvv
+                      - generic [ref=f1147e255]:
+                        - generic [ref=f1147e256]:
+                          - generic [ref=f1147e258]: Ai interview practice
+                          - generic [ref=f1147e261]:
+                            - generic [ref=f1147e262]:
+                              - generic [ref=f1147e263]: 5.4K
+                              - generic [ref=f1147e264]: Volume
+                            - generic [ref=f1147e265]:
+                              - generic [ref=f1147e266]: +6200%
+                              - generic [ref=f1147e267]: Growth
+                        - generic [ref=f1147e271]:
+                          - generic [ref=f1147e272]: AI interview practice involves utilizing artificial intelligence tools to simulate job interviews, offering candidates a platform to practice and refine their interview skills. These tools provide personalized feedback and insights, helping users to improve their responses and build confidence in a realistic interview setting. AI interview practice is particularly beneficial for job seekers looking to enhance their interview performance and increase their chances of securing employment.
+                          - generic [ref=f1147e276]: Track Topic
+                  - link "Early wage access 720 Volume +300% Growth Financial service that allows employees to access a portion of their earned wages before their regular payday. It helps employees manage cash flow and avoid high-interest debt options, typically without charging interest but may include a small transaction fee. EWA services are often integrated with payroll systems and may include additional financial wellness tools, primarily benefiting employees who need immediate access to their earnings for financial stability. Track Topic" [ref=f1147e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/early-wage-access-1
+                    - link "Early wage access 720 Volume +300% Growth Financial service that allows employees to access a portion of their earned wages before their regular payday. It helps employees manage cash flow and avoid high-interest debt options, typically without charging interest but may include a small transaction fee. EWA services are often integrated with payroll systems and may include additional financial wellness tools, primarily benefiting employees who need immediate access to their earnings for financial stability. Track Topic" [ref=f1147e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/early-wage-access-1
+                      - generic [ref=f1147e280]:
+                        - generic [ref=f1147e281]:
+                          - generic [ref=f1147e283]: Early wage access
+                          - generic [ref=f1147e286]:
+                            - generic [ref=f1147e287]:
+                              - generic [ref=f1147e288]: "720"
+                              - generic [ref=f1147e289]: Volume
+                            - generic [ref=f1147e290]:
+                              - generic [ref=f1147e291]: +300%
+                              - generic [ref=f1147e292]: Growth
+                        - generic [ref=f1147e296]:
+                          - generic [ref=f1147e297]: Financial service that allows employees to access a portion of their earned wages before their regular payday. It helps employees manage cash flow and avoid high-interest debt options, typically without charging interest but may include a small transaction fee. EWA services are often integrated with payroll systems and may include additional financial wellness tools, primarily benefiting employees who need immediate access to their earnings for financial stability.
+                          - generic [ref=f1147e301]: Track Topic
+                  - link "Medical coding 18.1K Volume +69% Growth The process of transforming descriptions of medical diagnoses and procedures into universal medical code numbers. Medical coding ensures accurate billing and record-keeping by converting medical record documentation into standardized codes, such as ICD, CPT, and HCPCS. This practice is essential for healthcare providers, insurance companies, and regulatory agencies to maintain accurate records and facilitate proper reimbursement. Track Topic" [ref=f1147e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/medical-coding
+                    - link "Medical coding 18.1K Volume +69% Growth The process of transforming descriptions of medical diagnoses and procedures into universal medical code numbers. Medical coding ensures accurate billing and record-keeping by converting medical record documentation into standardized codes, such as ICD, CPT, and HCPCS. This practice is essential for healthcare providers, insurance companies, and regulatory agencies to maintain accurate records and facilitate proper reimbursement. Track Topic" [ref=f1147e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/medical-coding
+                      - generic [ref=f1147e305]:
+                        - generic [ref=f1147e306]:
+                          - generic [ref=f1147e308]: Medical coding
+                          - generic [ref=f1147e311]:
+                            - generic [ref=f1147e312]:
+                              - generic [ref=f1147e313]: 18.1K
+                              - generic [ref=f1147e314]: Volume
+                            - generic [ref=f1147e315]:
+                              - generic [ref=f1147e316]: +69%
+                              - generic [ref=f1147e317]: Growth
+                        - generic [ref=f1147e321]:
+                          - generic [ref=f1147e322]: The process of transforming descriptions of medical diagnoses and procedures into universal medical code numbers. Medical coding ensures accurate billing and record-keeping by converting medical record documentation into standardized codes, such as ICD, CPT, and HCPCS. This practice is essential for healthcare providers, insurance companies, and regulatory agencies to maintain accurate records and facilitate proper reimbursement.
+                          - generic [ref=f1147e326]: Track Topic
+                  - link "Human resources management 201K Volume +42% Growth Strategic approach to the effective management of people in an organization to help the business gain a competitive advantage. It encompasses various functions such as recruitment, training, performance management, compensation, employee relations, compliance, and health and safety, all aimed at maximizing employee performance. Human resources management primarily benefits organizations seeking to optimize their workforce and achieve strategic objectives. Track Topic" [ref=f1147e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/human-resources-management
+                    - link "Human resources management 201K Volume +42% Growth Strategic approach to the effective management of people in an organization to help the business gain a competitive advantage. It encompasses various functions such as recruitment, training, performance management, compensation, employee relations, compliance, and health and safety, all aimed at maximizing employee performance. Human resources management primarily benefits organizations seeking to optimize their workforce and achieve strategic objectives. Track Topic" [ref=f1147e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/human-resources-management
+                      - generic [ref=f1147e330]:
+                        - generic [ref=f1147e331]:
+                          - generic [ref=f1147e333]: Human resources management
+                          - generic [ref=f1147e336]:
+                            - generic [ref=f1147e337]:
+                              - generic [ref=f1147e338]: 201K
+                              - generic [ref=f1147e339]: Volume
+                            - generic [ref=f1147e340]:
+                              - generic [ref=f1147e341]: +42%
+                              - generic [ref=f1147e342]: Growth
+                        - generic [ref=f1147e346]:
+                          - generic [ref=f1147e347]: Strategic approach to the effective management of people in an organization to help the business gain a competitive advantage. It encompasses various functions such as recruitment, training, performance management, compensation, employee relations, compliance, and health and safety, all aimed at maximizing employee performance. Human resources management primarily benefits organizations seeking to optimize their workforce and achieve strategic objectives.
+                          - generic [ref=f1147e351]: Track Topic
+                  - link "Stonewalling 60.5K Volume +89% Growth Refusal to communicate or cooperate, occurring in contexts such as relationships, politics, and negotiations. In relationships, it involves one partner withdrawing from interaction, leading to emotional distress, while in politics and negotiations, it involves delaying or obstructing progress by avoiding questions or meaningful dialogue, often creating deadlock. This behavior can be reinforced by body language and is detrimental to effective communication and resolution. Track Topic" [ref=f1147e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stonewalling-1
+                    - link "Stonewalling 60.5K Volume +89% Growth Refusal to communicate or cooperate, occurring in contexts such as relationships, politics, and negotiations. In relationships, it involves one partner withdrawing from interaction, leading to emotional distress, while in politics and negotiations, it involves delaying or obstructing progress by avoiding questions or meaningful dialogue, often creating deadlock. This behavior can be reinforced by body language and is detrimental to effective communication and resolution. Track Topic" [ref=f1147e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stonewalling-1
+                      - generic [ref=f1147e355]:
+                        - generic [ref=f1147e356]:
+                          - generic [ref=f1147e358]: Stonewalling
+                          - generic [ref=f1147e361]:
+                            - generic [ref=f1147e362]:
+                              - generic [ref=f1147e363]: 60.5K
+                              - generic [ref=f1147e364]: Volume
+                            - generic [ref=f1147e365]:
+                              - generic [ref=f1147e366]: +89%
+                              - generic [ref=f1147e367]: Growth
+                        - generic [ref=f1147e371]:
+                          - generic [ref=f1147e372]: Refusal to communicate or cooperate, occurring in contexts such as relationships, politics, and negotiations. In relationships, it involves one partner withdrawing from interaction, leading to emotional distress, while in politics and negotiations, it involves delaying or obstructing progress by avoiding questions or meaningful dialogue, often creating deadlock. This behavior can be reinforced by body language and is detrimental to effective communication and resolution.
+                          - generic [ref=f1147e376]: Track Topic
+                  - link "Ai learning assistant 2.9K Volume +4600% Growth Advanced tools designed to provide personalized educational support by analyzing data from past performance and learning preferences. These assistants recommend optimal study strategies and offer valuable guidance similar to that of a good mentor, helping users to improve their learning efficiency and effectiveness. AI learning assistants are particularly beneficial for students and lifelong learners seeking tailored educational experiences. Track Topic" [ref=f1147e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-learning-assistant
+                    - link "Ai learning assistant 2.9K Volume +4600% Growth Advanced tools designed to provide personalized educational support by analyzing data from past performance and learning preferences. These assistants recommend optimal study strategies and offer valuable guidance similar to that of a good mentor, helping users to improve their learning efficiency and effectiveness. AI learning assistants are particularly beneficial for students and lifelong learners seeking tailored educational experiences. Track Topic" [ref=f1147e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-learning-assistant
+                      - generic [ref=f1147e380]:
+                        - generic [ref=f1147e381]:
+                          - generic [ref=f1147e383]: Ai learning assistant
+                          - generic [ref=f1147e386]:
+                            - generic [ref=f1147e387]:
+                              - generic [ref=f1147e388]: 2.9K
+                              - generic [ref=f1147e389]: Volume
+                            - generic [ref=f1147e390]:
+                              - generic [ref=f1147e391]: +4600%
+                              - generic [ref=f1147e392]: Growth
+                        - generic [ref=f1147e396]:
+                          - generic [ref=f1147e397]: Advanced tools designed to provide personalized educational support by analyzing data from past performance and learning preferences. These assistants recommend optimal study strategies and offer valuable guidance similar to that of a good mentor, helping users to improve their learning efficiency and effectiveness. AI learning assistants are particularly beneficial for students and lifelong learners seeking tailored educational experiences.
+                          - generic [ref=f1147e401]: Track Topic
+                  - link "Communicate effectively 40.5K Volume +64% Growth Effective communication involves the clear and concise exchange of information between individuals or groups. It encompasses principles such as clarity, active listening, empathy, feedback, non-verbal communication, consistency, and respect, which help in ensuring the message is understood as intended. This skill is essential for professionals, educators, leaders, and anyone looking to improve their interpersonal interactions and relationships. Track Topic" [ref=f1147e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/communicate-effectively
+                    - link "Communicate effectively 40.5K Volume +64% Growth Effective communication involves the clear and concise exchange of information between individuals or groups. It encompasses principles such as clarity, active listening, empathy, feedback, non-verbal communication, consistency, and respect, which help in ensuring the message is understood as intended. This skill is essential for professionals, educators, leaders, and anyone looking to improve their interpersonal interactions and relationships. Track Topic" [ref=f1147e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/communicate-effectively
+                      - generic [ref=f1147e405]:
+                        - generic [ref=f1147e406]:
+                          - generic [ref=f1147e408]: Communicate effectively
+                          - generic [ref=f1147e411]:
+                            - generic [ref=f1147e412]:
+                              - generic [ref=f1147e413]: 40.5K
+                              - generic [ref=f1147e414]: Volume
+                            - generic [ref=f1147e415]:
+                              - generic [ref=f1147e416]: +64%
+                              - generic [ref=f1147e417]: Growth
+                        - generic [ref=f1147e421]:
+                          - generic [ref=f1147e422]: Effective communication involves the clear and concise exchange of information between individuals or groups. It encompasses principles such as clarity, active listening, empathy, feedback, non-verbal communication, consistency, and respect, which help in ensuring the message is understood as intended. This skill is essential for professionals, educators, leaders, and anyone looking to improve their interpersonal interactions and relationships.
+                          - generic [ref=f1147e426]: Track Topic
+                  - link "empathetic 165K Volume +33% Growth Generally refers to the ability to understand and share the feelings of another person. It involves recognizing emotions in others, feeling what they are feeling, and responding with care and concern. Empathy is a crucial component of emotional intelligence and is important in building strong interpersonal relationships. Track Topic" [ref=f1147e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/empathetic
+                    - link "empathetic 165K Volume +33% Growth Generally refers to the ability to understand and share the feelings of another person. It involves recognizing emotions in others, feeling what they are feeling, and responding with care and concern. Empathy is a crucial component of emotional intelligence and is important in building strong interpersonal relationships. Track Topic" [ref=f1147e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/empathetic
+                      - generic [ref=f1147e430]:
+                        - generic [ref=f1147e431]:
+                          - generic [ref=f1147e433]: empathetic
+                          - generic [ref=f1147e436]:
+                            - generic [ref=f1147e437]:
+                              - generic [ref=f1147e438]: 165K
+                              - generic [ref=f1147e439]: Volume
+                            - generic [ref=f1147e440]:
+                              - generic [ref=f1147e441]: +33%
+                              - generic [ref=f1147e442]: Growth
+                        - generic [ref=f1147e446]:
+                          - generic [ref=f1147e447]: Generally refers to the ability to understand and share the feelings of another person. It involves recognizing emotions in others, feeling what they are feeling, and responding with care and concern. Empathy is a crucial component of emotional intelligence and is important in building strong interpersonal relationships.
+                          - generic [ref=f1147e451]: Track Topic
+                  - link "Culturally responsive teaching 14.8K Volume +59% Growth Educational approach that seeks to recognize the importance of including students' cultural references in all aspects of learning. It aims to make learning more relevant and effective for students from diverse cultural backgrounds by incorporating diverse perspectives, materials, and instructional strategies. This approach primarily benefits students from various cultural backgrounds, promoting inclusivity and engagement in the learning process. Track Topic" [ref=f1147e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/culturally-responsive-teaching
+                    - link "Culturally responsive teaching 14.8K Volume +59% Growth Educational approach that seeks to recognize the importance of including students' cultural references in all aspects of learning. It aims to make learning more relevant and effective for students from diverse cultural backgrounds by incorporating diverse perspectives, materials, and instructional strategies. This approach primarily benefits students from various cultural backgrounds, promoting inclusivity and engagement in the learning process. Track Topic" [ref=f1147e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/culturally-responsive-teaching
+                      - generic [ref=f1147e455]:
+                        - generic [ref=f1147e456]:
+                          - generic [ref=f1147e458]: Culturally responsive teaching
+                          - generic [ref=f1147e461]:
+                            - generic [ref=f1147e462]:
+                              - generic [ref=f1147e463]: 14.8K
+                              - generic [ref=f1147e464]: Volume
+                            - generic [ref=f1147e465]:
+                              - generic [ref=f1147e466]: +59%
+                              - generic [ref=f1147e467]: Growth
+                        - generic [ref=f1147e471]:
+                          - generic [ref=f1147e472]: Educational approach that seeks to recognize the importance of including students' cultural references in all aspects of learning. It aims to make learning more relevant and effective for students from diverse cultural backgrounds by incorporating diverse perspectives, materials, and instructional strategies. This approach primarily benefits students from various cultural backgrounds, promoting inclusivity and engagement in the learning process.
+                          - generic [ref=f1147e476]: Track Topic
+                  - link "Income inequity 110 Volume +1200% Growth Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development. Track Topic" [ref=f1147e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/income-inequity
+                    - link "Income inequity 110 Volume +1200% Growth Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development. Track Topic" [ref=f1147e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/income-inequity
+                      - generic [ref=f1147e480]:
+                        - generic [ref=f1147e481]:
+                          - generic [ref=f1147e483]: Income inequity
+                          - generic [ref=f1147e486]:
+                            - generic [ref=f1147e487]:
+                              - generic [ref=f1147e488]: "110"
+                              - generic [ref=f1147e489]: Volume
+                            - generic [ref=f1147e490]:
+                              - generic [ref=f1147e491]: +1200%
+                              - generic [ref=f1147e492]: Growth
+                        - generic [ref=f1147e496]:
+                          - generic [ref=f1147e497]: Income inequality refers to the extent to which income is distributed unevenly among a population. It is a significant economic issue that can affect social stability, economic growth, and the overall well-being of a society. Policymakers, economists, and social scientists are particularly concerned with income inequality due to its implications for social mobility and economic development.
+                          - generic [ref=f1147e501]: Track Topic
+                  - link "timekeep 230 Volume +41% Growth Timekeeping software designed to help employers manage employee time, accruals, leave, absences, and schedules efficiently. It offers a modern and intuitive interface that simplifies the tracking and management of workforce-related data, enhancing operational efficiency and compliance. Timekeep is particularly beneficial for HR departments and managers seeking to streamline time management processes and improve workforce productivity. Track Topic" [ref=f1147e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/timekeep
+                    - link "timekeep 230 Volume +41% Growth Timekeeping software designed to help employers manage employee time, accruals, leave, absences, and schedules efficiently. It offers a modern and intuitive interface that simplifies the tracking and management of workforce-related data, enhancing operational efficiency and compliance. Timekeep is particularly beneficial for HR departments and managers seeking to streamline time management processes and improve workforce productivity. Track Topic" [ref=f1147e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/timekeep
+                      - generic [ref=f1147e505]:
+                        - generic [ref=f1147e506]:
+                          - generic [ref=f1147e508]: timekeep
+                          - generic [ref=f1147e511]:
+                            - generic [ref=f1147e512]:
+                              - generic [ref=f1147e513]: "230"
+                              - generic [ref=f1147e514]: Volume
+                            - generic [ref=f1147e515]:
+                              - generic [ref=f1147e516]: +41%
+                              - generic [ref=f1147e517]: Growth
+                        - generic [ref=f1147e521]:
+                          - generic [ref=f1147e522]: Timekeeping software designed to help employers manage employee time, accruals, leave, absences, and schedules efficiently. It offers a modern and intuitive interface that simplifies the tracking and management of workforce-related data, enhancing operational efficiency and compliance. Timekeep is particularly beneficial for HR departments and managers seeking to streamline time management processes and improve workforce productivity.
+                          - generic [ref=f1147e526]: Track Topic
+                  - link "Business ethics 27.1K Volume +153% Growth Principles and standards that guide behavior in the business world. Business ethics involves applying ethical values to business behavior, covering issues such as corporate governance, corporate social responsibility, fair trade practices, employee rights, and environmental sustainability. It is essential for building trust with stakeholders and ensuring long-term success and sustainability for businesses. Track Topic" [ref=f1147e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-ethics
+                    - link "Business ethics 27.1K Volume +153% Growth Principles and standards that guide behavior in the business world. Business ethics involves applying ethical values to business behavior, covering issues such as corporate governance, corporate social responsibility, fair trade practices, employee rights, and environmental sustainability. It is essential for building trust with stakeholders and ensuring long-term success and sustainability for businesses. Track Topic" [ref=f1147e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-ethics
+                      - generic [ref=f1147e530]:
+                        - generic [ref=f1147e531]:
+                          - generic [ref=f1147e533]: Business ethics
+                          - generic [ref=f1147e536]:
+                            - generic [ref=f1147e537]:
+                              - generic [ref=f1147e538]: 27.1K
+                              - generic [ref=f1147e539]: Volume
+                            - generic [ref=f1147e540]:
+                              - generic [ref=f1147e541]: +153%
+                              - generic [ref=f1147e542]: Growth
+                        - generic [ref=f1147e546]:
+                          - generic [ref=f1147e547]: Principles and standards that guide behavior in the business world. Business ethics involves applying ethical values to business behavior, covering issues such as corporate governance, corporate social responsibility, fair trade practices, employee rights, and environmental sustainability. It is essential for building trust with stakeholders and ensuring long-term success and sustainability for businesses.
+                          - generic [ref=f1147e551]: Track Topic
+                  - link "dodid 2.9K Volume +118% Growth Identification card issued by the U.S. Department of Defense to military members, their dependents, and other eligible individuals. The DoD ID Card serves as proof of identity and affiliation with the Department of Defense, granting access to various services and benefits, including healthcare, commissary, and base access. It is primarily used by active duty military personnel, reservists, retirees, and their families. Track Topic" [ref=f1147e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dodid
+                    - link "dodid 2.9K Volume +118% Growth Identification card issued by the U.S. Department of Defense to military members, their dependents, and other eligible individuals. The DoD ID Card serves as proof of identity and affiliation with the Department of Defense, granting access to various services and benefits, including healthcare, commissary, and base access. It is primarily used by active duty military personnel, reservists, retirees, and their families. Track Topic" [ref=f1147e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dodid
+                      - generic [ref=f1147e555]:
+                        - generic [ref=f1147e556]:
+                          - generic [ref=f1147e558]: dodid
+                          - generic [ref=f1147e561]:
+                            - generic [ref=f1147e562]:
+                              - generic [ref=f1147e563]: 2.9K
+                              - generic [ref=f1147e564]: Volume
+                            - generic [ref=f1147e565]:
+                              - generic [ref=f1147e566]: +118%
+                              - generic [ref=f1147e567]: Growth
+                        - generic [ref=f1147e571]:
+                          - generic [ref=f1147e572]: Identification card issued by the U.S. Department of Defense to military members, their dependents, and other eligible individuals. The DoD ID Card serves as proof of identity and affiliation with the Department of Defense, granting access to various services and benefits, including healthcare, commissary, and base access. It is primarily used by active duty military personnel, reservists, retirees, and their families.
+                          - generic [ref=f1147e576]: Track Topic
+                  - link "Gender transitioning 2.9K Volume +7% Growth Process by which individuals change their gender presentation and/or physical sex characteristics to align with their gender identity. This can involve social changes such as altering appearance and behavior, as well as medical interventions like hormone treatments and surgeries. Gender transitioning is primarily aimed at individuals who experience gender dysphoria and seek to live in a way that is consistent with their gender identity. Track Topic" [ref=f1147e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gender-transitioning
+                    - link "Gender transitioning 2.9K Volume +7% Growth Process by which individuals change their gender presentation and/or physical sex characteristics to align with their gender identity. This can involve social changes such as altering appearance and behavior, as well as medical interventions like hormone treatments and surgeries. Gender transitioning is primarily aimed at individuals who experience gender dysphoria and seek to live in a way that is consistent with their gender identity. Track Topic" [ref=f1147e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gender-transitioning
+                      - generic [ref=f1147e580]:
+                        - generic [ref=f1147e581]:
+                          - generic [ref=f1147e583]: Gender transitioning
+                          - generic [ref=f1147e586]:
+                            - generic [ref=f1147e587]:
+                              - generic [ref=f1147e588]: 2.9K
+                              - generic [ref=f1147e589]: Volume
+                            - generic [ref=f1147e590]:
+                              - generic [ref=f1147e591]: +7%
+                              - generic [ref=f1147e592]: Growth
+                        - generic [ref=f1147e596]:
+                          - generic [ref=f1147e597]: Process by which individuals change their gender presentation and/or physical sex characteristics to align with their gender identity. This can involve social changes such as altering appearance and behavior, as well as medical interventions like hormone treatments and surgeries. Gender transitioning is primarily aimed at individuals who experience gender dysphoria and seek to live in a way that is consistent with their gender identity.
+                          - generic [ref=f1147e601]: Track Topic
+                  - link "Workflow automation platform 2.9K Volume +5100% Growth Tools designed to automate routine project activities such as task assignment, progress tracking, and communication. These platforms help streamline processes, reduce manual effort, and free up time for more strategic and critical aspects of project management, thereby improving efficiency, consistency, and productivity in various business operations. Workflow automation platforms are primarily used by businesses and organizations looking to enhance their operational efficiency and reduce the burden of repetitive tasks. Track Topic" [ref=f1147e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/workflow-automation-platform
+                    - link "Workflow automation platform 2.9K Volume +5100% Growth Tools designed to automate routine project activities such as task assignment, progress tracking, and communication. These platforms help streamline processes, reduce manual effort, and free up time for more strategic and critical aspects of project management, thereby improving efficiency, consistency, and productivity in various business operations. Workflow automation platforms are primarily used by businesses and organizations looking to enhance their operational efficiency and reduce the burden of repetitive tasks. Track Topic" [ref=f1147e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workflow-automation-platform
+                      - generic [ref=f1147e605]:
+                        - generic [ref=f1147e606]:
+                          - generic [ref=f1147e608]: Workflow automation platform
+                          - generic [ref=f1147e611]:
+                            - generic [ref=f1147e612]:
+                              - generic [ref=f1147e613]: 2.9K
+                              - generic [ref=f1147e614]: Volume
+                            - generic [ref=f1147e615]:
+                              - generic [ref=f1147e616]: +5100%
+                              - generic [ref=f1147e617]: Growth
+                        - generic [ref=f1147e621]:
+                          - generic [ref=f1147e622]: Tools designed to automate routine project activities such as task assignment, progress tracking, and communication. These platforms help streamline processes, reduce manual effort, and free up time for more strategic and critical aspects of project management, thereby improving efficiency, consistency, and productivity in various business operations. Workflow automation platforms are primarily used by businesses and organizations looking to enhance their operational efficiency and reduce the burden of repetitive tasks.
+                          - generic [ref=f1147e626]: Track Topic
+                  - link "Business Process Outsourcing 9.9K Volume +150% Growth Business Process Outsourcing (BPO) involves contracting standard business functions to be handled by a third-party service provider. It is commonly used for tasks such as customer service, payroll, human resources, accounting, and other administrative functions, allowing companies to reduce costs, improve efficiency, and focus on their core business activities. BPO services are primarily targeted at businesses looking to streamline operations and enhance productivity by leveraging specialized external expertise. Track Topic" [ref=f1147e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-process-outsourcing
+                    - link "Business Process Outsourcing 9.9K Volume +150% Growth Business Process Outsourcing (BPO) involves contracting standard business functions to be handled by a third-party service provider. It is commonly used for tasks such as customer service, payroll, human resources, accounting, and other administrative functions, allowing companies to reduce costs, improve efficiency, and focus on their core business activities. BPO services are primarily targeted at businesses looking to streamline operations and enhance productivity by leveraging specialized external expertise. Track Topic" [ref=f1147e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-process-outsourcing
+                      - generic [ref=f1147e630]:
+                        - generic [ref=f1147e631]:
+                          - generic [ref=f1147e633]: Business Process Outsourcing
+                          - generic [ref=f1147e636]:
+                            - generic [ref=f1147e637]:
+                              - generic [ref=f1147e638]: 9.9K
+                              - generic [ref=f1147e639]: Volume
+                            - generic [ref=f1147e640]:
+                              - generic [ref=f1147e641]: +150%
+                              - generic [ref=f1147e642]: Growth
+                        - generic [ref=f1147e646]:
+                          - generic [ref=f1147e647]: Business Process Outsourcing (BPO) involves contracting standard business functions to be handled by a third-party service provider. It is commonly used for tasks such as customer service, payroll, human resources, accounting, and other administrative functions, allowing companies to reduce costs, improve efficiency, and focus on their core business activities. BPO services are primarily targeted at businesses looking to streamline operations and enhance productivity by leveraging specialized external expertise.
+                          - generic [ref=f1147e651]: Track Topic
+                  - link "Cover letter generator 12.1K Volume +467% Growth Tool that uses artificial intelligence to assist users in creating high-quality cover letters for job applications. These generators streamline the cover letter writing process by providing templates, suggestions, and personalized content based on user input, differentiating themselves by offering time-saving and user-friendly features. Cover letter generators are particularly beneficial for job seekers looking to efficiently produce professional cover letters tailored to specific job postings. Track Topic" [ref=f1147e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cover-letter-generator
+                    - link "Cover letter generator 12.1K Volume +467% Growth Tool that uses artificial intelligence to assist users in creating high-quality cover letters for job applications. These generators streamline the cover letter writing process by providing templates, suggestions, and personalized content based on user input, differentiating themselves by offering time-saving and user-friendly features. Cover letter generators are particularly beneficial for job seekers looking to efficiently produce professional cover letters tailored to specific job postings. Track Topic" [ref=f1147e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cover-letter-generator
+                      - generic [ref=f1147e655]:
+                        - generic [ref=f1147e656]:
+                          - generic [ref=f1147e658]: Cover letter generator
+                          - generic [ref=f1147e661]:
+                            - generic [ref=f1147e662]:
+                              - generic [ref=f1147e663]: 12.1K
+                              - generic [ref=f1147e664]: Volume
+                            - generic [ref=f1147e665]:
+                              - generic [ref=f1147e666]: +467%
+                              - generic [ref=f1147e667]: Growth
+                        - generic [ref=f1147e671]:
+                          - generic [ref=f1147e672]: Tool that uses artificial intelligence to assist users in creating high-quality cover letters for job applications. These generators streamline the cover letter writing process by providing templates, suggestions, and personalized content based on user input, differentiating themselves by offering time-saving and user-friendly features. Cover letter generators are particularly beneficial for job seekers looking to efficiently produce professional cover letters tailored to specific job postings.
+                          - generic [ref=f1147e676]: Track Topic
+                  - link "Sunk cost fallacy 165K Volume +153% Growth The sunk cost fallacy is a cognitive bias where individuals continue an endeavor due to previously invested resources, despite new evidence suggesting that the costs outweigh the benefits. This fallacy leads people to make irrational decisions based on past investments rather than current and future outcomes. It primarily affects individuals and organizations who struggle to abandon projects or investments that are no longer viable. Track Topic" [ref=f1147e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sunk-cost-fallacy
+                    - link "Sunk cost fallacy 165K Volume +153% Growth The sunk cost fallacy is a cognitive bias where individuals continue an endeavor due to previously invested resources, despite new evidence suggesting that the costs outweigh the benefits. This fallacy leads people to make irrational decisions based on past investments rather than current and future outcomes. It primarily affects individuals and organizations who struggle to abandon projects or investments that are no longer viable. Track Topic" [ref=f1147e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sunk-cost-fallacy
+                      - generic [ref=f1147e680]:
+                        - generic [ref=f1147e681]:
+                          - generic [ref=f1147e683]: Sunk cost fallacy
+                          - generic [ref=f1147e686]:
+                            - generic [ref=f1147e687]:
+                              - generic [ref=f1147e688]: 165K
+                              - generic [ref=f1147e689]: Volume
+                            - generic [ref=f1147e690]:
+                              - generic [ref=f1147e691]: +153%
+                              - generic [ref=f1147e692]: Growth
+                        - generic [ref=f1147e696]:
+                          - generic [ref=f1147e697]: The sunk cost fallacy is a cognitive bias where individuals continue an endeavor due to previously invested resources, despite new evidence suggesting that the costs outweigh the benefits. This fallacy leads people to make irrational decisions based on past investments rather than current and future outcomes. It primarily affects individuals and organizations who struggle to abandon projects or investments that are no longer viable.
+                          - generic [ref=f1147e701]: Track Topic
+                  - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f1147e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                    - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f1147e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                      - generic [ref=f1147e705]:
+                        - generic [ref=f1147e706]:
+                          - generic [ref=f1147e708]: Global capability center
+                          - generic [ref=f1147e711]:
+                            - generic [ref=f1147e712]:
+                              - generic [ref=f1147e713]: 8.1K
+                              - generic [ref=f1147e714]: Volume
+                            - generic [ref=f1147e715]:
+                              - generic [ref=f1147e716]: +7000%
+                              - generic [ref=f1147e717]: Growth
+                        - generic [ref=f1147e721]:
+                          - generic [ref=f1147e722]: Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions.
+                          - generic [ref=f1147e726]: Track Topic
+                  - link "Victim blaming 22.2K Volume +74% Growth Victim blaming occurs when the victim of a crime or wrongful act is held entirely or partially responsible for the harm that befell them. This phenomenon is common in cases of sexual assault, domestic violence, and other forms of abuse, often manifesting through questioning the victim's actions, behavior, or choices. Victim blaming can have severe psychological effects on the victim, including feelings of shame, guilt, and isolation, and can discourage other victims from coming forward and seeking help. Track Topic" [ref=f1147e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/victim-blaming
+                    - link "Victim blaming 22.2K Volume +74% Growth Victim blaming occurs when the victim of a crime or wrongful act is held entirely or partially responsible for the harm that befell them. This phenomenon is common in cases of sexual assault, domestic violence, and other forms of abuse, often manifesting through questioning the victim's actions, behavior, or choices. Victim blaming can have severe psychological effects on the victim, including feelings of shame, guilt, and isolation, and can discourage other victims from coming forward and seeking help. Track Topic" [ref=f1147e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/victim-blaming
+                      - generic [ref=f1147e730]:
+                        - generic [ref=f1147e731]:
+                          - generic [ref=f1147e733]: Victim blaming
+                          - generic [ref=f1147e736]:
+                            - generic [ref=f1147e737]:
+                              - generic [ref=f1147e738]: 22.2K
+                              - generic [ref=f1147e739]: Volume
+                            - generic [ref=f1147e740]:
+                              - generic [ref=f1147e741]: +74%
+                              - generic [ref=f1147e742]: Growth
+                        - generic [ref=f1147e746]:
+                          - generic [ref=f1147e747]: Victim blaming occurs when the victim of a crime or wrongful act is held entirely or partially responsible for the harm that befell them. This phenomenon is common in cases of sexual assault, domestic violence, and other forms of abuse, often manifesting through questioning the victim's actions, behavior, or choices. Victim blaming can have severe psychological effects on the victim, including feelings of shame, guilt, and isolation, and can discourage other victims from coming forward and seeking help.
+                          - generic [ref=f1147e751]: Track Topic
+                  - link "Online coaching 9.9K Volume +109% Growth Online coaching is a service where clients receive guidance and support from a coach through internet-based communication methods. This approach allows for flexible and convenient interactions via video calls, chat, online forums, or email, making it accessible to a wider audience. Online coaching is particularly beneficial for individuals seeking personal development, career advancement, or specific skill improvement without the constraints of geographical location. Track Topic" [ref=f1147e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/online-coaching
+                    - link "Online coaching 9.9K Volume +109% Growth Online coaching is a service where clients receive guidance and support from a coach through internet-based communication methods. This approach allows for flexible and convenient interactions via video calls, chat, online forums, or email, making it accessible to a wider audience. Online coaching is particularly beneficial for individuals seeking personal development, career advancement, or specific skill improvement without the constraints of geographical location. Track Topic" [ref=f1147e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/online-coaching
+                      - generic [ref=f1147e755]:
+                        - generic [ref=f1147e756]:
+                          - generic [ref=f1147e758]: Online coaching
+                          - generic [ref=f1147e761]:
+                            - generic [ref=f1147e762]:
+                              - generic [ref=f1147e763]: 9.9K
+                              - generic [ref=f1147e764]: Volume
+                            - generic [ref=f1147e765]:
+                              - generic [ref=f1147e766]: +109%
+                              - generic [ref=f1147e767]: Growth
+                        - generic [ref=f1147e771]:
+                          - generic [ref=f1147e772]: Online coaching is a service where clients receive guidance and support from a coach through internet-based communication methods. This approach allows for flexible and convenient interactions via video calls, chat, online forums, or email, making it accessible to a wider audience. Online coaching is particularly beneficial for individuals seeking personal development, career advancement, or specific skill improvement without the constraints of geographical location.
+                          - generic [ref=f1147e776]: Track Topic
+                  - link "Bossware 1.3K Volume +4200% Growth Software installed by employers on employees' devices to track productivity and monitor performance. It differentiates itself by providing detailed insights into employees' activities, often including keystroke logging, screen capturing, and application usage tracking, aiming to ensure efficient work practices. Bossware is primarily targeted at employers and managers seeking to enhance oversight and productivity within their teams. Track Topic" [ref=f1147e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bossware
+                    - link "Bossware 1.3K Volume +4200% Growth Software installed by employers on employees' devices to track productivity and monitor performance. It differentiates itself by providing detailed insights into employees' activities, often including keystroke logging, screen capturing, and application usage tracking, aiming to ensure efficient work practices. Bossware is primarily targeted at employers and managers seeking to enhance oversight and productivity within their teams. Track Topic" [ref=f1147e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bossware
+                      - generic [ref=f1147e780]:
+                        - generic [ref=f1147e781]:
+                          - generic [ref=f1147e783]: Bossware
+                          - generic [ref=f1147e786]:
+                            - generic [ref=f1147e787]:
+                              - generic [ref=f1147e788]: 1.3K
+                              - generic [ref=f1147e789]: Volume
+                            - generic [ref=f1147e790]:
+                              - generic [ref=f1147e791]: +4200%
+                              - generic [ref=f1147e792]: Growth
+                        - generic [ref=f1147e796]:
+                          - generic [ref=f1147e797]: Software installed by employers on employees' devices to track productivity and monitor performance. It differentiates itself by providing detailed insights into employees' activities, often including keystroke logging, screen capturing, and application usage tracking, aiming to ensure efficient work practices. Bossware is primarily targeted at employers and managers seeking to enhance oversight and productivity within their teams.
+                          - generic [ref=f1147e801]: Track Topic
+                  - link "Cover letter checker 880 Volume +508% Growth A tool designed to analyze cover letters and compare them to job listings to identify key skills and qualifications sought by recruiters. It offers personalized feedback to enhance the effectiveness of the cover letter, making it more appealing to potential employers. This tool is particularly useful for job seekers aiming to improve their chances of securing interviews by tailoring their cover letters to specific job requirements. Track Topic" [ref=f1147e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cover-letter-checker
+                    - link "Cover letter checker 880 Volume +508% Growth A tool designed to analyze cover letters and compare them to job listings to identify key skills and qualifications sought by recruiters. It offers personalized feedback to enhance the effectiveness of the cover letter, making it more appealing to potential employers. This tool is particularly useful for job seekers aiming to improve their chances of securing interviews by tailoring their cover letters to specific job requirements. Track Topic" [ref=f1147e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cover-letter-checker
+                      - generic [ref=f1147e805]:
+                        - generic [ref=f1147e806]:
+                          - generic [ref=f1147e808]: Cover letter checker
+                          - generic [ref=f1147e811]:
+                            - generic [ref=f1147e812]:
+                              - generic [ref=f1147e813]: "880"
+                              - generic [ref=f1147e814]: Volume
+                            - generic [ref=f1147e815]:
+                              - generic [ref=f1147e816]: +508%
+                              - generic [ref=f1147e817]: Growth
+                        - generic [ref=f1147e821]:
+                          - generic [ref=f1147e822]: A tool designed to analyze cover letters and compare them to job listings to identify key skills and qualifications sought by recruiters. It offers personalized feedback to enhance the effectiveness of the cover letter, making it more appealing to potential employers. This tool is particularly useful for job seekers aiming to improve their chances of securing interviews by tailoring their cover letters to specific job requirements.
+                          - generic [ref=f1147e826]: Track Topic
+                  - link "Construction saas 140 Volume +4100% Growth Cloud-based software solutions tailored for the construction industry, providing tools for project management, document management, communication, budgeting, resource management, compliance, safety, analytics, and integration with other systems. These platforms enhance efficiency, reduce costs, and improve collaboration in construction projects by centralizing and streamlining various processes. Construction SaaS is primarily targeted at construction companies, project managers, and contractors seeking to optimize their operations and project outcomes. Track Topic" [ref=f1147e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-saas
+                    - link "Construction saas 140 Volume +4100% Growth Cloud-based software solutions tailored for the construction industry, providing tools for project management, document management, communication, budgeting, resource management, compliance, safety, analytics, and integration with other systems. These platforms enhance efficiency, reduce costs, and improve collaboration in construction projects by centralizing and streamlining various processes. Construction SaaS is primarily targeted at construction companies, project managers, and contractors seeking to optimize their operations and project outcomes. Track Topic" [ref=f1147e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-saas
+                      - generic [ref=f1147e830]:
+                        - generic [ref=f1147e831]:
+                          - generic [ref=f1147e833]: Construction saas
+                          - generic [ref=f1147e836]:
+                            - generic [ref=f1147e837]:
+                              - generic [ref=f1147e838]: "140"
+                              - generic [ref=f1147e839]: Volume
+                            - generic [ref=f1147e840]:
+                              - generic [ref=f1147e841]: +4100%
+                              - generic [ref=f1147e842]: Growth
+                        - generic [ref=f1147e846]:
+                          - generic [ref=f1147e847]: Cloud-based software solutions tailored for the construction industry, providing tools for project management, document management, communication, budgeting, resource management, compliance, safety, analytics, and integration with other systems. These platforms enhance efficiency, reduce costs, and improve collaboration in construction projects by centralizing and streamlining various processes. Construction SaaS is primarily targeted at construction companies, project managers, and contractors seeking to optimize their operations and project outcomes.
+                          - generic [ref=f1147e851]: Track Topic
+                  - link "Egocentric bias 6.9K Volume +87% Growth Cognitive bias where individuals rely heavily on their own perspective and experience, leading to an overestimation of the importance of their own opinions, beliefs, and contributions. This bias can result in a skewed perception of reality, where one's own viewpoint is seen as more central and significant than it actually is, often neglecting or undervaluing the perspectives and contributions of others. Egocentric bias primarily affects individuals in social and professional settings, influencing decision-making, communication, and interpersonal relationships. Track Topic" [ref=f1147e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/egocentric-bias
+                    - link "Egocentric bias 6.9K Volume +87% Growth Cognitive bias where individuals rely heavily on their own perspective and experience, leading to an overestimation of the importance of their own opinions, beliefs, and contributions. This bias can result in a skewed perception of reality, where one's own viewpoint is seen as more central and significant than it actually is, often neglecting or undervaluing the perspectives and contributions of others. Egocentric bias primarily affects individuals in social and professional settings, influencing decision-making, communication, and interpersonal relationships. Track Topic" [ref=f1147e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/egocentric-bias
+                      - generic [ref=f1147e855]:
+                        - generic [ref=f1147e856]:
+                          - generic [ref=f1147e858]: Egocentric bias
+                          - generic [ref=f1147e861]:
+                            - generic [ref=f1147e862]:
+                              - generic [ref=f1147e863]: 6.9K
+                              - generic [ref=f1147e864]: Volume
+                            - generic [ref=f1147e865]:
+                              - generic [ref=f1147e866]: +87%
+                              - generic [ref=f1147e867]: Growth
+                        - generic [ref=f1147e871]:
+                          - generic [ref=f1147e872]: Cognitive bias where individuals rely heavily on their own perspective and experience, leading to an overestimation of the importance of their own opinions, beliefs, and contributions. This bias can result in a skewed perception of reality, where one's own viewpoint is seen as more central and significant than it actually is, often neglecting or undervaluing the perspectives and contributions of others. Egocentric bias primarily affects individuals in social and professional settings, influencing decision-making, communication, and interpersonal relationships.
+                          - generic [ref=f1147e876]: Track Topic
+                  - link "Resume writing software 480 Volume +550% Growth Software designed to assist job seekers in creating professional and polished resumes quickly and efficiently. These tools typically offer various templates, customization options, and features such as ATS compatibility and export options to streamline the resume-building process. The primary users of resume writing software are job seekers looking to enhance their resumes and improve their chances of securing employment. Track Topic" [ref=f1147e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/resume-writing-software
+                    - link "Resume writing software 480 Volume +550% Growth Software designed to assist job seekers in creating professional and polished resumes quickly and efficiently. These tools typically offer various templates, customization options, and features such as ATS compatibility and export options to streamline the resume-building process. The primary users of resume writing software are job seekers looking to enhance their resumes and improve their chances of securing employment. Track Topic" [ref=f1147e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/resume-writing-software
+                      - generic [ref=f1147e880]:
+                        - generic [ref=f1147e881]:
+                          - generic [ref=f1147e883]: Resume writing software
+                          - generic [ref=f1147e886]:
+                            - generic [ref=f1147e887]:
+                              - generic [ref=f1147e888]: "480"
+                              - generic [ref=f1147e889]: Volume
+                            - generic [ref=f1147e890]:
+                              - generic [ref=f1147e891]: +550%
+                              - generic [ref=f1147e892]: Growth
+                        - generic [ref=f1147e896]:
+                          - generic [ref=f1147e897]: Software designed to assist job seekers in creating professional and polished resumes quickly and efficiently. These tools typically offer various templates, customization options, and features such as ATS compatibility and export options to streamline the resume-building process. The primary users of resume writing software are job seekers looking to enhance their resumes and improve their chances of securing employment.
+                          - generic [ref=f1147e901]: Track Topic
+                  - link "Crypto payroll 6.6K Volume +3500% Growth Crypto payroll involves the use of cryptocurrencies to pay employee wages, offering an alternative to traditional fiat currency payments. This method provides benefits such as faster transactions, lower fees, and the potential for value appreciation, differentiating it from conventional payroll systems. Crypto payroll is particularly appealing to tech-savvy employees and companies operating in the blockchain and cryptocurrency sectors, as well as those looking to offer innovative compensation options. Track Topic" [ref=f1147e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crypto-payroll
+                    - link "Crypto payroll 6.6K Volume +3500% Growth Crypto payroll involves the use of cryptocurrencies to pay employee wages, offering an alternative to traditional fiat currency payments. This method provides benefits such as faster transactions, lower fees, and the potential for value appreciation, differentiating it from conventional payroll systems. Crypto payroll is particularly appealing to tech-savvy employees and companies operating in the blockchain and cryptocurrency sectors, as well as those looking to offer innovative compensation options. Track Topic" [ref=f1147e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crypto-payroll
+                      - generic [ref=f1147e905]:
+                        - generic [ref=f1147e906]:
+                          - generic [ref=f1147e908]: Crypto payroll
+                          - generic [ref=f1147e911]:
+                            - generic [ref=f1147e912]:
+                              - generic [ref=f1147e913]: 6.6K
+                              - generic [ref=f1147e914]: Volume
+                            - generic [ref=f1147e915]:
+                              - generic [ref=f1147e916]: +3500%
+                              - generic [ref=f1147e917]: Growth
+                        - generic [ref=f1147e921]:
+                          - generic [ref=f1147e922]: Crypto payroll involves the use of cryptocurrencies to pay employee wages, offering an alternative to traditional fiat currency payments. This method provides benefits such as faster transactions, lower fees, and the potential for value appreciation, differentiating it from conventional payroll systems. Crypto payroll is particularly appealing to tech-savvy employees and companies operating in the blockchain and cryptocurrency sectors, as well as those looking to offer innovative compensation options.
+                          - generic [ref=f1147e926]: Track Topic
+                  - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f1147e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                    - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f1147e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                      - generic [ref=f1147e930]:
+                        - generic [ref=f1147e931]:
+                          - generic [ref=f1147e933]: Enterprise Forensics
+                          - generic [ref=f1147e936]:
+                            - generic [ref=f1147e937]:
+                              - generic [ref=f1147e938]: "20"
+                              - generic [ref=f1147e939]: Volume
+                            - generic [ref=f1147e940]:
+                              - generic [ref=f1147e941]: +3600%
+                              - generic [ref=f1147e942]: Growth
+                        - generic [ref=f1147e946]:
+                          - generic [ref=f1147e947]: Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively.
+                          - generic [ref=f1147e951]: Track Topic
+                  - link "Engage your team 20 Volume +213% Growth Tools or platforms aimed at enhancing employee engagement within organizations. These solutions often include features such as performance reviews, feedback systems, goal setting, and employee recognition to foster a more motivated and productive workforce. They are primarily targeted at HR professionals and managers seeking to improve team morale and overall organizational performance. Track Topic" [ref=f1147e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/engage-your-team
+                    - link "Engage your team 20 Volume +213% Growth Tools or platforms aimed at enhancing employee engagement within organizations. These solutions often include features such as performance reviews, feedback systems, goal setting, and employee recognition to foster a more motivated and productive workforce. They are primarily targeted at HR professionals and managers seeking to improve team morale and overall organizational performance. Track Topic" [ref=f1147e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/engage-your-team
+                      - generic [ref=f1147e955]:
+                        - generic [ref=f1147e956]:
+                          - generic [ref=f1147e958]: Engage your team
+                          - generic [ref=f1147e961]:
+                            - generic [ref=f1147e962]:
+                              - generic [ref=f1147e963]: "20"
+                              - generic [ref=f1147e964]: Volume
+                            - generic [ref=f1147e965]:
+                              - generic [ref=f1147e966]: +213%
+                              - generic [ref=f1147e967]: Growth
+                        - generic [ref=f1147e971]:
+                          - generic [ref=f1147e972]: Tools or platforms aimed at enhancing employee engagement within organizations. These solutions often include features such as performance reviews, feedback systems, goal setting, and employee recognition to foster a more motivated and productive workforce. They are primarily targeted at HR professionals and managers seeking to improve team morale and overall organizational performance.
+                          - generic [ref=f1147e976]: Track Topic
+                  - 'link "Environmental, social and corporate governance 5.4K Volume +152% Growth A framework used to evaluate the sustainability and societal impact of an investment in a company or business. It encompasses three main criteria: environmental, social, and governance, which collectively help assess a company''s long-term financial performance and risk management. This framework is particularly valuable for socially conscious investors seeking to make responsible investment decisions. Track Topic" [ref=f1147e978] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/environmental-social-and-corporate-governance
+                    - 'link "Environmental, social and corporate governance 5.4K Volume +152% Growth A framework used to evaluate the sustainability and societal impact of an investment in a company or business. It encompasses three main criteria: environmental, social, and governance, which collectively help assess a company''s long-term financial performance and risk management. This framework is particularly valuable for socially conscious investors seeking to make responsible investment decisions. Track Topic" [ref=f1147e979]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/environmental-social-and-corporate-governance
+                      - generic [ref=f1147e980]:
+                        - generic [ref=f1147e981]:
+                          - generic [ref=f1147e983]: Environmental, social and corporate governance
+                          - generic [ref=f1147e986]:
+                            - generic [ref=f1147e987]:
+                              - generic [ref=f1147e988]: 5.4K
+                              - generic [ref=f1147e989]: Volume
+                            - generic [ref=f1147e990]:
+                              - generic [ref=f1147e991]: +152%
+                              - generic [ref=f1147e992]: Growth
+                        - generic [ref=f1147e996]:
+                          - generic [ref=f1147e997]: "A framework used to evaluate the sustainability and societal impact of an investment in a company or business. It encompasses three main criteria: environmental, social, and governance, which collectively help assess a company's long-term financial performance and risk management. This framework is particularly valuable for socially conscious investors seeking to make responsible investment decisions."
+                          - generic [ref=f1147e1001]: Track Topic
+                - generic [ref=f1147e1003]:
+                  - generic [ref=f1147e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f1147e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-regular-topics-by-discovered-date?page=2&brands=false
+                  - link [ref=f1147e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f1147e1007]
+              - contentinfo [ref=f1147e1009]:
+                - paragraph [ref=f1147e1010]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1146e39]:
+          - list "유용한 링크" [ref=f1146e41]:
+            - listitem [ref=f1146e42]:
+              - link "쿠키 설정" [ref=f1146e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1146e44]:
+              - link "법률 정보" [ref=f1146e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1146e46]:
+              - link "문의하기" [ref=f1146e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1146e48] [cursor=pointer]
+        - contentinfo [ref=f1146e53]:
+          - generic [ref=f1146e54]:
+            - generic [ref=f1146e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1146e56]
+              - paragraph [ref=f1146e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1146e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1146e59]:
+              - generic [ref=f1146e60]:
+                - paragraph [ref=f1146e61]: Semrush
+                - list [ref=f1146e62]:
+                  - listitem [ref=f1146e63]:
+                    - link "Semrush One" [ref=f1146e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1146e65]:
+                    - link "기능" [ref=f1146e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1146e67]:
+                    - link "가격" [ref=f1146e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1146e69]:
+                    - link "Semrush 비교" [ref=f1146e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1146e71]:
+                    - link "성공사례" [ref=f1146e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1146e73]:
+                    - link "통계 자료 및 수치" [ref=f1146e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1146e75]:
+                    - link "제휴 프로그램" [ref=f1146e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1146e77]:
+                - paragraph [ref=f1146e78]: 추가 도구
+                - list [ref=f1146e79]:
+                  - listitem [ref=f1146e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1146e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1146e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1146e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1146e84]:
+                    - link "엔터프라이즈 SI" [ref=f1146e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1146e86]:
+                    - link "Insights24" [ref=f1146e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1146e88]:
+                    - link "Mfour" [ref=f1146e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1146e90]:
+                    - link "App Center" [ref=f1146e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1146e92]:
+                    - link "상위 웹사이트" [ref=f1146e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1146e94]:
+                    - link "무료 도구" [ref=f1146e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1146e96]:
+                    - link "Sensor" [ref=f1146e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1146e98]:
+                - paragraph [ref=f1146e99]: 회사
+                - list [ref=f1146e100]:
+                  - listitem [ref=f1146e101]:
+                    - link "회사 정보" [ref=f1146e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1146e103]:
+                    - link "뉴스" [ref=f1146e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1146e105]:
+                    - link "지원 가능 직무" [ref=f1146e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1146e107]:
+                    - link "파트너" [ref=f1146e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1146e109]:
+                    - link "Semrush Select" [ref=f1146e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1146e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1146e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1146e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1146e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1146e115]:
+                    - link "문의하기" [ref=f1146e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1146e117]:
+                - generic [ref=f1146e118]:
+                  - paragraph [ref=f1146e119]: 지원
+                  - list [ref=f1146e120]:
+                    - listitem [ref=f1146e121]:
+                      - link "지식 베이스" [ref=f1146e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1146e123]:
+                      - link "아카데미" [ref=f1146e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1146e125]:
+                      - link "Semrush API" [ref=f1146e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1146e127]:
+                  - paragraph [ref=f1146e128]: 업계 뉴스
+                  - list [ref=f1146e129]:
+                    - listitem [ref=f1146e130]:
+                      - link "Semrush 블로그" [ref=f1146e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1146e132]:
+                      - link "웨비나" [ref=f1146e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1146e134]:
+                      - link "앰배서더 프로그램" [ref=f1146e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1146e136]:
+              - list [ref=f1146e137]:
+                - listitem [ref=f1146e138]:
+                  - link "Semrush linkedin" [ref=f1146e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1146e140]:
+                  - link "Semrush instagram" [ref=f1146e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1146e142]:
+                  - link "Semrush tiktok" [ref=f1146e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1146e144]:
+                  - link "Semrush youtube" [ref=f1146e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1146e146]:
+                  - link "Semrush facebook" [ref=f1146e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1146e148]:
+                  - link "Semrush twitter" [ref=f1146e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1146e150]:
+                - link "Adobe" [ref=f1146e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1146e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1146e154]:
+              - listitem [ref=f1146e155]:
+                - link "개인정보처리방침" [ref=f1146e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1146e157]:
+                - link "서비스 약관" [ref=f1146e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1146e159]:
+                - link "쿠키 설정" [ref=f1146e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1146e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1146e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1146e165] [cursor=pointer]:
+    - img [ref=f1146e167]
+    - generic:
+      - img

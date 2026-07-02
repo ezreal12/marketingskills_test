@@ -1,0 +1,820 @@
+- generic [active] [ref=f869e1]:
+  - generic [ref=f869e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f869e4]
+    - generic [ref=f869e5]:
+      - main [ref=f869e6]:
+        - generic [ref=f869e8]:
+          - generic [ref=f869e10]:
+            - generic [ref=f869e11]:
+              - link "Go to Semrush home" [ref=f869e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f869e13]
+              - navigation [ref=f869e15]:
+                - link "My apps" [ref=f869e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f869e18]: My apps
+                - link "Store" [ref=f869e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f869e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f869e22]:
+              - link "Exploding Topics" [ref=f869e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f869e25]: Exploding Topics
+            - generic [ref=f869e26]:
+              - link "User manual" [ref=f869e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f869e28]:
+                  - img
+                  - generic [ref=f869e29]: User manual
+              - button "Send feedback" [ref=f869e30] [cursor=pointer]:
+                - generic [ref=f869e31]:
+                  - img
+                  - generic [ref=f869e32]: Send feedback
+              - button "Open the app settings menu" [ref=f869e33] [cursor=pointer]:
+                - img [ref=f869e35]
+          - iframe [ref=f869e38]:
+            - generic [ref=f870e81]:
+              - generic [ref=f870e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f870e83]:
+                  - link [ref=f870e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f870e85]
+                  - link "Dashboard" [ref=f870e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f870e105]
+                    - generic [ref=f870e109]: Dashboard
+                  - link "Trend Tracking" [ref=f870e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f870e112]
+                    - generic [ref=f870e120]: Trend Tracking
+                  - link "Trends Database" [ref=f870e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f870e123]
+                    - generic [ref=f870e128]: Trends Database
+                    - img [ref=f870e129]
+                  - link "TikTok Insights BETA" [ref=f870e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f870e133]
+                    - generic [ref=f870e137]: TikTok Insights
+                    - generic [ref=f870e138]: BETA
+                  - link "Trend Analysis" [ref=f870e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f870e141]
+                    - generic [ref=f870e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f870e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f870e148]
+                    - generic [ref=f870e151]: Trending Startups
+                  - link "Trending Products" [ref=f870e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f870e154]
+                    - generic [ref=f870e161]: Trending Products
+                  - link "Meta Trends" [ref=f870e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f870e164]
+                    - generic [ref=f870e168]: Meta Trends
+                  - link "Reports Library" [ref=f870e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f870e171]
+                    - generic [ref=f870e178]: Reports Library
+                  - link "API Access" [ref=f870e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f870e181]
+                    - generic [ref=f870e185]: API Access
+              - generic [ref=f870e186]:
+                - generic [ref=f870e187]:
+                  - link "Database" [ref=f870e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f870e189]: /
+                  - generic [ref=f870e190]: Productivity
+                - generic [ref=f870e191]:
+                  - generic [ref=f870e192]: Productivity Topics
+                  - button "Export Trend Data to CSV" [ref=f870e194] [cursor=pointer]:
+                    - img [ref=f870e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f870e199]:
+                  - generic [ref=f870e200]:
+                    - generic [ref=f870e201]: Sort By
+                    - generic [ref=f870e206] [cursor=pointer]:
+                      - generic [ref=f870e207]: Discovered Date
+                      - img [ref=f870e208]
+                  - generic [ref=f870e210]:
+                    - generic [ref=f870e211]: Timeframe
+                    - generic [ref=f870e216] [cursor=pointer]:
+                      - generic [ref=f870e217]: 5 years
+                      - img [ref=f870e218]
+                  - generic [ref=f870e220]:
+                    - generic [ref=f870e221]: Growth
+                    - generic [ref=f870e226] [cursor=pointer]:
+                      - generic [ref=f870e227]: regular
+                      - img [ref=f870e228]
+                  - generic [ref=f870e230]:
+                    - generic [ref=f870e231]: Type
+                    - generic [ref=f870e236] [cursor=pointer]:
+                      - generic [ref=f870e237]: non-brands
+                      - img [ref=f870e238]
+                  - generic [ref=f870e240]:
+                    - generic [ref=f870e241]: Volatility
+                    - generic [ref=f870e246] [cursor=pointer]:
+                      - generic [ref=f870e247]: Volatile + Stable
+                      - img [ref=f870e248]
+                - generic [ref=f870e251]:
+                  - link "Non-disclosure agreement 60.5K Volume +93% Growth A legally binding contract that establishes a confidential relationship between parties to protect sensitive information from being disclosed to others. It includes key elements such as the definition of confidential information, obligations of the receiving party, exclusions, term, permitted disclosures, and consequences of breach, ensuring that proprietary information remains secure. Non-disclosure agreements are commonly used in business transactions, employment relationships, and partnerships where sensitive information is exchanged. Track Topic" [ref=f870e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/non-disclosure-agreement
+                    - link "Non-disclosure agreement 60.5K Volume +93% Growth A legally binding contract that establishes a confidential relationship between parties to protect sensitive information from being disclosed to others. It includes key elements such as the definition of confidential information, obligations of the receiving party, exclusions, term, permitted disclosures, and consequences of breach, ensuring that proprietary information remains secure. Non-disclosure agreements are commonly used in business transactions, employment relationships, and partnerships where sensitive information is exchanged. Track Topic" [ref=f870e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/non-disclosure-agreement
+                      - generic [ref=f870e255]:
+                        - generic [ref=f870e256]:
+                          - generic [ref=f870e258]: Non-disclosure agreement
+                          - generic [ref=f870e261]:
+                            - generic [ref=f870e262]:
+                              - generic [ref=f870e263]: 60.5K
+                              - generic [ref=f870e264]: Volume
+                            - generic [ref=f870e265]:
+                              - generic [ref=f870e266]: +93%
+                              - generic [ref=f870e267]: Growth
+                        - generic [ref=f870e271]:
+                          - generic [ref=f870e272]: A legally binding contract that establishes a confidential relationship between parties to protect sensitive information from being disclosed to others. It includes key elements such as the definition of confidential information, obligations of the receiving party, exclusions, term, permitted disclosures, and consequences of breach, ensuring that proprietary information remains secure. Non-disclosure agreements are commonly used in business transactions, employment relationships, and partnerships where sensitive information is exchanged.
+                          - generic [ref=f870e276]: Track Topic
+                  - link "Reword ai 14.8K Volume +5800% Growth AI-powered tool designed to help users reword and rephrase sentences or paragraphs. It leverages artificial intelligence to understand the context and provide meaningful rephrased content, making it useful for academic writing, content creation, email communication, and social media posts. The tool is particularly beneficial for individuals seeking to improve the clarity and originality of their written content. Track Topic" [ref=f870e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/reword-ai
+                    - link "Reword ai 14.8K Volume +5800% Growth AI-powered tool designed to help users reword and rephrase sentences or paragraphs. It leverages artificial intelligence to understand the context and provide meaningful rephrased content, making it useful for academic writing, content creation, email communication, and social media posts. The tool is particularly beneficial for individuals seeking to improve the clarity and originality of their written content. Track Topic" [ref=f870e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/reword-ai
+                      - generic [ref=f870e280]:
+                        - generic [ref=f870e281]:
+                          - generic [ref=f870e283]: Reword ai
+                          - generic [ref=f870e286]:
+                            - generic [ref=f870e287]:
+                              - generic [ref=f870e288]: 14.8K
+                              - generic [ref=f870e289]: Volume
+                            - generic [ref=f870e290]:
+                              - generic [ref=f870e291]: +5800%
+                              - generic [ref=f870e292]: Growth
+                        - generic [ref=f870e296]:
+                          - generic [ref=f870e297]: AI-powered tool designed to help users reword and rephrase sentences or paragraphs. It leverages artificial intelligence to understand the context and provide meaningful rephrased content, making it useful for academic writing, content creation, email communication, and social media posts. The tool is particularly beneficial for individuals seeking to improve the clarity and originality of their written content.
+                          - generic [ref=f870e301]: Track Topic
+                  - link "timekeep 230 Volume +41% Growth Timekeeping software designed to help employers manage employee time, accruals, leave, absences, and schedules efficiently. It offers a modern and intuitive interface that simplifies the tracking and management of workforce-related data, enhancing operational efficiency and compliance. Timekeep is particularly beneficial for HR departments and managers seeking to streamline time management processes and improve workforce productivity. Track Topic" [ref=f870e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/timekeep
+                    - link "timekeep 230 Volume +41% Growth Timekeeping software designed to help employers manage employee time, accruals, leave, absences, and schedules efficiently. It offers a modern and intuitive interface that simplifies the tracking and management of workforce-related data, enhancing operational efficiency and compliance. Timekeep is particularly beneficial for HR departments and managers seeking to streamline time management processes and improve workforce productivity. Track Topic" [ref=f870e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/timekeep
+                      - generic [ref=f870e305]:
+                        - generic [ref=f870e306]:
+                          - generic [ref=f870e308]: timekeep
+                          - generic [ref=f870e311]:
+                            - generic [ref=f870e312]:
+                              - generic [ref=f870e313]: "230"
+                              - generic [ref=f870e314]: Volume
+                            - generic [ref=f870e315]:
+                              - generic [ref=f870e316]: +41%
+                              - generic [ref=f870e317]: Growth
+                        - generic [ref=f870e321]:
+                          - generic [ref=f870e322]: Timekeeping software designed to help employers manage employee time, accruals, leave, absences, and schedules efficiently. It offers a modern and intuitive interface that simplifies the tracking and management of workforce-related data, enhancing operational efficiency and compliance. Timekeep is particularly beneficial for HR departments and managers seeking to streamline time management processes and improve workforce productivity.
+                          - generic [ref=f870e326]: Track Topic
+                  - link "GOconnect 8.1K Volume +233% Growth This app is designed for corporate environments, allowing employees to access news, updates, and recognitions within their company. It's built to enhance internal communication and foster stronger connections between colleagues by sharing content like updates, photos, and videos Track Topic" [ref=f870e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/goconnect
+                    - link "GOconnect 8.1K Volume +233% Growth This app is designed for corporate environments, allowing employees to access news, updates, and recognitions within their company. It's built to enhance internal communication and foster stronger connections between colleagues by sharing content like updates, photos, and videos Track Topic" [ref=f870e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/goconnect
+                      - generic [ref=f870e330]:
+                        - generic [ref=f870e331]:
+                          - generic [ref=f870e333]: GOconnect
+                          - generic [ref=f870e336]:
+                            - generic [ref=f870e337]:
+                              - generic [ref=f870e338]: 8.1K
+                              - generic [ref=f870e339]: Volume
+                            - generic [ref=f870e340]:
+                              - generic [ref=f870e341]: +233%
+                              - generic [ref=f870e342]: Growth
+                        - generic [ref=f870e346]:
+                          - generic [ref=f870e347]: This app is designed for corporate environments, allowing employees to access news, updates, and recognitions within their company. It's built to enhance internal communication and foster stronger connections between colleagues by sharing content like updates, photos, and videos
+                          - generic [ref=f870e351]: Track Topic
+                  - link "keybert 1.3K Volume +65% Growth Keyword extraction technique that leverages BERT embeddings to identify the most relevant keywords in a text. KeyBERT works by using BERT embeddings to create document and candidate keyword embeddings, then calculates the cosine similarity between them to identify the most relevant keywords. It is particularly useful for tasks such as summarization, information retrieval, and improving search engine optimization (SEO). Track Topic" [ref=f870e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/keybert
+                    - link "keybert 1.3K Volume +65% Growth Keyword extraction technique that leverages BERT embeddings to identify the most relevant keywords in a text. KeyBERT works by using BERT embeddings to create document and candidate keyword embeddings, then calculates the cosine similarity between them to identify the most relevant keywords. It is particularly useful for tasks such as summarization, information retrieval, and improving search engine optimization (SEO). Track Topic" [ref=f870e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/keybert
+                      - generic [ref=f870e355]:
+                        - generic [ref=f870e356]:
+                          - generic [ref=f870e358]: keybert
+                          - generic [ref=f870e361]:
+                            - generic [ref=f870e362]:
+                              - generic [ref=f870e363]: 1.3K
+                              - generic [ref=f870e364]: Volume
+                            - generic [ref=f870e365]:
+                              - generic [ref=f870e366]: +65%
+                              - generic [ref=f870e367]: Growth
+                        - generic [ref=f870e371]:
+                          - generic [ref=f870e372]: Keyword extraction technique that leverages BERT embeddings to identify the most relevant keywords in a text. KeyBERT works by using BERT embeddings to create document and candidate keyword embeddings, then calculates the cosine similarity between them to identify the most relevant keywords. It is particularly useful for tasks such as summarization, information retrieval, and improving search engine optimization (SEO).
+                          - generic [ref=f870e376]: Track Topic
+                  - link "Time-based one-time password 2.9K Volume +6000% Growth A two-factor authentication method that generates a temporary, one-time password based on the current time and a shared secret key. This method enhances security by ensuring that the password is only valid for a short period, typically 30 seconds, making it difficult for unauthorized users to gain access. Time-based one-time passwords are commonly used in various authentication systems to provide an additional layer of security for users. Track Topic" [ref=f870e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/time-based-one-time-password
+                    - link "Time-based one-time password 2.9K Volume +6000% Growth A two-factor authentication method that generates a temporary, one-time password based on the current time and a shared secret key. This method enhances security by ensuring that the password is only valid for a short period, typically 30 seconds, making it difficult for unauthorized users to gain access. Time-based one-time passwords are commonly used in various authentication systems to provide an additional layer of security for users. Track Topic" [ref=f870e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/time-based-one-time-password
+                      - generic [ref=f870e380]:
+                        - generic [ref=f870e381]:
+                          - generic [ref=f870e383]: Time-based one-time password
+                          - generic [ref=f870e386]:
+                            - generic [ref=f870e387]:
+                              - generic [ref=f870e388]: 2.9K
+                              - generic [ref=f870e389]: Volume
+                            - generic [ref=f870e390]:
+                              - generic [ref=f870e391]: +6000%
+                              - generic [ref=f870e392]: Growth
+                        - generic [ref=f870e396]:
+                          - generic [ref=f870e397]: A two-factor authentication method that generates a temporary, one-time password based on the current time and a shared secret key. This method enhances security by ensuring that the password is only valid for a short period, typically 30 seconds, making it difficult for unauthorized users to gain access. Time-based one-time passwords are commonly used in various authentication systems to provide an additional layer of security for users.
+                          - generic [ref=f870e401]: Track Topic
+                  - link "fttp 22.2K Volume +79% Growth Fiber to the Premises (FTTP) is a type of fiber-optic communication delivery where an optical fiber is run directly to the customer's premises. This technology provides high-speed internet access with much higher bandwidth compared to traditional copper wire connections, offering gigabit speeds and greater reliability. FTTP is particularly beneficial for residential and business users who require fast, stable, and future-proof internet connections. Track Topic" [ref=f870e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fttp
+                    - link "fttp 22.2K Volume +79% Growth Fiber to the Premises (FTTP) is a type of fiber-optic communication delivery where an optical fiber is run directly to the customer's premises. This technology provides high-speed internet access with much higher bandwidth compared to traditional copper wire connections, offering gigabit speeds and greater reliability. FTTP is particularly beneficial for residential and business users who require fast, stable, and future-proof internet connections. Track Topic" [ref=f870e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fttp
+                      - generic [ref=f870e405]:
+                        - generic [ref=f870e406]:
+                          - generic [ref=f870e408]: fttp
+                          - generic [ref=f870e411]:
+                            - generic [ref=f870e412]:
+                              - generic [ref=f870e413]: 22.2K
+                              - generic [ref=f870e414]: Volume
+                            - generic [ref=f870e415]:
+                              - generic [ref=f870e416]: +79%
+                              - generic [ref=f870e417]: Growth
+                        - generic [ref=f870e421]:
+                          - generic [ref=f870e422]: Fiber to the Premises (FTTP) is a type of fiber-optic communication delivery where an optical fiber is run directly to the customer's premises. This technology provides high-speed internet access with much higher bandwidth compared to traditional copper wire connections, offering gigabit speeds and greater reliability. FTTP is particularly beneficial for residential and business users who require fast, stable, and future-proof internet connections.
+                          - generic [ref=f870e426]: Track Topic
+                  - link "Web syndication 10 Volume +183% Growth Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually. Track Topic" [ref=f870e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/web-syndication
+                    - link "Web syndication 10 Volume +183% Growth Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually. Track Topic" [ref=f870e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/web-syndication
+                      - generic [ref=f870e430]:
+                        - generic [ref=f870e431]:
+                          - generic [ref=f870e433]: Web syndication
+                          - generic [ref=f870e436]:
+                            - generic [ref=f870e437]:
+                              - generic [ref=f870e438]: "10"
+                              - generic [ref=f870e439]: Volume
+                            - generic [ref=f870e440]:
+                              - generic [ref=f870e441]: +183%
+                              - generic [ref=f870e442]: Growth
+                        - generic [ref=f870e446]:
+                          - generic [ref=f870e447]: Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually.
+                          - generic [ref=f870e451]: Track Topic
+                  - link "shottr 33.1K Volume +8400% Growth Screenshot application for macOS that provides various features including scrolling screenshots, OCR (Optical Character Recognition), annotation, and measurement tools. Shottr differentiates itself by offering a comprehensive set of tools for capturing and editing screenshots, making it a versatile utility for users who need detailed and annotated visual documentation. The application is particularly useful for professionals and educators who require advanced screenshot capabilities for presentations, tutorials, and detailed visual communication. Track Topic" [ref=f870e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shottr
+                    - link "shottr 33.1K Volume +8400% Growth Screenshot application for macOS that provides various features including scrolling screenshots, OCR (Optical Character Recognition), annotation, and measurement tools. Shottr differentiates itself by offering a comprehensive set of tools for capturing and editing screenshots, making it a versatile utility for users who need detailed and annotated visual documentation. The application is particularly useful for professionals and educators who require advanced screenshot capabilities for presentations, tutorials, and detailed visual communication. Track Topic" [ref=f870e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shottr
+                      - generic [ref=f870e455]:
+                        - generic [ref=f870e456]:
+                          - generic [ref=f870e458]: shottr
+                          - generic [ref=f870e461]:
+                            - generic [ref=f870e462]:
+                              - generic [ref=f870e463]: 33.1K
+                              - generic [ref=f870e464]: Volume
+                            - generic [ref=f870e465]:
+                              - generic [ref=f870e466]: +8400%
+                              - generic [ref=f870e467]: Growth
+                        - generic [ref=f870e471]:
+                          - generic [ref=f870e472]: Screenshot application for macOS that provides various features including scrolling screenshots, OCR (Optical Character Recognition), annotation, and measurement tools. Shottr differentiates itself by offering a comprehensive set of tools for capturing and editing screenshots, making it a versatile utility for users who need detailed and annotated visual documentation. The application is particularly useful for professionals and educators who require advanced screenshot capabilities for presentations, tutorials, and detailed visual communication.
+                          - generic [ref=f870e476]: Track Topic
+                  - link "Self-hosting 22.2K Volume +3900% Growth The practice of running and maintaining a service or application on one's own server, rather than relying on third-party providers. This approach offers greater control over data, privacy, and customization but requires technical knowledge and resources to manage and secure the infrastructure. Self-hosting is particularly beneficial for individuals or organizations that prioritize data privacy, customization, and have the technical expertise to manage their own servers. Track Topic" [ref=f870e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/self-hosting
+                    - link "Self-hosting 22.2K Volume +3900% Growth The practice of running and maintaining a service or application on one's own server, rather than relying on third-party providers. This approach offers greater control over data, privacy, and customization but requires technical knowledge and resources to manage and secure the infrastructure. Self-hosting is particularly beneficial for individuals or organizations that prioritize data privacy, customization, and have the technical expertise to manage their own servers. Track Topic" [ref=f870e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/self-hosting
+                      - generic [ref=f870e480]:
+                        - generic [ref=f870e481]:
+                          - generic [ref=f870e483]: Self-hosting
+                          - generic [ref=f870e486]:
+                            - generic [ref=f870e487]:
+                              - generic [ref=f870e488]: 22.2K
+                              - generic [ref=f870e489]: Volume
+                            - generic [ref=f870e490]:
+                              - generic [ref=f870e491]: +3900%
+                              - generic [ref=f870e492]: Growth
+                        - generic [ref=f870e496]:
+                          - generic [ref=f870e497]: The practice of running and maintaining a service or application on one's own server, rather than relying on third-party providers. This approach offers greater control over data, privacy, and customization but requires technical knowledge and resources to manage and secure the infrastructure. Self-hosting is particularly beneficial for individuals or organizations that prioritize data privacy, customization, and have the technical expertise to manage their own servers.
+                          - generic [ref=f870e501]: Track Topic
+                  - link "Wax melter 14.8K Volume +6% Growth A device used to melt wax for various purposes, such as candle making, crafting, or industrial applications. It typically consists of a heating element and a container to hold the wax, heating it to a liquid state for easier use in molds or other processes. Wax melters are commonly used by candle makers, crafters, and industries requiring wax as a lubricant or coating. Track Topic" [ref=f870e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wax-melter
+                    - link "Wax melter 14.8K Volume +6% Growth A device used to melt wax for various purposes, such as candle making, crafting, or industrial applications. It typically consists of a heating element and a container to hold the wax, heating it to a liquid state for easier use in molds or other processes. Wax melters are commonly used by candle makers, crafters, and industries requiring wax as a lubricant or coating. Track Topic" [ref=f870e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wax-melter
+                      - generic [ref=f870e505]:
+                        - generic [ref=f870e506]:
+                          - generic [ref=f870e508]: Wax melter
+                          - generic [ref=f870e511]:
+                            - generic [ref=f870e512]:
+                              - generic [ref=f870e513]: 14.8K
+                              - generic [ref=f870e514]: Volume
+                            - generic [ref=f870e515]:
+                              - generic [ref=f870e516]: +6%
+                              - generic [ref=f870e517]: Growth
+                        - generic [ref=f870e521]:
+                          - generic [ref=f870e522]: A device used to melt wax for various purposes, such as candle making, crafting, or industrial applications. It typically consists of a heating element and a container to hold the wax, heating it to a liquid state for easier use in molds or other processes. Wax melters are commonly used by candle makers, crafters, and industries requiring wax as a lubricant or coating.
+                          - generic [ref=f870e526]: Track Topic
+                  - link "Revenue enablement 480 Volume +2100% Growth Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth. Track Topic" [ref=f870e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/revenue-enablement
+                    - link "Revenue enablement 480 Volume +2100% Growth Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth. Track Topic" [ref=f870e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/revenue-enablement
+                      - generic [ref=f870e530]:
+                        - generic [ref=f870e531]:
+                          - generic [ref=f870e533]: Revenue enablement
+                          - generic [ref=f870e536]:
+                            - generic [ref=f870e537]:
+                              - generic [ref=f870e538]: "480"
+                              - generic [ref=f870e539]: Volume
+                            - generic [ref=f870e540]:
+                              - generic [ref=f870e541]: +2100%
+                              - generic [ref=f870e542]: Growth
+                        - generic [ref=f870e546]:
+                          - generic [ref=f870e547]: Revenue enablement is a strategic approach that focuses on aligning and optimizing all revenue-generating functions within an organization, such as sales, marketing, and customer success, to drive growth and efficiency. It involves providing these teams with the necessary tools, resources, and training to enhance their performance, including sales training, marketing automation tools, CRM systems, and data analytics. This approach primarily benefits businesses looking to improve sales performance, customer retention, and overall revenue growth.
+                          - generic [ref=f870e551]: Track Topic
+                  - link "DS Logon 49.5K Volume +34% Growth The Department of Defense Self-Service Logon (DS Logon) is a secure, self-service logon ID that allows individuals to access several websites using a single username and password. It provides a convenient and secure way for users to access various online services and resources provided by the Department of Defense and other affiliated organizations, enhancing user experience and security. DS Logon is primarily targeted at military personnel, veterans, and their families who need streamlined access to multiple DoD-related online services. Track Topic" [ref=f870e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ds-logon
+                    - link "DS Logon 49.5K Volume +34% Growth The Department of Defense Self-Service Logon (DS Logon) is a secure, self-service logon ID that allows individuals to access several websites using a single username and password. It provides a convenient and secure way for users to access various online services and resources provided by the Department of Defense and other affiliated organizations, enhancing user experience and security. DS Logon is primarily targeted at military personnel, veterans, and their families who need streamlined access to multiple DoD-related online services. Track Topic" [ref=f870e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ds-logon
+                      - generic [ref=f870e555]:
+                        - generic [ref=f870e556]:
+                          - generic [ref=f870e558]: DS Logon
+                          - generic [ref=f870e561]:
+                            - generic [ref=f870e562]:
+                              - generic [ref=f870e563]: 49.5K
+                              - generic [ref=f870e564]: Volume
+                            - generic [ref=f870e565]:
+                              - generic [ref=f870e566]: +34%
+                              - generic [ref=f870e567]: Growth
+                        - generic [ref=f870e571]:
+                          - generic [ref=f870e572]: The Department of Defense Self-Service Logon (DS Logon) is a secure, self-service logon ID that allows individuals to access several websites using a single username and password. It provides a convenient and secure way for users to access various online services and resources provided by the Department of Defense and other affiliated organizations, enhancing user experience and security. DS Logon is primarily targeted at military personnel, veterans, and their families who need streamlined access to multiple DoD-related online services.
+                          - generic [ref=f870e576]: Track Topic
+                  - link "stagenow 1.9K Volume +89% Growth Staging solution developed by Zebra Technologies for Android devices running Nougat or later. StageNow simplifies the process of creating profiles and deploying devices, offering an efficient way to manage and configure multiple devices in a business environment. It is particularly beneficial for IT administrators and businesses that require streamlined device management and deployment solutions. Track Topic" [ref=f870e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stagenow
+                    - link "stagenow 1.9K Volume +89% Growth Staging solution developed by Zebra Technologies for Android devices running Nougat or later. StageNow simplifies the process of creating profiles and deploying devices, offering an efficient way to manage and configure multiple devices in a business environment. It is particularly beneficial for IT administrators and businesses that require streamlined device management and deployment solutions. Track Topic" [ref=f870e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stagenow
+                      - generic [ref=f870e580]:
+                        - generic [ref=f870e581]:
+                          - generic [ref=f870e583]: stagenow
+                          - generic [ref=f870e586]:
+                            - generic [ref=f870e587]:
+                              - generic [ref=f870e588]: 1.9K
+                              - generic [ref=f870e589]: Volume
+                            - generic [ref=f870e590]:
+                              - generic [ref=f870e591]: +89%
+                              - generic [ref=f870e592]: Growth
+                        - generic [ref=f870e596]:
+                          - generic [ref=f870e597]: Staging solution developed by Zebra Technologies for Android devices running Nougat or later. StageNow simplifies the process of creating profiles and deploying devices, offering an efficient way to manage and configure multiple devices in a business environment. It is particularly beneficial for IT administrators and businesses that require streamlined device management and deployment solutions.
+                          - generic [ref=f870e601]: Track Topic
+                  - link "self-publish 12.1K Volume +31% Growth Self-publishing is the process where authors publish their own books or media without the involvement of an established publisher. This method allows authors to maintain full control over the content, design, and distribution of their work, often resulting in higher royalties per sale compared to traditional publishing. Self-publishing is particularly beneficial for authors who prefer creative control and are willing to handle the marketing and production aspects of their work. Track Topic" [ref=f870e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/self-publish
+                    - link "self-publish 12.1K Volume +31% Growth Self-publishing is the process where authors publish their own books or media without the involvement of an established publisher. This method allows authors to maintain full control over the content, design, and distribution of their work, often resulting in higher royalties per sale compared to traditional publishing. Self-publishing is particularly beneficial for authors who prefer creative control and are willing to handle the marketing and production aspects of their work. Track Topic" [ref=f870e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/self-publish
+                      - generic [ref=f870e605]:
+                        - generic [ref=f870e606]:
+                          - generic [ref=f870e608]: self-publish
+                          - generic [ref=f870e611]:
+                            - generic [ref=f870e612]:
+                              - generic [ref=f870e613]: 12.1K
+                              - generic [ref=f870e614]: Volume
+                            - generic [ref=f870e615]:
+                              - generic [ref=f870e616]: +31%
+                              - generic [ref=f870e617]: Growth
+                        - generic [ref=f870e621]:
+                          - generic [ref=f870e622]: Self-publishing is the process where authors publish their own books or media without the involvement of an established publisher. This method allows authors to maintain full control over the content, design, and distribution of their work, often resulting in higher royalties per sale compared to traditional publishing. Self-publishing is particularly beneficial for authors who prefer creative control and are willing to handle the marketing and production aspects of their work.
+                          - generic [ref=f870e626]: Track Topic
+                  - 'link "loongarch 2.9K Volume +1080% Growth LoongArch is a RISC (Reduced Instruction Set Computing) Instruction Set Architecture developed by Loongson. It offers three variants: a reduced 32-bit version (LA32R), a standard 32-bit version (LA32S), and a 64-bit version (LA64), providing flexibility for different computing needs. This architecture is aimed at developers and organizations seeking an alternative to other RISC architectures like MIPS or RISC-V, with applications in various computing environments. Track Topic" [ref=f870e628] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/loongarch
+                    - 'link "loongarch 2.9K Volume +1080% Growth LoongArch is a RISC (Reduced Instruction Set Computing) Instruction Set Architecture developed by Loongson. It offers three variants: a reduced 32-bit version (LA32R), a standard 32-bit version (LA32S), and a 64-bit version (LA64), providing flexibility for different computing needs. This architecture is aimed at developers and organizations seeking an alternative to other RISC architectures like MIPS or RISC-V, with applications in various computing environments. Track Topic" [ref=f870e629]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/loongarch
+                      - generic [ref=f870e630]:
+                        - generic [ref=f870e631]:
+                          - generic [ref=f870e633]: loongarch
+                          - generic [ref=f870e636]:
+                            - generic [ref=f870e637]:
+                              - generic [ref=f870e638]: 2.9K
+                              - generic [ref=f870e639]: Volume
+                            - generic [ref=f870e640]:
+                              - generic [ref=f870e641]: +1080%
+                              - generic [ref=f870e642]: Growth
+                        - generic [ref=f870e646]:
+                          - generic [ref=f870e647]: "LoongArch is a RISC (Reduced Instruction Set Computing) Instruction Set Architecture developed by Loongson. It offers three variants: a reduced 32-bit version (LA32R), a standard 32-bit version (LA32S), and a 64-bit version (LA64), providing flexibility for different computing needs. This architecture is aimed at developers and organizations seeking an alternative to other RISC architectures like MIPS or RISC-V, with applications in various computing environments."
+                          - generic [ref=f870e651]: Track Topic
+                  - link "Workflow automation platform 2.9K Volume +5100% Growth Tools designed to automate routine project activities such as task assignment, progress tracking, and communication. These platforms help streamline processes, reduce manual effort, and free up time for more strategic and critical aspects of project management, thereby improving efficiency, consistency, and productivity in various business operations. Workflow automation platforms are primarily used by businesses and organizations looking to enhance their operational efficiency and reduce the burden of repetitive tasks. Track Topic" [ref=f870e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/workflow-automation-platform
+                    - link "Workflow automation platform 2.9K Volume +5100% Growth Tools designed to automate routine project activities such as task assignment, progress tracking, and communication. These platforms help streamline processes, reduce manual effort, and free up time for more strategic and critical aspects of project management, thereby improving efficiency, consistency, and productivity in various business operations. Workflow automation platforms are primarily used by businesses and organizations looking to enhance their operational efficiency and reduce the burden of repetitive tasks. Track Topic" [ref=f870e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workflow-automation-platform
+                      - generic [ref=f870e655]:
+                        - generic [ref=f870e656]:
+                          - generic [ref=f870e658]: Workflow automation platform
+                          - generic [ref=f870e661]:
+                            - generic [ref=f870e662]:
+                              - generic [ref=f870e663]: 2.9K
+                              - generic [ref=f870e664]: Volume
+                            - generic [ref=f870e665]:
+                              - generic [ref=f870e666]: +5100%
+                              - generic [ref=f870e667]: Growth
+                        - generic [ref=f870e671]:
+                          - generic [ref=f870e672]: Tools designed to automate routine project activities such as task assignment, progress tracking, and communication. These platforms help streamline processes, reduce manual effort, and free up time for more strategic and critical aspects of project management, thereby improving efficiency, consistency, and productivity in various business operations. Workflow automation platforms are primarily used by businesses and organizations looking to enhance their operational efficiency and reduce the burden of repetitive tasks.
+                          - generic [ref=f870e676]: Track Topic
+                  - link "ptaas 1K Volume +2700% Growth Service model that combines manual human penetration testing with a modern delivery platform. PTaaS is designed to deploy ongoing penetration testing programs efficiently, offering features like integrations, ease of reporting, and eliminating the need for repeated procurement processes for each test. This service is particularly beneficial for organizations seeking continuous security assessments and streamlined vulnerability management. Track Topic" [ref=f870e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ptaas
+                    - link "ptaas 1K Volume +2700% Growth Service model that combines manual human penetration testing with a modern delivery platform. PTaaS is designed to deploy ongoing penetration testing programs efficiently, offering features like integrations, ease of reporting, and eliminating the need for repeated procurement processes for each test. This service is particularly beneficial for organizations seeking continuous security assessments and streamlined vulnerability management. Track Topic" [ref=f870e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ptaas
+                      - generic [ref=f870e680]:
+                        - generic [ref=f870e681]:
+                          - generic [ref=f870e683]: ptaas
+                          - generic [ref=f870e686]:
+                            - generic [ref=f870e687]:
+                              - generic [ref=f870e688]: 1K
+                              - generic [ref=f870e689]: Volume
+                            - generic [ref=f870e690]:
+                              - generic [ref=f870e691]: +2700%
+                              - generic [ref=f870e692]: Growth
+                        - generic [ref=f870e696]:
+                          - generic [ref=f870e697]: Service model that combines manual human penetration testing with a modern delivery platform. PTaaS is designed to deploy ongoing penetration testing programs efficiently, offering features like integrations, ease of reporting, and eliminating the need for repeated procurement processes for each test. This service is particularly beneficial for organizations seeking continuous security assessments and streamlined vulnerability management.
+                          - generic [ref=f870e701]: Track Topic
+                  - link "Configure, price and quote 90 Volume +88% Growth Software tool used by companies to assist sales teams in configuring products or services, setting pricing based on various factors, and generating quotes for customers. CPQ software streamlines the sales process by automating the configuration, pricing, and quoting tasks, reducing errors and improving efficiency, particularly for complex products with many customizable options. This tool is primarily targeted at sales teams in industries with intricate product offerings, such as manufacturing, technology, and telecommunications, aiming to enhance accuracy and speed in the sales cycle. Track Topic" [ref=f870e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/configure-price-and-quote
+                    - link "Configure, price and quote 90 Volume +88% Growth Software tool used by companies to assist sales teams in configuring products or services, setting pricing based on various factors, and generating quotes for customers. CPQ software streamlines the sales process by automating the configuration, pricing, and quoting tasks, reducing errors and improving efficiency, particularly for complex products with many customizable options. This tool is primarily targeted at sales teams in industries with intricate product offerings, such as manufacturing, technology, and telecommunications, aiming to enhance accuracy and speed in the sales cycle. Track Topic" [ref=f870e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/configure-price-and-quote
+                      - generic [ref=f870e705]:
+                        - generic [ref=f870e706]:
+                          - generic [ref=f870e708]: Configure, price and quote
+                          - generic [ref=f870e711]:
+                            - generic [ref=f870e712]:
+                              - generic [ref=f870e713]: "90"
+                              - generic [ref=f870e714]: Volume
+                            - generic [ref=f870e715]:
+                              - generic [ref=f870e716]: +88%
+                              - generic [ref=f870e717]: Growth
+                        - generic [ref=f870e721]:
+                          - generic [ref=f870e722]: Software tool used by companies to assist sales teams in configuring products or services, setting pricing based on various factors, and generating quotes for customers. CPQ software streamlines the sales process by automating the configuration, pricing, and quoting tasks, reducing errors and improving efficiency, particularly for complex products with many customizable options. This tool is primarily targeted at sales teams in industries with intricate product offerings, such as manufacturing, technology, and telecommunications, aiming to enhance accuracy and speed in the sales cycle.
+                          - generic [ref=f870e726]: Track Topic
+                  - link "Niche marketing 22.2K Volume +108% Growth Marketing strategy that focuses on targeting a specific segment of the market that is not being addressed by mainstream providers. This approach allows businesses to cater to the unique needs and preferences of a particular group of customers, often leading to higher customer loyalty and reduced competition. Niche marketing is particularly beneficial for businesses looking to build strong relationships with a focused customer base and position themselves as experts in a specialized area. Track Topic" [ref=f870e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/niche-marketing
+                    - link "Niche marketing 22.2K Volume +108% Growth Marketing strategy that focuses on targeting a specific segment of the market that is not being addressed by mainstream providers. This approach allows businesses to cater to the unique needs and preferences of a particular group of customers, often leading to higher customer loyalty and reduced competition. Niche marketing is particularly beneficial for businesses looking to build strong relationships with a focused customer base and position themselves as experts in a specialized area. Track Topic" [ref=f870e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/niche-marketing
+                      - generic [ref=f870e730]:
+                        - generic [ref=f870e731]:
+                          - generic [ref=f870e733]: Niche marketing
+                          - generic [ref=f870e736]:
+                            - generic [ref=f870e737]:
+                              - generic [ref=f870e738]: 22.2K
+                              - generic [ref=f870e739]: Volume
+                            - generic [ref=f870e740]:
+                              - generic [ref=f870e741]: +108%
+                              - generic [ref=f870e742]: Growth
+                        - generic [ref=f870e746]:
+                          - generic [ref=f870e747]: Marketing strategy that focuses on targeting a specific segment of the market that is not being addressed by mainstream providers. This approach allows businesses to cater to the unique needs and preferences of a particular group of customers, often leading to higher customer loyalty and reduced competition. Niche marketing is particularly beneficial for businesses looking to build strong relationships with a focused customer base and position themselves as experts in a specialized area.
+                          - generic [ref=f870e751]: Track Topic
+                  - link "Business Process Outsourcing 9.9K Volume +150% Growth Business Process Outsourcing (BPO) involves contracting standard business functions to be handled by a third-party service provider. It is commonly used for tasks such as customer service, payroll, human resources, accounting, and other administrative functions, allowing companies to reduce costs, improve efficiency, and focus on their core business activities. BPO services are primarily targeted at businesses looking to streamline operations and enhance productivity by leveraging specialized external expertise. Track Topic" [ref=f870e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-process-outsourcing
+                    - link "Business Process Outsourcing 9.9K Volume +150% Growth Business Process Outsourcing (BPO) involves contracting standard business functions to be handled by a third-party service provider. It is commonly used for tasks such as customer service, payroll, human resources, accounting, and other administrative functions, allowing companies to reduce costs, improve efficiency, and focus on their core business activities. BPO services are primarily targeted at businesses looking to streamline operations and enhance productivity by leveraging specialized external expertise. Track Topic" [ref=f870e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-process-outsourcing
+                      - generic [ref=f870e755]:
+                        - generic [ref=f870e756]:
+                          - generic [ref=f870e758]: Business Process Outsourcing
+                          - generic [ref=f870e761]:
+                            - generic [ref=f870e762]:
+                              - generic [ref=f870e763]: 9.9K
+                              - generic [ref=f870e764]: Volume
+                            - generic [ref=f870e765]:
+                              - generic [ref=f870e766]: +150%
+                              - generic [ref=f870e767]: Growth
+                        - generic [ref=f870e771]:
+                          - generic [ref=f870e772]: Business Process Outsourcing (BPO) involves contracting standard business functions to be handled by a third-party service provider. It is commonly used for tasks such as customer service, payroll, human resources, accounting, and other administrative functions, allowing companies to reduce costs, improve efficiency, and focus on their core business activities. BPO services are primarily targeted at businesses looking to streamline operations and enhance productivity by leveraging specialized external expertise.
+                          - generic [ref=f870e776]: Track Topic
+                  - link "Business process management 12.1K Volume +116% Growth Systematic approach to improving an organization's business processes through design, modeling, execution, monitoring, and optimization. BPM aims to enhance efficiency, effectiveness, and agility in operations by aligning processes with strategic goals, often utilizing various methodologies and tools. It is particularly beneficial for organizations seeking to streamline operations, reduce costs, and improve overall performance. Track Topic" [ref=f870e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-process-management
+                    - link "Business process management 12.1K Volume +116% Growth Systematic approach to improving an organization's business processes through design, modeling, execution, monitoring, and optimization. BPM aims to enhance efficiency, effectiveness, and agility in operations by aligning processes with strategic goals, often utilizing various methodologies and tools. It is particularly beneficial for organizations seeking to streamline operations, reduce costs, and improve overall performance. Track Topic" [ref=f870e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-process-management
+                      - generic [ref=f870e780]:
+                        - generic [ref=f870e781]:
+                          - generic [ref=f870e783]: Business process management
+                          - generic [ref=f870e786]:
+                            - generic [ref=f870e787]:
+                              - generic [ref=f870e788]: 12.1K
+                              - generic [ref=f870e789]: Volume
+                            - generic [ref=f870e790]:
+                              - generic [ref=f870e791]: +116%
+                              - generic [ref=f870e792]: Growth
+                        - generic [ref=f870e796]:
+                          - generic [ref=f870e797]: Systematic approach to improving an organization's business processes through design, modeling, execution, monitoring, and optimization. BPM aims to enhance efficiency, effectiveness, and agility in operations by aligning processes with strategic goals, often utilizing various methodologies and tools. It is particularly beneficial for organizations seeking to streamline operations, reduce costs, and improve overall performance.
+                          - generic [ref=f870e801]: Track Topic
+                  - link "Pi planning 14.8K Volume +156% Growth A significant event in the Scaled Agile Framework (SAFe) methodology, PI (Program Increment) planning aims to align teams and stakeholders to a shared mission and vision. It involves all members of the Agile Release Train (ART), including Agile teams, Product Owners, Scrum Masters, and other stakeholders, to break down features into user stories, estimate work, identify dependencies, and plan iterations. PI planning is particularly beneficial for large organizations looking to scale agile practices and ensure coordinated, efficient delivery of features over an 8-12 week period. Track Topic" [ref=f870e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pi-planning
+                    - link "Pi planning 14.8K Volume +156% Growth A significant event in the Scaled Agile Framework (SAFe) methodology, PI (Program Increment) planning aims to align teams and stakeholders to a shared mission and vision. It involves all members of the Agile Release Train (ART), including Agile teams, Product Owners, Scrum Masters, and other stakeholders, to break down features into user stories, estimate work, identify dependencies, and plan iterations. PI planning is particularly beneficial for large organizations looking to scale agile practices and ensure coordinated, efficient delivery of features over an 8-12 week period. Track Topic" [ref=f870e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pi-planning
+                      - generic [ref=f870e805]:
+                        - generic [ref=f870e806]:
+                          - generic [ref=f870e808]: Pi planning
+                          - generic [ref=f870e811]:
+                            - generic [ref=f870e812]:
+                              - generic [ref=f870e813]: 14.8K
+                              - generic [ref=f870e814]: Volume
+                            - generic [ref=f870e815]:
+                              - generic [ref=f870e816]: +156%
+                              - generic [ref=f870e817]: Growth
+                        - generic [ref=f870e821]:
+                          - generic [ref=f870e822]: A significant event in the Scaled Agile Framework (SAFe) methodology, PI (Program Increment) planning aims to align teams and stakeholders to a shared mission and vision. It involves all members of the Agile Release Train (ART), including Agile teams, Product Owners, Scrum Masters, and other stakeholders, to break down features into user stories, estimate work, identify dependencies, and plan iterations. PI planning is particularly beneficial for large organizations looking to scale agile practices and ensure coordinated, efficient delivery of features over an 8-12 week period.
+                          - generic [ref=f870e826]: Track Topic
+                  - link "Ai editor 201K Volume +6000% Growth Software tools that leverage artificial intelligence to enhance and simplify the process of editing photos and videos. AI editors like Pixlr and Luminar Neo offer features such as AI image generation, sky replacement, portrait enhancement, and automatic adjustments, making the editing process more efficient and accessible. These tools are particularly beneficial for users with limited technical skills who seek to achieve professional-quality edits with ease. Track Topic" [ref=f870e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-editor
+                    - link "Ai editor 201K Volume +6000% Growth Software tools that leverage artificial intelligence to enhance and simplify the process of editing photos and videos. AI editors like Pixlr and Luminar Neo offer features such as AI image generation, sky replacement, portrait enhancement, and automatic adjustments, making the editing process more efficient and accessible. These tools are particularly beneficial for users with limited technical skills who seek to achieve professional-quality edits with ease. Track Topic" [ref=f870e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-editor
+                      - generic [ref=f870e830]:
+                        - generic [ref=f870e831]:
+                          - generic [ref=f870e833]: Ai editor
+                          - generic [ref=f870e836]:
+                            - generic [ref=f870e837]:
+                              - generic [ref=f870e838]: 201K
+                              - generic [ref=f870e839]: Volume
+                            - generic [ref=f870e840]:
+                              - generic [ref=f870e841]: +6000%
+                              - generic [ref=f870e842]: Growth
+                        - generic [ref=f870e846]:
+                          - generic [ref=f870e847]: Software tools that leverage artificial intelligence to enhance and simplify the process of editing photos and videos. AI editors like Pixlr and Luminar Neo offer features such as AI image generation, sky replacement, portrait enhancement, and automatic adjustments, making the editing process more efficient and accessible. These tools are particularly beneficial for users with limited technical skills who seek to achieve professional-quality edits with ease.
+                          - generic [ref=f870e851]: Track Topic
+                  - link "filestore 3.6K Volume +95% Growth Fully managed file storage service that provides high-performance file systems for applications requiring a file system interface and shared file system for data. It offers features such as instantaneous backups, snapshots, and scalability, making it a persistent and shareable storage layer suitable for various use cases. Filestore is ideal for businesses needing data protection, application development, and high-performance computing solutions. Track Topic" [ref=f870e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/filestore
+                    - link "filestore 3.6K Volume +95% Growth Fully managed file storage service that provides high-performance file systems for applications requiring a file system interface and shared file system for data. It offers features such as instantaneous backups, snapshots, and scalability, making it a persistent and shareable storage layer suitable for various use cases. Filestore is ideal for businesses needing data protection, application development, and high-performance computing solutions. Track Topic" [ref=f870e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/filestore
+                      - generic [ref=f870e855]:
+                        - generic [ref=f870e856]:
+                          - generic [ref=f870e858]: filestore
+                          - generic [ref=f870e861]:
+                            - generic [ref=f870e862]:
+                              - generic [ref=f870e863]: 3.6K
+                              - generic [ref=f870e864]: Volume
+                            - generic [ref=f870e865]:
+                              - generic [ref=f870e866]: +95%
+                              - generic [ref=f870e867]: Growth
+                        - generic [ref=f870e871]:
+                          - generic [ref=f870e872]: Fully managed file storage service that provides high-performance file systems for applications requiring a file system interface and shared file system for data. It offers features such as instantaneous backups, snapshots, and scalability, making it a persistent and shareable storage layer suitable for various use cases. Filestore is ideal for businesses needing data protection, application development, and high-performance computing solutions.
+                          - generic [ref=f870e876]: Track Topic
+                  - link "Cover letter generator 12.1K Volume +467% Growth Tool that uses artificial intelligence to assist users in creating high-quality cover letters for job applications. These generators streamline the cover letter writing process by providing templates, suggestions, and personalized content based on user input, differentiating themselves by offering time-saving and user-friendly features. Cover letter generators are particularly beneficial for job seekers looking to efficiently produce professional cover letters tailored to specific job postings. Track Topic" [ref=f870e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cover-letter-generator
+                    - link "Cover letter generator 12.1K Volume +467% Growth Tool that uses artificial intelligence to assist users in creating high-quality cover letters for job applications. These generators streamline the cover letter writing process by providing templates, suggestions, and personalized content based on user input, differentiating themselves by offering time-saving and user-friendly features. Cover letter generators are particularly beneficial for job seekers looking to efficiently produce professional cover letters tailored to specific job postings. Track Topic" [ref=f870e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cover-letter-generator
+                      - generic [ref=f870e880]:
+                        - generic [ref=f870e881]:
+                          - generic [ref=f870e883]: Cover letter generator
+                          - generic [ref=f870e886]:
+                            - generic [ref=f870e887]:
+                              - generic [ref=f870e888]: 12.1K
+                              - generic [ref=f870e889]: Volume
+                            - generic [ref=f870e890]:
+                              - generic [ref=f870e891]: +467%
+                              - generic [ref=f870e892]: Growth
+                        - generic [ref=f870e896]:
+                          - generic [ref=f870e897]: Tool that uses artificial intelligence to assist users in creating high-quality cover letters for job applications. These generators streamline the cover letter writing process by providing templates, suggestions, and personalized content based on user input, differentiating themselves by offering time-saving and user-friendly features. Cover letter generators are particularly beneficial for job seekers looking to efficiently produce professional cover letters tailored to specific job postings.
+                          - generic [ref=f870e901]: Track Topic
+                  - link "Ai book writing 8.1K Volume +4800% Growth The use of artificial intelligence tools to assist in the creation of written content. These tools, such as Sudowrite's Story Engine, OpenAI's GPT-3, AI Dungeon, and Scrivener with AI plugins, can generate text, provide writing suggestions, and improve the overall quality of the writing, making the book-writing process more efficient and accessible. AI book writing is particularly beneficial for authors, content creators, and individuals looking to streamline their writing process and enhance creativity. Track Topic" [ref=f870e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-book-writing
+                    - link "Ai book writing 8.1K Volume +4800% Growth The use of artificial intelligence tools to assist in the creation of written content. These tools, such as Sudowrite's Story Engine, OpenAI's GPT-3, AI Dungeon, and Scrivener with AI plugins, can generate text, provide writing suggestions, and improve the overall quality of the writing, making the book-writing process more efficient and accessible. AI book writing is particularly beneficial for authors, content creators, and individuals looking to streamline their writing process and enhance creativity. Track Topic" [ref=f870e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-book-writing
+                      - generic [ref=f870e905]:
+                        - generic [ref=f870e906]:
+                          - generic [ref=f870e908]: Ai book writing
+                          - generic [ref=f870e911]:
+                            - generic [ref=f870e912]:
+                              - generic [ref=f870e913]: 8.1K
+                              - generic [ref=f870e914]: Volume
+                            - generic [ref=f870e915]:
+                              - generic [ref=f870e916]: +4800%
+                              - generic [ref=f870e917]: Growth
+                        - generic [ref=f870e921]:
+                          - generic [ref=f870e922]: The use of artificial intelligence tools to assist in the creation of written content. These tools, such as Sudowrite's Story Engine, OpenAI's GPT-3, AI Dungeon, and Scrivener with AI plugins, can generate text, provide writing suggestions, and improve the overall quality of the writing, making the book-writing process more efficient and accessible. AI book writing is particularly beneficial for authors, content creators, and individuals looking to streamline their writing process and enhance creativity.
+                          - generic [ref=f870e926]: Track Topic
+                  - link "Saas procurement 260 Volume +2500% Growth Process of acquiring software-as-a-service (SaaS) solutions to meet an organization's business needs. SaaS procurement involves evaluating business requirements, researching and comparing different software options, negotiating terms with vendors, and implementing the chosen software to support business objectives. This process is essential for organizations looking to optimize their software investments and ensure they select the most suitable solutions for their operational needs. Track Topic" [ref=f870e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/saas-procurement
+                    - link "Saas procurement 260 Volume +2500% Growth Process of acquiring software-as-a-service (SaaS) solutions to meet an organization's business needs. SaaS procurement involves evaluating business requirements, researching and comparing different software options, negotiating terms with vendors, and implementing the chosen software to support business objectives. This process is essential for organizations looking to optimize their software investments and ensure they select the most suitable solutions for their operational needs. Track Topic" [ref=f870e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/saas-procurement
+                      - generic [ref=f870e930]:
+                        - generic [ref=f870e931]:
+                          - generic [ref=f870e933]: Saas procurement
+                          - generic [ref=f870e936]:
+                            - generic [ref=f870e937]:
+                              - generic [ref=f870e938]: "260"
+                              - generic [ref=f870e939]: Volume
+                            - generic [ref=f870e940]:
+                              - generic [ref=f870e941]: +2500%
+                              - generic [ref=f870e942]: Growth
+                        - generic [ref=f870e946]:
+                          - generic [ref=f870e947]: Process of acquiring software-as-a-service (SaaS) solutions to meet an organization's business needs. SaaS procurement involves evaluating business requirements, researching and comparing different software options, negotiating terms with vendors, and implementing the chosen software to support business objectives. This process is essential for organizations looking to optimize their software investments and ensure they select the most suitable solutions for their operational needs.
+                          - generic [ref=f870e951]: Track Topic
+                  - link "AI personal assistant 9.9K Volume +4900% Growth Software agents designed to perform tasks or services for individuals based on commands or questions. These assistants utilize natural language processing (NLP) and speech recognition to understand and respond to voice commands, offering functionalities such as setting reminders, sending messages, playing music, and providing weather updates. AI personal assistants are primarily targeted at users of smartphones, smart speakers, and other smart devices seeking convenience and efficiency in managing daily tasks. Track Topic" [ref=f870e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-personal-assistant
+                    - link "AI personal assistant 9.9K Volume +4900% Growth Software agents designed to perform tasks or services for individuals based on commands or questions. These assistants utilize natural language processing (NLP) and speech recognition to understand and respond to voice commands, offering functionalities such as setting reminders, sending messages, playing music, and providing weather updates. AI personal assistants are primarily targeted at users of smartphones, smart speakers, and other smart devices seeking convenience and efficiency in managing daily tasks. Track Topic" [ref=f870e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-personal-assistant
+                      - generic [ref=f870e955]:
+                        - generic [ref=f870e956]:
+                          - generic [ref=f870e958]: AI personal assistant
+                          - generic [ref=f870e961]:
+                            - generic [ref=f870e962]:
+                              - generic [ref=f870e963]: 9.9K
+                              - generic [ref=f870e964]: Volume
+                            - generic [ref=f870e965]:
+                              - generic [ref=f870e966]: +4900%
+                              - generic [ref=f870e967]: Growth
+                        - generic [ref=f870e971]:
+                          - generic [ref=f870e972]: Software agents designed to perform tasks or services for individuals based on commands or questions. These assistants utilize natural language processing (NLP) and speech recognition to understand and respond to voice commands, offering functionalities such as setting reminders, sending messages, playing music, and providing weather updates. AI personal assistants are primarily targeted at users of smartphones, smart speakers, and other smart devices seeking convenience and efficiency in managing daily tasks.
+                          - generic [ref=f870e976]: Track Topic
+                  - link "Near-field communication 12.1K Volume +3800% Growth Near-field communication (NFC) is a set of communication protocols that enable two electronic devices to establish communication by bringing them within close proximity, typically within 4 cm. It operates at a frequency of 13.56 MHz and can transfer data at rates ranging from 106 to 424 kbit/s, making it suitable for applications like contactless payment systems, electronic ticketing, and data exchange. NFC is particularly beneficial for users seeking secure and convenient methods for quick transactions and data sharing. Track Topic" [ref=f870e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/near-field-communication
+                    - link "Near-field communication 12.1K Volume +3800% Growth Near-field communication (NFC) is a set of communication protocols that enable two electronic devices to establish communication by bringing them within close proximity, typically within 4 cm. It operates at a frequency of 13.56 MHz and can transfer data at rates ranging from 106 to 424 kbit/s, making it suitable for applications like contactless payment systems, electronic ticketing, and data exchange. NFC is particularly beneficial for users seeking secure and convenient methods for quick transactions and data sharing. Track Topic" [ref=f870e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/near-field-communication
+                      - generic [ref=f870e980]:
+                        - generic [ref=f870e981]:
+                          - generic [ref=f870e983]: Near-field communication
+                          - generic [ref=f870e986]:
+                            - generic [ref=f870e987]:
+                              - generic [ref=f870e988]: 12.1K
+                              - generic [ref=f870e989]: Volume
+                            - generic [ref=f870e990]:
+                              - generic [ref=f870e991]: +3800%
+                              - generic [ref=f870e992]: Growth
+                        - generic [ref=f870e996]:
+                          - generic [ref=f870e997]: Near-field communication (NFC) is a set of communication protocols that enable two electronic devices to establish communication by bringing them within close proximity, typically within 4 cm. It operates at a frequency of 13.56 MHz and can transfer data at rates ranging from 106 to 424 kbit/s, making it suitable for applications like contactless payment systems, electronic ticketing, and data exchange. NFC is particularly beneficial for users seeking secure and convenient methods for quick transactions and data sharing.
+                          - generic [ref=f870e1001]: Track Topic
+                - generic [ref=f870e1003]:
+                  - link [ref=f870e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f870e1005]
+                  - link "1" [ref=f870e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?brands=false
+                  - link "2" [ref=f870e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=2&brands=false
+                  - generic [ref=f870e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f870e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=4&brands=false
+                  - link "5" [ref=f870e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=5&brands=false
+                  - link [ref=f870e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-regular-topics-by-discovered-date?page=4&brands=false
+                    - img [ref=f870e1013]
+              - contentinfo [ref=f870e1015]:
+                - paragraph [ref=f870e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f869e39]:
+          - list "유용한 링크" [ref=f869e41]:
+            - listitem [ref=f869e42]:
+              - link "쿠키 설정" [ref=f869e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f869e44]:
+              - link "법률 정보" [ref=f869e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f869e46]:
+              - link "문의하기" [ref=f869e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f869e48] [cursor=pointer]
+        - contentinfo [ref=f869e53]:
+          - generic [ref=f869e54]:
+            - generic [ref=f869e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f869e56]
+              - paragraph [ref=f869e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f869e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f869e59]:
+              - generic [ref=f869e60]:
+                - paragraph [ref=f869e61]: Semrush
+                - list [ref=f869e62]:
+                  - listitem [ref=f869e63]:
+                    - link "Semrush One" [ref=f869e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f869e65]:
+                    - link "기능" [ref=f869e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f869e67]:
+                    - link "가격" [ref=f869e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f869e69]:
+                    - link "Semrush 비교" [ref=f869e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f869e71]:
+                    - link "성공사례" [ref=f869e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f869e73]:
+                    - link "통계 자료 및 수치" [ref=f869e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f869e75]:
+                    - link "제휴 프로그램" [ref=f869e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f869e77]:
+                - paragraph [ref=f869e78]: 추가 도구
+                - list [ref=f869e79]:
+                  - listitem [ref=f869e80]:
+                    - link "엔터프라이즈 SEO" [ref=f869e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f869e82]:
+                    - link "엔터프라이즈 AIO" [ref=f869e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f869e84]:
+                    - link "엔터프라이즈 SI" [ref=f869e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f869e86]:
+                    - link "Insights24" [ref=f869e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f869e88]:
+                    - link "Mfour" [ref=f869e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f869e90]:
+                    - link "App Center" [ref=f869e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f869e92]:
+                    - link "상위 웹사이트" [ref=f869e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f869e94]:
+                    - link "무료 도구" [ref=f869e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f869e96]:
+                    - link "Sensor" [ref=f869e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f869e98]:
+                - paragraph [ref=f869e99]: 회사
+                - list [ref=f869e100]:
+                  - listitem [ref=f869e101]:
+                    - link "회사 정보" [ref=f869e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f869e103]:
+                    - link "뉴스" [ref=f869e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f869e105]:
+                    - link "지원 가능 직무" [ref=f869e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f869e107]:
+                    - link "파트너" [ref=f869e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f869e109]:
+                    - link "Semrush Select" [ref=f869e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f869e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f869e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f869e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f869e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f869e115]:
+                    - link "문의하기" [ref=f869e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f869e117]:
+                - generic [ref=f869e118]:
+                  - paragraph [ref=f869e119]: 지원
+                  - list [ref=f869e120]:
+                    - listitem [ref=f869e121]:
+                      - link "지식 베이스" [ref=f869e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f869e123]:
+                      - link "아카데미" [ref=f869e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f869e125]:
+                      - link "Semrush API" [ref=f869e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f869e127]:
+                  - paragraph [ref=f869e128]: 업계 뉴스
+                  - list [ref=f869e129]:
+                    - listitem [ref=f869e130]:
+                      - link "Semrush 블로그" [ref=f869e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f869e132]:
+                      - link "웨비나" [ref=f869e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f869e134]:
+                      - link "앰배서더 프로그램" [ref=f869e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f869e136]:
+              - list [ref=f869e137]:
+                - listitem [ref=f869e138]:
+                  - link "Semrush linkedin" [ref=f869e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f869e140]:
+                  - link "Semrush instagram" [ref=f869e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f869e142]:
+                  - link "Semrush tiktok" [ref=f869e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f869e144]:
+                  - link "Semrush youtube" [ref=f869e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f869e146]:
+                  - link "Semrush facebook" [ref=f869e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f869e148]:
+                  - link "Semrush twitter" [ref=f869e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f869e150]:
+                - link "Adobe" [ref=f869e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f869e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f869e154]:
+              - listitem [ref=f869e155]:
+                - link "개인정보처리방침" [ref=f869e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f869e157]:
+                - link "서비스 약관" [ref=f869e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f869e159]:
+                - link "쿠키 설정" [ref=f869e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f869e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f869e164]:
+    
+  - button "Open Intercom Messenger" [ref=f869e165] [cursor=pointer]:
+    - img [ref=f869e167]
+    - generic:
+      - img

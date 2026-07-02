@@ -1,0 +1,470 @@
+- generic [active] [ref=f2286e1]:
+  - generic [ref=f2286e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2286e4]
+    - generic [ref=f2286e5]:
+      - main [ref=f2286e6]:
+        - generic [ref=f2286e8]:
+          - generic [ref=f2286e10]:
+            - generic [ref=f2286e11]:
+              - link "Go to Semrush home" [ref=f2286e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2286e13]
+              - navigation [ref=f2286e15]:
+                - link "My apps" [ref=f2286e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2286e18]: My apps
+                - link "Store" [ref=f2286e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2286e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2286e22]:
+              - link "Exploding Topics" [ref=f2286e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2286e25]: Exploding Topics
+            - generic [ref=f2286e26]:
+              - link "User manual" [ref=f2286e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2286e28]:
+                  - img
+                  - generic [ref=f2286e29]: User manual
+              - button "Send feedback" [ref=f2286e30] [cursor=pointer]:
+                - generic [ref=f2286e31]:
+                  - img
+                  - generic [ref=f2286e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2286e33] [cursor=pointer]:
+                - img [ref=f2286e35]
+          - iframe [ref=f2286e38]:
+            - generic [ref=f2287e81]:
+              - generic [ref=f2287e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2287e83]:
+                  - link [ref=f2287e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2287e85]
+                  - link "Dashboard" [ref=f2287e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2287e105]
+                    - generic [ref=f2287e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2287e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2287e112]
+                    - generic [ref=f2287e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2287e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2287e123]
+                    - generic [ref=f2287e128]: Trends Database
+                    - img [ref=f2287e129]
+                  - link "TikTok Insights BETA" [ref=f2287e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2287e133]
+                    - generic [ref=f2287e137]: TikTok Insights
+                    - generic [ref=f2287e138]: BETA
+                  - link "Trend Analysis" [ref=f2287e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2287e141]
+                    - generic [ref=f2287e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2287e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2287e148]
+                    - generic [ref=f2287e151]: Trending Startups
+                  - link "Trending Products" [ref=f2287e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2287e154]
+                    - generic [ref=f2287e161]: Trending Products
+                  - link "Meta Trends" [ref=f2287e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2287e164]
+                    - generic [ref=f2287e168]: Meta Trends
+                  - link "Reports Library" [ref=f2287e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2287e171]
+                    - generic [ref=f2287e178]: Reports Library
+                  - link "API Access" [ref=f2287e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2287e181]
+                    - generic [ref=f2287e185]: API Access
+              - generic [ref=f2287e187]:
+                - generic [ref=f2287e189]:
+                  - heading "Ai music generator" [level=1] [ref=f2287e191]
+                  - generic [ref=f2287e192]:
+                    - button "Export To CSV" [ref=f2287e194] [cursor=pointer]:
+                      - img [ref=f2287e195]
+                      - text: Export To CSV
+                    - generic [ref=f2287e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2287e202]:
+                  - generic [ref=f2287e205]:
+                    - generic [ref=f2287e206]:
+                      - button "5 years" [ref=f2287e209] [cursor=pointer]:
+                        - generic [ref=f2287e210]: 5 years
+                        - img [ref=f2287e211]
+                      - generic [ref=f2287e214]:
+                        - generic [ref=f2287e215] [cursor=pointer]:
+                          - paragraph [ref=f2287e216]:
+                            - img [ref=f2287e217]
+                          - paragraph [ref=f2287e219]: Forecast
+                          - generic [ref=f2287e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2287e224]
+                    - generic [ref=f2287e228]:
+                      - generic [ref=f2287e229]:
+                        - generic [ref=f2287e230]: 246K
+                        - generic [ref=f2287e231]:
+                          - text: Volume
+                          - img [ref=f2287e232]
+                      - generic [ref=f2287e234]:
+                        - generic [ref=f2287e235]: +6300%
+                        - generic [ref=f2287e236]:
+                          - text: Growth
+                          - img [ref=f2287e237]
+                  - generic [ref=f2287e243]:
+                    - generic [ref=f2287e244]:
+                      - text: About the Topic
+                      - img [ref=f2287e247]
+                    - paragraph [ref=f2287e251]: Software programs that use machine learning algorithms to analyze existing music data and generate new musical compositions. These tools can create music in real-time and are used for various applications, including background music for videos, game soundtracks, and personal music projects. AI music generators are particularly beneficial for content creators, game developers, and musicians looking for innovative ways to produce music.
+                  - generic [ref=f2287e252]:
+                    - generic [ref=f2287e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2287e254]
+                    - generic [ref=f2287e257]:
+                      - img [ref=f2287e260]
+                      - img [ref=f2287e268]
+                      - img [ref=f2287e275]
+                      - img [ref=f2287e282]
+                      - img [ref=f2287e290]
+                      - img [ref=f2287e298]
+                      - img [ref=f2287e305]
+                      - img [ref=f2287e313]
+                    - generic [ref=f2287e318]:
+                      - button [ref=f2287e319] [cursor=pointer]:
+                        - img [ref=f2287e320]
+                      - generic [ref=f2287e324]:
+                        - generic:
+                          - img [ref=f2287e327]
+                          - img [ref=f2287e331]
+                          - img [ref=f2287e334]
+                          - img [ref=f2287e337]
+                          - img [ref=f2287e341]
+                          - img [ref=f2287e345]
+                          - img [ref=f2287e348]
+                          - img [ref=f2287e352]
+                  - generic [ref=f2287e354]:
+                    - generic [ref=f2287e355]: Key Indicators
+                    - generic [ref=f2287e357]:
+                      - generic [ref=f2287e358]:
+                        - heading "Growth" [level=6] [ref=f2287e359]:
+                          - text: Growth
+                          - img [ref=f2287e362]
+                        - list [ref=f2287e364]:
+                          - listitem [ref=f2287e365]:
+                            - generic [ref=f2287e366]: Exploding
+                          - listitem [ref=f2287e367]:
+                            - generic [ref=f2287e368]: Regular
+                          - listitem [ref=f2287e369]:
+                            - generic [ref=f2287e370]: Peaked
+                      - generic [ref=f2287e371]:
+                        - heading "Speed" [level=6] [ref=f2287e372]:
+                          - text: Speed
+                          - img [ref=f2287e375]
+                        - list [ref=f2287e377]:
+                          - listitem [ref=f2287e378]:
+                            - generic [ref=f2287e379]: Exponential
+                          - listitem [ref=f2287e380]:
+                            - generic [ref=f2287e381]: Constant
+                          - listitem [ref=f2287e382]:
+                            - generic [ref=f2287e383]: Stationary
+                      - generic [ref=f2287e384]:
+                        - heading "Seasonality" [level=6] [ref=f2287e385]:
+                          - text: Seasonality
+                          - img [ref=f2287e388]
+                        - list [ref=f2287e390]:
+                          - listitem [ref=f2287e391]:
+                            - generic [ref=f2287e392]: High
+                          - listitem [ref=f2287e393]:
+                            - generic [ref=f2287e394]: Medium
+                          - listitem [ref=f2287e395]:
+                            - generic [ref=f2287e396]: Low
+                      - generic [ref=f2287e397]:
+                        - heading "Volatility" [level=6] [ref=f2287e398]:
+                          - text: Volatility
+                          - img [ref=f2287e401]
+                        - list [ref=f2287e403]:
+                          - listitem [ref=f2287e404]:
+                            - generic [ref=f2287e405]: High
+                          - listitem [ref=f2287e406]:
+                            - generic [ref=f2287e407]: Average
+                          - listitem [ref=f2287e408]:
+                            - generic [ref=f2287e409]: Low
+                      - generic [ref=f2287e410]:
+                        - heading "Sentiment" [level=6] [ref=f2287e411]:
+                          - text: Sentiment
+                          - img [ref=f2287e414]
+                        - list [ref=f2287e416]:
+                          - listitem [ref=f2287e417]:
+                            - generic [ref=f2287e418]: Positive
+                          - listitem [ref=f2287e419]:
+                            - generic [ref=f2287e420]: Neutral
+                          - listitem [ref=f2287e421]:
+                            - generic [ref=f2287e422]: Negative
+                      - generic [ref=f2287e423]:
+                        - heading "Forecast" [level=6] [ref=f2287e424]:
+                          - text: Forecast
+                          - img [ref=f2287e427]
+                        - list [ref=f2287e429]:
+                          - listitem [ref=f2287e430]:
+                            - generic [ref=f2287e431]: Growing
+                          - listitem [ref=f2287e432]:
+                            - generic [ref=f2287e433]: Stationary
+                          - listitem [ref=f2287e434]:
+                            - generic [ref=f2287e435]: Declining
+                  - generic [ref=f2287e436]:
+                    - generic [ref=f2287e438]:
+                      - img [ref=f2287e440]
+                      - generic [ref=f2287e445]: Related Trends
+                    - generic [ref=f2287e448]:
+                      - generic [ref=f2287e449]:
+                        - link "ai music generator free +22%" [ref=f2287e450] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20free&geo=ALL
+                          - generic [ref=f2287e451]:
+                            - generic [ref=f2287e452]: ai music generator free
+                            - generic [ref=f2287e460]: +22%
+                        - link "ai music generator with my voice +27%" [ref=f2287e461] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20with%20my%20voice&geo=ALL
+                          - generic [ref=f2287e462]:
+                            - generic [ref=f2287e463]: ai music generator with my voice
+                            - generic [ref=f2287e471]: +27%
+                        - link "ai music generator app +171%" [ref=f2287e472] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20app&geo=ALL
+                          - generic [ref=f2287e473]:
+                            - generic [ref=f2287e474]: ai music generator app
+                            - generic [ref=f2287e482]: +171%
+                        - link "ai music generator suno +50%" [ref=f2287e483] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20suno&geo=ALL
+                          - generic [ref=f2287e484]:
+                            - generic [ref=f2287e485]: ai music generator suno
+                            - generic [ref=f2287e493]: +50%
+                        - link "ai music generator melodycraft +99X+" [ref=f2287e494] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20melodycraft&geo=ALL
+                          - generic [ref=f2287e495]:
+                            - generic [ref=f2287e496]: ai music generator melodycraft
+                            - generic [ref=f2287e504]: +99X+
+                        - link "ai music generator free with vocals +48%" [ref=f2287e505] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20free%20with%20vocals&geo=ALL
+                          - generic [ref=f2287e506]:
+                            - generic [ref=f2287e507]: ai music generator free with vocals
+                            - generic [ref=f2287e515]: +48%
+                        - link "ai music generator from text with vocals +60%" [ref=f2287e516] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20from%20text%20with%20vocals&geo=ALL
+                          - generic [ref=f2287e517]:
+                            - generic [ref=f2287e518]: ai music generator from text with vocals
+                            - generic [ref=f2287e526]: +60%
+                        - link "ai music generator from audio +321%" [ref=f2287e527] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20from%20audio&geo=ALL
+                          - generic [ref=f2287e528]:
+                            - generic [ref=f2287e529]: ai music generator from audio
+                            - generic [ref=f2287e537]: +321%
+                        - link "ai music generator from lyrics free +86%" [ref=f2287e538] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20from%20lyrics%20free&geo=ALL
+                          - generic [ref=f2287e539]:
+                            - generic [ref=f2287e540]: ai music generator from lyrics free
+                            - generic [ref=f2287e548]: +86%
+                        - link "ai music generator free app +333%" [ref=f2287e549] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20free%20app&geo=ALL
+                          - generic [ref=f2287e550]:
+                            - generic [ref=f2287e551]: ai music generator free app
+                            - generic [ref=f2287e559]: +333%
+                        - link "ai music generator for youtube videos +175%" [ref=f2287e560] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20for%20youtube%20videos&geo=ALL
+                          - generic [ref=f2287e561]:
+                            - generic [ref=f2287e562]: ai music generator for youtube videos
+                            - generic [ref=f2287e570]: +175%
+                        - link "ai music generator free own voice +900%" [ref=f2287e571] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20free%20own%20voice&geo=ALL
+                          - generic [ref=f2287e572]:
+                            - generic [ref=f2287e573]: ai music generator free own voice
+                            - generic [ref=f2287e581]: +900%
+                        - link "ai music generator for youtube +300%" [ref=f2287e582] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20for%20youtube&geo=ALL
+                          - generic [ref=f2287e583]:
+                            - generic [ref=f2287e584]: ai music generator for youtube
+                            - generic [ref=f2287e592]: +300%
+                        - link "ai music generator free in hindi +1900%" [ref=f2287e593] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20music%20generator%20free%20in%20hindi&geo=ALL
+                          - generic [ref=f2287e594]:
+                            - generic [ref=f2287e595]: ai music generator free in hindi
+                            - generic [ref=f2287e603]: +1900%
+                      - generic [ref=f2287e604]:
+                        - generic [ref=f2287e605]: Page 1 of 7
+                        - generic [ref=f2287e606] [cursor=pointer]:
+                          - generic [ref=f2287e607]: Next
+                          - img [ref=f2287e608]
+              - contentinfo [ref=f2287e610]:
+                - paragraph [ref=f2287e611]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2286e39]:
+          - list "유용한 링크" [ref=f2286e41]:
+            - listitem [ref=f2286e42]:
+              - link "쿠키 설정" [ref=f2286e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2286e44]:
+              - link "법률 정보" [ref=f2286e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2286e46]:
+              - link "문의하기" [ref=f2286e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2286e48] [cursor=pointer]
+        - contentinfo [ref=f2286e53]:
+          - generic [ref=f2286e54]:
+            - generic [ref=f2286e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2286e56]
+              - paragraph [ref=f2286e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2286e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2286e59]:
+              - generic [ref=f2286e60]:
+                - paragraph [ref=f2286e61]: Semrush
+                - list [ref=f2286e62]:
+                  - listitem [ref=f2286e63]:
+                    - link "Semrush One" [ref=f2286e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2286e65]:
+                    - link "기능" [ref=f2286e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2286e67]:
+                    - link "가격" [ref=f2286e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2286e69]:
+                    - link "Semrush 비교" [ref=f2286e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2286e71]:
+                    - link "성공사례" [ref=f2286e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2286e73]:
+                    - link "통계 자료 및 수치" [ref=f2286e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2286e75]:
+                    - link "제휴 프로그램" [ref=f2286e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2286e77]:
+                - paragraph [ref=f2286e78]: 추가 도구
+                - list [ref=f2286e79]:
+                  - listitem [ref=f2286e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2286e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2286e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2286e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2286e84]:
+                    - link "엔터프라이즈 SI" [ref=f2286e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2286e86]:
+                    - link "Insights24" [ref=f2286e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2286e88]:
+                    - link "Mfour" [ref=f2286e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2286e90]:
+                    - link "App Center" [ref=f2286e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2286e92]:
+                    - link "상위 웹사이트" [ref=f2286e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2286e94]:
+                    - link "무료 도구" [ref=f2286e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2286e96]:
+                    - link "Sensor" [ref=f2286e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2286e98]:
+                - paragraph [ref=f2286e99]: 회사
+                - list [ref=f2286e100]:
+                  - listitem [ref=f2286e101]:
+                    - link "회사 정보" [ref=f2286e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2286e103]:
+                    - link "뉴스" [ref=f2286e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2286e105]:
+                    - link "지원 가능 직무" [ref=f2286e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2286e107]:
+                    - link "파트너" [ref=f2286e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2286e109]:
+                    - link "Semrush Select" [ref=f2286e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2286e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2286e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2286e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2286e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2286e115]:
+                    - link "문의하기" [ref=f2286e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2286e117]:
+                - generic [ref=f2286e118]:
+                  - paragraph [ref=f2286e119]: 지원
+                  - list [ref=f2286e120]:
+                    - listitem [ref=f2286e121]:
+                      - link "지식 베이스" [ref=f2286e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2286e123]:
+                      - link "아카데미" [ref=f2286e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2286e125]:
+                      - link "Semrush API" [ref=f2286e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2286e127]:
+                  - paragraph [ref=f2286e128]: 업계 뉴스
+                  - list [ref=f2286e129]:
+                    - listitem [ref=f2286e130]:
+                      - link "Semrush 블로그" [ref=f2286e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2286e132]:
+                      - link "웨비나" [ref=f2286e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2286e134]:
+                      - link "앰배서더 프로그램" [ref=f2286e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2286e136]:
+              - list [ref=f2286e137]:
+                - listitem [ref=f2286e138]:
+                  - link "Semrush linkedin" [ref=f2286e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2286e140]:
+                  - link "Semrush instagram" [ref=f2286e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2286e142]:
+                  - link "Semrush tiktok" [ref=f2286e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2286e144]:
+                  - link "Semrush youtube" [ref=f2286e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2286e146]:
+                  - link "Semrush facebook" [ref=f2286e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2286e148]:
+                  - link "Semrush twitter" [ref=f2286e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2286e150]:
+                - link "Adobe" [ref=f2286e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2286e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2286e154]:
+              - listitem [ref=f2286e155]:
+                - link "개인정보처리방침" [ref=f2286e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2286e157]:
+                - link "서비스 약관" [ref=f2286e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2286e159]:
+                - link "쿠키 설정" [ref=f2286e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2286e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2286e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2286e165] [cursor=pointer]:
+    - img [ref=f2286e167]
+    - generic:
+      - img

@@ -1,0 +1,818 @@
+- generic [active] [ref=f726e1]:
+  - generic [ref=f726e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f726e4]
+    - generic [ref=f726e5]:
+      - main [ref=f726e6]:
+        - generic [ref=f726e8]:
+          - generic [ref=f726e10]:
+            - generic [ref=f726e11]:
+              - link "Go to Semrush home" [ref=f726e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f726e13]
+              - navigation [ref=f726e15]:
+                - link "My apps" [ref=f726e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f726e18]: My apps
+                - link "Store" [ref=f726e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f726e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f726e22]:
+              - link "Exploding Topics" [ref=f726e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f726e25]: Exploding Topics
+            - generic [ref=f726e26]:
+              - link "User manual" [ref=f726e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f726e28]:
+                  - img
+                  - generic [ref=f726e29]: User manual
+              - button "Send feedback" [ref=f726e30] [cursor=pointer]:
+                - generic [ref=f726e31]:
+                  - img
+                  - generic [ref=f726e32]: Send feedback
+              - button "Open the app settings menu" [ref=f726e33] [cursor=pointer]:
+                - img [ref=f726e35]
+          - iframe [ref=f726e38]:
+            - generic [ref=f727e81]:
+              - generic [ref=f727e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f727e83]:
+                  - link [ref=f727e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f727e85]
+                  - link "Dashboard" [ref=f727e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f727e105]
+                    - generic [ref=f727e109]: Dashboard
+                  - link "Trend Tracking" [ref=f727e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f727e112]
+                    - generic [ref=f727e120]: Trend Tracking
+                  - link "Trends Database" [ref=f727e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f727e123]
+                    - generic [ref=f727e128]: Trends Database
+                    - img [ref=f727e129]
+                  - link "TikTok Insights BETA" [ref=f727e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f727e133]
+                    - generic [ref=f727e137]: TikTok Insights
+                    - generic [ref=f727e138]: BETA
+                  - link "Trend Analysis" [ref=f727e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f727e141]
+                    - generic [ref=f727e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f727e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f727e148]
+                    - generic [ref=f727e151]: Trending Startups
+                  - link "Trending Products" [ref=f727e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f727e154]
+                    - generic [ref=f727e161]: Trending Products
+                  - link "Meta Trends" [ref=f727e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f727e164]
+                    - generic [ref=f727e168]: Meta Trends
+                  - link "Reports Library" [ref=f727e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f727e171]
+                    - generic [ref=f727e178]: Reports Library
+                  - link "API Access" [ref=f727e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f727e181]
+                    - generic [ref=f727e185]: API Access
+              - generic [ref=f727e186]:
+                - generic [ref=f727e187]:
+                  - link "Database" [ref=f727e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f727e189]: /
+                  - generic [ref=f727e190]: Lifestyle & Culture
+                - generic [ref=f727e191]:
+                  - generic [ref=f727e192]: Lifestyle & Culture Topics
+                  - button "Export Trend Data to CSV" [ref=f727e194] [cursor=pointer]:
+                    - img [ref=f727e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f727e199]:
+                  - generic [ref=f727e200]:
+                    - generic [ref=f727e201]: Sort By
+                    - generic [ref=f727e206] [cursor=pointer]:
+                      - generic [ref=f727e207]: Discovered Date
+                      - img [ref=f727e208]
+                  - generic [ref=f727e210]:
+                    - generic [ref=f727e211]: Timeframe
+                    - generic [ref=f727e216] [cursor=pointer]:
+                      - generic [ref=f727e217]: 5 years
+                      - img [ref=f727e218]
+                  - generic [ref=f727e220]:
+                    - generic [ref=f727e221]: Growth
+                    - generic [ref=f727e226] [cursor=pointer]:
+                      - generic [ref=f727e227]: regular
+                      - img [ref=f727e228]
+                  - generic [ref=f727e230]:
+                    - generic [ref=f727e231]: Type
+                    - generic [ref=f727e236] [cursor=pointer]:
+                      - generic [ref=f727e237]: non-brands
+                      - img [ref=f727e238]
+                  - generic [ref=f727e240]:
+                    - generic [ref=f727e241]: Volatility
+                    - generic [ref=f727e246] [cursor=pointer]:
+                      - generic [ref=f727e247]: Volatile + Stable
+                      - img [ref=f727e248]
+                - generic [ref=f727e251]:
+                  - link "Beef organ supplements for women 9.9K Volume +3800% Growth These supplements are dietary products derived from the organs of cattle, intended to provide a concentrated source of nutrients. They are believed to offer benefits such as increased energy, improved immune function, and enhanced skin health due to their rich content of vitamins and minerals. The primary demographic for these supplements includes women seeking to boost their overall health and wellness through natural sources of essential nutrients. Track Topic" [ref=f727e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beef-organ-supplements-for-women-wGxLTtjJ
+                    - link "Beef organ supplements for women 9.9K Volume +3800% Growth These supplements are dietary products derived from the organs of cattle, intended to provide a concentrated source of nutrients. They are believed to offer benefits such as increased energy, improved immune function, and enhanced skin health due to their rich content of vitamins and minerals. The primary demographic for these supplements includes women seeking to boost their overall health and wellness through natural sources of essential nutrients. Track Topic" [ref=f727e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beef-organ-supplements-for-women-wGxLTtjJ
+                      - generic [ref=f727e255]:
+                        - generic [ref=f727e256]:
+                          - generic [ref=f727e258]: Beef organ supplements for women
+                          - generic [ref=f727e261]:
+                            - generic [ref=f727e262]:
+                              - generic [ref=f727e263]: 9.9K
+                              - generic [ref=f727e264]: Volume
+                            - generic [ref=f727e265]:
+                              - generic [ref=f727e266]: +3800%
+                              - generic [ref=f727e267]: Growth
+                        - generic [ref=f727e271]:
+                          - generic [ref=f727e272]: These supplements are dietary products derived from the organs of cattle, intended to provide a concentrated source of nutrients. They are believed to offer benefits such as increased energy, improved immune function, and enhanced skin health due to their rich content of vitamins and minerals. The primary demographic for these supplements includes women seeking to boost their overall health and wellness through natural sources of essential nutrients.
+                          - generic [ref=f727e276]: Track Topic
+                  - link "Heart and soil her package 1.9K Volume +3900% Growth This health support package is designed to enhance women's reproductive health by targeting inflammation, hormone balance, fertility, and menstrual-related issues. It offers a combination of supplements and nutrients aimed at supporting overall well-being and addressing specific health concerns related to women's reproductive systems. The package is primarily intended for women seeking natural solutions to improve their reproductive health and manage related conditions. Track Topic" [ref=f727e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/heart-and-soil-her-package-9b6DcaXG
+                    - link "Heart and soil her package 1.9K Volume +3900% Growth This health support package is designed to enhance women's reproductive health by targeting inflammation, hormone balance, fertility, and menstrual-related issues. It offers a combination of supplements and nutrients aimed at supporting overall well-being and addressing specific health concerns related to women's reproductive systems. The package is primarily intended for women seeking natural solutions to improve their reproductive health and manage related conditions. Track Topic" [ref=f727e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/heart-and-soil-her-package-9b6DcaXG
+                      - generic [ref=f727e280]:
+                        - generic [ref=f727e281]:
+                          - generic [ref=f727e283]: Heart and soil her package
+                          - generic [ref=f727e286]:
+                            - generic [ref=f727e287]:
+                              - generic [ref=f727e288]: 1.9K
+                              - generic [ref=f727e289]: Volume
+                            - generic [ref=f727e290]:
+                              - generic [ref=f727e291]: +3900%
+                              - generic [ref=f727e292]: Growth
+                        - generic [ref=f727e296]:
+                          - generic [ref=f727e297]: This health support package is designed to enhance women's reproductive health by targeting inflammation, hormone balance, fertility, and menstrual-related issues. It offers a combination of supplements and nutrients aimed at supporting overall well-being and addressing specific health concerns related to women's reproductive systems. The package is primarily intended for women seeking natural solutions to improve their reproductive health and manage related conditions.
+                          - generic [ref=f727e301]: Track Topic
+                  - link "Hand gripper 301K Volume +469% Growth Exercise devices designed to improve grip strength by working the muscles in the hands, fingers, and forearms. They typically consist of two handles connected by a spring or resistance mechanism, allowing users to squeeze the handles together to perform the exercise, which can enhance grip strength, improve hand endurance, and support overall hand health. Hand grippers are commonly used by athletes, musicians, and individuals undergoing rehabilitation for hand injuries, and they come in various resistance levels to accommodate different strength levels and training goals. Track Topic" [ref=f727e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hand-gripper
+                    - link "Hand gripper 301K Volume +469% Growth Exercise devices designed to improve grip strength by working the muscles in the hands, fingers, and forearms. They typically consist of two handles connected by a spring or resistance mechanism, allowing users to squeeze the handles together to perform the exercise, which can enhance grip strength, improve hand endurance, and support overall hand health. Hand grippers are commonly used by athletes, musicians, and individuals undergoing rehabilitation for hand injuries, and they come in various resistance levels to accommodate different strength levels and training goals. Track Topic" [ref=f727e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hand-gripper
+                      - generic [ref=f727e305]:
+                        - generic [ref=f727e306]:
+                          - generic [ref=f727e308]: Hand gripper
+                          - generic [ref=f727e311]:
+                            - generic [ref=f727e312]:
+                              - generic [ref=f727e313]: 301K
+                              - generic [ref=f727e314]: Volume
+                            - generic [ref=f727e315]:
+                              - generic [ref=f727e316]: +469%
+                              - generic [ref=f727e317]: Growth
+                        - generic [ref=f727e321]:
+                          - generic [ref=f727e322]: Exercise devices designed to improve grip strength by working the muscles in the hands, fingers, and forearms. They typically consist of two handles connected by a spring or resistance mechanism, allowing users to squeeze the handles together to perform the exercise, which can enhance grip strength, improve hand endurance, and support overall hand health. Hand grippers are commonly used by athletes, musicians, and individuals undergoing rehabilitation for hand injuries, and they come in various resistance levels to accommodate different strength levels and training goals.
+                          - generic [ref=f727e326]: Track Topic
+                  - link "Portable cold plunge 1.3K Volume +4700% Growth A movable tub designed for cold water therapy, often utilized by athletes to aid in muscle recovery and reduce inflammation. These portable cold plunges, such as the CalmMax Oval Ice Bath Tub, offer convenience with features like a 130-gallon capacity, making them suitable for use at home, outdoors, or in a gym setting. They are primarily targeted at athletes and fitness enthusiasts seeking effective recovery solutions and inflammation reduction through cold water immersion. Track Topic" [ref=f727e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/portable-cold-plunge
+                    - link "Portable cold plunge 1.3K Volume +4700% Growth A movable tub designed for cold water therapy, often utilized by athletes to aid in muscle recovery and reduce inflammation. These portable cold plunges, such as the CalmMax Oval Ice Bath Tub, offer convenience with features like a 130-gallon capacity, making them suitable for use at home, outdoors, or in a gym setting. They are primarily targeted at athletes and fitness enthusiasts seeking effective recovery solutions and inflammation reduction through cold water immersion. Track Topic" [ref=f727e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/portable-cold-plunge
+                      - generic [ref=f727e330]:
+                        - generic [ref=f727e331]:
+                          - generic [ref=f727e333]: Portable cold plunge
+                          - generic [ref=f727e336]:
+                            - generic [ref=f727e337]:
+                              - generic [ref=f727e338]: 1.3K
+                              - generic [ref=f727e339]: Volume
+                            - generic [ref=f727e340]:
+                              - generic [ref=f727e341]: +4700%
+                              - generic [ref=f727e342]: Growth
+                        - generic [ref=f727e346]:
+                          - generic [ref=f727e347]: A movable tub designed for cold water therapy, often utilized by athletes to aid in muscle recovery and reduce inflammation. These portable cold plunges, such as the CalmMax Oval Ice Bath Tub, offer convenience with features like a 130-gallon capacity, making them suitable for use at home, outdoors, or in a gym setting. They are primarily targeted at athletes and fitness enthusiasts seeking effective recovery solutions and inflammation reduction through cold water immersion.
+                          - generic [ref=f727e351]: Track Topic
+                  - link "Smart posture corrector 2.9K Volume +650% Growth Devices designed to aid in improving posture by offering feedback or reminders to maintain an upright position. These correctors often use sensors to detect slouching and provide gentle reminders or vibrations to encourage better posture, distinguishing themselves by their ability to integrate with mobile apps for tracking progress. They are primarily targeted at individuals seeking to improve their posture, including office workers, students, and those experiencing back or neck discomfort due to poor posture habits. Track Topic" [ref=f727e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-posture-corrector
+                    - link "Smart posture corrector 2.9K Volume +650% Growth Devices designed to aid in improving posture by offering feedback or reminders to maintain an upright position. These correctors often use sensors to detect slouching and provide gentle reminders or vibrations to encourage better posture, distinguishing themselves by their ability to integrate with mobile apps for tracking progress. They are primarily targeted at individuals seeking to improve their posture, including office workers, students, and those experiencing back or neck discomfort due to poor posture habits. Track Topic" [ref=f727e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-posture-corrector
+                      - generic [ref=f727e355]:
+                        - generic [ref=f727e356]:
+                          - generic [ref=f727e358]: Smart posture corrector
+                          - generic [ref=f727e361]:
+                            - generic [ref=f727e362]:
+                              - generic [ref=f727e363]: 2.9K
+                              - generic [ref=f727e364]: Volume
+                            - generic [ref=f727e365]:
+                              - generic [ref=f727e366]: +650%
+                              - generic [ref=f727e367]: Growth
+                        - generic [ref=f727e371]:
+                          - generic [ref=f727e372]: Devices designed to aid in improving posture by offering feedback or reminders to maintain an upright position. These correctors often use sensors to detect slouching and provide gentle reminders or vibrations to encourage better posture, distinguishing themselves by their ability to integrate with mobile apps for tracking progress. They are primarily targeted at individuals seeking to improve their posture, including office workers, students, and those experiencing back or neck discomfort due to poor posture habits.
+                          - generic [ref=f727e376]: Track Topic
+                  - link "Maximalist wallpaper 1.6K Volume +3800% Growth Characterized by bold colors and intricate patterns, maximalist wallpaper is designed to create a visually immersive and dynamic space. It often features dark backgrounds with lighter patterns, adding depth and a sense of drama to interior decor. This style is particularly appealing to individuals who appreciate vibrant, eclectic aesthetics and wish to make a strong visual statement in their living or working environments. Track Topic" [ref=f727e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/maximalist-wallpaper-rw43XC2B
+                    - link "Maximalist wallpaper 1.6K Volume +3800% Growth Characterized by bold colors and intricate patterns, maximalist wallpaper is designed to create a visually immersive and dynamic space. It often features dark backgrounds with lighter patterns, adding depth and a sense of drama to interior decor. This style is particularly appealing to individuals who appreciate vibrant, eclectic aesthetics and wish to make a strong visual statement in their living or working environments. Track Topic" [ref=f727e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/maximalist-wallpaper-rw43XC2B
+                      - generic [ref=f727e380]:
+                        - generic [ref=f727e381]:
+                          - generic [ref=f727e383]: Maximalist wallpaper
+                          - generic [ref=f727e386]:
+                            - generic [ref=f727e387]:
+                              - generic [ref=f727e388]: 1.6K
+                              - generic [ref=f727e389]: Volume
+                            - generic [ref=f727e390]:
+                              - generic [ref=f727e391]: +3800%
+                              - generic [ref=f727e392]: Growth
+                        - generic [ref=f727e396]:
+                          - generic [ref=f727e397]: Characterized by bold colors and intricate patterns, maximalist wallpaper is designed to create a visually immersive and dynamic space. It often features dark backgrounds with lighter patterns, adding depth and a sense of drama to interior decor. This style is particularly appealing to individuals who appreciate vibrant, eclectic aesthetics and wish to make a strong visual statement in their living or working environments.
+                          - generic [ref=f727e401]: Track Topic
+                  - link "Maximalist living room 1.3K Volume +3800% Growth Characterized by bold colors, diverse patterns, and an eclectic mix of furnishings and decor, this type of living room creates a vibrant and dynamic space. It often includes a variety of textures, art pieces, and personal collections, embracing a 'more is more' philosophy that allows for personal expression and creativity in design. This style appeals to individuals who enjoy a lively and personalized environment, often attracting those who appreciate artistic expression and eclectic aesthetics. Track Topic" [ref=f727e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/maximalist-living-room-Ek7toEZQ
+                    - link "Maximalist living room 1.3K Volume +3800% Growth Characterized by bold colors, diverse patterns, and an eclectic mix of furnishings and decor, this type of living room creates a vibrant and dynamic space. It often includes a variety of textures, art pieces, and personal collections, embracing a 'more is more' philosophy that allows for personal expression and creativity in design. This style appeals to individuals who enjoy a lively and personalized environment, often attracting those who appreciate artistic expression and eclectic aesthetics. Track Topic" [ref=f727e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/maximalist-living-room-Ek7toEZQ
+                      - generic [ref=f727e405]:
+                        - generic [ref=f727e406]:
+                          - generic [ref=f727e408]: Maximalist living room
+                          - generic [ref=f727e411]:
+                            - generic [ref=f727e412]:
+                              - generic [ref=f727e413]: 1.3K
+                              - generic [ref=f727e414]: Volume
+                            - generic [ref=f727e415]:
+                              - generic [ref=f727e416]: +3800%
+                              - generic [ref=f727e417]: Growth
+                        - generic [ref=f727e421]:
+                          - generic [ref=f727e422]: Characterized by bold colors, diverse patterns, and an eclectic mix of furnishings and decor, this type of living room creates a vibrant and dynamic space. It often includes a variety of textures, art pieces, and personal collections, embracing a 'more is more' philosophy that allows for personal expression and creativity in design. This style appeals to individuals who enjoy a lively and personalized environment, often attracting those who appreciate artistic expression and eclectic aesthetics.
+                          - generic [ref=f727e426]: Track Topic
+                  - link "Maximalist bedroom 1.6K Volume +76% Growth Characterized by bold use of colors, patterns, and textures, this bedroom style often includes a mix of different styles and eras, emphasizing personal expression and eclectic decor. It embraces layering with multiple textiles, artworks, and decorative items to create a rich and vibrant atmosphere, aiming for a sense of organized chaos. This style appeals to individuals who enjoy a lively and expressive environment, often valuing creativity and individuality in their living spaces. Track Topic" [ref=f727e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/maximalist-bedroom-xbRaYbbF
+                    - link "Maximalist bedroom 1.6K Volume +76% Growth Characterized by bold use of colors, patterns, and textures, this bedroom style often includes a mix of different styles and eras, emphasizing personal expression and eclectic decor. It embraces layering with multiple textiles, artworks, and decorative items to create a rich and vibrant atmosphere, aiming for a sense of organized chaos. This style appeals to individuals who enjoy a lively and expressive environment, often valuing creativity and individuality in their living spaces. Track Topic" [ref=f727e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/maximalist-bedroom-xbRaYbbF
+                      - generic [ref=f727e430]:
+                        - generic [ref=f727e431]:
+                          - generic [ref=f727e433]: Maximalist bedroom
+                          - generic [ref=f727e436]:
+                            - generic [ref=f727e437]:
+                              - generic [ref=f727e438]: 1.6K
+                              - generic [ref=f727e439]: Volume
+                            - generic [ref=f727e440]:
+                              - generic [ref=f727e441]: +76%
+                              - generic [ref=f727e442]: Growth
+                        - generic [ref=f727e446]:
+                          - generic [ref=f727e447]: Characterized by bold use of colors, patterns, and textures, this bedroom style often includes a mix of different styles and eras, emphasizing personal expression and eclectic decor. It embraces layering with multiple textiles, artworks, and decorative items to create a rich and vibrant atmosphere, aiming for a sense of organized chaos. This style appeals to individuals who enjoy a lively and expressive environment, often valuing creativity and individuality in their living spaces.
+                          - generic [ref=f727e451]: Track Topic
+                  - link "Pcos diet 60.5K Volume +74% Growth A dietary approach aimed at managing symptoms of Polycystic Ovary Syndrome (PCOS) through nutritional choices. It emphasizes the consumption of low glycemic index foods, lean proteins, healthy fats, fiber-rich foods, and anti-inflammatory foods while limiting processed foods and sugars to help regulate insulin levels and reduce inflammation. This diet is particularly beneficial for individuals diagnosed with PCOS who are seeking to manage their symptoms and improve overall health through dietary modifications. Track Topic" [ref=f727e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pcos-diet-mdXgZEcm
+                    - link "Pcos diet 60.5K Volume +74% Growth A dietary approach aimed at managing symptoms of Polycystic Ovary Syndrome (PCOS) through nutritional choices. It emphasizes the consumption of low glycemic index foods, lean proteins, healthy fats, fiber-rich foods, and anti-inflammatory foods while limiting processed foods and sugars to help regulate insulin levels and reduce inflammation. This diet is particularly beneficial for individuals diagnosed with PCOS who are seeking to manage their symptoms and improve overall health through dietary modifications. Track Topic" [ref=f727e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pcos-diet-mdXgZEcm
+                      - generic [ref=f727e455]:
+                        - generic [ref=f727e456]:
+                          - generic [ref=f727e458]: Pcos diet
+                          - generic [ref=f727e461]:
+                            - generic [ref=f727e462]:
+                              - generic [ref=f727e463]: 60.5K
+                              - generic [ref=f727e464]: Volume
+                            - generic [ref=f727e465]:
+                              - generic [ref=f727e466]: +74%
+                              - generic [ref=f727e467]: Growth
+                        - generic [ref=f727e471]:
+                          - generic [ref=f727e472]: A dietary approach aimed at managing symptoms of Polycystic Ovary Syndrome (PCOS) through nutritional choices. It emphasizes the consumption of low glycemic index foods, lean proteins, healthy fats, fiber-rich foods, and anti-inflammatory foods while limiting processed foods and sugars to help regulate insulin levels and reduce inflammation. This diet is particularly beneficial for individuals diagnosed with PCOS who are seeking to manage their symptoms and improve overall health through dietary modifications.
+                          - generic [ref=f727e476]: Track Topic
+                  - link "Pilates princess 8.1K Volume +1150% Growth This term refers to a fashion line that includes matching sets, onesies, and dresses characterized by trendy details and colors such as Icy Pink and Icy Gray. The line is distinguished by its stylish and coordinated pieces that appeal to fashion-forward individuals seeking a cohesive and modern wardrobe. It primarily targets fashion enthusiasts who appreciate contemporary styles and coordinated outfits. Track Topic" [ref=f727e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pilates-princess-iHBuF6br
+                    - link "Pilates princess 8.1K Volume +1150% Growth This term refers to a fashion line that includes matching sets, onesies, and dresses characterized by trendy details and colors such as Icy Pink and Icy Gray. The line is distinguished by its stylish and coordinated pieces that appeal to fashion-forward individuals seeking a cohesive and modern wardrobe. It primarily targets fashion enthusiasts who appreciate contemporary styles and coordinated outfits. Track Topic" [ref=f727e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pilates-princess-iHBuF6br
+                      - generic [ref=f727e480]:
+                        - generic [ref=f727e481]:
+                          - generic [ref=f727e483]: Pilates princess
+                          - generic [ref=f727e486]:
+                            - generic [ref=f727e487]:
+                              - generic [ref=f727e488]: 8.1K
+                              - generic [ref=f727e489]: Volume
+                            - generic [ref=f727e490]:
+                              - generic [ref=f727e491]: +1150%
+                              - generic [ref=f727e492]: Growth
+                        - generic [ref=f727e496]:
+                          - generic [ref=f727e497]: This term refers to a fashion line that includes matching sets, onesies, and dresses characterized by trendy details and colors such as Icy Pink and Icy Gray. The line is distinguished by its stylish and coordinated pieces that appeal to fashion-forward individuals seeking a cohesive and modern wardrobe. It primarily targets fashion enthusiasts who appreciate contemporary styles and coordinated outfits.
+                          - generic [ref=f727e501]: Track Topic
+                  - link "Boot scraper 4.4K Volume +29% Growth Tool designed to remove dirt, mud, and debris from footwear, typically used in outdoor environments or at the entrances of buildings. It often features a sturdy frame with brushes or scrapers to effectively clean the soles and sides of boots, providing convenience and maintaining cleanliness in areas with heavy foot traffic. Boot scrapers are particularly beneficial for individuals who frequently engage in outdoor activities or work in environments where footwear can easily become soiled. Track Topic" [ref=f727e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boot-scraper
+                    - link "Boot scraper 4.4K Volume +29% Growth Tool designed to remove dirt, mud, and debris from footwear, typically used in outdoor environments or at the entrances of buildings. It often features a sturdy frame with brushes or scrapers to effectively clean the soles and sides of boots, providing convenience and maintaining cleanliness in areas with heavy foot traffic. Boot scrapers are particularly beneficial for individuals who frequently engage in outdoor activities or work in environments where footwear can easily become soiled. Track Topic" [ref=f727e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boot-scraper
+                      - generic [ref=f727e505]:
+                        - generic [ref=f727e506]:
+                          - generic [ref=f727e508]: Boot scraper
+                          - generic [ref=f727e511]:
+                            - generic [ref=f727e512]:
+                              - generic [ref=f727e513]: 4.4K
+                              - generic [ref=f727e514]: Volume
+                            - generic [ref=f727e515]:
+                              - generic [ref=f727e516]: +29%
+                              - generic [ref=f727e517]: Growth
+                        - generic [ref=f727e521]:
+                          - generic [ref=f727e522]: Tool designed to remove dirt, mud, and debris from footwear, typically used in outdoor environments or at the entrances of buildings. It often features a sturdy frame with brushes or scrapers to effectively clean the soles and sides of boots, providing convenience and maintaining cleanliness in areas with heavy foot traffic. Boot scrapers are particularly beneficial for individuals who frequently engage in outdoor activities or work in environments where footwear can easily become soiled.
+                          - generic [ref=f727e526]: Track Topic
+                  - link "Cherry cola lip gloss 14.8K Volume +4400% Growth This lip gloss is part of a collaborative collection between Glamlite and Coca-Cola, inspired by the flavors of popular beverages. It is designed to provide a sweet, smooth, and attractive finish to the lips, differentiating itself with its unique cherry cola scent and flavor. The product is targeted at makeup enthusiasts and individuals who enjoy novelty beauty items with a nostalgic twist. Track Topic" [ref=f727e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cherry-cola-lip-gloss-spiaTdDG
+                    - link "Cherry cola lip gloss 14.8K Volume +4400% Growth This lip gloss is part of a collaborative collection between Glamlite and Coca-Cola, inspired by the flavors of popular beverages. It is designed to provide a sweet, smooth, and attractive finish to the lips, differentiating itself with its unique cherry cola scent and flavor. The product is targeted at makeup enthusiasts and individuals who enjoy novelty beauty items with a nostalgic twist. Track Topic" [ref=f727e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cherry-cola-lip-gloss-spiaTdDG
+                      - generic [ref=f727e530]:
+                        - generic [ref=f727e531]:
+                          - generic [ref=f727e533]: Cherry cola lip gloss
+                          - generic [ref=f727e536]:
+                            - generic [ref=f727e537]:
+                              - generic [ref=f727e538]: 14.8K
+                              - generic [ref=f727e539]: Volume
+                            - generic [ref=f727e540]:
+                              - generic [ref=f727e541]: +4400%
+                              - generic [ref=f727e542]: Growth
+                        - generic [ref=f727e546]:
+                          - generic [ref=f727e547]: This lip gloss is part of a collaborative collection between Glamlite and Coca-Cola, inspired by the flavors of popular beverages. It is designed to provide a sweet, smooth, and attractive finish to the lips, differentiating itself with its unique cherry cola scent and flavor. The product is targeted at makeup enthusiasts and individuals who enjoy novelty beauty items with a nostalgic twist.
+                          - generic [ref=f727e551]: Track Topic
+                  - link "Ritual rum 590 Volume +64% Growth Non-alcoholic rum alternative designed to mimic the flavor and experience of traditional rum without the alcohol content. It provides a similar taste profile to rum, allowing consumers to enjoy cocktails and beverages without the effects of alcohol, making it a suitable option for those seeking a sober lifestyle or reducing alcohol intake. This product is targeted at individuals who enjoy the taste of rum but prefer non-alcoholic options for health, personal, or lifestyle reasons. Track Topic" [ref=f727e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ritual-rum-BztaPC23
+                    - link "Ritual rum 590 Volume +64% Growth Non-alcoholic rum alternative designed to mimic the flavor and experience of traditional rum without the alcohol content. It provides a similar taste profile to rum, allowing consumers to enjoy cocktails and beverages without the effects of alcohol, making it a suitable option for those seeking a sober lifestyle or reducing alcohol intake. This product is targeted at individuals who enjoy the taste of rum but prefer non-alcoholic options for health, personal, or lifestyle reasons. Track Topic" [ref=f727e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ritual-rum-BztaPC23
+                      - generic [ref=f727e555]:
+                        - generic [ref=f727e556]:
+                          - generic [ref=f727e558]: Ritual rum
+                          - generic [ref=f727e561]:
+                            - generic [ref=f727e562]:
+                              - generic [ref=f727e563]: "590"
+                              - generic [ref=f727e564]: Volume
+                            - generic [ref=f727e565]:
+                              - generic [ref=f727e566]: +64%
+                              - generic [ref=f727e567]: Growth
+                        - generic [ref=f727e571]:
+                          - generic [ref=f727e572]: Non-alcoholic rum alternative designed to mimic the flavor and experience of traditional rum without the alcohol content. It provides a similar taste profile to rum, allowing consumers to enjoy cocktails and beverages without the effects of alcohol, making it a suitable option for those seeking a sober lifestyle or reducing alcohol intake. This product is targeted at individuals who enjoy the taste of rum but prefer non-alcoholic options for health, personal, or lifestyle reasons.
+                          - generic [ref=f727e576]: Track Topic
+                  - link "Ritual tequila 1.6K Volume +126% Growth A non-alcoholic spirit designed to replicate the taste and experience of traditional tequila without the alcohol content. It offers a blend of high-quality ingredients and natural botanical flavors to mimic the grassy flavor, smoky aroma, and bright fire of tequila, providing an alternative for those seeking the taste without the effects of alcohol. This product is targeted at individuals who enjoy tequila cocktails but prefer a non-alcoholic option, catering to those who want to avoid alcohol for health or lifestyle reasons. Track Topic" [ref=f727e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ritual-tequila-kRQuDt2B
+                    - link "Ritual tequila 1.6K Volume +126% Growth A non-alcoholic spirit designed to replicate the taste and experience of traditional tequila without the alcohol content. It offers a blend of high-quality ingredients and natural botanical flavors to mimic the grassy flavor, smoky aroma, and bright fire of tequila, providing an alternative for those seeking the taste without the effects of alcohol. This product is targeted at individuals who enjoy tequila cocktails but prefer a non-alcoholic option, catering to those who want to avoid alcohol for health or lifestyle reasons. Track Topic" [ref=f727e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ritual-tequila-kRQuDt2B
+                      - generic [ref=f727e580]:
+                        - generic [ref=f727e581]:
+                          - generic [ref=f727e583]: Ritual tequila
+                          - generic [ref=f727e586]:
+                            - generic [ref=f727e587]:
+                              - generic [ref=f727e588]: 1.6K
+                              - generic [ref=f727e589]: Volume
+                            - generic [ref=f727e590]:
+                              - generic [ref=f727e591]: +126%
+                              - generic [ref=f727e592]: Growth
+                        - generic [ref=f727e596]:
+                          - generic [ref=f727e597]: A non-alcoholic spirit designed to replicate the taste and experience of traditional tequila without the alcohol content. It offers a blend of high-quality ingredients and natural botanical flavors to mimic the grassy flavor, smoky aroma, and bright fire of tequila, providing an alternative for those seeking the taste without the effects of alcohol. This product is targeted at individuals who enjoy tequila cocktails but prefer a non-alcoholic option, catering to those who want to avoid alcohol for health or lifestyle reasons.
+                          - generic [ref=f727e601]: Track Topic
+                  - link "Rucking shoes 880 Volume +176% Growth Specialized footwear designed for the activity of rucking, which involves walking or hiking with a weighted backpack. These shoes are crafted to provide support, comfort, and durability to manage the added weight and various terrains, often featuring enhanced cushioning, sturdy soles, and good traction. Rucking shoes are ideal for individuals who engage in rucking activities and require reliable footwear to ensure stability and reduce the risk of injury. Track Topic" [ref=f727e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rucking-shoes-SRSkraMJ
+                    - link "Rucking shoes 880 Volume +176% Growth Specialized footwear designed for the activity of rucking, which involves walking or hiking with a weighted backpack. These shoes are crafted to provide support, comfort, and durability to manage the added weight and various terrains, often featuring enhanced cushioning, sturdy soles, and good traction. Rucking shoes are ideal for individuals who engage in rucking activities and require reliable footwear to ensure stability and reduce the risk of injury. Track Topic" [ref=f727e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rucking-shoes-SRSkraMJ
+                      - generic [ref=f727e605]:
+                        - generic [ref=f727e606]:
+                          - generic [ref=f727e608]: Rucking shoes
+                          - generic [ref=f727e611]:
+                            - generic [ref=f727e612]:
+                              - generic [ref=f727e613]: "880"
+                              - generic [ref=f727e614]: Volume
+                            - generic [ref=f727e615]:
+                              - generic [ref=f727e616]: +176%
+                              - generic [ref=f727e617]: Growth
+                        - generic [ref=f727e621]:
+                          - generic [ref=f727e622]: Specialized footwear designed for the activity of rucking, which involves walking or hiking with a weighted backpack. These shoes are crafted to provide support, comfort, and durability to manage the added weight and various terrains, often featuring enhanced cushioning, sturdy soles, and good traction. Rucking shoes are ideal for individuals who engage in rucking activities and require reliable footwear to ensure stability and reduce the risk of injury.
+                          - generic [ref=f727e626]: Track Topic
+                  - link "Rucking weights 1.9K Volume +83% Growth Weights designed for use in the activity of rucking, which involves walking or hiking with a weighted backpack to enhance physical exercise intensity. These weights are typically added to a backpack to increase resistance, thereby improving cardiovascular endurance and muscle strength. Rucking weights are particularly beneficial for fitness enthusiasts and individuals seeking a low-impact, high-intensity workout that combines strength and endurance training. Track Topic" [ref=f727e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rucking-weights-P3iDEFSm
+                    - link "Rucking weights 1.9K Volume +83% Growth Weights designed for use in the activity of rucking, which involves walking or hiking with a weighted backpack to enhance physical exercise intensity. These weights are typically added to a backpack to increase resistance, thereby improving cardiovascular endurance and muscle strength. Rucking weights are particularly beneficial for fitness enthusiasts and individuals seeking a low-impact, high-intensity workout that combines strength and endurance training. Track Topic" [ref=f727e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rucking-weights-P3iDEFSm
+                      - generic [ref=f727e630]:
+                        - generic [ref=f727e631]:
+                          - generic [ref=f727e633]: Rucking weights
+                          - generic [ref=f727e636]:
+                            - generic [ref=f727e637]:
+                              - generic [ref=f727e638]: 1.9K
+                              - generic [ref=f727e639]: Volume
+                            - generic [ref=f727e640]:
+                              - generic [ref=f727e641]: +83%
+                              - generic [ref=f727e642]: Growth
+                        - generic [ref=f727e646]:
+                          - generic [ref=f727e647]: Weights designed for use in the activity of rucking, which involves walking or hiking with a weighted backpack to enhance physical exercise intensity. These weights are typically added to a backpack to increase resistance, thereby improving cardiovascular endurance and muscle strength. Rucking weights are particularly beneficial for fitness enthusiasts and individuals seeking a low-impact, high-intensity workout that combines strength and endurance training.
+                          - generic [ref=f727e651]: Track Topic
+                  - link "AI Exoskeleton 320 Volume +2800% Growth An AI exoskeleton is a wearable robotic device that incorporates artificial intelligence to enhance human mobility, strength, and endurance. It utilizes sensors, actuators, and AI algorithms to adapt to the user's movements and needs, providing support for rehabilitation, heavy lifting, or assisting individuals with physical impairments. AI exoskeletons are designed for use by healthcare patients, industrial workers, and military personnel requiring augmented physical capabilities. Track Topic" [ref=f727e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-exoskeleton
+                    - link "AI Exoskeleton 320 Volume +2800% Growth An AI exoskeleton is a wearable robotic device that incorporates artificial intelligence to enhance human mobility, strength, and endurance. It utilizes sensors, actuators, and AI algorithms to adapt to the user's movements and needs, providing support for rehabilitation, heavy lifting, or assisting individuals with physical impairments. AI exoskeletons are designed for use by healthcare patients, industrial workers, and military personnel requiring augmented physical capabilities. Track Topic" [ref=f727e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-exoskeleton
+                      - generic [ref=f727e655]:
+                        - generic [ref=f727e656]:
+                          - generic [ref=f727e658]: AI Exoskeleton
+                          - generic [ref=f727e661]:
+                            - generic [ref=f727e662]:
+                              - generic [ref=f727e663]: "320"
+                              - generic [ref=f727e664]: Volume
+                            - generic [ref=f727e665]:
+                              - generic [ref=f727e666]: +2800%
+                              - generic [ref=f727e667]: Growth
+                        - generic [ref=f727e671]:
+                          - generic [ref=f727e672]: An AI exoskeleton is a wearable robotic device that incorporates artificial intelligence to enhance human mobility, strength, and endurance. It utilizes sensors, actuators, and AI algorithms to adapt to the user's movements and needs, providing support for rehabilitation, heavy lifting, or assisting individuals with physical impairments. AI exoskeletons are designed for use by healthcare patients, industrial workers, and military personnel requiring augmented physical capabilities.
+                          - generic [ref=f727e676]: Track Topic
+                  - link "Propolis lip balm 1K Volume +3300% Growth This moisturizing and soothing lip balm incorporates propolis, honey, and beeswax, known for their antibacterial and anti-inflammatory properties, which aid in healing chapped or cracked lips. It stands out by offering a variety of flavors such as Original, Sweet Honey, Orange Cremesicle, Rosemary Lime, Minty Lemongrass, and Raspberry Thyme, catering to diverse preferences. The product is particularly beneficial for individuals seeking natural remedies for lip care and those who prefer flavored lip balms with healing properties. Track Topic" [ref=f727e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/propolis-lip-balm-wpNA3pjY
+                    - link "Propolis lip balm 1K Volume +3300% Growth This moisturizing and soothing lip balm incorporates propolis, honey, and beeswax, known for their antibacterial and anti-inflammatory properties, which aid in healing chapped or cracked lips. It stands out by offering a variety of flavors such as Original, Sweet Honey, Orange Cremesicle, Rosemary Lime, Minty Lemongrass, and Raspberry Thyme, catering to diverse preferences. The product is particularly beneficial for individuals seeking natural remedies for lip care and those who prefer flavored lip balms with healing properties. Track Topic" [ref=f727e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/propolis-lip-balm-wpNA3pjY
+                      - generic [ref=f727e680]:
+                        - generic [ref=f727e681]:
+                          - generic [ref=f727e683]: Propolis lip balm
+                          - generic [ref=f727e686]:
+                            - generic [ref=f727e687]:
+                              - generic [ref=f727e688]: 1K
+                              - generic [ref=f727e689]: Volume
+                            - generic [ref=f727e690]:
+                              - generic [ref=f727e691]: +3300%
+                              - generic [ref=f727e692]: Growth
+                        - generic [ref=f727e696]:
+                          - generic [ref=f727e697]: This moisturizing and soothing lip balm incorporates propolis, honey, and beeswax, known for their antibacterial and anti-inflammatory properties, which aid in healing chapped or cracked lips. It stands out by offering a variety of flavors such as Original, Sweet Honey, Orange Cremesicle, Rosemary Lime, Minty Lemongrass, and Raspberry Thyme, catering to diverse preferences. The product is particularly beneficial for individuals seeking natural remedies for lip care and those who prefer flavored lip balms with healing properties.
+                          - generic [ref=f727e701]: Track Topic
+                  - link "Peptide lip balm 6.6K Volume +4400% Growth This lip care product is formulated to nourish and moisturize lips, incorporating peptides known for their skin-repairing and anti-aging benefits. It aims to enhance lip appearance by providing a glossy and plump look, often including ingredients like Shea Butter for added hydration. Peptide lip balms are particularly appealing to individuals seeking to improve lip texture and appearance, often targeting those interested in anti-aging skincare solutions. Track Topic" [ref=f727e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/peptide-lip-balm-rwdCr9uz
+                    - link "Peptide lip balm 6.6K Volume +4400% Growth This lip care product is formulated to nourish and moisturize lips, incorporating peptides known for their skin-repairing and anti-aging benefits. It aims to enhance lip appearance by providing a glossy and plump look, often including ingredients like Shea Butter for added hydration. Peptide lip balms are particularly appealing to individuals seeking to improve lip texture and appearance, often targeting those interested in anti-aging skincare solutions. Track Topic" [ref=f727e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/peptide-lip-balm-rwdCr9uz
+                      - generic [ref=f727e705]:
+                        - generic [ref=f727e706]:
+                          - generic [ref=f727e708]: Peptide lip balm
+                          - generic [ref=f727e711]:
+                            - generic [ref=f727e712]:
+                              - generic [ref=f727e713]: 6.6K
+                              - generic [ref=f727e714]: Volume
+                            - generic [ref=f727e715]:
+                              - generic [ref=f727e716]: +4400%
+                              - generic [ref=f727e717]: Growth
+                        - generic [ref=f727e721]:
+                          - generic [ref=f727e722]: This lip care product is formulated to nourish and moisturize lips, incorporating peptides known for their skin-repairing and anti-aging benefits. It aims to enhance lip appearance by providing a glossy and plump look, often including ingredients like Shea Butter for added hydration. Peptide lip balms are particularly appealing to individuals seeking to improve lip texture and appearance, often targeting those interested in anti-aging skincare solutions.
+                          - generic [ref=f727e726]: Track Topic
+                  - link "Rucking vest 5.4K Volume +5600% Growth A weighted vest designed for the activity of rucking, which involves walking or hiking with additional weight to enhance cardiovascular fitness and strength. This vest is distinguished by its ability to distribute weight evenly across the torso, providing a challenging workout that can improve endurance and muscle tone. It is primarily used by fitness enthusiasts and military personnel seeking to increase the intensity of their training routines. Track Topic" [ref=f727e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rucking-vest
+                    - link "Rucking vest 5.4K Volume +5600% Growth A weighted vest designed for the activity of rucking, which involves walking or hiking with additional weight to enhance cardiovascular fitness and strength. This vest is distinguished by its ability to distribute weight evenly across the torso, providing a challenging workout that can improve endurance and muscle tone. It is primarily used by fitness enthusiasts and military personnel seeking to increase the intensity of their training routines. Track Topic" [ref=f727e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rucking-vest
+                      - generic [ref=f727e730]:
+                        - generic [ref=f727e731]:
+                          - generic [ref=f727e733]: Rucking vest
+                          - generic [ref=f727e736]:
+                            - generic [ref=f727e737]:
+                              - generic [ref=f727e738]: 5.4K
+                              - generic [ref=f727e739]: Volume
+                            - generic [ref=f727e740]:
+                              - generic [ref=f727e741]: +5600%
+                              - generic [ref=f727e742]: Growth
+                        - generic [ref=f727e746]:
+                          - generic [ref=f727e747]: A weighted vest designed for the activity of rucking, which involves walking or hiking with additional weight to enhance cardiovascular fitness and strength. This vest is distinguished by its ability to distribute weight evenly across the torso, providing a challenging workout that can improve endurance and muscle tone. It is primarily used by fitness enthusiasts and military personnel seeking to increase the intensity of their training routines.
+                          - generic [ref=f727e751]: Track Topic
+                  - link "kufta 1.23K Volume +74% Growth A traditional dish consisting of spiced ground meat, kufta is a staple in Middle Eastern, South Asian, and Central Asian cuisines. It is typically prepared by mixing minced meat with spices and herbs, then shaped into balls or patties and cooked by grilling, baking, or frying. Kufta is often served with accompaniments like rice, bread, or salad, appealing to those who enjoy flavorful and aromatic meat dishes. Track Topic" [ref=f727e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kufta
+                    - link "kufta 1.23K Volume +74% Growth A traditional dish consisting of spiced ground meat, kufta is a staple in Middle Eastern, South Asian, and Central Asian cuisines. It is typically prepared by mixing minced meat with spices and herbs, then shaped into balls or patties and cooked by grilling, baking, or frying. Kufta is often served with accompaniments like rice, bread, or salad, appealing to those who enjoy flavorful and aromatic meat dishes. Track Topic" [ref=f727e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kufta
+                      - generic [ref=f727e755]:
+                        - generic [ref=f727e756]:
+                          - generic [ref=f727e758]: kufta
+                          - generic [ref=f727e761]:
+                            - generic [ref=f727e762]:
+                              - generic [ref=f727e763]: 1.23K
+                              - generic [ref=f727e764]: Volume
+                            - generic [ref=f727e765]:
+                              - generic [ref=f727e766]: +74%
+                              - generic [ref=f727e767]: Growth
+                        - generic [ref=f727e771]:
+                          - generic [ref=f727e772]: A traditional dish consisting of spiced ground meat, kufta is a staple in Middle Eastern, South Asian, and Central Asian cuisines. It is typically prepared by mixing minced meat with spices and herbs, then shaped into balls or patties and cooked by grilling, baking, or frying. Kufta is often served with accompaniments like rice, bread, or salad, appealing to those who enjoy flavorful and aromatic meat dishes.
+                          - generic [ref=f727e776]: Track Topic
+                  - link "3D Book Nook 390 Volume +1400% Growth A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements. Track Topic" [ref=f727e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/3d-book-nook
+                    - link "3D Book Nook 390 Volume +1400% Growth A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements. Track Topic" [ref=f727e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-book-nook
+                      - generic [ref=f727e780]:
+                        - generic [ref=f727e781]:
+                          - generic [ref=f727e783]: 3D Book Nook
+                          - generic [ref=f727e786]:
+                            - generic [ref=f727e787]:
+                              - generic [ref=f727e788]: "390"
+                              - generic [ref=f727e789]: Volume
+                            - generic [ref=f727e790]:
+                              - generic [ref=f727e791]: +1400%
+                              - generic [ref=f727e792]: Growth
+                        - generic [ref=f727e796]:
+                          - generic [ref=f727e797]: A miniature diorama designed to fit between books on a shelf, depicting detailed and artistic scenes. These creations are known for their intricate designs and can be themed around various settings, adding creativity and whimsy to a bookshelf. They primarily appeal to book lovers and collectors who appreciate unique and artistic home decor elements.
+                          - generic [ref=f727e801]: Track Topic
+                  - link "Liver detox tablet 8.1K Volume +350% Growth Dietary supplements that claim to support liver health and detoxification, often containing a combination of herbs, vitamins, and minerals. These tablets are marketed to help cleanse the liver, improve its function, and protect it from damage, with common ingredients including milk thistle, dandelion root, and turmeric. They are primarily targeted at individuals concerned about liver health due to lifestyle factors such as alcohol consumption or poor diet. Track Topic" [ref=f727e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/liver-detox-tablet-a8moT3hs
+                    - link "Liver detox tablet 8.1K Volume +350% Growth Dietary supplements that claim to support liver health and detoxification, often containing a combination of herbs, vitamins, and minerals. These tablets are marketed to help cleanse the liver, improve its function, and protect it from damage, with common ingredients including milk thistle, dandelion root, and turmeric. They are primarily targeted at individuals concerned about liver health due to lifestyle factors such as alcohol consumption or poor diet. Track Topic" [ref=f727e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/liver-detox-tablet-a8moT3hs
+                      - generic [ref=f727e805]:
+                        - generic [ref=f727e806]:
+                          - generic [ref=f727e808]: Liver detox tablet
+                          - generic [ref=f727e811]:
+                            - generic [ref=f727e812]:
+                              - generic [ref=f727e813]: 8.1K
+                              - generic [ref=f727e814]: Volume
+                            - generic [ref=f727e815]:
+                              - generic [ref=f727e816]: +350%
+                              - generic [ref=f727e817]: Growth
+                        - generic [ref=f727e821]:
+                          - generic [ref=f727e822]: Dietary supplements that claim to support liver health and detoxification, often containing a combination of herbs, vitamins, and minerals. These tablets are marketed to help cleanse the liver, improve its function, and protect it from damage, with common ingredients including milk thistle, dandelion root, and turmeric. They are primarily targeted at individuals concerned about liver health due to lifestyle factors such as alcohol consumption or poor diet.
+                          - generic [ref=f727e826]: Track Topic
+                  - link "Mixed metal jewelry 5.4K Volume +460% Growth Jewelry crafted from a combination of two or more different metals, offering unique designs and visual contrasts. This type of jewelry is valued for its versatility and distinctive appearance, allowing for creative expression and diverse styling options. Mixed metal jewelry appeals to fashion-forward individuals seeking to make a statement with their accessories through innovative and varied metal combinations. Track Topic" [ref=f727e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mixed-metal-jewelry-N9PBA3yH
+                    - link "Mixed metal jewelry 5.4K Volume +460% Growth Jewelry crafted from a combination of two or more different metals, offering unique designs and visual contrasts. This type of jewelry is valued for its versatility and distinctive appearance, allowing for creative expression and diverse styling options. Mixed metal jewelry appeals to fashion-forward individuals seeking to make a statement with their accessories through innovative and varied metal combinations. Track Topic" [ref=f727e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mixed-metal-jewelry-N9PBA3yH
+                      - generic [ref=f727e830]:
+                        - generic [ref=f727e831]:
+                          - generic [ref=f727e833]: Mixed metal jewelry
+                          - generic [ref=f727e836]:
+                            - generic [ref=f727e837]:
+                              - generic [ref=f727e838]: 5.4K
+                              - generic [ref=f727e839]: Volume
+                            - generic [ref=f727e840]:
+                              - generic [ref=f727e841]: +460%
+                              - generic [ref=f727e842]: Growth
+                        - generic [ref=f727e846]:
+                          - generic [ref=f727e847]: Jewelry crafted from a combination of two or more different metals, offering unique designs and visual contrasts. This type of jewelry is valued for its versatility and distinctive appearance, allowing for creative expression and diverse styling options. Mixed metal jewelry appeals to fashion-forward individuals seeking to make a statement with their accessories through innovative and varied metal combinations.
+                          - generic [ref=f727e851]: Track Topic
+                  - link "Dog dental wipes 6.6K Volume +3900% Growth Pre-moistened wipes designed for cleaning a dog's teeth and gums, aiding in the reduction of plaque and tartar buildup while freshening breath. These wipes serve as an alternative to traditional tooth brushing, offering convenience for maintaining oral hygiene, especially after meals or during travel. Dog dental wipes are particularly beneficial for pet owners seeking an easy and effective way to promote their dog's dental health without the need for a toothbrush. Track Topic" [ref=f727e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dog-dental-wipes-zvgWWg8Q
+                    - link "Dog dental wipes 6.6K Volume +3900% Growth Pre-moistened wipes designed for cleaning a dog's teeth and gums, aiding in the reduction of plaque and tartar buildup while freshening breath. These wipes serve as an alternative to traditional tooth brushing, offering convenience for maintaining oral hygiene, especially after meals or during travel. Dog dental wipes are particularly beneficial for pet owners seeking an easy and effective way to promote their dog's dental health without the need for a toothbrush. Track Topic" [ref=f727e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dog-dental-wipes-zvgWWg8Q
+                      - generic [ref=f727e855]:
+                        - generic [ref=f727e856]:
+                          - generic [ref=f727e858]: Dog dental wipes
+                          - generic [ref=f727e861]:
+                            - generic [ref=f727e862]:
+                              - generic [ref=f727e863]: 6.6K
+                              - generic [ref=f727e864]: Volume
+                            - generic [ref=f727e865]:
+                              - generic [ref=f727e866]: +3900%
+                              - generic [ref=f727e867]: Growth
+                        - generic [ref=f727e871]:
+                          - generic [ref=f727e872]: Pre-moistened wipes designed for cleaning a dog's teeth and gums, aiding in the reduction of plaque and tartar buildup while freshening breath. These wipes serve as an alternative to traditional tooth brushing, offering convenience for maintaining oral hygiene, especially after meals or during travel. Dog dental wipes are particularly beneficial for pet owners seeking an easy and effective way to promote their dog's dental health without the need for a toothbrush.
+                          - generic [ref=f727e876]: Track Topic
+                  - link "Dog dental powder 9.9K Volume +2800% Growth This is a product designed to support oral hygiene in dogs by reducing plaque and tartar buildup, freshening breath, and promoting overall dental health. It typically includes ingredients such as enzymes, probiotics, natural abrasives, and herbs to effectively clean teeth and gums. Dog dental powder is primarily targeted at pet owners who are looking to maintain or improve their dog's dental health without the need for brushing. Track Topic" [ref=f727e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dog-dental-powder
+                    - link "Dog dental powder 9.9K Volume +2800% Growth This is a product designed to support oral hygiene in dogs by reducing plaque and tartar buildup, freshening breath, and promoting overall dental health. It typically includes ingredients such as enzymes, probiotics, natural abrasives, and herbs to effectively clean teeth and gums. Dog dental powder is primarily targeted at pet owners who are looking to maintain or improve their dog's dental health without the need for brushing. Track Topic" [ref=f727e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dog-dental-powder
+                      - generic [ref=f727e880]:
+                        - generic [ref=f727e881]:
+                          - generic [ref=f727e883]: Dog dental powder
+                          - generic [ref=f727e886]:
+                            - generic [ref=f727e887]:
+                              - generic [ref=f727e888]: 9.9K
+                              - generic [ref=f727e889]: Volume
+                            - generic [ref=f727e890]:
+                              - generic [ref=f727e891]: +2800%
+                              - generic [ref=f727e892]: Growth
+                        - generic [ref=f727e896]:
+                          - generic [ref=f727e897]: This is a product designed to support oral hygiene in dogs by reducing plaque and tartar buildup, freshening breath, and promoting overall dental health. It typically includes ingredients such as enzymes, probiotics, natural abrasives, and herbs to effectively clean teeth and gums. Dog dental powder is primarily targeted at pet owners who are looking to maintain or improve their dog's dental health without the need for brushing.
+                          - generic [ref=f727e901]: Track Topic
+                  - link "Hyaluronic acid scalp serum 480 Volume +2700% Growth A hair care product formulated to hydrate the scalp and hair, utilizing hyaluronic acid to seal the cuticle and lock in moisture. This serum helps reduce frizz and promotes overall hair health by addressing scalp dryness, distinguishing itself by its ability to enhance moisture retention. It is particularly beneficial for individuals experiencing dry scalp or frizzy hair, seeking to improve hair texture and health. Track Topic" [ref=f727e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hyaluronic-acid-scalp-serum-6qYyDWmx
+                    - link "Hyaluronic acid scalp serum 480 Volume +2700% Growth A hair care product formulated to hydrate the scalp and hair, utilizing hyaluronic acid to seal the cuticle and lock in moisture. This serum helps reduce frizz and promotes overall hair health by addressing scalp dryness, distinguishing itself by its ability to enhance moisture retention. It is particularly beneficial for individuals experiencing dry scalp or frizzy hair, seeking to improve hair texture and health. Track Topic" [ref=f727e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hyaluronic-acid-scalp-serum-6qYyDWmx
+                      - generic [ref=f727e905]:
+                        - generic [ref=f727e906]:
+                          - generic [ref=f727e908]: Hyaluronic acid scalp serum
+                          - generic [ref=f727e911]:
+                            - generic [ref=f727e912]:
+                              - generic [ref=f727e913]: "480"
+                              - generic [ref=f727e914]: Volume
+                            - generic [ref=f727e915]:
+                              - generic [ref=f727e916]: +2700%
+                              - generic [ref=f727e917]: Growth
+                        - generic [ref=f727e921]:
+                          - generic [ref=f727e922]: A hair care product formulated to hydrate the scalp and hair, utilizing hyaluronic acid to seal the cuticle and lock in moisture. This serum helps reduce frizz and promotes overall hair health by addressing scalp dryness, distinguishing itself by its ability to enhance moisture retention. It is particularly beneficial for individuals experiencing dry scalp or frizzy hair, seeking to improve hair texture and health.
+                          - generic [ref=f727e926]: Track Topic
+                  - link "Crescent 9 seltzer 480 Volume +5100% Growth This is a THC-infused beverage designed to offer both uplifting and relaxing effects. It is available in varying potencies, catering to different consumer preferences for intensity. The product is targeted at adults seeking a recreational or relaxing experience through a convenient and consumable form. Track Topic" [ref=f727e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crescent-9-seltzer-jri67X8r
+                    - link "Crescent 9 seltzer 480 Volume +5100% Growth This is a THC-infused beverage designed to offer both uplifting and relaxing effects. It is available in varying potencies, catering to different consumer preferences for intensity. The product is targeted at adults seeking a recreational or relaxing experience through a convenient and consumable form. Track Topic" [ref=f727e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crescent-9-seltzer-jri67X8r
+                      - generic [ref=f727e930]:
+                        - generic [ref=f727e931]:
+                          - generic [ref=f727e933]: Crescent 9 seltzer
+                          - generic [ref=f727e936]:
+                            - generic [ref=f727e937]:
+                              - generic [ref=f727e938]: "480"
+                              - generic [ref=f727e939]: Volume
+                            - generic [ref=f727e940]:
+                              - generic [ref=f727e941]: +5100%
+                              - generic [ref=f727e942]: Growth
+                        - generic [ref=f727e946]:
+                          - generic [ref=f727e947]: This is a THC-infused beverage designed to offer both uplifting and relaxing effects. It is available in varying potencies, catering to different consumer preferences for intensity. The product is targeted at adults seeking a recreational or relaxing experience through a convenient and consumable form.
+                          - generic [ref=f727e951]: Track Topic
+                  - link "Miniso blind box 27.1K Volume +4500% Growth A mystery box containing themed, collectible items that remain unknown until opened, providing an element of surprise for the purchaser. These boxes often feature a variety of items related to a specific theme or character, differentiating themselves by offering exclusive or limited-edition collectibles. The target demographic includes collectors and enthusiasts who enjoy the thrill of surprise and the potential to acquire unique items. Track Topic" [ref=f727e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/miniso-blind-box-HCkcPZkr
+                    - link "Miniso blind box 27.1K Volume +4500% Growth A mystery box containing themed, collectible items that remain unknown until opened, providing an element of surprise for the purchaser. These boxes often feature a variety of items related to a specific theme or character, differentiating themselves by offering exclusive or limited-edition collectibles. The target demographic includes collectors and enthusiasts who enjoy the thrill of surprise and the potential to acquire unique items. Track Topic" [ref=f727e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/miniso-blind-box-HCkcPZkr
+                      - generic [ref=f727e955]:
+                        - generic [ref=f727e956]:
+                          - generic [ref=f727e958]: Miniso blind box
+                          - generic [ref=f727e961]:
+                            - generic [ref=f727e962]:
+                              - generic [ref=f727e963]: 27.1K
+                              - generic [ref=f727e964]: Volume
+                            - generic [ref=f727e965]:
+                              - generic [ref=f727e966]: +4500%
+                              - generic [ref=f727e967]: Growth
+                        - generic [ref=f727e971]:
+                          - generic [ref=f727e972]: A mystery box containing themed, collectible items that remain unknown until opened, providing an element of surprise for the purchaser. These boxes often feature a variety of items related to a specific theme or character, differentiating themselves by offering exclusive or limited-edition collectibles. The target demographic includes collectors and enthusiasts who enjoy the thrill of surprise and the potential to acquire unique items.
+                          - generic [ref=f727e976]: Track Topic
+                  - link "Graza olive oil 49.5K Volume +4700% Growth Cold-pressed, single-origin olive oils designed for both cooking and seasoning, known for their high polyphenol content and quality flavor. Graza distinguishes itself with products like the 'Sizzle and Drizzle' combo pack and convenient squeeze bottle packaging, offering recyclable refill cans as an eco-friendly option. These olive oils are popular among consumers who appreciate high-quality, flavorful oils for culinary use. Track Topic" [ref=f727e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/graza-olive-oil-otZuwYxq
+                    - link "Graza olive oil 49.5K Volume +4700% Growth Cold-pressed, single-origin olive oils designed for both cooking and seasoning, known for their high polyphenol content and quality flavor. Graza distinguishes itself with products like the 'Sizzle and Drizzle' combo pack and convenient squeeze bottle packaging, offering recyclable refill cans as an eco-friendly option. These olive oils are popular among consumers who appreciate high-quality, flavorful oils for culinary use. Track Topic" [ref=f727e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/graza-olive-oil-otZuwYxq
+                      - generic [ref=f727e980]:
+                        - generic [ref=f727e981]:
+                          - generic [ref=f727e983]: Graza olive oil
+                          - generic [ref=f727e986]:
+                            - generic [ref=f727e987]:
+                              - generic [ref=f727e988]: 49.5K
+                              - generic [ref=f727e989]: Volume
+                            - generic [ref=f727e990]:
+                              - generic [ref=f727e991]: +4700%
+                              - generic [ref=f727e992]: Growth
+                        - generic [ref=f727e996]:
+                          - generic [ref=f727e997]: Cold-pressed, single-origin olive oils designed for both cooking and seasoning, known for their high polyphenol content and quality flavor. Graza distinguishes itself with products like the 'Sizzle and Drizzle' combo pack and convenient squeeze bottle packaging, offering recyclable refill cans as an eco-friendly option. These olive oils are popular among consumers who appreciate high-quality, flavorful oils for culinary use.
+                          - generic [ref=f727e1001]: Track Topic
+                - generic [ref=f727e1003]:
+                  - link [ref=f727e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?brands=false
+                    - img [ref=f727e1005]
+                  - link "1" [ref=f727e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?brands=false
+                  - generic [ref=f727e1008] [cursor=pointer]: "2"
+                  - link "3" [ref=f727e1009] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=3&brands=false
+                  - link "4" [ref=f727e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=4&brands=false
+                  - link [ref=f727e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-discovered-date?page=3&brands=false
+                    - img [ref=f727e1012]
+              - contentinfo [ref=f727e1014]:
+                - paragraph [ref=f727e1015]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f726e39]:
+          - list "유용한 링크" [ref=f726e41]:
+            - listitem [ref=f726e42]:
+              - link "쿠키 설정" [ref=f726e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f726e44]:
+              - link "법률 정보" [ref=f726e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f726e46]:
+              - link "문의하기" [ref=f726e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f726e48] [cursor=pointer]
+        - contentinfo [ref=f726e53]:
+          - generic [ref=f726e54]:
+            - generic [ref=f726e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f726e56]
+              - paragraph [ref=f726e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f726e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f726e59]:
+              - generic [ref=f726e60]:
+                - paragraph [ref=f726e61]: Semrush
+                - list [ref=f726e62]:
+                  - listitem [ref=f726e63]:
+                    - link "Semrush One" [ref=f726e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f726e65]:
+                    - link "기능" [ref=f726e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f726e67]:
+                    - link "가격" [ref=f726e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f726e69]:
+                    - link "Semrush 비교" [ref=f726e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f726e71]:
+                    - link "성공사례" [ref=f726e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f726e73]:
+                    - link "통계 자료 및 수치" [ref=f726e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f726e75]:
+                    - link "제휴 프로그램" [ref=f726e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f726e77]:
+                - paragraph [ref=f726e78]: 추가 도구
+                - list [ref=f726e79]:
+                  - listitem [ref=f726e80]:
+                    - link "엔터프라이즈 SEO" [ref=f726e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f726e82]:
+                    - link "엔터프라이즈 AIO" [ref=f726e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f726e84]:
+                    - link "엔터프라이즈 SI" [ref=f726e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f726e86]:
+                    - link "Insights24" [ref=f726e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f726e88]:
+                    - link "Mfour" [ref=f726e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f726e90]:
+                    - link "App Center" [ref=f726e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f726e92]:
+                    - link "상위 웹사이트" [ref=f726e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f726e94]:
+                    - link "무료 도구" [ref=f726e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f726e96]:
+                    - link "Sensor" [ref=f726e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f726e98]:
+                - paragraph [ref=f726e99]: 회사
+                - list [ref=f726e100]:
+                  - listitem [ref=f726e101]:
+                    - link "회사 정보" [ref=f726e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f726e103]:
+                    - link "뉴스" [ref=f726e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f726e105]:
+                    - link "지원 가능 직무" [ref=f726e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f726e107]:
+                    - link "파트너" [ref=f726e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f726e109]:
+                    - link "Semrush Select" [ref=f726e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f726e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f726e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f726e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f726e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f726e115]:
+                    - link "문의하기" [ref=f726e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f726e117]:
+                - generic [ref=f726e118]:
+                  - paragraph [ref=f726e119]: 지원
+                  - list [ref=f726e120]:
+                    - listitem [ref=f726e121]:
+                      - link "지식 베이스" [ref=f726e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f726e123]:
+                      - link "아카데미" [ref=f726e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f726e125]:
+                      - link "Semrush API" [ref=f726e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f726e127]:
+                  - paragraph [ref=f726e128]: 업계 뉴스
+                  - list [ref=f726e129]:
+                    - listitem [ref=f726e130]:
+                      - link "Semrush 블로그" [ref=f726e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f726e132]:
+                      - link "웨비나" [ref=f726e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f726e134]:
+                      - link "앰배서더 프로그램" [ref=f726e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f726e136]:
+              - list [ref=f726e137]:
+                - listitem [ref=f726e138]:
+                  - link "Semrush linkedin" [ref=f726e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f726e140]:
+                  - link "Semrush instagram" [ref=f726e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f726e142]:
+                  - link "Semrush tiktok" [ref=f726e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f726e144]:
+                  - link "Semrush youtube" [ref=f726e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f726e146]:
+                  - link "Semrush facebook" [ref=f726e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f726e148]:
+                  - link "Semrush twitter" [ref=f726e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f726e150]:
+                - link "Adobe" [ref=f726e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f726e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f726e154]:
+              - listitem [ref=f726e155]:
+                - link "개인정보처리방침" [ref=f726e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f726e157]:
+                - link "서비스 약관" [ref=f726e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f726e159]:
+                - link "쿠키 설정" [ref=f726e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f726e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f726e164]:
+    
+  - button "Open Intercom Messenger" [ref=f726e165] [cursor=pointer]:
+    - img [ref=f726e167]
+    - generic:
+      - img

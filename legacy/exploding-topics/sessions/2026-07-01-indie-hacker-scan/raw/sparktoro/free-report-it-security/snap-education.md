@@ -1,0 +1,318 @@
+- generic [active] [ref=f91e1]:
+  - generic [ref=f91e2]:
+    - main [ref=f91e3]:
+      - generic [ref=f91e8]:
+        - navigation [ref=f91e12]:
+          - link [ref=f91e13] [cursor=pointer]:
+            - /url: /
+            - img [ref=f91e14]
+          - list [ref=f91e22]:
+            - listitem [ref=f91e23]:
+              - link "Audience Research" [ref=f91e24] [cursor=pointer]:
+                - /url: /product/audience/new
+                - img [ref=f91e25]
+                - text: Audience Research
+            - listitem [ref=f91e27]:
+              - link "Lists" [ref=f91e28] [cursor=pointer]:
+                - /url: /product/lists
+                - img [ref=f91e29]
+                - text: Lists
+            - listitem [ref=f91e31]:
+              - link "Projects" [ref=f91e32] [cursor=pointer]:
+                - /url: /product/projects
+                - img [ref=f91e33]
+                - text: Projects
+            - listitem [ref=f91e35]:
+              - link "Help Hub" [ref=f91e36] [cursor=pointer]:
+                - /url: /product/hub
+                - img [ref=f91e37]
+                - text: Help Hub
+          - generic [ref=f91e42] [cursor=pointer]: S
+        - generic [ref=f91e45]:
+          - generic [ref=f91e48]:
+            - generic [ref=f91e49]:
+              - heading "Audience Research" [level=2] [ref=f91e50]
+              - button "Canadian enterprise IT network security professionals" [ref=f91e140] [cursor=pointer]:
+                - text: Canadian enterprise IT network security professionals
+                - img [ref=f91e55]
+            - link "Create New Report" [ref=f91e58] [cursor=pointer]:
+              - /url: /product/audience/new
+          - tablist [ref=f91e143]:
+            - listitem [ref=f91e144]:
+              - link "Overview" [ref=f91e145] [cursor=pointer]:
+                - /url: /product/report/551634c45962/overview
+                - generic [ref=f91e146]: Overview
+            - listitem [ref=f91e147]:
+              - generic [ref=f91e148] [cursor=pointer]: Demographics
+            - listitem [ref=f91e149]:
+              - generic [ref=f91e150] [cursor=pointer]: Platforms
+            - listitem [ref=f91e151]:
+              - generic [ref=f91e152] [cursor=pointer]: Websites
+            - listitem [ref=f91e153]:
+              - generic [ref=f91e154] [cursor=pointer]: YouTube & Podcasts
+            - listitem [ref=f91e155]:
+              - generic [ref=f91e156] [cursor=pointer]: Keywords & Prompts
+            - listitem [ref=f91e157]:
+              - generic [ref=f91e158] [cursor=pointer]: Social Accounts
+            - listitem [ref=f91e159]:
+              - link "Take Action" [ref=f91e160] [cursor=pointer]:
+                - /url: /product/report/551634c45962/take-action
+                - generic [ref=f91e161]: Take Action
+          - generic [ref=f91e166]:
+            - heading "Skills & Education" [level=2] [ref=f91e168]
+            - generic [ref=f91e170] [cursor=pointer]: Export Demographic Data
+            - generic [ref=f91e174]:
+              - text:                  
+              - generic [ref=f91e176]:
+                - generic [ref=f91e179]:
+                  - generic [ref=f91e180]:
+                    - text: Most Mentioned Skills
+                    - button "" [ref=f91e182] [cursor=pointer]:
+                      - generic [ref=f91e183]: 
+                      - text: 
+                  - generic [ref=f91e184]:
+                    - generic [ref=f91e185]:
+                      - generic [ref=f91e186]:
+                        - generic [ref=f91e187]: Security
+                        - generic [ref=f91e189]: 31%
+                      - generic [ref=f91e190]:
+                        - generic [ref=f91e191]: Network Security
+                        - generic [ref=f91e193]: 29%
+                      - generic [ref=f91e194]:
+                        - generic [ref=f91e195]: Networking
+                        - generic [ref=f91e197]: 28%
+                      - generic [ref=f91e198]:
+                        - generic [ref=f91e199]: Active Directory
+                        - generic [ref=f91e201]: 27%
+                      - generic [ref=f91e202]:
+                        - generic [ref=f91e203]: Windows Server
+                        - generic [ref=f91e205]: 27%
+                      - generic [ref=f91e206]:
+                        - generic [ref=f91e207]: Troubleshooting
+                        - generic [ref=f91e209]: 26%
+                      - generic [ref=f91e210]:
+                        - generic [ref=f91e211]: Project Management
+                        - generic [ref=f91e213]: 23%
+                      - generic [ref=f91e214]:
+                        - generic [ref=f91e215]: Firewalls
+                        - generic [ref=f91e217]: 21%
+                      - generic [ref=f91e218]:
+                        - generic [ref=f91e219]: Itil
+                        - generic [ref=f91e221]: 20%
+                      - generic [ref=f91e222]:
+                        - generic [ref=f91e223]: Network Administration
+                        - generic [ref=f91e225]: 20%
+                    - link "Show More" [ref=f91e228] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f91e231]:
+                  - generic [ref=f91e232]:
+                    - text: Highest Education
+                    - button "" [ref=f91e234] [cursor=pointer]:
+                      - generic [ref=f91e235]: 
+                      - text: 
+                  - generic [ref=f91e236]:
+                    - generic:
+                      - img [ref=f91e237]:
+                        - generic [ref=f91e238]:
+                          - generic [ref=f91e239]: 57.8%
+                          - generic [ref=f91e240]: 26.3%
+                          - generic [ref=f91e241]: 14%
+                          - generic [ref=f91e242]: 0.9%
+                          - generic [ref=f91e243]: 0.7%
+                          - generic [ref=f91e244]: 0.3%
+                      - generic:
+                        - img
+                    - generic:
+                      - img [ref=f91e245]:
+                        - generic [ref=f91e246]: High School
+                        - generic [ref=f91e247]: Bachelors
+                        - generic [ref=f91e248]: Masters
+                        - generic [ref=f91e249]: Associates
+                        - generic [ref=f91e250]: Doctorates
+                        - generic [ref=f91e251]: Certificate
+                        - generic [ref=f91e252]: N/A
+                      - generic:
+                        - img
+                - generic [ref=f91e255]:
+                  - generic [ref=f91e256]:
+                    - text: Degrees Earned
+                    - button "" [ref=f91e258] [cursor=pointer]:
+                      - generic [ref=f91e259]: 
+                      - text: 
+                  - generic [ref=f91e260]:
+                    - generic [ref=f91e261]:
+                      - generic [ref=f91e262]:
+                        - generic [ref=f91e263]: High School
+                        - generic [ref=f91e265]: 100%
+                      - generic [ref=f91e266]:
+                        - generic [ref=f91e267]: Bachelor Of Science
+                        - generic [ref=f91e269]: 11%
+                      - generic [ref=f91e270]:
+                        - generic [ref=f91e271]: Bachelor Of Arts
+                        - generic [ref=f91e273]: 4.6%
+                      - generic [ref=f91e274]:
+                        - generic [ref=f91e275]: Master Of Science
+                        - generic [ref=f91e277]: 4.1%
+                      - generic [ref=f91e278]:
+                        - generic [ref=f91e279]: Bachelor Of Engineering
+                        - generic [ref=f91e281]: 3.1%
+                      - generic [ref=f91e282]:
+                        - generic [ref=f91e283]: Master Of Business Administration
+                        - generic [ref=f91e285]: 2.6%
+                      - generic [ref=f91e286]:
+                        - generic [ref=f91e287]: Bachelor Of Commerce
+                        - generic [ref=f91e289]: 1.8%
+                      - generic [ref=f91e290]:
+                        - generic [ref=f91e291]: Bachelor Of Technology
+                        - generic [ref=f91e293]: 1.6%
+                      - generic [ref=f91e294]:
+                        - generic [ref=f91e295]: Master Of Engineering
+                        - generic [ref=f91e297]: 1.2%
+                      - generic [ref=f91e298]:
+                        - generic [ref=f91e299]: Bachelor Of Business Administration
+                        - generic [ref=f91e301]: 1.1%
+                      - generic [ref=f91e302]:
+                        - generic [ref=f91e303]: N/A
+                        - generic [ref=f91e305]: <1%
+                    - link "Show More" [ref=f91e308] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f91e311]:
+                  - generic [ref=f91e312]:
+                    - text: Education Majors
+                    - button "" [ref=f91e314] [cursor=pointer]:
+                      - generic [ref=f91e315]: 
+                      - text: 
+                  - generic [ref=f91e316]:
+                    - generic [ref=f91e317]:
+                      - generic [ref=f91e318]:
+                        - generic [ref=f91e319]: Computer Science
+                        - generic [ref=f91e321]: 14%
+                      - generic [ref=f91e322]:
+                        - generic [ref=f91e323]: Engineering
+                        - generic [ref=f91e325]: 10%
+                      - generic [ref=f91e326]:
+                        - generic [ref=f91e327]: Management
+                        - generic [ref=f91e329]: 8.8%
+                      - generic [ref=f91e330]:
+                        - generic [ref=f91e331]: Computer Systems
+                        - generic [ref=f91e333]: 5.0%
+                      - generic [ref=f91e334]:
+                        - generic [ref=f91e335]: Electronics
+                        - generic [ref=f91e337]: 4.3%
+                      - generic [ref=f91e338]:
+                        - generic [ref=f91e339]: Business
+                        - generic [ref=f91e341]: 4.1%
+                      - generic [ref=f91e342]:
+                        - generic [ref=f91e343]: Computer Engineering
+                        - generic [ref=f91e345]: 3.8%
+                      - generic [ref=f91e346]:
+                        - generic [ref=f91e347]: Information Systems
+                        - generic [ref=f91e349]: 3.4%
+                      - generic [ref=f91e350]:
+                        - generic [ref=f91e351]: Telecommunications
+                        - generic [ref=f91e353]: 2.8%
+                      - generic [ref=f91e354]:
+                        - generic [ref=f91e355]: Business Administration
+                        - generic [ref=f91e357]: 2.8%
+                      - generic [ref=f91e358]:
+                        - generic [ref=f91e359]: N/A
+                        - generic [ref=f91e361]: <1%
+                    - link "Show More" [ref=f91e364] [cursor=pointer]:
+                      - /url: "#"
+                - generic [ref=f91e367]:
+                  - generic [ref=f91e368]:
+                    - text: Most Mentioned Schools
+                    - button "" [ref=f91e370] [cursor=pointer]:
+                      - generic [ref=f91e371]: 
+                      - text: 
+                  - generic [ref=f91e372]:
+                    - generic [ref=f91e373]:
+                      - generic [ref=f91e374]:
+                        - generic [ref=f91e375]: Algonquin College Of Applied Arts And Technology
+                        - generic [ref=f91e377]: 2.9%
+                      - generic [ref=f91e378]:
+                        - generic [ref=f91e379]: Ryerson University
+                        - generic [ref=f91e381]: 2.6%
+                      - generic [ref=f91e382]:
+                        - generic [ref=f91e383]: Seneca College
+                        - generic [ref=f91e385]: 2.5%
+                      - generic [ref=f91e386]:
+                        - generic [ref=f91e387]: University Of Toronto
+                        - generic [ref=f91e389]: 2.0%
+                      - generic [ref=f91e390]:
+                        - generic [ref=f91e391]: University Of Waterloo
+                        - generic [ref=f91e393]: 1.8%
+                      - generic [ref=f91e394]:
+                        - generic [ref=f91e395]: British Columbia Institute Of Technology
+                        - generic [ref=f91e397]: 1.8%
+                      - generic [ref=f91e398]:
+                        - generic [ref=f91e399]: Carleton University
+                        - generic [ref=f91e401]: 1.8%
+                      - generic [ref=f91e402]:
+                        - generic [ref=f91e403]: Concordia University
+                        - generic [ref=f91e405]: 1.7%
+                      - generic [ref=f91e406]:
+                        - generic [ref=f91e407]: Southern Alberta Institute Of Technology (sait)
+                        - generic [ref=f91e409]: 1.7%
+                      - generic [ref=f91e410]:
+                        - generic [ref=f91e411]: Sheridan College
+                        - generic [ref=f91e413]: 1.6%
+                    - link "Show More" [ref=f91e416] [cursor=pointer]:
+                      - /url: "#"
+              - text:      
+    - generic [ref=f91e90]:
+      - img "SparkToro Logo" [ref=f91e94]
+      - generic [ref=f91e95]:
+        - generic [ref=f91e96]:
+          - generic [ref=f91e97]: Get in touch with SparkToro
+          - paragraph [ref=f91e98]: "Got questions, want to collaborate, or have feedback? Drop us a line:"
+          - generic [ref=f91e99]: support@sparktoro.com
+        - generic [ref=f91e101]:
+          - list [ref=f91e103]:
+            - listitem [ref=f91e104]:
+              - link "Support" [ref=f91e105] [cursor=pointer]:
+                - /url: /support/
+            - listitem [ref=f91e106]:
+              - link "Resources" [ref=f91e107] [cursor=pointer]:
+                - /url: /resources
+            - listitem [ref=f91e108]:
+              - link "Blog" [ref=f91e109] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=f91e110]:
+              - link "RSS" [ref=f91e111] [cursor=pointer]:
+                - /url: https://sparktoro.com/blog/feed/
+          - list [ref=f91e113]:
+            - listitem [ref=f91e114]:
+              - link "Privacy Policy" [ref=f91e115] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=f91e116]:
+              - link "Terms of Service" [ref=f91e117] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=f91e118]:
+              - link "Do Not Sell My Personal Information" [ref=f91e119] [cursor=pointer]:
+                - /url: /policies/do-not-sell
+            - listitem [ref=f91e120]:
+              - link "CA Privacy Rights" [ref=f91e121] [cursor=pointer]:
+                - /url: /policies/privacy#california-privacy-rights
+          - list [ref=f91e123]:
+            - listitem [ref=f91e124]: Follow Us
+            - listitem [ref=f91e125]:
+              - link "LinkedIn" [ref=f91e126] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sparktoro
+            - listitem [ref=f91e127]:
+              - link "Threads" [ref=f91e128] [cursor=pointer]:
+                - /url: https://www.threads.net/@sparktorohq
+            - listitem [ref=f91e129]:
+              - link "Instagram" [ref=f91e130] [cursor=pointer]:
+                - /url: https://instagram.com/sparktorohq
+            - listitem [ref=f91e131]:
+              - link "Facebook" [ref=f91e132] [cursor=pointer]:
+                - /url: https://facebook.com/sparktoro
+            - listitem [ref=f91e133]:
+              - link "Twitter" [ref=f91e134] [cursor=pointer]:
+                - /url: https://twitter.com/sparktoro
+            - listitem [ref=f91e135]:
+              - link "Mastodon" [ref=f91e136] [cursor=pointer]:
+                - /url: https://mastodon.social/@SparkToro
+      - paragraph [ref=f91e139]: © 2026 SparkToro. All rights reserved.
+  - img [ref=f91e417]

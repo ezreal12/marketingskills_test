@@ -1,0 +1,456 @@
+- generic [ref=f93e1]:
+  - generic [ref=f93e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f93e4]
+    - generic [ref=f93e5]:
+      - main [ref=f93e6]:
+        - generic [ref=f93e8]:
+          - generic [ref=f93e10]:
+            - generic [ref=f93e11]:
+              - link "Go to Semrush home" [ref=f93e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f93e13]
+              - navigation [ref=f93e15]:
+                - link "My apps" [ref=f93e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f93e18]: My apps
+                - link "Store" [ref=f93e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f93e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f93e22]:
+              - link "Exploding Topics" [ref=f93e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f93e25]: Exploding Topics
+            - generic [ref=f93e26]:
+              - link "User manual" [ref=f93e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f93e28]:
+                  - img
+                  - generic [ref=f93e29]: User manual
+              - button "Send feedback" [ref=f93e30] [cursor=pointer]:
+                - generic [ref=f93e31]:
+                  - img
+                  - generic [ref=f93e32]: Send feedback
+              - button "Open the app settings menu" [ref=f93e33] [cursor=pointer]:
+                - img [ref=f93e35]
+          - iframe [active] [ref=f93e38]:
+            - generic [ref=f94e81]:
+              - generic [ref=f94e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f94e83]:
+                  - link [ref=f94e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f94e85]
+                  - link "Dashboard" [ref=f94e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f94e105]
+                    - generic [ref=f94e109]: Dashboard
+                  - link "Trend Tracking" [ref=f94e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f94e112]
+                    - generic [ref=f94e120]: Trend Tracking
+                  - link "Trends Database" [ref=f94e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f94e123]
+                    - generic [ref=f94e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f94e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f94e131]
+                    - generic [ref=f94e135]: TikTok Insights
+                    - generic [ref=f94e136]: BETA
+                  - link "Trend Analysis" [ref=f94e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f94e139]
+                    - generic [ref=f94e143]: Trend Analysis
+                    - img [ref=f94e144]
+                  - link "Trending Startups" [ref=f94e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f94e148]
+                    - generic [ref=f94e151]: Trending Startups
+                  - link "Trending Products" [ref=f94e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f94e154]
+                    - generic [ref=f94e161]: Trending Products
+                  - link "Meta Trends" [ref=f94e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f94e164]
+                    - generic [ref=f94e168]: Meta Trends
+                  - link "Reports Library" [ref=f94e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f94e171]
+                    - generic [ref=f94e178]: Reports Library
+                  - link "API Access" [ref=f94e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f94e181]
+                    - generic [ref=f94e185]: API Access
+              - generic [ref=f94e230]:
+                - generic [ref=f94e187]:
+                  - generic [ref=f94e188]: Trend Analysis
+                  - generic [ref=f94e190]:
+                    - generic [ref=f94e191] [cursor=pointer]:
+                      - img [ref=f94e192]
+                      - button "cybersecurity" [ref=f94e938]:
+                        - textbox "Search for any topic" [ref=f94e196]: cybersecurity
+                    - generic [ref=f94e197]:
+                      - button "Worldwide" [ref=f94e199] [cursor=pointer]:
+                        - generic [ref=f94e200]:
+                          - img [ref=f94e201]
+                          - generic [ref=f94e204]: Worldwide
+                        - img [ref=f94e206]
+                      - generic [ref=f94e207]: Search
+                  - generic [ref=f94e994]:
+                    - generic [ref=f94e995]: 499/500
+                    - paragraph [ref=f94e996]: Analyses remaining
+                    - paragraph [ref=f94e997]: Refreshes in 30 days
+                - generic [ref=f94e233]:
+                  - generic [ref=f94e1001]: Not enough data. Try a broader, less-specific search term.
+                  - generic [ref=f94e1002]:
+                    - generic [ref=f94e1003]:
+                      - generic [ref=f94e1004]:
+                        - img [ref=f94e1005]
+                        - generic [ref=f94e1010]: Related Trends
+                      - button "Export Related Trends Data" [ref=f94e1012] [cursor=pointer]:
+                        - img [ref=f94e1013]
+                        - text: Export Related Trends Data
+                    - generic [ref=f94e1016]:
+                      - table [ref=f94e1017]:
+                        - rowgroup [ref=f94e1018]:
+                          - row "Topic Growth (1 Year) Volume (1 Month) Track" [ref=f94e1019]:
+                            - columnheader "Topic" [ref=f94e1020]:
+                              - generic [ref=f94e1021]:
+                                - text: Topic
+                                - img [ref=f94e1024]
+                            - columnheader "Growth (1 Year)" [ref=f94e1026]:
+                              - generic [ref=f94e1028]:
+                                - generic [ref=f94e1031] [cursor=pointer]: Growth (1 Year)
+                                - img [ref=f94e1035]
+                                - button [ref=f94e1039] [cursor=pointer]:
+                                  - img [ref=f94e1041]
+                            - columnheader "Volume (1 Month)" [ref=f94e1042]:
+                              - generic [ref=f94e1044]:
+                                - generic [ref=f94e1047] [cursor=pointer]: Volume (1 Month)
+                                - img [ref=f94e1051]
+                                - button [ref=f94e1055] [cursor=pointer]:
+                                  - img [ref=f94e1057]
+                            - columnheader "Track" [ref=f94e1058]:
+                              - generic [ref=f94e1059]: Track
+                        - rowgroup [ref=f94e1060]:
+                          - row "cybersecurity basics +50% 6.6K Track Topic" [ref=f94e1061]:
+                            - cell "cybersecurity basics" [ref=f94e1062]:
+                              - generic [ref=f94e1063]: cybersecurity basics
+                            - cell "+50%" [ref=f94e1064]:
+                              - paragraph [ref=f94e1066]: +50%
+                            - cell "6.6K" [ref=f94e1069]:
+                              - generic [ref=f94e1070]: 6.6K
+                            - cell "Track Topic" [ref=f94e1071]:
+                              - generic [ref=f94e1074] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1075]
+                          - row "cybersecurity stocks +236% 12.1K Track Topic" [ref=f94e1077]:
+                            - cell "cybersecurity stocks" [ref=f94e1078]:
+                              - generic [ref=f94e1079]: cybersecurity stocks
+                            - cell "+236%" [ref=f94e1080]:
+                              - paragraph [ref=f94e1082]: +236%
+                            - cell "12.1K" [ref=f94e1085]:
+                              - generic [ref=f94e1086]: 12.1K
+                            - cell "Track Topic" [ref=f94e1087]:
+                              - generic [ref=f94e1090] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1091]
+                          - row "cybersecurity 2026 +99X+ 2.9K Track Topic" [ref=f94e1093]:
+                            - cell "cybersecurity 2026" [ref=f94e1094]:
+                              - generic [ref=f94e1095]: cybersecurity 2026
+                            - cell "+99X+" [ref=f94e1096]:
+                              - paragraph [ref=f94e1098]: +99X+
+                            - cell "2.9K" [ref=f94e1101]:
+                              - generic [ref=f94e1102]: 2.9K
+                            - cell "Track Topic" [ref=f94e1103]:
+                              - generic [ref=f94e1106] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1107]
+                          - row "cybersecurity and infrastructure security agency +236% 12.1K Track Topic" [ref=f94e1109]:
+                            - cell "cybersecurity and infrastructure security agency" [ref=f94e1110]:
+                              - generic [ref=f94e1111]: cybersecurity and infrastructure security agency
+                            - cell "+236%" [ref=f94e1112]:
+                              - paragraph [ref=f94e1114]: +236%
+                            - cell "12.1K" [ref=f94e1117]:
+                              - generic [ref=f94e1118]: 12.1K
+                            - cell "Track Topic" [ref=f94e1119]:
+                              - generic [ref=f94e1122] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1123]
+                          - row "cybersecurity awareness training 2025 +900% 10 Track Topic" [ref=f94e1125]:
+                            - cell "cybersecurity awareness training 2025" [ref=f94e1126]:
+                              - generic [ref=f94e1127]: cybersecurity awareness training 2025
+                            - cell "+900%" [ref=f94e1128]:
+                              - paragraph [ref=f94e1130]: +900%
+                            - cell "10" [ref=f94e1133]:
+                              - generic [ref=f94e1134]: "10"
+                            - cell "Track Topic" [ref=f94e1135]:
+                              - generic [ref=f94e1138] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1139]
+                          - row "cybersecurity acronyms +23% 590 Track Topic" [ref=f94e1141]:
+                            - cell "cybersecurity acronyms" [ref=f94e1142]:
+                              - generic [ref=f94e1143]: cybersecurity acronyms
+                            - cell "+23%" [ref=f94e1144]:
+                              - paragraph [ref=f94e1146]: +23%
+                            - cell "590" [ref=f94e1149]:
+                              - generic [ref=f94e1150]: "590"
+                            - cell "Track Topic" [ref=f94e1151]:
+                              - generic [ref=f94e1154] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1155]
+                          - row "cybersecurity ai agent +23% 320 Track Topic" [ref=f94e1157]:
+                            - cell "cybersecurity ai agent" [ref=f94e1158]:
+                              - generic [ref=f94e1159]: cybersecurity ai agent
+                            - cell "+23%" [ref=f94e1160]:
+                              - paragraph [ref=f94e1162]: +23%
+                            - cell "320" [ref=f94e1165]:
+                              - generic [ref=f94e1166]: "320"
+                            - cell "Track Topic" [ref=f94e1167]:
+                              - generic [ref=f94e1170] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1171]
+                          - row "cybersecurity bootcamp worth it +50% 30 Track Topic" [ref=f94e1173]:
+                            - cell "cybersecurity bootcamp worth it" [ref=f94e1174]:
+                              - generic [ref=f94e1175]: cybersecurity bootcamp worth it
+                            - cell "+50%" [ref=f94e1176]:
+                              - paragraph [ref=f94e1178]: +50%
+                            - cell "30" [ref=f94e1181]:
+                              - generic [ref=f94e1182]: "30"
+                            - cell "Track Topic" [ref=f94e1183]:
+                              - generic [ref=f94e1186] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1187]
+                          - row "cybersecurity basics for beginners +23% 590 Track Topic" [ref=f94e1189]:
+                            - cell "cybersecurity basics for beginners" [ref=f94e1190]:
+                              - generic [ref=f94e1191]: cybersecurity basics for beginners
+                            - cell "+23%" [ref=f94e1192]:
+                              - paragraph [ref=f94e1194]: +23%
+                            - cell "590" [ref=f94e1197]:
+                              - generic [ref=f94e1198]: "590"
+                            - cell "Track Topic" [ref=f94e1199]:
+                              - generic [ref=f94e1202] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1203]
+                          - row "cybersecurity best practices +24% 3.6K Track Topic" [ref=f94e1205]:
+                            - cell "cybersecurity best practices" [ref=f94e1206]:
+                              - generic [ref=f94e1207]: cybersecurity best practices
+                            - cell "+24%" [ref=f94e1208]:
+                              - paragraph [ref=f94e1210]: +24%
+                            - cell "3.6K" [ref=f94e1213]:
+                              - generic [ref=f94e1214]: 3.6K
+                            - cell "Track Topic" [ref=f94e1215]:
+                              - generic [ref=f94e1218] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1219]
+                          - row "cybersecurity coding +23% 1.6K Track Topic" [ref=f94e1221]:
+                            - cell "cybersecurity coding" [ref=f94e1222]:
+                              - generic [ref=f94e1223]: cybersecurity coding
+                            - cell "+23%" [ref=f94e1224]:
+                              - paragraph [ref=f94e1226]: +23%
+                            - cell "1.6K" [ref=f94e1229]:
+                              - generic [ref=f94e1230]: 1.6K
+                            - cell "Track Topic" [ref=f94e1231]:
+                              - generic [ref=f94e1234] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1235]
+                          - row "cybersecurity etf +22% 9.9K Track Topic" [ref=f94e1237]:
+                            - cell "cybersecurity etf" [ref=f94e1238]:
+                              - generic [ref=f94e1239]: cybersecurity etf
+                            - cell "+22%" [ref=f94e1240]:
+                              - paragraph [ref=f94e1242]: +22%
+                            - cell "9.9K" [ref=f94e1245]:
+                              - generic [ref=f94e1246]: 9.9K
+                            - cell "Track Topic" [ref=f94e1247]:
+                              - generic [ref=f94e1250] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1251]
+                          - row "cybersecurity exam +23% 1.6K Track Topic" [ref=f94e1253]:
+                            - cell "cybersecurity exam" [ref=f94e1254]:
+                              - generic [ref=f94e1255]: cybersecurity exam
+                            - cell "+23%" [ref=f94e1256]:
+                              - paragraph [ref=f94e1258]: +23%
+                            - cell "1.6K" [ref=f94e1261]:
+                              - generic [ref=f94e1262]: 1.6K
+                            - cell "Track Topic" [ref=f94e1263]:
+                              - generic [ref=f94e1266] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f94e1267]
+                      - generic [ref=f94e1269]:
+                        - generic [ref=f94e1270]: Page 1 of 14
+                        - generic [ref=f94e1271] [cursor=pointer]:
+                          - generic [ref=f94e1272]: Next
+                          - img [ref=f94e1273]
+              - contentinfo [ref=f94e213]:
+                - paragraph [ref=f94e214]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f93e39]:
+          - list "유용한 링크" [ref=f93e41]:
+            - listitem [ref=f93e42]:
+              - link "쿠키 설정" [ref=f93e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f93e44]:
+              - link "법률 정보" [ref=f93e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f93e46]:
+              - link "문의하기" [ref=f93e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f93e48] [cursor=pointer]
+        - contentinfo [ref=f93e53]:
+          - generic [ref=f93e54]:
+            - generic [ref=f93e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f93e56]
+              - paragraph [ref=f93e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f93e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f93e59]:
+              - generic [ref=f93e60]:
+                - paragraph [ref=f93e61]: Semrush
+                - list [ref=f93e62]:
+                  - listitem [ref=f93e63]:
+                    - link "Semrush One" [ref=f93e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f93e65]:
+                    - link "기능" [ref=f93e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f93e67]:
+                    - link "가격" [ref=f93e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f93e69]:
+                    - link "Semrush 비교" [ref=f93e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f93e71]:
+                    - link "성공사례" [ref=f93e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f93e73]:
+                    - link "통계 자료 및 수치" [ref=f93e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f93e75]:
+                    - link "제휴 프로그램" [ref=f93e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f93e77]:
+                - paragraph [ref=f93e78]: 추가 도구
+                - list [ref=f93e79]:
+                  - listitem [ref=f93e80]:
+                    - link "엔터프라이즈 SEO" [ref=f93e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e82]:
+                    - link "엔터프라이즈 AIO" [ref=f93e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f93e84]:
+                    - link "엔터프라이즈 SI" [ref=f93e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f93e86]:
+                    - link "Insights24" [ref=f93e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e88]:
+                    - link "Mfour" [ref=f93e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e90]:
+                    - link "App Center" [ref=f93e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e92]:
+                    - link "상위 웹사이트" [ref=f93e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e94]:
+                    - link "무료 도구" [ref=f93e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f93e96]:
+                    - link "Sensor" [ref=f93e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f93e98]:
+                - paragraph [ref=f93e99]: 회사
+                - list [ref=f93e100]:
+                  - listitem [ref=f93e101]:
+                    - link "회사 정보" [ref=f93e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f93e103]:
+                    - link "뉴스" [ref=f93e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f93e105]:
+                    - link "지원 가능 직무" [ref=f93e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f93e107]:
+                    - link "파트너" [ref=f93e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f93e109]:
+                    - link "Semrush Select" [ref=f93e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f93e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f93e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f93e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f93e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f93e115]:
+                    - link "문의하기" [ref=f93e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f93e117]:
+                - generic [ref=f93e118]:
+                  - paragraph [ref=f93e119]: 지원
+                  - list [ref=f93e120]:
+                    - listitem [ref=f93e121]:
+                      - link "지식 베이스" [ref=f93e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f93e123]:
+                      - link "아카데미" [ref=f93e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f93e125]:
+                      - link "Semrush API" [ref=f93e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f93e127]:
+                  - paragraph [ref=f93e128]: 업계 뉴스
+                  - list [ref=f93e129]:
+                    - listitem [ref=f93e130]:
+                      - link "Semrush 블로그" [ref=f93e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f93e132]:
+                      - link "웨비나" [ref=f93e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f93e134]:
+                      - link "앰배서더 프로그램" [ref=f93e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f93e136]:
+              - list [ref=f93e137]:
+                - listitem [ref=f93e138]:
+                  - link "Semrush linkedin" [ref=f93e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f93e140]:
+                  - link "Semrush instagram" [ref=f93e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f93e142]:
+                  - link "Semrush tiktok" [ref=f93e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f93e144]:
+                  - link "Semrush youtube" [ref=f93e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f93e146]:
+                  - link "Semrush facebook" [ref=f93e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f93e148]:
+                  - link "Semrush twitter" [ref=f93e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f93e150]:
+                - link "Adobe" [ref=f93e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f93e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f93e154]:
+              - listitem [ref=f93e155]:
+                - link "개인정보처리방침" [ref=f93e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f93e157]:
+                - link "서비스 약관" [ref=f93e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f93e159]:
+                - link "쿠키 설정" [ref=f93e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f93e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f93e164]:
+    
+  - button "Open Intercom Messenger" [ref=f93e165] [cursor=pointer]:
+    - img [ref=f93e167]
+    - generic:
+      - img

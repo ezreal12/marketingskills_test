@@ -1,0 +1,470 @@
+- generic [active] [ref=f2439e1]:
+  - generic [ref=f2439e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2439e4]
+    - generic [ref=f2439e5]:
+      - main [ref=f2439e6]:
+        - generic [ref=f2439e8]:
+          - generic [ref=f2439e10]:
+            - generic [ref=f2439e11]:
+              - link "Go to Semrush home" [ref=f2439e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2439e13]
+              - navigation [ref=f2439e15]:
+                - link "My apps" [ref=f2439e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2439e18]: My apps
+                - link "Store" [ref=f2439e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2439e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2439e22]:
+              - link "Exploding Topics" [ref=f2439e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2439e25]: Exploding Topics
+            - generic [ref=f2439e26]:
+              - link "User manual" [ref=f2439e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2439e28]:
+                  - img
+                  - generic [ref=f2439e29]: User manual
+              - button "Send feedback" [ref=f2439e30] [cursor=pointer]:
+                - generic [ref=f2439e31]:
+                  - img
+                  - generic [ref=f2439e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2439e33] [cursor=pointer]:
+                - img [ref=f2439e35]
+          - iframe [ref=f2439e38]:
+            - generic [ref=f2440e81]:
+              - generic [ref=f2440e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2440e83]:
+                  - link [ref=f2440e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2440e85]
+                  - link "Dashboard" [ref=f2440e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2440e105]
+                    - generic [ref=f2440e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2440e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2440e112]
+                    - generic [ref=f2440e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2440e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2440e123]
+                    - generic [ref=f2440e128]: Trends Database
+                    - img [ref=f2440e129]
+                  - link "TikTok Insights BETA" [ref=f2440e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2440e133]
+                    - generic [ref=f2440e137]: TikTok Insights
+                    - generic [ref=f2440e138]: BETA
+                  - link "Trend Analysis" [ref=f2440e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2440e141]
+                    - generic [ref=f2440e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2440e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2440e148]
+                    - generic [ref=f2440e151]: Trending Startups
+                  - link "Trending Products" [ref=f2440e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2440e154]
+                    - generic [ref=f2440e161]: Trending Products
+                  - link "Meta Trends" [ref=f2440e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2440e164]
+                    - generic [ref=f2440e168]: Meta Trends
+                  - link "Reports Library" [ref=f2440e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2440e171]
+                    - generic [ref=f2440e178]: Reports Library
+                  - link "API Access" [ref=f2440e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2440e181]
+                    - generic [ref=f2440e185]: API Access
+              - generic [ref=f2440e187]:
+                - generic [ref=f2440e189]:
+                  - heading "Ai voice detector" [level=1] [ref=f2440e191]
+                  - generic [ref=f2440e192]:
+                    - button "Export To CSV" [ref=f2440e194] [cursor=pointer]:
+                      - img [ref=f2440e195]
+                      - text: Export To CSV
+                    - generic [ref=f2440e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2440e202]:
+                  - generic [ref=f2440e205]:
+                    - generic [ref=f2440e206]:
+                      - button "5 years" [ref=f2440e209] [cursor=pointer]:
+                        - generic [ref=f2440e210]: 5 years
+                        - img [ref=f2440e211]
+                      - generic [ref=f2440e214]:
+                        - generic [ref=f2440e215] [cursor=pointer]:
+                          - paragraph [ref=f2440e216]:
+                            - img [ref=f2440e217]
+                          - paragraph [ref=f2440e219]: Forecast
+                          - generic [ref=f2440e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2440e224]
+                    - generic [ref=f2440e228]:
+                      - generic [ref=f2440e229]:
+                        - generic [ref=f2440e230]: 3.6K
+                        - generic [ref=f2440e231]:
+                          - text: Volume
+                          - img [ref=f2440e232]
+                      - generic [ref=f2440e234]:
+                        - generic [ref=f2440e235]: +5900%
+                        - generic [ref=f2440e236]:
+                          - text: Growth
+                          - img [ref=f2440e237]
+                  - generic [ref=f2440e243]:
+                    - generic [ref=f2440e244]:
+                      - text: About the Topic
+                      - img [ref=f2440e247]
+                    - paragraph [ref=f2440e251]: Tools that use machine learning algorithms to analyze speech patterns and determine whether a voice is generated by AI or by a human. These detectors work by comparing the analyzed voice patterns to a database of known AI-generated voice patterns, providing a method to verify the authenticity of audio recordings and protect against deepfake audio. AI voice detectors are particularly useful for organizations and individuals concerned with audio security, fraud prevention, and the integrity of digital communications.
+                  - generic [ref=f2440e252]:
+                    - generic [ref=f2440e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2440e254]
+                    - generic [ref=f2440e257]:
+                      - img [ref=f2440e260]
+                      - img [ref=f2440e268]
+                      - img [ref=f2440e275]
+                      - img [ref=f2440e282]
+                      - img [ref=f2440e290]
+                      - img [ref=f2440e298]
+                      - img [ref=f2440e305]
+                      - img [ref=f2440e313]
+                    - generic [ref=f2440e318]:
+                      - button [ref=f2440e319] [cursor=pointer]:
+                        - img [ref=f2440e320]
+                      - generic [ref=f2440e324]:
+                        - generic:
+                          - img [ref=f2440e327]
+                          - img [ref=f2440e331]
+                          - img [ref=f2440e334]
+                          - img [ref=f2440e337]
+                          - img [ref=f2440e341]
+                          - img [ref=f2440e345]
+                          - img [ref=f2440e348]
+                          - img [ref=f2440e352]
+                  - generic [ref=f2440e354]:
+                    - generic [ref=f2440e355]: Key Indicators
+                    - generic [ref=f2440e357]:
+                      - generic [ref=f2440e358]:
+                        - heading "Growth" [level=6] [ref=f2440e359]:
+                          - text: Growth
+                          - img [ref=f2440e362]
+                        - list [ref=f2440e364]:
+                          - listitem [ref=f2440e365]:
+                            - generic [ref=f2440e366]: Exploding
+                          - listitem [ref=f2440e367]:
+                            - generic [ref=f2440e368]: Regular
+                          - listitem [ref=f2440e369]:
+                            - generic [ref=f2440e370]: Peaked
+                      - generic [ref=f2440e371]:
+                        - heading "Speed" [level=6] [ref=f2440e372]:
+                          - text: Speed
+                          - img [ref=f2440e375]
+                        - list [ref=f2440e377]:
+                          - listitem [ref=f2440e378]:
+                            - generic [ref=f2440e379]: Exponential
+                          - listitem [ref=f2440e380]:
+                            - generic [ref=f2440e381]: Constant
+                          - listitem [ref=f2440e382]:
+                            - generic [ref=f2440e383]: Stationary
+                      - generic [ref=f2440e384]:
+                        - heading "Seasonality" [level=6] [ref=f2440e385]:
+                          - text: Seasonality
+                          - img [ref=f2440e388]
+                        - list [ref=f2440e390]:
+                          - listitem [ref=f2440e391]:
+                            - generic [ref=f2440e392]: High
+                          - listitem [ref=f2440e393]:
+                            - generic [ref=f2440e394]: Medium
+                          - listitem [ref=f2440e395]:
+                            - generic [ref=f2440e396]: Low
+                      - generic [ref=f2440e397]:
+                        - heading "Volatility" [level=6] [ref=f2440e398]:
+                          - text: Volatility
+                          - img [ref=f2440e401]
+                        - list [ref=f2440e403]:
+                          - listitem [ref=f2440e404]:
+                            - generic [ref=f2440e405]: High
+                          - listitem [ref=f2440e406]:
+                            - generic [ref=f2440e407]: Average
+                          - listitem [ref=f2440e408]:
+                            - generic [ref=f2440e409]: Low
+                      - generic [ref=f2440e410]:
+                        - heading "Sentiment" [level=6] [ref=f2440e411]:
+                          - text: Sentiment
+                          - img [ref=f2440e414]
+                        - list [ref=f2440e416]:
+                          - listitem [ref=f2440e417]:
+                            - generic [ref=f2440e418]: Positive
+                          - listitem [ref=f2440e419]:
+                            - generic [ref=f2440e420]: Neutral
+                          - listitem [ref=f2440e421]:
+                            - generic [ref=f2440e422]: Negative
+                      - generic [ref=f2440e423]:
+                        - heading "Forecast" [level=6] [ref=f2440e424]:
+                          - text: Forecast
+                          - img [ref=f2440e427]
+                        - list [ref=f2440e429]:
+                          - listitem [ref=f2440e430]:
+                            - generic [ref=f2440e431]: Growing
+                          - listitem [ref=f2440e432]:
+                            - generic [ref=f2440e433]: Stationary
+                          - listitem [ref=f2440e434]:
+                            - generic [ref=f2440e435]: Declining
+                  - generic [ref=f2440e436]:
+                    - generic [ref=f2440e438]:
+                      - img [ref=f2440e440]
+                      - generic [ref=f2440e445]: Related Trends
+                    - generic [ref=f2440e448]:
+                      - generic [ref=f2440e449]:
+                        - link "ai voice detector youtube +1900%" [ref=f2440e450] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20voice%20detector%20youtube&geo=ALL
+                          - generic [ref=f2440e451]:
+                            - generic [ref=f2440e452]: ai voice detector youtube
+                            - generic [ref=f2440e460]: +1900%
+                        - link "ai voice detector extension +900%" [ref=f2440e461] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20voice%20detector%20extension&geo=ALL
+                          - generic [ref=f2440e462]:
+                            - generic [ref=f2440e463]: ai voice detector extension
+                            - generic [ref=f2440e471]: +900%
+                        - link "best ai voice detector free +29%" [ref=f2440e472] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=best%20ai%20voice%20detector%20free&geo=ALL
+                          - generic [ref=f2440e473]:
+                            - generic [ref=f2440e474]: best ai voice detector free
+                            - generic [ref=f2440e482]: +29%
+                        - link "ai voice age detector +2900%" [ref=f2440e483] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20voice%20age%20detector&geo=ALL
+                          - generic [ref=f2440e484]:
+                            - generic [ref=f2440e485]: ai voice age detector
+                            - generic [ref=f2440e493]: +2900%
+                        - link "ai voice character detector +900%" [ref=f2440e494] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20voice%20character%20detector&geo=ALL
+                          - generic [ref=f2440e495]:
+                            - generic [ref=f2440e496]: ai voice character detector
+                            - generic [ref=f2440e504]: +900%
+                        - link "ai detector for docs +40%" [ref=f2440e505] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20detector%20for%20docs&geo=ALL
+                          - generic [ref=f2440e506]:
+                            - generic [ref=f2440e507]: ai detector for docs
+                            - generic [ref=f2440e515]: +40%
+                        - link "ai voice detectors +22%" [ref=f2440e516] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20voice%20detectors&geo=ALL
+                          - generic [ref=f2440e517]:
+                            - generic [ref=f2440e518]: ai voice detectors
+                            - generic [ref=f2440e526]: +22%
+                        - link "ai voice emotion detection +900%" [ref=f2440e527] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20voice%20emotion%20detection&geo=ALL
+                          - generic [ref=f2440e528]:
+                            - generic [ref=f2440e529]: ai voice emotion detection
+                            - generic [ref=f2440e537]: +900%
+                        - link "voice detector app +46%" [ref=f2440e538] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=voice%20detector%20app&geo=ALL
+                          - generic [ref=f2440e539]:
+                            - generic [ref=f2440e540]: voice detector app
+                            - generic [ref=f2440e548]: +46%
+                        - link "generative ai detector free +1900%" [ref=f2440e549] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=generative%20ai%20detector%20free&geo=ALL
+                          - generic [ref=f2440e550]:
+                            - generic [ref=f2440e551]: generative ai detector free
+                            - generic [ref=f2440e559]: +1900%
+                        - link "voice radar detector +100%" [ref=f2440e560] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=voice%20radar%20detector&geo=ALL
+                          - generic [ref=f2440e561]:
+                            - generic [ref=f2440e562]: voice radar detector
+                            - generic [ref=f2440e570]: +100%
+                        - link "elevenlabs ai voice detector +143%" [ref=f2440e571] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=elevenlabs%20ai%20voice%20detector&geo=ALL
+                          - generic [ref=f2440e572]:
+                            - generic [ref=f2440e573]: elevenlabs ai voice detector
+                            - generic [ref=f2440e581]: +143%
+                        - link "how to detect ai voice +40%" [ref=f2440e582] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=how%20to%20detect%20ai%20voice&geo=ALL
+                          - generic [ref=f2440e583]:
+                            - generic [ref=f2440e584]: how to detect ai voice
+                            - generic [ref=f2440e592]: +40%
+                        - link "what is ai voice +129%" [ref=f2440e593] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=what%20is%20ai%20voice&geo=ALL
+                          - generic [ref=f2440e594]:
+                            - generic [ref=f2440e595]: what is ai voice
+                            - generic [ref=f2440e603]: +129%
+                      - generic [ref=f2440e604]:
+                        - generic [ref=f2440e605]: Page 1 of 3
+                        - generic [ref=f2440e606] [cursor=pointer]:
+                          - generic [ref=f2440e607]: Next
+                          - img [ref=f2440e608]
+              - contentinfo [ref=f2440e610]:
+                - paragraph [ref=f2440e611]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2439e39]:
+          - list "유용한 링크" [ref=f2439e41]:
+            - listitem [ref=f2439e42]:
+              - link "쿠키 설정" [ref=f2439e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2439e44]:
+              - link "법률 정보" [ref=f2439e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2439e46]:
+              - link "문의하기" [ref=f2439e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2439e48] [cursor=pointer]
+        - contentinfo [ref=f2439e53]:
+          - generic [ref=f2439e54]:
+            - generic [ref=f2439e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2439e56]
+              - paragraph [ref=f2439e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2439e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2439e59]:
+              - generic [ref=f2439e60]:
+                - paragraph [ref=f2439e61]: Semrush
+                - list [ref=f2439e62]:
+                  - listitem [ref=f2439e63]:
+                    - link "Semrush One" [ref=f2439e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2439e65]:
+                    - link "기능" [ref=f2439e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2439e67]:
+                    - link "가격" [ref=f2439e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2439e69]:
+                    - link "Semrush 비교" [ref=f2439e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2439e71]:
+                    - link "성공사례" [ref=f2439e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2439e73]:
+                    - link "통계 자료 및 수치" [ref=f2439e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2439e75]:
+                    - link "제휴 프로그램" [ref=f2439e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2439e77]:
+                - paragraph [ref=f2439e78]: 추가 도구
+                - list [ref=f2439e79]:
+                  - listitem [ref=f2439e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2439e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2439e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2439e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2439e84]:
+                    - link "엔터프라이즈 SI" [ref=f2439e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2439e86]:
+                    - link "Insights24" [ref=f2439e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2439e88]:
+                    - link "Mfour" [ref=f2439e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2439e90]:
+                    - link "App Center" [ref=f2439e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2439e92]:
+                    - link "상위 웹사이트" [ref=f2439e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2439e94]:
+                    - link "무료 도구" [ref=f2439e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2439e96]:
+                    - link "Sensor" [ref=f2439e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2439e98]:
+                - paragraph [ref=f2439e99]: 회사
+                - list [ref=f2439e100]:
+                  - listitem [ref=f2439e101]:
+                    - link "회사 정보" [ref=f2439e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2439e103]:
+                    - link "뉴스" [ref=f2439e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2439e105]:
+                    - link "지원 가능 직무" [ref=f2439e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2439e107]:
+                    - link "파트너" [ref=f2439e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2439e109]:
+                    - link "Semrush Select" [ref=f2439e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2439e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2439e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2439e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2439e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2439e115]:
+                    - link "문의하기" [ref=f2439e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2439e117]:
+                - generic [ref=f2439e118]:
+                  - paragraph [ref=f2439e119]: 지원
+                  - list [ref=f2439e120]:
+                    - listitem [ref=f2439e121]:
+                      - link "지식 베이스" [ref=f2439e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2439e123]:
+                      - link "아카데미" [ref=f2439e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2439e125]:
+                      - link "Semrush API" [ref=f2439e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2439e127]:
+                  - paragraph [ref=f2439e128]: 업계 뉴스
+                  - list [ref=f2439e129]:
+                    - listitem [ref=f2439e130]:
+                      - link "Semrush 블로그" [ref=f2439e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2439e132]:
+                      - link "웨비나" [ref=f2439e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2439e134]:
+                      - link "앰배서더 프로그램" [ref=f2439e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2439e136]:
+              - list [ref=f2439e137]:
+                - listitem [ref=f2439e138]:
+                  - link "Semrush linkedin" [ref=f2439e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2439e140]:
+                  - link "Semrush instagram" [ref=f2439e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2439e142]:
+                  - link "Semrush tiktok" [ref=f2439e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2439e144]:
+                  - link "Semrush youtube" [ref=f2439e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2439e146]:
+                  - link "Semrush facebook" [ref=f2439e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2439e148]:
+                  - link "Semrush twitter" [ref=f2439e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2439e150]:
+                - link "Adobe" [ref=f2439e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2439e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2439e154]:
+              - listitem [ref=f2439e155]:
+                - link "개인정보처리방침" [ref=f2439e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2439e157]:
+                - link "서비스 약관" [ref=f2439e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2439e159]:
+                - link "쿠키 설정" [ref=f2439e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2439e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2439e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2439e165] [cursor=pointer]:
+    - img [ref=f2439e167]
+    - generic:
+      - img

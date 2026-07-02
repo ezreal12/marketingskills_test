@@ -1,0 +1,473 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - button "콘텐츠로 건너뛰기" [ref=e4]
+    - generic [ref=e5]:
+      - main [ref=e6]:
+        - generic [ref=e8]:
+          - generic [ref=e10]:
+            - generic [ref=e11]:
+              - link "Go to Semrush home" [ref=e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=e13]
+              - navigation [ref=e15]:
+                - link "My apps" [ref=e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=e18]: My apps
+                - link "Store" [ref=e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=e22]:
+              - link "Exploding Topics" [ref=e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=e25]: Exploding Topics
+            - generic [ref=e26]:
+              - link "User manual" [ref=e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=e28]:
+                  - img
+                  - generic [ref=e29]: User manual
+              - button "Send feedback" [ref=e30] [cursor=pointer]:
+                - generic [ref=e31]:
+                  - img
+                  - generic [ref=e32]: Send feedback
+              - button "Open the app settings menu" [ref=e33] [cursor=pointer]:
+                - img [ref=e35]
+          - iframe [active] [ref=e38]:
+            - generic [ref=f1e81]:
+              - generic [ref=f1e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1e83]:
+                  - link [ref=f1e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1e85]
+                  - link "Dashboard" [ref=f1e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1e105]
+                    - generic [ref=f1e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1e112]
+                    - generic [ref=f1e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1e123]
+                    - generic [ref=f1e128]: Trends Database
+                    - img [ref=f1e129]
+                  - link "TikTok Insights BETA" [ref=f1e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1e133]
+                    - generic [ref=f1e137]: TikTok Insights
+                    - generic [ref=f1e138]: BETA
+                  - link "Trend Analysis" [ref=f1e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1e141]
+                    - generic [ref=f1e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1e148]
+                    - generic [ref=f1e151]: Trending Startups
+                  - link "Trending Products" [ref=f1e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1e154]
+                    - generic [ref=f1e161]: Trending Products
+                  - link "Meta Trends" [ref=f1e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1e164]
+                    - generic [ref=f1e168]: Meta Trends
+                  - link "Reports Library" [ref=f1e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1e171]
+                    - generic [ref=f1e178]: Reports Library
+                  - link "API Access" [ref=f1e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1e181]
+                    - generic [ref=f1e185]: API Access
+              - generic [ref=f1e187]:
+                - generic [ref=f1e189]:
+                  - heading "Workflow automation" [level=1] [ref=f1e191]
+                  - generic [ref=f1e192]:
+                    - button "Export To CSV" [ref=f1e194] [cursor=pointer]:
+                      - img [ref=f1e195]
+                      - text: Export To CSV
+                    - generic [ref=f1e201] [cursor=pointer]: Track Topic
+                - generic [ref=f1e202]:
+                  - generic [ref=f1e205]:
+                    - generic [ref=f1e206]:
+                      - button "15 years" [ref=f1e659] [cursor=pointer]:
+                        - generic [ref=f1e210]: 15 years
+                        - img [ref=f1e211]
+                      - generic [ref=f1e214]:
+                        - generic [ref=f1e215] [cursor=pointer]:
+                          - paragraph [ref=f1e216]:
+                            - img [ref=f1e217]
+                          - paragraph [ref=f1e219]: Forecast
+                          - generic [ref=f1e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f1e224]
+                    - generic [ref=f1e228]:
+                      - generic [ref=f1e229]:
+                        - generic [ref=f1e230]: 12.1K
+                        - generic [ref=f1e231]:
+                          - text: Volume
+                          - img [ref=f1e232]
+                      - generic [ref=f1e234]:
+                        - generic [ref=f1e235]: +3000%
+                        - generic [ref=f1e236]:
+                          - text: Growth
+                          - img [ref=f1e237]
+                  - generic [ref=f1e243]:
+                    - generic [ref=f1e244]:
+                      - text: About the Topic
+                      - img [ref=f1e247]
+                    - paragraph [ref=f1e251]: The use of technology to automate complex business processes and functions beyond simple data manipulation and record-keeping activities. Workflow automation typically involves the integration of various systems and software to streamline tasks, reduce manual effort, and improve efficiency, applicable in domains such as marketing, HR, finance, and customer service. It is particularly beneficial for businesses looking to enhance operational efficiency and reduce the time spent on repetitive tasks.
+                  - generic [ref=f1e252]:
+                    - generic [ref=f1e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f1e254]
+                    - generic [ref=f1e257]:
+                      - img [ref=f1e260]
+                      - img [ref=f1e268]
+                      - img [ref=f1e275]
+                      - img [ref=f1e282]
+                      - img [ref=f1e290]
+                      - img [ref=f1e298]
+                      - img [ref=f1e305]
+                      - img [ref=f1e313]
+                    - generic [ref=f1e318]:
+                      - button [ref=f1e319] [cursor=pointer]:
+                        - img [ref=f1e320]
+                      - generic [ref=f1e324]:
+                        - generic:
+                          - img [ref=f1e327]
+                          - img [ref=f1e331]
+                          - img [ref=f1e334]
+                          - img [ref=f1e337]
+                          - img [ref=f1e341]
+                          - img [ref=f1e345]
+                          - img [ref=f1e348]
+                          - img [ref=f1e352]
+                  - generic [ref=f1e354]:
+                    - generic [ref=f1e355]: Key Indicators
+                    - generic [ref=f1e357]:
+                      - generic [ref=f1e358]:
+                        - heading "Growth" [level=6] [ref=f1e359]:
+                          - text: Growth
+                          - img [ref=f1e362]
+                        - list [ref=f1e364]:
+                          - listitem [ref=f1e365]:
+                            - generic [ref=f1e366]: Exploding
+                          - listitem [ref=f1e367]:
+                            - generic [ref=f1e368]: Regular
+                          - listitem [ref=f1e369]:
+                            - generic [ref=f1e370]: Peaked
+                      - generic [ref=f1e371]:
+                        - heading "Speed" [level=6] [ref=f1e372]:
+                          - text: Speed
+                          - img [ref=f1e375]
+                        - list [ref=f1e377]:
+                          - listitem [ref=f1e378]:
+                            - generic [ref=f1e379]: Exponential
+                          - listitem [ref=f1e380]:
+                            - generic [ref=f1e381]: Constant
+                          - listitem [ref=f1e382]:
+                            - generic [ref=f1e383]: Stationary
+                      - generic [ref=f1e384]:
+                        - heading "Seasonality" [level=6] [ref=f1e385]:
+                          - text: Seasonality
+                          - img [ref=f1e388]
+                        - list [ref=f1e390]:
+                          - listitem [ref=f1e391]:
+                            - generic [ref=f1e392]: High
+                          - listitem [ref=f1e393]:
+                            - generic [ref=f1e394]: Medium
+                          - listitem [ref=f1e395]:
+                            - generic [ref=f1e396]: Low
+                      - generic [ref=f1e397]:
+                        - heading "Volatility" [level=6] [ref=f1e398]:
+                          - text: Volatility
+                          - img [ref=f1e401]
+                        - list [ref=f1e403]:
+                          - listitem [ref=f1e404]:
+                            - generic [ref=f1e405]: High
+                          - listitem [ref=f1e406]:
+                            - generic [ref=f1e407]: Average
+                          - listitem [ref=f1e408]:
+                            - generic [ref=f1e409]: Low
+                      - generic [ref=f1e410]:
+                        - heading "Sentiment" [level=6] [ref=f1e411]:
+                          - text: Sentiment
+                          - img [ref=f1e414]
+                        - list [ref=f1e416]:
+                          - listitem [ref=f1e417]:
+                            - generic [ref=f1e418]: Positive
+                          - listitem [ref=f1e419]:
+                            - generic [ref=f1e420]: Neutral
+                          - listitem [ref=f1e421]:
+                            - generic [ref=f1e422]: Negative
+                      - generic [ref=f1e423]:
+                        - heading "Forecast" [level=6] [ref=f1e424]:
+                          - text: Forecast
+                          - img [ref=f1e427]
+                        - list [ref=f1e429]:
+                          - listitem [ref=f1e430]:
+                            - generic [ref=f1e431]: Growing
+                          - listitem [ref=f1e432]:
+                            - generic [ref=f1e433]: Stationary
+                          - listitem [ref=f1e434]:
+                            - generic [ref=f1e435]: Declining
+                  - generic [ref=f1e436]:
+                    - generic [ref=f1e438]:
+                      - img [ref=f1e440]
+                      - generic [ref=f1e445]: Related Trends
+                    - generic [ref=f1e448]:
+                      - generic [ref=f1e449]:
+                        - link "workflow automation adalah +50%" [ref=f1e660] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=workflow%20automation%20adalah&geo=ALL
+                          - generic [ref=f1e451]:
+                            - generic [ref=f1e452]: workflow automation adalah
+                            - generic [ref=f1e460]: +50%
+                        - link "workflow automation diagram +75%" [ref=f1e661] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=workflow%20automation%20diagram&geo=ALL
+                          - generic [ref=f1e462]:
+                            - generic [ref=f1e463]: workflow automation diagram
+                            - generic [ref=f1e471]: +75%
+                        - link "workflow automation design +100%" [ref=f1e662] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=workflow%20automation%20design&geo=ALL
+                          - generic [ref=f1e473]:
+                            - generic [ref=f1e474]: workflow automation design
+                            - generic [ref=f1e482]: +100%
+                        - link "workflow automation developer tools +900%" [ref=f1e663] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=workflow%20automation%20developer%20tools&geo=ALL
+                          - generic [ref=f1e484]:
+                            - generic [ref=f1e485]: workflow automation developer tools
+                            - generic [ref=f1e493]: +900%
+                        - link "workflow automation consultant +182%" [ref=f1e664] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=workflow%20automation%20consultant&geo=ALL
+                          - generic [ref=f1e495]:
+                            - generic [ref=f1e496]: workflow automation consultant
+                            - generic [ref=f1e504]: +182%
+                        - link "workflow automation certification +2900%" [ref=f1e665] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=workflow%20automation%20certification&geo=ALL
+                          - generic [ref=f1e506]:
+                            - generic [ref=f1e507]: workflow automation certification
+                            - generic [ref=f1e515]: +2900%
+                        - link "ai workflow automation business +1900%" [ref=f1e666] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20workflow%20automation%20business&geo=ALL
+                          - generic [ref=f1e517]:
+                            - generic [ref=f1e518]: ai workflow automation business
+                            - generic [ref=f1e526]: +1900%
+                        - link "ai workflow automation tutorial +900%" [ref=f1e667] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20workflow%20automation%20tutorial&geo=ALL
+                          - generic [ref=f1e528]:
+                            - generic [ref=f1e529]: ai workflow automation tutorial
+                            - generic [ref=f1e537]: +900%
+                        - link "workflow automation using ai +300%" [ref=f1e668] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=workflow%20automation%20using%20ai&geo=ALL
+                          - generic [ref=f1e539]:
+                            - generic [ref=f1e540]: workflow automation using ai
+                            - generic [ref=f1e548]: +300%
+                        - link "workflow automation using generative ai +2900%" [ref=f1e669] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=workflow%20automation%20using%20generative%20ai&geo=ALL
+                          - generic [ref=f1e550]:
+                            - generic [ref=f1e551]: workflow automation using generative ai
+                            - generic [ref=f1e559]: +2900%
+                        - link "ai workflow automation free +433%" [ref=f1e670] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ai%20workflow%20automation%20free&geo=ALL
+                          - generic [ref=f1e561]:
+                            - generic [ref=f1e562]: ai workflow automation free
+                            - generic [ref=f1e570]: +433%
+                        - link "n8n workflow automation for beginners +900%" [ref=f1e671] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=n8n%20workflow%20automation%20for%20beginners&geo=ALL
+                          - generic [ref=f1e572]:
+                            - generic [ref=f1e573]: n8n workflow automation for beginners
+                            - generic [ref=f1e581]: +900%
+                        - link "build workflow automation +900%" [ref=f1e672] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=build%20workflow%20automation&geo=ALL
+                          - generic [ref=f1e583]:
+                            - generic [ref=f1e584]: build workflow automation
+                            - generic [ref=f1e592]: +900%
+                        - link "chatgpt workflow automation +57%" [ref=f1e673] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=chatgpt%20workflow%20automation&geo=ALL
+                          - generic [ref=f1e594]:
+                            - generic [ref=f1e595]: chatgpt workflow automation
+                            - generic [ref=f1e603]: +57%
+                      - generic [ref=f1e604]:
+                        - generic [ref=f1e674] [cursor=pointer]:
+                          - img [ref=f1e675]
+                          - generic [ref=f1e677]: Previous
+                        - generic [ref=f1e605]: Page 2 of 5
+                        - generic [ref=f1e606] [cursor=pointer]:
+                          - generic [ref=f1e607]: Next
+                          - img [ref=f1e608]
+              - contentinfo [ref=f1e610]:
+                - paragraph [ref=f1e611]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=e39]:
+          - list "유용한 링크" [ref=e41]:
+            - listitem [ref=e42]:
+              - link "쿠키 설정" [ref=e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=e44]:
+              - link "법률 정보" [ref=e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=e46]:
+              - link "문의하기" [ref=e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=e48] [cursor=pointer]
+        - contentinfo [ref=e53]:
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=e56]
+              - paragraph [ref=e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=e59]:
+              - generic [ref=e60]:
+                - paragraph [ref=e61]: Semrush
+                - list [ref=e62]:
+                  - listitem [ref=e63]:
+                    - link "Semrush One" [ref=e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=e65]:
+                    - link "기능" [ref=e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=e67]:
+                    - link "가격" [ref=e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=e69]:
+                    - link "Semrush 비교" [ref=e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=e71]:
+                    - link "성공사례" [ref=e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=e73]:
+                    - link "통계 자료 및 수치" [ref=e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=e75]:
+                    - link "제휴 프로그램" [ref=e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=e77]:
+                - paragraph [ref=e78]: 추가 도구
+                - list [ref=e79]:
+                  - listitem [ref=e80]:
+                    - link "엔터프라이즈 SEO" [ref=e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=e82]:
+                    - link "엔터프라이즈 AIO" [ref=e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=e84]:
+                    - link "엔터프라이즈 SI" [ref=e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=e86]:
+                    - link "Insights24" [ref=e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=e88]:
+                    - link "Mfour" [ref=e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=e90]:
+                    - link "App Center" [ref=e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=e92]:
+                    - link "상위 웹사이트" [ref=e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=e94]:
+                    - link "무료 도구" [ref=e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=e96]:
+                    - link "Sensor" [ref=e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=e98]:
+                - paragraph [ref=e99]: 회사
+                - list [ref=e100]:
+                  - listitem [ref=e101]:
+                    - link "회사 정보" [ref=e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=e103]:
+                    - link "뉴스" [ref=e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=e105]:
+                    - link "지원 가능 직무" [ref=e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=e107]:
+                    - link "파트너" [ref=e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=e109]:
+                    - link "Semrush Select" [ref=e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=e111]:
+                    - link "글로벌 이슈 인덱스" [ref=e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=e115]:
+                    - link "문의하기" [ref=e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=e117]:
+                - generic [ref=e118]:
+                  - paragraph [ref=e119]: 지원
+                  - list [ref=e120]:
+                    - listitem [ref=e121]:
+                      - link "지식 베이스" [ref=e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=e123]:
+                      - link "아카데미" [ref=e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=e125]:
+                      - link "Semrush API" [ref=e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=e127]:
+                  - paragraph [ref=e128]: 업계 뉴스
+                  - list [ref=e129]:
+                    - listitem [ref=e130]:
+                      - link "Semrush 블로그" [ref=e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=e132]:
+                      - link "웨비나" [ref=e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=e134]:
+                      - link "앰배서더 프로그램" [ref=e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=e136]:
+              - list [ref=e137]:
+                - listitem [ref=e138]:
+                  - link "Semrush linkedin" [ref=e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=e140]:
+                  - link "Semrush instagram" [ref=e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=e142]:
+                  - link "Semrush tiktok" [ref=e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=e144]:
+                  - link "Semrush youtube" [ref=e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=e146]:
+                  - link "Semrush facebook" [ref=e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=e148]:
+                  - link "Semrush twitter" [ref=e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=e150]:
+                - link "Adobe" [ref=e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=e154]:
+              - listitem [ref=e155]:
+                - link "개인정보처리방침" [ref=e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=e157]:
+                - link "서비스 약관" [ref=e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=e159]:
+                - link "쿠키 설정" [ref=e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=e164]:
+    
+  - button "Open Intercom Messenger" [ref=e165] [cursor=pointer]:
+    - img [ref=e167]
+    - generic:
+      - img

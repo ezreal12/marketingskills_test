@@ -1,0 +1,818 @@
+- generic [active] [ref=f1315e1]:
+  - generic [ref=f1315e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1315e4]
+    - generic [ref=f1315e5]:
+      - main [ref=f1315e6]:
+        - generic [ref=f1315e8]:
+          - generic [ref=f1315e10]:
+            - generic [ref=f1315e11]:
+              - link "Go to Semrush home" [ref=f1315e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1315e13]
+              - navigation [ref=f1315e15]:
+                - link "My apps" [ref=f1315e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1315e18]: My apps
+                - link "Store" [ref=f1315e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1315e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1315e22]:
+              - link "Exploding Topics" [ref=f1315e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1315e25]: Exploding Topics
+            - generic [ref=f1315e26]:
+              - link "User manual" [ref=f1315e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1315e28]:
+                  - img
+                  - generic [ref=f1315e29]: User manual
+              - button "Send feedback" [ref=f1315e30] [cursor=pointer]:
+                - generic [ref=f1315e31]:
+                  - img
+                  - generic [ref=f1315e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1315e33] [cursor=pointer]:
+                - img [ref=f1315e35]
+          - iframe [ref=f1315e38]:
+            - generic [ref=f1316e81]:
+              - generic [ref=f1316e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1316e83]:
+                  - link [ref=f1316e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1316e85]
+                  - link "Dashboard" [ref=f1316e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1316e105]
+                    - generic [ref=f1316e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1316e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1316e112]
+                    - generic [ref=f1316e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1316e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1316e123]
+                    - generic [ref=f1316e128]: Trends Database
+                    - img [ref=f1316e129]
+                  - link "TikTok Insights BETA" [ref=f1316e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1316e133]
+                    - generic [ref=f1316e137]: TikTok Insights
+                    - generic [ref=f1316e138]: BETA
+                  - link "Trend Analysis" [ref=f1316e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1316e141]
+                    - generic [ref=f1316e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1316e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1316e148]
+                    - generic [ref=f1316e151]: Trending Startups
+                  - link "Trending Products" [ref=f1316e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1316e154]
+                    - generic [ref=f1316e161]: Trending Products
+                  - link "Meta Trends" [ref=f1316e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1316e164]
+                    - generic [ref=f1316e168]: Meta Trends
+                  - link "Reports Library" [ref=f1316e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1316e171]
+                    - generic [ref=f1316e178]: Reports Library
+                  - link "API Access" [ref=f1316e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1316e181]
+                    - generic [ref=f1316e185]: API Access
+              - generic [ref=f1316e186]:
+                - generic [ref=f1316e187]:
+                  - link "Database" [ref=f1316e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1316e189]: /
+                  - generic [ref=f1316e190]: Workplace
+                - generic [ref=f1316e191]:
+                  - generic [ref=f1316e192]: Workplace Topics
+                  - button "Export Trend Data to CSV" [ref=f1316e194] [cursor=pointer]:
+                    - img [ref=f1316e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1316e199]:
+                  - generic [ref=f1316e200]:
+                    - generic [ref=f1316e201]: Sort By
+                    - generic [ref=f1316e206] [cursor=pointer]:
+                      - generic [ref=f1316e207]: Growth
+                      - img [ref=f1316e208]
+                  - generic [ref=f1316e210]:
+                    - generic [ref=f1316e211]: Timeframe
+                    - generic [ref=f1316e216] [cursor=pointer]:
+                      - generic [ref=f1316e217]: 5 years
+                      - img [ref=f1316e218]
+                  - generic [ref=f1316e220]:
+                    - generic [ref=f1316e221]: Growth
+                    - generic [ref=f1316e226] [cursor=pointer]:
+                      - generic [ref=f1316e227]: exploding
+                      - img [ref=f1316e228]
+                  - generic [ref=f1316e230]:
+                    - generic [ref=f1316e231]: Type
+                    - generic [ref=f1316e236] [cursor=pointer]:
+                      - generic [ref=f1316e237]: brands
+                      - img [ref=f1316e238]
+                  - generic [ref=f1316e240]:
+                    - generic [ref=f1316e241]: Volatility
+                    - generic [ref=f1316e246] [cursor=pointer]:
+                      - generic [ref=f1316e247]: Volatile + Stable
+                      - img [ref=f1316e248]
+                - generic [ref=f1316e251]:
+                  - link "The hire talent 70 Volume +386% Growth Executive search firm and temporary staffing solutions provider offering a range of services including direct hire, contract-to-hire, MSP staffing, Vendor Neutral Program staffing, and consulting services. The Hire Talent differentiates itself by providing comprehensive staffing solutions on a national level, catering to various client needs across multiple industries. The primary target demographic includes businesses and organizations seeking specialized staffing and executive search services to fulfill their workforce requirements. Track Topic" [ref=f1316e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-hire-talent
+                    - link "The hire talent 70 Volume +386% Growth Executive search firm and temporary staffing solutions provider offering a range of services including direct hire, contract-to-hire, MSP staffing, Vendor Neutral Program staffing, and consulting services. The Hire Talent differentiates itself by providing comprehensive staffing solutions on a national level, catering to various client needs across multiple industries. The primary target demographic includes businesses and organizations seeking specialized staffing and executive search services to fulfill their workforce requirements. Track Topic" [ref=f1316e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-hire-talent
+                      - generic [ref=f1316e255]:
+                        - generic [ref=f1316e256]:
+                          - generic [ref=f1316e258]: The hire talent
+                          - generic [ref=f1316e261]:
+                            - generic [ref=f1316e262]:
+                              - generic [ref=f1316e263]: "70"
+                              - generic [ref=f1316e264]: Volume
+                            - generic [ref=f1316e265]:
+                              - generic [ref=f1316e266]: +386%
+                              - generic [ref=f1316e267]: Growth
+                        - generic [ref=f1316e271]:
+                          - generic [ref=f1316e272]: Executive search firm and temporary staffing solutions provider offering a range of services including direct hire, contract-to-hire, MSP staffing, Vendor Neutral Program staffing, and consulting services. The Hire Talent differentiates itself by providing comprehensive staffing solutions on a national level, catering to various client needs across multiple industries. The primary target demographic includes businesses and organizations seeking specialized staffing and executive search services to fulfill their workforce requirements.
+                          - generic [ref=f1316e276]: Track Topic
+                  - link "Workato 49.5K Volume +383% Growth Intelligent automation platform that enables seamless integrations and connects various applications effortlessly. It helps businesses automate workflows and processes by integrating different software applications, offering a user-friendly interface and robust functionality. Workato is primarily targeted at enterprises and organizations looking to streamline their operations and improve efficiency through automation. Track Topic" [ref=f1316e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/workato
+                    - link "Workato 49.5K Volume +383% Growth Intelligent automation platform that enables seamless integrations and connects various applications effortlessly. It helps businesses automate workflows and processes by integrating different software applications, offering a user-friendly interface and robust functionality. Workato is primarily targeted at enterprises and organizations looking to streamline their operations and improve efficiency through automation. Track Topic" [ref=f1316e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/workato
+                      - generic [ref=f1316e280]:
+                        - generic [ref=f1316e281]:
+                          - generic [ref=f1316e283]: Workato
+                          - generic [ref=f1316e286]:
+                            - generic [ref=f1316e287]:
+                              - generic [ref=f1316e288]: 49.5K
+                              - generic [ref=f1316e289]: Volume
+                            - generic [ref=f1316e290]:
+                              - generic [ref=f1316e291]: +383%
+                              - generic [ref=f1316e292]: Growth
+                        - generic [ref=f1316e296]:
+                          - generic [ref=f1316e297]: Intelligent automation platform that enables seamless integrations and connects various applications effortlessly. It helps businesses automate workflows and processes by integrating different software applications, offering a user-friendly interface and robust functionality. Workato is primarily targeted at enterprises and organizations looking to streamline their operations and improve efficiency through automation.
+                          - generic [ref=f1316e301]: Track Topic
+                  - link "Time Doctor 33.1K Volume +377% Growth Time tracking software designed to help increase productivity by providing insights into how time is spent. It tracks the total time spent on different projects and tasks, offering features such as detailed reporting, screenshots, and integrations with other productivity tools. Time Doctor is primarily targeted at businesses and remote teams looking to optimize their workflow and improve time management. Track Topic" [ref=f1316e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/time-doctor
+                    - link "Time Doctor 33.1K Volume +377% Growth Time tracking software designed to help increase productivity by providing insights into how time is spent. It tracks the total time spent on different projects and tasks, offering features such as detailed reporting, screenshots, and integrations with other productivity tools. Time Doctor is primarily targeted at businesses and remote teams looking to optimize their workflow and improve time management. Track Topic" [ref=f1316e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/time-doctor
+                      - generic [ref=f1316e305]:
+                        - generic [ref=f1316e306]:
+                          - generic [ref=f1316e308]: Time Doctor
+                          - generic [ref=f1316e311]:
+                            - generic [ref=f1316e312]:
+                              - generic [ref=f1316e313]: 33.1K
+                              - generic [ref=f1316e314]: Volume
+                            - generic [ref=f1316e315]:
+                              - generic [ref=f1316e316]: +377%
+                              - generic [ref=f1316e317]: Growth
+                        - generic [ref=f1316e321]:
+                          - generic [ref=f1316e322]: Time tracking software designed to help increase productivity by providing insights into how time is spent. It tracks the total time spent on different projects and tasks, offering features such as detailed reporting, screenshots, and integrations with other productivity tools. Time Doctor is primarily targeted at businesses and remote teams looking to optimize their workflow and improve time management.
+                          - generic [ref=f1316e326]: Track Topic
+                  - link "Noise cancelling app 6.6K Volume +367% Growth Software applications designed to reduce unwanted ambient sounds using active noise control technology. These apps generate a second sound wave that cancels out the first, enhancing audio clarity and reducing distractions. Noise-cancelling apps are particularly beneficial for individuals participating in online meetings, calls, and recordings, aiming to improve audio quality. Track Topic" [ref=f1316e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/noise-cancelling-app
+                    - link "Noise cancelling app 6.6K Volume +367% Growth Software applications designed to reduce unwanted ambient sounds using active noise control technology. These apps generate a second sound wave that cancels out the first, enhancing audio clarity and reducing distractions. Noise-cancelling apps are particularly beneficial for individuals participating in online meetings, calls, and recordings, aiming to improve audio quality. Track Topic" [ref=f1316e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/noise-cancelling-app
+                      - generic [ref=f1316e330]:
+                        - generic [ref=f1316e331]:
+                          - generic [ref=f1316e333]: Noise cancelling app
+                          - generic [ref=f1316e336]:
+                            - generic [ref=f1316e337]:
+                              - generic [ref=f1316e338]: 6.6K
+                              - generic [ref=f1316e339]: Volume
+                            - generic [ref=f1316e340]:
+                              - generic [ref=f1316e341]: +367%
+                              - generic [ref=f1316e342]: Growth
+                        - generic [ref=f1316e346]:
+                          - generic [ref=f1316e347]: Software applications designed to reduce unwanted ambient sounds using active noise control technology. These apps generate a second sound wave that cancels out the first, enhancing audio clarity and reducing distractions. Noise-cancelling apps are particularly beneficial for individuals participating in online meetings, calls, and recordings, aiming to improve audio quality.
+                          - generic [ref=f1316e351]: Track Topic
+                  - link "boardsi 18.1K Volume +367% Growth Platform designed to connect executives with board opportunities and assist companies in finding accomplished board members. Boardsi offers tailored solutions for businesses of all sizes and industries, focusing on building effective and diverse boards of directors and advisors through services like executive search, board development, and placement. The platform primarily targets executives seeking board positions and companies looking to enhance their boards with experienced and diverse members. Track Topic" [ref=f1316e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boardsi
+                    - link "boardsi 18.1K Volume +367% Growth Platform designed to connect executives with board opportunities and assist companies in finding accomplished board members. Boardsi offers tailored solutions for businesses of all sizes and industries, focusing on building effective and diverse boards of directors and advisors through services like executive search, board development, and placement. The platform primarily targets executives seeking board positions and companies looking to enhance their boards with experienced and diverse members. Track Topic" [ref=f1316e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boardsi
+                      - generic [ref=f1316e355]:
+                        - generic [ref=f1316e356]:
+                          - generic [ref=f1316e358]: boardsi
+                          - generic [ref=f1316e361]:
+                            - generic [ref=f1316e362]:
+                              - generic [ref=f1316e363]: 18.1K
+                              - generic [ref=f1316e364]: Volume
+                            - generic [ref=f1316e365]:
+                              - generic [ref=f1316e366]: +367%
+                              - generic [ref=f1316e367]: Growth
+                        - generic [ref=f1316e371]:
+                          - generic [ref=f1316e372]: Platform designed to connect executives with board opportunities and assist companies in finding accomplished board members. Boardsi offers tailored solutions for businesses of all sizes and industries, focusing on building effective and diverse boards of directors and advisors through services like executive search, board development, and placement. The platform primarily targets executives seeking board positions and companies looking to enhance their boards with experienced and diverse members.
+                          - generic [ref=f1316e376]: Track Topic
+                  - link "Motion app 18.1K Volume +364% Growth Comprehensive productivity tool that combines a calendar, task manager, project management software, and meeting scheduler into one powerful application. It uses artificial intelligence to analyze your workload and automatically optimize your daily schedule, helping you and your team to get more work done efficiently. The Motion app is particularly beneficial for professionals and teams seeking to enhance their productivity and streamline their workflow. Track Topic" [ref=f1316e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/motion-app
+                    - link "Motion app 18.1K Volume +364% Growth Comprehensive productivity tool that combines a calendar, task manager, project management software, and meeting scheduler into one powerful application. It uses artificial intelligence to analyze your workload and automatically optimize your daily schedule, helping you and your team to get more work done efficiently. The Motion app is particularly beneficial for professionals and teams seeking to enhance their productivity and streamline their workflow. Track Topic" [ref=f1316e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/motion-app
+                      - generic [ref=f1316e380]:
+                        - generic [ref=f1316e381]:
+                          - generic [ref=f1316e383]: Motion app
+                          - generic [ref=f1316e386]:
+                            - generic [ref=f1316e387]:
+                              - generic [ref=f1316e388]: 18.1K
+                              - generic [ref=f1316e389]: Volume
+                            - generic [ref=f1316e390]:
+                              - generic [ref=f1316e391]: +364%
+                              - generic [ref=f1316e392]: Growth
+                        - generic [ref=f1316e396]:
+                          - generic [ref=f1316e397]: Comprehensive productivity tool that combines a calendar, task manager, project management software, and meeting scheduler into one powerful application. It uses artificial intelligence to analyze your workload and automatically optimize your daily schedule, helping you and your team to get more work done efficiently. The Motion app is particularly beneficial for professionals and teams seeking to enhance their productivity and streamline their workflow.
+                          - generic [ref=f1316e401]: Track Topic
+                  - link "Arctic shores 2.9K Volume +360% Growth The coastal regions surrounding the Arctic Ocean are characterized by extreme cold, ice-covered waters, and unique ecosystems. These shores are located within the Arctic Circle and host a variety of plant and animal species adapted to the harsh climate. Climate change is significantly impacting the region, leading to environmental concerns. Track Topic" [ref=f1316e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arctic-shores
+                    - link "Arctic shores 2.9K Volume +360% Growth The coastal regions surrounding the Arctic Ocean are characterized by extreme cold, ice-covered waters, and unique ecosystems. These shores are located within the Arctic Circle and host a variety of plant and animal species adapted to the harsh climate. Climate change is significantly impacting the region, leading to environmental concerns. Track Topic" [ref=f1316e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arctic-shores
+                      - generic [ref=f1316e405]:
+                        - generic [ref=f1316e406]:
+                          - generic [ref=f1316e408]: Arctic shores
+                          - generic [ref=f1316e411]:
+                            - generic [ref=f1316e412]:
+                              - generic [ref=f1316e413]: 2.9K
+                              - generic [ref=f1316e414]: Volume
+                            - generic [ref=f1316e415]:
+                              - generic [ref=f1316e416]: +360%
+                              - generic [ref=f1316e417]: Growth
+                        - generic [ref=f1316e421]:
+                          - generic [ref=f1316e422]: The coastal regions surrounding the Arctic Ocean are characterized by extreme cold, ice-covered waters, and unique ecosystems. These shores are located within the Arctic Circle and host a variety of plant and animal species adapted to the harsh climate. Climate change is significantly impacting the region, leading to environmental concerns.
+                          - generic [ref=f1316e426]: Track Topic
+                  - link "Tripledot Studios 4.4K Volume +360% Growth A mobile games studio based in London, England, founded in 2017 by three friends. The company designs, develops, and creates a range of casual games, including solitaire, sudoku, and story-based chat games for multiple platforms, differentiating itself with a focus on engaging and enjoyable gaming experiences. Tripledot Studios primarily serves customers in the United Kingdom and Belarus, targeting casual gamers seeking entertaining and accessible mobile games. Track Topic" [ref=f1316e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tripledot-studios-limited
+                    - link "Tripledot Studios 4.4K Volume +360% Growth A mobile games studio based in London, England, founded in 2017 by three friends. The company designs, develops, and creates a range of casual games, including solitaire, sudoku, and story-based chat games for multiple platforms, differentiating itself with a focus on engaging and enjoyable gaming experiences. Tripledot Studios primarily serves customers in the United Kingdom and Belarus, targeting casual gamers seeking entertaining and accessible mobile games. Track Topic" [ref=f1316e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tripledot-studios-limited
+                      - generic [ref=f1316e430]:
+                        - generic [ref=f1316e431]:
+                          - generic [ref=f1316e433]: Tripledot Studios
+                          - generic [ref=f1316e436]:
+                            - generic [ref=f1316e437]:
+                              - generic [ref=f1316e438]: 4.4K
+                              - generic [ref=f1316e439]: Volume
+                            - generic [ref=f1316e440]:
+                              - generic [ref=f1316e441]: +360%
+                              - generic [ref=f1316e442]: Growth
+                        - generic [ref=f1316e446]:
+                          - generic [ref=f1316e447]: A mobile games studio based in London, England, founded in 2017 by three friends. The company designs, develops, and creates a range of casual games, including solitaire, sudoku, and story-based chat games for multiple platforms, differentiating itself with a focus on engaging and enjoyable gaming experiences. Tripledot Studios primarily serves customers in the United Kingdom and Belarus, targeting casual gamers seeking entertaining and accessible mobile games.
+                          - generic [ref=f1316e451]: Track Topic
+                  - link "Truein 6.6K Volume +350% Growth Face recognition-based time and attendance solution designed specifically for contractual and distributed workforces. It helps to plug revenue leakages, increase workforce productivity, and optimize utilization by providing accurate and efficient attendance tracking. Truein is primarily targeted at businesses with a large number of contractual or distributed employees who need a reliable and automated attendance management system. Track Topic" [ref=f1316e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/truein
+                    - link "Truein 6.6K Volume +350% Growth Face recognition-based time and attendance solution designed specifically for contractual and distributed workforces. It helps to plug revenue leakages, increase workforce productivity, and optimize utilization by providing accurate and efficient attendance tracking. Truein is primarily targeted at businesses with a large number of contractual or distributed employees who need a reliable and automated attendance management system. Track Topic" [ref=f1316e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/truein
+                      - generic [ref=f1316e455]:
+                        - generic [ref=f1316e456]:
+                          - generic [ref=f1316e458]: Truein
+                          - generic [ref=f1316e461]:
+                            - generic [ref=f1316e462]:
+                              - generic [ref=f1316e463]: 6.6K
+                              - generic [ref=f1316e464]: Volume
+                            - generic [ref=f1316e465]:
+                              - generic [ref=f1316e466]: +350%
+                              - generic [ref=f1316e467]: Growth
+                        - generic [ref=f1316e471]:
+                          - generic [ref=f1316e472]: Face recognition-based time and attendance solution designed specifically for contractual and distributed workforces. It helps to plug revenue leakages, increase workforce productivity, and optimize utilization by providing accurate and efficient attendance tracking. Truein is primarily targeted at businesses with a large number of contractual or distributed employees who need a reliable and automated attendance management system.
+                          - generic [ref=f1316e476]: Track Topic
+                  - link "Fibery 5.4K Volume +340% Growth Software platform designed to assist teams in analyzing user feedback and market signals to identify top insights. It integrates discovery with development to streamline decision-making and workflow processes, differentiating itself by offering a comprehensive solution for both analysis and execution. Fibery is primarily targeted at product managers, development teams, and businesses seeking to enhance their decision-making and workflow efficiency. Track Topic" [ref=f1316e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fibery
+                    - link "Fibery 5.4K Volume +340% Growth Software platform designed to assist teams in analyzing user feedback and market signals to identify top insights. It integrates discovery with development to streamline decision-making and workflow processes, differentiating itself by offering a comprehensive solution for both analysis and execution. Fibery is primarily targeted at product managers, development teams, and businesses seeking to enhance their decision-making and workflow efficiency. Track Topic" [ref=f1316e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fibery
+                      - generic [ref=f1316e480]:
+                        - generic [ref=f1316e481]:
+                          - generic [ref=f1316e483]: Fibery
+                          - generic [ref=f1316e486]:
+                            - generic [ref=f1316e487]:
+                              - generic [ref=f1316e488]: 5.4K
+                              - generic [ref=f1316e489]: Volume
+                            - generic [ref=f1316e490]:
+                              - generic [ref=f1316e491]: +340%
+                              - generic [ref=f1316e492]: Growth
+                        - generic [ref=f1316e496]:
+                          - generic [ref=f1316e497]: Software platform designed to assist teams in analyzing user feedback and market signals to identify top insights. It integrates discovery with development to streamline decision-making and workflow processes, differentiating itself by offering a comprehensive solution for both analysis and execution. Fibery is primarily targeted at product managers, development teams, and businesses seeking to enhance their decision-making and workflow efficiency.
+                          - generic [ref=f1316e501]: Track Topic
+                  - link "Formation 8 1K Volume +327% Growth Formation 8 was a venture capital firm established in 2011 by Joe Lonsdale, Jim Kim, and Brian Koo, based in San Francisco, California. The firm gained recognition for its successful investments in technology startups and its strategic approach to venture capital. Formation 8 primarily served technology entrepreneurs and startups seeking early-stage funding and strategic guidance before it disbanded in November 2015. Track Topic" [ref=f1316e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/formation-8
+                    - link "Formation 8 1K Volume +327% Growth Formation 8 was a venture capital firm established in 2011 by Joe Lonsdale, Jim Kim, and Brian Koo, based in San Francisco, California. The firm gained recognition for its successful investments in technology startups and its strategic approach to venture capital. Formation 8 primarily served technology entrepreneurs and startups seeking early-stage funding and strategic guidance before it disbanded in November 2015. Track Topic" [ref=f1316e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/formation-8
+                      - generic [ref=f1316e505]:
+                        - generic [ref=f1316e506]:
+                          - generic [ref=f1316e508]: Formation 8
+                          - generic [ref=f1316e511]:
+                            - generic [ref=f1316e512]:
+                              - generic [ref=f1316e513]: 1K
+                              - generic [ref=f1316e514]: Volume
+                            - generic [ref=f1316e515]:
+                              - generic [ref=f1316e516]: +327%
+                              - generic [ref=f1316e517]: Growth
+                        - generic [ref=f1316e521]:
+                          - generic [ref=f1316e522]: Formation 8 was a venture capital firm established in 2011 by Joe Lonsdale, Jim Kim, and Brian Koo, based in San Francisco, California. The firm gained recognition for its successful investments in technology startups and its strategic approach to venture capital. Formation 8 primarily served technology entrepreneurs and startups seeking early-stage funding and strategic guidance before it disbanded in November 2015.
+                          - generic [ref=f1316e526]: Track Topic
+                  - link "GoodLeap 49.5K Volume +305% Growth Technology company that provides financing and software products for sustainable solutions. GoodLeap offers financing for solar panels, batteries, energy-efficient HVAC systems, heat pumps, roofing, windows, and other energy-efficient home improvements, differentiating itself by focusing on sustainability and energy efficiency. The primary target demographic includes homeowners and businesses seeking to invest in energy-efficient and sustainable home improvements. Track Topic" [ref=f1316e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/goodleap
+                    - link "GoodLeap 49.5K Volume +305% Growth Technology company that provides financing and software products for sustainable solutions. GoodLeap offers financing for solar panels, batteries, energy-efficient HVAC systems, heat pumps, roofing, windows, and other energy-efficient home improvements, differentiating itself by focusing on sustainability and energy efficiency. The primary target demographic includes homeowners and businesses seeking to invest in energy-efficient and sustainable home improvements. Track Topic" [ref=f1316e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/goodleap
+                      - generic [ref=f1316e530]:
+                        - generic [ref=f1316e531]:
+                          - generic [ref=f1316e533]: GoodLeap
+                          - generic [ref=f1316e536]:
+                            - generic [ref=f1316e537]:
+                              - generic [ref=f1316e538]: 49.5K
+                              - generic [ref=f1316e539]: Volume
+                            - generic [ref=f1316e540]:
+                              - generic [ref=f1316e541]: +305%
+                              - generic [ref=f1316e542]: Growth
+                        - generic [ref=f1316e546]:
+                          - generic [ref=f1316e547]: Technology company that provides financing and software products for sustainable solutions. GoodLeap offers financing for solar panels, batteries, energy-efficient HVAC systems, heat pumps, roofing, windows, and other energy-efficient home improvements, differentiating itself by focusing on sustainability and energy efficiency. The primary target demographic includes homeowners and businesses seeking to invest in energy-efficient and sustainable home improvements.
+                          - generic [ref=f1316e551]: Track Topic
+                  - link "Digitail 340 Volume +292% Growth Cloud-based practice management software designed for veterinary clinics, featuring a native app for pet owners and an integrated AI Assistant. The software streamlines clinic operations by offering tools for scheduling, billing, and client communication, while the AI Assistant aids in decision-making and efficiency. Digitail primarily serves veterinary professionals seeking to enhance clinic management and improve client engagement through technology. Track Topic" [ref=f1316e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/digitail-MoKagZYg
+                    - link "Digitail 340 Volume +292% Growth Cloud-based practice management software designed for veterinary clinics, featuring a native app for pet owners and an integrated AI Assistant. The software streamlines clinic operations by offering tools for scheduling, billing, and client communication, while the AI Assistant aids in decision-making and efficiency. Digitail primarily serves veterinary professionals seeking to enhance clinic management and improve client engagement through technology. Track Topic" [ref=f1316e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/digitail-MoKagZYg
+                      - generic [ref=f1316e555]:
+                        - generic [ref=f1316e556]:
+                          - generic [ref=f1316e558]: Digitail
+                          - generic [ref=f1316e561]:
+                            - generic [ref=f1316e562]:
+                              - generic [ref=f1316e563]: "340"
+                              - generic [ref=f1316e564]: Volume
+                            - generic [ref=f1316e565]:
+                              - generic [ref=f1316e566]: +292%
+                              - generic [ref=f1316e567]: Growth
+                        - generic [ref=f1316e571]:
+                          - generic [ref=f1316e572]: Cloud-based practice management software designed for veterinary clinics, featuring a native app for pet owners and an integrated AI Assistant. The software streamlines clinic operations by offering tools for scheduling, billing, and client communication, while the AI Assistant aids in decision-making and efficiency. Digitail primarily serves veterinary professionals seeking to enhance clinic management and improve client engagement through technology.
+                          - generic [ref=f1316e576]: Track Topic
+                  - link "SalesRabbit 6.6K Volume +288% Growth Field sales management software company based in Lehi, Utah, offering an all-in-one platform for sales professionals. The platform provides tools for lead tracking, territory management, and performance analytics, differentiating itself with features designed to enhance decision-making and sales performance in the field. SalesRabbit primarily targets sales teams and professionals looking to optimize their field sales operations and improve overall productivity. Track Topic" [ref=f1316e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/salesrabbit
+                    - link "SalesRabbit 6.6K Volume +288% Growth Field sales management software company based in Lehi, Utah, offering an all-in-one platform for sales professionals. The platform provides tools for lead tracking, territory management, and performance analytics, differentiating itself with features designed to enhance decision-making and sales performance in the field. SalesRabbit primarily targets sales teams and professionals looking to optimize their field sales operations and improve overall productivity. Track Topic" [ref=f1316e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/salesrabbit
+                      - generic [ref=f1316e580]:
+                        - generic [ref=f1316e581]:
+                          - generic [ref=f1316e583]: SalesRabbit
+                          - generic [ref=f1316e586]:
+                            - generic [ref=f1316e587]:
+                              - generic [ref=f1316e588]: 6.6K
+                              - generic [ref=f1316e589]: Volume
+                            - generic [ref=f1316e590]:
+                              - generic [ref=f1316e591]: +288%
+                              - generic [ref=f1316e592]: Growth
+                        - generic [ref=f1316e596]:
+                          - generic [ref=f1316e597]: Field sales management software company based in Lehi, Utah, offering an all-in-one platform for sales professionals. The platform provides tools for lead tracking, territory management, and performance analytics, differentiating itself with features designed to enhance decision-making and sales performance in the field. SalesRabbit primarily targets sales teams and professionals looking to optimize their field sales operations and improve overall productivity.
+                          - generic [ref=f1316e601]: Track Topic
+                  - link "Use bubbles 210 Volume +268% Growth Referring to a feature found in various applications, 'Use bubbles' typically implies the utilization of a bubble-like interface for various purposes. In the context of the Bubbles Notetaker, it likely refers to the creation of bubble-shaped annotations for text, video, screen, and voice notes. These bubbles can provide context, highlight important information, and enhance user interaction. Track Topic" [ref=f1316e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/use-bubbles
+                    - link "Use bubbles 210 Volume +268% Growth Referring to a feature found in various applications, 'Use bubbles' typically implies the utilization of a bubble-like interface for various purposes. In the context of the Bubbles Notetaker, it likely refers to the creation of bubble-shaped annotations for text, video, screen, and voice notes. These bubbles can provide context, highlight important information, and enhance user interaction. Track Topic" [ref=f1316e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/use-bubbles
+                      - generic [ref=f1316e605]:
+                        - generic [ref=f1316e606]:
+                          - generic [ref=f1316e608]: Use bubbles
+                          - generic [ref=f1316e611]:
+                            - generic [ref=f1316e612]:
+                              - generic [ref=f1316e613]: "210"
+                              - generic [ref=f1316e614]: Volume
+                            - generic [ref=f1316e615]:
+                              - generic [ref=f1316e616]: +268%
+                              - generic [ref=f1316e617]: Growth
+                        - generic [ref=f1316e621]:
+                          - generic [ref=f1316e622]: Referring to a feature found in various applications, 'Use bubbles' typically implies the utilization of a bubble-like interface for various purposes. In the context of the Bubbles Notetaker, it likely refers to the creation of bubble-shaped annotations for text, video, screen, and voice notes. These bubbles can provide context, highlight important information, and enhance user interaction.
+                          - generic [ref=f1316e626]: Track Topic
+                  - link "Covera Health 1K Volume +267% Growth A healthcare company that focuses on improving patient outcomes through clinical intelligence. Covera Health supports providers, health plans, and employers by delivering quality insights and analyzing clinical datasets to drive the emerging science of quality. Their programs are designed for doctors, employers, and payers aiming to enhance patient outcomes and reduce inappropriate healthcare spending. Track Topic" [ref=f1316e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/covera-health
+                    - link "Covera Health 1K Volume +267% Growth A healthcare company that focuses on improving patient outcomes through clinical intelligence. Covera Health supports providers, health plans, and employers by delivering quality insights and analyzing clinical datasets to drive the emerging science of quality. Their programs are designed for doctors, employers, and payers aiming to enhance patient outcomes and reduce inappropriate healthcare spending. Track Topic" [ref=f1316e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/covera-health
+                      - generic [ref=f1316e630]:
+                        - generic [ref=f1316e631]:
+                          - generic [ref=f1316e633]: Covera Health
+                          - generic [ref=f1316e636]:
+                            - generic [ref=f1316e637]:
+                              - generic [ref=f1316e638]: 1K
+                              - generic [ref=f1316e639]: Volume
+                            - generic [ref=f1316e640]:
+                              - generic [ref=f1316e641]: +267%
+                              - generic [ref=f1316e642]: Growth
+                        - generic [ref=f1316e646]:
+                          - generic [ref=f1316e647]: A healthcare company that focuses on improving patient outcomes through clinical intelligence. Covera Health supports providers, health plans, and employers by delivering quality insights and analyzing clinical datasets to drive the emerging science of quality. Their programs are designed for doctors, employers, and payers aiming to enhance patient outcomes and reduce inappropriate healthcare spending.
+                          - generic [ref=f1316e651]: Track Topic
+                  - 'link "Deep work 60.5K Volume +264% Growth A concept popularized by Cal Newport in his book ''Deep Work: Rules for Focused Success in a Distracted World,'' it refers to the ability to focus without distraction on cognitively demanding tasks. This practice allows individuals to produce high-quality work efficiently and is contrasted with ''shallow work,'' which consists of non-cognitively demanding tasks often performed while distracted. Deep Work is particularly beneficial for professionals and students seeking to enhance their productivity and achieve significant accomplishments in their fields. Track Topic" [ref=f1316e653] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/deep-work
+                    - 'link "Deep work 60.5K Volume +264% Growth A concept popularized by Cal Newport in his book ''Deep Work: Rules for Focused Success in a Distracted World,'' it refers to the ability to focus without distraction on cognitively demanding tasks. This practice allows individuals to produce high-quality work efficiently and is contrasted with ''shallow work,'' which consists of non-cognitively demanding tasks often performed while distracted. Deep Work is particularly beneficial for professionals and students seeking to enhance their productivity and achieve significant accomplishments in their fields. Track Topic" [ref=f1316e654]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/deep-work
+                      - generic [ref=f1316e655]:
+                        - generic [ref=f1316e656]:
+                          - generic [ref=f1316e658]: Deep work
+                          - generic [ref=f1316e661]:
+                            - generic [ref=f1316e662]:
+                              - generic [ref=f1316e663]: 60.5K
+                              - generic [ref=f1316e664]: Volume
+                            - generic [ref=f1316e665]:
+                              - generic [ref=f1316e666]: +264%
+                              - generic [ref=f1316e667]: Growth
+                        - generic [ref=f1316e671]:
+                          - generic [ref=f1316e672]: "A concept popularized by Cal Newport in his book 'Deep Work: Rules for Focused Success in a Distracted World,' it refers to the ability to focus without distraction on cognitively demanding tasks. This practice allows individuals to produce high-quality work efficiently and is contrasted with 'shallow work,' which consists of non-cognitively demanding tasks often performed while distracted. Deep Work is particularly beneficial for professionals and students seeking to enhance their productivity and achieve significant accomplishments in their fields."
+                          - generic [ref=f1316e676]: Track Topic
+                  - link "Skip the Drive 5.4K Volume +259% Growth Platform that lists remote and work-from-home jobs across various fields such as customer service, accounting, development, and more. Skip the Drive differentiates itself by including entry-level and part-time job opportunities, making it accessible to a wide range of job seekers. The platform primarily targets individuals seeking flexible work arrangements and remote job opportunities across different industries. Track Topic" [ref=f1316e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/skip-the-drive
+                    - link "Skip the Drive 5.4K Volume +259% Growth Platform that lists remote and work-from-home jobs across various fields such as customer service, accounting, development, and more. Skip the Drive differentiates itself by including entry-level and part-time job opportunities, making it accessible to a wide range of job seekers. The platform primarily targets individuals seeking flexible work arrangements and remote job opportunities across different industries. Track Topic" [ref=f1316e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/skip-the-drive
+                      - generic [ref=f1316e680]:
+                        - generic [ref=f1316e681]:
+                          - generic [ref=f1316e683]: Skip the Drive
+                          - generic [ref=f1316e686]:
+                            - generic [ref=f1316e687]:
+                              - generic [ref=f1316e688]: 5.4K
+                              - generic [ref=f1316e689]: Volume
+                            - generic [ref=f1316e690]:
+                              - generic [ref=f1316e691]: +259%
+                              - generic [ref=f1316e692]: Growth
+                        - generic [ref=f1316e696]:
+                          - generic [ref=f1316e697]: Platform that lists remote and work-from-home jobs across various fields such as customer service, accounting, development, and more. Skip the Drive differentiates itself by including entry-level and part-time job opportunities, making it accessible to a wide range of job seekers. The platform primarily targets individuals seeking flexible work arrangements and remote job opportunities across different industries.
+                          - generic [ref=f1316e701]: Track Topic
+                  - link "Hub planner 3.6K Volume +257% Growth Project management and resource scheduling software designed to provide comprehensive visibility into team resourcing and utilization. It offers features such as real-time availability insights, utilization filters, and customizable dashboards, which help managers see a complete picture of team workloads and adjust allocations as needed. Hub Planner is particularly beneficial for project managers and team leaders looking to optimize resource allocation and prevent over or underutilization. Track Topic" [ref=f1316e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hub-planner
+                    - link "Hub planner 3.6K Volume +257% Growth Project management and resource scheduling software designed to provide comprehensive visibility into team resourcing and utilization. It offers features such as real-time availability insights, utilization filters, and customizable dashboards, which help managers see a complete picture of team workloads and adjust allocations as needed. Hub Planner is particularly beneficial for project managers and team leaders looking to optimize resource allocation and prevent over or underutilization. Track Topic" [ref=f1316e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hub-planner
+                      - generic [ref=f1316e705]:
+                        - generic [ref=f1316e706]:
+                          - generic [ref=f1316e708]: Hub planner
+                          - generic [ref=f1316e711]:
+                            - generic [ref=f1316e712]:
+                              - generic [ref=f1316e713]: 3.6K
+                              - generic [ref=f1316e714]: Volume
+                            - generic [ref=f1316e715]:
+                              - generic [ref=f1316e716]: +257%
+                              - generic [ref=f1316e717]: Growth
+                        - generic [ref=f1316e721]:
+                          - generic [ref=f1316e722]: Project management and resource scheduling software designed to provide comprehensive visibility into team resourcing and utilization. It offers features such as real-time availability insights, utilization filters, and customizable dashboards, which help managers see a complete picture of team workloads and adjust allocations as needed. Hub Planner is particularly beneficial for project managers and team leaders looking to optimize resource allocation and prevent over or underutilization.
+                          - generic [ref=f1316e726]: Track Topic
+                  - link "monday.com 301K Volume +250% Growth Cloud-based work operating system (Work OS) platform designed to help teams and organizations manage their work, projects, and workflows more efficiently. It offers a range of features including task management, project tracking, collaboration tools, and integrations with other software applications, differentiating itself with its user-friendly interface and customizable workflows. The platform is primarily targeted at businesses and teams of all sizes seeking to enhance productivity and streamline their project management processes. Track Topic" [ref=f1316e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mondaycom
+                    - link "monday.com 301K Volume +250% Growth Cloud-based work operating system (Work OS) platform designed to help teams and organizations manage their work, projects, and workflows more efficiently. It offers a range of features including task management, project tracking, collaboration tools, and integrations with other software applications, differentiating itself with its user-friendly interface and customizable workflows. The platform is primarily targeted at businesses and teams of all sizes seeking to enhance productivity and streamline their project management processes. Track Topic" [ref=f1316e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mondaycom
+                      - generic [ref=f1316e730]:
+                        - generic [ref=f1316e731]:
+                          - generic [ref=f1316e733]: monday.com
+                          - generic [ref=f1316e736]:
+                            - generic [ref=f1316e737]:
+                              - generic [ref=f1316e738]: 301K
+                              - generic [ref=f1316e739]: Volume
+                            - generic [ref=f1316e740]:
+                              - generic [ref=f1316e741]: +250%
+                              - generic [ref=f1316e742]: Growth
+                        - generic [ref=f1316e746]:
+                          - generic [ref=f1316e747]: Cloud-based work operating system (Work OS) platform designed to help teams and organizations manage their work, projects, and workflows more efficiently. It offers a range of features including task management, project tracking, collaboration tools, and integrations with other software applications, differentiating itself with its user-friendly interface and customizable workflows. The platform is primarily targeted at businesses and teams of all sizes seeking to enhance productivity and streamline their project management processes.
+                          - generic [ref=f1316e751]: Track Topic
+                  - link "zulip 27.1K Volume +247% Growth Team chat application designed to facilitate organized and efficient communication. It uses a unique system where conversations are labeled with topics, making it easy to follow and participate in specific discussions. This structure helps users get an overview of ongoing conversations and focus on one topic at a time, benefiting teams that require clear and structured communication. Track Topic" [ref=f1316e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zulip
+                    - link "zulip 27.1K Volume +247% Growth Team chat application designed to facilitate organized and efficient communication. It uses a unique system where conversations are labeled with topics, making it easy to follow and participate in specific discussions. This structure helps users get an overview of ongoing conversations and focus on one topic at a time, benefiting teams that require clear and structured communication. Track Topic" [ref=f1316e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zulip
+                      - generic [ref=f1316e755]:
+                        - generic [ref=f1316e756]:
+                          - generic [ref=f1316e758]: zulip
+                          - generic [ref=f1316e761]:
+                            - generic [ref=f1316e762]:
+                              - generic [ref=f1316e763]: 27.1K
+                              - generic [ref=f1316e764]: Volume
+                            - generic [ref=f1316e765]:
+                              - generic [ref=f1316e766]: +247%
+                              - generic [ref=f1316e767]: Growth
+                        - generic [ref=f1316e771]:
+                          - generic [ref=f1316e772]: Team chat application designed to facilitate organized and efficient communication. It uses a unique system where conversations are labeled with topics, making it easy to follow and participate in specific discussions. This structure helps users get an overview of ongoing conversations and focus on one topic at a time, benefiting teams that require clear and structured communication.
+                          - generic [ref=f1316e776]: Track Topic
+                  - link "spacewell 2.4K Volume +233% Growth Software and technology company specializing in solutions for the real estate and facility management industries. Spacewell differentiates itself by offering Integrated Workplace Management Systems (IWMS) and Smart Building software solutions, enhancing operational efficiency and user experience in buildings. The company's products are primarily targeted at facility managers, real estate professionals, and organizations seeking to optimize their building operations and maintenance. Track Topic" [ref=f1316e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spacewell
+                    - link "spacewell 2.4K Volume +233% Growth Software and technology company specializing in solutions for the real estate and facility management industries. Spacewell differentiates itself by offering Integrated Workplace Management Systems (IWMS) and Smart Building software solutions, enhancing operational efficiency and user experience in buildings. The company's products are primarily targeted at facility managers, real estate professionals, and organizations seeking to optimize their building operations and maintenance. Track Topic" [ref=f1316e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spacewell
+                      - generic [ref=f1316e780]:
+                        - generic [ref=f1316e781]:
+                          - generic [ref=f1316e783]: spacewell
+                          - generic [ref=f1316e786]:
+                            - generic [ref=f1316e787]:
+                              - generic [ref=f1316e788]: 2.4K
+                              - generic [ref=f1316e789]: Volume
+                            - generic [ref=f1316e790]:
+                              - generic [ref=f1316e791]: +233%
+                              - generic [ref=f1316e792]: Growth
+                        - generic [ref=f1316e796]:
+                          - generic [ref=f1316e797]: Software and technology company specializing in solutions for the real estate and facility management industries. Spacewell differentiates itself by offering Integrated Workplace Management Systems (IWMS) and Smart Building software solutions, enhancing operational efficiency and user experience in buildings. The company's products are primarily targeted at facility managers, real estate professionals, and organizations seeking to optimize their building operations and maintenance.
+                          - generic [ref=f1316e801]: Track Topic
+                  - link "Seatable 8.1K Volume +231% Growth Collaborative database tool that merges the functionalities of a spreadsheet and a database, enabling users to manage, share, and collaborate on data tables. It supports various data types and offers features such as data filtering, sorting, and linking between tables, providing a flexible and customizable data management solution. Seatable is ideal for teams and organizations that require a versatile tool for data collaboration and project management. Track Topic" [ref=f1316e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/seatable
+                    - link "Seatable 8.1K Volume +231% Growth Collaborative database tool that merges the functionalities of a spreadsheet and a database, enabling users to manage, share, and collaborate on data tables. It supports various data types and offers features such as data filtering, sorting, and linking between tables, providing a flexible and customizable data management solution. Seatable is ideal for teams and organizations that require a versatile tool for data collaboration and project management. Track Topic" [ref=f1316e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/seatable
+                      - generic [ref=f1316e805]:
+                        - generic [ref=f1316e806]:
+                          - generic [ref=f1316e808]: Seatable
+                          - generic [ref=f1316e811]:
+                            - generic [ref=f1316e812]:
+                              - generic [ref=f1316e813]: 8.1K
+                              - generic [ref=f1316e814]: Volume
+                            - generic [ref=f1316e815]:
+                              - generic [ref=f1316e816]: +231%
+                              - generic [ref=f1316e817]: Growth
+                        - generic [ref=f1316e821]:
+                          - generic [ref=f1316e822]: Collaborative database tool that merges the functionalities of a spreadsheet and a database, enabling users to manage, share, and collaborate on data tables. It supports various data types and offers features such as data filtering, sorting, and linking between tables, providing a flexible and customizable data management solution. Seatable is ideal for teams and organizations that require a versatile tool for data collaboration and project management.
+                          - generic [ref=f1316e826]: Track Topic
+                  - link "work better 1.9K Volume +224% Growth It refers to a premium coworking space located in Sofia, Bulgaria, known as WorkBetter. This space provides over 500 seats and fosters a collaborative ecosystem for diverse business requirements. Additionally, it features a digital learning platform specifically designed for law firm associates. Track Topic" [ref=f1316e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/work-better
+                    - link "work better 1.9K Volume +224% Growth It refers to a premium coworking space located in Sofia, Bulgaria, known as WorkBetter. This space provides over 500 seats and fosters a collaborative ecosystem for diverse business requirements. Additionally, it features a digital learning platform specifically designed for law firm associates. Track Topic" [ref=f1316e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/work-better
+                      - generic [ref=f1316e830]:
+                        - generic [ref=f1316e831]:
+                          - generic [ref=f1316e833]: work better
+                          - generic [ref=f1316e836]:
+                            - generic [ref=f1316e837]:
+                              - generic [ref=f1316e838]: 1.9K
+                              - generic [ref=f1316e839]: Volume
+                            - generic [ref=f1316e840]:
+                              - generic [ref=f1316e841]: +224%
+                              - generic [ref=f1316e842]: Growth
+                        - generic [ref=f1316e846]:
+                          - generic [ref=f1316e847]: It refers to a premium coworking space located in Sofia, Bulgaria, known as WorkBetter. This space provides over 500 seats and fosters a collaborative ecosystem for diverse business requirements. Additionally, it features a digital learning platform specifically designed for law firm associates.
+                          - generic [ref=f1316e851]: Track Topic
+                  - link "ClickUp 1.83M Volume +222% Growth All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution. Track Topic" [ref=f1316e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clickup-1
+                    - link "ClickUp 1.83M Volume +222% Growth All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution. Track Topic" [ref=f1316e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clickup-1
+                      - generic [ref=f1316e855]:
+                        - generic [ref=f1316e856]:
+                          - generic [ref=f1316e858]: ClickUp
+                          - generic [ref=f1316e861]:
+                            - generic [ref=f1316e862]:
+                              - generic [ref=f1316e863]: 1.83M
+                              - generic [ref=f1316e864]: Volume
+                            - generic [ref=f1316e865]:
+                              - generic [ref=f1316e866]: +222%
+                              - generic [ref=f1316e867]: Growth
+                        - generic [ref=f1316e871]:
+                          - generic [ref=f1316e872]: All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution.
+                          - generic [ref=f1316e876]: Track Topic
+                  - link "Staffbase 8.1K Volume +217% Growth Company that offers a comprehensive platform for employee communications, founded in 2014. Staffbase's main product, the Staffbase Communications Cloud, enables companies to develop, deliver, and measure communications to inspire and engage employees, distinguishing itself with its robust features and user-friendly interface. The platform primarily serves large enterprises looking to enhance internal communication, build culture, and improve employee experiences. Track Topic" [ref=f1316e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/staffbase
+                    - link "Staffbase 8.1K Volume +217% Growth Company that offers a comprehensive platform for employee communications, founded in 2014. Staffbase's main product, the Staffbase Communications Cloud, enables companies to develop, deliver, and measure communications to inspire and engage employees, distinguishing itself with its robust features and user-friendly interface. The platform primarily serves large enterprises looking to enhance internal communication, build culture, and improve employee experiences. Track Topic" [ref=f1316e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/staffbase
+                      - generic [ref=f1316e880]:
+                        - generic [ref=f1316e881]:
+                          - generic [ref=f1316e883]: Staffbase
+                          - generic [ref=f1316e886]:
+                            - generic [ref=f1316e887]:
+                              - generic [ref=f1316e888]: 8.1K
+                              - generic [ref=f1316e889]: Volume
+                            - generic [ref=f1316e890]:
+                              - generic [ref=f1316e891]: +217%
+                              - generic [ref=f1316e892]: Growth
+                        - generic [ref=f1316e896]:
+                          - generic [ref=f1316e897]: Company that offers a comprehensive platform for employee communications, founded in 2014. Staffbase's main product, the Staffbase Communications Cloud, enables companies to develop, deliver, and measure communications to inspire and engage employees, distinguishing itself with its robust features and user-friendly interface. The platform primarily serves large enterprises looking to enhance internal communication, build culture, and improve employee experiences.
+                          - generic [ref=f1316e901]: Track Topic
+                  - link "Scalepad 3.6K Volume +210% Growth Company that provides Managed Service Providers (MSPs) with tools to automate and standardize their operations, analyze opportunities, and enhance client value. ScalePad offers services such as backups, warranties, reporting, and asset lifecycle management, distinguishing itself with a comprehensive suite of tools designed to improve operational efficiency and client satisfaction. The primary target demographic for ScalePad includes MSPs seeking to optimize their service delivery and enhance the value they provide to their clients. Track Topic" [ref=f1316e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalepad
+                    - link "Scalepad 3.6K Volume +210% Growth Company that provides Managed Service Providers (MSPs) with tools to automate and standardize their operations, analyze opportunities, and enhance client value. ScalePad offers services such as backups, warranties, reporting, and asset lifecycle management, distinguishing itself with a comprehensive suite of tools designed to improve operational efficiency and client satisfaction. The primary target demographic for ScalePad includes MSPs seeking to optimize their service delivery and enhance the value they provide to their clients. Track Topic" [ref=f1316e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalepad
+                      - generic [ref=f1316e905]:
+                        - generic [ref=f1316e906]:
+                          - generic [ref=f1316e908]: Scalepad
+                          - generic [ref=f1316e911]:
+                            - generic [ref=f1316e912]:
+                              - generic [ref=f1316e913]: 3.6K
+                              - generic [ref=f1316e914]: Volume
+                            - generic [ref=f1316e915]:
+                              - generic [ref=f1316e916]: +210%
+                              - generic [ref=f1316e917]: Growth
+                        - generic [ref=f1316e921]:
+                          - generic [ref=f1316e922]: Company that provides Managed Service Providers (MSPs) with tools to automate and standardize their operations, analyze opportunities, and enhance client value. ScalePad offers services such as backups, warranties, reporting, and asset lifecycle management, distinguishing itself with a comprehensive suite of tools designed to improve operational efficiency and client satisfaction. The primary target demographic for ScalePad includes MSPs seeking to optimize their service delivery and enhance the value they provide to their clients.
+                          - generic [ref=f1316e926]: Track Topic
+                  - link "Backlog 201K Volume +206% Growth Project management software designed to help teams manage, prioritize, and track projects from ideation to launch. It offers features such as timelines, agile reports, comment threads, and bug tracking, making it a comprehensive tool for agile project management. Backlog is primarily targeted at teams and organizations that follow agile methodologies and need a robust tool to streamline their project workflows. Track Topic" [ref=f1316e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/backlog
+                    - link "Backlog 201K Volume +206% Growth Project management software designed to help teams manage, prioritize, and track projects from ideation to launch. It offers features such as timelines, agile reports, comment threads, and bug tracking, making it a comprehensive tool for agile project management. Backlog is primarily targeted at teams and organizations that follow agile methodologies and need a robust tool to streamline their project workflows. Track Topic" [ref=f1316e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/backlog
+                      - generic [ref=f1316e930]:
+                        - generic [ref=f1316e931]:
+                          - generic [ref=f1316e933]: Backlog
+                          - generic [ref=f1316e936]:
+                            - generic [ref=f1316e937]:
+                              - generic [ref=f1316e938]: 201K
+                              - generic [ref=f1316e939]: Volume
+                            - generic [ref=f1316e940]:
+                              - generic [ref=f1316e941]: +206%
+                              - generic [ref=f1316e942]: Growth
+                        - generic [ref=f1316e946]:
+                          - generic [ref=f1316e947]: Project management software designed to help teams manage, prioritize, and track projects from ideation to launch. It offers features such as timelines, agile reports, comment threads, and bug tracking, making it a comprehensive tool for agile project management. Backlog is primarily targeted at teams and organizations that follow agile methodologies and need a robust tool to streamline their project workflows.
+                          - generic [ref=f1316e951]: Track Topic
+                  - link "Flowly 3.6K Volume +203% Growth Company founded in 2017 that offers a platform and products aimed at helping with relaxation and managing stress, particularly targeting non-structural pain. Flowly provides items such as shirts and stress balls to aid in their relaxation techniques, differentiating itself by focusing on non-structural pain management through innovative products. The primary target demographic includes individuals seeking effective methods for stress relief and pain management without relying on structural interventions. Track Topic" [ref=f1316e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/flowly
+                    - link "Flowly 3.6K Volume +203% Growth Company founded in 2017 that offers a platform and products aimed at helping with relaxation and managing stress, particularly targeting non-structural pain. Flowly provides items such as shirts and stress balls to aid in their relaxation techniques, differentiating itself by focusing on non-structural pain management through innovative products. The primary target demographic includes individuals seeking effective methods for stress relief and pain management without relying on structural interventions. Track Topic" [ref=f1316e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/flowly
+                      - generic [ref=f1316e955]:
+                        - generic [ref=f1316e956]:
+                          - generic [ref=f1316e958]: Flowly
+                          - generic [ref=f1316e961]:
+                            - generic [ref=f1316e962]:
+                              - generic [ref=f1316e963]: 3.6K
+                              - generic [ref=f1316e964]: Volume
+                            - generic [ref=f1316e965]:
+                              - generic [ref=f1316e966]: +203%
+                              - generic [ref=f1316e967]: Growth
+                        - generic [ref=f1316e971]:
+                          - generic [ref=f1316e972]: Company founded in 2017 that offers a platform and products aimed at helping with relaxation and managing stress, particularly targeting non-structural pain. Flowly provides items such as shirts and stress balls to aid in their relaxation techniques, differentiating itself by focusing on non-structural pain management through innovative products. The primary target demographic includes individuals seeking effective methods for stress relief and pain management without relying on structural interventions.
+                          - generic [ref=f1316e976]: Track Topic
+                  - link "Blueground 74K Volume +200% Growth Global proptech company specializing in offering fully furnished and serviced apartments for medium to long-term stays. It differentiates itself by providing high-quality accommodations with flexible lease terms in multiple cities worldwide, catering to those who need a comfortable and convenient living space without the hassle of setting up a home from scratch. The primary target demographic includes business professionals, expatriates, and travelers seeking turnkey homes in sought-after neighborhoods. Track Topic" [ref=f1316e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blueground
+                    - link "Blueground 74K Volume +200% Growth Global proptech company specializing in offering fully furnished and serviced apartments for medium to long-term stays. It differentiates itself by providing high-quality accommodations with flexible lease terms in multiple cities worldwide, catering to those who need a comfortable and convenient living space without the hassle of setting up a home from scratch. The primary target demographic includes business professionals, expatriates, and travelers seeking turnkey homes in sought-after neighborhoods. Track Topic" [ref=f1316e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blueground
+                      - generic [ref=f1316e980]:
+                        - generic [ref=f1316e981]:
+                          - generic [ref=f1316e983]: Blueground
+                          - generic [ref=f1316e986]:
+                            - generic [ref=f1316e987]:
+                              - generic [ref=f1316e988]: 74K
+                              - generic [ref=f1316e989]: Volume
+                            - generic [ref=f1316e990]:
+                              - generic [ref=f1316e991]: +200%
+                              - generic [ref=f1316e992]: Growth
+                        - generic [ref=f1316e996]:
+                          - generic [ref=f1316e997]: Global proptech company specializing in offering fully furnished and serviced apartments for medium to long-term stays. It differentiates itself by providing high-quality accommodations with flexible lease terms in multiple cities worldwide, catering to those who need a comfortable and convenient living space without the hassle of setting up a home from scratch. The primary target demographic includes business professionals, expatriates, and travelers seeking turnkey homes in sought-after neighborhoods.
+                          - generic [ref=f1316e1001]: Track Topic
+                - generic [ref=f1316e1003]:
+                  - link [ref=f1316e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f1316e1005]
+                  - link "1" [ref=f1316e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?brands=true
+                  - link "2" [ref=f1316e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=2&brands=true
+                  - generic [ref=f1316e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f1316e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=4&brands=true
+                  - link [ref=f1316e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=4&brands=true
+                    - img [ref=f1316e1012]
+              - contentinfo [ref=f1316e1014]:
+                - paragraph [ref=f1316e1015]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1315e39]:
+          - list "유용한 링크" [ref=f1315e41]:
+            - listitem [ref=f1315e42]:
+              - link "쿠키 설정" [ref=f1315e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1315e44]:
+              - link "법률 정보" [ref=f1315e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1315e46]:
+              - link "문의하기" [ref=f1315e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1315e48] [cursor=pointer]
+        - contentinfo [ref=f1315e53]:
+          - generic [ref=f1315e54]:
+            - generic [ref=f1315e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1315e56]
+              - paragraph [ref=f1315e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1315e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1315e59]:
+              - generic [ref=f1315e60]:
+                - paragraph [ref=f1315e61]: Semrush
+                - list [ref=f1315e62]:
+                  - listitem [ref=f1315e63]:
+                    - link "Semrush One" [ref=f1315e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1315e65]:
+                    - link "기능" [ref=f1315e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1315e67]:
+                    - link "가격" [ref=f1315e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1315e69]:
+                    - link "Semrush 비교" [ref=f1315e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1315e71]:
+                    - link "성공사례" [ref=f1315e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1315e73]:
+                    - link "통계 자료 및 수치" [ref=f1315e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1315e75]:
+                    - link "제휴 프로그램" [ref=f1315e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1315e77]:
+                - paragraph [ref=f1315e78]: 추가 도구
+                - list [ref=f1315e79]:
+                  - listitem [ref=f1315e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1315e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1315e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1315e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1315e84]:
+                    - link "엔터프라이즈 SI" [ref=f1315e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1315e86]:
+                    - link "Insights24" [ref=f1315e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1315e88]:
+                    - link "Mfour" [ref=f1315e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1315e90]:
+                    - link "App Center" [ref=f1315e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1315e92]:
+                    - link "상위 웹사이트" [ref=f1315e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1315e94]:
+                    - link "무료 도구" [ref=f1315e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1315e96]:
+                    - link "Sensor" [ref=f1315e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1315e98]:
+                - paragraph [ref=f1315e99]: 회사
+                - list [ref=f1315e100]:
+                  - listitem [ref=f1315e101]:
+                    - link "회사 정보" [ref=f1315e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1315e103]:
+                    - link "뉴스" [ref=f1315e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1315e105]:
+                    - link "지원 가능 직무" [ref=f1315e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1315e107]:
+                    - link "파트너" [ref=f1315e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1315e109]:
+                    - link "Semrush Select" [ref=f1315e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1315e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1315e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1315e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1315e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1315e115]:
+                    - link "문의하기" [ref=f1315e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1315e117]:
+                - generic [ref=f1315e118]:
+                  - paragraph [ref=f1315e119]: 지원
+                  - list [ref=f1315e120]:
+                    - listitem [ref=f1315e121]:
+                      - link "지식 베이스" [ref=f1315e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1315e123]:
+                      - link "아카데미" [ref=f1315e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1315e125]:
+                      - link "Semrush API" [ref=f1315e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1315e127]:
+                  - paragraph [ref=f1315e128]: 업계 뉴스
+                  - list [ref=f1315e129]:
+                    - listitem [ref=f1315e130]:
+                      - link "Semrush 블로그" [ref=f1315e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1315e132]:
+                      - link "웨비나" [ref=f1315e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1315e134]:
+                      - link "앰배서더 프로그램" [ref=f1315e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1315e136]:
+              - list [ref=f1315e137]:
+                - listitem [ref=f1315e138]:
+                  - link "Semrush linkedin" [ref=f1315e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1315e140]:
+                  - link "Semrush instagram" [ref=f1315e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1315e142]:
+                  - link "Semrush tiktok" [ref=f1315e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1315e144]:
+                  - link "Semrush youtube" [ref=f1315e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1315e146]:
+                  - link "Semrush facebook" [ref=f1315e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1315e148]:
+                  - link "Semrush twitter" [ref=f1315e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1315e150]:
+                - link "Adobe" [ref=f1315e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1315e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1315e154]:
+              - listitem [ref=f1315e155]:
+                - link "개인정보처리방침" [ref=f1315e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1315e157]:
+                - link "서비스 약관" [ref=f1315e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1315e159]:
+                - link "쿠키 설정" [ref=f1315e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1315e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1315e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1315e165] [cursor=pointer]:
+    - img [ref=f1315e167]
+    - generic:
+      - img

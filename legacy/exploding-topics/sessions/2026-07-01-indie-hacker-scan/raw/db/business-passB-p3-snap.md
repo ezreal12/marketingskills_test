@@ -1,0 +1,820 @@
+- generic [active] [ref=f110e1]:
+  - generic [ref=f110e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f110e4]
+    - generic [ref=f110e5]:
+      - main [ref=f110e6]:
+        - generic [ref=f110e8]:
+          - generic [ref=f110e10]:
+            - generic [ref=f110e11]:
+              - link "Go to Semrush home" [ref=f110e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f110e13]
+              - navigation [ref=f110e15]:
+                - link "My apps" [ref=f110e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f110e18]: My apps
+                - link "Store" [ref=f110e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f110e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f110e22]:
+              - link "Exploding Topics" [ref=f110e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f110e25]: Exploding Topics
+            - generic [ref=f110e26]:
+              - link "User manual" [ref=f110e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f110e28]:
+                  - img
+                  - generic [ref=f110e29]: User manual
+              - button "Send feedback" [ref=f110e30] [cursor=pointer]:
+                - generic [ref=f110e31]:
+                  - img
+                  - generic [ref=f110e32]: Send feedback
+              - button "Open the app settings menu" [ref=f110e33] [cursor=pointer]:
+                - img [ref=f110e35]
+          - iframe [ref=f110e38]:
+            - generic [ref=f111e81]:
+              - generic [ref=f111e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f111e83]:
+                  - link [ref=f111e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f111e85]
+                  - link "Dashboard" [ref=f111e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f111e105]
+                    - generic [ref=f111e109]: Dashboard
+                  - link "Trend Tracking" [ref=f111e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f111e112]
+                    - generic [ref=f111e120]: Trend Tracking
+                  - link "Trends Database" [ref=f111e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f111e123]
+                    - generic [ref=f111e128]: Trends Database
+                    - img [ref=f111e129]
+                  - link "TikTok Insights BETA" [ref=f111e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f111e133]
+                    - generic [ref=f111e137]: TikTok Insights
+                    - generic [ref=f111e138]: BETA
+                  - link "Trend Analysis" [ref=f111e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f111e141]
+                    - generic [ref=f111e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f111e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f111e148]
+                    - generic [ref=f111e151]: Trending Startups
+                  - link "Trending Products" [ref=f111e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f111e154]
+                    - generic [ref=f111e161]: Trending Products
+                  - link "Meta Trends" [ref=f111e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f111e164]
+                    - generic [ref=f111e168]: Meta Trends
+                  - link "Reports Library" [ref=f111e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f111e171]
+                    - generic [ref=f111e178]: Reports Library
+                  - link "API Access" [ref=f111e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f111e181]
+                    - generic [ref=f111e185]: API Access
+              - generic [ref=f111e186]:
+                - generic [ref=f111e187]:
+                  - link "Database" [ref=f111e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f111e189]: /
+                  - generic [ref=f111e190]: Business
+                - generic [ref=f111e191]:
+                  - generic [ref=f111e192]: Business Topics
+                  - button "Export Trend Data to CSV" [ref=f111e194] [cursor=pointer]:
+                    - img [ref=f111e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f111e199]:
+                  - generic [ref=f111e200]:
+                    - generic [ref=f111e201]: Sort By
+                    - generic [ref=f111e206] [cursor=pointer]:
+                      - generic [ref=f111e207]: Discovered Date
+                      - img [ref=f111e208]
+                  - generic [ref=f111e210]:
+                    - generic [ref=f111e211]: Timeframe
+                    - generic [ref=f111e216] [cursor=pointer]:
+                      - generic [ref=f111e217]: 5 years
+                      - img [ref=f111e218]
+                  - generic [ref=f111e220]:
+                    - generic [ref=f111e221]: Growth
+                    - generic [ref=f111e226] [cursor=pointer]:
+                      - generic [ref=f111e227]: regular
+                      - img [ref=f111e228]
+                  - generic [ref=f111e230]:
+                    - generic [ref=f111e231]: Type
+                    - generic [ref=f111e236] [cursor=pointer]:
+                      - generic [ref=f111e237]: non-brands
+                      - img [ref=f111e238]
+                  - generic [ref=f111e240]:
+                    - generic [ref=f111e241]: Volatility
+                    - generic [ref=f111e246] [cursor=pointer]:
+                      - generic [ref=f111e247]: Volatile + Stable
+                      - img [ref=f111e248]
+                - generic [ref=f111e251]:
+                  - link "Denon dj 22.2K Volume +39% Growth Manufacturer of professional audio and disc jockey (DJ) equipment, offering a range of products including CD players, recorders, audio players, handheld recorders, DJ turntables, and mixers. Denon DJ is known for its high-quality, innovative products that enhance the performance of live artists, setting it apart from competitors with its advanced technology and reliability. The primary target demographic includes professional DJs, live performers, and audio enthusiasts seeking top-tier equipment for their performances and recordings. Track Topic" [ref=f111e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/denon-dj
+                    - link "Denon dj 22.2K Volume +39% Growth Manufacturer of professional audio and disc jockey (DJ) equipment, offering a range of products including CD players, recorders, audio players, handheld recorders, DJ turntables, and mixers. Denon DJ is known for its high-quality, innovative products that enhance the performance of live artists, setting it apart from competitors with its advanced technology and reliability. The primary target demographic includes professional DJs, live performers, and audio enthusiasts seeking top-tier equipment for their performances and recordings. Track Topic" [ref=f111e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/denon-dj
+                      - generic [ref=f111e255]:
+                        - generic [ref=f111e256]:
+                          - generic [ref=f111e258]: Denon dj
+                          - generic [ref=f111e261]:
+                            - generic [ref=f111e262]:
+                              - generic [ref=f111e263]: 22.2K
+                              - generic [ref=f111e264]: Volume
+                            - generic [ref=f111e265]:
+                              - generic [ref=f111e266]: +39%
+                              - generic [ref=f111e267]: Growth
+                        - generic [ref=f111e271]:
+                          - generic [ref=f111e272]: Manufacturer of professional audio and disc jockey (DJ) equipment, offering a range of products including CD players, recorders, audio players, handheld recorders, DJ turntables, and mixers. Denon DJ is known for its high-quality, innovative products that enhance the performance of live artists, setting it apart from competitors with its advanced technology and reliability. The primary target demographic includes professional DJs, live performers, and audio enthusiasts seeking top-tier equipment for their performances and recordings.
+                          - generic [ref=f111e276]: Track Topic
+                  - link "Forex trading 823K Volume +27% Growth The buying and selling of currencies on the foreign exchange market with the aim of making a profit. It operates 24 hours a day, five days a week, and involves trading currency pairs, leveraging positions, and employing various trading strategies. Forex trading is primarily targeted at banks, financial institutions, corporations, governments, and individual traders seeking to profit from currency fluctuations. Track Topic" [ref=f111e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/forex-trading
+                    - link "Forex trading 823K Volume +27% Growth The buying and selling of currencies on the foreign exchange market with the aim of making a profit. It operates 24 hours a day, five days a week, and involves trading currency pairs, leveraging positions, and employing various trading strategies. Forex trading is primarily targeted at banks, financial institutions, corporations, governments, and individual traders seeking to profit from currency fluctuations. Track Topic" [ref=f111e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/forex-trading
+                      - generic [ref=f111e280]:
+                        - generic [ref=f111e281]:
+                          - generic [ref=f111e283]: Forex trading
+                          - generic [ref=f111e286]:
+                            - generic [ref=f111e287]:
+                              - generic [ref=f111e288]: 823K
+                              - generic [ref=f111e289]: Volume
+                            - generic [ref=f111e290]:
+                              - generic [ref=f111e291]: +27%
+                              - generic [ref=f111e292]: Growth
+                        - generic [ref=f111e296]:
+                          - generic [ref=f111e297]: The buying and selling of currencies on the foreign exchange market with the aim of making a profit. It operates 24 hours a day, five days a week, and involves trading currency pairs, leveraging positions, and employing various trading strategies. Forex trading is primarily targeted at banks, financial institutions, corporations, governments, and individual traders seeking to profit from currency fluctuations.
+                          - generic [ref=f111e301]: Track Topic
+                  - link "English course 33.1K Volume +48% Growth An English course provides a comprehensive foundation in the English language, focusing on grammar, vocabulary, pronunciation, and sentence structure. It aims to enhance the learner's ability to communicate effectively and confidently in both spoken and written forms. This type of course is beneficial for non-native speakers, students, and professionals looking to improve their English language skills for academic, personal, or professional purposes. Track Topic" [ref=f111e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/english-course
+                    - link "English course 33.1K Volume +48% Growth An English course provides a comprehensive foundation in the English language, focusing on grammar, vocabulary, pronunciation, and sentence structure. It aims to enhance the learner's ability to communicate effectively and confidently in both spoken and written forms. This type of course is beneficial for non-native speakers, students, and professionals looking to improve their English language skills for academic, personal, or professional purposes. Track Topic" [ref=f111e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/english-course
+                      - generic [ref=f111e305]:
+                        - generic [ref=f111e306]:
+                          - generic [ref=f111e308]: English course
+                          - generic [ref=f111e311]:
+                            - generic [ref=f111e312]:
+                              - generic [ref=f111e313]: 33.1K
+                              - generic [ref=f111e314]: Volume
+                            - generic [ref=f111e315]:
+                              - generic [ref=f111e316]: +48%
+                              - generic [ref=f111e317]: Growth
+                        - generic [ref=f111e321]:
+                          - generic [ref=f111e322]: An English course provides a comprehensive foundation in the English language, focusing on grammar, vocabulary, pronunciation, and sentence structure. It aims to enhance the learner's ability to communicate effectively and confidently in both spoken and written forms. This type of course is beneficial for non-native speakers, students, and professionals looking to improve their English language skills for academic, personal, or professional purposes.
+                          - generic [ref=f111e326]: Track Topic
+                  - link "Wax seals 40.5K Volume +17% Growth Wax seals are traditional methods used to authenticate and secure documents by imprinting a unique design into melted wax. Historically, they were used to sign contracts, agreements, and letters, serving as a means of verifying the authenticity and integrity of documents. Wax seals are primarily utilized by individuals and organizations seeking to add a touch of historical elegance and security to their correspondence and official documents. Track Topic" [ref=f111e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wax-seals
+                    - link "Wax seals 40.5K Volume +17% Growth Wax seals are traditional methods used to authenticate and secure documents by imprinting a unique design into melted wax. Historically, they were used to sign contracts, agreements, and letters, serving as a means of verifying the authenticity and integrity of documents. Wax seals are primarily utilized by individuals and organizations seeking to add a touch of historical elegance and security to their correspondence and official documents. Track Topic" [ref=f111e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wax-seals
+                      - generic [ref=f111e330]:
+                        - generic [ref=f111e331]:
+                          - generic [ref=f111e333]: Wax seals
+                          - generic [ref=f111e336]:
+                            - generic [ref=f111e337]:
+                              - generic [ref=f111e338]: 40.5K
+                              - generic [ref=f111e339]: Volume
+                            - generic [ref=f111e340]:
+                              - generic [ref=f111e341]: +17%
+                              - generic [ref=f111e342]: Growth
+                        - generic [ref=f111e346]:
+                          - generic [ref=f111e347]: Wax seals are traditional methods used to authenticate and secure documents by imprinting a unique design into melted wax. Historically, they were used to sign contracts, agreements, and letters, serving as a means of verifying the authenticity and integrity of documents. Wax seals are primarily utilized by individuals and organizations seeking to add a touch of historical elegance and security to their correspondence and official documents.
+                          - generic [ref=f111e351]: Track Topic
+                  - link "Construction colombia 0-100 Volume +2200% Growth The construction industry in Colombia in 2023 is valued at $55.1 billion. It is expected to grow at an average annual growth rate (AAGR) of more than 5% during the period from 2025 to 2028, driven primarily by investments in transport and energy projects. This sector benefits investors, construction companies, and the Colombian economy by enhancing infrastructure and energy capabilities. Track Topic" [ref=f111e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-colombia
+                    - link "Construction colombia 0-100 Volume +2200% Growth The construction industry in Colombia in 2023 is valued at $55.1 billion. It is expected to grow at an average annual growth rate (AAGR) of more than 5% during the period from 2025 to 2028, driven primarily by investments in transport and energy projects. This sector benefits investors, construction companies, and the Colombian economy by enhancing infrastructure and energy capabilities. Track Topic" [ref=f111e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-colombia
+                      - generic [ref=f111e355]:
+                        - generic [ref=f111e356]:
+                          - generic [ref=f111e358]: Construction colombia
+                          - generic [ref=f111e361]:
+                            - generic [ref=f111e362]:
+                              - generic [ref=f111e363]: 0-100
+                              - generic [ref=f111e364]: Volume
+                            - generic [ref=f111e365]:
+                              - generic [ref=f111e366]: +2200%
+                              - generic [ref=f111e367]: Growth
+                        - generic [ref=f111e371]:
+                          - generic [ref=f111e372]: The construction industry in Colombia in 2023 is valued at $55.1 billion. It is expected to grow at an average annual growth rate (AAGR) of more than 5% during the period from 2025 to 2028, driven primarily by investments in transport and energy projects. This sector benefits investors, construction companies, and the Colombian economy by enhancing infrastructure and energy capabilities.
+                          - generic [ref=f111e376]: Track Topic
+                  - link "Medical coding 18.1K Volume +69% Growth The process of transforming descriptions of medical diagnoses and procedures into universal medical code numbers. Medical coding ensures accurate billing and record-keeping by converting medical record documentation into standardized codes, such as ICD, CPT, and HCPCS. This practice is essential for healthcare providers, insurance companies, and regulatory agencies to maintain accurate records and facilitate proper reimbursement. Track Topic" [ref=f111e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/medical-coding
+                    - link "Medical coding 18.1K Volume +69% Growth The process of transforming descriptions of medical diagnoses and procedures into universal medical code numbers. Medical coding ensures accurate billing and record-keeping by converting medical record documentation into standardized codes, such as ICD, CPT, and HCPCS. This practice is essential for healthcare providers, insurance companies, and regulatory agencies to maintain accurate records and facilitate proper reimbursement. Track Topic" [ref=f111e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/medical-coding
+                      - generic [ref=f111e380]:
+                        - generic [ref=f111e381]:
+                          - generic [ref=f111e383]: Medical coding
+                          - generic [ref=f111e386]:
+                            - generic [ref=f111e387]:
+                              - generic [ref=f111e388]: 18.1K
+                              - generic [ref=f111e389]: Volume
+                            - generic [ref=f111e390]:
+                              - generic [ref=f111e391]: +69%
+                              - generic [ref=f111e392]: Growth
+                        - generic [ref=f111e396]:
+                          - generic [ref=f111e397]: The process of transforming descriptions of medical diagnoses and procedures into universal medical code numbers. Medical coding ensures accurate billing and record-keeping by converting medical record documentation into standardized codes, such as ICD, CPT, and HCPCS. This practice is essential for healthcare providers, insurance companies, and regulatory agencies to maintain accurate records and facilitate proper reimbursement.
+                          - generic [ref=f111e401]: Track Topic
+                  - link "Regulatory affairs 22.2K Volume +49% Growth Field that deals with the regulatory requirements and guidelines governing the development, manufacturing, and marketing of products, particularly in industries such as pharmaceuticals, medical devices, biotechnology, and food. Professionals in this field ensure compliance with all relevant regulations and laws, preparing and submitting necessary documentation to regulatory agencies, and acting as liaisons between companies and regulatory bodies. Regulatory affairs primarily benefit companies in highly regulated industries, ensuring their products are safe, effective, and legally compliant. Track Topic" [ref=f111e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/regulatory-affairs
+                    - link "Regulatory affairs 22.2K Volume +49% Growth Field that deals with the regulatory requirements and guidelines governing the development, manufacturing, and marketing of products, particularly in industries such as pharmaceuticals, medical devices, biotechnology, and food. Professionals in this field ensure compliance with all relevant regulations and laws, preparing and submitting necessary documentation to regulatory agencies, and acting as liaisons between companies and regulatory bodies. Regulatory affairs primarily benefit companies in highly regulated industries, ensuring their products are safe, effective, and legally compliant. Track Topic" [ref=f111e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/regulatory-affairs
+                      - generic [ref=f111e405]:
+                        - generic [ref=f111e406]:
+                          - generic [ref=f111e408]: Regulatory affairs
+                          - generic [ref=f111e411]:
+                            - generic [ref=f111e412]:
+                              - generic [ref=f111e413]: 22.2K
+                              - generic [ref=f111e414]: Volume
+                            - generic [ref=f111e415]:
+                              - generic [ref=f111e416]: +49%
+                              - generic [ref=f111e417]: Growth
+                        - generic [ref=f111e421]:
+                          - generic [ref=f111e422]: Field that deals with the regulatory requirements and guidelines governing the development, manufacturing, and marketing of products, particularly in industries such as pharmaceuticals, medical devices, biotechnology, and food. Professionals in this field ensure compliance with all relevant regulations and laws, preparing and submitting necessary documentation to regulatory agencies, and acting as liaisons between companies and regulatory bodies. Regulatory affairs primarily benefit companies in highly regulated industries, ensuring their products are safe, effective, and legally compliant.
+                          - generic [ref=f111e426]: Track Topic
+                  - link "Money supply 201K Volume +37% Growth The total amount of monetary assets available in an economy at a specific time, categorized into measures like M0, M1, M2, and M3. Central banks manage the money supply to control inflation, manage employment, and stabilize the currency, making it a crucial aspect of economic policy. The primary beneficiaries of money supply management are the general public, businesses, and financial institutions, as it influences economic stability and growth. Track Topic" [ref=f111e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/money-supply
+                    - link "Money supply 201K Volume +37% Growth The total amount of monetary assets available in an economy at a specific time, categorized into measures like M0, M1, M2, and M3. Central banks manage the money supply to control inflation, manage employment, and stabilize the currency, making it a crucial aspect of economic policy. The primary beneficiaries of money supply management are the general public, businesses, and financial institutions, as it influences economic stability and growth. Track Topic" [ref=f111e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/money-supply
+                      - generic [ref=f111e430]:
+                        - generic [ref=f111e431]:
+                          - generic [ref=f111e433]: Money supply
+                          - generic [ref=f111e436]:
+                            - generic [ref=f111e437]:
+                              - generic [ref=f111e438]: 201K
+                              - generic [ref=f111e439]: Volume
+                            - generic [ref=f111e440]:
+                              - generic [ref=f111e441]: +37%
+                              - generic [ref=f111e442]: Growth
+                        - generic [ref=f111e446]:
+                          - generic [ref=f111e447]: The total amount of monetary assets available in an economy at a specific time, categorized into measures like M0, M1, M2, and M3. Central banks manage the money supply to control inflation, manage employment, and stabilize the currency, making it a crucial aspect of economic policy. The primary beneficiaries of money supply management are the general public, businesses, and financial institutions, as it influences economic stability and growth.
+                          - generic [ref=f111e451]: Track Topic
+                  - link "Human resources management 201K Volume +42% Growth Strategic approach to the effective management of people in an organization to help the business gain a competitive advantage. It encompasses various functions such as recruitment, training, performance management, compensation, employee relations, compliance, and health and safety, all aimed at maximizing employee performance. Human resources management primarily benefits organizations seeking to optimize their workforce and achieve strategic objectives. Track Topic" [ref=f111e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/human-resources-management
+                    - link "Human resources management 201K Volume +42% Growth Strategic approach to the effective management of people in an organization to help the business gain a competitive advantage. It encompasses various functions such as recruitment, training, performance management, compensation, employee relations, compliance, and health and safety, all aimed at maximizing employee performance. Human resources management primarily benefits organizations seeking to optimize their workforce and achieve strategic objectives. Track Topic" [ref=f111e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/human-resources-management
+                      - generic [ref=f111e455]:
+                        - generic [ref=f111e456]:
+                          - generic [ref=f111e458]: Human resources management
+                          - generic [ref=f111e461]:
+                            - generic [ref=f111e462]:
+                              - generic [ref=f111e463]: 201K
+                              - generic [ref=f111e464]: Volume
+                            - generic [ref=f111e465]:
+                              - generic [ref=f111e466]: +42%
+                              - generic [ref=f111e467]: Growth
+                        - generic [ref=f111e471]:
+                          - generic [ref=f111e472]: Strategic approach to the effective management of people in an organization to help the business gain a competitive advantage. It encompasses various functions such as recruitment, training, performance management, compensation, employee relations, compliance, and health and safety, all aimed at maximizing employee performance. Human resources management primarily benefits organizations seeking to optimize their workforce and achieve strategic objectives.
+                          - generic [ref=f111e476]: Track Topic
+                  - link "Bachelor of commerce 60.5K Volume +91% Growth Undergraduate degree focusing on commerce and related subjects, designed to provide students with a broad range of managerial skills. The curriculum typically includes courses in accounting, finance, business management, economics, marketing, and business law, with some programs offering specializations in areas such as international business and human resource management. This degree is aimed at individuals seeking careers in accounting, finance, marketing, human resources, and management, and is globally recognized. Track Topic" [ref=f111e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bachelor-of-commerce
+                    - link "Bachelor of commerce 60.5K Volume +91% Growth Undergraduate degree focusing on commerce and related subjects, designed to provide students with a broad range of managerial skills. The curriculum typically includes courses in accounting, finance, business management, economics, marketing, and business law, with some programs offering specializations in areas such as international business and human resource management. This degree is aimed at individuals seeking careers in accounting, finance, marketing, human resources, and management, and is globally recognized. Track Topic" [ref=f111e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bachelor-of-commerce
+                      - generic [ref=f111e480]:
+                        - generic [ref=f111e481]:
+                          - generic [ref=f111e483]: Bachelor of commerce
+                          - generic [ref=f111e486]:
+                            - generic [ref=f111e487]:
+                              - generic [ref=f111e488]: 60.5K
+                              - generic [ref=f111e489]: Volume
+                            - generic [ref=f111e490]:
+                              - generic [ref=f111e491]: +91%
+                              - generic [ref=f111e492]: Growth
+                        - generic [ref=f111e496]:
+                          - generic [ref=f111e497]: Undergraduate degree focusing on commerce and related subjects, designed to provide students with a broad range of managerial skills. The curriculum typically includes courses in accounting, finance, business management, economics, marketing, and business law, with some programs offering specializations in areas such as international business and human resource management. This degree is aimed at individuals seeking careers in accounting, finance, marketing, human resources, and management, and is globally recognized.
+                          - generic [ref=f111e501]: Track Topic
+                  - link "Export & import business 14.8K Volume +533% Growth The export and import business involves the buying and selling of goods and services across international borders. It allows companies to expand their markets, increase sales, and diversify revenue streams by exporting, while importing helps meet consumer demand, reduce costs, or obtain products not available locally. This business is essential for companies looking to engage in international trade and benefit from global market opportunities. Track Topic" [ref=f111e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/export-and-import-business
+                    - link "Export & import business 14.8K Volume +533% Growth The export and import business involves the buying and selling of goods and services across international borders. It allows companies to expand their markets, increase sales, and diversify revenue streams by exporting, while importing helps meet consumer demand, reduce costs, or obtain products not available locally. This business is essential for companies looking to engage in international trade and benefit from global market opportunities. Track Topic" [ref=f111e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/export-and-import-business
+                      - generic [ref=f111e505]:
+                        - generic [ref=f111e506]:
+                          - generic [ref=f111e508]: Export & import business
+                          - generic [ref=f111e511]:
+                            - generic [ref=f111e512]:
+                              - generic [ref=f111e513]: 14.8K
+                              - generic [ref=f111e514]: Volume
+                            - generic [ref=f111e515]:
+                              - generic [ref=f111e516]: +533%
+                              - generic [ref=f111e517]: Growth
+                        - generic [ref=f111e521]:
+                          - generic [ref=f111e522]: The export and import business involves the buying and selling of goods and services across international borders. It allows companies to expand their markets, increase sales, and diversify revenue streams by exporting, while importing helps meet consumer demand, reduce costs, or obtain products not available locally. This business is essential for companies looking to engage in international trade and benefit from global market opportunities.
+                          - generic [ref=f111e526]: Track Topic
+                  - link "Xactimate 27.1K Volume +78% Growth Computer software system used for estimating construction costs, widely utilized by insurance companies. Xactimate provides detailed cost breakdowns for building damage, repair, and rebuilding, differentiating itself with its comprehensive database and integration with other insurance and construction tools. The primary users of Xactimate are insurance adjusters, contractors, and construction professionals who need accurate and efficient cost estimation for property claims and repairs. Track Topic" [ref=f111e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/xactimate
+                    - link "Xactimate 27.1K Volume +78% Growth Computer software system used for estimating construction costs, widely utilized by insurance companies. Xactimate provides detailed cost breakdowns for building damage, repair, and rebuilding, differentiating itself with its comprehensive database and integration with other insurance and construction tools. The primary users of Xactimate are insurance adjusters, contractors, and construction professionals who need accurate and efficient cost estimation for property claims and repairs. Track Topic" [ref=f111e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/xactimate
+                      - generic [ref=f111e530]:
+                        - generic [ref=f111e531]:
+                          - generic [ref=f111e533]: Xactimate
+                          - generic [ref=f111e536]:
+                            - generic [ref=f111e537]:
+                              - generic [ref=f111e538]: 27.1K
+                              - generic [ref=f111e539]: Volume
+                            - generic [ref=f111e540]:
+                              - generic [ref=f111e541]: +78%
+                              - generic [ref=f111e542]: Growth
+                        - generic [ref=f111e546]:
+                          - generic [ref=f111e547]: Computer software system used for estimating construction costs, widely utilized by insurance companies. Xactimate provides detailed cost breakdowns for building damage, repair, and rebuilding, differentiating itself with its comprehensive database and integration with other insurance and construction tools. The primary users of Xactimate are insurance adjusters, contractors, and construction professionals who need accurate and efficient cost estimation for property claims and repairs.
+                          - generic [ref=f111e551]: Track Topic
+                  - link "Football academy 33.1K Volume +111% Growth A training scheme run by professional football clubs to scout, develop, and nurture young football talent. These academies provide structured training programs, coaching, and competitive opportunities to help young players progress and develop their skills with the vision of eventually integrating them into the professional team. Football academies primarily target young, aspiring footballers who show potential and ambition to pursue a career in professional football. Track Topic" [ref=f111e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/football-academy
+                    - link "Football academy 33.1K Volume +111% Growth A training scheme run by professional football clubs to scout, develop, and nurture young football talent. These academies provide structured training programs, coaching, and competitive opportunities to help young players progress and develop their skills with the vision of eventually integrating them into the professional team. Football academies primarily target young, aspiring footballers who show potential and ambition to pursue a career in professional football. Track Topic" [ref=f111e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/football-academy
+                      - generic [ref=f111e555]:
+                        - generic [ref=f111e556]:
+                          - generic [ref=f111e558]: Football academy
+                          - generic [ref=f111e561]:
+                            - generic [ref=f111e562]:
+                              - generic [ref=f111e563]: 33.1K
+                              - generic [ref=f111e564]: Volume
+                            - generic [ref=f111e565]:
+                              - generic [ref=f111e566]: +111%
+                              - generic [ref=f111e567]: Growth
+                        - generic [ref=f111e571]:
+                          - generic [ref=f111e572]: A training scheme run by professional football clubs to scout, develop, and nurture young football talent. These academies provide structured training programs, coaching, and competitive opportunities to help young players progress and develop their skills with the vision of eventually integrating them into the professional team. Football academies primarily target young, aspiring footballers who show potential and ambition to pursue a career in professional football.
+                          - generic [ref=f111e576]: Track Topic
+                  - link "Temp mail 6.12M Volume +60% Growth Service that provides temporary, disposable email addresses to protect users' privacy, avoid spam, and allow anonymous sign-ups on websites. These email addresses are short-lived and automatically deleted after a certain period, offering a convenient solution for users who need a quick and disposable email address without long-term commitment. Temp mail services are particularly useful for individuals who want to maintain privacy and avoid spam when signing up for online services or websites. Track Topic" [ref=f111e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/temp-mail
+                    - link "Temp mail 6.12M Volume +60% Growth Service that provides temporary, disposable email addresses to protect users' privacy, avoid spam, and allow anonymous sign-ups on websites. These email addresses are short-lived and automatically deleted after a certain period, offering a convenient solution for users who need a quick and disposable email address without long-term commitment. Temp mail services are particularly useful for individuals who want to maintain privacy and avoid spam when signing up for online services or websites. Track Topic" [ref=f111e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/temp-mail
+                      - generic [ref=f111e580]:
+                        - generic [ref=f111e581]:
+                          - generic [ref=f111e583]: Temp mail
+                          - generic [ref=f111e586]:
+                            - generic [ref=f111e587]:
+                              - generic [ref=f111e588]: 6.12M
+                              - generic [ref=f111e589]: Volume
+                            - generic [ref=f111e590]:
+                              - generic [ref=f111e591]: +60%
+                              - generic [ref=f111e592]: Growth
+                        - generic [ref=f111e596]:
+                          - generic [ref=f111e597]: Service that provides temporary, disposable email addresses to protect users' privacy, avoid spam, and allow anonymous sign-ups on websites. These email addresses are short-lived and automatically deleted after a certain period, offering a convenient solution for users who need a quick and disposable email address without long-term commitment. Temp mail services are particularly useful for individuals who want to maintain privacy and avoid spam when signing up for online services or websites.
+                          - generic [ref=f111e601]: Track Topic
+                  - link "AI Due Diligence 480 Volume +2600% Growth The process of using AI and machine learning tools to enhance the due diligence process, which involves evaluating various aspects before deploying or investing in AI systems. AI Due Diligence assesses risks, benefits, compliance, ethical implications, data privacy concerns, algorithmic biases, and overall impact on stakeholders, providing a comprehensive evaluation framework. This process is particularly valuable for organizations and investors looking to ensure responsible and informed decision-making in the adoption of AI technologies. Track Topic" [ref=f111e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-due-diligence
+                    - link "AI Due Diligence 480 Volume +2600% Growth The process of using AI and machine learning tools to enhance the due diligence process, which involves evaluating various aspects before deploying or investing in AI systems. AI Due Diligence assesses risks, benefits, compliance, ethical implications, data privacy concerns, algorithmic biases, and overall impact on stakeholders, providing a comprehensive evaluation framework. This process is particularly valuable for organizations and investors looking to ensure responsible and informed decision-making in the adoption of AI technologies. Track Topic" [ref=f111e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-due-diligence
+                      - generic [ref=f111e605]:
+                        - generic [ref=f111e606]:
+                          - generic [ref=f111e608]: AI Due Diligence
+                          - generic [ref=f111e611]:
+                            - generic [ref=f111e612]:
+                              - generic [ref=f111e613]: "480"
+                              - generic [ref=f111e614]: Volume
+                            - generic [ref=f111e615]:
+                              - generic [ref=f111e616]: +2600%
+                              - generic [ref=f111e617]: Growth
+                        - generic [ref=f111e621]:
+                          - generic [ref=f111e622]: The process of using AI and machine learning tools to enhance the due diligence process, which involves evaluating various aspects before deploying or investing in AI systems. AI Due Diligence assesses risks, benefits, compliance, ethical implications, data privacy concerns, algorithmic biases, and overall impact on stakeholders, providing a comprehensive evaluation framework. This process is particularly valuable for organizations and investors looking to ensure responsible and informed decision-making in the adoption of AI technologies.
+                          - generic [ref=f111e626]: Track Topic
+                  - link "Pioneer DJ 135K Volume +79% Growth Brand specializing in DJ products, including media players, DJ software controllers, turntables, DJ mixers, headphones, and effects units. It differentiates itself by offering high-quality, reliable equipment that is widely used by professional DJs around the world. The target demographic includes professional and aspiring DJs seeking top-tier performance and durability in their equipment. Track Topic" [ref=f111e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pioneer-dj
+                    - link "Pioneer DJ 135K Volume +79% Growth Brand specializing in DJ products, including media players, DJ software controllers, turntables, DJ mixers, headphones, and effects units. It differentiates itself by offering high-quality, reliable equipment that is widely used by professional DJs around the world. The target demographic includes professional and aspiring DJs seeking top-tier performance and durability in their equipment. Track Topic" [ref=f111e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pioneer-dj
+                      - generic [ref=f111e630]:
+                        - generic [ref=f111e631]:
+                          - generic [ref=f111e633]: Pioneer DJ
+                          - generic [ref=f111e636]:
+                            - generic [ref=f111e637]:
+                              - generic [ref=f111e638]: 135K
+                              - generic [ref=f111e639]: Volume
+                            - generic [ref=f111e640]:
+                              - generic [ref=f111e641]: +79%
+                              - generic [ref=f111e642]: Growth
+                        - generic [ref=f111e646]:
+                          - generic [ref=f111e647]: Brand specializing in DJ products, including media players, DJ software controllers, turntables, DJ mixers, headphones, and effects units. It differentiates itself by offering high-quality, reliable equipment that is widely used by professional DJs around the world. The target demographic includes professional and aspiring DJs seeking top-tier performance and durability in their equipment.
+                          - generic [ref=f111e651]: Track Topic
+                  - link "Ai penetration testing 1.6K Volume +3300% Growth AI penetration testing involves emulating an adversary's interaction with AI modules deployed on an organization's attack surface. This process includes mimicking the carefully crafted prompts an attacker would send, analyzing the technology stacks surrounding the AI, and exploring for any potential points of entry to uncover common application security flaws and vulnerabilities. It is particularly valuable for organizations deploying AI technologies who seek to enhance their security posture and protect against potential cyber threats. Track Topic" [ref=f111e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-penetration-testing
+                    - link "Ai penetration testing 1.6K Volume +3300% Growth AI penetration testing involves emulating an adversary's interaction with AI modules deployed on an organization's attack surface. This process includes mimicking the carefully crafted prompts an attacker would send, analyzing the technology stacks surrounding the AI, and exploring for any potential points of entry to uncover common application security flaws and vulnerabilities. It is particularly valuable for organizations deploying AI technologies who seek to enhance their security posture and protect against potential cyber threats. Track Topic" [ref=f111e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-penetration-testing
+                      - generic [ref=f111e655]:
+                        - generic [ref=f111e656]:
+                          - generic [ref=f111e658]: Ai penetration testing
+                          - generic [ref=f111e661]:
+                            - generic [ref=f111e662]:
+                              - generic [ref=f111e663]: 1.6K
+                              - generic [ref=f111e664]: Volume
+                            - generic [ref=f111e665]:
+                              - generic [ref=f111e666]: +3300%
+                              - generic [ref=f111e667]: Growth
+                        - generic [ref=f111e671]:
+                          - generic [ref=f111e672]: AI penetration testing involves emulating an adversary's interaction with AI modules deployed on an organization's attack surface. This process includes mimicking the carefully crafted prompts an attacker would send, analyzing the technology stacks surrounding the AI, and exploring for any potential points of entry to uncover common application security flaws and vulnerabilities. It is particularly valuable for organizations deploying AI technologies who seek to enhance their security posture and protect against potential cyber threats.
+                          - generic [ref=f111e676]: Track Topic
+                  - link "Ai curriculum 1K Volume +1700% Growth An AI curriculum is a structured educational program designed to provide a comprehensive understanding of artificial intelligence. It typically includes courses on machine learning, reasoning and decision making, problem-solving techniques, and perception technologies such as natural language processing and computer vision. The curriculum is aimed at students and professionals seeking to gain in-depth knowledge and practical skills in AI, often incorporating assessments like quizzes, assignments, and projects to ensure mastery of the subject matter. Track Topic" [ref=f111e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-curriculum
+                    - link "Ai curriculum 1K Volume +1700% Growth An AI curriculum is a structured educational program designed to provide a comprehensive understanding of artificial intelligence. It typically includes courses on machine learning, reasoning and decision making, problem-solving techniques, and perception technologies such as natural language processing and computer vision. The curriculum is aimed at students and professionals seeking to gain in-depth knowledge and practical skills in AI, often incorporating assessments like quizzes, assignments, and projects to ensure mastery of the subject matter. Track Topic" [ref=f111e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-curriculum
+                      - generic [ref=f111e680]:
+                        - generic [ref=f111e681]:
+                          - generic [ref=f111e683]: Ai curriculum
+                          - generic [ref=f111e686]:
+                            - generic [ref=f111e687]:
+                              - generic [ref=f111e688]: 1K
+                              - generic [ref=f111e689]: Volume
+                            - generic [ref=f111e690]:
+                              - generic [ref=f111e691]: +1700%
+                              - generic [ref=f111e692]: Growth
+                        - generic [ref=f111e696]:
+                          - generic [ref=f111e697]: An AI curriculum is a structured educational program designed to provide a comprehensive understanding of artificial intelligence. It typically includes courses on machine learning, reasoning and decision making, problem-solving techniques, and perception technologies such as natural language processing and computer vision. The curriculum is aimed at students and professionals seeking to gain in-depth knowledge and practical skills in AI, often incorporating assessments like quizzes, assignments, and projects to ensure mastery of the subject matter.
+                          - generic [ref=f111e701]: Track Topic
+                  - link "Dr Dennis Gross 49.5K Volume +88% Growth A board-certified dermatologist and dermatologic surgeon with over 25 years of experience, known for his expertise in skincare. He is the founder of Dr. Dennis Gross Dermatology, an exclusive dermatology practice located on 5th Avenue in Manhattan, New York, and has developed a line of skincare products under the brand name Dr. Dennis Gross Skincare, based on his professional experience as a clinician, practicing dermatologist, and researcher. The target demographic for his products and services includes individuals seeking advanced dermatological care and high-quality skincare solutions. Track Topic" [ref=f111e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dr-dennis-gross
+                    - link "Dr Dennis Gross 49.5K Volume +88% Growth A board-certified dermatologist and dermatologic surgeon with over 25 years of experience, known for his expertise in skincare. He is the founder of Dr. Dennis Gross Dermatology, an exclusive dermatology practice located on 5th Avenue in Manhattan, New York, and has developed a line of skincare products under the brand name Dr. Dennis Gross Skincare, based on his professional experience as a clinician, practicing dermatologist, and researcher. The target demographic for his products and services includes individuals seeking advanced dermatological care and high-quality skincare solutions. Track Topic" [ref=f111e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dr-dennis-gross
+                      - generic [ref=f111e705]:
+                        - generic [ref=f111e706]:
+                          - generic [ref=f111e708]: Dr Dennis Gross
+                          - generic [ref=f111e711]:
+                            - generic [ref=f111e712]:
+                              - generic [ref=f111e713]: 49.5K
+                              - generic [ref=f111e714]: Volume
+                            - generic [ref=f111e715]:
+                              - generic [ref=f111e716]: +88%
+                              - generic [ref=f111e717]: Growth
+                        - generic [ref=f111e721]:
+                          - generic [ref=f111e722]: A board-certified dermatologist and dermatologic surgeon with over 25 years of experience, known for his expertise in skincare. He is the founder of Dr. Dennis Gross Dermatology, an exclusive dermatology practice located on 5th Avenue in Manhattan, New York, and has developed a line of skincare products under the brand name Dr. Dennis Gross Skincare, based on his professional experience as a clinician, practicing dermatologist, and researcher. The target demographic for his products and services includes individuals seeking advanced dermatological care and high-quality skincare solutions.
+                          - generic [ref=f111e726]: Track Topic
+                  - link "Drone startups 320 Volume +1333% Growth Emerging companies in the drone industry are focusing on innovative applications such as delivery, defense, and robotics. These startups, including Quantum Systems, Zipline, Shield AI, Corvus Robotics, Move AI, Argo Space, and Stark Drones Corporation, are distinguished by their specialized technologies and solutions that cater to various sectors. The primary beneficiaries of these advancements are industries seeking to enhance operational efficiency and capabilities through the use of drone technology. Track Topic" [ref=f111e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/drone-startups-tmNDs56B
+                    - link "Drone startups 320 Volume +1333% Growth Emerging companies in the drone industry are focusing on innovative applications such as delivery, defense, and robotics. These startups, including Quantum Systems, Zipline, Shield AI, Corvus Robotics, Move AI, Argo Space, and Stark Drones Corporation, are distinguished by their specialized technologies and solutions that cater to various sectors. The primary beneficiaries of these advancements are industries seeking to enhance operational efficiency and capabilities through the use of drone technology. Track Topic" [ref=f111e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/drone-startups-tmNDs56B
+                      - generic [ref=f111e730]:
+                        - generic [ref=f111e731]:
+                          - generic [ref=f111e733]: Drone startups
+                          - generic [ref=f111e736]:
+                            - generic [ref=f111e737]:
+                              - generic [ref=f111e738]: "320"
+                              - generic [ref=f111e739]: Volume
+                            - generic [ref=f111e740]:
+                              - generic [ref=f111e741]: +1333%
+                              - generic [ref=f111e742]: Growth
+                        - generic [ref=f111e746]:
+                          - generic [ref=f111e747]: Emerging companies in the drone industry are focusing on innovative applications such as delivery, defense, and robotics. These startups, including Quantum Systems, Zipline, Shield AI, Corvus Robotics, Move AI, Argo Space, and Stark Drones Corporation, are distinguished by their specialized technologies and solutions that cater to various sectors. The primary beneficiaries of these advancements are industries seeking to enhance operational efficiency and capabilities through the use of drone technology.
+                          - generic [ref=f111e751]: Track Topic
+                  - link "Stonewalling 60.5K Volume +89% Growth Refusal to communicate or cooperate, occurring in contexts such as relationships, politics, and negotiations. In relationships, it involves one partner withdrawing from interaction, leading to emotional distress, while in politics and negotiations, it involves delaying or obstructing progress by avoiding questions or meaningful dialogue, often creating deadlock. This behavior can be reinforced by body language and is detrimental to effective communication and resolution. Track Topic" [ref=f111e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stonewalling-1
+                    - link "Stonewalling 60.5K Volume +89% Growth Refusal to communicate or cooperate, occurring in contexts such as relationships, politics, and negotiations. In relationships, it involves one partner withdrawing from interaction, leading to emotional distress, while in politics and negotiations, it involves delaying or obstructing progress by avoiding questions or meaningful dialogue, often creating deadlock. This behavior can be reinforced by body language and is detrimental to effective communication and resolution. Track Topic" [ref=f111e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stonewalling-1
+                      - generic [ref=f111e755]:
+                        - generic [ref=f111e756]:
+                          - generic [ref=f111e758]: Stonewalling
+                          - generic [ref=f111e761]:
+                            - generic [ref=f111e762]:
+                              - generic [ref=f111e763]: 60.5K
+                              - generic [ref=f111e764]: Volume
+                            - generic [ref=f111e765]:
+                              - generic [ref=f111e766]: +89%
+                              - generic [ref=f111e767]: Growth
+                        - generic [ref=f111e771]:
+                          - generic [ref=f111e772]: Refusal to communicate or cooperate, occurring in contexts such as relationships, politics, and negotiations. In relationships, it involves one partner withdrawing from interaction, leading to emotional distress, while in politics and negotiations, it involves delaying or obstructing progress by avoiding questions or meaningful dialogue, often creating deadlock. This behavior can be reinforced by body language and is detrimental to effective communication and resolution.
+                          - generic [ref=f111e776]: Track Topic
+                  - link "Two person table 720 Volume +50% Growth A small dining set designed to accommodate two people, typically including a table and two chairs. These sets are ideal for small spaces and are available in various styles and materials, offering both functionality and aesthetic appeal. Two person tables are particularly suited for couples, small apartments, and compact dining areas. Track Topic" [ref=f111e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/two-person-table
+                    - link "Two person table 720 Volume +50% Growth A small dining set designed to accommodate two people, typically including a table and two chairs. These sets are ideal for small spaces and are available in various styles and materials, offering both functionality and aesthetic appeal. Two person tables are particularly suited for couples, small apartments, and compact dining areas. Track Topic" [ref=f111e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/two-person-table
+                      - generic [ref=f111e780]:
+                        - generic [ref=f111e781]:
+                          - generic [ref=f111e783]: Two person table
+                          - generic [ref=f111e786]:
+                            - generic [ref=f111e787]:
+                              - generic [ref=f111e788]: "720"
+                              - generic [ref=f111e789]: Volume
+                            - generic [ref=f111e790]:
+                              - generic [ref=f111e791]: +50%
+                              - generic [ref=f111e792]: Growth
+                        - generic [ref=f111e796]:
+                          - generic [ref=f111e797]: A small dining set designed to accommodate two people, typically including a table and two chairs. These sets are ideal for small spaces and are available in various styles and materials, offering both functionality and aesthetic appeal. Two person tables are particularly suited for couples, small apartments, and compact dining areas.
+                          - generic [ref=f111e801]: Track Topic
+                  - link "Togo sofa 49.5K Volume +73% Growth A distinctive piece of furniture designed by Michel Ducaroy for Ligne Roset in 1973, known for its unique design and comfort. It features a hunk of foam generously quilted with polyester, giving it a wrinkled, crumpled appearance often compared to the wrinkles of a Shar-Pei dog or a newborn. The Togo sofa is celebrated for its ergonomic design and has become an iconic piece in modern furniture design, appealing to those who value both aesthetics and comfort in their living spaces. Track Topic" [ref=f111e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/togo-sofa
+                    - link "Togo sofa 49.5K Volume +73% Growth A distinctive piece of furniture designed by Michel Ducaroy for Ligne Roset in 1973, known for its unique design and comfort. It features a hunk of foam generously quilted with polyester, giving it a wrinkled, crumpled appearance often compared to the wrinkles of a Shar-Pei dog or a newborn. The Togo sofa is celebrated for its ergonomic design and has become an iconic piece in modern furniture design, appealing to those who value both aesthetics and comfort in their living spaces. Track Topic" [ref=f111e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/togo-sofa
+                      - generic [ref=f111e805]:
+                        - generic [ref=f111e806]:
+                          - generic [ref=f111e808]: Togo sofa
+                          - generic [ref=f111e811]:
+                            - generic [ref=f111e812]:
+                              - generic [ref=f111e813]: 49.5K
+                              - generic [ref=f111e814]: Volume
+                            - generic [ref=f111e815]:
+                              - generic [ref=f111e816]: +73%
+                              - generic [ref=f111e817]: Growth
+                        - generic [ref=f111e821]:
+                          - generic [ref=f111e822]: A distinctive piece of furniture designed by Michel Ducaroy for Ligne Roset in 1973, known for its unique design and comfort. It features a hunk of foam generously quilted with polyester, giving it a wrinkled, crumpled appearance often compared to the wrinkles of a Shar-Pei dog or a newborn. The Togo sofa is celebrated for its ergonomic design and has become an iconic piece in modern furniture design, appealing to those who value both aesthetics and comfort in their living spaces.
+                          - generic [ref=f111e826]: Track Topic
+                  - link "Pomodoro timer 550K Volume +283% Growth A time management tool designed to implement the Pomodoro Technique, which involves working in 25-minute intervals followed by short breaks. The timer helps users maintain focus and productivity by structuring work periods and breaks, thereby reducing mental fatigue. It is particularly beneficial for individuals looking to enhance their time management skills and improve work efficiency. Track Topic" [ref=f111e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pomodoro-timer
+                    - link "Pomodoro timer 550K Volume +283% Growth A time management tool designed to implement the Pomodoro Technique, which involves working in 25-minute intervals followed by short breaks. The timer helps users maintain focus and productivity by structuring work periods and breaks, thereby reducing mental fatigue. It is particularly beneficial for individuals looking to enhance their time management skills and improve work efficiency. Track Topic" [ref=f111e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pomodoro-timer
+                      - generic [ref=f111e830]:
+                        - generic [ref=f111e831]:
+                          - generic [ref=f111e833]: Pomodoro timer
+                          - generic [ref=f111e836]:
+                            - generic [ref=f111e837]:
+                              - generic [ref=f111e838]: 550K
+                              - generic [ref=f111e839]: Volume
+                            - generic [ref=f111e840]:
+                              - generic [ref=f111e841]: +283%
+                              - generic [ref=f111e842]: Growth
+                        - generic [ref=f111e846]:
+                          - generic [ref=f111e847]: A time management tool designed to implement the Pomodoro Technique, which involves working in 25-minute intervals followed by short breaks. The timer helps users maintain focus and productivity by structuring work periods and breaks, thereby reducing mental fatigue. It is particularly beneficial for individuals looking to enhance their time management skills and improve work efficiency.
+                          - generic [ref=f111e851]: Track Topic
+                  - link "Stacked jeans 49.5K Volume +150% Growth A style of jeans characterized by their extra length and tapered fit from the knee down to the ankle, resulting in excess fabric that stacks on top of itself. This design creates a unique, layered appearance that differentiates it from other jean styles, offering a modern and edgy look. Stacked jeans are particularly popular among fashion-forward individuals and those seeking a distinctive, streetwear-inspired aesthetic. Track Topic" [ref=f111e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stacked-jeans
+                    - link "Stacked jeans 49.5K Volume +150% Growth A style of jeans characterized by their extra length and tapered fit from the knee down to the ankle, resulting in excess fabric that stacks on top of itself. This design creates a unique, layered appearance that differentiates it from other jean styles, offering a modern and edgy look. Stacked jeans are particularly popular among fashion-forward individuals and those seeking a distinctive, streetwear-inspired aesthetic. Track Topic" [ref=f111e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stacked-jeans
+                      - generic [ref=f111e855]:
+                        - generic [ref=f111e856]:
+                          - generic [ref=f111e858]: Stacked jeans
+                          - generic [ref=f111e861]:
+                            - generic [ref=f111e862]:
+                              - generic [ref=f111e863]: 49.5K
+                              - generic [ref=f111e864]: Volume
+                            - generic [ref=f111e865]:
+                              - generic [ref=f111e866]: +150%
+                              - generic [ref=f111e867]: Growth
+                        - generic [ref=f111e871]:
+                          - generic [ref=f111e872]: A style of jeans characterized by their extra length and tapered fit from the knee down to the ankle, resulting in excess fabric that stacks on top of itself. This design creates a unique, layered appearance that differentiates it from other jean styles, offering a modern and edgy look. Stacked jeans are particularly popular among fashion-forward individuals and those seeking a distinctive, streetwear-inspired aesthetic.
+                          - generic [ref=f111e876]: Track Topic
+                  - link "Infinity couple Bracelet 590 Volume +2100% Growth A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other. Track Topic" [ref=f111e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/infinity-couple-bracelet
+                    - link "Infinity couple Bracelet 590 Volume +2100% Growth A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other. Track Topic" [ref=f111e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/infinity-couple-bracelet
+                      - generic [ref=f111e880]:
+                        - generic [ref=f111e881]:
+                          - generic [ref=f111e883]: Infinity couple Bracelet
+                          - generic [ref=f111e886]:
+                            - generic [ref=f111e887]:
+                              - generic [ref=f111e888]: "590"
+                              - generic [ref=f111e889]: Volume
+                            - generic [ref=f111e890]:
+                              - generic [ref=f111e891]: +2100%
+                              - generic [ref=f111e892]: Growth
+                        - generic [ref=f111e896]:
+                          - generic [ref=f111e897]: A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other.
+                          - generic [ref=f111e901]: Track Topic
+                  - link "Luggage cup holder 880 Volume +850% Growth An accessory designed to attach to the handle of a suitcase, allowing travelers to securely hold their drinks while moving through airports or other travel environments. It typically features elastic bands or other mechanisms to fit around various sizes of suitcase handles, providing convenience and freeing up the traveler's hands. This product is particularly useful for frequent travelers who need to manage multiple items while on the go. Track Topic" [ref=f111e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/luggage-cup-holder
+                    - link "Luggage cup holder 880 Volume +850% Growth An accessory designed to attach to the handle of a suitcase, allowing travelers to securely hold their drinks while moving through airports or other travel environments. It typically features elastic bands or other mechanisms to fit around various sizes of suitcase handles, providing convenience and freeing up the traveler's hands. This product is particularly useful for frequent travelers who need to manage multiple items while on the go. Track Topic" [ref=f111e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/luggage-cup-holder
+                      - generic [ref=f111e905]:
+                        - generic [ref=f111e906]:
+                          - generic [ref=f111e908]: Luggage cup holder
+                          - generic [ref=f111e911]:
+                            - generic [ref=f111e912]:
+                              - generic [ref=f111e913]: "880"
+                              - generic [ref=f111e914]: Volume
+                            - generic [ref=f111e915]:
+                              - generic [ref=f111e916]: +850%
+                              - generic [ref=f111e917]: Growth
+                        - generic [ref=f111e921]:
+                          - generic [ref=f111e922]: An accessory designed to attach to the handle of a suitcase, allowing travelers to securely hold their drinks while moving through airports or other travel environments. It typically features elastic bands or other mechanisms to fit around various sizes of suitcase handles, providing convenience and freeing up the traveler's hands. This product is particularly useful for frequent travelers who need to manage multiple items while on the go.
+                          - generic [ref=f111e926]: Track Topic
+                  - link "Online side hustles 12.1K Volume +140% Growth Online side hustles are various activities that individuals can engage in over the internet to earn extra income. These activities range from freelancing, online tutoring, and e-commerce to affiliate marketing, content creation, and virtual assistance, each offering unique opportunities to leverage specific skills and interests. Online side hustles are particularly beneficial for individuals seeking flexible work arrangements, additional income streams, or the ability to work remotely. Track Topic" [ref=f111e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/online-side-hustles
+                    - link "Online side hustles 12.1K Volume +140% Growth Online side hustles are various activities that individuals can engage in over the internet to earn extra income. These activities range from freelancing, online tutoring, and e-commerce to affiliate marketing, content creation, and virtual assistance, each offering unique opportunities to leverage specific skills and interests. Online side hustles are particularly beneficial for individuals seeking flexible work arrangements, additional income streams, or the ability to work remotely. Track Topic" [ref=f111e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/online-side-hustles
+                      - generic [ref=f111e930]:
+                        - generic [ref=f111e931]:
+                          - generic [ref=f111e933]: Online side hustles
+                          - generic [ref=f111e936]:
+                            - generic [ref=f111e937]:
+                              - generic [ref=f111e938]: 12.1K
+                              - generic [ref=f111e939]: Volume
+                            - generic [ref=f111e940]:
+                              - generic [ref=f111e941]: +140%
+                              - generic [ref=f111e942]: Growth
+                        - generic [ref=f111e946]:
+                          - generic [ref=f111e947]: Online side hustles are various activities that individuals can engage in over the internet to earn extra income. These activities range from freelancing, online tutoring, and e-commerce to affiliate marketing, content creation, and virtual assistance, each offering unique opportunities to leverage specific skills and interests. Online side hustles are particularly beneficial for individuals seeking flexible work arrangements, additional income streams, or the ability to work remotely.
+                          - generic [ref=f111e951]: Track Topic
+                  - link "Digital nomad insurance 590 Volume +5000% Growth Travel medical insurance tailored for individuals who frequently travel and work remotely from various global locations. This insurance offers coverage for medical expenses, emergencies, and other travel-related incidents while the insured is outside their home country, providing peace of mind and financial protection. Digital nomad insurance is particularly beneficial for remote workers, freelancers, and entrepreneurs who lead a location-independent lifestyle. Track Topic" [ref=f111e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/digital-nomad-insurance
+                    - link "Digital nomad insurance 590 Volume +5000% Growth Travel medical insurance tailored for individuals who frequently travel and work remotely from various global locations. This insurance offers coverage for medical expenses, emergencies, and other travel-related incidents while the insured is outside their home country, providing peace of mind and financial protection. Digital nomad insurance is particularly beneficial for remote workers, freelancers, and entrepreneurs who lead a location-independent lifestyle. Track Topic" [ref=f111e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/digital-nomad-insurance
+                      - generic [ref=f111e955]:
+                        - generic [ref=f111e956]:
+                          - generic [ref=f111e958]: Digital nomad insurance
+                          - generic [ref=f111e961]:
+                            - generic [ref=f111e962]:
+                              - generic [ref=f111e963]: "590"
+                              - generic [ref=f111e964]: Volume
+                            - generic [ref=f111e965]:
+                              - generic [ref=f111e966]: +5000%
+                              - generic [ref=f111e967]: Growth
+                        - generic [ref=f111e971]:
+                          - generic [ref=f111e972]: Travel medical insurance tailored for individuals who frequently travel and work remotely from various global locations. This insurance offers coverage for medical expenses, emergencies, and other travel-related incidents while the insured is outside their home country, providing peace of mind and financial protection. Digital nomad insurance is particularly beneficial for remote workers, freelancers, and entrepreneurs who lead a location-independent lifestyle.
+                          - generic [ref=f111e976]: Track Topic
+                  - link "Fractional COO 2.9K Volume +7700% Growth An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive. Track Topic" [ref=f111e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-coo
+                    - link "Fractional COO 2.9K Volume +7700% Growth An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive. Track Topic" [ref=f111e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-coo
+                      - generic [ref=f111e980]:
+                        - generic [ref=f111e981]:
+                          - generic [ref=f111e983]: Fractional COO
+                          - generic [ref=f111e986]:
+                            - generic [ref=f111e987]:
+                              - generic [ref=f111e988]: 2.9K
+                              - generic [ref=f111e989]: Volume
+                            - generic [ref=f111e990]:
+                              - generic [ref=f111e991]: +7700%
+                              - generic [ref=f111e992]: Growth
+                        - generic [ref=f111e996]:
+                          - generic [ref=f111e997]: An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive.
+                          - generic [ref=f111e1001]: Track Topic
+                - generic [ref=f111e1003]:
+                  - link [ref=f111e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f111e1005]
+                  - link "1" [ref=f111e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?brands=false
+                  - link "2" [ref=f111e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=2&brands=false
+                  - generic [ref=f111e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f111e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=4&brands=false
+                  - link "5" [ref=f111e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=5&brands=false
+                  - link [ref=f111e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-regular-topics-by-discovered-date?page=4&brands=false
+                    - img [ref=f111e1013]
+              - contentinfo [ref=f111e1015]:
+                - paragraph [ref=f111e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f110e39]:
+          - list "유용한 링크" [ref=f110e41]:
+            - listitem [ref=f110e42]:
+              - link "쿠키 설정" [ref=f110e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f110e44]:
+              - link "법률 정보" [ref=f110e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f110e46]:
+              - link "문의하기" [ref=f110e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f110e48] [cursor=pointer]
+        - contentinfo [ref=f110e53]:
+          - generic [ref=f110e54]:
+            - generic [ref=f110e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f110e56]
+              - paragraph [ref=f110e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f110e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f110e59]:
+              - generic [ref=f110e60]:
+                - paragraph [ref=f110e61]: Semrush
+                - list [ref=f110e62]:
+                  - listitem [ref=f110e63]:
+                    - link "Semrush One" [ref=f110e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f110e65]:
+                    - link "기능" [ref=f110e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f110e67]:
+                    - link "가격" [ref=f110e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f110e69]:
+                    - link "Semrush 비교" [ref=f110e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f110e71]:
+                    - link "성공사례" [ref=f110e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f110e73]:
+                    - link "통계 자료 및 수치" [ref=f110e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f110e75]:
+                    - link "제휴 프로그램" [ref=f110e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f110e77]:
+                - paragraph [ref=f110e78]: 추가 도구
+                - list [ref=f110e79]:
+                  - listitem [ref=f110e80]:
+                    - link "엔터프라이즈 SEO" [ref=f110e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e82]:
+                    - link "엔터프라이즈 AIO" [ref=f110e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f110e84]:
+                    - link "엔터프라이즈 SI" [ref=f110e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f110e86]:
+                    - link "Insights24" [ref=f110e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e88]:
+                    - link "Mfour" [ref=f110e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e90]:
+                    - link "App Center" [ref=f110e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e92]:
+                    - link "상위 웹사이트" [ref=f110e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e94]:
+                    - link "무료 도구" [ref=f110e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e96]:
+                    - link "Sensor" [ref=f110e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f110e98]:
+                - paragraph [ref=f110e99]: 회사
+                - list [ref=f110e100]:
+                  - listitem [ref=f110e101]:
+                    - link "회사 정보" [ref=f110e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f110e103]:
+                    - link "뉴스" [ref=f110e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f110e105]:
+                    - link "지원 가능 직무" [ref=f110e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f110e107]:
+                    - link "파트너" [ref=f110e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f110e109]:
+                    - link "Semrush Select" [ref=f110e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f110e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f110e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f110e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f110e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f110e115]:
+                    - link "문의하기" [ref=f110e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f110e117]:
+                - generic [ref=f110e118]:
+                  - paragraph [ref=f110e119]: 지원
+                  - list [ref=f110e120]:
+                    - listitem [ref=f110e121]:
+                      - link "지식 베이스" [ref=f110e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f110e123]:
+                      - link "아카데미" [ref=f110e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f110e125]:
+                      - link "Semrush API" [ref=f110e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f110e127]:
+                  - paragraph [ref=f110e128]: 업계 뉴스
+                  - list [ref=f110e129]:
+                    - listitem [ref=f110e130]:
+                      - link "Semrush 블로그" [ref=f110e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f110e132]:
+                      - link "웨비나" [ref=f110e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f110e134]:
+                      - link "앰배서더 프로그램" [ref=f110e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f110e136]:
+              - list [ref=f110e137]:
+                - listitem [ref=f110e138]:
+                  - link "Semrush linkedin" [ref=f110e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f110e140]:
+                  - link "Semrush instagram" [ref=f110e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f110e142]:
+                  - link "Semrush tiktok" [ref=f110e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f110e144]:
+                  - link "Semrush youtube" [ref=f110e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f110e146]:
+                  - link "Semrush facebook" [ref=f110e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f110e148]:
+                  - link "Semrush twitter" [ref=f110e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f110e150]:
+                - link "Adobe" [ref=f110e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f110e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f110e154]:
+              - listitem [ref=f110e155]:
+                - link "개인정보처리방침" [ref=f110e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f110e157]:
+                - link "서비스 약관" [ref=f110e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f110e159]:
+                - link "쿠키 설정" [ref=f110e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f110e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f110e164]:
+    
+  - button "Open Intercom Messenger" [ref=f110e165] [cursor=pointer]:
+    - img [ref=f110e167]
+    - generic:
+      - img

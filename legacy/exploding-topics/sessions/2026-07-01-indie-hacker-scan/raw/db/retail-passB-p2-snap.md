@@ -1,0 +1,818 @@
+- generic [active] [ref=f792e1]:
+  - generic [ref=f792e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f792e4]
+    - generic [ref=f792e5]:
+      - main [ref=f792e6]:
+        - generic [ref=f792e8]:
+          - generic [ref=f792e10]:
+            - generic [ref=f792e11]:
+              - link "Go to Semrush home" [ref=f792e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f792e13]
+              - navigation [ref=f792e15]:
+                - link "My apps" [ref=f792e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f792e18]: My apps
+                - link "Store" [ref=f792e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f792e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f792e22]:
+              - link "Exploding Topics" [ref=f792e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f792e25]: Exploding Topics
+            - generic [ref=f792e26]:
+              - link "User manual" [ref=f792e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f792e28]:
+                  - img
+                  - generic [ref=f792e29]: User manual
+              - button "Send feedback" [ref=f792e30] [cursor=pointer]:
+                - generic [ref=f792e31]:
+                  - img
+                  - generic [ref=f792e32]: Send feedback
+              - button "Open the app settings menu" [ref=f792e33] [cursor=pointer]:
+                - img [ref=f792e35]
+          - iframe [ref=f792e38]:
+            - generic [ref=f793e81]:
+              - generic [ref=f793e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f793e83]:
+                  - link [ref=f793e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f793e85]
+                  - link "Dashboard" [ref=f793e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f793e105]
+                    - generic [ref=f793e109]: Dashboard
+                  - link "Trend Tracking" [ref=f793e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f793e112]
+                    - generic [ref=f793e120]: Trend Tracking
+                  - link "Trends Database" [ref=f793e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f793e123]
+                    - generic [ref=f793e128]: Trends Database
+                    - img [ref=f793e129]
+                  - link "TikTok Insights BETA" [ref=f793e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f793e133]
+                    - generic [ref=f793e137]: TikTok Insights
+                    - generic [ref=f793e138]: BETA
+                  - link "Trend Analysis" [ref=f793e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f793e141]
+                    - generic [ref=f793e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f793e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f793e148]
+                    - generic [ref=f793e151]: Trending Startups
+                  - link "Trending Products" [ref=f793e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f793e154]
+                    - generic [ref=f793e161]: Trending Products
+                  - link "Meta Trends" [ref=f793e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f793e164]
+                    - generic [ref=f793e168]: Meta Trends
+                  - link "Reports Library" [ref=f793e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f793e171]
+                    - generic [ref=f793e178]: Reports Library
+                  - link "API Access" [ref=f793e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f793e181]
+                    - generic [ref=f793e185]: API Access
+              - generic [ref=f793e186]:
+                - generic [ref=f793e187]:
+                  - link "Database" [ref=f793e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f793e189]: /
+                  - generic [ref=f793e190]: Retail
+                - generic [ref=f793e191]:
+                  - generic [ref=f793e192]: Retail Topics
+                  - button "Export Trend Data to CSV" [ref=f793e194] [cursor=pointer]:
+                    - img [ref=f793e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f793e199]:
+                  - generic [ref=f793e200]:
+                    - generic [ref=f793e201]: Sort By
+                    - generic [ref=f793e206] [cursor=pointer]:
+                      - generic [ref=f793e207]: Discovered Date
+                      - img [ref=f793e208]
+                  - generic [ref=f793e210]:
+                    - generic [ref=f793e211]: Timeframe
+                    - generic [ref=f793e216] [cursor=pointer]:
+                      - generic [ref=f793e217]: 5 years
+                      - img [ref=f793e218]
+                  - generic [ref=f793e220]:
+                    - generic [ref=f793e221]: Growth
+                    - generic [ref=f793e226] [cursor=pointer]:
+                      - generic [ref=f793e227]: regular
+                      - img [ref=f793e228]
+                  - generic [ref=f793e230]:
+                    - generic [ref=f793e231]: Type
+                    - generic [ref=f793e236] [cursor=pointer]:
+                      - generic [ref=f793e237]: non-brands
+                      - img [ref=f793e238]
+                  - generic [ref=f793e240]:
+                    - generic [ref=f793e241]: Volatility
+                    - generic [ref=f793e246] [cursor=pointer]:
+                      - generic [ref=f793e247]: Volatile + Stable
+                      - img [ref=f793e248]
+                - generic [ref=f793e251]:
+                  - link "Infinity couple Bracelet 590 Volume +2100% Growth A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other. Track Topic" [ref=f793e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/infinity-couple-bracelet
+                    - link "Infinity couple Bracelet 590 Volume +2100% Growth A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other. Track Topic" [ref=f793e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/infinity-couple-bracelet
+                      - generic [ref=f793e255]:
+                        - generic [ref=f793e256]:
+                          - generic [ref=f793e258]: Infinity couple Bracelet
+                          - generic [ref=f793e261]:
+                            - generic [ref=f793e262]:
+                              - generic [ref=f793e263]: "590"
+                              - generic [ref=f793e264]: Volume
+                            - generic [ref=f793e265]:
+                              - generic [ref=f793e266]: +2100%
+                              - generic [ref=f793e267]: Growth
+                        - generic [ref=f793e271]:
+                          - generic [ref=f793e272]: A piece of jewelry that symbolizes eternity, everlasting love, and commitment. The design typically features a looped or twisted rope with no beginning and no end, representing the infinite nature of love and connection. This bracelet is often exchanged between couples to signify their unending bond and devotion to each other.
+                          - generic [ref=f793e276]: Track Topic
+                  - link "Luggage cup holder 880 Volume +850% Growth An accessory designed to attach to the handle of a suitcase, allowing travelers to securely hold their drinks while moving through airports or other travel environments. It typically features elastic bands or other mechanisms to fit around various sizes of suitcase handles, providing convenience and freeing up the traveler's hands. This product is particularly useful for frequent travelers who need to manage multiple items while on the go. Track Topic" [ref=f793e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/luggage-cup-holder
+                    - link "Luggage cup holder 880 Volume +850% Growth An accessory designed to attach to the handle of a suitcase, allowing travelers to securely hold their drinks while moving through airports or other travel environments. It typically features elastic bands or other mechanisms to fit around various sizes of suitcase handles, providing convenience and freeing up the traveler's hands. This product is particularly useful for frequent travelers who need to manage multiple items while on the go. Track Topic" [ref=f793e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/luggage-cup-holder
+                      - generic [ref=f793e280]:
+                        - generic [ref=f793e281]:
+                          - generic [ref=f793e283]: Luggage cup holder
+                          - generic [ref=f793e286]:
+                            - generic [ref=f793e287]:
+                              - generic [ref=f793e288]: "880"
+                              - generic [ref=f793e289]: Volume
+                            - generic [ref=f793e290]:
+                              - generic [ref=f793e291]: +850%
+                              - generic [ref=f793e292]: Growth
+                        - generic [ref=f793e296]:
+                          - generic [ref=f793e297]: An accessory designed to attach to the handle of a suitcase, allowing travelers to securely hold their drinks while moving through airports or other travel environments. It typically features elastic bands or other mechanisms to fit around various sizes of suitcase handles, providing convenience and freeing up the traveler's hands. This product is particularly useful for frequent travelers who need to manage multiple items while on the go.
+                          - generic [ref=f793e301]: Track Topic
+                  - link "Fractional COO 2.9K Volume +7700% Growth An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive. Track Topic" [ref=f793e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fractional-coo
+                    - link "Fractional COO 2.9K Volume +7700% Growth An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive. Track Topic" [ref=f793e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fractional-coo
+                      - generic [ref=f793e305]:
+                        - generic [ref=f793e306]:
+                          - generic [ref=f793e308]: Fractional COO
+                          - generic [ref=f793e311]:
+                            - generic [ref=f793e312]:
+                              - generic [ref=f793e313]: 2.9K
+                              - generic [ref=f793e314]: Volume
+                            - generic [ref=f793e315]:
+                              - generic [ref=f793e316]: +7700%
+                              - generic [ref=f793e317]: Growth
+                        - generic [ref=f793e321]:
+                          - generic [ref=f793e322]: An executive who works with a company on a part-time or contract basis to provide high-level operational leadership. Their responsibilities typically include strategic planning, process improvement, project management, and team development, offering flexibility and expertise without the commitment of a full-time hire. Fractional COOs are particularly beneficial for small to mid-sized businesses that require experienced operational guidance but do not need or cannot afford a full-time executive.
+                          - generic [ref=f793e326]: Track Topic
+                  - link "Denim shoulder bag 6.6K Volume +2700% Growth A denim shoulder bag is a type of handbag made from denim fabric, known for its casual and versatile style. These bags often come in various shapes and sizes, such as totes, crossbody bags, and hobo bags, and may feature embellishments like embroidery, patches, or studs to enhance their aesthetic appeal. Denim shoulder bags are popular among individuals seeking a durable and fashionable accessory that can be paired with a wide range of outfits for everyday use. Track Topic" [ref=f793e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/denim-shoulder-bag
+                    - link "Denim shoulder bag 6.6K Volume +2700% Growth A denim shoulder bag is a type of handbag made from denim fabric, known for its casual and versatile style. These bags often come in various shapes and sizes, such as totes, crossbody bags, and hobo bags, and may feature embellishments like embroidery, patches, or studs to enhance their aesthetic appeal. Denim shoulder bags are popular among individuals seeking a durable and fashionable accessory that can be paired with a wide range of outfits for everyday use. Track Topic" [ref=f793e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/denim-shoulder-bag
+                      - generic [ref=f793e330]:
+                        - generic [ref=f793e331]:
+                          - generic [ref=f793e333]: Denim shoulder bag
+                          - generic [ref=f793e336]:
+                            - generic [ref=f793e337]:
+                              - generic [ref=f793e338]: 6.6K
+                              - generic [ref=f793e339]: Volume
+                            - generic [ref=f793e340]:
+                              - generic [ref=f793e341]: +2700%
+                              - generic [ref=f793e342]: Growth
+                        - generic [ref=f793e346]:
+                          - generic [ref=f793e347]: A denim shoulder bag is a type of handbag made from denim fabric, known for its casual and versatile style. These bags often come in various shapes and sizes, such as totes, crossbody bags, and hobo bags, and may feature embellishments like embroidery, patches, or studs to enhance their aesthetic appeal. Denim shoulder bags are popular among individuals seeking a durable and fashionable accessory that can be paired with a wide range of outfits for everyday use.
+                          - generic [ref=f793e351]: Track Topic
+                  - link "Pickleball dress 2.4K Volume +3200% Growth Pickleball attire typically consists of comfortable athletic wear designed for ease of movement and moisture-wicking properties. Common choices include shirts, shorts, skirts, or dresses, along with appropriate court shoes to ensure safety and performance on the court. This type of clothing is suitable for both casual players and those participating in club settings, where specific dress codes may sometimes apply. Track Topic" [ref=f793e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pickleball-dress
+                    - link "Pickleball dress 2.4K Volume +3200% Growth Pickleball attire typically consists of comfortable athletic wear designed for ease of movement and moisture-wicking properties. Common choices include shirts, shorts, skirts, or dresses, along with appropriate court shoes to ensure safety and performance on the court. This type of clothing is suitable for both casual players and those participating in club settings, where specific dress codes may sometimes apply. Track Topic" [ref=f793e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pickleball-dress
+                      - generic [ref=f793e355]:
+                        - generic [ref=f793e356]:
+                          - generic [ref=f793e358]: Pickleball dress
+                          - generic [ref=f793e361]:
+                            - generic [ref=f793e362]:
+                              - generic [ref=f793e363]: 2.4K
+                              - generic [ref=f793e364]: Volume
+                            - generic [ref=f793e365]:
+                              - generic [ref=f793e366]: +3200%
+                              - generic [ref=f793e367]: Growth
+                        - generic [ref=f793e371]:
+                          - generic [ref=f793e372]: Pickleball attire typically consists of comfortable athletic wear designed for ease of movement and moisture-wicking properties. Common choices include shirts, shorts, skirts, or dresses, along with appropriate court shoes to ensure safety and performance on the court. This type of clothing is suitable for both casual players and those participating in club settings, where specific dress codes may sometimes apply.
+                          - generic [ref=f793e376]: Track Topic
+                  - link "Nettie Pickleball 170 Volume +2500% Growth A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment. Track Topic" [ref=f793e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nettie-pickleball
+                    - link "Nettie Pickleball 170 Volume +2500% Growth A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment. Track Topic" [ref=f793e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nettie-pickleball
+                      - generic [ref=f793e380]:
+                        - generic [ref=f793e381]:
+                          - generic [ref=f793e383]: Nettie Pickleball
+                          - generic [ref=f793e386]:
+                            - generic [ref=f793e387]:
+                              - generic [ref=f793e388]: "170"
+                              - generic [ref=f793e389]: Volume
+                            - generic [ref=f793e390]:
+                              - generic [ref=f793e391]: +2500%
+                              - generic [ref=f793e392]: Growth
+                        - generic [ref=f793e396]:
+                          - generic [ref=f793e397]: A company dedicated to enhancing the pickleball experience through great design, joy, and community engagement. Nettie Pickleball differentiates itself by focusing on creating high-quality, aesthetically pleasing equipment and fostering a sense of community among players. The target demographic includes pickleball enthusiasts of all skill levels who value both performance and design in their sports equipment.
+                          - generic [ref=f793e401]: Track Topic
+                  - link "Dog ear cleaner 49.5K Volume +32% Growth A solution specifically designed to clean a dog's ears, helping to dislodge and dissolve debris, wax, and buildup within the ear canal. Regular use of this product can prevent ear infections and maintain ear health by breaking down debris, which can then be wiped away with a cotton ball or soft cloth. Dog ear cleaners are particularly beneficial for pet owners looking to ensure the hygiene and health of their dogs' ears. Track Topic" [ref=f793e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dog-ear-cleaner
+                    - link "Dog ear cleaner 49.5K Volume +32% Growth A solution specifically designed to clean a dog's ears, helping to dislodge and dissolve debris, wax, and buildup within the ear canal. Regular use of this product can prevent ear infections and maintain ear health by breaking down debris, which can then be wiped away with a cotton ball or soft cloth. Dog ear cleaners are particularly beneficial for pet owners looking to ensure the hygiene and health of their dogs' ears. Track Topic" [ref=f793e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dog-ear-cleaner
+                      - generic [ref=f793e405]:
+                        - generic [ref=f793e406]:
+                          - generic [ref=f793e408]: Dog ear cleaner
+                          - generic [ref=f793e411]:
+                            - generic [ref=f793e412]:
+                              - generic [ref=f793e413]: 49.5K
+                              - generic [ref=f793e414]: Volume
+                            - generic [ref=f793e415]:
+                              - generic [ref=f793e416]: +32%
+                              - generic [ref=f793e417]: Growth
+                        - generic [ref=f793e421]:
+                          - generic [ref=f793e422]: A solution specifically designed to clean a dog's ears, helping to dislodge and dissolve debris, wax, and buildup within the ear canal. Regular use of this product can prevent ear infections and maintain ear health by breaking down debris, which can then be wiped away with a cotton ball or soft cloth. Dog ear cleaners are particularly beneficial for pet owners looking to ensure the hygiene and health of their dogs' ears.
+                          - generic [ref=f793e426]: Track Topic
+                  - link "Skincare ingredient checker 14.8K Volume +92% Growth Tool designed to help users analyze the ingredient lists of skincare products by providing science-based explanations of each component. This tool aids in understanding the benefits and potential risks associated with each ingredient, thereby enabling informed decisions about skincare routines. It is particularly useful for individuals who are conscious about the ingredients in their skincare products and seek to avoid harmful substances. Track Topic" [ref=f793e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/skincare-ingredient-checker
+                    - link "Skincare ingredient checker 14.8K Volume +92% Growth Tool designed to help users analyze the ingredient lists of skincare products by providing science-based explanations of each component. This tool aids in understanding the benefits and potential risks associated with each ingredient, thereby enabling informed decisions about skincare routines. It is particularly useful for individuals who are conscious about the ingredients in their skincare products and seek to avoid harmful substances. Track Topic" [ref=f793e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/skincare-ingredient-checker
+                      - generic [ref=f793e430]:
+                        - generic [ref=f793e431]:
+                          - generic [ref=f793e433]: Skincare ingredient checker
+                          - generic [ref=f793e436]:
+                            - generic [ref=f793e437]:
+                              - generic [ref=f793e438]: 14.8K
+                              - generic [ref=f793e439]: Volume
+                            - generic [ref=f793e440]:
+                              - generic [ref=f793e441]: +92%
+                              - generic [ref=f793e442]: Growth
+                        - generic [ref=f793e446]:
+                          - generic [ref=f793e447]: Tool designed to help users analyze the ingredient lists of skincare products by providing science-based explanations of each component. This tool aids in understanding the benefits and potential risks associated with each ingredient, thereby enabling informed decisions about skincare routines. It is particularly useful for individuals who are conscious about the ingredients in their skincare products and seek to avoid harmful substances.
+                          - generic [ref=f793e451]: Track Topic
+                  - link "Op shop 165K Volume +65% Growth A term commonly used in Australia and New Zealand to refer to thrift stores or charity shops that sell second-hand goods such as clothing, furniture, and household items. These shops offer affordable prices and unique items, with proceeds typically supporting charitable causes or community services. Op shops are popular among individuals looking for budget-friendly shopping options and those interested in promoting recycling and reducing waste. Track Topic" [ref=f793e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/op-shop
+                    - link "Op shop 165K Volume +65% Growth A term commonly used in Australia and New Zealand to refer to thrift stores or charity shops that sell second-hand goods such as clothing, furniture, and household items. These shops offer affordable prices and unique items, with proceeds typically supporting charitable causes or community services. Op shops are popular among individuals looking for budget-friendly shopping options and those interested in promoting recycling and reducing waste. Track Topic" [ref=f793e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/op-shop
+                      - generic [ref=f793e455]:
+                        - generic [ref=f793e456]:
+                          - generic [ref=f793e458]: Op shop
+                          - generic [ref=f793e461]:
+                            - generic [ref=f793e462]:
+                              - generic [ref=f793e463]: 165K
+                              - generic [ref=f793e464]: Volume
+                            - generic [ref=f793e465]:
+                              - generic [ref=f793e466]: +65%
+                              - generic [ref=f793e467]: Growth
+                        - generic [ref=f793e471]:
+                          - generic [ref=f793e472]: A term commonly used in Australia and New Zealand to refer to thrift stores or charity shops that sell second-hand goods such as clothing, furniture, and household items. These shops offer affordable prices and unique items, with proceeds typically supporting charitable causes or community services. Op shops are popular among individuals looking for budget-friendly shopping options and those interested in promoting recycling and reducing waste.
+                          - generic [ref=f793e476]: Track Topic
+                  - link "Laptop for ai 590 Volume +3800% Growth Laptops designed for AI work are equipped with powerful processors, high RAM capacity, and advanced GPUs to handle intensive computational tasks. These features enable efficient processing of large datasets, running complex algorithms, and training machine learning models, which are essential for AI development and research. Such laptops are primarily targeted at data scientists, AI researchers, and professionals in fields requiring high-performance computing capabilities. Track Topic" [ref=f793e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/laptop-for-ai
+                    - link "Laptop for ai 590 Volume +3800% Growth Laptops designed for AI work are equipped with powerful processors, high RAM capacity, and advanced GPUs to handle intensive computational tasks. These features enable efficient processing of large datasets, running complex algorithms, and training machine learning models, which are essential for AI development and research. Such laptops are primarily targeted at data scientists, AI researchers, and professionals in fields requiring high-performance computing capabilities. Track Topic" [ref=f793e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/laptop-for-ai
+                      - generic [ref=f793e480]:
+                        - generic [ref=f793e481]:
+                          - generic [ref=f793e483]: Laptop for ai
+                          - generic [ref=f793e486]:
+                            - generic [ref=f793e487]:
+                              - generic [ref=f793e488]: "590"
+                              - generic [ref=f793e489]: Volume
+                            - generic [ref=f793e490]:
+                              - generic [ref=f793e491]: +3800%
+                              - generic [ref=f793e492]: Growth
+                        - generic [ref=f793e496]:
+                          - generic [ref=f793e497]: Laptops designed for AI work are equipped with powerful processors, high RAM capacity, and advanced GPUs to handle intensive computational tasks. These features enable efficient processing of large datasets, running complex algorithms, and training machine learning models, which are essential for AI development and research. Such laptops are primarily targeted at data scientists, AI researchers, and professionals in fields requiring high-performance computing capabilities.
+                          - generic [ref=f793e501]: Track Topic
+                  - link "Glycolipid Cream Cleanser 1.3K Volume +3800% Growth Facial cleanser designed to gently cleanse the skin using glycolipids, which are known for their mild and effective cleansing properties. This product stands out due to its affordability and high customer satisfaction, as evidenced by its 4.3 out of 5-star rating based on 2000 reviews. It is particularly suitable for individuals seeking a gentle yet effective facial cleanser at a reasonable price point. Track Topic" [ref=f793e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/glycolipid-cream-cleanser
+                    - link "Glycolipid Cream Cleanser 1.3K Volume +3800% Growth Facial cleanser designed to gently cleanse the skin using glycolipids, which are known for their mild and effective cleansing properties. This product stands out due to its affordability and high customer satisfaction, as evidenced by its 4.3 out of 5-star rating based on 2000 reviews. It is particularly suitable for individuals seeking a gentle yet effective facial cleanser at a reasonable price point. Track Topic" [ref=f793e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/glycolipid-cream-cleanser
+                      - generic [ref=f793e505]:
+                        - generic [ref=f793e506]:
+                          - generic [ref=f793e508]: Glycolipid Cream Cleanser
+                          - generic [ref=f793e511]:
+                            - generic [ref=f793e512]:
+                              - generic [ref=f793e513]: 1.3K
+                              - generic [ref=f793e514]: Volume
+                            - generic [ref=f793e515]:
+                              - generic [ref=f793e516]: +3800%
+                              - generic [ref=f793e517]: Growth
+                        - generic [ref=f793e521]:
+                          - generic [ref=f793e522]: Facial cleanser designed to gently cleanse the skin using glycolipids, which are known for their mild and effective cleansing properties. This product stands out due to its affordability and high customer satisfaction, as evidenced by its 4.3 out of 5-star rating based on 2000 reviews. It is particularly suitable for individuals seeking a gentle yet effective facial cleanser at a reasonable price point.
+                          - generic [ref=f793e526]: Track Topic
+                  - link "Baby Bottle Warmer 22.2K Volume +130% Growth A device used to heat a baby's milk or formula to the appropriate temperature for feeding. These devices are designed to warm the bottle evenly and safely, avoiding hot spots that can occur with microwave heating, and often come with features such as temperature control, automatic shut-off, and compatibility with various bottle sizes and types. Baby bottle warmers are primarily targeted at parents and caregivers seeking a convenient and safe method to prepare baby bottles for feeding. Track Topic" [ref=f793e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/baby-bottle-warmer
+                    - link "Baby Bottle Warmer 22.2K Volume +130% Growth A device used to heat a baby's milk or formula to the appropriate temperature for feeding. These devices are designed to warm the bottle evenly and safely, avoiding hot spots that can occur with microwave heating, and often come with features such as temperature control, automatic shut-off, and compatibility with various bottle sizes and types. Baby bottle warmers are primarily targeted at parents and caregivers seeking a convenient and safe method to prepare baby bottles for feeding. Track Topic" [ref=f793e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/baby-bottle-warmer
+                      - generic [ref=f793e530]:
+                        - generic [ref=f793e531]:
+                          - generic [ref=f793e533]: Baby Bottle Warmer
+                          - generic [ref=f793e536]:
+                            - generic [ref=f793e537]:
+                              - generic [ref=f793e538]: 22.2K
+                              - generic [ref=f793e539]: Volume
+                            - generic [ref=f793e540]:
+                              - generic [ref=f793e541]: +130%
+                              - generic [ref=f793e542]: Growth
+                        - generic [ref=f793e546]:
+                          - generic [ref=f793e547]: A device used to heat a baby's milk or formula to the appropriate temperature for feeding. These devices are designed to warm the bottle evenly and safely, avoiding hot spots that can occur with microwave heating, and often come with features such as temperature control, automatic shut-off, and compatibility with various bottle sizes and types. Baby bottle warmers are primarily targeted at parents and caregivers seeking a convenient and safe method to prepare baby bottles for feeding.
+                          - generic [ref=f793e551]: Track Topic
+                  - link "Lucky Clover Necklace 480 Volume +2100% Growth A popular jewelry item often marketed as a lucky charm, available in various designs and materials. These necklaces typically feature a four-leaf clover motif, which is traditionally associated with good luck, and are made from materials such as white gold, 18K gold plated stainless steel, and gold. The target demographic includes individuals seeking stylish accessories with a symbolic meaning of good fortune. Track Topic" [ref=f793e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lucky-clover-necklace
+                    - link "Lucky Clover Necklace 480 Volume +2100% Growth A popular jewelry item often marketed as a lucky charm, available in various designs and materials. These necklaces typically feature a four-leaf clover motif, which is traditionally associated with good luck, and are made from materials such as white gold, 18K gold plated stainless steel, and gold. The target demographic includes individuals seeking stylish accessories with a symbolic meaning of good fortune. Track Topic" [ref=f793e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lucky-clover-necklace
+                      - generic [ref=f793e555]:
+                        - generic [ref=f793e556]:
+                          - generic [ref=f793e558]: Lucky Clover Necklace
+                          - generic [ref=f793e561]:
+                            - generic [ref=f793e562]:
+                              - generic [ref=f793e563]: "480"
+                              - generic [ref=f793e564]: Volume
+                            - generic [ref=f793e565]:
+                              - generic [ref=f793e566]: +2100%
+                              - generic [ref=f793e567]: Growth
+                        - generic [ref=f793e571]:
+                          - generic [ref=f793e572]: A popular jewelry item often marketed as a lucky charm, available in various designs and materials. These necklaces typically feature a four-leaf clover motif, which is traditionally associated with good luck, and are made from materials such as white gold, 18K gold plated stainless steel, and gold. The target demographic includes individuals seeking stylish accessories with a symbolic meaning of good fortune.
+                          - generic [ref=f793e576]: Track Topic
+                  - link "Tattoo stencil printer 14.8K Volume +150% Growth A specialized device used in the tattoo industry to create stencils from digital designs. These stencils are transferred onto the skin to guide the tattoo artist in creating precise and detailed tattoos, ensuring accuracy and consistency. Tattoo stencil printers are primarily used by professional tattoo artists who require efficiency and precision in replicating intricate designs. Track Topic" [ref=f793e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tattoo-stencil-printer
+                    - link "Tattoo stencil printer 14.8K Volume +150% Growth A specialized device used in the tattoo industry to create stencils from digital designs. These stencils are transferred onto the skin to guide the tattoo artist in creating precise and detailed tattoos, ensuring accuracy and consistency. Tattoo stencil printers are primarily used by professional tattoo artists who require efficiency and precision in replicating intricate designs. Track Topic" [ref=f793e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tattoo-stencil-printer
+                      - generic [ref=f793e580]:
+                        - generic [ref=f793e581]:
+                          - generic [ref=f793e583]: Tattoo stencil printer
+                          - generic [ref=f793e586]:
+                            - generic [ref=f793e587]:
+                              - generic [ref=f793e588]: 14.8K
+                              - generic [ref=f793e589]: Volume
+                            - generic [ref=f793e590]:
+                              - generic [ref=f793e591]: +150%
+                              - generic [ref=f793e592]: Growth
+                        - generic [ref=f793e596]:
+                          - generic [ref=f793e597]: A specialized device used in the tattoo industry to create stencils from digital designs. These stencils are transferred onto the skin to guide the tattoo artist in creating precise and detailed tattoos, ensuring accuracy and consistency. Tattoo stencil printers are primarily used by professional tattoo artists who require efficiency and precision in replicating intricate designs.
+                          - generic [ref=f793e601]: Track Topic
+                  - link "Graco Baby 40K Volume +13% Growth A reputable brand offering a wide range of baby products including car seats, strollers, high chairs, and playards. Known for its focus on safety, quality, and innovation, Graco Baby differentiates itself by providing reliable and user-friendly products that meet stringent safety standards. The brand primarily targets parents and caregivers seeking dependable and high-quality baby gear to ensure the safety and comfort of their children. Track Topic" [ref=f793e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/graco-baby
+                    - link "Graco Baby 40K Volume +13% Growth A reputable brand offering a wide range of baby products including car seats, strollers, high chairs, and playards. Known for its focus on safety, quality, and innovation, Graco Baby differentiates itself by providing reliable and user-friendly products that meet stringent safety standards. The brand primarily targets parents and caregivers seeking dependable and high-quality baby gear to ensure the safety and comfort of their children. Track Topic" [ref=f793e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/graco-baby
+                      - generic [ref=f793e605]:
+                        - generic [ref=f793e606]:
+                          - generic [ref=f793e608]: Graco Baby
+                          - generic [ref=f793e611]:
+                            - generic [ref=f793e612]:
+                              - generic [ref=f793e613]: 40K
+                              - generic [ref=f793e614]: Volume
+                            - generic [ref=f793e615]:
+                              - generic [ref=f793e616]: +13%
+                              - generic [ref=f793e617]: Growth
+                        - generic [ref=f793e621]:
+                          - generic [ref=f793e622]: A reputable brand offering a wide range of baby products including car seats, strollers, high chairs, and playards. Known for its focus on safety, quality, and innovation, Graco Baby differentiates itself by providing reliable and user-friendly products that meet stringent safety standards. The brand primarily targets parents and caregivers seeking dependable and high-quality baby gear to ensure the safety and comfort of their children.
+                          - generic [ref=f793e626]: Track Topic
+                  - link "Egg Weights 8.1K Volume +100% Growth Fitness equipment designed to enhance workouts by adding resistance. These small, handheld weights are used in activities like shadow boxing, running, and other exercises to increase intensity and effectiveness, featuring a dense material and ergonomic shape for a natural grip. Egg Weights are popular among athletes and fitness enthusiasts seeking to improve strength, endurance, and overall fitness. Track Topic" [ref=f793e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/egg-weights
+                    - link "Egg Weights 8.1K Volume +100% Growth Fitness equipment designed to enhance workouts by adding resistance. These small, handheld weights are used in activities like shadow boxing, running, and other exercises to increase intensity and effectiveness, featuring a dense material and ergonomic shape for a natural grip. Egg Weights are popular among athletes and fitness enthusiasts seeking to improve strength, endurance, and overall fitness. Track Topic" [ref=f793e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/egg-weights
+                      - generic [ref=f793e630]:
+                        - generic [ref=f793e631]:
+                          - generic [ref=f793e633]: Egg Weights
+                          - generic [ref=f793e636]:
+                            - generic [ref=f793e637]:
+                              - generic [ref=f793e638]: 8.1K
+                              - generic [ref=f793e639]: Volume
+                            - generic [ref=f793e640]:
+                              - generic [ref=f793e641]: +100%
+                              - generic [ref=f793e642]: Growth
+                        - generic [ref=f793e646]:
+                          - generic [ref=f793e647]: Fitness equipment designed to enhance workouts by adding resistance. These small, handheld weights are used in activities like shadow boxing, running, and other exercises to increase intensity and effectiveness, featuring a dense material and ergonomic shape for a natural grip. Egg Weights are popular among athletes and fitness enthusiasts seeking to improve strength, endurance, and overall fitness.
+                          - generic [ref=f793e651]: Track Topic
+                  - link "Sincerely Jules 18.1K Volume +50% Growth Fashion and lifestyle blog started by Julie Sariñana in February 2009. It has grown into a leading source for style inspiration, featuring fashion tips, styling advice, and lifestyle content, distinguishing itself through Julie's unique and influential perspective. The blog primarily targets fashion enthusiasts and individuals seeking style and lifestyle inspiration. Track Topic" [ref=f793e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sincerely-jules
+                    - link "Sincerely Jules 18.1K Volume +50% Growth Fashion and lifestyle blog started by Julie Sariñana in February 2009. It has grown into a leading source for style inspiration, featuring fashion tips, styling advice, and lifestyle content, distinguishing itself through Julie's unique and influential perspective. The blog primarily targets fashion enthusiasts and individuals seeking style and lifestyle inspiration. Track Topic" [ref=f793e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sincerely-jules
+                      - generic [ref=f793e655]:
+                        - generic [ref=f793e656]:
+                          - generic [ref=f793e658]: Sincerely Jules
+                          - generic [ref=f793e661]:
+                            - generic [ref=f793e662]:
+                              - generic [ref=f793e663]: 18.1K
+                              - generic [ref=f793e664]: Volume
+                            - generic [ref=f793e665]:
+                              - generic [ref=f793e666]: +50%
+                              - generic [ref=f793e667]: Growth
+                        - generic [ref=f793e671]:
+                          - generic [ref=f793e672]: Fashion and lifestyle blog started by Julie Sariñana in February 2009. It has grown into a leading source for style inspiration, featuring fashion tips, styling advice, and lifestyle content, distinguishing itself through Julie's unique and influential perspective. The blog primarily targets fashion enthusiasts and individuals seeking style and lifestyle inspiration.
+                          - generic [ref=f793e676]: Track Topic
+                  - link "Pickleball accessories 4.4K Volume +3300% Growth Pickleball accessories encompass a variety of items designed to enhance the playing experience and provide convenience for players. These accessories include visors, gloves, funny T-shirts, cute paddles, bags, and paddle covers, each serving a specific purpose such as protection, comfort, or style. Pickleball accessories are primarily targeted at pickleball enthusiasts looking to improve their game, express their personality, and ensure their equipment is well-maintained. Track Topic" [ref=f793e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pickleball-accessories
+                    - link "Pickleball accessories 4.4K Volume +3300% Growth Pickleball accessories encompass a variety of items designed to enhance the playing experience and provide convenience for players. These accessories include visors, gloves, funny T-shirts, cute paddles, bags, and paddle covers, each serving a specific purpose such as protection, comfort, or style. Pickleball accessories are primarily targeted at pickleball enthusiasts looking to improve their game, express their personality, and ensure their equipment is well-maintained. Track Topic" [ref=f793e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pickleball-accessories
+                      - generic [ref=f793e680]:
+                        - generic [ref=f793e681]:
+                          - generic [ref=f793e683]: Pickleball accessories
+                          - generic [ref=f793e686]:
+                            - generic [ref=f793e687]:
+                              - generic [ref=f793e688]: 4.4K
+                              - generic [ref=f793e689]: Volume
+                            - generic [ref=f793e690]:
+                              - generic [ref=f793e691]: +3300%
+                              - generic [ref=f793e692]: Growth
+                        - generic [ref=f793e696]:
+                          - generic [ref=f793e697]: Pickleball accessories encompass a variety of items designed to enhance the playing experience and provide convenience for players. These accessories include visors, gloves, funny T-shirts, cute paddles, bags, and paddle covers, each serving a specific purpose such as protection, comfort, or style. Pickleball accessories are primarily targeted at pickleball enthusiasts looking to improve their game, express their personality, and ensure their equipment is well-maintained.
+                          - generic [ref=f793e701]: Track Topic
+                  - link "Competitive strategy 4.4K Volume +161% Growth Competitive strategy refers to a company's long-term plan to gain a competitive advantage over its industry rivals. It involves analyzing the market environment, identifying the company's strengths and weaknesses, and leveraging these insights to outperform competitors. This strategy is essential for businesses aiming to achieve and sustain a superior market position. Track Topic" [ref=f793e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/competitive-strategy
+                    - link "Competitive strategy 4.4K Volume +161% Growth Competitive strategy refers to a company's long-term plan to gain a competitive advantage over its industry rivals. It involves analyzing the market environment, identifying the company's strengths and weaknesses, and leveraging these insights to outperform competitors. This strategy is essential for businesses aiming to achieve and sustain a superior market position. Track Topic" [ref=f793e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/competitive-strategy
+                      - generic [ref=f793e705]:
+                        - generic [ref=f793e706]:
+                          - generic [ref=f793e708]: Competitive strategy
+                          - generic [ref=f793e711]:
+                            - generic [ref=f793e712]:
+                              - generic [ref=f793e713]: 4.4K
+                              - generic [ref=f793e714]: Volume
+                            - generic [ref=f793e715]:
+                              - generic [ref=f793e716]: +161%
+                              - generic [ref=f793e717]: Growth
+                        - generic [ref=f793e721]:
+                          - generic [ref=f793e722]: Competitive strategy refers to a company's long-term plan to gain a competitive advantage over its industry rivals. It involves analyzing the market environment, identifying the company's strengths and weaknesses, and leveraging these insights to outperform competitors. This strategy is essential for businesses aiming to achieve and sustain a superior market position.
+                          - generic [ref=f793e726]: Track Topic
+                  - link "Compression Gloves 22.2K Volume +105% Growth Specialized gloves designed to provide support and relief for individuals suffering from conditions such as arthritis, carpal tunnel syndrome, and other hand-related ailments. They work by applying gentle pressure to the hands, which can help reduce swelling, improve circulation, and alleviate pain, and are often made from materials like spandex, nylon, or a blend of both. These gloves are particularly beneficial for individuals with chronic hand pain or those seeking to improve hand function. Track Topic" [ref=f793e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/compression-gloves
+                    - link "Compression Gloves 22.2K Volume +105% Growth Specialized gloves designed to provide support and relief for individuals suffering from conditions such as arthritis, carpal tunnel syndrome, and other hand-related ailments. They work by applying gentle pressure to the hands, which can help reduce swelling, improve circulation, and alleviate pain, and are often made from materials like spandex, nylon, or a blend of both. These gloves are particularly beneficial for individuals with chronic hand pain or those seeking to improve hand function. Track Topic" [ref=f793e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/compression-gloves
+                      - generic [ref=f793e730]:
+                        - generic [ref=f793e731]:
+                          - generic [ref=f793e733]: Compression Gloves
+                          - generic [ref=f793e736]:
+                            - generic [ref=f793e737]:
+                              - generic [ref=f793e738]: 22.2K
+                              - generic [ref=f793e739]: Volume
+                            - generic [ref=f793e740]:
+                              - generic [ref=f793e741]: +105%
+                              - generic [ref=f793e742]: Growth
+                        - generic [ref=f793e746]:
+                          - generic [ref=f793e747]: Specialized gloves designed to provide support and relief for individuals suffering from conditions such as arthritis, carpal tunnel syndrome, and other hand-related ailments. They work by applying gentle pressure to the hands, which can help reduce swelling, improve circulation, and alleviate pain, and are often made from materials like spandex, nylon, or a blend of both. These gloves are particularly beneficial for individuals with chronic hand pain or those seeking to improve hand function.
+                          - generic [ref=f793e751]: Track Topic
+                  - link "Sling Baby Carrier 9.3K Volume +141% Growth A baby carrier that allows parents to carry their baby close to their body while keeping their hands free. It is designed to be practical and safe when used correctly, providing convenience and comfort for both the parent and the baby. The Sling Baby Carrier is particularly beneficial for parents who need to multitask while keeping their baby secure and comfortable. Track Topic" [ref=f793e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sling-baby-carrier
+                    - link "Sling Baby Carrier 9.3K Volume +141% Growth A baby carrier that allows parents to carry their baby close to their body while keeping their hands free. It is designed to be practical and safe when used correctly, providing convenience and comfort for both the parent and the baby. The Sling Baby Carrier is particularly beneficial for parents who need to multitask while keeping their baby secure and comfortable. Track Topic" [ref=f793e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sling-baby-carrier
+                      - generic [ref=f793e755]:
+                        - generic [ref=f793e756]:
+                          - generic [ref=f793e758]: Sling Baby Carrier
+                          - generic [ref=f793e761]:
+                            - generic [ref=f793e762]:
+                              - generic [ref=f793e763]: 9.3K
+                              - generic [ref=f793e764]: Volume
+                            - generic [ref=f793e765]:
+                              - generic [ref=f793e766]: +141%
+                              - generic [ref=f793e767]: Growth
+                        - generic [ref=f793e771]:
+                          - generic [ref=f793e772]: A baby carrier that allows parents to carry their baby close to their body while keeping their hands free. It is designed to be practical and safe when used correctly, providing convenience and comfort for both the parent and the baby. The Sling Baby Carrier is particularly beneficial for parents who need to multitask while keeping their baby secure and comfortable.
+                          - generic [ref=f793e776]: Track Topic
+                  - link "Elemis 135K Volume +16% Growth Skincare brand established in 1989 in London, known for its focus on natural ingredients and innovative formulations. Elemis differentiates itself by combining cutting-edge science with the power of nature to create high-performance skincare products, including anti-aging creams, cleansers, and serums. The brand primarily targets individuals seeking premium, effective skincare solutions that emphasize natural and sustainable ingredients. Track Topic" [ref=f793e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/elemis
+                    - link "Elemis 135K Volume +16% Growth Skincare brand established in 1989 in London, known for its focus on natural ingredients and innovative formulations. Elemis differentiates itself by combining cutting-edge science with the power of nature to create high-performance skincare products, including anti-aging creams, cleansers, and serums. The brand primarily targets individuals seeking premium, effective skincare solutions that emphasize natural and sustainable ingredients. Track Topic" [ref=f793e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/elemis
+                      - generic [ref=f793e780]:
+                        - generic [ref=f793e781]:
+                          - generic [ref=f793e783]: Elemis
+                          - generic [ref=f793e786]:
+                            - generic [ref=f793e787]:
+                              - generic [ref=f793e788]: 135K
+                              - generic [ref=f793e789]: Volume
+                            - generic [ref=f793e790]:
+                              - generic [ref=f793e791]: +16%
+                              - generic [ref=f793e792]: Growth
+                        - generic [ref=f793e796]:
+                          - generic [ref=f793e797]: Skincare brand established in 1989 in London, known for its focus on natural ingredients and innovative formulations. Elemis differentiates itself by combining cutting-edge science with the power of nature to create high-performance skincare products, including anti-aging creams, cleansers, and serums. The brand primarily targets individuals seeking premium, effective skincare solutions that emphasize natural and sustainable ingredients.
+                          - generic [ref=f793e801]: Track Topic
+                  - link "Milk Thistle 450K Volume +51% Growth A plant known for its medicinal properties, particularly in supporting liver health. It contains silymarin, which has antioxidant, antiviral, and anti-inflammatory effects, making it valuable for treating liver conditions, improving digestive health, managing diabetes, and potentially supporting skin health and cancer treatment. Milk Thistle is primarily used by individuals seeking natural remedies for liver support and overall health improvement. Track Topic" [ref=f793e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/milk-thistle
+                    - link "Milk Thistle 450K Volume +51% Growth A plant known for its medicinal properties, particularly in supporting liver health. It contains silymarin, which has antioxidant, antiviral, and anti-inflammatory effects, making it valuable for treating liver conditions, improving digestive health, managing diabetes, and potentially supporting skin health and cancer treatment. Milk Thistle is primarily used by individuals seeking natural remedies for liver support and overall health improvement. Track Topic" [ref=f793e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/milk-thistle
+                      - generic [ref=f793e805]:
+                        - generic [ref=f793e806]:
+                          - generic [ref=f793e808]: Milk Thistle
+                          - generic [ref=f793e811]:
+                            - generic [ref=f793e812]:
+                              - generic [ref=f793e813]: 450K
+                              - generic [ref=f793e814]: Volume
+                            - generic [ref=f793e815]:
+                              - generic [ref=f793e816]: +51%
+                              - generic [ref=f793e817]: Growth
+                        - generic [ref=f793e821]:
+                          - generic [ref=f793e822]: A plant known for its medicinal properties, particularly in supporting liver health. It contains silymarin, which has antioxidant, antiviral, and anti-inflammatory effects, making it valuable for treating liver conditions, improving digestive health, managing diabetes, and potentially supporting skin health and cancer treatment. Milk Thistle is primarily used by individuals seeking natural remedies for liver support and overall health improvement.
+                          - generic [ref=f793e826]: Track Topic
+                  - link "Ovulation Test Strip 40.5K Volume +89% Growth A diagnostic tool used at home to identify a woman's most fertile days by detecting the surge in luteinizing hormone (LH) that occurs before ovulation. These strips provide a simple and cost-effective method for women to predict ovulation, aiding in family planning and conception efforts. Ovulation test strips are particularly useful for women trying to conceive, as they help pinpoint the optimal time for fertilization. Track Topic" [ref=f793e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ovulation-test-strip
+                    - link "Ovulation Test Strip 40.5K Volume +89% Growth A diagnostic tool used at home to identify a woman's most fertile days by detecting the surge in luteinizing hormone (LH) that occurs before ovulation. These strips provide a simple and cost-effective method for women to predict ovulation, aiding in family planning and conception efforts. Ovulation test strips are particularly useful for women trying to conceive, as they help pinpoint the optimal time for fertilization. Track Topic" [ref=f793e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ovulation-test-strip
+                      - generic [ref=f793e830]:
+                        - generic [ref=f793e831]:
+                          - generic [ref=f793e833]: Ovulation Test Strip
+                          - generic [ref=f793e836]:
+                            - generic [ref=f793e837]:
+                              - generic [ref=f793e838]: 40.5K
+                              - generic [ref=f793e839]: Volume
+                            - generic [ref=f793e840]:
+                              - generic [ref=f793e841]: +89%
+                              - generic [ref=f793e842]: Growth
+                        - generic [ref=f793e846]:
+                          - generic [ref=f793e847]: A diagnostic tool used at home to identify a woman's most fertile days by detecting the surge in luteinizing hormone (LH) that occurs before ovulation. These strips provide a simple and cost-effective method for women to predict ovulation, aiding in family planning and conception efforts. Ovulation test strips are particularly useful for women trying to conceive, as they help pinpoint the optimal time for fertilization.
+                          - generic [ref=f793e851]: Track Topic
+                  - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f793e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                    - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f793e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                      - generic [ref=f793e855]:
+                        - generic [ref=f793e856]:
+                          - generic [ref=f793e858]: Mini inkless printer
+                          - generic [ref=f793e861]:
+                            - generic [ref=f793e862]:
+                              - generic [ref=f793e863]: "170"
+                              - generic [ref=f793e864]: Volume
+                            - generic [ref=f793e865]:
+                              - generic [ref=f793e866]: +2000%
+                              - generic [ref=f793e867]: Growth
+                        - generic [ref=f793e871]:
+                          - generic [ref=f793e872]: Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners.
+                          - generic [ref=f793e876]: Track Topic
+                  - link "Protein shake 550K Volume +122% Growth Dietary supplements used to increase protein intake, commonly consumed by athletes, bodybuilders, and individuals aiming to gain muscle mass or lose weight. These shakes can be made from various protein sources, including whey, casein, soy, and plant-based proteins, and are available in forms such as powders, ready-to-drink beverages, and protein bars. They are often used before or after workouts for muscle recovery and growth, or as meal replacements to meet daily protein requirements. Track Topic" [ref=f793e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/protein-shake
+                    - link "Protein shake 550K Volume +122% Growth Dietary supplements used to increase protein intake, commonly consumed by athletes, bodybuilders, and individuals aiming to gain muscle mass or lose weight. These shakes can be made from various protein sources, including whey, casein, soy, and plant-based proteins, and are available in forms such as powders, ready-to-drink beverages, and protein bars. They are often used before or after workouts for muscle recovery and growth, or as meal replacements to meet daily protein requirements. Track Topic" [ref=f793e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/protein-shake
+                      - generic [ref=f793e880]:
+                        - generic [ref=f793e881]:
+                          - generic [ref=f793e883]: Protein shake
+                          - generic [ref=f793e886]:
+                            - generic [ref=f793e887]:
+                              - generic [ref=f793e888]: 550K
+                              - generic [ref=f793e889]: Volume
+                            - generic [ref=f793e890]:
+                              - generic [ref=f793e891]: +122%
+                              - generic [ref=f793e892]: Growth
+                        - generic [ref=f793e896]:
+                          - generic [ref=f793e897]: Dietary supplements used to increase protein intake, commonly consumed by athletes, bodybuilders, and individuals aiming to gain muscle mass or lose weight. These shakes can be made from various protein sources, including whey, casein, soy, and plant-based proteins, and are available in forms such as powders, ready-to-drink beverages, and protein bars. They are often used before or after workouts for muscle recovery and growth, or as meal replacements to meet daily protein requirements.
+                          - generic [ref=f793e901]: Track Topic
+                  - link "Hair removal spray 110K Volume +111% Growth A cosmetic product designed to remove unwanted hair by breaking down the protein structure in hair, making it easy to wipe away. Hair removal sprays offer a convenient and quick method for temporary hair removal on various body parts, though their effectiveness can vary based on hair type and thickness. These sprays are primarily targeted at individuals seeking a painless and easy hair removal solution, but they may cause skin irritation, especially for those with sensitive skin. Track Topic" [ref=f793e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hair-removal-spray
+                    - link "Hair removal spray 110K Volume +111% Growth A cosmetic product designed to remove unwanted hair by breaking down the protein structure in hair, making it easy to wipe away. Hair removal sprays offer a convenient and quick method for temporary hair removal on various body parts, though their effectiveness can vary based on hair type and thickness. These sprays are primarily targeted at individuals seeking a painless and easy hair removal solution, but they may cause skin irritation, especially for those with sensitive skin. Track Topic" [ref=f793e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hair-removal-spray
+                      - generic [ref=f793e905]:
+                        - generic [ref=f793e906]:
+                          - generic [ref=f793e908]: Hair removal spray
+                          - generic [ref=f793e911]:
+                            - generic [ref=f793e912]:
+                              - generic [ref=f793e913]: 110K
+                              - generic [ref=f793e914]: Volume
+                            - generic [ref=f793e915]:
+                              - generic [ref=f793e916]: +111%
+                              - generic [ref=f793e917]: Growth
+                        - generic [ref=f793e921]:
+                          - generic [ref=f793e922]: A cosmetic product designed to remove unwanted hair by breaking down the protein structure in hair, making it easy to wipe away. Hair removal sprays offer a convenient and quick method for temporary hair removal on various body parts, though their effectiveness can vary based on hair type and thickness. These sprays are primarily targeted at individuals seeking a painless and easy hair removal solution, but they may cause skin irritation, especially for those with sensitive skin.
+                          - generic [ref=f793e926]: Track Topic
+                  - link "Folding power bank 210 Volume +2000% Growth A folding power bank is a portable charging device designed to be compact and easily transportable, often featuring foldable components such as built-in cables or stands. These power banks provide the convenience of on-the-go charging for various electronic devices, including smartphones, tablets, and other gadgets, and are available in different capacities to suit varying power needs. They are particularly useful for individuals who require a reliable and portable power source while traveling or during daily commutes. Track Topic" [ref=f793e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/folding-power-bank
+                    - link "Folding power bank 210 Volume +2000% Growth A folding power bank is a portable charging device designed to be compact and easily transportable, often featuring foldable components such as built-in cables or stands. These power banks provide the convenience of on-the-go charging for various electronic devices, including smartphones, tablets, and other gadgets, and are available in different capacities to suit varying power needs. They are particularly useful for individuals who require a reliable and portable power source while traveling or during daily commutes. Track Topic" [ref=f793e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/folding-power-bank
+                      - generic [ref=f793e930]:
+                        - generic [ref=f793e931]:
+                          - generic [ref=f793e933]: Folding power bank
+                          - generic [ref=f793e936]:
+                            - generic [ref=f793e937]:
+                              - generic [ref=f793e938]: "210"
+                              - generic [ref=f793e939]: Volume
+                            - generic [ref=f793e940]:
+                              - generic [ref=f793e941]: +2000%
+                              - generic [ref=f793e942]: Growth
+                        - generic [ref=f793e946]:
+                          - generic [ref=f793e947]: A folding power bank is a portable charging device designed to be compact and easily transportable, often featuring foldable components such as built-in cables or stands. These power banks provide the convenience of on-the-go charging for various electronic devices, including smartphones, tablets, and other gadgets, and are available in different capacities to suit varying power needs. They are particularly useful for individuals who require a reliable and portable power source while traveling or during daily commutes.
+                          - generic [ref=f793e951]: Track Topic
+                  - link "Hydrafacial machine 33.1K Volume +25% Growth Skincare technology that utilizes the natural healing powers of water and oxygen to exfoliate the skin. Unlike traditional methods that use hard crystals or abrasive wands, it offers a gentler approach, resulting in deeply hydrated and healthier-looking skin. This technology is primarily targeted at individuals seeking non-invasive, effective skincare treatments for improved skin health and appearance. Track Topic" [ref=f793e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hydrafacial-machine
+                    - link "Hydrafacial machine 33.1K Volume +25% Growth Skincare technology that utilizes the natural healing powers of water and oxygen to exfoliate the skin. Unlike traditional methods that use hard crystals or abrasive wands, it offers a gentler approach, resulting in deeply hydrated and healthier-looking skin. This technology is primarily targeted at individuals seeking non-invasive, effective skincare treatments for improved skin health and appearance. Track Topic" [ref=f793e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hydrafacial-machine
+                      - generic [ref=f793e955]:
+                        - generic [ref=f793e956]:
+                          - generic [ref=f793e958]: Hydrafacial machine
+                          - generic [ref=f793e961]:
+                            - generic [ref=f793e962]:
+                              - generic [ref=f793e963]: 33.1K
+                              - generic [ref=f793e964]: Volume
+                            - generic [ref=f793e965]:
+                              - generic [ref=f793e966]: +25%
+                              - generic [ref=f793e967]: Growth
+                        - generic [ref=f793e971]:
+                          - generic [ref=f793e972]: Skincare technology that utilizes the natural healing powers of water and oxygen to exfoliate the skin. Unlike traditional methods that use hard crystals or abrasive wands, it offers a gentler approach, resulting in deeply hydrated and healthier-looking skin. This technology is primarily targeted at individuals seeking non-invasive, effective skincare treatments for improved skin health and appearance.
+                          - generic [ref=f793e976]: Track Topic
+                  - link "Botox serum 3.6K Volume +154% Growth A cosmetic product designed to reduce the appearance of wrinkles and fine lines by temporarily paralyzing facial muscles. Botox serum works by blocking nerve signals to the muscles where it is injected, preventing them from contracting and thereby smoothing the skin. It is primarily used by individuals seeking non-surgical methods to achieve a more youthful appearance. Track Topic" [ref=f793e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/botox-serum
+                    - link "Botox serum 3.6K Volume +154% Growth A cosmetic product designed to reduce the appearance of wrinkles and fine lines by temporarily paralyzing facial muscles. Botox serum works by blocking nerve signals to the muscles where it is injected, preventing them from contracting and thereby smoothing the skin. It is primarily used by individuals seeking non-surgical methods to achieve a more youthful appearance. Track Topic" [ref=f793e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/botox-serum
+                      - generic [ref=f793e980]:
+                        - generic [ref=f793e981]:
+                          - generic [ref=f793e983]: Botox serum
+                          - generic [ref=f793e986]:
+                            - generic [ref=f793e987]:
+                              - generic [ref=f793e988]: 3.6K
+                              - generic [ref=f793e989]: Volume
+                            - generic [ref=f793e990]:
+                              - generic [ref=f793e991]: +154%
+                              - generic [ref=f793e992]: Growth
+                        - generic [ref=f793e996]:
+                          - generic [ref=f793e997]: A cosmetic product designed to reduce the appearance of wrinkles and fine lines by temporarily paralyzing facial muscles. Botox serum works by blocking nerve signals to the muscles where it is injected, preventing them from contracting and thereby smoothing the skin. It is primarily used by individuals seeking non-surgical methods to achieve a more youthful appearance.
+                          - generic [ref=f793e1001]: Track Topic
+                - generic [ref=f793e1003]:
+                  - link [ref=f793e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?brands=false
+                    - img [ref=f793e1005]
+                  - link "1" [ref=f793e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?brands=false
+                  - generic [ref=f793e1008] [cursor=pointer]: "2"
+                  - link "3" [ref=f793e1009] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=3&brands=false
+                  - link "4" [ref=f793e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=4&brands=false
+                  - link [ref=f793e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=3&brands=false
+                    - img [ref=f793e1012]
+              - contentinfo [ref=f793e1014]:
+                - paragraph [ref=f793e1015]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f792e39]:
+          - list "유용한 링크" [ref=f792e41]:
+            - listitem [ref=f792e42]:
+              - link "쿠키 설정" [ref=f792e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f792e44]:
+              - link "법률 정보" [ref=f792e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f792e46]:
+              - link "문의하기" [ref=f792e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f792e48] [cursor=pointer]
+        - contentinfo [ref=f792e53]:
+          - generic [ref=f792e54]:
+            - generic [ref=f792e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f792e56]
+              - paragraph [ref=f792e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f792e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f792e59]:
+              - generic [ref=f792e60]:
+                - paragraph [ref=f792e61]: Semrush
+                - list [ref=f792e62]:
+                  - listitem [ref=f792e63]:
+                    - link "Semrush One" [ref=f792e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f792e65]:
+                    - link "기능" [ref=f792e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f792e67]:
+                    - link "가격" [ref=f792e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f792e69]:
+                    - link "Semrush 비교" [ref=f792e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f792e71]:
+                    - link "성공사례" [ref=f792e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f792e73]:
+                    - link "통계 자료 및 수치" [ref=f792e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f792e75]:
+                    - link "제휴 프로그램" [ref=f792e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f792e77]:
+                - paragraph [ref=f792e78]: 추가 도구
+                - list [ref=f792e79]:
+                  - listitem [ref=f792e80]:
+                    - link "엔터프라이즈 SEO" [ref=f792e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f792e82]:
+                    - link "엔터프라이즈 AIO" [ref=f792e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f792e84]:
+                    - link "엔터프라이즈 SI" [ref=f792e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f792e86]:
+                    - link "Insights24" [ref=f792e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f792e88]:
+                    - link "Mfour" [ref=f792e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f792e90]:
+                    - link "App Center" [ref=f792e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f792e92]:
+                    - link "상위 웹사이트" [ref=f792e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f792e94]:
+                    - link "무료 도구" [ref=f792e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f792e96]:
+                    - link "Sensor" [ref=f792e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f792e98]:
+                - paragraph [ref=f792e99]: 회사
+                - list [ref=f792e100]:
+                  - listitem [ref=f792e101]:
+                    - link "회사 정보" [ref=f792e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f792e103]:
+                    - link "뉴스" [ref=f792e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f792e105]:
+                    - link "지원 가능 직무" [ref=f792e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f792e107]:
+                    - link "파트너" [ref=f792e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f792e109]:
+                    - link "Semrush Select" [ref=f792e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f792e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f792e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f792e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f792e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f792e115]:
+                    - link "문의하기" [ref=f792e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f792e117]:
+                - generic [ref=f792e118]:
+                  - paragraph [ref=f792e119]: 지원
+                  - list [ref=f792e120]:
+                    - listitem [ref=f792e121]:
+                      - link "지식 베이스" [ref=f792e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f792e123]:
+                      - link "아카데미" [ref=f792e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f792e125]:
+                      - link "Semrush API" [ref=f792e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f792e127]:
+                  - paragraph [ref=f792e128]: 업계 뉴스
+                  - list [ref=f792e129]:
+                    - listitem [ref=f792e130]:
+                      - link "Semrush 블로그" [ref=f792e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f792e132]:
+                      - link "웨비나" [ref=f792e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f792e134]:
+                      - link "앰배서더 프로그램" [ref=f792e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f792e136]:
+              - list [ref=f792e137]:
+                - listitem [ref=f792e138]:
+                  - link "Semrush linkedin" [ref=f792e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f792e140]:
+                  - link "Semrush instagram" [ref=f792e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f792e142]:
+                  - link "Semrush tiktok" [ref=f792e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f792e144]:
+                  - link "Semrush youtube" [ref=f792e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f792e146]:
+                  - link "Semrush facebook" [ref=f792e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f792e148]:
+                  - link "Semrush twitter" [ref=f792e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f792e150]:
+                - link "Adobe" [ref=f792e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f792e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f792e154]:
+              - listitem [ref=f792e155]:
+                - link "개인정보처리방침" [ref=f792e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f792e157]:
+                - link "서비스 약관" [ref=f792e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f792e159]:
+                - link "쿠키 설정" [ref=f792e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f792e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f792e164]:
+    
+  - button "Open Intercom Messenger" [ref=f792e165] [cursor=pointer]:
+    - img [ref=f792e167]
+    - generic:
+      - img

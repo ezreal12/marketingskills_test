@@ -1,0 +1,4834 @@
+- generic [active] [ref=f87e1]:
+  - generic [ref=f87e2]:
+    - main [ref=f87e3]:
+      - generic [ref=f87e8]:
+        - navigation [ref=f87e12]:
+          - link [ref=f87e13] [cursor=pointer]:
+            - /url: /
+            - img [ref=f87e14]
+          - list [ref=f87e22]:
+            - listitem [ref=f87e23]:
+              - link "Audience Research" [ref=f87e24] [cursor=pointer]:
+                - /url: /product/audience/new
+                - img [ref=f87e25]
+                - text: Audience Research
+            - listitem [ref=f87e27]:
+              - link "Lists" [ref=f87e28] [cursor=pointer]:
+                - /url: /product/lists
+                - img [ref=f87e29]
+                - text: Lists
+            - listitem [ref=f87e31]:
+              - link "Projects" [ref=f87e32] [cursor=pointer]:
+                - /url: /product/projects
+                - img [ref=f87e33]
+                - text: Projects
+            - listitem [ref=f87e35]:
+              - link "Help Hub" [ref=f87e36] [cursor=pointer]:
+                - /url: /product/hub
+                - img [ref=f87e37]
+                - text: Help Hub
+          - generic [ref=f87e42] [cursor=pointer]: S
+        - generic [ref=f87e45]:
+          - generic [ref=f87e48]:
+            - generic [ref=f87e49]:
+              - heading "Audience Research" [level=2] [ref=f87e50]
+              - button "Canadian enterprise IT network security professionals" [ref=f87e140] [cursor=pointer]:
+                - text: Canadian enterprise IT network security professionals
+                - img [ref=f87e55]
+            - link "Create New Report" [ref=f87e58] [cursor=pointer]:
+              - /url: /product/audience/new
+          - tablist [ref=f87e143]:
+            - listitem [ref=f87e144]:
+              - link "Overview" [ref=f87e145] [cursor=pointer]:
+                - /url: /product/report/551634c45962/overview
+                - generic [ref=f87e146]: Overview
+            - listitem [ref=f87e147]:
+              - generic [ref=f87e148] [cursor=pointer]: Demographics
+            - listitem [ref=f87e149]:
+              - generic [ref=f87e150] [cursor=pointer]: Platforms
+            - listitem [ref=f87e151]:
+              - generic [ref=f87e152] [cursor=pointer]: Websites
+            - listitem [ref=f87e153]:
+              - generic [ref=f87e154] [cursor=pointer]: YouTube & Podcasts
+            - listitem [ref=f87e155]:
+              - generic [ref=f87e156] [cursor=pointer]: Keywords & Prompts
+            - listitem [ref=f87e157]:
+              - generic [ref=f87e158] [cursor=pointer]: Social Accounts
+            - listitem [ref=f87e159]:
+              - link "Take Action" [ref=f87e160] [cursor=pointer]:
+                - /url: /product/report/551634c45962/take-action
+                - generic [ref=f87e161]: Take Action
+          - generic [ref=f87e166]:
+            - heading "Keywords" [level=2] [ref=f87e168]
+            - generic [ref=f87e169]:
+              - button "Add to List" [ref=f87e171] [cursor=pointer]
+              - link "Export .csv" [ref=f87e172] [cursor=pointer]:
+                - /url: blob:https://sparktoro.com/f31851c7-39ed-4ff2-a1e6-188c7ca0d93a
+              - link " Intro Video" [ref=f87e173] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=f87e174]: 
+                - text: Intro Video
+            - generic [ref=f87e175]:
+              - generic [ref=f87e176]:
+                - button "" [ref=f87e178] [cursor=pointer]:
+                  - generic [ref=f87e179]: 
+                  - text: 
+                - generic [ref=f87e180]:
+                  - button "Chart Customizations" [ref=f87e183] [cursor=pointer]
+                  - generic:
+                    - img [ref=f87e184]:
+                      - generic [ref=f87e186]: 100/100
+                      - generic [ref=f87e187]: canadiancybersecurit...
+                      - generic [ref=f87e189]: 99/100
+                      - generic [ref=f87e190]: networksecurity...
+                      - generic [ref=f87e192]: 99/100
+                      - generic [ref=f87e193]: bestpenetration...
+                      - generic [ref=f87e195]: 98/100
+                      - generic [ref=f87e196]: canadianthreat intel
+                      - generic [ref=f87e198]: 98/100
+                      - generic [ref=f87e199]: malwaredetection...
+                      - generic [ref=f87e201]: 97/100
+                      - generic [ref=f87e202]: insiderthreat tools
+                      - generic [ref=f87e204]: 96/100
+                      - generic [ref=f87e205]: securitytraining for...
+                      - generic [ref=f87e207]: 96/100
+                      - generic [ref=f87e208]: phishingprevention...
+                      - generic [ref=f87e210]: 95/100
+                      - generic [ref=f87e211]: iot securityrisks
+                      - generic [ref=f87e213]: 95/100
+                      - generic [ref=f87e214]: managedsecurity...
+                      - generic [ref=f87e215]: Audience Affinity(highest to lowest)
+                      - generic [ref=f87e216]: Search Volume
+                      - generic [ref=f87e217]: "0"
+                      - generic [ref=f87e218]: "40"
+                      - generic [ref=f87e219]: "80"
+                      - generic [ref=f87e220]: "120"
+                      - generic [ref=f87e221]: "160"
+                      - generic [ref=f87e222]: "200"
+                      - generic [ref=f87e223]: "240"
+                      - generic [ref=f87e224]: "280"
+                      - generic [ref=f87e225]: "320"
+                      - generic [ref=f87e226]: "360"
+                      - generic [ref=f87e227]: "400"
+                      - generic: canadian cybersecurity updates
+                      - generic: network security canada
+                      - generic: best penetration tools
+                      - generic: canadian threat intel
+                      - generic: malware detection trends
+                      - generic: insider threat tools
+                      - generic: security training for employees
+                      - generic: phishing prevention canada
+                      - generic: iot security risks
+                      - generic: managed security canada
+                      - generic [ref=f87e228]:
+                        - generic [ref=f87e229]: "247"
+                        - generic [ref=f87e230]: "158"
+                        - generic [ref=f87e231]: "382"
+                        - generic [ref=f87e232]: "205"
+                        - generic [ref=f87e233]: "364"
+                        - generic [ref=f87e234]: "155"
+                        - generic [ref=f87e235]: "163"
+                        - generic [ref=f87e236]: "194"
+                        - generic [ref=f87e237]: "182"
+                        - generic [ref=f87e238]: "359"
+                      - generic [ref=f87e239]: Use of keywords byCanadian enterprise IT network security professionals
+                    - generic:
+                      - img
+              - button "Add To Graph" [ref=f87e243] [cursor=pointer]
+              - generic [ref=f87e245]:
+                - generic [ref=f87e246]:
+                  - generic [ref=f87e247]:
+                    - checkbox [ref=f87e250] [cursor=pointer]
+                    - generic [ref=f87e252]: Select All
+                  - generic [ref=f87e254]:
+                    - generic [ref=f87e256]:
+                      - img [ref=f87e258] [cursor=pointer]
+                      - text: Affinity
+                      - img [ref=f87e263]
+                    - generic [ref=f87e267]:
+                      - img [ref=f87e269] [cursor=pointer]
+                      - text: Volume
+                      - img [ref=f87e274]
+                    - generic [ref=f87e278]:
+                      - img [ref=f87e280] [cursor=pointer]
+                      - text: CPC
+                      - img [ref=f87e285]
+                    - generic [ref=f87e289]:
+                      - text: Volume History
+                      - img [ref=f87e291]
+                - generic [ref=f87e296]:
+                  - generic [ref=f87e297]:
+                    - checkbox [ref=f87e300] [cursor=pointer]
+                    - generic [ref=f87e302]:
+                      - generic [ref=f87e306]: canadian cybersecurity updates
+                      - generic [ref=f87e310]:
+                        - link [ref=f87e312] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=canadian cybersecurity updates
+                          - img [ref=f87e313]
+                        - link [ref=f87e315] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=canadian cybersecurity updates
+                          - img [ref=f87e316]
+                        - link [ref=f87e318] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=canadian cybersecurity updates
+                          - img [ref=f87e319]
+                        - link [ref=f87e321] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=canadian cybersecurity updates
+                          - img [ref=f87e322]
+                        - link [ref=f87e324] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=canadian cybersecurity updates
+                          - img [ref=f87e325]
+                        - link [ref=f87e327] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=canadian cybersecurity updates
+                          - img [ref=f87e328]
+                  - generic [ref=f87e330]:
+                    - generic [ref=f87e332]: 100/100
+                    - generic [ref=f87e334]: "247"
+                    - generic [ref=f87e336]: $0.67
+                - generic [ref=f87e342]:
+                  - generic [ref=f87e343]:
+                    - checkbox [ref=f87e346] [cursor=pointer]
+                    - generic [ref=f87e348]:
+                      - generic [ref=f87e352]: network security canada
+                      - generic [ref=f87e356]:
+                        - link [ref=f87e358] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=network security canada
+                          - img [ref=f87e359]
+                        - link [ref=f87e361] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=network security canada
+                          - img [ref=f87e362]
+                        - link [ref=f87e364] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=network security canada
+                          - img [ref=f87e365]
+                        - link [ref=f87e367] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=network security canada
+                          - img [ref=f87e368]
+                        - link [ref=f87e370] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=network security canada
+                          - img [ref=f87e371]
+                        - link [ref=f87e373] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=network security canada
+                          - img [ref=f87e374]
+                  - generic [ref=f87e376]:
+                    - generic [ref=f87e378]: 99/100
+                    - generic [ref=f87e380]: "158"
+                    - generic [ref=f87e382]: $0.83
+                - generic [ref=f87e388]:
+                  - generic [ref=f87e389]:
+                    - checkbox [ref=f87e392] [cursor=pointer]
+                    - generic [ref=f87e394]:
+                      - generic [ref=f87e398]: best penetration tools
+                      - generic [ref=f87e402]:
+                        - link [ref=f87e404] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=best penetration tools
+                          - img [ref=f87e405]
+                        - link [ref=f87e407] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=best penetration tools
+                          - img [ref=f87e408]
+                        - link [ref=f87e410] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=best penetration tools
+                          - img [ref=f87e411]
+                        - link [ref=f87e413] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=best penetration tools
+                          - img [ref=f87e414]
+                        - link [ref=f87e416] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=best penetration tools
+                          - img [ref=f87e417]
+                        - link [ref=f87e419] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=best penetration tools
+                          - img [ref=f87e420]
+                  - generic [ref=f87e422]:
+                    - generic [ref=f87e424]: 99/100
+                    - generic [ref=f87e426]: "382"
+                    - generic [ref=f87e428]: $0.44
+                - generic [ref=f87e434]:
+                  - generic [ref=f87e435]:
+                    - checkbox [ref=f87e438] [cursor=pointer]
+                    - generic [ref=f87e440]:
+                      - generic [ref=f87e444]: canadian threat intel
+                      - generic [ref=f87e448]:
+                        - link [ref=f87e450] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=canadian threat intel
+                          - img [ref=f87e451]
+                        - link [ref=f87e453] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=canadian threat intel
+                          - img [ref=f87e454]
+                        - link [ref=f87e456] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=canadian threat intel
+                          - img [ref=f87e457]
+                        - link [ref=f87e459] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=canadian threat intel
+                          - img [ref=f87e460]
+                        - link [ref=f87e462] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=canadian threat intel
+                          - img [ref=f87e463]
+                        - link [ref=f87e465] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=canadian threat intel
+                          - img [ref=f87e466]
+                  - generic [ref=f87e468]:
+                    - generic [ref=f87e470]: 98/100
+                    - generic [ref=f87e472]: "205"
+                    - generic [ref=f87e474]: $0.95
+                - generic [ref=f87e480]:
+                  - generic [ref=f87e481]:
+                    - checkbox [ref=f87e484] [cursor=pointer]
+                    - generic [ref=f87e486]:
+                      - generic [ref=f87e490]: malware detection trends
+                      - generic [ref=f87e494]:
+                        - link [ref=f87e496] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=malware detection trends
+                          - img [ref=f87e497]
+                        - link [ref=f87e499] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=malware detection trends
+                          - img [ref=f87e500]
+                        - link [ref=f87e502] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=malware detection trends
+                          - img [ref=f87e503]
+                        - link [ref=f87e505] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=malware detection trends
+                          - img [ref=f87e506]
+                        - link [ref=f87e508] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=malware detection trends
+                          - img [ref=f87e509]
+                        - link [ref=f87e511] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=malware detection trends
+                          - img [ref=f87e512]
+                  - generic [ref=f87e514]:
+                    - generic [ref=f87e516]: 98/100
+                    - generic [ref=f87e518]: "364"
+                    - generic [ref=f87e520]: $0.47
+                - generic [ref=f87e526]:
+                  - generic [ref=f87e527]:
+                    - checkbox [ref=f87e530] [cursor=pointer]
+                    - generic [ref=f87e532]:
+                      - generic [ref=f87e536]: insider threat tools
+                      - generic [ref=f87e540]:
+                        - link [ref=f87e542] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=insider threat tools
+                          - img [ref=f87e543]
+                        - link [ref=f87e545] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=insider threat tools
+                          - img [ref=f87e546]
+                        - link [ref=f87e548] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=insider threat tools
+                          - img [ref=f87e549]
+                        - link [ref=f87e551] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=insider threat tools
+                          - img [ref=f87e552]
+                        - link [ref=f87e554] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=insider threat tools
+                          - img [ref=f87e555]
+                        - link [ref=f87e557] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=insider threat tools
+                          - img [ref=f87e558]
+                  - generic [ref=f87e560]:
+                    - generic [ref=f87e562]: 97/100
+                    - generic [ref=f87e564]: "155"
+                    - generic [ref=f87e566]: $0.72
+                - generic [ref=f87e572]:
+                  - generic [ref=f87e573]:
+                    - checkbox [ref=f87e576] [cursor=pointer]
+                    - generic [ref=f87e578]:
+                      - generic [ref=f87e582]: security training for employees
+                      - generic [ref=f87e586]:
+                        - link [ref=f87e588] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security training for employees
+                          - img [ref=f87e589]
+                        - link [ref=f87e591] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security training for employees
+                          - img [ref=f87e592]
+                        - link [ref=f87e594] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security training for employees
+                          - img [ref=f87e595]
+                        - link [ref=f87e597] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security training for employees
+                          - img [ref=f87e598]
+                        - link [ref=f87e600] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security training for employees
+                          - img [ref=f87e601]
+                        - link [ref=f87e603] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security training for employees
+                          - img [ref=f87e604]
+                  - generic [ref=f87e606]:
+                    - generic [ref=f87e608]: 96/100
+                    - generic [ref=f87e610]: "163"
+                    - generic [ref=f87e612]: $0.52
+                - generic [ref=f87e618]:
+                  - generic [ref=f87e619]:
+                    - checkbox [ref=f87e622] [cursor=pointer]
+                    - generic [ref=f87e624]:
+                      - generic [ref=f87e628]: phishing prevention canada
+                      - generic [ref=f87e632]:
+                        - link [ref=f87e634] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=phishing prevention canada
+                          - img [ref=f87e635]
+                        - link [ref=f87e637] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=phishing prevention canada
+                          - img [ref=f87e638]
+                        - link [ref=f87e640] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=phishing prevention canada
+                          - img [ref=f87e641]
+                        - link [ref=f87e643] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=phishing prevention canada
+                          - img [ref=f87e644]
+                        - link [ref=f87e646] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=phishing prevention canada
+                          - img [ref=f87e647]
+                        - link [ref=f87e649] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=phishing prevention canada
+                          - img [ref=f87e650]
+                  - generic [ref=f87e652]:
+                    - generic [ref=f87e654]: 96/100
+                    - generic [ref=f87e656]: "194"
+                    - generic [ref=f87e658]: $0.49
+                - generic [ref=f87e664]:
+                  - generic [ref=f87e665]:
+                    - checkbox [ref=f87e668] [cursor=pointer]
+                    - generic [ref=f87e670]:
+                      - generic [ref=f87e674]: iot security risks
+                      - generic [ref=f87e678]:
+                        - link [ref=f87e680] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=iot security risks
+                          - img [ref=f87e681]
+                        - link [ref=f87e683] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=iot security risks
+                          - img [ref=f87e684]
+                        - link [ref=f87e686] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=iot security risks
+                          - img [ref=f87e687]
+                        - link [ref=f87e689] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=iot security risks
+                          - img [ref=f87e690]
+                        - link [ref=f87e692] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=iot security risks
+                          - img [ref=f87e693]
+                        - link [ref=f87e695] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=iot security risks
+                          - img [ref=f87e696]
+                  - generic [ref=f87e698]:
+                    - generic [ref=f87e700]: 95/100
+                    - generic [ref=f87e702]: "182"
+                    - generic [ref=f87e704]: $0.40
+                - generic [ref=f87e710]:
+                  - generic [ref=f87e711]:
+                    - checkbox [ref=f87e714] [cursor=pointer]
+                    - generic [ref=f87e716]:
+                      - generic [ref=f87e720]: managed security canada
+                      - generic [ref=f87e724]:
+                        - link [ref=f87e726] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=managed security canada
+                          - img [ref=f87e727]
+                        - link [ref=f87e729] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=managed security canada
+                          - img [ref=f87e730]
+                        - link [ref=f87e732] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=managed security canada
+                          - img [ref=f87e733]
+                        - link [ref=f87e735] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=managed security canada
+                          - img [ref=f87e736]
+                        - link [ref=f87e738] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=managed security canada
+                          - img [ref=f87e739]
+                        - link [ref=f87e741] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=managed security canada
+                          - img [ref=f87e742]
+                  - generic [ref=f87e744]:
+                    - generic [ref=f87e746]: 95/100
+                    - generic [ref=f87e748]: "359"
+                    - generic [ref=f87e750]: $0.56
+                - generic [ref=f87e756]:
+                  - generic [ref=f87e757]:
+                    - checkbox [ref=f87e760] [cursor=pointer]
+                    - generic [ref=f87e762]:
+                      - generic [ref=f87e766]: top vulnerability management
+                      - generic [ref=f87e770]:
+                        - link [ref=f87e772] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=top vulnerability management
+                          - img [ref=f87e773]
+                        - link [ref=f87e775] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=top vulnerability management
+                          - img [ref=f87e776]
+                        - link [ref=f87e778] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=top vulnerability management
+                          - img [ref=f87e779]
+                        - link [ref=f87e781] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=top vulnerability management
+                          - img [ref=f87e782]
+                        - link [ref=f87e784] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=top vulnerability management
+                          - img [ref=f87e785]
+                        - link [ref=f87e787] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=top vulnerability management
+                          - img [ref=f87e788]
+                  - generic [ref=f87e790]:
+                    - generic [ref=f87e792]: 94/100
+                    - generic [ref=f87e794]: "312"
+                    - generic [ref=f87e796]: $0.28
+                - generic [ref=f87e802]:
+                  - generic [ref=f87e803]:
+                    - checkbox [ref=f87e806] [cursor=pointer]
+                    - generic [ref=f87e808]:
+                      - generic [ref=f87e812]: zero trust implementation
+                      - generic [ref=f87e816]:
+                        - link [ref=f87e818] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=zero trust implementation
+                          - img [ref=f87e819]
+                        - link [ref=f87e821] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=zero trust implementation
+                          - img [ref=f87e822]
+                        - link [ref=f87e824] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=zero trust implementation
+                          - img [ref=f87e825]
+                        - link [ref=f87e827] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=zero trust implementation
+                          - img [ref=f87e828]
+                        - link [ref=f87e830] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=zero trust implementation
+                          - img [ref=f87e831]
+                        - link [ref=f87e833] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=zero trust implementation
+                          - img [ref=f87e834]
+                  - generic [ref=f87e836]:
+                    - generic [ref=f87e838]: 93/100
+                    - generic [ref=f87e840]: "379"
+                    - generic [ref=f87e842]: $0.32
+                - generic [ref=f87e848]:
+                  - generic [ref=f87e849]:
+                    - checkbox [ref=f87e852] [cursor=pointer]
+                    - generic [ref=f87e854]:
+                      - generic [ref=f87e858]: incident response canada
+                      - generic [ref=f87e862]:
+                        - link [ref=f87e864] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=incident response canada
+                          - img [ref=f87e865]
+                        - link [ref=f87e867] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=incident response canada
+                          - img [ref=f87e868]
+                        - link [ref=f87e870] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=incident response canada
+                          - img [ref=f87e871]
+                        - link [ref=f87e873] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=incident response canada
+                          - img [ref=f87e874]
+                        - link [ref=f87e876] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=incident response canada
+                          - img [ref=f87e877]
+                        - link [ref=f87e879] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=incident response canada
+                          - img [ref=f87e880]
+                  - generic [ref=f87e882]:
+                    - generic [ref=f87e884]: 93/100
+                    - generic [ref=f87e886]: "378"
+                    - generic [ref=f87e888]: $0.57
+                - generic [ref=f87e894]:
+                  - generic [ref=f87e895]:
+                    - checkbox [ref=f87e898] [cursor=pointer]
+                    - generic [ref=f87e900]:
+                      - generic [ref=f87e904]: cloud security canada
+                      - generic [ref=f87e908]:
+                        - link [ref=f87e910] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cloud security canada
+                          - img [ref=f87e911]
+                        - link [ref=f87e913] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cloud security canada
+                          - img [ref=f87e914]
+                        - link [ref=f87e916] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cloud security canada
+                          - img [ref=f87e917]
+                        - link [ref=f87e919] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cloud security canada
+                          - img [ref=f87e920]
+                        - link [ref=f87e922] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cloud security canada
+                          - img [ref=f87e923]
+                        - link [ref=f87e925] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cloud security canada
+                          - img [ref=f87e926]
+                  - generic [ref=f87e928]:
+                    - generic [ref=f87e930]: 92/100
+                    - generic [ref=f87e932]: "253"
+                    - generic [ref=f87e934]: $0.61
+                - generic [ref=f87e940]:
+                  - generic [ref=f87e941]:
+                    - checkbox [ref=f87e944] [cursor=pointer]
+                    - generic [ref=f87e946]:
+                      - generic [ref=f87e950]: canada phishing attacks
+                      - generic [ref=f87e954]:
+                        - link [ref=f87e956] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=canada phishing attacks
+                          - img [ref=f87e957]
+                        - link [ref=f87e959] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=canada phishing attacks
+                          - img [ref=f87e960]
+                        - link [ref=f87e962] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=canada phishing attacks
+                          - img [ref=f87e963]
+                        - link [ref=f87e965] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=canada phishing attacks
+                          - img [ref=f87e966]
+                        - link [ref=f87e968] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=canada phishing attacks
+                          - img [ref=f87e969]
+                        - link [ref=f87e971] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=canada phishing attacks
+                          - img [ref=f87e972]
+                  - generic [ref=f87e974]:
+                    - generic [ref=f87e976]: 92/100
+                    - generic [ref=f87e978]: "161"
+                    - generic [ref=f87e980]: $0.63
+                - generic [ref=f87e986]:
+                  - generic [ref=f87e987]:
+                    - checkbox [ref=f87e990] [cursor=pointer]
+                    - generic [ref=f87e992]:
+                      - generic [ref=f87e996]: cyber risk evaluation
+                      - generic [ref=f87e1000]:
+                        - link [ref=f87e1002] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber risk evaluation
+                          - img [ref=f87e1003]
+                        - link [ref=f87e1005] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber risk evaluation
+                          - img [ref=f87e1006]
+                        - link [ref=f87e1008] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber risk evaluation
+                          - img [ref=f87e1009]
+                        - link [ref=f87e1011] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber risk evaluation
+                          - img [ref=f87e1012]
+                        - link [ref=f87e1014] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber risk evaluation
+                          - img [ref=f87e1015]
+                        - link [ref=f87e1017] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber risk evaluation
+                          - img [ref=f87e1018]
+                  - generic [ref=f87e1020]:
+                    - generic [ref=f87e1022]: 91/100
+                    - generic [ref=f87e1024]: "241"
+                    - generic [ref=f87e1026]: $0.77
+                - generic [ref=f87e1032]:
+                  - generic [ref=f87e1033]:
+                    - checkbox [ref=f87e1036] [cursor=pointer]
+                    - generic [ref=f87e1038]:
+                      - generic [ref=f87e1042]: siem tools canada
+                      - generic [ref=f87e1046]:
+                        - link [ref=f87e1048] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=siem tools canada
+                          - img [ref=f87e1049]
+                        - link [ref=f87e1051] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=siem tools canada
+                          - img [ref=f87e1052]
+                        - link [ref=f87e1054] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=siem tools canada
+                          - img [ref=f87e1055]
+                        - link [ref=f87e1057] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=siem tools canada
+                          - img [ref=f87e1058]
+                        - link [ref=f87e1060] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=siem tools canada
+                          - img [ref=f87e1061]
+                        - link [ref=f87e1063] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=siem tools canada
+                          - img [ref=f87e1064]
+                  - generic [ref=f87e1066]:
+                    - generic [ref=f87e1068]: 90/100
+                    - generic [ref=f87e1070]: "219"
+                    - generic [ref=f87e1072]: $0.30
+                - generic [ref=f87e1078]:
+                  - generic [ref=f87e1079]:
+                    - checkbox [ref=f87e1082] [cursor=pointer]
+                    - generic [ref=f87e1084]:
+                      - generic [ref=f87e1088]: firewall comparison canada
+                      - generic [ref=f87e1092]:
+                        - link [ref=f87e1094] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=firewall comparison canada
+                          - img [ref=f87e1095]
+                        - link [ref=f87e1097] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=firewall comparison canada
+                          - img [ref=f87e1098]
+                        - link [ref=f87e1100] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=firewall comparison canada
+                          - img [ref=f87e1101]
+                        - link [ref=f87e1103] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=firewall comparison canada
+                          - img [ref=f87e1104]
+                        - link [ref=f87e1106] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=firewall comparison canada
+                          - img [ref=f87e1107]
+                        - link [ref=f87e1109] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=firewall comparison canada
+                          - img [ref=f87e1110]
+                  - generic [ref=f87e1112]:
+                    - generic [ref=f87e1114]: 90/100
+                    - generic [ref=f87e1116]: "378"
+                    - generic [ref=f87e1118]: $0.95
+                - generic [ref=f87e1124]:
+                  - generic [ref=f87e1125]:
+                    - checkbox [ref=f87e1128] [cursor=pointer]
+                    - generic [ref=f87e1130]:
+                      - generic [ref=f87e1134]: data breaches canada
+                      - generic [ref=f87e1138]:
+                        - link [ref=f87e1140] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=data breaches canada
+                          - img [ref=f87e1141]
+                        - link [ref=f87e1143] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=data breaches canada
+                          - img [ref=f87e1144]
+                        - link [ref=f87e1146] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=data breaches canada
+                          - img [ref=f87e1147]
+                        - link [ref=f87e1149] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=data breaches canada
+                          - img [ref=f87e1150]
+                        - link [ref=f87e1152] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=data breaches canada
+                          - img [ref=f87e1153]
+                        - link [ref=f87e1155] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=data breaches canada
+                          - img [ref=f87e1156]
+                  - generic [ref=f87e1158]:
+                    - generic [ref=f87e1160]: 89/100
+                    - generic [ref=f87e1162]: "130"
+                    - generic [ref=f87e1164]: $4.21
+                - generic [ref=f87e1170]:
+                  - generic [ref=f87e1171]:
+                    - checkbox [ref=f87e1174] [cursor=pointer]
+                    - generic [ref=f87e1176]:
+                      - generic [ref=f87e1180]: endpoint protection canada
+                      - generic [ref=f87e1184]:
+                        - link [ref=f87e1186] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=endpoint protection canada
+                          - img [ref=f87e1187]
+                        - link [ref=f87e1189] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=endpoint protection canada
+                          - img [ref=f87e1190]
+                        - link [ref=f87e1192] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=endpoint protection canada
+                          - img [ref=f87e1193]
+                        - link [ref=f87e1195] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=endpoint protection canada
+                          - img [ref=f87e1196]
+                        - link [ref=f87e1198] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=endpoint protection canada
+                          - img [ref=f87e1199]
+                        - link [ref=f87e1201] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=endpoint protection canada
+                          - img [ref=f87e1202]
+                  - generic [ref=f87e1204]:
+                    - generic [ref=f87e1206]: 88/100
+                    - generic [ref=f87e1208]: "378"
+                    - generic [ref=f87e1210]: $0.47
+                - generic [ref=f87e1216]:
+                  - generic [ref=f87e1217]:
+                    - checkbox [ref=f87e1220] [cursor=pointer]
+                    - generic [ref=f87e1222]:
+                      - generic [ref=f87e1226]: ransomware protection 2024
+                      - generic [ref=f87e1230]:
+                        - link [ref=f87e1232] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=ransomware protection 2024
+                          - img [ref=f87e1233]
+                        - link [ref=f87e1235] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=ransomware protection 2024
+                          - img [ref=f87e1236]
+                        - link [ref=f87e1238] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=ransomware protection 2024
+                          - img [ref=f87e1239]
+                        - link [ref=f87e1241] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=ransomware protection 2024
+                          - img [ref=f87e1242]
+                        - link [ref=f87e1244] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=ransomware protection 2024
+                          - img [ref=f87e1245]
+                        - link [ref=f87e1247] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=ransomware protection 2024
+                          - img [ref=f87e1248]
+                  - generic [ref=f87e1250]:
+                    - generic [ref=f87e1252]: 88/100
+                    - generic [ref=f87e1254]: "346"
+                    - generic [ref=f87e1256]: $0.34
+                - generic [ref=f87e1262]:
+                  - generic [ref=f87e1263]:
+                    - checkbox [ref=f87e1266] [cursor=pointer]
+                    - generic [ref=f87e1268]:
+                      - generic [ref=f87e1272]: email security canada
+                      - generic [ref=f87e1276]:
+                        - link [ref=f87e1278] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=email security canada
+                          - img [ref=f87e1279]
+                        - link [ref=f87e1281] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=email security canada
+                          - img [ref=f87e1282]
+                        - link [ref=f87e1284] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=email security canada
+                          - img [ref=f87e1285]
+                        - link [ref=f87e1287] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=email security canada
+                          - img [ref=f87e1288]
+                        - link [ref=f87e1290] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=email security canada
+                          - img [ref=f87e1291]
+                        - link [ref=f87e1293] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=email security canada
+                          - img [ref=f87e1294]
+                  - generic [ref=f87e1296]:
+                    - generic [ref=f87e1298]: 87/100
+                    - generic [ref=f87e1300]: "347"
+                    - generic [ref=f87e1302]: $0.50
+                - generic [ref=f87e1308]:
+                  - generic [ref=f87e1309]:
+                    - checkbox [ref=f87e1312] [cursor=pointer]
+                    - generic [ref=f87e1314]:
+                      - generic [ref=f87e1318]: cyber incident response plan
+                      - generic [ref=f87e1322]:
+                        - link [ref=f87e1324] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber incident response plan
+                          - img [ref=f87e1325]
+                        - link [ref=f87e1327] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber incident response plan
+                          - img [ref=f87e1328]
+                        - link [ref=f87e1330] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber incident response plan
+                          - img [ref=f87e1331]
+                        - link [ref=f87e1333] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber incident response plan
+                          - img [ref=f87e1334]
+                        - link [ref=f87e1336] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber incident response plan
+                          - img [ref=f87e1337]
+                        - link [ref=f87e1339] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber incident response plan
+                          - img [ref=f87e1340]
+                  - generic [ref=f87e1342]:
+                    - generic [ref=f87e1344]: 87/100
+                    - generic [ref=f87e1346]: "30"
+                    - generic [ref=f87e1348]: $33.63
+                - generic [ref=f87e1354]:
+                  - generic [ref=f87e1355]:
+                    - checkbox [ref=f87e1358] [cursor=pointer]
+                    - generic [ref=f87e1360]:
+                      - generic [ref=f87e1364]: emerging cyber threats 2024
+                      - generic [ref=f87e1368]:
+                        - link [ref=f87e1370] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=emerging cyber threats 2024
+                          - img [ref=f87e1371]
+                        - link [ref=f87e1373] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=emerging cyber threats 2024
+                          - img [ref=f87e1374]
+                        - link [ref=f87e1376] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=emerging cyber threats 2024
+                          - img [ref=f87e1377]
+                        - link [ref=f87e1379] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=emerging cyber threats 2024
+                          - img [ref=f87e1380]
+                        - link [ref=f87e1382] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=emerging cyber threats 2024
+                          - img [ref=f87e1383]
+                        - link [ref=f87e1385] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=emerging cyber threats 2024
+                          - img [ref=f87e1386]
+                  - generic [ref=f87e1388]:
+                    - generic [ref=f87e1390]: 86/100
+                    - generic [ref=f87e1392]: "253"
+                    - generic [ref=f87e1394]: $0.54
+                - generic [ref=f87e1400]:
+                  - generic [ref=f87e1401]:
+                    - checkbox [ref=f87e1404] [cursor=pointer]
+                    - generic [ref=f87e1406]:
+                      - generic [ref=f87e1410]: network security checklist
+                      - generic [ref=f87e1414]:
+                        - link [ref=f87e1416] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=network security checklist
+                          - img [ref=f87e1417]
+                        - link [ref=f87e1419] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=network security checklist
+                          - img [ref=f87e1420]
+                        - link [ref=f87e1422] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=network security checklist
+                          - img [ref=f87e1423]
+                        - link [ref=f87e1425] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=network security checklist
+                          - img [ref=f87e1426]
+                        - link [ref=f87e1428] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=network security checklist
+                          - img [ref=f87e1429]
+                        - link [ref=f87e1431] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=network security checklist
+                          - img [ref=f87e1432]
+                  - generic [ref=f87e1434]:
+                    - generic [ref=f87e1436]: 85/100
+                    - generic [ref=f87e1438]: "396"
+                    - generic [ref=f87e1440]: $0.30
+                - generic [ref=f87e1446]:
+                  - generic [ref=f87e1447]:
+                    - checkbox [ref=f87e1450] [cursor=pointer]
+                    - generic [ref=f87e1452]:
+                      - generic [ref=f87e1456]: it security best practices
+                      - generic [ref=f87e1460]:
+                        - link [ref=f87e1462] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=it security best practices
+                          - img [ref=f87e1463]
+                        - link [ref=f87e1465] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=it security best practices
+                          - img [ref=f87e1466]
+                        - link [ref=f87e1468] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=it security best practices
+                          - img [ref=f87e1469]
+                        - link [ref=f87e1471] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=it security best practices
+                          - img [ref=f87e1472]
+                        - link [ref=f87e1474] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=it security best practices
+                          - img [ref=f87e1475]
+                        - link [ref=f87e1477] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=it security best practices
+                          - img [ref=f87e1478]
+                  - generic [ref=f87e1480]:
+                    - generic [ref=f87e1482]: 85/100
+                    - generic [ref=f87e1484]: "165"
+                    - generic [ref=f87e1486]: $0.77
+                - generic [ref=f87e1492]:
+                  - generic [ref=f87e1493]:
+                    - checkbox [ref=f87e1496] [cursor=pointer]
+                    - generic [ref=f87e1498]:
+                      - generic [ref=f87e1502]: threat intelligence feeds
+                      - generic [ref=f87e1506]:
+                        - link [ref=f87e1508] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=threat intelligence feeds
+                          - img [ref=f87e1509]
+                        - link [ref=f87e1511] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=threat intelligence feeds
+                          - img [ref=f87e1512]
+                        - link [ref=f87e1514] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=threat intelligence feeds
+                          - img [ref=f87e1515]
+                        - link [ref=f87e1517] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=threat intelligence feeds
+                          - img [ref=f87e1518]
+                        - link [ref=f87e1520] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=threat intelligence feeds
+                          - img [ref=f87e1521]
+                        - link [ref=f87e1523] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=threat intelligence feeds
+                          - img [ref=f87e1524]
+                  - generic [ref=f87e1526]:
+                    - generic [ref=f87e1528]: 84/100
+                    - generic [ref=f87e1530]: "80"
+                    - generic [ref=f87e1532]: $15.05
+                - generic [ref=f87e1538]:
+                  - generic [ref=f87e1539]:
+                    - checkbox [ref=f87e1542] [cursor=pointer]
+                    - generic [ref=f87e1544]:
+                      - generic [ref=f87e1548]: advanced persistent threats
+                      - generic [ref=f87e1552]:
+                        - link [ref=f87e1554] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=advanced persistent threats
+                          - img [ref=f87e1555]
+                        - link [ref=f87e1557] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=advanced persistent threats
+                          - img [ref=f87e1558]
+                        - link [ref=f87e1560] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=advanced persistent threats
+                          - img [ref=f87e1561]
+                        - link [ref=f87e1563] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=advanced persistent threats
+                          - img [ref=f87e1564]
+                        - link [ref=f87e1566] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=advanced persistent threats
+                          - img [ref=f87e1567]
+                        - link [ref=f87e1569] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=advanced persistent threats
+                          - img [ref=f87e1570]
+                  - generic [ref=f87e1572]:
+                    - generic [ref=f87e1574]: 84/100
+                    - generic [ref=f87e1576]: "330"
+                    - generic [ref=f87e1578]: $6.90
+                - generic [ref=f87e1584]:
+                  - generic [ref=f87e1585]:
+                    - checkbox [ref=f87e1588] [cursor=pointer]
+                    - generic [ref=f87e1590]:
+                      - generic [ref=f87e1594]: attack surface reduction
+                      - generic [ref=f87e1598]:
+                        - link [ref=f87e1600] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=attack surface reduction
+                          - img [ref=f87e1601]
+                        - link [ref=f87e1603] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=attack surface reduction
+                          - img [ref=f87e1604]
+                        - link [ref=f87e1606] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=attack surface reduction
+                          - img [ref=f87e1607]
+                        - link [ref=f87e1609] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=attack surface reduction
+                          - img [ref=f87e1610]
+                        - link [ref=f87e1612] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=attack surface reduction
+                          - img [ref=f87e1613]
+                        - link [ref=f87e1615] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=attack surface reduction
+                          - img [ref=f87e1616]
+                  - generic [ref=f87e1618]:
+                    - generic [ref=f87e1620]: 83/100
+                    - generic [ref=f87e1622]: "70"
+                    - generic [ref=f87e1624]: $17.93
+                - generic [ref=f87e1630]:
+                  - generic [ref=f87e1631]:
+                    - checkbox [ref=f87e1634] [cursor=pointer]
+                    - generic [ref=f87e1636]:
+                      - generic [ref=f87e1640]: cyber risk framework
+                      - generic [ref=f87e1644]:
+                        - link [ref=f87e1646] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber risk framework
+                          - img [ref=f87e1647]
+                        - link [ref=f87e1649] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber risk framework
+                          - img [ref=f87e1650]
+                        - link [ref=f87e1652] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber risk framework
+                          - img [ref=f87e1653]
+                        - link [ref=f87e1655] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber risk framework
+                          - img [ref=f87e1656]
+                        - link [ref=f87e1658] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber risk framework
+                          - img [ref=f87e1659]
+                        - link [ref=f87e1661] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber risk framework
+                          - img [ref=f87e1662]
+                  - generic [ref=f87e1664]:
+                    - generic [ref=f87e1666]: 82/100
+                    - generic [ref=f87e1668]: "187"
+                    - generic [ref=f87e1670]: $0.37
+                - generic [ref=f87e1676]:
+                  - generic [ref=f87e1677]:
+                    - checkbox [ref=f87e1680] [cursor=pointer]
+                    - generic [ref=f87e1682]:
+                      - generic [ref=f87e1686]: siem comparison chart
+                      - generic [ref=f87e1690]:
+                        - link [ref=f87e1692] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=siem comparison chart
+                          - img [ref=f87e1693]
+                        - link [ref=f87e1695] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=siem comparison chart
+                          - img [ref=f87e1696]
+                        - link [ref=f87e1698] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=siem comparison chart
+                          - img [ref=f87e1699]
+                        - link [ref=f87e1701] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=siem comparison chart
+                          - img [ref=f87e1702]
+                        - link [ref=f87e1704] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=siem comparison chart
+                          - img [ref=f87e1705]
+                        - link [ref=f87e1707] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=siem comparison chart
+                          - img [ref=f87e1708]
+                  - generic [ref=f87e1710]:
+                    - generic [ref=f87e1712]: 82/100
+                    - generic [ref=f87e1714]: "295"
+                    - generic [ref=f87e1716]: $0.94
+                - generic [ref=f87e1722]:
+                  - generic [ref=f87e1723]:
+                    - checkbox [ref=f87e1726] [cursor=pointer]
+                    - generic [ref=f87e1728]:
+                      - generic [ref=f87e1732]: edr solutions canada
+                      - generic [ref=f87e1736]:
+                        - link [ref=f87e1738] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=edr solutions canada
+                          - img [ref=f87e1739]
+                        - link [ref=f87e1741] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=edr solutions canada
+                          - img [ref=f87e1742]
+                        - link [ref=f87e1744] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=edr solutions canada
+                          - img [ref=f87e1745]
+                        - link [ref=f87e1747] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=edr solutions canada
+                          - img [ref=f87e1748]
+                        - link [ref=f87e1750] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=edr solutions canada
+                          - img [ref=f87e1751]
+                        - link [ref=f87e1753] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=edr solutions canada
+                          - img [ref=f87e1754]
+                  - generic [ref=f87e1756]:
+                    - generic [ref=f87e1758]: 81/100
+                    - generic [ref=f87e1760]: "181"
+                    - generic [ref=f87e1762]: $0.31
+                - generic [ref=f87e1768]:
+                  - generic [ref=f87e1769]:
+                    - checkbox [ref=f87e1772] [cursor=pointer]
+                    - generic [ref=f87e1774]:
+                      - generic [ref=f87e1778]: sase vs zero trust
+                      - generic [ref=f87e1782]:
+                        - link [ref=f87e1784] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=sase vs zero trust
+                          - img [ref=f87e1785]
+                        - link [ref=f87e1787] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=sase vs zero trust
+                          - img [ref=f87e1788]
+                        - link [ref=f87e1790] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=sase vs zero trust
+                          - img [ref=f87e1791]
+                        - link [ref=f87e1793] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=sase vs zero trust
+                          - img [ref=f87e1794]
+                        - link [ref=f87e1796] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=sase vs zero trust
+                          - img [ref=f87e1797]
+                        - link [ref=f87e1799] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=sase vs zero trust
+                          - img [ref=f87e1800]
+                  - generic [ref=f87e1802]:
+                    - generic [ref=f87e1804]: 81/100
+                    - generic [ref=f87e1806]: "334"
+                    - generic [ref=f87e1808]: $0.30
+                - generic [ref=f87e1814]:
+                  - generic [ref=f87e1815]:
+                    - checkbox [ref=f87e1818] [cursor=pointer]
+                    - generic [ref=f87e1820]:
+                      - generic [ref=f87e1824]: canadian incident response firms
+                      - generic [ref=f87e1828]:
+                        - link [ref=f87e1830] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=canadian incident response firms
+                          - img [ref=f87e1831]
+                        - link [ref=f87e1833] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=canadian incident response firms
+                          - img [ref=f87e1834]
+                        - link [ref=f87e1836] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=canadian incident response firms
+                          - img [ref=f87e1837]
+                        - link [ref=f87e1839] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=canadian incident response firms
+                          - img [ref=f87e1840]
+                        - link [ref=f87e1842] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=canadian incident response firms
+                          - img [ref=f87e1843]
+                        - link [ref=f87e1845] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=canadian incident response firms
+                          - img [ref=f87e1846]
+                  - generic [ref=f87e1848]:
+                    - generic [ref=f87e1850]: 80/100
+                    - generic [ref=f87e1852]: "345"
+                    - generic [ref=f87e1854]: $0.94
+                - generic [ref=f87e1860]:
+                  - generic [ref=f87e1861]:
+                    - checkbox [ref=f87e1864] [cursor=pointer]
+                    - generic [ref=f87e1866]:
+                      - generic [ref=f87e1870]: third party risk assessment
+                      - generic [ref=f87e1874]:
+                        - link [ref=f87e1876] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=third party risk assessment
+                          - img [ref=f87e1877]
+                        - link [ref=f87e1879] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=third party risk assessment
+                          - img [ref=f87e1880]
+                        - link [ref=f87e1882] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=third party risk assessment
+                          - img [ref=f87e1883]
+                        - link [ref=f87e1885] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=third party risk assessment
+                          - img [ref=f87e1886]
+                        - link [ref=f87e1888] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=third party risk assessment
+                          - img [ref=f87e1889]
+                        - link [ref=f87e1891] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=third party risk assessment
+                          - img [ref=f87e1892]
+                  - generic [ref=f87e1894]:
+                    - generic [ref=f87e1896]: 79/100
+                    - generic [ref=f87e1898]: "30"
+                    - generic [ref=f87e1900]: $16.52
+                - generic [ref=f87e1906]:
+                  - generic [ref=f87e1907]:
+                    - checkbox [ref=f87e1910] [cursor=pointer]
+                    - generic [ref=f87e1912]:
+                      - generic [ref=f87e1916]: cybersecurity compliance canada
+                      - generic [ref=f87e1920]:
+                        - link [ref=f87e1922] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity compliance canada
+                          - img [ref=f87e1923]
+                        - link [ref=f87e1925] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity compliance canada
+                          - img [ref=f87e1926]
+                        - link [ref=f87e1928] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity compliance canada
+                          - img [ref=f87e1929]
+                        - link [ref=f87e1931] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity compliance canada
+                          - img [ref=f87e1932]
+                        - link [ref=f87e1934] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity compliance canada
+                          - img [ref=f87e1935]
+                        - link [ref=f87e1937] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity compliance canada
+                          - img [ref=f87e1938]
+                  - generic [ref=f87e1940]:
+                    - generic [ref=f87e1942]: 79/100
+                    - generic [ref=f87e1944]: "394"
+                    - generic [ref=f87e1946]: $0.52
+                - generic [ref=f87e1952]:
+                  - generic [ref=f87e1953]:
+                    - checkbox [ref=f87e1956] [cursor=pointer]
+                    - generic [ref=f87e1958]:
+                      - generic [ref=f87e1962]: cyber insurance canada
+                      - generic [ref=f87e1966]:
+                        - link [ref=f87e1968] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber insurance canada
+                          - img [ref=f87e1969]
+                        - link [ref=f87e1971] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber insurance canada
+                          - img [ref=f87e1972]
+                        - link [ref=f87e1974] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber insurance canada
+                          - img [ref=f87e1975]
+                        - link [ref=f87e1977] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber insurance canada
+                          - img [ref=f87e1978]
+                        - link [ref=f87e1980] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber insurance canada
+                          - img [ref=f87e1981]
+                        - link [ref=f87e1983] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber insurance canada
+                          - img [ref=f87e1984]
+                  - generic [ref=f87e1986]:
+                    - generic [ref=f87e1988]: 78/100
+                    - generic [ref=f87e1990]: "60"
+                    - generic [ref=f87e1992]: $20.44
+                - generic [ref=f87e1998]:
+                  - generic [ref=f87e1999]:
+                    - checkbox [ref=f87e2002] [cursor=pointer]
+                    - generic [ref=f87e2004]:
+                      - generic [ref=f87e2008]: data protection laws canada
+                      - generic [ref=f87e2012]:
+                        - link [ref=f87e2014] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=data protection laws canada
+                          - img [ref=f87e2015]
+                        - link [ref=f87e2017] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=data protection laws canada
+                          - img [ref=f87e2018]
+                        - link [ref=f87e2020] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=data protection laws canada
+                          - img [ref=f87e2021]
+                        - link [ref=f87e2023] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=data protection laws canada
+                          - img [ref=f87e2024]
+                        - link [ref=f87e2026] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=data protection laws canada
+                          - img [ref=f87e2027]
+                        - link [ref=f87e2029] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=data protection laws canada
+                          - img [ref=f87e2030]
+                  - generic [ref=f87e2032]:
+                    - generic [ref=f87e2034]: 78/100
+                    - generic [ref=f87e2036]: "310"
+                    - generic [ref=f87e2038]: $7.25
+                - generic [ref=f87e2044]:
+                  - generic [ref=f87e2045]:
+                    - checkbox [ref=f87e2048] [cursor=pointer]
+                    - generic [ref=f87e2050]:
+                      - generic [ref=f87e2054]: managed soc canada
+                      - generic [ref=f87e2058]:
+                        - link [ref=f87e2060] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=managed soc canada
+                          - img [ref=f87e2061]
+                        - link [ref=f87e2063] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=managed soc canada
+                          - img [ref=f87e2064]
+                        - link [ref=f87e2066] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=managed soc canada
+                          - img [ref=f87e2067]
+                        - link [ref=f87e2069] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=managed soc canada
+                          - img [ref=f87e2070]
+                        - link [ref=f87e2072] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=managed soc canada
+                          - img [ref=f87e2073]
+                        - link [ref=f87e2075] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=managed soc canada
+                          - img [ref=f87e2076]
+                  - generic [ref=f87e2078]:
+                    - generic [ref=f87e2080]: 77/100
+                    - generic [ref=f87e2082]: "300"
+                    - generic [ref=f87e2084]: $0.48
+                - generic [ref=f87e2090]:
+                  - generic [ref=f87e2091]:
+                    - checkbox [ref=f87e2094] [cursor=pointer]
+                    - generic [ref=f87e2096]:
+                      - generic [ref=f87e2100]: cloud network security
+                      - generic [ref=f87e2104]:
+                        - link [ref=f87e2106] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cloud network security
+                          - img [ref=f87e2107]
+                        - link [ref=f87e2109] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cloud network security
+                          - img [ref=f87e2110]
+                        - link [ref=f87e2112] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cloud network security
+                          - img [ref=f87e2113]
+                        - link [ref=f87e2115] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cloud network security
+                          - img [ref=f87e2116]
+                        - link [ref=f87e2118] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cloud network security
+                          - img [ref=f87e2119]
+                        - link [ref=f87e2121] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cloud network security
+                          - img [ref=f87e2122]
+                  - generic [ref=f87e2124]:
+                    - generic [ref=f87e2126]: 76/100
+                    - generic [ref=f87e2128]: "110"
+                    - generic [ref=f87e2130]: $4.32
+                - generic [ref=f87e2136]:
+                  - generic [ref=f87e2137]:
+                    - checkbox [ref=f87e2140] [cursor=pointer]
+                    - generic [ref=f87e2142]:
+                      - generic [ref=f87e2146]: external attack detection
+                      - generic [ref=f87e2150]:
+                        - link [ref=f87e2152] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=external attack detection
+                          - img [ref=f87e2153]
+                        - link [ref=f87e2155] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=external attack detection
+                          - img [ref=f87e2156]
+                        - link [ref=f87e2158] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=external attack detection
+                          - img [ref=f87e2159]
+                        - link [ref=f87e2161] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=external attack detection
+                          - img [ref=f87e2162]
+                        - link [ref=f87e2164] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=external attack detection
+                          - img [ref=f87e2165]
+                        - link [ref=f87e2167] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=external attack detection
+                          - img [ref=f87e2168]
+                  - generic [ref=f87e2170]:
+                    - generic [ref=f87e2172]: 76/100
+                    - generic [ref=f87e2174]: "225"
+                    - generic [ref=f87e2176]: $0.43
+                - generic [ref=f87e2182]:
+                  - generic [ref=f87e2183]:
+                    - checkbox [ref=f87e2186] [cursor=pointer]
+                    - generic [ref=f87e2188]:
+                      - generic [ref=f87e2192]: vpn solutions canada
+                      - generic [ref=f87e2196]:
+                        - link [ref=f87e2198] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=vpn solutions canada
+                          - img [ref=f87e2199]
+                        - link [ref=f87e2201] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=vpn solutions canada
+                          - img [ref=f87e2202]
+                        - link [ref=f87e2204] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=vpn solutions canada
+                          - img [ref=f87e2205]
+                        - link [ref=f87e2207] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=vpn solutions canada
+                          - img [ref=f87e2208]
+                        - link [ref=f87e2210] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=vpn solutions canada
+                          - img [ref=f87e2211]
+                        - link [ref=f87e2213] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=vpn solutions canada
+                          - img [ref=f87e2214]
+                  - generic [ref=f87e2216]:
+                    - generic [ref=f87e2218]: 75/100
+                    - generic [ref=f87e2220]: "253"
+                    - generic [ref=f87e2222]: $0.76
+                - generic [ref=f87e2228]:
+                  - generic [ref=f87e2229]:
+                    - checkbox [ref=f87e2232] [cursor=pointer]
+                    - generic [ref=f87e2234]:
+                      - generic [ref=f87e2238]: endpoint security tools
+                      - generic [ref=f87e2242]:
+                        - link [ref=f87e2244] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=endpoint security tools
+                          - img [ref=f87e2245]
+                        - link [ref=f87e2247] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=endpoint security tools
+                          - img [ref=f87e2248]
+                        - link [ref=f87e2250] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=endpoint security tools
+                          - img [ref=f87e2251]
+                        - link [ref=f87e2253] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=endpoint security tools
+                          - img [ref=f87e2254]
+                        - link [ref=f87e2256] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=endpoint security tools
+                          - img [ref=f87e2257]
+                        - link [ref=f87e2259] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=endpoint security tools
+                          - img [ref=f87e2260]
+                  - generic [ref=f87e2262]:
+                    - generic [ref=f87e2264]: 75/100
+                    - generic [ref=f87e2266]: "220"
+                    - generic [ref=f87e2268]: $0.91
+                - generic [ref=f87e2274]:
+                  - generic [ref=f87e2275]:
+                    - checkbox [ref=f87e2278] [cursor=pointer]
+                    - generic [ref=f87e2280]:
+                      - generic [ref=f87e2284]: security patch management
+                      - generic [ref=f87e2288]:
+                        - link [ref=f87e2290] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security patch management
+                          - img [ref=f87e2291]
+                        - link [ref=f87e2293] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security patch management
+                          - img [ref=f87e2294]
+                        - link [ref=f87e2296] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security patch management
+                          - img [ref=f87e2297]
+                        - link [ref=f87e2299] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security patch management
+                          - img [ref=f87e2300]
+                        - link [ref=f87e2302] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security patch management
+                          - img [ref=f87e2303]
+                        - link [ref=f87e2305] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security patch management
+                          - img [ref=f87e2306]
+                  - generic [ref=f87e2308]:
+                    - generic [ref=f87e2310]: 74/100
+                    - generic [ref=f87e2312]: "291"
+                    - generic [ref=f87e2314]: $0.66
+                - generic [ref=f87e2320]:
+                  - generic [ref=f87e2321]:
+                    - checkbox [ref=f87e2324] [cursor=pointer]
+                    - generic [ref=f87e2326]:
+                      - generic [ref=f87e2330]: managed firewall services
+                      - generic [ref=f87e2334]:
+                        - link [ref=f87e2336] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=managed firewall services
+                          - img [ref=f87e2337]
+                        - link [ref=f87e2339] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=managed firewall services
+                          - img [ref=f87e2340]
+                        - link [ref=f87e2342] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=managed firewall services
+                          - img [ref=f87e2343]
+                        - link [ref=f87e2345] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=managed firewall services
+                          - img [ref=f87e2346]
+                        - link [ref=f87e2348] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=managed firewall services
+                          - img [ref=f87e2349]
+                        - link [ref=f87e2351] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=managed firewall services
+                          - img [ref=f87e2352]
+                  - generic [ref=f87e2354]:
+                    - generic [ref=f87e2356]: 73/100
+                    - generic [ref=f87e2358]: "279"
+                    - generic [ref=f87e2360]: $0.95
+                - generic [ref=f87e2366]:
+                  - generic [ref=f87e2367]:
+                    - checkbox [ref=f87e2370] [cursor=pointer]
+                    - generic [ref=f87e2372]:
+                      - generic [ref=f87e2376]: multi factor authentication
+                      - generic [ref=f87e2380]:
+                        - link [ref=f87e2382] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=multi factor authentication
+                          - img [ref=f87e2383]
+                        - link [ref=f87e2385] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=multi factor authentication
+                          - img [ref=f87e2386]
+                        - link [ref=f87e2388] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=multi factor authentication
+                          - img [ref=f87e2389]
+                        - link [ref=f87e2391] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=multi factor authentication
+                          - img [ref=f87e2392]
+                        - link [ref=f87e2394] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=multi factor authentication
+                          - img [ref=f87e2395]
+                        - link [ref=f87e2397] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=multi factor authentication
+                          - img [ref=f87e2398]
+                  - generic [ref=f87e2400]:
+                    - generic [ref=f87e2402]: 73/100
+                    - generic [ref=f87e2404]: 12,000
+                    - generic [ref=f87e2406]: $9.12
+                - generic [ref=f87e2412]:
+                  - generic [ref=f87e2413]:
+                    - checkbox [ref=f87e2416] [cursor=pointer]
+                    - generic [ref=f87e2418]:
+                      - generic [ref=f87e2422]: zero trust adoption canada
+                      - generic [ref=f87e2426]:
+                        - link [ref=f87e2428] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=zero trust adoption canada
+                          - img [ref=f87e2429]
+                        - link [ref=f87e2431] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=zero trust adoption canada
+                          - img [ref=f87e2432]
+                        - link [ref=f87e2434] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=zero trust adoption canada
+                          - img [ref=f87e2435]
+                        - link [ref=f87e2437] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=zero trust adoption canada
+                          - img [ref=f87e2438]
+                        - link [ref=f87e2440] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=zero trust adoption canada
+                          - img [ref=f87e2441]
+                        - link [ref=f87e2443] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=zero trust adoption canada
+                          - img [ref=f87e2444]
+                  - generic [ref=f87e2446]:
+                    - generic [ref=f87e2448]: 72/100
+                    - generic [ref=f87e2450]: "233"
+                    - generic [ref=f87e2452]: $0.83
+                - generic [ref=f87e2458]:
+                  - generic [ref=f87e2459]:
+                    - checkbox [ref=f87e2462] [cursor=pointer]
+                    - generic [ref=f87e2464]:
+                      - generic [ref=f87e2468]: perimeter security trends
+                      - generic [ref=f87e2472]:
+                        - link [ref=f87e2474] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=perimeter security trends
+                          - img [ref=f87e2475]
+                        - link [ref=f87e2477] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=perimeter security trends
+                          - img [ref=f87e2478]
+                        - link [ref=f87e2480] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=perimeter security trends
+                          - img [ref=f87e2481]
+                        - link [ref=f87e2483] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=perimeter security trends
+                          - img [ref=f87e2484]
+                        - link [ref=f87e2486] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=perimeter security trends
+                          - img [ref=f87e2487]
+                        - link [ref=f87e2489] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=perimeter security trends
+                          - img [ref=f87e2490]
+                  - generic [ref=f87e2492]:
+                    - generic [ref=f87e2494]: 72/100
+                    - generic [ref=f87e2496]: "224"
+                    - generic [ref=f87e2498]: $0.55
+                - generic [ref=f87e2504]:
+                  - generic [ref=f87e2505]:
+                    - checkbox [ref=f87e2508] [cursor=pointer]
+                    - generic [ref=f87e2510]:
+                      - generic [ref=f87e2514]: advanced email filtering
+                      - generic [ref=f87e2518]:
+                        - link [ref=f87e2520] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=advanced email filtering
+                          - img [ref=f87e2521]
+                        - link [ref=f87e2523] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=advanced email filtering
+                          - img [ref=f87e2524]
+                        - link [ref=f87e2526] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=advanced email filtering
+                          - img [ref=f87e2527]
+                        - link [ref=f87e2529] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=advanced email filtering
+                          - img [ref=f87e2530]
+                        - link [ref=f87e2532] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=advanced email filtering
+                          - img [ref=f87e2533]
+                        - link [ref=f87e2535] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=advanced email filtering
+                          - img [ref=f87e2536]
+                  - generic [ref=f87e2538]:
+                    - generic [ref=f87e2540]: 71/100
+                    - generic [ref=f87e2542]: "252"
+                    - generic [ref=f87e2544]: $0.87
+                - generic [ref=f87e2550]:
+                  - generic [ref=f87e2551]:
+                    - checkbox [ref=f87e2554] [cursor=pointer]
+                    - generic [ref=f87e2556]:
+                      - generic [ref=f87e2560]: canadian security breaches
+                      - generic [ref=f87e2564]:
+                        - link [ref=f87e2566] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=canadian security breaches
+                          - img [ref=f87e2567]
+                        - link [ref=f87e2569] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=canadian security breaches
+                          - img [ref=f87e2570]
+                        - link [ref=f87e2572] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=canadian security breaches
+                          - img [ref=f87e2573]
+                        - link [ref=f87e2575] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=canadian security breaches
+                          - img [ref=f87e2576]
+                        - link [ref=f87e2578] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=canadian security breaches
+                          - img [ref=f87e2579]
+                        - link [ref=f87e2581] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=canadian security breaches
+                          - img [ref=f87e2582]
+                  - generic [ref=f87e2584]:
+                    - generic [ref=f87e2586]: 70/100
+                    - generic [ref=f87e2588]: "278"
+                    - generic [ref=f87e2590]: $0.87
+                - generic [ref=f87e2596]:
+                  - generic [ref=f87e2597]:
+                    - checkbox [ref=f87e2600] [cursor=pointer]
+                    - generic [ref=f87e2602]:
+                      - generic [ref=f87e2606]: phishing simulation tools
+                      - generic [ref=f87e2610]:
+                        - link [ref=f87e2612] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=phishing simulation tools
+                          - img [ref=f87e2613]
+                        - link [ref=f87e2615] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=phishing simulation tools
+                          - img [ref=f87e2616]
+                        - link [ref=f87e2618] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=phishing simulation tools
+                          - img [ref=f87e2619]
+                        - link [ref=f87e2621] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=phishing simulation tools
+                          - img [ref=f87e2622]
+                        - link [ref=f87e2624] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=phishing simulation tools
+                          - img [ref=f87e2625]
+                        - link [ref=f87e2627] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=phishing simulation tools
+                          - img [ref=f87e2628]
+                  - generic [ref=f87e2630]:
+                    - generic [ref=f87e2632]: 70/100
+                    - generic [ref=f87e2634]: "282"
+                    - generic [ref=f87e2636]: $0.27
+                - generic [ref=f87e2642]:
+                  - generic [ref=f87e2643]:
+                    - checkbox [ref=f87e2646] [cursor=pointer]
+                    - generic [ref=f87e2648]:
+                      - generic [ref=f87e2652]: network segmentation best practices
+                      - generic [ref=f87e2656]:
+                        - link [ref=f87e2658] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=network segmentation best practices
+                          - img [ref=f87e2659]
+                        - link [ref=f87e2661] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=network segmentation best practices
+                          - img [ref=f87e2662]
+                        - link [ref=f87e2664] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=network segmentation best practices
+                          - img [ref=f87e2665]
+                        - link [ref=f87e2667] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=network segmentation best practices
+                          - img [ref=f87e2668]
+                        - link [ref=f87e2670] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=network segmentation best practices
+                          - img [ref=f87e2671]
+                        - link [ref=f87e2673] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=network segmentation best practices
+                          - img [ref=f87e2674]
+                  - generic [ref=f87e2676]:
+                    - generic [ref=f87e2678]: 69/100
+                    - generic [ref=f87e2680]: "40"
+                    - generic [ref=f87e2682]: $10.94
+                - generic [ref=f87e2688]:
+                  - generic [ref=f87e2689]:
+                    - checkbox [ref=f87e2692] [cursor=pointer]
+                    - generic [ref=f87e2694]:
+                      - generic [ref=f87e2698]: intrusion detection systems
+                      - generic [ref=f87e2702]:
+                        - link [ref=f87e2704] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=intrusion detection systems
+                          - img [ref=f87e2705]
+                        - link [ref=f87e2707] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=intrusion detection systems
+                          - img [ref=f87e2708]
+                        - link [ref=f87e2710] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=intrusion detection systems
+                          - img [ref=f87e2711]
+                        - link [ref=f87e2713] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=intrusion detection systems
+                          - img [ref=f87e2714]
+                        - link [ref=f87e2716] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=intrusion detection systems
+                          - img [ref=f87e2717]
+                        - link [ref=f87e2719] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=intrusion detection systems
+                          - img [ref=f87e2720]
+                  - generic [ref=f87e2722]:
+                    - generic [ref=f87e2724]: 68/100
+                    - generic [ref=f87e2726]: "980"
+                    - generic [ref=f87e2728]: $16.51
+                - generic [ref=f87e2734]:
+                  - generic [ref=f87e2735]:
+                    - checkbox [ref=f87e2738] [cursor=pointer]
+                    - generic [ref=f87e2740]:
+                      - generic [ref=f87e2744]: threat hunting canada
+                      - generic [ref=f87e2748]:
+                        - link [ref=f87e2750] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=threat hunting canada
+                          - img [ref=f87e2751]
+                        - link [ref=f87e2753] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=threat hunting canada
+                          - img [ref=f87e2754]
+                        - link [ref=f87e2756] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=threat hunting canada
+                          - img [ref=f87e2757]
+                        - link [ref=f87e2759] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=threat hunting canada
+                          - img [ref=f87e2760]
+                        - link [ref=f87e2762] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=threat hunting canada
+                          - img [ref=f87e2763]
+                        - link [ref=f87e2765] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=threat hunting canada
+                          - img [ref=f87e2766]
+                  - generic [ref=f87e2768]:
+                    - generic [ref=f87e2770]: 68/100
+                    - generic [ref=f87e2772]: "230"
+                    - generic [ref=f87e2774]: $0.68
+                - generic [ref=f87e2780]:
+                  - generic [ref=f87e2781]:
+                    - checkbox [ref=f87e2784] [cursor=pointer]
+                    - generic [ref=f87e2786]:
+                      - generic [ref=f87e2790]: malware prevention tools
+                      - generic [ref=f87e2794]:
+                        - link [ref=f87e2796] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=malware prevention tools
+                          - img [ref=f87e2797]
+                        - link [ref=f87e2799] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=malware prevention tools
+                          - img [ref=f87e2800]
+                        - link [ref=f87e2802] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=malware prevention tools
+                          - img [ref=f87e2803]
+                        - link [ref=f87e2805] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=malware prevention tools
+                          - img [ref=f87e2806]
+                        - link [ref=f87e2808] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=malware prevention tools
+                          - img [ref=f87e2809]
+                        - link [ref=f87e2811] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=malware prevention tools
+                          - img [ref=f87e2812]
+                  - generic [ref=f87e2814]:
+                    - generic [ref=f87e2816]: 67/100
+                    - generic [ref=f87e2818]: "339"
+                    - generic [ref=f87e2820]: $0.27
+                - generic [ref=f87e2826]:
+                  - generic [ref=f87e2827]:
+                    - checkbox [ref=f87e2830] [cursor=pointer]
+                    - generic [ref=f87e2832]:
+                      - generic [ref=f87e2836]: ddos protection canada
+                      - generic [ref=f87e2840]:
+                        - link [ref=f87e2842] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=ddos protection canada
+                          - img [ref=f87e2843]
+                        - link [ref=f87e2845] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=ddos protection canada
+                          - img [ref=f87e2846]
+                        - link [ref=f87e2848] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=ddos protection canada
+                          - img [ref=f87e2849]
+                        - link [ref=f87e2851] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=ddos protection canada
+                          - img [ref=f87e2852]
+                        - link [ref=f87e2854] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=ddos protection canada
+                          - img [ref=f87e2855]
+                        - link [ref=f87e2857] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=ddos protection canada
+                          - img [ref=f87e2858]
+                  - generic [ref=f87e2860]:
+                    - generic [ref=f87e2862]: 67/100
+                    - generic [ref=f87e2864]: "295"
+                    - generic [ref=f87e2866]: $0.81
+                - generic [ref=f87e2872]:
+                  - generic [ref=f87e2873]:
+                    - checkbox [ref=f87e2876] [cursor=pointer]
+                    - generic [ref=f87e2878]:
+                      - generic [ref=f87e2882]: mobile device security
+                      - generic [ref=f87e2886]:
+                        - link [ref=f87e2888] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=mobile device security
+                          - img [ref=f87e2889]
+                        - link [ref=f87e2891] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=mobile device security
+                          - img [ref=f87e2892]
+                        - link [ref=f87e2894] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=mobile device security
+                          - img [ref=f87e2895]
+                        - link [ref=f87e2897] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=mobile device security
+                          - img [ref=f87e2898]
+                        - link [ref=f87e2900] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=mobile device security
+                          - img [ref=f87e2901]
+                        - link [ref=f87e2903] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=mobile device security
+                          - img [ref=f87e2904]
+                  - generic [ref=f87e2906]:
+                    - generic [ref=f87e2908]: 66/100
+                    - generic [ref=f87e2910]: "60"
+                    - generic [ref=f87e2912]: $12.04
+                - generic [ref=f87e2918]:
+                  - generic [ref=f87e2919]:
+                    - checkbox [ref=f87e2922] [cursor=pointer]
+                    - generic [ref=f87e2924]:
+                      - generic [ref=f87e2928]: cyber threat landscape canada
+                      - generic [ref=f87e2932]:
+                        - link [ref=f87e2934] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber threat landscape canada
+                          - img [ref=f87e2935]
+                        - link [ref=f87e2937] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber threat landscape canada
+                          - img [ref=f87e2938]
+                        - link [ref=f87e2940] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber threat landscape canada
+                          - img [ref=f87e2941]
+                        - link [ref=f87e2943] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber threat landscape canada
+                          - img [ref=f87e2944]
+                        - link [ref=f87e2946] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber threat landscape canada
+                          - img [ref=f87e2947]
+                        - link [ref=f87e2949] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber threat landscape canada
+                          - img [ref=f87e2950]
+                  - generic [ref=f87e2952]:
+                    - generic [ref=f87e2954]: 65/100
+                    - generic [ref=f87e2956]: "400"
+                    - generic [ref=f87e2958]: $0.37
+                - generic [ref=f87e2964]:
+                  - generic [ref=f87e2965]:
+                    - checkbox [ref=f87e2968] [cursor=pointer]
+                    - generic [ref=f87e2970]:
+                      - generic [ref=f87e2974]: siem solutions for enterprises
+                      - generic [ref=f87e2978]:
+                        - link [ref=f87e2980] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=siem solutions for enterprises
+                          - img [ref=f87e2981]
+                        - link [ref=f87e2983] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=siem solutions for enterprises
+                          - img [ref=f87e2984]
+                        - link [ref=f87e2986] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=siem solutions for enterprises
+                          - img [ref=f87e2987]
+                        - link [ref=f87e2989] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=siem solutions for enterprises
+                          - img [ref=f87e2990]
+                        - link [ref=f87e2992] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=siem solutions for enterprises
+                          - img [ref=f87e2993]
+                        - link [ref=f87e2995] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=siem solutions for enterprises
+                          - img [ref=f87e2996]
+                  - generic [ref=f87e2998]:
+                    - generic [ref=f87e3000]: 65/100
+                    - generic [ref=f87e3002]: "194"
+                    - generic [ref=f87e3004]: $0.74
+                - generic [ref=f87e3010]:
+                  - generic [ref=f87e3011]:
+                    - checkbox [ref=f87e3014] [cursor=pointer]
+                    - generic [ref=f87e3016]:
+                      - generic [ref=f87e3020]: vulnerability scanning tools
+                      - generic [ref=f87e3024]:
+                        - link [ref=f87e3026] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=vulnerability scanning tools
+                          - img [ref=f87e3027]
+                        - link [ref=f87e3029] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=vulnerability scanning tools
+                          - img [ref=f87e3030]
+                        - link [ref=f87e3032] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=vulnerability scanning tools
+                          - img [ref=f87e3033]
+                        - link [ref=f87e3035] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=vulnerability scanning tools
+                          - img [ref=f87e3036]
+                        - link [ref=f87e3038] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=vulnerability scanning tools
+                          - img [ref=f87e3039]
+                        - link [ref=f87e3041] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=vulnerability scanning tools
+                          - img [ref=f87e3042]
+                  - generic [ref=f87e3044]:
+                    - generic [ref=f87e3046]: 64/100
+                    - generic [ref=f87e3048]: "130"
+                    - generic [ref=f87e3050]: $64.13
+                - generic [ref=f87e3056]:
+                  - generic [ref=f87e3057]:
+                    - checkbox [ref=f87e3060] [cursor=pointer]
+                    - generic [ref=f87e3062]:
+                      - generic [ref=f87e3066]: security automation tools
+                      - generic [ref=f87e3070]:
+                        - link [ref=f87e3072] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security automation tools
+                          - img [ref=f87e3073]
+                        - link [ref=f87e3075] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security automation tools
+                          - img [ref=f87e3076]
+                        - link [ref=f87e3078] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security automation tools
+                          - img [ref=f87e3079]
+                        - link [ref=f87e3081] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security automation tools
+                          - img [ref=f87e3082]
+                        - link [ref=f87e3084] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security automation tools
+                          - img [ref=f87e3085]
+                        - link [ref=f87e3087] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security automation tools
+                          - img [ref=f87e3088]
+                  - generic [ref=f87e3090]:
+                    - generic [ref=f87e3092]: 64/100
+                    - generic [ref=f87e3094]: "175"
+                    - generic [ref=f87e3096]: $0.73
+                - generic [ref=f87e3102]:
+                  - generic [ref=f87e3103]:
+                    - checkbox [ref=f87e3106] [cursor=pointer]
+                    - generic [ref=f87e3108]:
+                      - generic [ref=f87e3112]: public cloud security
+                      - generic [ref=f87e3116]:
+                        - link [ref=f87e3118] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=public cloud security
+                          - img [ref=f87e3119]
+                        - link [ref=f87e3121] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=public cloud security
+                          - img [ref=f87e3122]
+                        - link [ref=f87e3124] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=public cloud security
+                          - img [ref=f87e3125]
+                        - link [ref=f87e3127] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=public cloud security
+                          - img [ref=f87e3128]
+                        - link [ref=f87e3130] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=public cloud security
+                          - img [ref=f87e3131]
+                        - link [ref=f87e3133] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=public cloud security
+                          - img [ref=f87e3134]
+                  - generic [ref=f87e3136]:
+                    - generic [ref=f87e3138]: 63/100
+                    - generic [ref=f87e3140]: "319"
+                    - generic [ref=f87e3142]: $0.39
+                - generic [ref=f87e3148]:
+                  - generic [ref=f87e3149]:
+                    - checkbox [ref=f87e3152] [cursor=pointer]
+                    - generic [ref=f87e3154]:
+                      - generic [ref=f87e3158]: aws security canada
+                      - generic [ref=f87e3162]:
+                        - link [ref=f87e3164] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=aws security canada
+                          - img [ref=f87e3165]
+                        - link [ref=f87e3167] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=aws security canada
+                          - img [ref=f87e3168]
+                        - link [ref=f87e3170] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=aws security canada
+                          - img [ref=f87e3171]
+                        - link [ref=f87e3173] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=aws security canada
+                          - img [ref=f87e3174]
+                        - link [ref=f87e3176] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=aws security canada
+                          - img [ref=f87e3177]
+                        - link [ref=f87e3179] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=aws security canada
+                          - img [ref=f87e3180]
+                  - generic [ref=f87e3182]:
+                    - generic [ref=f87e3184]: 62/100
+                    - generic [ref=f87e3186]: "291"
+                    - generic [ref=f87e3188]: $0.59
+                - generic [ref=f87e3194]:
+                  - generic [ref=f87e3195]:
+                    - checkbox [ref=f87e3198] [cursor=pointer]
+                    - generic [ref=f87e3200]:
+                      - generic [ref=f87e3204]: azure security tools
+                      - generic [ref=f87e3208]:
+                        - link [ref=f87e3210] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=azure security tools
+                          - img [ref=f87e3211]
+                        - link [ref=f87e3213] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=azure security tools
+                          - img [ref=f87e3214]
+                        - link [ref=f87e3216] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=azure security tools
+                          - img [ref=f87e3217]
+                        - link [ref=f87e3219] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=azure security tools
+                          - img [ref=f87e3220]
+                        - link [ref=f87e3222] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=azure security tools
+                          - img [ref=f87e3223]
+                        - link [ref=f87e3225] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=azure security tools
+                          - img [ref=f87e3226]
+                  - generic [ref=f87e3228]:
+                    - generic [ref=f87e3230]: 62/100
+                    - generic [ref=f87e3232]: "353"
+                    - generic [ref=f87e3234]: $0.43
+                - generic [ref=f87e3240]:
+                  - generic [ref=f87e3241]:
+                    - checkbox [ref=f87e3244] [cursor=pointer]
+                    - generic [ref=f87e3246]:
+                      - generic [ref=f87e3250]: google cloud security best practices
+                      - generic [ref=f87e3254]:
+                        - link [ref=f87e3256] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=google cloud security best practices
+                          - img [ref=f87e3257]
+                        - link [ref=f87e3259] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=google cloud security best practices
+                          - img [ref=f87e3260]
+                        - link [ref=f87e3262] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=google cloud security best practices
+                          - img [ref=f87e3263]
+                        - link [ref=f87e3265] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=google cloud security best practices
+                          - img [ref=f87e3266]
+                        - link [ref=f87e3268] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=google cloud security best practices
+                          - img [ref=f87e3269]
+                        - link [ref=f87e3271] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=google cloud security best practices
+                          - img [ref=f87e3272]
+                  - generic [ref=f87e3274]:
+                    - generic [ref=f87e3276]: 61/100
+                    - generic [ref=f87e3278]: "344"
+                    - generic [ref=f87e3280]: $0.71
+                - generic [ref=f87e3286]:
+                  - generic [ref=f87e3287]:
+                    - checkbox [ref=f87e3290] [cursor=pointer]
+                    - generic [ref=f87e3292]:
+                      - generic [ref=f87e3296]: cloud access security broker
+                      - generic [ref=f87e3300]:
+                        - link [ref=f87e3302] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cloud access security broker
+                          - img [ref=f87e3303]
+                        - link [ref=f87e3305] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cloud access security broker
+                          - img [ref=f87e3306]
+                        - link [ref=f87e3308] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cloud access security broker
+                          - img [ref=f87e3309]
+                        - link [ref=f87e3311] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cloud access security broker
+                          - img [ref=f87e3312]
+                        - link [ref=f87e3314] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cloud access security broker
+                          - img [ref=f87e3315]
+                        - link [ref=f87e3317] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cloud access security broker
+                          - img [ref=f87e3318]
+                  - generic [ref=f87e3320]:
+                    - generic [ref=f87e3322]: 61/100
+                    - generic [ref=f87e3324]: 1,000
+                    - generic [ref=f87e3326]: $7.66
+                - generic [ref=f87e3332]:
+                  - generic [ref=f87e3333]:
+                    - checkbox [ref=f87e3336] [cursor=pointer]
+                    - generic [ref=f87e3338]:
+                      - generic [ref=f87e3342]: managed endpoint services
+                      - generic [ref=f87e3346]:
+                        - link [ref=f87e3348] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=managed endpoint services
+                          - img [ref=f87e3349]
+                        - link [ref=f87e3351] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=managed endpoint services
+                          - img [ref=f87e3352]
+                        - link [ref=f87e3354] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=managed endpoint services
+                          - img [ref=f87e3355]
+                        - link [ref=f87e3357] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=managed endpoint services
+                          - img [ref=f87e3358]
+                        - link [ref=f87e3360] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=managed endpoint services
+                          - img [ref=f87e3361]
+                        - link [ref=f87e3363] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=managed endpoint services
+                          - img [ref=f87e3364]
+                  - generic [ref=f87e3366]:
+                    - generic [ref=f87e3368]: 60/100
+                    - generic [ref=f87e3370]: "177"
+                    - generic [ref=f87e3372]: $0.38
+                - generic [ref=f87e3378]:
+                  - generic [ref=f87e3379]:
+                    - checkbox [ref=f87e3382] [cursor=pointer]
+                    - generic [ref=f87e3384]:
+                      - generic [ref=f87e3388]: toronto cyber security firms
+                      - generic [ref=f87e3392]:
+                        - link [ref=f87e3394] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=toronto cyber security firms
+                          - img [ref=f87e3395]
+                        - link [ref=f87e3397] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=toronto cyber security firms
+                          - img [ref=f87e3398]
+                        - link [ref=f87e3400] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=toronto cyber security firms
+                          - img [ref=f87e3401]
+                        - link [ref=f87e3403] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=toronto cyber security firms
+                          - img [ref=f87e3404]
+                        - link [ref=f87e3406] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=toronto cyber security firms
+                          - img [ref=f87e3407]
+                        - link [ref=f87e3409] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=toronto cyber security firms
+                          - img [ref=f87e3410]
+                  - generic [ref=f87e3412]:
+                    - generic [ref=f87e3414]: 59/100
+                    - generic [ref=f87e3416]: "350"
+                    - generic [ref=f87e3418]: $0.89
+                - generic [ref=f87e3424]:
+                  - generic [ref=f87e3425]:
+                    - checkbox [ref=f87e3428] [cursor=pointer]
+                    - generic [ref=f87e3430]:
+                      - generic [ref=f87e3434]: vancouver managed security
+                      - generic [ref=f87e3438]:
+                        - link [ref=f87e3440] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=vancouver managed security
+                          - img [ref=f87e3441]
+                        - link [ref=f87e3443] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=vancouver managed security
+                          - img [ref=f87e3444]
+                        - link [ref=f87e3446] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=vancouver managed security
+                          - img [ref=f87e3447]
+                        - link [ref=f87e3449] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=vancouver managed security
+                          - img [ref=f87e3450]
+                        - link [ref=f87e3452] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=vancouver managed security
+                          - img [ref=f87e3453]
+                        - link [ref=f87e3455] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=vancouver managed security
+                          - img [ref=f87e3456]
+                  - generic [ref=f87e3458]:
+                    - generic [ref=f87e3460]: 59/100
+                    - generic [ref=f87e3462]: "374"
+                    - generic [ref=f87e3464]: $0.56
+                - generic [ref=f87e3470]:
+                  - generic [ref=f87e3471]:
+                    - checkbox [ref=f87e3474] [cursor=pointer]
+                    - generic [ref=f87e3476]:
+                      - generic [ref=f87e3480]: montreal it security
+                      - generic [ref=f87e3484]:
+                        - link [ref=f87e3486] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=montreal it security
+                          - img [ref=f87e3487]
+                        - link [ref=f87e3489] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=montreal it security
+                          - img [ref=f87e3490]
+                        - link [ref=f87e3492] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=montreal it security
+                          - img [ref=f87e3493]
+                        - link [ref=f87e3495] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=montreal it security
+                          - img [ref=f87e3496]
+                        - link [ref=f87e3498] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=montreal it security
+                          - img [ref=f87e3499]
+                        - link [ref=f87e3501] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=montreal it security
+                          - img [ref=f87e3502]
+                  - generic [ref=f87e3504]:
+                    - generic [ref=f87e3506]: 58/100
+                    - generic [ref=f87e3508]: "386"
+                    - generic [ref=f87e3510]: $0.90
+                - generic [ref=f87e3516]:
+                  - generic [ref=f87e3517]:
+                    - checkbox [ref=f87e3520] [cursor=pointer]
+                    - generic [ref=f87e3522]:
+                      - generic [ref=f87e3526]: network defense strategies
+                      - generic [ref=f87e3530]:
+                        - link [ref=f87e3532] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=network defense strategies
+                          - img [ref=f87e3533]
+                        - link [ref=f87e3535] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=network defense strategies
+                          - img [ref=f87e3536]
+                        - link [ref=f87e3538] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=network defense strategies
+                          - img [ref=f87e3539]
+                        - link [ref=f87e3541] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=network defense strategies
+                          - img [ref=f87e3542]
+                        - link [ref=f87e3544] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=network defense strategies
+                          - img [ref=f87e3545]
+                        - link [ref=f87e3547] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=network defense strategies
+                          - img [ref=f87e3548]
+                  - generic [ref=f87e3550]:
+                    - generic [ref=f87e3552]: 58/100
+                    - generic [ref=f87e3554]: "236"
+                    - generic [ref=f87e3556]: $0.93
+                - generic [ref=f87e3562]:
+                  - generic [ref=f87e3563]:
+                    - checkbox [ref=f87e3566] [cursor=pointer]
+                    - generic [ref=f87e3568]:
+                      - generic [ref=f87e3572]: security analytics canada
+                      - generic [ref=f87e3576]:
+                        - link [ref=f87e3578] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security analytics canada
+                          - img [ref=f87e3579]
+                        - link [ref=f87e3581] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security analytics canada
+                          - img [ref=f87e3582]
+                        - link [ref=f87e3584] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security analytics canada
+                          - img [ref=f87e3585]
+                        - link [ref=f87e3587] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security analytics canada
+                          - img [ref=f87e3588]
+                        - link [ref=f87e3590] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security analytics canada
+                          - img [ref=f87e3591]
+                        - link [ref=f87e3593] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security analytics canada
+                          - img [ref=f87e3594]
+                  - generic [ref=f87e3596]:
+                    - generic [ref=f87e3598]: 57/100
+                    - generic [ref=f87e3600]: "319"
+                    - generic [ref=f87e3602]: $0.34
+                - generic [ref=f87e3608]:
+                  - generic [ref=f87e3609]:
+                    - checkbox [ref=f87e3612] [cursor=pointer]
+                    - generic [ref=f87e3614]:
+                      - generic [ref=f87e3618]: cyber threat reports 2024
+                      - generic [ref=f87e3622]:
+                        - link [ref=f87e3624] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber threat reports 2024
+                          - img [ref=f87e3625]
+                        - link [ref=f87e3627] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber threat reports 2024
+                          - img [ref=f87e3628]
+                        - link [ref=f87e3630] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber threat reports 2024
+                          - img [ref=f87e3631]
+                        - link [ref=f87e3633] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber threat reports 2024
+                          - img [ref=f87e3634]
+                        - link [ref=f87e3636] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber threat reports 2024
+                          - img [ref=f87e3637]
+                        - link [ref=f87e3639] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber threat reports 2024
+                          - img [ref=f87e3640]
+                  - generic [ref=f87e3642]:
+                    - generic [ref=f87e3644]: 56/100
+                    - generic [ref=f87e3646]: "296"
+                    - generic [ref=f87e3648]: $0.95
+                - generic [ref=f87e3654]:
+                  - generic [ref=f87e3655]:
+                    - checkbox [ref=f87e3658] [cursor=pointer]
+                    - generic [ref=f87e3660]:
+                      - generic [ref=f87e3664]: cybersecurity conference canada
+                      - generic [ref=f87e3668]:
+                        - link [ref=f87e3670] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity conference canada
+                          - img [ref=f87e3671]
+                        - link [ref=f87e3673] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity conference canada
+                          - img [ref=f87e3674]
+                        - link [ref=f87e3676] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity conference canada
+                          - img [ref=f87e3677]
+                        - link [ref=f87e3679] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity conference canada
+                          - img [ref=f87e3680]
+                        - link [ref=f87e3682] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity conference canada
+                          - img [ref=f87e3683]
+                        - link [ref=f87e3685] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity conference canada
+                          - img [ref=f87e3686]
+                  - generic [ref=f87e3688]:
+                    - generic [ref=f87e3690]: 56/100
+                    - generic [ref=f87e3692]: "50"
+                    - generic [ref=f87e3694]: $2.81
+                - generic [ref=f87e3700]:
+                  - generic [ref=f87e3701]:
+                    - checkbox [ref=f87e3704] [cursor=pointer]
+                    - generic [ref=f87e3706]:
+                      - generic [ref=f87e3710]: remote work security strategies
+                      - generic [ref=f87e3714]:
+                        - link [ref=f87e3716] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=remote work security strategies
+                          - img [ref=f87e3717]
+                        - link [ref=f87e3719] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=remote work security strategies
+                          - img [ref=f87e3720]
+                        - link [ref=f87e3722] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=remote work security strategies
+                          - img [ref=f87e3723]
+                        - link [ref=f87e3725] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=remote work security strategies
+                          - img [ref=f87e3726]
+                        - link [ref=f87e3728] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=remote work security strategies
+                          - img [ref=f87e3729]
+                        - link [ref=f87e3731] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=remote work security strategies
+                          - img [ref=f87e3732]
+                  - generic [ref=f87e3734]:
+                    - generic [ref=f87e3736]: 55/100
+                    - generic [ref=f87e3738]: "163"
+                    - generic [ref=f87e3740]: $0.80
+                - generic [ref=f87e3746]:
+                  - generic [ref=f87e3747]:
+                    - checkbox [ref=f87e3750] [cursor=pointer]
+                    - generic [ref=f87e3752]:
+                      - generic [ref=f87e3756]: next gen firewalls canada
+                      - generic [ref=f87e3760]:
+                        - link [ref=f87e3762] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=next gen firewalls canada
+                          - img [ref=f87e3763]
+                        - link [ref=f87e3765] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=next gen firewalls canada
+                          - img [ref=f87e3766]
+                        - link [ref=f87e3768] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=next gen firewalls canada
+                          - img [ref=f87e3769]
+                        - link [ref=f87e3771] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=next gen firewalls canada
+                          - img [ref=f87e3772]
+                        - link [ref=f87e3774] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=next gen firewalls canada
+                          - img [ref=f87e3775]
+                        - link [ref=f87e3777] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=next gen firewalls canada
+                          - img [ref=f87e3778]
+                  - generic [ref=f87e3780]:
+                    - generic [ref=f87e3782]: 55/100
+                    - generic [ref=f87e3784]: "164"
+                    - generic [ref=f87e3786]: $0.69
+                - generic [ref=f87e3792]:
+                  - generic [ref=f87e3793]:
+                    - checkbox [ref=f87e3796] [cursor=pointer]
+                    - generic [ref=f87e3798]:
+                      - generic [ref=f87e3802]: it audit canada
+                      - generic [ref=f87e3806]:
+                        - link [ref=f87e3808] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=it audit canada
+                          - img [ref=f87e3809]
+                        - link [ref=f87e3811] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=it audit canada
+                          - img [ref=f87e3812]
+                        - link [ref=f87e3814] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=it audit canada
+                          - img [ref=f87e3815]
+                        - link [ref=f87e3817] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=it audit canada
+                          - img [ref=f87e3818]
+                        - link [ref=f87e3820] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=it audit canada
+                          - img [ref=f87e3821]
+                        - link [ref=f87e3823] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=it audit canada
+                          - img [ref=f87e3824]
+                  - generic [ref=f87e3826]:
+                    - generic [ref=f87e3828]: 54/100
+                    - generic [ref=f87e3830]: "215"
+                    - generic [ref=f87e3832]: $0.88
+                - generic [ref=f87e3838]:
+                  - generic [ref=f87e3839]:
+                    - checkbox [ref=f87e3842] [cursor=pointer]
+                    - generic [ref=f87e3844]:
+                      - generic [ref=f87e3848]: identity management canada
+                      - generic [ref=f87e3852]:
+                        - link [ref=f87e3854] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=identity management canada
+                          - img [ref=f87e3855]
+                        - link [ref=f87e3857] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=identity management canada
+                          - img [ref=f87e3858]
+                        - link [ref=f87e3860] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=identity management canada
+                          - img [ref=f87e3861]
+                        - link [ref=f87e3863] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=identity management canada
+                          - img [ref=f87e3864]
+                        - link [ref=f87e3866] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=identity management canada
+                          - img [ref=f87e3867]
+                        - link [ref=f87e3869] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=identity management canada
+                          - img [ref=f87e3870]
+                  - generic [ref=f87e3872]:
+                    - generic [ref=f87e3874]: 53/100
+                    - generic [ref=f87e3876]: "296"
+                    - generic [ref=f87e3878]: $0.57
+                - generic [ref=f87e3884]:
+                  - generic [ref=f87e3885]:
+                    - checkbox [ref=f87e3888] [cursor=pointer]
+                    - generic [ref=f87e3890]:
+                      - generic [ref=f87e3894]: data loss prevention
+                      - generic [ref=f87e3898]:
+                        - link [ref=f87e3900] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=data loss prevention
+                          - img [ref=f87e3901]
+                        - link [ref=f87e3903] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=data loss prevention
+                          - img [ref=f87e3904]
+                        - link [ref=f87e3906] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=data loss prevention
+                          - img [ref=f87e3907]
+                        - link [ref=f87e3909] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=data loss prevention
+                          - img [ref=f87e3910]
+                        - link [ref=f87e3912] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=data loss prevention
+                          - img [ref=f87e3913]
+                        - link [ref=f87e3915] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=data loss prevention
+                          - img [ref=f87e3916]
+                  - generic [ref=f87e3918]:
+                    - generic [ref=f87e3920]: 53/100
+                    - generic [ref=f87e3922]: 3,000
+                    - generic [ref=f87e3924]: $51.99
+                - generic [ref=f87e3930]:
+                  - generic [ref=f87e3931]:
+                    - checkbox [ref=f87e3934] [cursor=pointer]
+                    - generic [ref=f87e3936]:
+                      - generic [ref=f87e3940]: tls encryption best practices
+                      - generic [ref=f87e3944]:
+                        - link [ref=f87e3946] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=tls encryption best practices
+                          - img [ref=f87e3947]
+                        - link [ref=f87e3949] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=tls encryption best practices
+                          - img [ref=f87e3950]
+                        - link [ref=f87e3952] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=tls encryption best practices
+                          - img [ref=f87e3953]
+                        - link [ref=f87e3955] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=tls encryption best practices
+                          - img [ref=f87e3956]
+                        - link [ref=f87e3958] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=tls encryption best practices
+                          - img [ref=f87e3959]
+                        - link [ref=f87e3961] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=tls encryption best practices
+                          - img [ref=f87e3962]
+                  - generic [ref=f87e3964]:
+                    - generic [ref=f87e3966]: 52/100
+                    - generic [ref=f87e3968]: "348"
+                    - generic [ref=f87e3970]: $0.65
+                - generic [ref=f87e3976]:
+                  - generic [ref=f87e3977]:
+                    - checkbox [ref=f87e3980] [cursor=pointer]
+                    - generic [ref=f87e3982]:
+                      - generic [ref=f87e3986]: office 365 security settings
+                      - generic [ref=f87e3990]:
+                        - link [ref=f87e3992] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=office 365 security settings
+                          - img [ref=f87e3993]
+                        - link [ref=f87e3995] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=office 365 security settings
+                          - img [ref=f87e3996]
+                        - link [ref=f87e3998] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=office 365 security settings
+                          - img [ref=f87e3999]
+                        - link [ref=f87e4001] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=office 365 security settings
+                          - img [ref=f87e4002]
+                        - link [ref=f87e4004] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=office 365 security settings
+                          - img [ref=f87e4005]
+                        - link [ref=f87e4007] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=office 365 security settings
+                          - img [ref=f87e4008]
+                  - generic [ref=f87e4010]:
+                    - generic [ref=f87e4012]: 52/100
+                    - generic [ref=f87e4014]: "192"
+                    - generic [ref=f87e4016]: $0.28
+                - generic [ref=f87e4022]:
+                  - generic [ref=f87e4023]:
+                    - checkbox [ref=f87e4026] [cursor=pointer]
+                    - generic [ref=f87e4028]:
+                      - generic [ref=f87e4032]: secure file sharing canada
+                      - generic [ref=f87e4036]:
+                        - link [ref=f87e4038] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=secure file sharing canada
+                          - img [ref=f87e4039]
+                        - link [ref=f87e4041] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=secure file sharing canada
+                          - img [ref=f87e4042]
+                        - link [ref=f87e4044] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=secure file sharing canada
+                          - img [ref=f87e4045]
+                        - link [ref=f87e4047] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=secure file sharing canada
+                          - img [ref=f87e4048]
+                        - link [ref=f87e4050] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=secure file sharing canada
+                          - img [ref=f87e4051]
+                        - link [ref=f87e4053] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=secure file sharing canada
+                          - img [ref=f87e4054]
+                  - generic [ref=f87e4056]:
+                    - generic [ref=f87e4058]: 51/100
+                    - generic [ref=f87e4060]: "174"
+                    - generic [ref=f87e4062]: $0.57
+                - generic [ref=f87e4068]:
+                  - generic [ref=f87e4069]:
+                    - checkbox [ref=f87e4072] [cursor=pointer]
+                    - generic [ref=f87e4074]:
+                      - generic [ref=f87e4078]: phishing email examples 2024
+                      - generic [ref=f87e4082]:
+                        - link [ref=f87e4084] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=phishing email examples 2024
+                          - img [ref=f87e4085]
+                        - link [ref=f87e4087] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=phishing email examples 2024
+                          - img [ref=f87e4088]
+                        - link [ref=f87e4090] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=phishing email examples 2024
+                          - img [ref=f87e4091]
+                        - link [ref=f87e4093] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=phishing email examples 2024
+                          - img [ref=f87e4094]
+                        - link [ref=f87e4096] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=phishing email examples 2024
+                          - img [ref=f87e4097]
+                        - link [ref=f87e4099] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=phishing email examples 2024
+                          - img [ref=f87e4100]
+                  - generic [ref=f87e4102]:
+                    - generic [ref=f87e4104]: 50/100
+                    - generic [ref=f87e4106]: "222"
+                    - generic [ref=f87e4108]: $0.47
+                - generic [ref=f87e4114]:
+                  - generic [ref=f87e4115]:
+                    - checkbox [ref=f87e4118] [cursor=pointer]
+                    - generic [ref=f87e4120]:
+                      - generic [ref=f87e4124]: security compliance checklist
+                      - generic [ref=f87e4128]:
+                        - link [ref=f87e4130] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security compliance checklist
+                          - img [ref=f87e4131]
+                        - link [ref=f87e4133] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security compliance checklist
+                          - img [ref=f87e4134]
+                        - link [ref=f87e4136] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security compliance checklist
+                          - img [ref=f87e4137]
+                        - link [ref=f87e4139] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security compliance checklist
+                          - img [ref=f87e4140]
+                        - link [ref=f87e4142] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security compliance checklist
+                          - img [ref=f87e4143]
+                        - link [ref=f87e4145] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security compliance checklist
+                          - img [ref=f87e4146]
+                  - generic [ref=f87e4148]:
+                    - generic [ref=f87e4150]: 50/100
+                    - generic [ref=f87e4152]: "381"
+                    - generic [ref=f87e4154]: $0.43
+                - generic [ref=f87e4160]:
+                  - generic [ref=f87e4161]:
+                    - checkbox [ref=f87e4164] [cursor=pointer]
+                    - generic [ref=f87e4166]:
+                      - generic [ref=f87e4170]: password policy guidelines
+                      - generic [ref=f87e4174]:
+                        - link [ref=f87e4176] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=password policy guidelines
+                          - img [ref=f87e4177]
+                        - link [ref=f87e4179] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=password policy guidelines
+                          - img [ref=f87e4180]
+                        - link [ref=f87e4182] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=password policy guidelines
+                          - img [ref=f87e4183]
+                        - link [ref=f87e4185] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=password policy guidelines
+                          - img [ref=f87e4186]
+                        - link [ref=f87e4188] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=password policy guidelines
+                          - img [ref=f87e4189]
+                        - link [ref=f87e4191] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=password policy guidelines
+                          - img [ref=f87e4192]
+                  - generic [ref=f87e4194]:
+                    - generic [ref=f87e4196]: 49/100
+                    - generic [ref=f87e4198]: "204"
+                    - generic [ref=f87e4200]: $0.25
+                - generic [ref=f87e4206]:
+                  - generic [ref=f87e4207]:
+                    - checkbox [ref=f87e4210] [cursor=pointer]
+                    - generic [ref=f87e4212]:
+                      - generic [ref=f87e4216]: cyber risk quantification
+                      - generic [ref=f87e4220]:
+                        - link [ref=f87e4222] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber risk quantification
+                          - img [ref=f87e4223]
+                        - link [ref=f87e4225] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber risk quantification
+                          - img [ref=f87e4226]
+                        - link [ref=f87e4228] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber risk quantification
+                          - img [ref=f87e4229]
+                        - link [ref=f87e4231] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber risk quantification
+                          - img [ref=f87e4232]
+                        - link [ref=f87e4234] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber risk quantification
+                          - img [ref=f87e4235]
+                        - link [ref=f87e4237] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber risk quantification
+                          - img [ref=f87e4238]
+                  - generic [ref=f87e4240]:
+                    - generic [ref=f87e4242]: 48/100
+                    - generic [ref=f87e4244]: "366"
+                    - generic [ref=f87e4246]: $0.26
+                - generic [ref=f87e4252]:
+                  - generic [ref=f87e4253]:
+                    - checkbox [ref=f87e4256] [cursor=pointer]
+                    - generic [ref=f87e4258]:
+                      - generic [ref=f87e4262]: network visibility tools
+                      - generic [ref=f87e4266]:
+                        - link [ref=f87e4268] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=network visibility tools
+                          - img [ref=f87e4269]
+                        - link [ref=f87e4271] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=network visibility tools
+                          - img [ref=f87e4272]
+                        - link [ref=f87e4274] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=network visibility tools
+                          - img [ref=f87e4275]
+                        - link [ref=f87e4277] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=network visibility tools
+                          - img [ref=f87e4278]
+                        - link [ref=f87e4280] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=network visibility tools
+                          - img [ref=f87e4281]
+                        - link [ref=f87e4283] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=network visibility tools
+                          - img [ref=f87e4284]
+                  - generic [ref=f87e4286]:
+                    - generic [ref=f87e4288]: 48/100
+                    - generic [ref=f87e4290]: "386"
+                    - generic [ref=f87e4292]: $0.72
+                - generic [ref=f87e4298]:
+                  - generic [ref=f87e4299]:
+                    - checkbox [ref=f87e4302] [cursor=pointer]
+                    - generic [ref=f87e4304]:
+                      - generic [ref=f87e4308]: security monitoring canada
+                      - generic [ref=f87e4312]:
+                        - link [ref=f87e4314] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security monitoring canada
+                          - img [ref=f87e4315]
+                        - link [ref=f87e4317] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security monitoring canada
+                          - img [ref=f87e4318]
+                        - link [ref=f87e4320] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security monitoring canada
+                          - img [ref=f87e4321]
+                        - link [ref=f87e4323] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security monitoring canada
+                          - img [ref=f87e4324]
+                        - link [ref=f87e4326] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security monitoring canada
+                          - img [ref=f87e4327]
+                        - link [ref=f87e4329] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security monitoring canada
+                          - img [ref=f87e4330]
+                  - generic [ref=f87e4332]:
+                    - generic [ref=f87e4334]: 47/100
+                    - generic [ref=f87e4336]: "50"
+                    - generic [ref=f87e4338]: $6.81
+                - generic [ref=f87e4344]:
+                  - generic [ref=f87e4345]:
+                    - checkbox [ref=f87e4348] [cursor=pointer]
+                    - generic [ref=f87e4350]:
+                      - generic [ref=f87e4354]: security posture assessment
+                      - generic [ref=f87e4358]:
+                        - link [ref=f87e4360] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security posture assessment
+                          - img [ref=f87e4361]
+                        - link [ref=f87e4363] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security posture assessment
+                          - img [ref=f87e4364]
+                        - link [ref=f87e4366] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security posture assessment
+                          - img [ref=f87e4367]
+                        - link [ref=f87e4369] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security posture assessment
+                          - img [ref=f87e4370]
+                        - link [ref=f87e4372] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security posture assessment
+                          - img [ref=f87e4373]
+                        - link [ref=f87e4375] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security posture assessment
+                          - img [ref=f87e4376]
+                  - generic [ref=f87e4378]:
+                    - generic [ref=f87e4380]: 47/100
+                    - generic [ref=f87e4382]: "368"
+                    - generic [ref=f87e4384]: $0.92
+                - generic [ref=f87e4390]:
+                  - generic [ref=f87e4391]:
+                    - checkbox [ref=f87e4394] [cursor=pointer]
+                    - generic [ref=f87e4396]:
+                      - generic [ref=f87e4400]: toronto network security services
+                      - generic [ref=f87e4404]:
+                        - link [ref=f87e4406] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=toronto network security services
+                          - img [ref=f87e4407]
+                        - link [ref=f87e4409] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=toronto network security services
+                          - img [ref=f87e4410]
+                        - link [ref=f87e4412] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=toronto network security services
+                          - img [ref=f87e4413]
+                        - link [ref=f87e4415] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=toronto network security services
+                          - img [ref=f87e4416]
+                        - link [ref=f87e4418] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=toronto network security services
+                          - img [ref=f87e4419]
+                        - link [ref=f87e4421] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=toronto network security services
+                          - img [ref=f87e4422]
+                  - generic [ref=f87e4424]:
+                    - generic [ref=f87e4426]: 46/100
+                    - generic [ref=f87e4428]: "227"
+                    - generic [ref=f87e4430]: $0.65
+                - generic [ref=f87e4436]:
+                  - generic [ref=f87e4437]:
+                    - checkbox [ref=f87e4440] [cursor=pointer]
+                    - generic [ref=f87e4442]:
+                      - generic [ref=f87e4446]: cyber attack response playbook
+                      - generic [ref=f87e4450]:
+                        - link [ref=f87e4452] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber attack response playbook
+                          - img [ref=f87e4453]
+                        - link [ref=f87e4455] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber attack response playbook
+                          - img [ref=f87e4456]
+                        - link [ref=f87e4458] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber attack response playbook
+                          - img [ref=f87e4459]
+                        - link [ref=f87e4461] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber attack response playbook
+                          - img [ref=f87e4462]
+                        - link [ref=f87e4464] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber attack response playbook
+                          - img [ref=f87e4465]
+                        - link [ref=f87e4467] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber attack response playbook
+                          - img [ref=f87e4468]
+                  - generic [ref=f87e4470]:
+                    - generic [ref=f87e4472]: 45/100
+                    - generic [ref=f87e4474]: "288"
+                    - generic [ref=f87e4476]: $0.86
+                - generic [ref=f87e4482]:
+                  - generic [ref=f87e4483]:
+                    - checkbox [ref=f87e4486] [cursor=pointer]
+                    - generic [ref=f87e4488]:
+                      - generic [ref=f87e4492]: ciso resources canada
+                      - generic [ref=f87e4496]:
+                        - link [ref=f87e4498] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=ciso resources canada
+                          - img [ref=f87e4499]
+                        - link [ref=f87e4501] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=ciso resources canada
+                          - img [ref=f87e4502]
+                        - link [ref=f87e4504] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=ciso resources canada
+                          - img [ref=f87e4505]
+                        - link [ref=f87e4507] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=ciso resources canada
+                          - img [ref=f87e4508]
+                        - link [ref=f87e4510] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=ciso resources canada
+                          - img [ref=f87e4511]
+                        - link [ref=f87e4513] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=ciso resources canada
+                          - img [ref=f87e4514]
+                  - generic [ref=f87e4516]:
+                    - generic [ref=f87e4518]: 45/100
+                    - generic [ref=f87e4520]: "315"
+                    - generic [ref=f87e4522]: $0.45
+                - generic [ref=f87e4528]:
+                  - generic [ref=f87e4529]:
+                    - checkbox [ref=f87e4532] [cursor=pointer]
+                    - generic [ref=f87e4534]:
+                      - generic [ref=f87e4538]: cybersecurity jobs canada
+                      - generic [ref=f87e4542]:
+                        - link [ref=f87e4544] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity jobs canada
+                          - img [ref=f87e4545]
+                        - link [ref=f87e4547] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity jobs canada
+                          - img [ref=f87e4548]
+                        - link [ref=f87e4550] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity jobs canada
+                          - img [ref=f87e4551]
+                        - link [ref=f87e4553] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity jobs canada
+                          - img [ref=f87e4554]
+                        - link [ref=f87e4556] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity jobs canada
+                          - img [ref=f87e4557]
+                        - link [ref=f87e4559] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity jobs canada
+                          - img [ref=f87e4560]
+                  - generic [ref=f87e4562]:
+                    - generic [ref=f87e4564]: 44/100
+                    - generic [ref=f87e4566]: 1,000
+                    - generic [ref=f87e4568]: $1.03
+                - generic [ref=f87e4574]:
+                  - generic [ref=f87e4575]:
+                    - checkbox [ref=f87e4578] [cursor=pointer]
+                    - generic [ref=f87e4580]:
+                      - generic [ref=f87e4584]: ai in cybersecurity
+                      - generic [ref=f87e4588]:
+                        - link [ref=f87e4590] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=ai in cybersecurity
+                          - img [ref=f87e4591]
+                        - link [ref=f87e4593] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=ai in cybersecurity
+                          - img [ref=f87e4594]
+                        - link [ref=f87e4596] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=ai in cybersecurity
+                          - img [ref=f87e4597]
+                        - link [ref=f87e4599] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=ai in cybersecurity
+                          - img [ref=f87e4600]
+                        - link [ref=f87e4602] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=ai in cybersecurity
+                          - img [ref=f87e4603]
+                        - link [ref=f87e4605] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=ai in cybersecurity
+                          - img [ref=f87e4606]
+                  - generic [ref=f87e4608]:
+                    - generic [ref=f87e4610]: 44/100
+                    - generic [ref=f87e4612]: "250"
+                    - generic [ref=f87e4614]: $16.43
+                - generic [ref=f87e4620]:
+                  - generic [ref=f87e4621]:
+                    - checkbox [ref=f87e4624] [cursor=pointer]
+                    - generic [ref=f87e4626]:
+                      - generic [ref=f87e4630]: spear phishing prevention
+                      - generic [ref=f87e4634]:
+                        - link [ref=f87e4636] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=spear phishing prevention
+                          - img [ref=f87e4637]
+                        - link [ref=f87e4639] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=spear phishing prevention
+                          - img [ref=f87e4640]
+                        - link [ref=f87e4642] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=spear phishing prevention
+                          - img [ref=f87e4643]
+                        - link [ref=f87e4645] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=spear phishing prevention
+                          - img [ref=f87e4646]
+                        - link [ref=f87e4648] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=spear phishing prevention
+                          - img [ref=f87e4649]
+                        - link [ref=f87e4651] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=spear phishing prevention
+                          - img [ref=f87e4652]
+                  - generic [ref=f87e4654]:
+                    - generic [ref=f87e4656]: 43/100
+                    - generic [ref=f87e4658]: "328"
+                    - generic [ref=f87e4660]: $0.31
+                - generic [ref=f87e4666]:
+                  - generic [ref=f87e4667]:
+                    - checkbox [ref=f87e4670] [cursor=pointer]
+                    - generic [ref=f87e4672]:
+                      - generic [ref=f87e4676]: malware sandbox services
+                      - generic [ref=f87e4680]:
+                        - link [ref=f87e4682] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=malware sandbox services
+                          - img [ref=f87e4683]
+                        - link [ref=f87e4685] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=malware sandbox services
+                          - img [ref=f87e4686]
+                        - link [ref=f87e4688] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=malware sandbox services
+                          - img [ref=f87e4689]
+                        - link [ref=f87e4691] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=malware sandbox services
+                          - img [ref=f87e4692]
+                        - link [ref=f87e4694] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=malware sandbox services
+                          - img [ref=f87e4695]
+                        - link [ref=f87e4697] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=malware sandbox services
+                          - img [ref=f87e4698]
+                  - generic [ref=f87e4700]:
+                    - generic [ref=f87e4702]: 42/100
+                    - generic [ref=f87e4704]: "248"
+                    - generic [ref=f87e4706]: $0.48
+                - generic [ref=f87e4712]:
+                  - generic [ref=f87e4713]:
+                    - checkbox [ref=f87e4716] [cursor=pointer]
+                    - generic [ref=f87e4718]:
+                      - generic [ref=f87e4722]: cloud app security canada
+                      - generic [ref=f87e4726]:
+                        - link [ref=f87e4728] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cloud app security canada
+                          - img [ref=f87e4729]
+                        - link [ref=f87e4731] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cloud app security canada
+                          - img [ref=f87e4732]
+                        - link [ref=f87e4734] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cloud app security canada
+                          - img [ref=f87e4735]
+                        - link [ref=f87e4737] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cloud app security canada
+                          - img [ref=f87e4738]
+                        - link [ref=f87e4740] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cloud app security canada
+                          - img [ref=f87e4741]
+                        - link [ref=f87e4743] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cloud app security canada
+                          - img [ref=f87e4744]
+                  - generic [ref=f87e4746]:
+                    - generic [ref=f87e4748]: 42/100
+                    - generic [ref=f87e4750]: "363"
+                    - generic [ref=f87e4752]: $0.81
+                - generic [ref=f87e4758]:
+                  - generic [ref=f87e4759]:
+                    - checkbox [ref=f87e4762] [cursor=pointer]
+                    - generic [ref=f87e4764]:
+                      - generic [ref=f87e4768]: cybersecurity consulting toronto
+                      - generic [ref=f87e4772]:
+                        - link [ref=f87e4774] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity consulting toronto
+                          - img [ref=f87e4775]
+                        - link [ref=f87e4777] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity consulting toronto
+                          - img [ref=f87e4778]
+                        - link [ref=f87e4780] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity consulting toronto
+                          - img [ref=f87e4781]
+                        - link [ref=f87e4783] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity consulting toronto
+                          - img [ref=f87e4784]
+                        - link [ref=f87e4786] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity consulting toronto
+                          - img [ref=f87e4787]
+                        - link [ref=f87e4789] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity consulting toronto
+                          - img [ref=f87e4790]
+                  - generic [ref=f87e4792]:
+                    - generic [ref=f87e4794]: 41/100
+                    - generic [ref=f87e4796]: "347"
+                    - generic [ref=f87e4798]: $0.59
+                - generic [ref=f87e4804]:
+                  - generic [ref=f87e4805]:
+                    - checkbox [ref=f87e4808] [cursor=pointer]
+                    - generic [ref=f87e4810]:
+                      - generic [ref=f87e4814]: endpoint detection and response
+                      - generic [ref=f87e4818]:
+                        - link [ref=f87e4820] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=endpoint detection and response
+                          - img [ref=f87e4821]
+                        - link [ref=f87e4823] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=endpoint detection and response
+                          - img [ref=f87e4824]
+                        - link [ref=f87e4826] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=endpoint detection and response
+                          - img [ref=f87e4827]
+                        - link [ref=f87e4829] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=endpoint detection and response
+                          - img [ref=f87e4830]
+                        - link [ref=f87e4832] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=endpoint detection and response
+                          - img [ref=f87e4833]
+                        - link [ref=f87e4835] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=endpoint detection and response
+                          - img [ref=f87e4836]
+                  - generic [ref=f87e4838]:
+                    - generic [ref=f87e4840]: 41/100
+                    - generic [ref=f87e4842]: 2,700
+                    - generic [ref=f87e4844]: $89.36
+                - generic [ref=f87e4850]:
+                  - generic [ref=f87e4851]:
+                    - checkbox [ref=f87e4854] [cursor=pointer]
+                    - generic [ref=f87e4856]:
+                      - generic [ref=f87e4860]: soar platforms canada
+                      - generic [ref=f87e4864]:
+                        - link [ref=f87e4866] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=soar platforms canada
+                          - img [ref=f87e4867]
+                        - link [ref=f87e4869] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=soar platforms canada
+                          - img [ref=f87e4870]
+                        - link [ref=f87e4872] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=soar platforms canada
+                          - img [ref=f87e4873]
+                        - link [ref=f87e4875] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=soar platforms canada
+                          - img [ref=f87e4876]
+                        - link [ref=f87e4878] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=soar platforms canada
+                          - img [ref=f87e4879]
+                        - link [ref=f87e4881] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=soar platforms canada
+                          - img [ref=f87e4882]
+                  - generic [ref=f87e4884]:
+                    - generic [ref=f87e4886]: 40/100
+                    - generic [ref=f87e4888]: "247"
+                    - generic [ref=f87e4890]: $0.63
+                - generic [ref=f87e4896]:
+                  - generic [ref=f87e4897]:
+                    - checkbox [ref=f87e4900] [cursor=pointer]
+                    - generic [ref=f87e4902]:
+                      - generic [ref=f87e4906]: threat intelligence automation
+                      - generic [ref=f87e4910]:
+                        - link [ref=f87e4912] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=threat intelligence automation
+                          - img [ref=f87e4913]
+                        - link [ref=f87e4915] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=threat intelligence automation
+                          - img [ref=f87e4916]
+                        - link [ref=f87e4918] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=threat intelligence automation
+                          - img [ref=f87e4919]
+                        - link [ref=f87e4921] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=threat intelligence automation
+                          - img [ref=f87e4922]
+                        - link [ref=f87e4924] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=threat intelligence automation
+                          - img [ref=f87e4925]
+                        - link [ref=f87e4927] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=threat intelligence automation
+                          - img [ref=f87e4928]
+                  - generic [ref=f87e4930]:
+                    - generic [ref=f87e4932]: 39/100
+                    - generic [ref=f87e4934]: "231"
+                    - generic [ref=f87e4936]: $0.74
+                - generic [ref=f87e4942]:
+                  - generic [ref=f87e4943]:
+                    - checkbox [ref=f87e4946] [cursor=pointer]
+                    - generic [ref=f87e4948]:
+                      - generic [ref=f87e4952]: internal threat mitigation
+                      - generic [ref=f87e4956]:
+                        - link [ref=f87e4958] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=internal threat mitigation
+                          - img [ref=f87e4959]
+                        - link [ref=f87e4961] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=internal threat mitigation
+                          - img [ref=f87e4962]
+                        - link [ref=f87e4964] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=internal threat mitigation
+                          - img [ref=f87e4965]
+                        - link [ref=f87e4967] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=internal threat mitigation
+                          - img [ref=f87e4968]
+                        - link [ref=f87e4970] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=internal threat mitigation
+                          - img [ref=f87e4971]
+                        - link [ref=f87e4973] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=internal threat mitigation
+                          - img [ref=f87e4974]
+                  - generic [ref=f87e4976]:
+                    - generic [ref=f87e4978]: 39/100
+                    - generic [ref=f87e4980]: "351"
+                    - generic [ref=f87e4982]: $0.59
+                - generic [ref=f87e4988]:
+                  - generic [ref=f87e4989]:
+                    - checkbox [ref=f87e4992] [cursor=pointer]
+                    - generic [ref=f87e4994]:
+                      - generic [ref=f87e4998]: it outsourcing canada
+                      - generic [ref=f87e5002]:
+                        - link [ref=f87e5004] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=it outsourcing canada
+                          - img [ref=f87e5005]
+                        - link [ref=f87e5007] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=it outsourcing canada
+                          - img [ref=f87e5008]
+                        - link [ref=f87e5010] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=it outsourcing canada
+                          - img [ref=f87e5011]
+                        - link [ref=f87e5013] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=it outsourcing canada
+                          - img [ref=f87e5014]
+                        - link [ref=f87e5016] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=it outsourcing canada
+                          - img [ref=f87e5017]
+                        - link [ref=f87e5019] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=it outsourcing canada
+                          - img [ref=f87e5020]
+                  - generic [ref=f87e5022]:
+                    - generic [ref=f87e5024]: 38/100
+                    - generic [ref=f87e5026]: "228"
+                    - generic [ref=f87e5028]: $0.27
+                - generic [ref=f87e5034]:
+                  - generic [ref=f87e5035]:
+                    - checkbox [ref=f87e5038] [cursor=pointer]
+                    - generic [ref=f87e5040]:
+                      - generic [ref=f87e5044]: cybersecurity policy canada
+                      - generic [ref=f87e5048]:
+                        - link [ref=f87e5050] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity policy canada
+                          - img [ref=f87e5051]
+                        - link [ref=f87e5053] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity policy canada
+                          - img [ref=f87e5054]
+                        - link [ref=f87e5056] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity policy canada
+                          - img [ref=f87e5057]
+                        - link [ref=f87e5059] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity policy canada
+                          - img [ref=f87e5060]
+                        - link [ref=f87e5062] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity policy canada
+                          - img [ref=f87e5063]
+                        - link [ref=f87e5065] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity policy canada
+                          - img [ref=f87e5066]
+                  - generic [ref=f87e5068]:
+                    - generic [ref=f87e5070]: 38/100
+                    - generic [ref=f87e5072]: "188"
+                    - generic [ref=f87e5074]: $0.70
+                - generic [ref=f87e5080]:
+                  - generic [ref=f87e5081]:
+                    - checkbox [ref=f87e5084] [cursor=pointer]
+                    - generic [ref=f87e5086]:
+                      - generic [ref=f87e5090]: ransomware response steps
+                      - generic [ref=f87e5094]:
+                        - link [ref=f87e5096] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=ransomware response steps
+                          - img [ref=f87e5097]
+                        - link [ref=f87e5099] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=ransomware response steps
+                          - img [ref=f87e5100]
+                        - link [ref=f87e5102] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=ransomware response steps
+                          - img [ref=f87e5103]
+                        - link [ref=f87e5105] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=ransomware response steps
+                          - img [ref=f87e5106]
+                        - link [ref=f87e5108] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=ransomware response steps
+                          - img [ref=f87e5109]
+                        - link [ref=f87e5111] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=ransomware response steps
+                          - img [ref=f87e5112]
+                  - generic [ref=f87e5114]:
+                    - generic [ref=f87e5116]: 37/100
+                    - generic [ref=f87e5118]: "248"
+                    - generic [ref=f87e5120]: $0.62
+                - generic [ref=f87e5126]:
+                  - generic [ref=f87e5127]:
+                    - checkbox [ref=f87e5130] [cursor=pointer]
+                    - generic [ref=f87e5132]:
+                      - generic [ref=f87e5136]: phishing training for staff
+                      - generic [ref=f87e5140]:
+                        - link [ref=f87e5142] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=phishing training for staff
+                          - img [ref=f87e5143]
+                        - link [ref=f87e5145] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=phishing training for staff
+                          - img [ref=f87e5146]
+                        - link [ref=f87e5148] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=phishing training for staff
+                          - img [ref=f87e5149]
+                        - link [ref=f87e5151] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=phishing training for staff
+                          - img [ref=f87e5152]
+                        - link [ref=f87e5154] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=phishing training for staff
+                          - img [ref=f87e5155]
+                        - link [ref=f87e5157] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=phishing training for staff
+                          - img [ref=f87e5158]
+                  - generic [ref=f87e5160]:
+                    - generic [ref=f87e5162]: 36/100
+                    - generic [ref=f87e5164]: "169"
+                    - generic [ref=f87e5166]: $0.31
+                - generic [ref=f87e5172]:
+                  - generic [ref=f87e5173]:
+                    - checkbox [ref=f87e5176] [cursor=pointer]
+                    - generic [ref=f87e5178]:
+                      - generic [ref=f87e5182]: executive security training
+                      - generic [ref=f87e5186]:
+                        - link [ref=f87e5188] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=executive security training
+                          - img [ref=f87e5189]
+                        - link [ref=f87e5191] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=executive security training
+                          - img [ref=f87e5192]
+                        - link [ref=f87e5194] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=executive security training
+                          - img [ref=f87e5195]
+                        - link [ref=f87e5197] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=executive security training
+                          - img [ref=f87e5198]
+                        - link [ref=f87e5200] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=executive security training
+                          - img [ref=f87e5201]
+                        - link [ref=f87e5203] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=executive security training
+                          - img [ref=f87e5204]
+                  - generic [ref=f87e5206]:
+                    - generic [ref=f87e5208]: 36/100
+                    - generic [ref=f87e5210]: "50"
+                    - generic [ref=f87e5212]: $1.96
+                - generic [ref=f87e5218]:
+                  - generic [ref=f87e5219]:
+                    - checkbox [ref=f87e5222] [cursor=pointer]
+                    - generic [ref=f87e5224]:
+                      - generic [ref=f87e5228]: security vendor comparison
+                      - generic [ref=f87e5232]:
+                        - link [ref=f87e5234] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security vendor comparison
+                          - img [ref=f87e5235]
+                        - link [ref=f87e5237] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security vendor comparison
+                          - img [ref=f87e5238]
+                        - link [ref=f87e5240] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security vendor comparison
+                          - img [ref=f87e5241]
+                        - link [ref=f87e5243] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security vendor comparison
+                          - img [ref=f87e5244]
+                        - link [ref=f87e5246] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security vendor comparison
+                          - img [ref=f87e5247]
+                        - link [ref=f87e5249] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security vendor comparison
+                          - img [ref=f87e5250]
+                  - generic [ref=f87e5252]:
+                    - generic [ref=f87e5254]: 35/100
+                    - generic [ref=f87e5256]: "366"
+                    - generic [ref=f87e5258]: $0.56
+                - generic [ref=f87e5264]:
+                  - generic [ref=f87e5265]:
+                    - checkbox [ref=f87e5268] [cursor=pointer]
+                    - generic [ref=f87e5270]:
+                      - generic [ref=f87e5274]: critical infrastructure security
+                      - generic [ref=f87e5278]:
+                        - link [ref=f87e5280] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=critical infrastructure security
+                          - img [ref=f87e5281]
+                        - link [ref=f87e5283] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=critical infrastructure security
+                          - img [ref=f87e5284]
+                        - link [ref=f87e5286] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=critical infrastructure security
+                          - img [ref=f87e5287]
+                        - link [ref=f87e5289] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=critical infrastructure security
+                          - img [ref=f87e5290]
+                        - link [ref=f87e5292] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=critical infrastructure security
+                          - img [ref=f87e5293]
+                        - link [ref=f87e5295] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=critical infrastructure security
+                          - img [ref=f87e5296]
+                  - generic [ref=f87e5298]:
+                    - generic [ref=f87e5300]: 35/100
+                    - generic [ref=f87e5302]: "20"
+                    - generic [ref=f87e5304]: $55.02
+                - generic [ref=f87e5310]:
+                  - generic [ref=f87e5311]:
+                    - checkbox [ref=f87e5314] [cursor=pointer]
+                    - generic [ref=f87e5316]:
+                      - generic [ref=f87e5320]: penetration testing services canada
+                      - generic [ref=f87e5324]:
+                        - link [ref=f87e5326] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=penetration testing services canada
+                          - img [ref=f87e5327]
+                        - link [ref=f87e5329] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=penetration testing services canada
+                          - img [ref=f87e5330]
+                        - link [ref=f87e5332] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=penetration testing services canada
+                          - img [ref=f87e5333]
+                        - link [ref=f87e5335] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=penetration testing services canada
+                          - img [ref=f87e5336]
+                        - link [ref=f87e5338] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=penetration testing services canada
+                          - img [ref=f87e5339]
+                        - link [ref=f87e5341] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=penetration testing services canada
+                          - img [ref=f87e5342]
+                  - generic [ref=f87e5344]:
+                    - generic [ref=f87e5346]: 34/100
+                    - generic [ref=f87e5348]: "204"
+                    - generic [ref=f87e5350]: $0.27
+                - generic [ref=f87e5356]:
+                  - generic [ref=f87e5357]:
+                    - checkbox [ref=f87e5360] [cursor=pointer]
+                    - generic [ref=f87e5362]:
+                      - generic [ref=f87e5366]: network security audits
+                      - generic [ref=f87e5370]:
+                        - link [ref=f87e5372] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=network security audits
+                          - img [ref=f87e5373]
+                        - link [ref=f87e5375] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=network security audits
+                          - img [ref=f87e5376]
+                        - link [ref=f87e5378] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=network security audits
+                          - img [ref=f87e5379]
+                        - link [ref=f87e5381] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=network security audits
+                          - img [ref=f87e5382]
+                        - link [ref=f87e5384] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=network security audits
+                          - img [ref=f87e5385]
+                        - link [ref=f87e5387] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=network security audits
+                          - img [ref=f87e5388]
+                  - generic [ref=f87e5390]:
+                    - generic [ref=f87e5392]: 33/100
+                    - generic [ref=f87e5394]: "234"
+                    - generic [ref=f87e5396]: $0.78
+                - generic [ref=f87e5402]:
+                  - generic [ref=f87e5403]:
+                    - checkbox [ref=f87e5406] [cursor=pointer]
+                    - generic [ref=f87e5408]:
+                      - generic [ref=f87e5412]: cyber maturity assessment
+                      - generic [ref=f87e5416]:
+                        - link [ref=f87e5418] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber maturity assessment
+                          - img [ref=f87e5419]
+                        - link [ref=f87e5421] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber maturity assessment
+                          - img [ref=f87e5422]
+                        - link [ref=f87e5424] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber maturity assessment
+                          - img [ref=f87e5425]
+                        - link [ref=f87e5427] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber maturity assessment
+                          - img [ref=f87e5428]
+                        - link [ref=f87e5430] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber maturity assessment
+                          - img [ref=f87e5431]
+                        - link [ref=f87e5433] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber maturity assessment
+                          - img [ref=f87e5434]
+                  - generic [ref=f87e5436]:
+                    - generic [ref=f87e5438]: 33/100
+                    - generic [ref=f87e5440]: "274"
+                    - generic [ref=f87e5442]: $0.57
+                - generic [ref=f87e5448]:
+                  - generic [ref=f87e5449]:
+                    - checkbox [ref=f87e5452] [cursor=pointer]
+                    - generic [ref=f87e5454]:
+                      - generic [ref=f87e5458]: zero trust architecture guide
+                      - generic [ref=f87e5462]:
+                        - link [ref=f87e5464] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=zero trust architecture guide
+                          - img [ref=f87e5465]
+                        - link [ref=f87e5467] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=zero trust architecture guide
+                          - img [ref=f87e5468]
+                        - link [ref=f87e5470] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=zero trust architecture guide
+                          - img [ref=f87e5471]
+                        - link [ref=f87e5473] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=zero trust architecture guide
+                          - img [ref=f87e5474]
+                        - link [ref=f87e5476] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=zero trust architecture guide
+                          - img [ref=f87e5477]
+                        - link [ref=f87e5479] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=zero trust architecture guide
+                          - img [ref=f87e5480]
+                  - generic [ref=f87e5482]:
+                    - generic [ref=f87e5484]: 32/100
+                    - generic [ref=f87e5486]: "390"
+                    - generic [ref=f87e5488]: $0.28
+                - generic [ref=f87e5494]:
+                  - generic [ref=f87e5495]:
+                    - checkbox [ref=f87e5498] [cursor=pointer]
+                    - generic [ref=f87e5500]:
+                      - generic [ref=f87e5504]: iot device protection
+                      - generic [ref=f87e5508]:
+                        - link [ref=f87e5510] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=iot device protection
+                          - img [ref=f87e5511]
+                        - link [ref=f87e5513] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=iot device protection
+                          - img [ref=f87e5514]
+                        - link [ref=f87e5516] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=iot device protection
+                          - img [ref=f87e5517]
+                        - link [ref=f87e5519] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=iot device protection
+                          - img [ref=f87e5520]
+                        - link [ref=f87e5522] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=iot device protection
+                          - img [ref=f87e5523]
+                        - link [ref=f87e5525] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=iot device protection
+                          - img [ref=f87e5526]
+                  - generic [ref=f87e5528]:
+                    - generic [ref=f87e5530]: 32/100
+                    - generic [ref=f87e5532]: "355"
+                    - generic [ref=f87e5534]: $0.85
+                - generic [ref=f87e5540]:
+                  - generic [ref=f87e5541]:
+                    - checkbox [ref=f87e5544] [cursor=pointer]
+                    - generic [ref=f87e5546]:
+                      - generic [ref=f87e5550]: malware analysis tools
+                      - generic [ref=f87e5554]:
+                        - link [ref=f87e5556] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=malware analysis tools
+                          - img [ref=f87e5557]
+                        - link [ref=f87e5559] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=malware analysis tools
+                          - img [ref=f87e5560]
+                        - link [ref=f87e5562] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=malware analysis tools
+                          - img [ref=f87e5563]
+                        - link [ref=f87e5565] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=malware analysis tools
+                          - img [ref=f87e5566]
+                        - link [ref=f87e5568] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=malware analysis tools
+                          - img [ref=f87e5569]
+                        - link [ref=f87e5571] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=malware analysis tools
+                          - img [ref=f87e5572]
+                  - generic [ref=f87e5574]:
+                    - generic [ref=f87e5576]: 31/100
+                    - generic [ref=f87e5578]: "80"
+                    - generic [ref=f87e5580]: $5.83
+                - generic [ref=f87e5586]:
+                  - generic [ref=f87e5587]:
+                    - checkbox [ref=f87e5590] [cursor=pointer]
+                    - generic [ref=f87e5592]:
+                      - generic [ref=f87e5596]: cloud security configuration
+                      - generic [ref=f87e5600]:
+                        - link [ref=f87e5602] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cloud security configuration
+                          - img [ref=f87e5603]
+                        - link [ref=f87e5605] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cloud security configuration
+                          - img [ref=f87e5606]
+                        - link [ref=f87e5608] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cloud security configuration
+                          - img [ref=f87e5609]
+                        - link [ref=f87e5611] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cloud security configuration
+                          - img [ref=f87e5612]
+                        - link [ref=f87e5614] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cloud security configuration
+                          - img [ref=f87e5615]
+                        - link [ref=f87e5617] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cloud security configuration
+                          - img [ref=f87e5618]
+                  - generic [ref=f87e5620]:
+                    - generic [ref=f87e5622]: 30/100
+                    - generic [ref=f87e5624]: "314"
+                    - generic [ref=f87e5626]: $0.76
+                - generic [ref=f87e5632]:
+                  - generic [ref=f87e5633]:
+                    - checkbox [ref=f87e5636] [cursor=pointer]
+                    - generic [ref=f87e5638]:
+                      - generic [ref=f87e5642]: cybersecurity regulations canada
+                      - generic [ref=f87e5646]:
+                        - link [ref=f87e5648] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity regulations canada
+                          - img [ref=f87e5649]
+                        - link [ref=f87e5651] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity regulations canada
+                          - img [ref=f87e5652]
+                        - link [ref=f87e5654] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity regulations canada
+                          - img [ref=f87e5655]
+                        - link [ref=f87e5657] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity regulations canada
+                          - img [ref=f87e5658]
+                        - link [ref=f87e5660] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity regulations canada
+                          - img [ref=f87e5661]
+                        - link [ref=f87e5663] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity regulations canada
+                          - img [ref=f87e5664]
+                  - generic [ref=f87e5666]:
+                    - generic [ref=f87e5668]: 30/100
+                    - generic [ref=f87e5670]: "360"
+                    - generic [ref=f87e5672]: $0.87
+                - generic [ref=f87e5678]:
+                  - generic [ref=f87e5679]:
+                    - checkbox [ref=f87e5682] [cursor=pointer]
+                    - generic [ref=f87e5684]:
+                      - generic [ref=f87e5688]: managed detection and response canada
+                      - generic [ref=f87e5692]:
+                        - link [ref=f87e5694] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=managed detection and response canada
+                          - img [ref=f87e5695]
+                        - link [ref=f87e5697] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=managed detection and response canada
+                          - img [ref=f87e5698]
+                        - link [ref=f87e5700] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=managed detection and response canada
+                          - img [ref=f87e5701]
+                        - link [ref=f87e5703] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=managed detection and response canada
+                          - img [ref=f87e5704]
+                        - link [ref=f87e5706] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=managed detection and response canada
+                          - img [ref=f87e5707]
+                        - link [ref=f87e5709] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=managed detection and response canada
+                          - img [ref=f87e5710]
+                  - generic [ref=f87e5712]:
+                    - generic [ref=f87e5714]: 29/100
+                    - generic [ref=f87e5716]: "160"
+                    - generic [ref=f87e5718]: $0.38
+                - generic [ref=f87e5724]:
+                  - generic [ref=f87e5725]:
+                    - checkbox [ref=f87e5728] [cursor=pointer]
+                    - generic [ref=f87e5730]:
+                      - generic [ref=f87e5734]: cyber threat mapping
+                      - generic [ref=f87e5738]:
+                        - link [ref=f87e5740] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber threat mapping
+                          - img [ref=f87e5741]
+                        - link [ref=f87e5743] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber threat mapping
+                          - img [ref=f87e5744]
+                        - link [ref=f87e5746] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber threat mapping
+                          - img [ref=f87e5747]
+                        - link [ref=f87e5749] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber threat mapping
+                          - img [ref=f87e5750]
+                        - link [ref=f87e5752] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber threat mapping
+                          - img [ref=f87e5753]
+                        - link [ref=f87e5755] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber threat mapping
+                          - img [ref=f87e5756]
+                  - generic [ref=f87e5758]:
+                    - generic [ref=f87e5760]: 28/100
+                    - generic [ref=f87e5762]: "375"
+                    - generic [ref=f87e5764]: $0.85
+                - generic [ref=f87e5770]:
+                  - generic [ref=f87e5771]:
+                    - checkbox [ref=f87e5774] [cursor=pointer]
+                    - generic [ref=f87e5776]:
+                      - generic [ref=f87e5780]: security reporting tools
+                      - generic [ref=f87e5784]:
+                        - link [ref=f87e5786] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security reporting tools
+                          - img [ref=f87e5787]
+                        - link [ref=f87e5789] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security reporting tools
+                          - img [ref=f87e5790]
+                        - link [ref=f87e5792] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security reporting tools
+                          - img [ref=f87e5793]
+                        - link [ref=f87e5795] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security reporting tools
+                          - img [ref=f87e5796]
+                        - link [ref=f87e5798] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security reporting tools
+                          - img [ref=f87e5799]
+                        - link [ref=f87e5801] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security reporting tools
+                          - img [ref=f87e5802]
+                  - generic [ref=f87e5804]:
+                    - generic [ref=f87e5806]: 28/100
+                    - generic [ref=f87e5808]: "279"
+                    - generic [ref=f87e5810]: $0.48
+                - generic [ref=f87e5816]:
+                  - generic [ref=f87e5817]:
+                    - checkbox [ref=f87e5820] [cursor=pointer]
+                    - generic [ref=f87e5822]:
+                      - generic [ref=f87e5826]: canadian government cybersecurity
+                      - generic [ref=f87e5830]:
+                        - link [ref=f87e5832] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=canadian government cybersecurity
+                          - img [ref=f87e5833]
+                        - link [ref=f87e5835] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=canadian government cybersecurity
+                          - img [ref=f87e5836]
+                        - link [ref=f87e5838] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=canadian government cybersecurity
+                          - img [ref=f87e5839]
+                        - link [ref=f87e5841] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=canadian government cybersecurity
+                          - img [ref=f87e5842]
+                        - link [ref=f87e5844] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=canadian government cybersecurity
+                          - img [ref=f87e5845]
+                        - link [ref=f87e5847] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=canadian government cybersecurity
+                          - img [ref=f87e5848]
+                  - generic [ref=f87e5850]:
+                    - generic [ref=f87e5852]: 27/100
+                    - generic [ref=f87e5854]: "255"
+                    - generic [ref=f87e5856]: $0.59
+                - generic [ref=f87e5862]:
+                  - generic [ref=f87e5863]:
+                    - checkbox [ref=f87e5866] [cursor=pointer]
+                    - generic [ref=f87e5868]:
+                      - generic [ref=f87e5872]: log management solutions
+                      - generic [ref=f87e5876]:
+                        - link [ref=f87e5878] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=log management solutions
+                          - img [ref=f87e5879]
+                        - link [ref=f87e5881] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=log management solutions
+                          - img [ref=f87e5882]
+                        - link [ref=f87e5884] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=log management solutions
+                          - img [ref=f87e5885]
+                        - link [ref=f87e5887] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=log management solutions
+                          - img [ref=f87e5888]
+                        - link [ref=f87e5890] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=log management solutions
+                          - img [ref=f87e5891]
+                        - link [ref=f87e5893] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=log management solutions
+                          - img [ref=f87e5894]
+                  - generic [ref=f87e5896]:
+                    - generic [ref=f87e5898]: 27/100
+                    - generic [ref=f87e5900]: "247"
+                    - generic [ref=f87e5902]: $0.78
+                - generic [ref=f87e5908]:
+                  - generic [ref=f87e5909]:
+                    - checkbox [ref=f87e5912] [cursor=pointer]
+                    - generic [ref=f87e5914]:
+                      - generic [ref=f87e5918]: compliance management tools
+                      - generic [ref=f87e5922]:
+                        - link [ref=f87e5924] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=compliance management tools
+                          - img [ref=f87e5925]
+                        - link [ref=f87e5927] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=compliance management tools
+                          - img [ref=f87e5928]
+                        - link [ref=f87e5930] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=compliance management tools
+                          - img [ref=f87e5931]
+                        - link [ref=f87e5933] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=compliance management tools
+                          - img [ref=f87e5934]
+                        - link [ref=f87e5936] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=compliance management tools
+                          - img [ref=f87e5937]
+                        - link [ref=f87e5939] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=compliance management tools
+                          - img [ref=f87e5940]
+                  - generic [ref=f87e5942]:
+                    - generic [ref=f87e5944]: 26/100
+                    - generic [ref=f87e5946]: "205"
+                    - generic [ref=f87e5948]: $0.71
+                - generic [ref=f87e5954]:
+                  - generic [ref=f87e5955]:
+                    - checkbox [ref=f87e5958] [cursor=pointer]
+                    - generic [ref=f87e5960]:
+                      - generic [ref=f87e5964]: cybersecurity grants canada
+                      - generic [ref=f87e5968]:
+                        - link [ref=f87e5970] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity grants canada
+                          - img [ref=f87e5971]
+                        - link [ref=f87e5973] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity grants canada
+                          - img [ref=f87e5974]
+                        - link [ref=f87e5976] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity grants canada
+                          - img [ref=f87e5977]
+                        - link [ref=f87e5979] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity grants canada
+                          - img [ref=f87e5980]
+                        - link [ref=f87e5982] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity grants canada
+                          - img [ref=f87e5983]
+                        - link [ref=f87e5985] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity grants canada
+                          - img [ref=f87e5986]
+                  - generic [ref=f87e5988]:
+                    - generic [ref=f87e5990]: 25/100
+                    - generic [ref=f87e5992]: "317"
+                    - generic [ref=f87e5994]: $0.90
+                - generic [ref=f87e6000]:
+                  - generic [ref=f87e6001]:
+                    - checkbox [ref=f87e6004] [cursor=pointer]
+                    - generic [ref=f87e6006]:
+                      - generic [ref=f87e6010]: business continuity planning canada
+                      - generic [ref=f87e6014]:
+                        - link [ref=f87e6016] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=business continuity planning canada
+                          - img [ref=f87e6017]
+                        - link [ref=f87e6019] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=business continuity planning canada
+                          - img [ref=f87e6020]
+                        - link [ref=f87e6022] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=business continuity planning canada
+                          - img [ref=f87e6023]
+                        - link [ref=f87e6025] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=business continuity planning canada
+                          - img [ref=f87e6026]
+                        - link [ref=f87e6028] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=business continuity planning canada
+                          - img [ref=f87e6029]
+                        - link [ref=f87e6031] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=business continuity planning canada
+                          - img [ref=f87e6032]
+                  - generic [ref=f87e6034]:
+                    - generic [ref=f87e6036]: 25/100
+                    - generic [ref=f87e6038]: "302"
+                    - generic [ref=f87e6040]: $0.59
+                - generic [ref=f87e6046]:
+                  - generic [ref=f87e6047]:
+                    - checkbox [ref=f87e6050] [cursor=pointer]
+                    - generic [ref=f87e6052]:
+                      - generic [ref=f87e6056]: risk mitigation strategies
+                      - generic [ref=f87e6060]:
+                        - link [ref=f87e6062] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=risk mitigation strategies
+                          - img [ref=f87e6063]
+                        - link [ref=f87e6065] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=risk mitigation strategies
+                          - img [ref=f87e6066]
+                        - link [ref=f87e6068] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=risk mitigation strategies
+                          - img [ref=f87e6069]
+                        - link [ref=f87e6071] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=risk mitigation strategies
+                          - img [ref=f87e6072]
+                        - link [ref=f87e6074] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=risk mitigation strategies
+                          - img [ref=f87e6075]
+                        - link [ref=f87e6077] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=risk mitigation strategies
+                          - img [ref=f87e6078]
+                  - generic [ref=f87e6080]:
+                    - generic [ref=f87e6082]: 24/100
+                    - generic [ref=f87e6084]: "370"
+                    - generic [ref=f87e6086]: $3.79
+                - generic [ref=f87e6092]:
+                  - generic [ref=f87e6093]:
+                    - checkbox [ref=f87e6096] [cursor=pointer]
+                    - generic [ref=f87e6098]:
+                      - generic [ref=f87e6102]: vulnerability assessment services
+                      - generic [ref=f87e6106]:
+                        - link [ref=f87e6108] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=vulnerability assessment services
+                          - img [ref=f87e6109]
+                        - link [ref=f87e6111] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=vulnerability assessment services
+                          - img [ref=f87e6112]
+                        - link [ref=f87e6114] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=vulnerability assessment services
+                          - img [ref=f87e6115]
+                        - link [ref=f87e6117] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=vulnerability assessment services
+                          - img [ref=f87e6118]
+                        - link [ref=f87e6120] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=vulnerability assessment services
+                          - img [ref=f87e6121]
+                        - link [ref=f87e6123] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=vulnerability assessment services
+                          - img [ref=f87e6124]
+                  - generic [ref=f87e6126]:
+                    - generic [ref=f87e6128]: 24/100
+                    - generic [ref=f87e6130]: "10"
+                    - generic [ref=f87e6132]: $-
+                - generic [ref=f87e6138]:
+                  - generic [ref=f87e6139]:
+                    - checkbox [ref=f87e6142] [cursor=pointer]
+                    - generic [ref=f87e6144]:
+                      - generic [ref=f87e6148]: penetration testing methodologies
+                      - generic [ref=f87e6152]:
+                        - link [ref=f87e6154] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=penetration testing methodologies
+                          - img [ref=f87e6155]
+                        - link [ref=f87e6157] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=penetration testing methodologies
+                          - img [ref=f87e6158]
+                        - link [ref=f87e6160] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=penetration testing methodologies
+                          - img [ref=f87e6161]
+                        - link [ref=f87e6163] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=penetration testing methodologies
+                          - img [ref=f87e6164]
+                        - link [ref=f87e6166] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=penetration testing methodologies
+                          - img [ref=f87e6167]
+                        - link [ref=f87e6169] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=penetration testing methodologies
+                          - img [ref=f87e6170]
+                  - generic [ref=f87e6172]:
+                    - generic [ref=f87e6174]: 23/100
+                    - generic [ref=f87e6176]: "50"
+                    - generic [ref=f87e6178]: $25.05
+                - generic [ref=f87e6184]:
+                  - generic [ref=f87e6185]:
+                    - checkbox [ref=f87e6188] [cursor=pointer]
+                    - generic [ref=f87e6190]:
+                      - generic [ref=f87e6194]: cybersecurity framework canada
+                      - generic [ref=f87e6198]:
+                        - link [ref=f87e6200] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity framework canada
+                          - img [ref=f87e6201]
+                        - link [ref=f87e6203] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity framework canada
+                          - img [ref=f87e6204]
+                        - link [ref=f87e6206] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity framework canada
+                          - img [ref=f87e6207]
+                        - link [ref=f87e6209] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity framework canada
+                          - img [ref=f87e6210]
+                        - link [ref=f87e6212] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity framework canada
+                          - img [ref=f87e6213]
+                        - link [ref=f87e6215] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity framework canada
+                          - img [ref=f87e6216]
+                  - generic [ref=f87e6218]:
+                    - generic [ref=f87e6220]: 22/100
+                    - generic [ref=f87e6222]: "389"
+                    - generic [ref=f87e6224]: $0.59
+                - generic [ref=f87e6230]:
+                  - generic [ref=f87e6231]:
+                    - checkbox [ref=f87e6234] [cursor=pointer]
+                    - generic [ref=f87e6236]:
+                      - generic [ref=f87e6240]: cyber attack trends canada
+                      - generic [ref=f87e6244]:
+                        - link [ref=f87e6246] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cyber attack trends canada
+                          - img [ref=f87e6247]
+                        - link [ref=f87e6249] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cyber attack trends canada
+                          - img [ref=f87e6250]
+                        - link [ref=f87e6252] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cyber attack trends canada
+                          - img [ref=f87e6253]
+                        - link [ref=f87e6255] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cyber attack trends canada
+                          - img [ref=f87e6256]
+                        - link [ref=f87e6258] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cyber attack trends canada
+                          - img [ref=f87e6259]
+                        - link [ref=f87e6261] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cyber attack trends canada
+                          - img [ref=f87e6262]
+                  - generic [ref=f87e6264]:
+                    - generic [ref=f87e6266]: 22/100
+                    - generic [ref=f87e6268]: "264"
+                    - generic [ref=f87e6270]: $0.79
+                - generic [ref=f87e6276]:
+                  - generic [ref=f87e6277]:
+                    - checkbox [ref=f87e6280] [cursor=pointer]
+                    - generic [ref=f87e6282]:
+                      - generic [ref=f87e6286]: security breach response
+                      - generic [ref=f87e6290]:
+                        - link [ref=f87e6292] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security breach response
+                          - img [ref=f87e6293]
+                        - link [ref=f87e6295] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security breach response
+                          - img [ref=f87e6296]
+                        - link [ref=f87e6298] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security breach response
+                          - img [ref=f87e6299]
+                        - link [ref=f87e6301] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security breach response
+                          - img [ref=f87e6302]
+                        - link [ref=f87e6304] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security breach response
+                          - img [ref=f87e6305]
+                        - link [ref=f87e6307] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security breach response
+                          - img [ref=f87e6308]
+                  - generic [ref=f87e6310]:
+                    - generic [ref=f87e6312]: 21/100
+                    - generic [ref=f87e6314]: "196"
+                    - generic [ref=f87e6316]: $0.94
+                - generic [ref=f87e6322]:
+                  - generic [ref=f87e6323]:
+                    - checkbox [ref=f87e6326] [cursor=pointer]
+                    - generic [ref=f87e6328]:
+                      - generic [ref=f87e6332]: email fraud prevention
+                      - generic [ref=f87e6336]:
+                        - link [ref=f87e6338] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=email fraud prevention
+                          - img [ref=f87e6339]
+                        - link [ref=f87e6341] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=email fraud prevention
+                          - img [ref=f87e6342]
+                        - link [ref=f87e6344] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=email fraud prevention
+                          - img [ref=f87e6345]
+                        - link [ref=f87e6347] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=email fraud prevention
+                          - img [ref=f87e6348]
+                        - link [ref=f87e6350] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=email fraud prevention
+                          - img [ref=f87e6351]
+                        - link [ref=f87e6353] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=email fraud prevention
+                          - img [ref=f87e6354]
+                  - generic [ref=f87e6356]:
+                    - generic [ref=f87e6358]: 21/100
+                    - generic [ref=f87e6360]: "254"
+                    - generic [ref=f87e6362]: $0.73
+                - generic [ref=f87e6368]:
+                  - generic [ref=f87e6369]:
+                    - checkbox [ref=f87e6372] [cursor=pointer]
+                    - generic [ref=f87e6374]:
+                      - generic [ref=f87e6378]: insider risk management
+                      - generic [ref=f87e6382]:
+                        - link [ref=f87e6384] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=insider risk management
+                          - img [ref=f87e6385]
+                        - link [ref=f87e6387] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=insider risk management
+                          - img [ref=f87e6388]
+                        - link [ref=f87e6390] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=insider risk management
+                          - img [ref=f87e6391]
+                        - link [ref=f87e6393] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=insider risk management
+                          - img [ref=f87e6394]
+                        - link [ref=f87e6396] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=insider risk management
+                          - img [ref=f87e6397]
+                        - link [ref=f87e6399] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=insider risk management
+                          - img [ref=f87e6400]
+                  - generic [ref=f87e6402]:
+                    - generic [ref=f87e6404]: 20/100
+                    - generic [ref=f87e6406]: "163"
+                    - generic [ref=f87e6408]: $0.73
+                - generic [ref=f87e6414]:
+                  - generic [ref=f87e6415]:
+                    - checkbox [ref=f87e6418] [cursor=pointer]
+                    - generic [ref=f87e6420]:
+                      - generic [ref=f87e6424]: user awareness programs
+                      - generic [ref=f87e6428]:
+                        - link [ref=f87e6430] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=user awareness programs
+                          - img [ref=f87e6431]
+                        - link [ref=f87e6433] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=user awareness programs
+                          - img [ref=f87e6434]
+                        - link [ref=f87e6436] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=user awareness programs
+                          - img [ref=f87e6437]
+                        - link [ref=f87e6439] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=user awareness programs
+                          - img [ref=f87e6440]
+                        - link [ref=f87e6442] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=user awareness programs
+                          - img [ref=f87e6443]
+                        - link [ref=f87e6445] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=user awareness programs
+                          - img [ref=f87e6446]
+                  - generic [ref=f87e6448]:
+                    - generic [ref=f87e6450]: 19/100
+                    - generic [ref=f87e6452]: "238"
+                    - generic [ref=f87e6454]: $0.81
+                - generic [ref=f87e6460]:
+                  - generic [ref=f87e6461]:
+                    - checkbox [ref=f87e6464] [cursor=pointer]
+                    - generic [ref=f87e6466]:
+                      - generic [ref=f87e6470]: api security best practices
+                      - generic [ref=f87e6474]:
+                        - link [ref=f87e6476] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=api security best practices
+                          - img [ref=f87e6477]
+                        - link [ref=f87e6479] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=api security best practices
+                          - img [ref=f87e6480]
+                        - link [ref=f87e6482] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=api security best practices
+                          - img [ref=f87e6483]
+                        - link [ref=f87e6485] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=api security best practices
+                          - img [ref=f87e6486]
+                        - link [ref=f87e6488] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=api security best practices
+                          - img [ref=f87e6489]
+                        - link [ref=f87e6491] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=api security best practices
+                          - img [ref=f87e6492]
+                  - generic [ref=f87e6494]:
+                    - generic [ref=f87e6496]: 19/100
+                    - generic [ref=f87e6498]: "50"
+                    - generic [ref=f87e6500]: $22.47
+                - generic [ref=f87e6506]:
+                  - generic [ref=f87e6507]:
+                    - checkbox [ref=f87e6510] [cursor=pointer]
+                    - generic [ref=f87e6512]:
+                      - generic [ref=f87e6516]: network behavioral analysis
+                      - generic [ref=f87e6520]:
+                        - link [ref=f87e6522] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=network behavioral analysis
+                          - img [ref=f87e6523]
+                        - link [ref=f87e6525] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=network behavioral analysis
+                          - img [ref=f87e6526]
+                        - link [ref=f87e6528] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=network behavioral analysis
+                          - img [ref=f87e6529]
+                        - link [ref=f87e6531] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=network behavioral analysis
+                          - img [ref=f87e6532]
+                        - link [ref=f87e6534] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=network behavioral analysis
+                          - img [ref=f87e6535]
+                        - link [ref=f87e6537] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=network behavioral analysis
+                          - img [ref=f87e6538]
+                  - generic [ref=f87e6540]:
+                    - generic [ref=f87e6542]: 18/100
+                    - generic [ref=f87e6544]: "204"
+                    - generic [ref=f87e6546]: $0.36
+                - generic [ref=f87e6552]:
+                  - generic [ref=f87e6553]:
+                    - checkbox [ref=f87e6556] [cursor=pointer]
+                    - generic [ref=f87e6558]:
+                      - generic [ref=f87e6562]: forensics tools canada
+                      - generic [ref=f87e6566]:
+                        - link [ref=f87e6568] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=forensics tools canada
+                          - img [ref=f87e6569]
+                        - link [ref=f87e6571] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=forensics tools canada
+                          - img [ref=f87e6572]
+                        - link [ref=f87e6574] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=forensics tools canada
+                          - img [ref=f87e6575]
+                        - link [ref=f87e6577] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=forensics tools canada
+                          - img [ref=f87e6578]
+                        - link [ref=f87e6580] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=forensics tools canada
+                          - img [ref=f87e6581]
+                        - link [ref=f87e6583] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=forensics tools canada
+                          - img [ref=f87e6584]
+                  - generic [ref=f87e6586]:
+                    - generic [ref=f87e6588]: 18/100
+                    - generic [ref=f87e6590]: "223"
+                    - generic [ref=f87e6592]: $0.31
+                - generic [ref=f87e6598]:
+                  - generic [ref=f87e6599]:
+                    - checkbox [ref=f87e6602] [cursor=pointer]
+                    - generic [ref=f87e6604]:
+                      - generic [ref=f87e6608]: security controls checklist
+                      - generic [ref=f87e6612]:
+                        - link [ref=f87e6614] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security controls checklist
+                          - img [ref=f87e6615]
+                        - link [ref=f87e6617] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security controls checklist
+                          - img [ref=f87e6618]
+                        - link [ref=f87e6620] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security controls checklist
+                          - img [ref=f87e6621]
+                        - link [ref=f87e6623] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security controls checklist
+                          - img [ref=f87e6624]
+                        - link [ref=f87e6626] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security controls checklist
+                          - img [ref=f87e6627]
+                        - link [ref=f87e6629] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security controls checklist
+                          - img [ref=f87e6630]
+                  - generic [ref=f87e6632]:
+                    - generic [ref=f87e6634]: 17/100
+                    - generic [ref=f87e6636]: "254"
+                    - generic [ref=f87e6638]: $0.45
+                - generic [ref=f87e6644]:
+                  - generic [ref=f87e6645]:
+                    - checkbox [ref=f87e6648] [cursor=pointer]
+                    - generic [ref=f87e6650]:
+                      - generic [ref=f87e6654]: threat sharing platforms
+                      - generic [ref=f87e6658]:
+                        - link [ref=f87e6660] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=threat sharing platforms
+                          - img [ref=f87e6661]
+                        - link [ref=f87e6663] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=threat sharing platforms
+                          - img [ref=f87e6664]
+                        - link [ref=f87e6666] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=threat sharing platforms
+                          - img [ref=f87e6667]
+                        - link [ref=f87e6669] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=threat sharing platforms
+                          - img [ref=f87e6670]
+                        - link [ref=f87e6672] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=threat sharing platforms
+                          - img [ref=f87e6673]
+                        - link [ref=f87e6675] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=threat sharing platforms
+                          - img [ref=f87e6676]
+                  - generic [ref=f87e6678]:
+                    - generic [ref=f87e6680]: 16/100
+                    - generic [ref=f87e6682]: "198"
+                    - generic [ref=f87e6684]: $0.50
+                - generic [ref=f87e6690]:
+                  - generic [ref=f87e6691]:
+                    - checkbox [ref=f87e6694] [cursor=pointer]
+                    - generic [ref=f87e6696]:
+                      - generic [ref=f87e6700]: cybersecurity resources canada
+                      - generic [ref=f87e6704]:
+                        - link [ref=f87e6706] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity resources canada
+                          - img [ref=f87e6707]
+                        - link [ref=f87e6709] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity resources canada
+                          - img [ref=f87e6710]
+                        - link [ref=f87e6712] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity resources canada
+                          - img [ref=f87e6713]
+                        - link [ref=f87e6715] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity resources canada
+                          - img [ref=f87e6716]
+                        - link [ref=f87e6718] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity resources canada
+                          - img [ref=f87e6719]
+                        - link [ref=f87e6721] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity resources canada
+                          - img [ref=f87e6722]
+                  - generic [ref=f87e6724]:
+                    - generic [ref=f87e6726]: 16/100
+                    - generic [ref=f87e6728]: "179"
+                    - generic [ref=f87e6730]: $0.74
+                - generic [ref=f87e6736]:
+                  - generic [ref=f87e6737]:
+                    - checkbox [ref=f87e6740] [cursor=pointer]
+                    - generic [ref=f87e6742]:
+                      - generic [ref=f87e6746]: third party security canada
+                      - generic [ref=f87e6750]:
+                        - link [ref=f87e6752] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=third party security canada
+                          - img [ref=f87e6753]
+                        - link [ref=f87e6755] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=third party security canada
+                          - img [ref=f87e6756]
+                        - link [ref=f87e6758] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=third party security canada
+                          - img [ref=f87e6759]
+                        - link [ref=f87e6761] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=third party security canada
+                          - img [ref=f87e6762]
+                        - link [ref=f87e6764] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=third party security canada
+                          - img [ref=f87e6765]
+                        - link [ref=f87e6767] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=third party security canada
+                          - img [ref=f87e6768]
+                  - generic [ref=f87e6770]:
+                    - generic [ref=f87e6772]: 15/100
+                    - generic [ref=f87e6774]: "201"
+                    - generic [ref=f87e6776]: $0.70
+                - generic [ref=f87e6782]:
+                  - generic [ref=f87e6783]:
+                    - checkbox [ref=f87e6786] [cursor=pointer]
+                    - generic [ref=f87e6788]:
+                      - generic [ref=f87e6792]: cloud compliance canada
+                      - generic [ref=f87e6796]:
+                        - link [ref=f87e6798] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cloud compliance canada
+                          - img [ref=f87e6799]
+                        - link [ref=f87e6801] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cloud compliance canada
+                          - img [ref=f87e6802]
+                        - link [ref=f87e6804] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cloud compliance canada
+                          - img [ref=f87e6805]
+                        - link [ref=f87e6807] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cloud compliance canada
+                          - img [ref=f87e6808]
+                        - link [ref=f87e6810] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cloud compliance canada
+                          - img [ref=f87e6811]
+                        - link [ref=f87e6813] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cloud compliance canada
+                          - img [ref=f87e6814]
+                  - generic [ref=f87e6816]:
+                    - generic [ref=f87e6818]: 15/100
+                    - generic [ref=f87e6820]: "386"
+                    - generic [ref=f87e6822]: $0.56
+                - generic [ref=f87e6828]:
+                  - generic [ref=f87e6829]:
+                    - checkbox [ref=f87e6832] [cursor=pointer]
+                    - generic [ref=f87e6834]:
+                      - generic [ref=f87e6838]: security as a service canada
+                      - generic [ref=f87e6842]:
+                        - link [ref=f87e6844] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security as a service canada
+                          - img [ref=f87e6845]
+                        - link [ref=f87e6847] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security as a service canada
+                          - img [ref=f87e6848]
+                        - link [ref=f87e6850] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security as a service canada
+                          - img [ref=f87e6851]
+                        - link [ref=f87e6853] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security as a service canada
+                          - img [ref=f87e6854]
+                        - link [ref=f87e6856] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security as a service canada
+                          - img [ref=f87e6857]
+                        - link [ref=f87e6859] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security as a service canada
+                          - img [ref=f87e6860]
+                  - generic [ref=f87e6862]:
+                    - generic [ref=f87e6864]: 14/100
+                    - generic [ref=f87e6866]: "365"
+                    - generic [ref=f87e6868]: $0.87
+                - generic [ref=f87e6874]:
+                  - generic [ref=f87e6875]:
+                    - checkbox [ref=f87e6878] [cursor=pointer]
+                    - generic [ref=f87e6880]:
+                      - generic [ref=f87e6884]: application security tools
+                      - generic [ref=f87e6888]:
+                        - link [ref=f87e6890] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=application security tools
+                          - img [ref=f87e6891]
+                        - link [ref=f87e6893] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=application security tools
+                          - img [ref=f87e6894]
+                        - link [ref=f87e6896] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=application security tools
+                          - img [ref=f87e6897]
+                        - link [ref=f87e6899] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=application security tools
+                          - img [ref=f87e6900]
+                        - link [ref=f87e6902] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=application security tools
+                          - img [ref=f87e6903]
+                        - link [ref=f87e6905] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=application security tools
+                          - img [ref=f87e6906]
+                  - generic [ref=f87e6908]:
+                    - generic [ref=f87e6910]: 13/100
+                    - generic [ref=f87e6912]: "247"
+                    - generic [ref=f87e6914]: $0.48
+                - generic [ref=f87e6920]:
+                  - generic [ref=f87e6921]:
+                    - checkbox [ref=f87e6924] [cursor=pointer]
+                    - generic [ref=f87e6926]:
+                      - generic [ref=f87e6930]: security orchestration platforms
+                      - generic [ref=f87e6934]:
+                        - link [ref=f87e6936] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security orchestration platforms
+                          - img [ref=f87e6937]
+                        - link [ref=f87e6939] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security orchestration platforms
+                          - img [ref=f87e6940]
+                        - link [ref=f87e6942] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security orchestration platforms
+                          - img [ref=f87e6943]
+                        - link [ref=f87e6945] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security orchestration platforms
+                          - img [ref=f87e6946]
+                        - link [ref=f87e6948] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security orchestration platforms
+                          - img [ref=f87e6949]
+                        - link [ref=f87e6951] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security orchestration platforms
+                          - img [ref=f87e6952]
+                  - generic [ref=f87e6954]:
+                    - generic [ref=f87e6956]: 13/100
+                    - generic [ref=f87e6958]: "201"
+                    - generic [ref=f87e6960]: $0.47
+                - generic [ref=f87e6966]:
+                  - generic [ref=f87e6967]:
+                    - checkbox [ref=f87e6970] [cursor=pointer]
+                    - generic [ref=f87e6972]:
+                      - generic [ref=f87e6976]: security incident reporting
+                      - generic [ref=f87e6980]:
+                        - link [ref=f87e6982] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security incident reporting
+                          - img [ref=f87e6983]
+                        - link [ref=f87e6985] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security incident reporting
+                          - img [ref=f87e6986]
+                        - link [ref=f87e6988] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security incident reporting
+                          - img [ref=f87e6989]
+                        - link [ref=f87e6991] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security incident reporting
+                          - img [ref=f87e6992]
+                        - link [ref=f87e6994] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security incident reporting
+                          - img [ref=f87e6995]
+                        - link [ref=f87e6997] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security incident reporting
+                          - img [ref=f87e6998]
+                  - generic [ref=f87e7000]:
+                    - generic [ref=f87e7002]: 12/100
+                    - generic [ref=f87e7004]: "100"
+                    - generic [ref=f87e7006]: $10.49
+                - generic [ref=f87e7012]:
+                  - generic [ref=f87e7013]:
+                    - checkbox [ref=f87e7016] [cursor=pointer]
+                    - generic [ref=f87e7018]:
+                      - generic [ref=f87e7022]: digital forensics canada
+                      - generic [ref=f87e7026]:
+                        - link [ref=f87e7028] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=digital forensics canada
+                          - img [ref=f87e7029]
+                        - link [ref=f87e7031] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=digital forensics canada
+                          - img [ref=f87e7032]
+                        - link [ref=f87e7034] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=digital forensics canada
+                          - img [ref=f87e7035]
+                        - link [ref=f87e7037] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=digital forensics canada
+                          - img [ref=f87e7038]
+                        - link [ref=f87e7040] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=digital forensics canada
+                          - img [ref=f87e7041]
+                        - link [ref=f87e7043] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=digital forensics canada
+                          - img [ref=f87e7044]
+                  - generic [ref=f87e7046]:
+                    - generic [ref=f87e7048]: 12/100
+                    - generic [ref=f87e7050]: "150"
+                    - generic [ref=f87e7052]: $0.79
+                - generic [ref=f87e7058]:
+                  - generic [ref=f87e7059]:
+                    - checkbox [ref=f87e7062] [cursor=pointer]
+                    - generic [ref=f87e7064]:
+                      - generic [ref=f87e7068]: advanced network monitoring
+                      - generic [ref=f87e7072]:
+                        - link [ref=f87e7074] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=advanced network monitoring
+                          - img [ref=f87e7075]
+                        - link [ref=f87e7077] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=advanced network monitoring
+                          - img [ref=f87e7078]
+                        - link [ref=f87e7080] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=advanced network monitoring
+                          - img [ref=f87e7081]
+                        - link [ref=f87e7083] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=advanced network monitoring
+                          - img [ref=f87e7084]
+                        - link [ref=f87e7086] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=advanced network monitoring
+                          - img [ref=f87e7087]
+                        - link [ref=f87e7089] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=advanced network monitoring
+                          - img [ref=f87e7090]
+                  - generic [ref=f87e7092]:
+                    - generic [ref=f87e7094]: 11/100
+                    - generic [ref=f87e7096]: "317"
+                    - generic [ref=f87e7098]: $0.59
+                - generic [ref=f87e7104]:
+                  - generic [ref=f87e7105]:
+                    - checkbox [ref=f87e7108] [cursor=pointer]
+                    - generic [ref=f87e7110]:
+                      - generic [ref=f87e7114]: canada cyber threat alerts
+                      - generic [ref=f87e7118]:
+                        - link [ref=f87e7120] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=canada cyber threat alerts
+                          - img [ref=f87e7121]
+                        - link [ref=f87e7123] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=canada cyber threat alerts
+                          - img [ref=f87e7124]
+                        - link [ref=f87e7126] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=canada cyber threat alerts
+                          - img [ref=f87e7127]
+                        - link [ref=f87e7129] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=canada cyber threat alerts
+                          - img [ref=f87e7130]
+                        - link [ref=f87e7132] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=canada cyber threat alerts
+                          - img [ref=f87e7133]
+                        - link [ref=f87e7135] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=canada cyber threat alerts
+                          - img [ref=f87e7136]
+                  - generic [ref=f87e7138]:
+                    - generic [ref=f87e7140]: 10/100
+                    - generic [ref=f87e7142]: "368"
+                    - generic [ref=f87e7144]: $0.30
+                - generic [ref=f87e7150]:
+                  - generic [ref=f87e7151]:
+                    - checkbox [ref=f87e7154] [cursor=pointer]
+                    - generic [ref=f87e7156]:
+                      - generic [ref=f87e7160]: small business cybersecurity canada
+                      - generic [ref=f87e7164]:
+                        - link [ref=f87e7166] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=small business cybersecurity canada
+                          - img [ref=f87e7167]
+                        - link [ref=f87e7169] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=small business cybersecurity canada
+                          - img [ref=f87e7170]
+                        - link [ref=f87e7172] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=small business cybersecurity canada
+                          - img [ref=f87e7173]
+                        - link [ref=f87e7175] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=small business cybersecurity canada
+                          - img [ref=f87e7176]
+                        - link [ref=f87e7178] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=small business cybersecurity canada
+                          - img [ref=f87e7179]
+                        - link [ref=f87e7181] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=small business cybersecurity canada
+                          - img [ref=f87e7182]
+                  - generic [ref=f87e7184]:
+                    - generic [ref=f87e7186]: 10/100
+                    - generic [ref=f87e7188]: "344"
+                    - generic [ref=f87e7190]: $0.44
+                - generic [ref=f87e7196]:
+                  - generic [ref=f87e7197]:
+                    - checkbox [ref=f87e7200] [cursor=pointer]
+                    - generic [ref=f87e7202]:
+                      - generic [ref=f87e7206]: toronto cloud security services
+                      - generic [ref=f87e7210]:
+                        - link [ref=f87e7212] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=toronto cloud security services
+                          - img [ref=f87e7213]
+                        - link [ref=f87e7215] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=toronto cloud security services
+                          - img [ref=f87e7216]
+                        - link [ref=f87e7218] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=toronto cloud security services
+                          - img [ref=f87e7219]
+                        - link [ref=f87e7221] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=toronto cloud security services
+                          - img [ref=f87e7222]
+                        - link [ref=f87e7224] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=toronto cloud security services
+                          - img [ref=f87e7225]
+                        - link [ref=f87e7227] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=toronto cloud security services
+                          - img [ref=f87e7228]
+                  - generic [ref=f87e7230]:
+                    - generic [ref=f87e7232]: 9/100
+                    - generic [ref=f87e7234]: "282"
+                    - generic [ref=f87e7236]: $0.33
+                - generic [ref=f87e7242]:
+                  - generic [ref=f87e7243]:
+                    - checkbox [ref=f87e7246] [cursor=pointer]
+                    - generic [ref=f87e7248]:
+                      - generic [ref=f87e7252]: montreal managed security services
+                      - generic [ref=f87e7256]:
+                        - link [ref=f87e7258] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=montreal managed security services
+                          - img [ref=f87e7259]
+                        - link [ref=f87e7261] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=montreal managed security services
+                          - img [ref=f87e7262]
+                        - link [ref=f87e7264] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=montreal managed security services
+                          - img [ref=f87e7265]
+                        - link [ref=f87e7267] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=montreal managed security services
+                          - img [ref=f87e7268]
+                        - link [ref=f87e7270] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=montreal managed security services
+                          - img [ref=f87e7271]
+                        - link [ref=f87e7273] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=montreal managed security services
+                          - img [ref=f87e7274]
+                  - generic [ref=f87e7276]:
+                    - generic [ref=f87e7278]: 8/100
+                    - generic [ref=f87e7280]: "268"
+                    - generic [ref=f87e7282]: $0.77
+                - generic [ref=f87e7288]:
+                  - generic [ref=f87e7289]:
+                    - checkbox [ref=f87e7292] [cursor=pointer]
+                    - generic [ref=f87e7294]:
+                      - generic [ref=f87e7298]: vancouver endpoint protection
+                      - generic [ref=f87e7302]:
+                        - link [ref=f87e7304] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=vancouver endpoint protection
+                          - img [ref=f87e7305]
+                        - link [ref=f87e7307] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=vancouver endpoint protection
+                          - img [ref=f87e7308]
+                        - link [ref=f87e7310] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=vancouver endpoint protection
+                          - img [ref=f87e7311]
+                        - link [ref=f87e7313] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=vancouver endpoint protection
+                          - img [ref=f87e7314]
+                        - link [ref=f87e7316] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=vancouver endpoint protection
+                          - img [ref=f87e7317]
+                        - link [ref=f87e7319] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=vancouver endpoint protection
+                          - img [ref=f87e7320]
+                  - generic [ref=f87e7322]:
+                    - generic [ref=f87e7324]: 8/100
+                    - generic [ref=f87e7326]: "161"
+                    - generic [ref=f87e7328]: $0.35
+                - generic [ref=f87e7334]:
+                  - generic [ref=f87e7335]:
+                    - checkbox [ref=f87e7338] [cursor=pointer]
+                    - generic [ref=f87e7340]:
+                      - generic [ref=f87e7344]: siem managed services canada
+                      - generic [ref=f87e7348]:
+                        - link [ref=f87e7350] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=siem managed services canada
+                          - img [ref=f87e7351]
+                        - link [ref=f87e7353] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=siem managed services canada
+                          - img [ref=f87e7354]
+                        - link [ref=f87e7356] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=siem managed services canada
+                          - img [ref=f87e7357]
+                        - link [ref=f87e7359] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=siem managed services canada
+                          - img [ref=f87e7360]
+                        - link [ref=f87e7362] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=siem managed services canada
+                          - img [ref=f87e7363]
+                        - link [ref=f87e7365] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=siem managed services canada
+                          - img [ref=f87e7366]
+                  - generic [ref=f87e7368]:
+                    - generic [ref=f87e7370]: 7/100
+                    - generic [ref=f87e7372]: "231"
+                    - generic [ref=f87e7374]: $0.62
+                - generic [ref=f87e7380]:
+                  - generic [ref=f87e7381]:
+                    - checkbox [ref=f87e7384] [cursor=pointer]
+                    - generic [ref=f87e7386]:
+                      - generic [ref=f87e7390]: cybersecurity budget planning
+                      - generic [ref=f87e7394]:
+                        - link [ref=f87e7396] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=cybersecurity budget planning
+                          - img [ref=f87e7397]
+                        - link [ref=f87e7399] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=cybersecurity budget planning
+                          - img [ref=f87e7400]
+                        - link [ref=f87e7402] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=cybersecurity budget planning
+                          - img [ref=f87e7403]
+                        - link [ref=f87e7405] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=cybersecurity budget planning
+                          - img [ref=f87e7406]
+                        - link [ref=f87e7408] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=cybersecurity budget planning
+                          - img [ref=f87e7409]
+                        - link [ref=f87e7411] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=cybersecurity budget planning
+                          - img [ref=f87e7412]
+                  - generic [ref=f87e7414]:
+                    - generic [ref=f87e7416]: 7/100
+                    - generic [ref=f87e7418]: "184"
+                    - generic [ref=f87e7420]: $0.50
+                - generic [ref=f87e7426]:
+                  - generic [ref=f87e7427]:
+                    - checkbox [ref=f87e7430] [cursor=pointer]
+                    - generic [ref=f87e7432]:
+                      - generic [ref=f87e7436]: data backup canada
+                      - generic [ref=f87e7440]:
+                        - link [ref=f87e7442] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=data backup canada
+                          - img [ref=f87e7443]
+                        - link [ref=f87e7445] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=data backup canada
+                          - img [ref=f87e7446]
+                        - link [ref=f87e7448] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=data backup canada
+                          - img [ref=f87e7449]
+                        - link [ref=f87e7451] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=data backup canada
+                          - img [ref=f87e7452]
+                        - link [ref=f87e7454] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=data backup canada
+                          - img [ref=f87e7455]
+                        - link [ref=f87e7457] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=data backup canada
+                          - img [ref=f87e7458]
+                  - generic [ref=f87e7460]:
+                    - generic [ref=f87e7462]: 6/100
+                    - generic [ref=f87e7464]: "288"
+                    - generic [ref=f87e7466]: $0.67
+                - generic [ref=f87e7472]:
+                  - generic [ref=f87e7473]:
+                    - checkbox [ref=f87e7476] [cursor=pointer]
+                    - generic [ref=f87e7478]:
+                      - generic [ref=f87e7482]: it security certifications canada
+                      - generic [ref=f87e7486]:
+                        - link [ref=f87e7488] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=it security certifications canada
+                          - img [ref=f87e7489]
+                        - link [ref=f87e7491] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=it security certifications canada
+                          - img [ref=f87e7492]
+                        - link [ref=f87e7494] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=it security certifications canada
+                          - img [ref=f87e7495]
+                        - link [ref=f87e7497] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=it security certifications canada
+                          - img [ref=f87e7498]
+                        - link [ref=f87e7500] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=it security certifications canada
+                          - img [ref=f87e7501]
+                        - link [ref=f87e7503] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=it security certifications canada
+                          - img [ref=f87e7504]
+                  - generic [ref=f87e7506]:
+                    - generic [ref=f87e7508]: 5/100
+                    - generic [ref=f87e7510]: "382"
+                    - generic [ref=f87e7512]: $0.51
+                - generic [ref=f87e7518]:
+                  - generic [ref=f87e7519]:
+                    - checkbox [ref=f87e7522] [cursor=pointer]
+                    - generic [ref=f87e7524]:
+                      - generic [ref=f87e7528]: healthcare cybersecurity canada
+                      - generic [ref=f87e7532]:
+                        - link [ref=f87e7534] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=healthcare cybersecurity canada
+                          - img [ref=f87e7535]
+                        - link [ref=f87e7537] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=healthcare cybersecurity canada
+                          - img [ref=f87e7538]
+                        - link [ref=f87e7540] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=healthcare cybersecurity canada
+                          - img [ref=f87e7541]
+                        - link [ref=f87e7543] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=healthcare cybersecurity canada
+                          - img [ref=f87e7544]
+                        - link [ref=f87e7546] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=healthcare cybersecurity canada
+                          - img [ref=f87e7547]
+                        - link [ref=f87e7549] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=healthcare cybersecurity canada
+                          - img [ref=f87e7550]
+                  - generic [ref=f87e7552]:
+                    - generic [ref=f87e7554]: 5/100
+                    - generic [ref=f87e7556]: "377"
+                    - generic [ref=f87e7558]: $0.32
+                - generic [ref=f87e7564]:
+                  - generic [ref=f87e7565]:
+                    - checkbox [ref=f87e7568] [cursor=pointer]
+                    - generic [ref=f87e7570]:
+                      - generic [ref=f87e7574]: phishing simulation canada
+                      - generic [ref=f87e7578]:
+                        - link [ref=f87e7580] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=phishing simulation canada
+                          - img [ref=f87e7581]
+                        - link [ref=f87e7583] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=phishing simulation canada
+                          - img [ref=f87e7584]
+                        - link [ref=f87e7586] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=phishing simulation canada
+                          - img [ref=f87e7587]
+                        - link [ref=f87e7589] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=phishing simulation canada
+                          - img [ref=f87e7590]
+                        - link [ref=f87e7592] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=phishing simulation canada
+                          - img [ref=f87e7593]
+                        - link [ref=f87e7595] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=phishing simulation canada
+                          - img [ref=f87e7596]
+                  - generic [ref=f87e7598]:
+                    - generic [ref=f87e7600]: 4/100
+                    - generic [ref=f87e7602]: "350"
+                    - generic [ref=f87e7604]: $0.64
+                - generic [ref=f87e7610]:
+                  - generic [ref=f87e7611]:
+                    - checkbox [ref=f87e7614] [cursor=pointer]
+                    - generic [ref=f87e7616]:
+                      - generic [ref=f87e7620]: ransomware news canada
+                      - generic [ref=f87e7624]:
+                        - link [ref=f87e7626] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=ransomware news canada
+                          - img [ref=f87e7627]
+                        - link [ref=f87e7629] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=ransomware news canada
+                          - img [ref=f87e7630]
+                        - link [ref=f87e7632] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=ransomware news canada
+                          - img [ref=f87e7633]
+                        - link [ref=f87e7635] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=ransomware news canada
+                          - img [ref=f87e7636]
+                        - link [ref=f87e7638] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=ransomware news canada
+                          - img [ref=f87e7639]
+                        - link [ref=f87e7641] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=ransomware news canada
+                          - img [ref=f87e7642]
+                  - generic [ref=f87e7644]:
+                    - generic [ref=f87e7646]: 4/100
+                    - generic [ref=f87e7648]: "173"
+                    - generic [ref=f87e7650]: $0.94
+                - generic [ref=f87e7656]:
+                  - generic [ref=f87e7657]:
+                    - checkbox [ref=f87e7660] [cursor=pointer]
+                    - generic [ref=f87e7662]:
+                      - generic [ref=f87e7666]: critical system monitoring
+                      - generic [ref=f87e7670]:
+                        - link [ref=f87e7672] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=critical system monitoring
+                          - img [ref=f87e7673]
+                        - link [ref=f87e7675] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=critical system monitoring
+                          - img [ref=f87e7676]
+                        - link [ref=f87e7678] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=critical system monitoring
+                          - img [ref=f87e7679]
+                        - link [ref=f87e7681] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=critical system monitoring
+                          - img [ref=f87e7682]
+                        - link [ref=f87e7684] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=critical system monitoring
+                          - img [ref=f87e7685]
+                        - link [ref=f87e7687] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=critical system monitoring
+                          - img [ref=f87e7688]
+                  - generic [ref=f87e7690]:
+                    - generic [ref=f87e7692]: 3/100
+                    - generic [ref=f87e7694]: "222"
+                    - generic [ref=f87e7696]: $0.71
+                - generic [ref=f87e7702]:
+                  - generic [ref=f87e7703]:
+                    - checkbox [ref=f87e7706] [cursor=pointer]
+                    - generic [ref=f87e7708]:
+                      - generic [ref=f87e7712]: security gap analysis
+                      - generic [ref=f87e7716]:
+                        - link [ref=f87e7718] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security gap analysis
+                          - img [ref=f87e7719]
+                        - link [ref=f87e7721] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security gap analysis
+                          - img [ref=f87e7722]
+                        - link [ref=f87e7724] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security gap analysis
+                          - img [ref=f87e7725]
+                        - link [ref=f87e7727] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security gap analysis
+                          - img [ref=f87e7728]
+                        - link [ref=f87e7730] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security gap analysis
+                          - img [ref=f87e7731]
+                        - link [ref=f87e7733] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security gap analysis
+                          - img [ref=f87e7734]
+                  - generic [ref=f87e7736]:
+                    - generic [ref=f87e7738]: 2/100
+                    - generic [ref=f87e7740]: "307"
+                    - generic [ref=f87e7742]: $0.72
+                - generic [ref=f87e7748]:
+                  - generic [ref=f87e7749]:
+                    - checkbox [ref=f87e7752] [cursor=pointer]
+                    - generic [ref=f87e7754]:
+                      - generic [ref=f87e7758]: insurance requirements cybersecurity
+                      - generic [ref=f87e7762]:
+                        - link [ref=f87e7764] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=insurance requirements cybersecurity
+                          - img [ref=f87e7765]
+                        - link [ref=f87e7767] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=insurance requirements cybersecurity
+                          - img [ref=f87e7768]
+                        - link [ref=f87e7770] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=insurance requirements cybersecurity
+                          - img [ref=f87e7771]
+                        - link [ref=f87e7773] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=insurance requirements cybersecurity
+                          - img [ref=f87e7774]
+                        - link [ref=f87e7776] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=insurance requirements cybersecurity
+                          - img [ref=f87e7777]
+                        - link [ref=f87e7779] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=insurance requirements cybersecurity
+                          - img [ref=f87e7780]
+                  - generic [ref=f87e7782]:
+                    - generic [ref=f87e7784]: 2/100
+                    - generic [ref=f87e7786]: "226"
+                    - generic [ref=f87e7788]: $0.82
+                - generic [ref=f87e7794]:
+                  - generic [ref=f87e7795]:
+                    - checkbox [ref=f87e7798] [cursor=pointer]
+                    - generic [ref=f87e7800]:
+                      - generic [ref=f87e7804]: network encryption standards
+                      - generic [ref=f87e7808]:
+                        - link [ref=f87e7810] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=network encryption standards
+                          - img [ref=f87e7811]
+                        - link [ref=f87e7813] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=network encryption standards
+                          - img [ref=f87e7814]
+                        - link [ref=f87e7816] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=network encryption standards
+                          - img [ref=f87e7817]
+                        - link [ref=f87e7819] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=network encryption standards
+                          - img [ref=f87e7820]
+                        - link [ref=f87e7822] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=network encryption standards
+                          - img [ref=f87e7823]
+                        - link [ref=f87e7825] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=network encryption standards
+                          - img [ref=f87e7826]
+                  - generic [ref=f87e7828]:
+                    - generic [ref=f87e7830]: 1/100
+                    - generic [ref=f87e7832]: "332"
+                    - generic [ref=f87e7834]: $0.80
+                - generic [ref=f87e7840]:
+                  - generic [ref=f87e7841]:
+                    - checkbox [ref=f87e7844] [cursor=pointer]
+                    - generic [ref=f87e7846]:
+                      - generic [ref=f87e7850]: security policy enforcement
+                      - generic [ref=f87e7854]:
+                        - link [ref=f87e7856] [cursor=pointer]:
+                          - /url: https://trends.google.com/trends/explore?q=security policy enforcement
+                          - img [ref=f87e7857]
+                        - link [ref=f87e7859] [cursor=pointer]:
+                          - /url: https://www.facebook.com/search/top?q=security policy enforcement
+                          - img [ref=f87e7860]
+                        - link [ref=f87e7862] [cursor=pointer]:
+                          - /url: https://www.linkedin.com/search/results/all/?keywords=security policy enforcement
+                          - img [ref=f87e7863]
+                        - link [ref=f87e7865] [cursor=pointer]:
+                          - /url: https://www.google.com/search?q=security policy enforcement
+                          - img [ref=f87e7866]
+                        - link [ref=f87e7868] [cursor=pointer]:
+                          - /url: https://www.reddit.com/search/?q=security policy enforcement
+                          - img [ref=f87e7869]
+                        - link [ref=f87e7871] [cursor=pointer]:
+                          - /url: https://twitter.com/search?q=security policy enforcement
+                          - img [ref=f87e7872]
+                  - generic [ref=f87e7874]:
+                    - generic [ref=f87e7876]: 1/100
+                    - generic [ref=f87e7878]: "257"
+                    - generic [ref=f87e7880]: $0.27
+    - generic [ref=f87e90]:
+      - img "SparkToro Logo" [ref=f87e94]
+      - generic [ref=f87e95]:
+        - generic [ref=f87e96]:
+          - generic [ref=f87e97]: Get in touch with SparkToro
+          - paragraph [ref=f87e98]: "Got questions, want to collaborate, or have feedback? Drop us a line:"
+          - generic [ref=f87e99]: support@sparktoro.com
+        - generic [ref=f87e101]:
+          - list [ref=f87e103]:
+            - listitem [ref=f87e104]:
+              - link "Support" [ref=f87e105] [cursor=pointer]:
+                - /url: /support/
+            - listitem [ref=f87e106]:
+              - link "Resources" [ref=f87e107] [cursor=pointer]:
+                - /url: /resources
+            - listitem [ref=f87e108]:
+              - link "Blog" [ref=f87e109] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=f87e110]:
+              - link "RSS" [ref=f87e111] [cursor=pointer]:
+                - /url: https://sparktoro.com/blog/feed/
+          - list [ref=f87e113]:
+            - listitem [ref=f87e114]:
+              - link "Privacy Policy" [ref=f87e115] [cursor=pointer]:
+                - /url: /policies/privacy
+            - listitem [ref=f87e116]:
+              - link "Terms of Service" [ref=f87e117] [cursor=pointer]:
+                - /url: /policies/terms
+            - listitem [ref=f87e118]:
+              - link "Do Not Sell My Personal Information" [ref=f87e119] [cursor=pointer]:
+                - /url: /policies/do-not-sell
+            - listitem [ref=f87e120]:
+              - link "CA Privacy Rights" [ref=f87e121] [cursor=pointer]:
+                - /url: /policies/privacy#california-privacy-rights
+          - list [ref=f87e123]:
+            - listitem [ref=f87e124]: Follow Us
+            - listitem [ref=f87e125]:
+              - link "LinkedIn" [ref=f87e126] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/sparktoro
+            - listitem [ref=f87e127]:
+              - link "Threads" [ref=f87e128] [cursor=pointer]:
+                - /url: https://www.threads.net/@sparktorohq
+            - listitem [ref=f87e129]:
+              - link "Instagram" [ref=f87e130] [cursor=pointer]:
+                - /url: https://instagram.com/sparktorohq
+            - listitem [ref=f87e131]:
+              - link "Facebook" [ref=f87e132] [cursor=pointer]:
+                - /url: https://facebook.com/sparktoro
+            - listitem [ref=f87e133]:
+              - link "Twitter" [ref=f87e134] [cursor=pointer]:
+                - /url: https://twitter.com/sparktoro
+            - listitem [ref=f87e135]:
+              - link "Mastodon" [ref=f87e136] [cursor=pointer]:
+                - /url: https://mastodon.social/@SparkToro
+      - paragraph [ref=f87e139]: © 2026 SparkToro. All rights reserved.
+  - img [ref=f87e7884]

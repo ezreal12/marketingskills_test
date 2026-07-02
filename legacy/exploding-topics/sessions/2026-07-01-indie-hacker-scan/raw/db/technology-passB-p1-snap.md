@@ -1,0 +1,813 @@
+- generic [active] [ref=f154e1]:
+  - generic [ref=f154e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f154e4]
+    - generic [ref=f154e5]:
+      - main [ref=f154e6]:
+        - generic [ref=f154e8]:
+          - generic [ref=f154e10]:
+            - generic [ref=f154e11]:
+              - link "Go to Semrush home" [ref=f154e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f154e13]
+              - navigation [ref=f154e15]:
+                - link "My apps" [ref=f154e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f154e18]: My apps
+                - link "Store" [ref=f154e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f154e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f154e22]:
+              - link "Exploding Topics" [ref=f154e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f154e25]: Exploding Topics
+            - generic [ref=f154e26]:
+              - link "User manual" [ref=f154e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f154e28]:
+                  - img
+                  - generic [ref=f154e29]: User manual
+              - button "Send feedback" [ref=f154e30] [cursor=pointer]:
+                - generic [ref=f154e31]:
+                  - img
+                  - generic [ref=f154e32]: Send feedback
+              - button "Open the app settings menu" [ref=f154e33] [cursor=pointer]:
+                - img [ref=f154e35]
+          - iframe [ref=f154e38]:
+            - generic [ref=f155e81]:
+              - generic [ref=f155e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f155e83]:
+                  - link [ref=f155e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f155e85]
+                  - link "Dashboard" [ref=f155e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f155e105]
+                    - generic [ref=f155e109]: Dashboard
+                  - link "Trend Tracking" [ref=f155e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f155e112]
+                    - generic [ref=f155e120]: Trend Tracking
+                  - link "Trends Database" [ref=f155e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f155e123]
+                    - generic [ref=f155e128]: Trends Database
+                    - img [ref=f155e129]
+                  - link "TikTok Insights BETA" [ref=f155e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f155e133]
+                    - generic [ref=f155e137]: TikTok Insights
+                    - generic [ref=f155e138]: BETA
+                  - link "Trend Analysis" [ref=f155e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f155e141]
+                    - generic [ref=f155e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f155e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f155e148]
+                    - generic [ref=f155e151]: Trending Startups
+                  - link "Trending Products" [ref=f155e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f155e154]
+                    - generic [ref=f155e161]: Trending Products
+                  - link "Meta Trends" [ref=f155e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f155e164]
+                    - generic [ref=f155e168]: Meta Trends
+                  - link "Reports Library" [ref=f155e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f155e171]
+                    - generic [ref=f155e178]: Reports Library
+                  - link "API Access" [ref=f155e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f155e181]
+                    - generic [ref=f155e185]: API Access
+              - generic [ref=f155e186]:
+                - generic [ref=f155e187]:
+                  - link "Database" [ref=f155e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f155e189]: /
+                  - generic [ref=f155e190]: Technology
+                - generic [ref=f155e191]:
+                  - generic [ref=f155e192]: Technology Topics
+                  - button "Export Trend Data to CSV" [ref=f155e194] [cursor=pointer]:
+                    - img [ref=f155e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f155e199]:
+                  - generic [ref=f155e200]:
+                    - generic [ref=f155e201]: Sort By
+                    - generic [ref=f155e206] [cursor=pointer]:
+                      - generic [ref=f155e207]: Discovered Date
+                      - img [ref=f155e208]
+                  - generic [ref=f155e210]:
+                    - generic [ref=f155e211]: Timeframe
+                    - generic [ref=f155e216] [cursor=pointer]:
+                      - generic [ref=f155e217]: 5 years
+                      - img [ref=f155e218]
+                  - generic [ref=f155e220]:
+                    - generic [ref=f155e221]: Growth
+                    - generic [ref=f155e226] [cursor=pointer]:
+                      - generic [ref=f155e227]: regular
+                      - img [ref=f155e228]
+                  - generic [ref=f155e230]:
+                    - generic [ref=f155e231]: Type
+                    - generic [ref=f155e236] [cursor=pointer]:
+                      - generic [ref=f155e237]: non-brands
+                      - img [ref=f155e238]
+                  - generic [ref=f155e240]:
+                    - generic [ref=f155e241]: Volatility
+                    - generic [ref=f155e246] [cursor=pointer]:
+                      - generic [ref=f155e247]: Volatile + Stable
+                      - img [ref=f155e248]
+                - generic [ref=f155e251]:
+                  - link "Orbital data center 1.9K Volume +7900% Growth The Orbital data center is a satellite project named 'Pathfinder,' developed by Pixxel and Sarvam, aimed at running artificial intelligence and processing hyperspectral imagery directly in orbit. This project differentiates itself by enabling real-time data processing and analysis in space, reducing the need for data transmission to Earth and enhancing the efficiency of satellite operations. The primary beneficiaries of this technology are industries and organizations that rely on rapid and accurate satellite data, such as environmental monitoring, agriculture, and defense sectors. Track Topic" [ref=f155e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/orbital-data-center
+                    - link "Orbital data center 1.9K Volume +7900% Growth The Orbital data center is a satellite project named 'Pathfinder,' developed by Pixxel and Sarvam, aimed at running artificial intelligence and processing hyperspectral imagery directly in orbit. This project differentiates itself by enabling real-time data processing and analysis in space, reducing the need for data transmission to Earth and enhancing the efficiency of satellite operations. The primary beneficiaries of this technology are industries and organizations that rely on rapid and accurate satellite data, such as environmental monitoring, agriculture, and defense sectors. Track Topic" [ref=f155e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/orbital-data-center
+                      - generic [ref=f155e255]:
+                        - generic [ref=f155e256]:
+                          - generic [ref=f155e258]: Orbital data center
+                          - generic [ref=f155e261]:
+                            - generic [ref=f155e262]:
+                              - generic [ref=f155e263]: 1.9K
+                              - generic [ref=f155e264]: Volume
+                            - generic [ref=f155e265]:
+                              - generic [ref=f155e266]: +7900%
+                              - generic [ref=f155e267]: Growth
+                        - generic [ref=f155e271]:
+                          - generic [ref=f155e272]: The Orbital data center is a satellite project named 'Pathfinder,' developed by Pixxel and Sarvam, aimed at running artificial intelligence and processing hyperspectral imagery directly in orbit. This project differentiates itself by enabling real-time data processing and analysis in space, reducing the need for data transmission to Earth and enhancing the efficiency of satellite operations. The primary beneficiaries of this technology are industries and organizations that rely on rapid and accurate satellite data, such as environmental monitoring, agriculture, and defense sectors.
+                          - generic [ref=f155e276]: Track Topic
+                  - link "Openvla 8.1K Volume +6400% Growth OpenVLA is an open-source model consisting of 7 billion parameters, designed for robotics applications. It is trained on 970,000 real-world robot demonstrations, providing a comprehensive dataset for enhancing robotic learning and performance. This model is particularly beneficial for researchers and developers in the field of robotics seeking to improve machine learning capabilities in robotic systems. Track Topic" [ref=f155e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/openvla
+                    - link "Openvla 8.1K Volume +6400% Growth OpenVLA is an open-source model consisting of 7 billion parameters, designed for robotics applications. It is trained on 970,000 real-world robot demonstrations, providing a comprehensive dataset for enhancing robotic learning and performance. This model is particularly beneficial for researchers and developers in the field of robotics seeking to improve machine learning capabilities in robotic systems. Track Topic" [ref=f155e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/openvla
+                      - generic [ref=f155e280]:
+                        - generic [ref=f155e281]:
+                          - generic [ref=f155e283]: Openvla
+                          - generic [ref=f155e286]:
+                            - generic [ref=f155e287]:
+                              - generic [ref=f155e288]: 8.1K
+                              - generic [ref=f155e289]: Volume
+                            - generic [ref=f155e290]:
+                              - generic [ref=f155e291]: +6400%
+                              - generic [ref=f155e292]: Growth
+                        - generic [ref=f155e296]:
+                          - generic [ref=f155e297]: OpenVLA is an open-source model consisting of 7 billion parameters, designed for robotics applications. It is trained on 970,000 real-world robot demonstrations, providing a comprehensive dataset for enhancing robotic learning and performance. This model is particularly beneficial for researchers and developers in the field of robotics seeking to improve machine learning capabilities in robotic systems.
+                          - generic [ref=f155e301]: Track Topic
+                  - link "Sglang 33.1K Volume +4500% Growth High-performance serving framework designed for large language models and multimodal models, focusing on delivering low-latency and high-throughput performance. It differentiates itself by optimizing the deployment and execution of complex models, ensuring efficient resource utilization and scalability. SGLang is particularly beneficial for developers and organizations seeking to deploy advanced AI models with minimal latency and maximum efficiency. Track Topic" [ref=f155e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sglang
+                    - link "Sglang 33.1K Volume +4500% Growth High-performance serving framework designed for large language models and multimodal models, focusing on delivering low-latency and high-throughput performance. It differentiates itself by optimizing the deployment and execution of complex models, ensuring efficient resource utilization and scalability. SGLang is particularly beneficial for developers and organizations seeking to deploy advanced AI models with minimal latency and maximum efficiency. Track Topic" [ref=f155e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sglang
+                      - generic [ref=f155e305]:
+                        - generic [ref=f155e306]:
+                          - generic [ref=f155e308]: Sglang
+                          - generic [ref=f155e311]:
+                            - generic [ref=f155e312]:
+                              - generic [ref=f155e313]: 33.1K
+                              - generic [ref=f155e314]: Volume
+                            - generic [ref=f155e315]:
+                              - generic [ref=f155e316]: +4500%
+                              - generic [ref=f155e317]: Growth
+                        - generic [ref=f155e321]:
+                          - generic [ref=f155e322]: High-performance serving framework designed for large language models and multimodal models, focusing on delivering low-latency and high-throughput performance. It differentiates itself by optimizing the deployment and execution of complex models, ensuring efficient resource utilization and scalability. SGLang is particularly beneficial for developers and organizations seeking to deploy advanced AI models with minimal latency and maximum efficiency.
+                          - generic [ref=f155e326]: Track Topic
+                  - link "Autonomous weapons systems 1.3K Volume +1083% Growth Military technologies capable of selecting and engaging targets independently, utilizing artificial intelligence and machine learning. These systems are distinguished by their ability to operate without direct human control, raising significant ethical, legal, and strategic concerns regarding their deployment and use. Autonomous weapons systems are primarily relevant to military organizations and policymakers involved in defense and international security discussions. Track Topic" [ref=f155e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/autonomous-weapons-systems
+                    - link "Autonomous weapons systems 1.3K Volume +1083% Growth Military technologies capable of selecting and engaging targets independently, utilizing artificial intelligence and machine learning. These systems are distinguished by their ability to operate without direct human control, raising significant ethical, legal, and strategic concerns regarding their deployment and use. Autonomous weapons systems are primarily relevant to military organizations and policymakers involved in defense and international security discussions. Track Topic" [ref=f155e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/autonomous-weapons-systems
+                      - generic [ref=f155e330]:
+                        - generic [ref=f155e331]:
+                          - generic [ref=f155e333]: Autonomous weapons systems
+                          - generic [ref=f155e336]:
+                            - generic [ref=f155e337]:
+                              - generic [ref=f155e338]: 1.3K
+                              - generic [ref=f155e339]: Volume
+                            - generic [ref=f155e340]:
+                              - generic [ref=f155e341]: +1083%
+                              - generic [ref=f155e342]: Growth
+                        - generic [ref=f155e346]:
+                          - generic [ref=f155e347]: Military technologies capable of selecting and engaging targets independently, utilizing artificial intelligence and machine learning. These systems are distinguished by their ability to operate without direct human control, raising significant ethical, legal, and strategic concerns regarding their deployment and use. Autonomous weapons systems are primarily relevant to military organizations and policymakers involved in defense and international security discussions.
+                          - generic [ref=f155e351]: Track Topic
+                  - link "Drone swarms 2.4K Volume +2233% Growth Drone swarms refer to a group of drones that are coordinated to work together to achieve a common goal. These swarms can be used in various applications, including military operations, search and rescue missions, agricultural monitoring, and environmental research. The coordination of drone swarms can be achieved through algorithms that allow the drones to communicate and make decisions collectively, often mimicking the behavior of natural swarms like those of bees or birds. Track Topic" [ref=f155e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/drone-swarms
+                    - link "Drone swarms 2.4K Volume +2233% Growth Drone swarms refer to a group of drones that are coordinated to work together to achieve a common goal. These swarms can be used in various applications, including military operations, search and rescue missions, agricultural monitoring, and environmental research. The coordination of drone swarms can be achieved through algorithms that allow the drones to communicate and make decisions collectively, often mimicking the behavior of natural swarms like those of bees or birds. Track Topic" [ref=f155e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/drone-swarms
+                      - generic [ref=f155e355]:
+                        - generic [ref=f155e356]:
+                          - generic [ref=f155e358]: Drone swarms
+                          - generic [ref=f155e361]:
+                            - generic [ref=f155e362]:
+                              - generic [ref=f155e363]: 2.4K
+                              - generic [ref=f155e364]: Volume
+                            - generic [ref=f155e365]:
+                              - generic [ref=f155e366]: +2233%
+                              - generic [ref=f155e367]: Growth
+                        - generic [ref=f155e371]:
+                          - generic [ref=f155e372]: Drone swarms refer to a group of drones that are coordinated to work together to achieve a common goal. These swarms can be used in various applications, including military operations, search and rescue missions, agricultural monitoring, and environmental research. The coordination of drone swarms can be achieved through algorithms that allow the drones to communicate and make decisions collectively, often mimicking the behavior of natural swarms like those of bees or birds.
+                          - generic [ref=f155e376]: Track Topic
+                  - link "Ai visibility tool 2.9K Volume +3300% Growth Platforms or software designed to assist organizations in monitoring, managing, and optimizing the use of AI technologies. These tools provide features such as performance tracking, compliance monitoring, and transparency enhancement, differentiating themselves by offering insights into AI operations and ensuring alignment with organizational goals. AI visibility tools are primarily targeted at businesses and organizations that utilize AI technologies and seek to enhance their operational efficiency and compliance with industry standards. Track Topic" [ref=f155e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-visibility-tool
+                    - link "Ai visibility tool 2.9K Volume +3300% Growth Platforms or software designed to assist organizations in monitoring, managing, and optimizing the use of AI technologies. These tools provide features such as performance tracking, compliance monitoring, and transparency enhancement, differentiating themselves by offering insights into AI operations and ensuring alignment with organizational goals. AI visibility tools are primarily targeted at businesses and organizations that utilize AI technologies and seek to enhance their operational efficiency and compliance with industry standards. Track Topic" [ref=f155e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-visibility-tool
+                      - generic [ref=f155e380]:
+                        - generic [ref=f155e381]:
+                          - generic [ref=f155e383]: Ai visibility tool
+                          - generic [ref=f155e386]:
+                            - generic [ref=f155e387]:
+                              - generic [ref=f155e388]: 2.9K
+                              - generic [ref=f155e389]: Volume
+                            - generic [ref=f155e390]:
+                              - generic [ref=f155e391]: +3300%
+                              - generic [ref=f155e392]: Growth
+                        - generic [ref=f155e396]:
+                          - generic [ref=f155e397]: Platforms or software designed to assist organizations in monitoring, managing, and optimizing the use of AI technologies. These tools provide features such as performance tracking, compliance monitoring, and transparency enhancement, differentiating themselves by offering insights into AI operations and ensuring alignment with organizational goals. AI visibility tools are primarily targeted at businesses and organizations that utilize AI technologies and seek to enhance their operational efficiency and compliance with industry standards.
+                          - generic [ref=f155e401]: Track Topic
+                  - link "Jailbreaking ai 18.1K Volume +5300% Growth The process involves bypassing the restrictions of AI systems to make them perform unintended tasks. It is a method used to test the safety and security of AI by tricking models into breaking their own rules, requiring ingenuity and technical skill. This practice is part of ongoing efforts to enhance AI robustness and security. Track Topic" [ref=f155e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jailbreaking-ai
+                    - link "Jailbreaking ai 18.1K Volume +5300% Growth The process involves bypassing the restrictions of AI systems to make them perform unintended tasks. It is a method used to test the safety and security of AI by tricking models into breaking their own rules, requiring ingenuity and technical skill. This practice is part of ongoing efforts to enhance AI robustness and security. Track Topic" [ref=f155e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jailbreaking-ai
+                      - generic [ref=f155e405]:
+                        - generic [ref=f155e406]:
+                          - generic [ref=f155e408]: Jailbreaking ai
+                          - generic [ref=f155e411]:
+                            - generic [ref=f155e412]:
+                              - generic [ref=f155e413]: 18.1K
+                              - generic [ref=f155e414]: Volume
+                            - generic [ref=f155e415]:
+                              - generic [ref=f155e416]: +5300%
+                              - generic [ref=f155e417]: Growth
+                        - generic [ref=f155e421]:
+                          - generic [ref=f155e422]: The process involves bypassing the restrictions of AI systems to make them perform unintended tasks. It is a method used to test the safety and security of AI by tricking models into breaking their own rules, requiring ingenuity and technical skill. This practice is part of ongoing efforts to enhance AI robustness and security.
+                          - generic [ref=f155e426]: Track Topic
+                  - link "Hypersonic weapon 14.8K Volume +650% Growth Advanced missiles capable of traveling at speeds exceeding Mach 5, making them highly maneuverable and difficult to intercept with current missile defense systems. These weapons include hypersonic glide vehicles and hypersonic cruise missiles, offering strategic military advantages due to their speed and agility. Hypersonic weapons are primarily developed by major military powers such as the United States, Russia, and China, targeting national defense and strategic deterrence capabilities. Track Topic" [ref=f155e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hypersonic-weapon
+                    - link "Hypersonic weapon 14.8K Volume +650% Growth Advanced missiles capable of traveling at speeds exceeding Mach 5, making them highly maneuverable and difficult to intercept with current missile defense systems. These weapons include hypersonic glide vehicles and hypersonic cruise missiles, offering strategic military advantages due to their speed and agility. Hypersonic weapons are primarily developed by major military powers such as the United States, Russia, and China, targeting national defense and strategic deterrence capabilities. Track Topic" [ref=f155e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hypersonic-weapon
+                      - generic [ref=f155e430]:
+                        - generic [ref=f155e431]:
+                          - generic [ref=f155e433]: Hypersonic weapon
+                          - generic [ref=f155e436]:
+                            - generic [ref=f155e437]:
+                              - generic [ref=f155e438]: 14.8K
+                              - generic [ref=f155e439]: Volume
+                            - generic [ref=f155e440]:
+                              - generic [ref=f155e441]: +650%
+                              - generic [ref=f155e442]: Growth
+                        - generic [ref=f155e446]:
+                          - generic [ref=f155e447]: Advanced missiles capable of traveling at speeds exceeding Mach 5, making them highly maneuverable and difficult to intercept with current missile defense systems. These weapons include hypersonic glide vehicles and hypersonic cruise missiles, offering strategic military advantages due to their speed and agility. Hypersonic weapons are primarily developed by major military powers such as the United States, Russia, and China, targeting national defense and strategic deterrence capabilities.
+                          - generic [ref=f155e451]: Track Topic
+                  - link "Laser weapon system 22.2K Volume +383% Growth A directed-energy weapon developed by the U.S. Navy, designed to counter threats like drones and small boats using concentrated beams of light. The system offers precision targeting and lower operational costs compared to traditional munitions, providing a strategic advantage in naval defense. It is primarily intended for use by military forces seeking advanced, cost-effective solutions for maritime security and threat neutralization. Track Topic" [ref=f155e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/laser-weapon-system
+                    - link "Laser weapon system 22.2K Volume +383% Growth A directed-energy weapon developed by the U.S. Navy, designed to counter threats like drones and small boats using concentrated beams of light. The system offers precision targeting and lower operational costs compared to traditional munitions, providing a strategic advantage in naval defense. It is primarily intended for use by military forces seeking advanced, cost-effective solutions for maritime security and threat neutralization. Track Topic" [ref=f155e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/laser-weapon-system
+                      - generic [ref=f155e455]:
+                        - generic [ref=f155e456]:
+                          - generic [ref=f155e458]: Laser weapon system
+                          - generic [ref=f155e461]:
+                            - generic [ref=f155e462]:
+                              - generic [ref=f155e463]: 22.2K
+                              - generic [ref=f155e464]: Volume
+                            - generic [ref=f155e465]:
+                              - generic [ref=f155e466]: +383%
+                              - generic [ref=f155e467]: Growth
+                        - generic [ref=f155e471]:
+                          - generic [ref=f155e472]: A directed-energy weapon developed by the U.S. Navy, designed to counter threats like drones and small boats using concentrated beams of light. The system offers precision targeting and lower operational costs compared to traditional munitions, providing a strategic advantage in naval defense. It is primarily intended for use by military forces seeking advanced, cost-effective solutions for maritime security and threat neutralization.
+                          - generic [ref=f155e476]: Track Topic
+                  - link "Ai shopping agent 720 Volume +6300% Growth Tools designed to assist users in making purchasing decisions by providing personalized recommendations, price comparisons, and other shopping-related services. These agents leverage artificial intelligence to analyze user preferences and market trends, offering tailored shopping experiences that differentiate them from traditional shopping methods. AI shopping agents primarily benefit online shoppers seeking efficient, personalized, and informed purchasing decisions. Track Topic" [ref=f155e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-shopping-agent
+                    - link "Ai shopping agent 720 Volume +6300% Growth Tools designed to assist users in making purchasing decisions by providing personalized recommendations, price comparisons, and other shopping-related services. These agents leverage artificial intelligence to analyze user preferences and market trends, offering tailored shopping experiences that differentiate them from traditional shopping methods. AI shopping agents primarily benefit online shoppers seeking efficient, personalized, and informed purchasing decisions. Track Topic" [ref=f155e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-shopping-agent
+                      - generic [ref=f155e480]:
+                        - generic [ref=f155e481]:
+                          - generic [ref=f155e483]: Ai shopping agent
+                          - generic [ref=f155e486]:
+                            - generic [ref=f155e487]:
+                              - generic [ref=f155e488]: "720"
+                              - generic [ref=f155e489]: Volume
+                            - generic [ref=f155e490]:
+                              - generic [ref=f155e491]: +6300%
+                              - generic [ref=f155e492]: Growth
+                        - generic [ref=f155e496]:
+                          - generic [ref=f155e497]: Tools designed to assist users in making purchasing decisions by providing personalized recommendations, price comparisons, and other shopping-related services. These agents leverage artificial intelligence to analyze user preferences and market trends, offering tailored shopping experiences that differentiate them from traditional shopping methods. AI shopping agents primarily benefit online shoppers seeking efficient, personalized, and informed purchasing decisions.
+                          - generic [ref=f155e501]: Track Topic
+                  - link "Electromagnetic warfare 12.1K Volume +610% Growth This military strategy involves the use of the electromagnetic spectrum to disrupt, deceive, or destroy enemy electronic systems. It encompasses electronic attack, electronic protection, and electronic support measures to gain an advantage in combat situations. The primary beneficiaries of electromagnetic warfare are military forces seeking to enhance their operational capabilities and protect their assets from electronic threats. Track Topic" [ref=f155e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/electromagnetic-warfare
+                    - link "Electromagnetic warfare 12.1K Volume +610% Growth This military strategy involves the use of the electromagnetic spectrum to disrupt, deceive, or destroy enemy electronic systems. It encompasses electronic attack, electronic protection, and electronic support measures to gain an advantage in combat situations. The primary beneficiaries of electromagnetic warfare are military forces seeking to enhance their operational capabilities and protect their assets from electronic threats. Track Topic" [ref=f155e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/electromagnetic-warfare
+                      - generic [ref=f155e505]:
+                        - generic [ref=f155e506]:
+                          - generic [ref=f155e508]: Electromagnetic warfare
+                          - generic [ref=f155e511]:
+                            - generic [ref=f155e512]:
+                              - generic [ref=f155e513]: 12.1K
+                              - generic [ref=f155e514]: Volume
+                            - generic [ref=f155e515]:
+                              - generic [ref=f155e516]: +610%
+                              - generic [ref=f155e517]: Growth
+                        - generic [ref=f155e521]:
+                          - generic [ref=f155e522]: This military strategy involves the use of the electromagnetic spectrum to disrupt, deceive, or destroy enemy electronic systems. It encompasses electronic attack, electronic protection, and electronic support measures to gain an advantage in combat situations. The primary beneficiaries of electromagnetic warfare are military forces seeking to enhance their operational capabilities and protect their assets from electronic threats.
+                          - generic [ref=f155e526]: Track Topic
+                  - link "Ai generated content 6.6K Volume +6100% Growth Content produced by algorithms, encompassing text, images, audio, and video, often utilized across diverse industries for efficiency and creativity. This type of content generation leverages machine learning and artificial intelligence to automate and enhance the creation process, offering scalability and personalization that traditional methods may lack. However, it raises ethical concerns regarding authenticity, originality, and potential biases, impacting industries such as media, marketing, and entertainment. Track Topic" [ref=f155e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-generated-content
+                    - link "Ai generated content 6.6K Volume +6100% Growth Content produced by algorithms, encompassing text, images, audio, and video, often utilized across diverse industries for efficiency and creativity. This type of content generation leverages machine learning and artificial intelligence to automate and enhance the creation process, offering scalability and personalization that traditional methods may lack. However, it raises ethical concerns regarding authenticity, originality, and potential biases, impacting industries such as media, marketing, and entertainment. Track Topic" [ref=f155e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-generated-content
+                      - generic [ref=f155e530]:
+                        - generic [ref=f155e531]:
+                          - generic [ref=f155e533]: Ai generated content
+                          - generic [ref=f155e536]:
+                            - generic [ref=f155e537]:
+                              - generic [ref=f155e538]: 6.6K
+                              - generic [ref=f155e539]: Volume
+                            - generic [ref=f155e540]:
+                              - generic [ref=f155e541]: +6100%
+                              - generic [ref=f155e542]: Growth
+                        - generic [ref=f155e546]:
+                          - generic [ref=f155e547]: Content produced by algorithms, encompassing text, images, audio, and video, often utilized across diverse industries for efficiency and creativity. This type of content generation leverages machine learning and artificial intelligence to automate and enhance the creation process, offering scalability and personalization that traditional methods may lack. However, it raises ethical concerns regarding authenticity, originality, and potential biases, impacting industries such as media, marketing, and entertainment.
+                          - generic [ref=f155e551]: Track Topic
+                  - link "Hyper-personalization 2.9K Volume +6200% Growth Advanced personalization strategy that leverages real-time data and artificial intelligence to provide highly relevant content and services tailored to individual users. This approach enhances customer engagement and satisfaction by delivering personalized experiences that are more aligned with user preferences and behaviors. Hyper-personalization is particularly beneficial for businesses aiming to improve customer loyalty and conversion rates by offering a more customized user experience. Track Topic" [ref=f155e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hyper-personalization-1
+                    - link "Hyper-personalization 2.9K Volume +6200% Growth Advanced personalization strategy that leverages real-time data and artificial intelligence to provide highly relevant content and services tailored to individual users. This approach enhances customer engagement and satisfaction by delivering personalized experiences that are more aligned with user preferences and behaviors. Hyper-personalization is particularly beneficial for businesses aiming to improve customer loyalty and conversion rates by offering a more customized user experience. Track Topic" [ref=f155e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hyper-personalization-1
+                      - generic [ref=f155e555]:
+                        - generic [ref=f155e556]:
+                          - generic [ref=f155e558]: Hyper-personalization
+                          - generic [ref=f155e561]:
+                            - generic [ref=f155e562]:
+                              - generic [ref=f155e563]: 2.9K
+                              - generic [ref=f155e564]: Volume
+                            - generic [ref=f155e565]:
+                              - generic [ref=f155e566]: +6200%
+                              - generic [ref=f155e567]: Growth
+                        - generic [ref=f155e571]:
+                          - generic [ref=f155e572]: Advanced personalization strategy that leverages real-time data and artificial intelligence to provide highly relevant content and services tailored to individual users. This approach enhances customer engagement and satisfaction by delivering personalized experiences that are more aligned with user preferences and behaviors. Hyper-personalization is particularly beneficial for businesses aiming to improve customer loyalty and conversion rates by offering a more customized user experience.
+                          - generic [ref=f155e576]: Track Topic
+                  - link "Physical ai 33.1K Volume +8500% Growth The integration of artificial intelligence with robotics and other physical systems aims to create intelligent systems capable of interacting with and performing tasks in the physical world. This convergence of AI and robotics focuses on developing autonomous systems that can operate in dynamic environments, enhancing their ability to perform complex tasks. Physical AI primarily benefits industries seeking automation solutions, such as manufacturing, logistics, and healthcare, where intelligent systems can improve efficiency and safety. Track Topic" [ref=f155e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/physical-ai
+                    - link "Physical ai 33.1K Volume +8500% Growth The integration of artificial intelligence with robotics and other physical systems aims to create intelligent systems capable of interacting with and performing tasks in the physical world. This convergence of AI and robotics focuses on developing autonomous systems that can operate in dynamic environments, enhancing their ability to perform complex tasks. Physical AI primarily benefits industries seeking automation solutions, such as manufacturing, logistics, and healthcare, where intelligent systems can improve efficiency and safety. Track Topic" [ref=f155e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/physical-ai
+                      - generic [ref=f155e580]:
+                        - generic [ref=f155e581]:
+                          - generic [ref=f155e583]: Physical ai
+                          - generic [ref=f155e586]:
+                            - generic [ref=f155e587]:
+                              - generic [ref=f155e588]: 33.1K
+                              - generic [ref=f155e589]: Volume
+                            - generic [ref=f155e590]:
+                              - generic [ref=f155e591]: +8500%
+                              - generic [ref=f155e592]: Growth
+                        - generic [ref=f155e596]:
+                          - generic [ref=f155e597]: The integration of artificial intelligence with robotics and other physical systems aims to create intelligent systems capable of interacting with and performing tasks in the physical world. This convergence of AI and robotics focuses on developing autonomous systems that can operate in dynamic environments, enhancing their ability to perform complex tasks. Physical AI primarily benefits industries seeking automation solutions, such as manufacturing, logistics, and healthcare, where intelligent systems can improve efficiency and safety.
+                          - generic [ref=f155e601]: Track Topic
+                  - link "Joint embedding predictive architecture 1.9K Volume +6200% Growth This architecture is a non-generative method utilized in self-supervised learning, especially for tasks involving images. It emphasizes learning from data without the need for explicit labels, allowing for more efficient data processing and understanding. The approach is beneficial for researchers and developers working on machine learning models that require robust image analysis capabilities. Track Topic" [ref=f155e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/joint-embedding-predictive-architecture
+                    - link "Joint embedding predictive architecture 1.9K Volume +6200% Growth This architecture is a non-generative method utilized in self-supervised learning, especially for tasks involving images. It emphasizes learning from data without the need for explicit labels, allowing for more efficient data processing and understanding. The approach is beneficial for researchers and developers working on machine learning models that require robust image analysis capabilities. Track Topic" [ref=f155e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/joint-embedding-predictive-architecture
+                      - generic [ref=f155e605]:
+                        - generic [ref=f155e606]:
+                          - generic [ref=f155e608]: Joint embedding predictive architecture
+                          - generic [ref=f155e611]:
+                            - generic [ref=f155e612]:
+                              - generic [ref=f155e613]: 1.9K
+                              - generic [ref=f155e614]: Volume
+                            - generic [ref=f155e615]:
+                              - generic [ref=f155e616]: +6200%
+                              - generic [ref=f155e617]: Growth
+                        - generic [ref=f155e621]:
+                          - generic [ref=f155e622]: This architecture is a non-generative method utilized in self-supervised learning, especially for tasks involving images. It emphasizes learning from data without the need for explicit labels, allowing for more efficient data processing and understanding. The approach is beneficial for researchers and developers working on machine learning models that require robust image analysis capabilities.
+                          - generic [ref=f155e626]: Track Topic
+                  - link "Ai companion 40.5K Volume +8300% Growth Digital entities designed to interact with humans in a conversational manner. They can take the form of chatbots, virtual assistants, or more advanced AI systems that simulate human-like interactions, providing companionship, assisting with tasks, and offering customer support. These companions are used by individuals seeking interaction, businesses for customer service, and anyone in need of assistance with digital tasks. Track Topic" [ref=f155e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-companion
+                    - link "Ai companion 40.5K Volume +8300% Growth Digital entities designed to interact with humans in a conversational manner. They can take the form of chatbots, virtual assistants, or more advanced AI systems that simulate human-like interactions, providing companionship, assisting with tasks, and offering customer support. These companions are used by individuals seeking interaction, businesses for customer service, and anyone in need of assistance with digital tasks. Track Topic" [ref=f155e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-companion
+                      - generic [ref=f155e630]:
+                        - generic [ref=f155e631]:
+                          - generic [ref=f155e633]: Ai companion
+                          - generic [ref=f155e636]:
+                            - generic [ref=f155e637]:
+                              - generic [ref=f155e638]: 40.5K
+                              - generic [ref=f155e639]: Volume
+                            - generic [ref=f155e640]:
+                              - generic [ref=f155e641]: +8300%
+                              - generic [ref=f155e642]: Growth
+                        - generic [ref=f155e646]:
+                          - generic [ref=f155e647]: Digital entities designed to interact with humans in a conversational manner. They can take the form of chatbots, virtual assistants, or more advanced AI systems that simulate human-like interactions, providing companionship, assisting with tasks, and offering customer support. These companions are used by individuals seeking interaction, businesses for customer service, and anyone in need of assistance with digital tasks.
+                          - generic [ref=f155e651]: Track Topic
+                  - link "Interactive pet camera 1.9K Volume +99X+ Growth Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely. Track Topic" [ref=f155e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/interactive-pet-camera
+                    - link "Interactive pet camera 1.9K Volume +99X+ Growth Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely. Track Topic" [ref=f155e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/interactive-pet-camera
+                      - generic [ref=f155e655]:
+                        - generic [ref=f155e656]:
+                          - generic [ref=f155e658]: Interactive pet camera
+                          - generic [ref=f155e661]:
+                            - generic [ref=f155e662]:
+                              - generic [ref=f155e663]: 1.9K
+                              - generic [ref=f155e664]: Volume
+                            - generic [ref=f155e665]:
+                              - generic [ref=f155e666]: +99X+
+                              - generic [ref=f155e667]: Growth
+                        - generic [ref=f155e671]:
+                          - generic [ref=f155e672]: Devices designed to help pet owners monitor and interact with their pets remotely. These cameras often come with features such as live video streaming, two-way audio communication, treat dispensers, and sometimes even laser pointers for play. They are particularly useful for pet owners who spend a lot of time away from home and want to ensure their pets are safe, entertained, and not feeling lonely.
+                          - generic [ref=f155e676]: Track Topic
+                  - link "Direct-to-chip cooling 1.6K Volume +4300% Growth Advanced thermal management technology used in data centers, particularly with high-performance computing hardware. It involves directly cooling chips by circulating a cooling fluid through microchannels or cold plates in contact with chip surfaces, offering superior heat dissipation and energy efficiency over traditional air cooling. This technology is primarily beneficial for data centers and industries requiring high-performance computing solutions. Track Topic" [ref=f155e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/direct-to-chip-cooling-y9MxwvdL
+                    - link "Direct-to-chip cooling 1.6K Volume +4300% Growth Advanced thermal management technology used in data centers, particularly with high-performance computing hardware. It involves directly cooling chips by circulating a cooling fluid through microchannels or cold plates in contact with chip surfaces, offering superior heat dissipation and energy efficiency over traditional air cooling. This technology is primarily beneficial for data centers and industries requiring high-performance computing solutions. Track Topic" [ref=f155e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/direct-to-chip-cooling-y9MxwvdL
+                      - generic [ref=f155e680]:
+                        - generic [ref=f155e681]:
+                          - generic [ref=f155e683]: Direct-to-chip cooling
+                          - generic [ref=f155e686]:
+                            - generic [ref=f155e687]:
+                              - generic [ref=f155e688]: 1.6K
+                              - generic [ref=f155e689]: Volume
+                            - generic [ref=f155e690]:
+                              - generic [ref=f155e691]: +4300%
+                              - generic [ref=f155e692]: Growth
+                        - generic [ref=f155e696]:
+                          - generic [ref=f155e697]: Advanced thermal management technology used in data centers, particularly with high-performance computing hardware. It involves directly cooling chips by circulating a cooling fluid through microchannels or cold plates in contact with chip surfaces, offering superior heat dissipation and energy efficiency over traditional air cooling. This technology is primarily beneficial for data centers and industries requiring high-performance computing solutions.
+                          - generic [ref=f155e701]: Track Topic
+                  - link "Data center pollution 2.4K Volume +1933% Growth The environmental impact of data centers arises from their substantial electricity and water consumption, which contributes to carbon emissions and resource depletion. Data centers require significant energy to power and cool their servers, leading to increased greenhouse gas emissions and water usage, as highlighted by companies like Google reporting billions of gallons of water usage in 2023. This issue primarily affects environmental policymakers, sustainability advocates, and technology companies aiming to reduce their ecological footprint. Track Topic" [ref=f155e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-center-pollution-NXJRFezu
+                    - link "Data center pollution 2.4K Volume +1933% Growth The environmental impact of data centers arises from their substantial electricity and water consumption, which contributes to carbon emissions and resource depletion. Data centers require significant energy to power and cool their servers, leading to increased greenhouse gas emissions and water usage, as highlighted by companies like Google reporting billions of gallons of water usage in 2023. This issue primarily affects environmental policymakers, sustainability advocates, and technology companies aiming to reduce their ecological footprint. Track Topic" [ref=f155e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-center-pollution-NXJRFezu
+                      - generic [ref=f155e705]:
+                        - generic [ref=f155e706]:
+                          - generic [ref=f155e708]: Data center pollution
+                          - generic [ref=f155e711]:
+                            - generic [ref=f155e712]:
+                              - generic [ref=f155e713]: 2.4K
+                              - generic [ref=f155e714]: Volume
+                            - generic [ref=f155e715]:
+                              - generic [ref=f155e716]: +1933%
+                              - generic [ref=f155e717]: Growth
+                        - generic [ref=f155e721]:
+                          - generic [ref=f155e722]: The environmental impact of data centers arises from their substantial electricity and water consumption, which contributes to carbon emissions and resource depletion. Data centers require significant energy to power and cool their servers, leading to increased greenhouse gas emissions and water usage, as highlighted by companies like Google reporting billions of gallons of water usage in 2023. This issue primarily affects environmental policymakers, sustainability advocates, and technology companies aiming to reduce their ecological footprint.
+                          - generic [ref=f155e726]: Track Topic
+                  - link "Foundation robots 4.4K Volume +2900% Growth Foundation robots are general-purpose robotic systems built on large-scale AI models that enable them to learn and perform a wide range of physical tasks across different environments. They leverage foundation models trained on extensive datasets of sensor inputs, simulations, and real-world interactions, allowing the robots to adapt to new tasks with minimal retraining compared to traditional task-specific robots. Foundation robots are primarily targeted at industries such as manufacturing, logistics, and service operations, as well as research institutions developing versatile autonomous machines. Track Topic" [ref=f155e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/foundation-robots
+                    - link "Foundation robots 4.4K Volume +2900% Growth Foundation robots are general-purpose robotic systems built on large-scale AI models that enable them to learn and perform a wide range of physical tasks across different environments. They leverage foundation models trained on extensive datasets of sensor inputs, simulations, and real-world interactions, allowing the robots to adapt to new tasks with minimal retraining compared to traditional task-specific robots. Foundation robots are primarily targeted at industries such as manufacturing, logistics, and service operations, as well as research institutions developing versatile autonomous machines. Track Topic" [ref=f155e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/foundation-robots
+                      - generic [ref=f155e730]:
+                        - generic [ref=f155e731]:
+                          - generic [ref=f155e733]: Foundation robots
+                          - generic [ref=f155e736]:
+                            - generic [ref=f155e737]:
+                              - generic [ref=f155e738]: 4.4K
+                              - generic [ref=f155e739]: Volume
+                            - generic [ref=f155e740]:
+                              - generic [ref=f155e741]: +2900%
+                              - generic [ref=f155e742]: Growth
+                        - generic [ref=f155e746]:
+                          - generic [ref=f155e747]: Foundation robots are general-purpose robotic systems built on large-scale AI models that enable them to learn and perform a wide range of physical tasks across different environments. They leverage foundation models trained on extensive datasets of sensor inputs, simulations, and real-world interactions, allowing the robots to adapt to new tasks with minimal retraining compared to traditional task-specific robots. Foundation robots are primarily targeted at industries such as manufacturing, logistics, and service operations, as well as research institutions developing versatile autonomous machines.
+                          - generic [ref=f155e751]: Track Topic
+                  - link "Silicon carbon batteries 18.1K Volume +9300% Growth Advanced energy storage devices that utilize silicon and carbon materials to enhance the performance of traditional lithium-ion batteries. These batteries offer higher energy density and faster charging capabilities, making them suitable for applications in electric vehicles and consumer electronics. Silicon carbon batteries are particularly beneficial for industries and consumers seeking improved battery efficiency and performance in high-demand applications. Track Topic" [ref=f155e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/silicon-carbon-batteries-yLYrrS2q
+                    - link "Silicon carbon batteries 18.1K Volume +9300% Growth Advanced energy storage devices that utilize silicon and carbon materials to enhance the performance of traditional lithium-ion batteries. These batteries offer higher energy density and faster charging capabilities, making them suitable for applications in electric vehicles and consumer electronics. Silicon carbon batteries are particularly beneficial for industries and consumers seeking improved battery efficiency and performance in high-demand applications. Track Topic" [ref=f155e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/silicon-carbon-batteries-yLYrrS2q
+                      - generic [ref=f155e755]:
+                        - generic [ref=f155e756]:
+                          - generic [ref=f155e758]: Silicon carbon batteries
+                          - generic [ref=f155e761]:
+                            - generic [ref=f155e762]:
+                              - generic [ref=f155e763]: 18.1K
+                              - generic [ref=f155e764]: Volume
+                            - generic [ref=f155e765]:
+                              - generic [ref=f155e766]: +9300%
+                              - generic [ref=f155e767]: Growth
+                        - generic [ref=f155e771]:
+                          - generic [ref=f155e772]: Advanced energy storage devices that utilize silicon and carbon materials to enhance the performance of traditional lithium-ion batteries. These batteries offer higher energy density and faster charging capabilities, making them suitable for applications in electric vehicles and consumer electronics. Silicon carbon batteries are particularly beneficial for industries and consumers seeking improved battery efficiency and performance in high-demand applications.
+                          - generic [ref=f155e776]: Track Topic
+                  - link "Ai shopping assistant 3.6K Volume +5000% Growth An AI shopping assistant is a digital tool powered by artificial intelligence designed to assist consumers in making purchasing decisions online or in-store. It leverages technologies such as natural language processing, machine learning, and real-time data analysis to provide personalized product recommendations, answer queries, and streamline the shopping experience. AI shopping assistants are primarily aimed at online retailers and consumers seeking convenient, efficient, and customized shopping support. Track Topic" [ref=f155e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-shopping-assistant
+                    - link "Ai shopping assistant 3.6K Volume +5000% Growth An AI shopping assistant is a digital tool powered by artificial intelligence designed to assist consumers in making purchasing decisions online or in-store. It leverages technologies such as natural language processing, machine learning, and real-time data analysis to provide personalized product recommendations, answer queries, and streamline the shopping experience. AI shopping assistants are primarily aimed at online retailers and consumers seeking convenient, efficient, and customized shopping support. Track Topic" [ref=f155e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-shopping-assistant
+                      - generic [ref=f155e780]:
+                        - generic [ref=f155e781]:
+                          - generic [ref=f155e783]: Ai shopping assistant
+                          - generic [ref=f155e786]:
+                            - generic [ref=f155e787]:
+                              - generic [ref=f155e788]: 3.6K
+                              - generic [ref=f155e789]: Volume
+                            - generic [ref=f155e790]:
+                              - generic [ref=f155e791]: +5000%
+                              - generic [ref=f155e792]: Growth
+                        - generic [ref=f155e796]:
+                          - generic [ref=f155e797]: An AI shopping assistant is a digital tool powered by artificial intelligence designed to assist consumers in making purchasing decisions online or in-store. It leverages technologies such as natural language processing, machine learning, and real-time data analysis to provide personalized product recommendations, answer queries, and streamline the shopping experience. AI shopping assistants are primarily aimed at online retailers and consumers seeking convenient, efficient, and customized shopping support.
+                          - generic [ref=f155e801]: Track Topic
+                  - link "Pendant mic 210 Volume +6000% Growth A pendant mic is a ceiling-suspended microphone designed to capture clear audio from participants below without occupying table space or requiring handheld equipment. It distinguishes itself through its elevated positioning, wide pickup patterns, and discreet design, making it effective for capturing speech in classrooms, conference rooms, and collaborative spaces. Pendant mics are primarily targeted at educators, corporate meeting rooms, and institutions needing consistent, overhead audio capture for presentations and discussions. Track Topic" [ref=f155e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pendant-mic
+                    - link "Pendant mic 210 Volume +6000% Growth A pendant mic is a ceiling-suspended microphone designed to capture clear audio from participants below without occupying table space or requiring handheld equipment. It distinguishes itself through its elevated positioning, wide pickup patterns, and discreet design, making it effective for capturing speech in classrooms, conference rooms, and collaborative spaces. Pendant mics are primarily targeted at educators, corporate meeting rooms, and institutions needing consistent, overhead audio capture for presentations and discussions. Track Topic" [ref=f155e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pendant-mic
+                      - generic [ref=f155e805]:
+                        - generic [ref=f155e806]:
+                          - generic [ref=f155e808]: Pendant mic
+                          - generic [ref=f155e811]:
+                            - generic [ref=f155e812]:
+                              - generic [ref=f155e813]: "210"
+                              - generic [ref=f155e814]: Volume
+                            - generic [ref=f155e815]:
+                              - generic [ref=f155e816]: +6000%
+                              - generic [ref=f155e817]: Growth
+                        - generic [ref=f155e821]:
+                          - generic [ref=f155e822]: A pendant mic is a ceiling-suspended microphone designed to capture clear audio from participants below without occupying table space or requiring handheld equipment. It distinguishes itself through its elevated positioning, wide pickup patterns, and discreet design, making it effective for capturing speech in classrooms, conference rooms, and collaborative spaces. Pendant mics are primarily targeted at educators, corporate meeting rooms, and institutions needing consistent, overhead audio capture for presentations and discussions.
+                          - generic [ref=f155e826]: Track Topic
+                  - link "ai notetaker 8.1K Volume +8100% Growth An AI notetaker is a digital tool that uses artificial intelligence to automatically record, transcribe, and summarize meetings or lectures. It distinguishes itself by providing real-time transcription, searchable notes, and integration with collaboration platforms, reducing the need for manual note-taking. AI notetakers are primarily targeted at professionals, students, and teams seeking efficient ways to capture and organize information from discussions. Track Topic" [ref=f155e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-notetaker
+                    - link "ai notetaker 8.1K Volume +8100% Growth An AI notetaker is a digital tool that uses artificial intelligence to automatically record, transcribe, and summarize meetings or lectures. It distinguishes itself by providing real-time transcription, searchable notes, and integration with collaboration platforms, reducing the need for manual note-taking. AI notetakers are primarily targeted at professionals, students, and teams seeking efficient ways to capture and organize information from discussions. Track Topic" [ref=f155e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-notetaker
+                      - generic [ref=f155e830]:
+                        - generic [ref=f155e831]:
+                          - generic [ref=f155e833]: ai notetaker
+                          - generic [ref=f155e836]:
+                            - generic [ref=f155e837]:
+                              - generic [ref=f155e838]: 8.1K
+                              - generic [ref=f155e839]: Volume
+                            - generic [ref=f155e840]:
+                              - generic [ref=f155e841]: +8100%
+                              - generic [ref=f155e842]: Growth
+                        - generic [ref=f155e846]:
+                          - generic [ref=f155e847]: An AI notetaker is a digital tool that uses artificial intelligence to automatically record, transcribe, and summarize meetings or lectures. It distinguishes itself by providing real-time transcription, searchable notes, and integration with collaboration platforms, reducing the need for manual note-taking. AI notetakers are primarily targeted at professionals, students, and teams seeking efficient ways to capture and organize information from discussions.
+                          - generic [ref=f155e851]: Track Topic
+                  - link "blip model 880 Volume +6400% Growth The BLIP (Bootstrapped Language-Image Pretraining) model is a vision-language model developed to connect and understand visual and textual data for tasks such as image captioning, visual question answering, and image-text retrieval. It uses a combination of vision encoders and language models, along with contrastive and captioning pretraining strategies, to align visual and linguistic representations effectively. The BLIP model is primarily targeted at researchers and developers working on multimodal AI applications that require robust integration of visual and textual information. Track Topic" [ref=f155e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blip-model
+                    - link "blip model 880 Volume +6400% Growth The BLIP (Bootstrapped Language-Image Pretraining) model is a vision-language model developed to connect and understand visual and textual data for tasks such as image captioning, visual question answering, and image-text retrieval. It uses a combination of vision encoders and language models, along with contrastive and captioning pretraining strategies, to align visual and linguistic representations effectively. The BLIP model is primarily targeted at researchers and developers working on multimodal AI applications that require robust integration of visual and textual information. Track Topic" [ref=f155e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blip-model
+                      - generic [ref=f155e855]:
+                        - generic [ref=f155e856]:
+                          - generic [ref=f155e858]: blip model
+                          - generic [ref=f155e861]:
+                            - generic [ref=f155e862]:
+                              - generic [ref=f155e863]: "880"
+                              - generic [ref=f155e864]: Volume
+                            - generic [ref=f155e865]:
+                              - generic [ref=f155e866]: +6400%
+                              - generic [ref=f155e867]: Growth
+                        - generic [ref=f155e871]:
+                          - generic [ref=f155e872]: The BLIP (Bootstrapped Language-Image Pretraining) model is a vision-language model developed to connect and understand visual and textual data for tasks such as image captioning, visual question answering, and image-text retrieval. It uses a combination of vision encoders and language models, along with contrastive and captioning pretraining strategies, to align visual and linguistic representations effectively. The BLIP model is primarily targeted at researchers and developers working on multimodal AI applications that require robust integration of visual and textual information.
+                          - generic [ref=f155e876]: Track Topic
+                  - link "Iphone mirror 22.2K Volume +139% Growth Screen mirroring technology that enables users to project their iPhone's display onto a larger screen, such as a TV or computer monitor. This feature enhances the user experience by allowing interaction with apps, media, and notifications on a more expansive display, providing convenience for presentations, media viewing, and gaming. The primary audience for iPhone screen mirroring includes individuals seeking to enhance their viewing experience or present content from their iPhone on larger screens. Track Topic" [ref=f155e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/iphone-mirror
+                    - link "Iphone mirror 22.2K Volume +139% Growth Screen mirroring technology that enables users to project their iPhone's display onto a larger screen, such as a TV or computer monitor. This feature enhances the user experience by allowing interaction with apps, media, and notifications on a more expansive display, providing convenience for presentations, media viewing, and gaming. The primary audience for iPhone screen mirroring includes individuals seeking to enhance their viewing experience or present content from their iPhone on larger screens. Track Topic" [ref=f155e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/iphone-mirror
+                      - generic [ref=f155e880]:
+                        - generic [ref=f155e881]:
+                          - generic [ref=f155e883]: Iphone mirror
+                          - generic [ref=f155e886]:
+                            - generic [ref=f155e887]:
+                              - generic [ref=f155e888]: 22.2K
+                              - generic [ref=f155e889]: Volume
+                            - generic [ref=f155e890]:
+                              - generic [ref=f155e891]: +139%
+                              - generic [ref=f155e892]: Growth
+                        - generic [ref=f155e896]:
+                          - generic [ref=f155e897]: Screen mirroring technology that enables users to project their iPhone's display onto a larger screen, such as a TV or computer monitor. This feature enhances the user experience by allowing interaction with apps, media, and notifications on a more expansive display, providing convenience for presentations, media viewing, and gaming. The primary audience for iPhone screen mirroring includes individuals seeking to enhance their viewing experience or present content from their iPhone on larger screens.
+                          - generic [ref=f155e901]: Track Topic
+                  - link "Viwoods 9.9K Volume +7500% Growth Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers. Track Topic" [ref=f155e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/viwoods-5NxffQDC
+                    - link "Viwoods 9.9K Volume +7500% Growth Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers. Track Topic" [ref=f155e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/viwoods-5NxffQDC
+                      - generic [ref=f155e905]:
+                        - generic [ref=f155e906]:
+                          - generic [ref=f155e908]: Viwoods
+                          - generic [ref=f155e911]:
+                            - generic [ref=f155e912]:
+                              - generic [ref=f155e913]: 9.9K
+                              - generic [ref=f155e914]: Volume
+                            - generic [ref=f155e915]:
+                              - generic [ref=f155e916]: +7500%
+                              - generic [ref=f155e917]: Growth
+                        - generic [ref=f155e921]:
+                          - generic [ref=f155e922]: Digital paper tablets designed to provide a paper-like reading and writing experience, focusing on mindful use without digital distractions. These tablets differentiate themselves by offering a tactile experience similar to traditional paper, appealing to users who prefer minimal digital interference while reading or writing. The target demographic includes individuals seeking a focused, distraction-free digital experience, such as students, professionals, and avid readers.
+                          - generic [ref=f155e926]: Track Topic
+                  - link "Ai product design 1K Volume +4100% Growth The process of creating products that incorporate artificial intelligence to enhance functionality and user experience. AI product design focuses on integrating intelligent features such as machine learning algorithms and AI-enhanced chatbots to improve efficiency and customer interaction. This approach is particularly beneficial for tech companies and businesses aiming to leverage AI for competitive advantage and improved customer service. Track Topic" [ref=f155e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-product-design-mThnXmMX
+                    - link "Ai product design 1K Volume +4100% Growth The process of creating products that incorporate artificial intelligence to enhance functionality and user experience. AI product design focuses on integrating intelligent features such as machine learning algorithms and AI-enhanced chatbots to improve efficiency and customer interaction. This approach is particularly beneficial for tech companies and businesses aiming to leverage AI for competitive advantage and improved customer service. Track Topic" [ref=f155e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-product-design-mThnXmMX
+                      - generic [ref=f155e930]:
+                        - generic [ref=f155e931]:
+                          - generic [ref=f155e933]: Ai product design
+                          - generic [ref=f155e936]:
+                            - generic [ref=f155e937]:
+                              - generic [ref=f155e938]: 1K
+                              - generic [ref=f155e939]: Volume
+                            - generic [ref=f155e940]:
+                              - generic [ref=f155e941]: +4100%
+                              - generic [ref=f155e942]: Growth
+                        - generic [ref=f155e946]:
+                          - generic [ref=f155e947]: The process of creating products that incorporate artificial intelligence to enhance functionality and user experience. AI product design focuses on integrating intelligent features such as machine learning algorithms and AI-enhanced chatbots to improve efficiency and customer interaction. This approach is particularly beneficial for tech companies and businesses aiming to leverage AI for competitive advantage and improved customer service.
+                          - generic [ref=f155e951]: Track Topic
+                  - link "Ai calorie counter 4.4K Volume +7500% Growth This application assists users in monitoring their caloric intake by estimating the nutritional content of food, often utilizing features such as food photography to provide estimates of calories and macronutrients. It differentiates itself by leveraging artificial intelligence to offer more accurate and convenient tracking compared to traditional methods. The AI calorie counter is particularly beneficial for individuals seeking to manage their diet, including those aiming for weight loss, fitness enthusiasts, and health-conscious users. Track Topic" [ref=f155e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-calorie-counter-wMrY4rZi
+                    - link "Ai calorie counter 4.4K Volume +7500% Growth This application assists users in monitoring their caloric intake by estimating the nutritional content of food, often utilizing features such as food photography to provide estimates of calories and macronutrients. It differentiates itself by leveraging artificial intelligence to offer more accurate and convenient tracking compared to traditional methods. The AI calorie counter is particularly beneficial for individuals seeking to manage their diet, including those aiming for weight loss, fitness enthusiasts, and health-conscious users. Track Topic" [ref=f155e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-calorie-counter-wMrY4rZi
+                      - generic [ref=f155e955]:
+                        - generic [ref=f155e956]:
+                          - generic [ref=f155e958]: Ai calorie counter
+                          - generic [ref=f155e961]:
+                            - generic [ref=f155e962]:
+                              - generic [ref=f155e963]: 4.4K
+                              - generic [ref=f155e964]: Volume
+                            - generic [ref=f155e965]:
+                              - generic [ref=f155e966]: +7500%
+                              - generic [ref=f155e967]: Growth
+                        - generic [ref=f155e971]:
+                          - generic [ref=f155e972]: This application assists users in monitoring their caloric intake by estimating the nutritional content of food, often utilizing features such as food photography to provide estimates of calories and macronutrients. It differentiates itself by leveraging artificial intelligence to offer more accurate and convenient tracking compared to traditional methods. The AI calorie counter is particularly beneficial for individuals seeking to manage their diet, including those aiming for weight loss, fitness enthusiasts, and health-conscious users.
+                          - generic [ref=f155e976]: Track Topic
+                  - link "Hbm4 9.9K Volume +6000% Growth Advanced memory technology designed to deliver higher data transfer speeds and performance compared to traditional DRAM technologies. HBM4 offers significant improvements in bandwidth and energy efficiency, making it suitable for high-performance computing applications such as AI, graphics processing, and data centers. This technology primarily benefits industries and professionals requiring rapid data processing and high computational power. Track Topic" [ref=f155e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hbm4-GG36ZW4e
+                    - link "Hbm4 9.9K Volume +6000% Growth Advanced memory technology designed to deliver higher data transfer speeds and performance compared to traditional DRAM technologies. HBM4 offers significant improvements in bandwidth and energy efficiency, making it suitable for high-performance computing applications such as AI, graphics processing, and data centers. This technology primarily benefits industries and professionals requiring rapid data processing and high computational power. Track Topic" [ref=f155e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hbm4-GG36ZW4e
+                      - generic [ref=f155e980]:
+                        - generic [ref=f155e981]:
+                          - generic [ref=f155e983]: Hbm4
+                          - generic [ref=f155e986]:
+                            - generic [ref=f155e987]:
+                              - generic [ref=f155e988]: 9.9K
+                              - generic [ref=f155e989]: Volume
+                            - generic [ref=f155e990]:
+                              - generic [ref=f155e991]: +6000%
+                              - generic [ref=f155e992]: Growth
+                        - generic [ref=f155e996]:
+                          - generic [ref=f155e997]: Advanced memory technology designed to deliver higher data transfer speeds and performance compared to traditional DRAM technologies. HBM4 offers significant improvements in bandwidth and energy efficiency, making it suitable for high-performance computing applications such as AI, graphics processing, and data centers. This technology primarily benefits industries and professionals requiring rapid data processing and high computational power.
+                          - generic [ref=f155e1001]: Track Topic
+                - generic [ref=f155e1003]:
+                  - generic [ref=f155e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f155e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=2&brands=false
+                  - link "3" [ref=f155e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=3&brands=false
+                  - link [ref=f155e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f155e1008]
+              - contentinfo [ref=f155e1010]:
+                - paragraph [ref=f155e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f154e39]:
+          - list "유용한 링크" [ref=f154e41]:
+            - listitem [ref=f154e42]:
+              - link "쿠키 설정" [ref=f154e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f154e44]:
+              - link "법률 정보" [ref=f154e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f154e46]:
+              - link "문의하기" [ref=f154e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f154e48] [cursor=pointer]
+        - contentinfo [ref=f154e53]:
+          - generic [ref=f154e54]:
+            - generic [ref=f154e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f154e56]
+              - paragraph [ref=f154e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f154e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f154e59]:
+              - generic [ref=f154e60]:
+                - paragraph [ref=f154e61]: Semrush
+                - list [ref=f154e62]:
+                  - listitem [ref=f154e63]:
+                    - link "Semrush One" [ref=f154e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f154e65]:
+                    - link "기능" [ref=f154e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f154e67]:
+                    - link "가격" [ref=f154e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f154e69]:
+                    - link "Semrush 비교" [ref=f154e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f154e71]:
+                    - link "성공사례" [ref=f154e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f154e73]:
+                    - link "통계 자료 및 수치" [ref=f154e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f154e75]:
+                    - link "제휴 프로그램" [ref=f154e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f154e77]:
+                - paragraph [ref=f154e78]: 추가 도구
+                - list [ref=f154e79]:
+                  - listitem [ref=f154e80]:
+                    - link "엔터프라이즈 SEO" [ref=f154e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f154e82]:
+                    - link "엔터프라이즈 AIO" [ref=f154e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f154e84]:
+                    - link "엔터프라이즈 SI" [ref=f154e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f154e86]:
+                    - link "Insights24" [ref=f154e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f154e88]:
+                    - link "Mfour" [ref=f154e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f154e90]:
+                    - link "App Center" [ref=f154e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f154e92]:
+                    - link "상위 웹사이트" [ref=f154e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f154e94]:
+                    - link "무료 도구" [ref=f154e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f154e96]:
+                    - link "Sensor" [ref=f154e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f154e98]:
+                - paragraph [ref=f154e99]: 회사
+                - list [ref=f154e100]:
+                  - listitem [ref=f154e101]:
+                    - link "회사 정보" [ref=f154e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f154e103]:
+                    - link "뉴스" [ref=f154e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f154e105]:
+                    - link "지원 가능 직무" [ref=f154e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f154e107]:
+                    - link "파트너" [ref=f154e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f154e109]:
+                    - link "Semrush Select" [ref=f154e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f154e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f154e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f154e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f154e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f154e115]:
+                    - link "문의하기" [ref=f154e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f154e117]:
+                - generic [ref=f154e118]:
+                  - paragraph [ref=f154e119]: 지원
+                  - list [ref=f154e120]:
+                    - listitem [ref=f154e121]:
+                      - link "지식 베이스" [ref=f154e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f154e123]:
+                      - link "아카데미" [ref=f154e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f154e125]:
+                      - link "Semrush API" [ref=f154e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f154e127]:
+                  - paragraph [ref=f154e128]: 업계 뉴스
+                  - list [ref=f154e129]:
+                    - listitem [ref=f154e130]:
+                      - link "Semrush 블로그" [ref=f154e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f154e132]:
+                      - link "웨비나" [ref=f154e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f154e134]:
+                      - link "앰배서더 프로그램" [ref=f154e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f154e136]:
+              - list [ref=f154e137]:
+                - listitem [ref=f154e138]:
+                  - link "Semrush linkedin" [ref=f154e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f154e140]:
+                  - link "Semrush instagram" [ref=f154e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f154e142]:
+                  - link "Semrush tiktok" [ref=f154e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f154e144]:
+                  - link "Semrush youtube" [ref=f154e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f154e146]:
+                  - link "Semrush facebook" [ref=f154e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f154e148]:
+                  - link "Semrush twitter" [ref=f154e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f154e150]:
+                - link "Adobe" [ref=f154e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f154e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f154e154]:
+              - listitem [ref=f154e155]:
+                - link "개인정보처리방침" [ref=f154e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f154e157]:
+                - link "서비스 약관" [ref=f154e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f154e159]:
+                - link "쿠키 설정" [ref=f154e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f154e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f154e164]:
+    
+  - button "Open Intercom Messenger" [ref=f154e165] [cursor=pointer]:
+    - img [ref=f154e167]
+    - generic:
+      - img

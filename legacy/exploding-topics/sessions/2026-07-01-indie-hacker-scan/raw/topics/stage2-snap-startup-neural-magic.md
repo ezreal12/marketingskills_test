@@ -1,0 +1,554 @@
+- generic [active] [ref=f136e1]:
+  - generic [ref=f136e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f136e4]
+    - generic [ref=f136e5]:
+      - main [ref=f136e6]:
+        - generic [ref=f136e8]:
+          - generic [ref=f136e10]:
+            - generic [ref=f136e11]:
+              - link "Go to Semrush home" [ref=f136e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f136e13]
+              - navigation [ref=f136e15]:
+                - link "My apps" [ref=f136e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f136e18]: My apps
+                - link "Store" [ref=f136e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f136e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f136e22]:
+              - link "Exploding Topics" [ref=f136e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f136e25]: Exploding Topics
+            - generic [ref=f136e26]:
+              - link "User manual" [ref=f136e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f136e28]:
+                  - img
+                  - generic [ref=f136e29]: User manual
+              - button "Send feedback" [ref=f136e30] [cursor=pointer]:
+                - generic [ref=f136e31]:
+                  - img
+                  - generic [ref=f136e32]: Send feedback
+              - button "Open the app settings menu" [ref=f136e33] [cursor=pointer]:
+                - img [ref=f136e35]
+          - iframe [ref=f136e38]:
+            - generic [ref=f137e81]:
+              - generic [ref=f137e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f137e83]:
+                  - link [ref=f137e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f137e85]
+                  - link "Dashboard" [ref=f137e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f137e105]
+                    - generic [ref=f137e109]: Dashboard
+                  - link "Trend Tracking" [ref=f137e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f137e112]
+                    - generic [ref=f137e120]: Trend Tracking
+                  - link "Trends Database" [ref=f137e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f137e123]
+                    - generic [ref=f137e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f137e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f137e131]
+                    - generic [ref=f137e135]: TikTok Insights
+                    - generic [ref=f137e136]: BETA
+                  - link "Trend Analysis" [ref=f137e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f137e139]
+                    - generic [ref=f137e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f137e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f137e146]
+                    - generic [ref=f137e149]: Trending Startups
+                    - img [ref=f137e150]
+                  - link "Trending Products" [ref=f137e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f137e154]
+                    - generic [ref=f137e161]: Trending Products
+                  - link "Meta Trends" [ref=f137e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f137e164]
+                    - generic [ref=f137e168]: Meta Trends
+                  - link "Reports Library" [ref=f137e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f137e171]
+                    - generic [ref=f137e178]: Reports Library
+                  - link "API Access" [ref=f137e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f137e181]
+                    - generic [ref=f137e185]: API Access
+              - generic [ref=f137e186]:
+                - generic [ref=f137e187]:
+                  - generic [ref=f137e188]: Neural magic
+                  - generic [ref=f137e189]:
+                    - button "Export To CSV" [ref=f137e191] [cursor=pointer]:
+                      - img [ref=f137e192]
+                      - text: Export To CSV
+                    - generic [ref=f137e198] [cursor=pointer]: Track Topic
+                - generic [ref=f137e199]:
+                  - generic [ref=f137e201]:
+                    - img [ref=f137e204]
+                    - generic [ref=f137e205]: Neural Magic is a software company that focuses on optimizing machine learning models to run efficiently on commodity CPUs. It leverages algorithms and techniques to eliminate the need for specialized hardware like GPUs, enabling high-performance AI applications on standard computing infrastructure. Neural Magic is targeted at AI researchers, developers, and organizations looking to reduce the costs and complexity associated with deploying machine learning models.
+                    - generic [ref=f137e206]:
+                      - generic [ref=f137e207]:
+                        - heading "January 2018" [level=4] [ref=f137e208]
+                        - paragraph [ref=f137e209]: Founded Date
+                      - generic [ref=f137e210]:
+                        - heading "51-100" [level=4] [ref=f137e211]
+                        - paragraph [ref=f137e212]: No. Employees
+                      - generic [ref=f137e213]:
+                        - heading "$55M" [level=4] [ref=f137e214]
+                        - paragraph [ref=f137e215]: total Funding
+                      - generic [ref=f137e216]:
+                        - heading "Series A" [level=4] [ref=f137e217]
+                        - paragraph [ref=f137e218]: Latest Round
+                      - generic [ref=f137e219]:
+                        - heading "Somerville, United States, North America" [level=4] [ref=f137e220]
+                        - paragraph [ref=f137e221]: Location
+                      - generic [ref=f137e222]:
+                        - heading "neuralmagic.com" [level=4] [ref=f137e223]:
+                          - link "neuralmagic.com" [ref=f137e224] [cursor=pointer]:
+                            - /url: https://neuralmagic.com
+                            - text: neuralmagic.com
+                            - img [ref=f137e225]
+                        - paragraph [ref=f137e228]: Website
+                      - generic [ref=f137e229]:
+                        - heading [level=4] [ref=f137e230]:
+                          - list [ref=f137e231]:
+                            - listitem [ref=f137e232]:
+                              - link [ref=f137e233] [cursor=pointer]:
+                                - /url: https://twitter.com/neuralmagic
+                                - img [ref=f137e234]
+                            - listitem [ref=f137e237]:
+                              - link [ref=f137e238] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/company/neural-magic/
+                                - img [ref=f137e239]
+                        - paragraph [ref=f137e242]: Social Platforms
+                  - generic [ref=f137e246]:
+                    - generic [ref=f137e247]:
+                      - button "5 years" [ref=f137e250] [cursor=pointer]:
+                        - generic [ref=f137e251]: 5 years
+                        - img [ref=f137e252]
+                      - generic [ref=f137e255]:
+                        - generic [ref=f137e256] [cursor=pointer]:
+                          - paragraph [ref=f137e257]:
+                            - img [ref=f137e258]
+                          - paragraph [ref=f137e260]: Forecast
+                          - generic [ref=f137e261]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f137e265]
+                    - generic [ref=f137e269]:
+                      - generic [ref=f137e270]:
+                        - generic [ref=f137e271]: "590"
+                        - generic [ref=f137e272]:
+                          - text: Volume
+                          - img [ref=f137e273]
+                      - generic [ref=f137e275]:
+                        - generic [ref=f137e276]: +1300%
+                        - generic [ref=f137e277]:
+                          - text: Growth
+                          - img [ref=f137e278]
+                - generic [ref=f137e284]:
+                  - generic [ref=f137e286]:
+                    - generic [ref=f137e287]:
+                      - text: Channel Breakdown
+                      - img [ref=f137e288]
+                    - generic [ref=f137e291]:
+                      - img [ref=f137e294]
+                      - img [ref=f137e302]
+                      - img [ref=f137e309]
+                      - img [ref=f137e316]
+                      - img [ref=f137e324]
+                      - img [ref=f137e332]
+                      - img [ref=f137e339]
+                      - img [ref=f137e347]
+                    - generic [ref=f137e352]:
+                      - button [ref=f137e353] [cursor=pointer]:
+                        - img [ref=f137e354]
+                      - generic [ref=f137e358]:
+                        - generic:
+                          - img [ref=f137e361]
+                          - img [ref=f137e365]
+                          - img [ref=f137e368]
+                          - img [ref=f137e371]
+                          - img [ref=f137e375]
+                          - img [ref=f137e379]
+                          - img [ref=f137e382]
+                          - img [ref=f137e386]
+                  - generic [ref=f137e389]:
+                    - generic [ref=f137e390]: Key Indicators
+                    - generic [ref=f137e392]:
+                      - generic [ref=f137e393]:
+                        - heading "Growth" [level=6] [ref=f137e394]:
+                          - text: Growth
+                          - img [ref=f137e397]
+                        - list [ref=f137e399]:
+                          - listitem [ref=f137e400]:
+                            - generic [ref=f137e401]: Exploding
+                          - listitem [ref=f137e402]:
+                            - generic [ref=f137e403]: Regular
+                          - listitem [ref=f137e404]:
+                            - generic [ref=f137e405]: Peaked
+                      - generic [ref=f137e406]:
+                        - heading "Speed" [level=6] [ref=f137e407]:
+                          - text: Speed
+                          - img [ref=f137e410]
+                        - list [ref=f137e412]:
+                          - listitem [ref=f137e413]:
+                            - generic [ref=f137e414]: Exponential
+                          - listitem [ref=f137e415]:
+                            - generic [ref=f137e416]: Constant
+                          - listitem [ref=f137e417]:
+                            - generic [ref=f137e418]: Stationary
+                      - generic [ref=f137e419]:
+                        - heading "Seasonality" [level=6] [ref=f137e420]:
+                          - text: Seasonality
+                          - img [ref=f137e423]
+                        - list [ref=f137e425]:
+                          - listitem [ref=f137e426]:
+                            - generic [ref=f137e427]: High
+                          - listitem [ref=f137e428]:
+                            - generic [ref=f137e429]: Medium
+                          - listitem [ref=f137e430]:
+                            - generic [ref=f137e431]: Low
+                      - generic [ref=f137e432]:
+                        - heading "Volatility" [level=6] [ref=f137e433]:
+                          - text: Volatility
+                          - img [ref=f137e436]
+                        - list [ref=f137e438]:
+                          - listitem [ref=f137e439]:
+                            - generic [ref=f137e440]: High
+                          - listitem [ref=f137e441]:
+                            - generic [ref=f137e442]: Average
+                          - listitem [ref=f137e443]:
+                            - generic [ref=f137e444]: Low
+                      - generic [ref=f137e445]:
+                        - heading "Sentiment" [level=6] [ref=f137e446]:
+                          - text: Sentiment
+                          - img [ref=f137e449]
+                        - list [ref=f137e451]:
+                          - listitem [ref=f137e452]:
+                            - generic [ref=f137e453]: Positive
+                          - listitem [ref=f137e454]:
+                            - generic [ref=f137e455]: Neutral
+                          - listitem [ref=f137e456]:
+                            - generic [ref=f137e457]: Negative
+                      - generic [ref=f137e458]:
+                        - heading "Forecast" [level=6] [ref=f137e459]:
+                          - text: Forecast
+                          - img [ref=f137e462]
+                        - list [ref=f137e464]:
+                          - listitem [ref=f137e465]:
+                            - generic [ref=f137e466]: Growing
+                          - listitem [ref=f137e467]:
+                            - generic [ref=f137e468]: Stationary
+                          - listitem [ref=f137e469]:
+                            - generic [ref=f137e470]: Declining
+                  - generic [ref=f137e472]:
+                    - generic [ref=f137e473]: Categories
+                    - generic [ref=f137e475]:
+                      - link "Automation" [ref=f137e476] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/automation-trending-startups
+                      - link "Programming" [ref=f137e477] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/programming-trending-startups
+                      - link "Technology" [ref=f137e478] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                - generic [ref=f137e480]:
+                  - generic [ref=f137e482]:
+                    - img [ref=f137e484]
+                    - generic [ref=f137e488]: Related Startups
+                  - generic [ref=f137e489]:
+                    - generic [ref=f137e490] [cursor=pointer]:
+                      - generic [ref=f137e491]:
+                        - figure [ref=f137e492]:
+                          - img [ref=f137e493]
+                        - generic [ref=f137e494]: insightsoftware
+                      - paragraph [ref=f137e496]: A company specializing in financial reporting and enterprise performance management (EPM) software. It offers flexible reporting tools, fast analytics dashboards, and controlled budgeting solutions that integrate with over 140 different ERP and EPM systems, providing a versatile solution for various financial and performance management needs. The primary target demographic includes financial professionals and organizations seeking comprehensive and adaptable financial management tools.
+                      - generic [ref=f137e500]: +460%
+                      - link [ref=f137e501]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/insightsoftware
+                    - generic [ref=f137e502] [cursor=pointer]:
+                      - generic [ref=f137e503]:
+                        - figure [ref=f137e504]:
+                          - img [ref=f137e505]
+                        - generic [ref=f137e506]: applovin
+                      - paragraph [ref=f137e508]: A company that focuses on growing the mobile app ecosystem by providing tools for mobile app developers to automate and optimize the marketing and monetization of their applications. Applovin's software solutions help developers grow their businesses effectively by offering advanced analytics, user acquisition strategies, and monetization options. The primary target demographic for Applovin includes mobile app developers and businesses seeking to enhance their app's market reach and revenue potential.
+                      - generic [ref=f137e512]: +760%
+                      - link [ref=f137e513]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/applovin
+                    - generic [ref=f137e514] [cursor=pointer]:
+                      - generic [ref=f137e515]:
+                        - figure [ref=f137e516]:
+                          - img [ref=f137e517]
+                        - generic [ref=f137e518]: Redpanda
+                      - paragraph [ref=f137e520]: Data streaming platform designed for real-time data processing, capable of handling both analytical and transactional workloads. It differentiates itself by offering a high-performance, Kafka-compatible solution that simplifies data infrastructure and reduces operational complexity. The platform is targeted at businesses and developers seeking efficient and scalable solutions for real-time data streaming and processing.
+                      - generic [ref=f137e524]: +630%
+                      - link [ref=f137e525]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/redpanda-bAuZDuzM
+                    - generic [ref=f137e526] [cursor=pointer]:
+                      - generic [ref=f137e527]:
+                        - figure [ref=f137e528]:
+                          - img [ref=f137e529]
+                        - generic [ref=f137e530]: LogiNext
+                      - paragraph [ref=f137e532]: Global technology firm offering a SaaS-based Delivery Automation Platform. The software aids brands in sectors like Food & Beverage, Courier, Express and Parcel, eCommerce & Retail, and Transportation (3PLs, 4PLs) to digitize, optimize, and automate deliveries across the supply chain, enhancing efficiency and reducing operational costs. The platform is primarily targeted at businesses looking to streamline their delivery processes and improve supply chain management.
+                      - generic [ref=f137e536]: +60%
+                      - link [ref=f137e537]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/loginext
+                - generic [ref=f137e539]:
+                  - generic [ref=f137e541]:
+                    - img [ref=f137e543]
+                    - generic [ref=f137e548]: Related Trends
+                  - generic [ref=f137e551]:
+                    - generic [ref=f137e552]:
+                      - link "neural probe +23%" [ref=f137e553] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=neural%20probe&geo=ALL
+                        - generic [ref=f137e554]:
+                          - generic [ref=f137e555]: neural probe
+                          - generic [ref=f137e563]: +23%
+                      - link "neural scan +52%" [ref=f137e564] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=neural%20scan&geo=ALL
+                        - generic [ref=f137e565]:
+                          - generic [ref=f137e566]: neural scan
+                          - generic [ref=f137e574]: +52%
+                      - link "neural materials +89%" [ref=f137e575] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=neural%20materials&geo=ALL
+                        - generic [ref=f137e576]:
+                          - generic [ref=f137e577]: neural materials
+                          - generic [ref=f137e585]: +89%
+                      - link "what is neural tone +100%" [ref=f137e586] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=what%20is%20neural%20tone&geo=ALL
+                        - generic [ref=f137e587]:
+                          - generic [ref=f137e588]: what is neural tone
+                          - generic [ref=f137e596]: +100%
+                      - link "natural magic book +52%" [ref=f137e597] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=natural%20magic%20book&geo=ALL
+                        - generic [ref=f137e598]:
+                          - generic [ref=f137e599]: natural magic book
+                          - generic [ref=f137e607]: +52%
+                      - link "natural magic eraser +50%" [ref=f137e608] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=natural%20magic%20eraser&geo=ALL
+                        - generic [ref=f137e609]:
+                          - generic [ref=f137e610]: natural magic eraser
+                          - generic [ref=f137e618]: +50%
+                      - link "magic components +69%" [ref=f137e619] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=magic%20components&geo=ALL
+                        - generic [ref=f137e620]:
+                          - generic [ref=f137e621]: magic components
+                          - generic [ref=f137e629]: +69%
+                      - link "b magic +22%" [ref=f137e630] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=b%20magic&geo=ALL
+                        - generic [ref=f137e631]:
+                          - generic [ref=f137e632]: b magic
+                          - generic [ref=f137e640]: +22%
+                      - link "the neural band +900%" [ref=f137e641] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=the%20neural%20band&geo=ALL
+                        - generic [ref=f137e642]:
+                          - generic [ref=f137e643]: the neural band
+                          - generic [ref=f137e651]: +900%
+                      - link "d magic +23%" [ref=f137e652] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=d%20magic&geo=ALL
+                        - generic [ref=f137e653]:
+                          - generic [ref=f137e654]: d magic
+                          - generic [ref=f137e662]: +23%
+                      - link "neural dsp +23%" [ref=f137e663] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=neural%20dsp&geo=ALL
+                        - generic [ref=f137e664]:
+                          - generic [ref=f137e665]: neural dsp
+                          - generic [ref=f137e673]: +23%
+                      - link "neural magazine +24%" [ref=f137e674] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=neural%20magazine&geo=ALL
+                        - generic [ref=f137e675]:
+                          - generic [ref=f137e676]: neural magazine
+                          - generic [ref=f137e684]: +24%
+                      - link "magic molecule +22%" [ref=f137e685] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=magic%20molecule&geo=ALL
+                        - generic [ref=f137e686]:
+                          - generic [ref=f137e687]: magic molecule
+                          - generic [ref=f137e695]: +22%
+                      - link "neural labs +48%" [ref=f137e696] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=neural%20labs&geo=ALL
+                        - generic [ref=f137e697]:
+                          - generic [ref=f137e698]: neural labs
+                          - generic [ref=f137e706]: +48%
+                    - generic [ref=f137e707]:
+                      - generic [ref=f137e708]: Page 1 of 3
+                      - generic [ref=f137e709] [cursor=pointer]:
+                        - generic [ref=f137e710]: Next
+                        - img [ref=f137e711]
+              - contentinfo [ref=f137e713]:
+                - paragraph [ref=f137e714]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f136e39]:
+          - list "유용한 링크" [ref=f136e41]:
+            - listitem [ref=f136e42]:
+              - link "쿠키 설정" [ref=f136e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f136e44]:
+              - link "법률 정보" [ref=f136e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f136e46]:
+              - link "문의하기" [ref=f136e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f136e48] [cursor=pointer]
+        - contentinfo [ref=f136e53]:
+          - generic [ref=f136e54]:
+            - generic [ref=f136e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f136e56]
+              - paragraph [ref=f136e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f136e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f136e59]:
+              - generic [ref=f136e60]:
+                - paragraph [ref=f136e61]: Semrush
+                - list [ref=f136e62]:
+                  - listitem [ref=f136e63]:
+                    - link "Semrush One" [ref=f136e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f136e65]:
+                    - link "기능" [ref=f136e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f136e67]:
+                    - link "가격" [ref=f136e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f136e69]:
+                    - link "Semrush 비교" [ref=f136e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f136e71]:
+                    - link "성공사례" [ref=f136e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f136e73]:
+                    - link "통계 자료 및 수치" [ref=f136e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f136e75]:
+                    - link "제휴 프로그램" [ref=f136e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f136e77]:
+                - paragraph [ref=f136e78]: 추가 도구
+                - list [ref=f136e79]:
+                  - listitem [ref=f136e80]:
+                    - link "엔터프라이즈 SEO" [ref=f136e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f136e82]:
+                    - link "엔터프라이즈 AIO" [ref=f136e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f136e84]:
+                    - link "엔터프라이즈 SI" [ref=f136e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f136e86]:
+                    - link "Insights24" [ref=f136e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f136e88]:
+                    - link "Mfour" [ref=f136e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f136e90]:
+                    - link "App Center" [ref=f136e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f136e92]:
+                    - link "상위 웹사이트" [ref=f136e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f136e94]:
+                    - link "무료 도구" [ref=f136e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f136e96]:
+                    - link "Sensor" [ref=f136e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f136e98]:
+                - paragraph [ref=f136e99]: 회사
+                - list [ref=f136e100]:
+                  - listitem [ref=f136e101]:
+                    - link "회사 정보" [ref=f136e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f136e103]:
+                    - link "뉴스" [ref=f136e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f136e105]:
+                    - link "지원 가능 직무" [ref=f136e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f136e107]:
+                    - link "파트너" [ref=f136e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f136e109]:
+                    - link "Semrush Select" [ref=f136e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f136e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f136e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f136e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f136e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f136e115]:
+                    - link "문의하기" [ref=f136e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f136e117]:
+                - generic [ref=f136e118]:
+                  - paragraph [ref=f136e119]: 지원
+                  - list [ref=f136e120]:
+                    - listitem [ref=f136e121]:
+                      - link "지식 베이스" [ref=f136e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f136e123]:
+                      - link "아카데미" [ref=f136e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f136e125]:
+                      - link "Semrush API" [ref=f136e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f136e127]:
+                  - paragraph [ref=f136e128]: 업계 뉴스
+                  - list [ref=f136e129]:
+                    - listitem [ref=f136e130]:
+                      - link "Semrush 블로그" [ref=f136e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f136e132]:
+                      - link "웨비나" [ref=f136e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f136e134]:
+                      - link "앰배서더 프로그램" [ref=f136e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f136e136]:
+              - list [ref=f136e137]:
+                - listitem [ref=f136e138]:
+                  - link "Semrush linkedin" [ref=f136e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f136e140]:
+                  - link "Semrush instagram" [ref=f136e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f136e142]:
+                  - link "Semrush tiktok" [ref=f136e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f136e144]:
+                  - link "Semrush youtube" [ref=f136e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f136e146]:
+                  - link "Semrush facebook" [ref=f136e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f136e148]:
+                  - link "Semrush twitter" [ref=f136e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f136e150]:
+                - link "Adobe" [ref=f136e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f136e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f136e154]:
+              - listitem [ref=f136e155]:
+                - link "개인정보처리방침" [ref=f136e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f136e157]:
+                - link "서비스 약관" [ref=f136e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f136e159]:
+                - link "쿠키 설정" [ref=f136e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f136e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f136e164]:
+    
+  - button "Open Intercom Messenger" [ref=f136e165] [cursor=pointer]:
+    - img [ref=f136e167]
+    - generic:
+      - img

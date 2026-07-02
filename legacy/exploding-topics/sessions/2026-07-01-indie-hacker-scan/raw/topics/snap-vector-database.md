@@ -1,0 +1,520 @@
+- generic [active] [ref=f2619e1]:
+  - generic [ref=f2619e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2619e4]
+    - generic [ref=f2619e5]:
+      - main [ref=f2619e6]:
+        - generic [ref=f2619e8]:
+          - generic [ref=f2619e10]:
+            - generic [ref=f2619e11]:
+              - link "Go to Semrush home" [ref=f2619e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2619e13]
+              - navigation [ref=f2619e15]:
+                - link "My apps" [ref=f2619e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2619e18]: My apps
+                - link "Store" [ref=f2619e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2619e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2619e22]:
+              - link "Exploding Topics" [ref=f2619e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2619e25]: Exploding Topics
+            - generic [ref=f2619e26]:
+              - link "User manual" [ref=f2619e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2619e28]:
+                  - img
+                  - generic [ref=f2619e29]: User manual
+              - button "Send feedback" [ref=f2619e30] [cursor=pointer]:
+                - generic [ref=f2619e31]:
+                  - img
+                  - generic [ref=f2619e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2619e33] [cursor=pointer]:
+                - img [ref=f2619e35]
+          - iframe [ref=f2619e38]:
+            - generic [ref=f2620e81]:
+              - generic [ref=f2620e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2620e83]:
+                  - link [ref=f2620e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2620e85]
+                  - link "Dashboard" [ref=f2620e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2620e105]
+                    - generic [ref=f2620e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2620e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2620e112]
+                    - generic [ref=f2620e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2620e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2620e123]
+                    - generic [ref=f2620e128]: Trends Database
+                    - img [ref=f2620e129]
+                  - link "TikTok Insights BETA" [ref=f2620e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2620e133]
+                    - generic [ref=f2620e137]: TikTok Insights
+                    - generic [ref=f2620e138]: BETA
+                  - link "Trend Analysis" [ref=f2620e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2620e141]
+                    - generic [ref=f2620e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f2620e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2620e148]
+                    - generic [ref=f2620e151]: Trending Startups
+                  - link "Trending Products" [ref=f2620e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2620e154]
+                    - generic [ref=f2620e161]: Trending Products
+                  - link "Meta Trends" [ref=f2620e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2620e164]
+                    - generic [ref=f2620e168]: Meta Trends
+                  - link "Reports Library" [ref=f2620e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2620e171]
+                    - generic [ref=f2620e178]: Reports Library
+                  - link "API Access" [ref=f2620e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2620e181]
+                    - generic [ref=f2620e185]: API Access
+              - generic [ref=f2620e187]:
+                - generic [ref=f2620e189]:
+                  - heading "Vector database" [level=1] [ref=f2620e191]
+                  - generic [ref=f2620e192]:
+                    - button "Export To CSV" [ref=f2620e194] [cursor=pointer]:
+                      - img [ref=f2620e195]
+                      - text: Export To CSV
+                    - generic [ref=f2620e201] [cursor=pointer]: Track Topic
+                - generic [ref=f2620e202]:
+                  - generic [ref=f2620e205]:
+                    - generic [ref=f2620e206]:
+                      - button "5 years" [ref=f2620e209] [cursor=pointer]:
+                        - generic [ref=f2620e210]: 5 years
+                        - img [ref=f2620e211]
+                      - generic [ref=f2620e214]:
+                        - generic [ref=f2620e215] [cursor=pointer]:
+                          - paragraph [ref=f2620e216]:
+                            - img [ref=f2620e217]
+                          - paragraph [ref=f2620e219]: Forecast
+                          - generic [ref=f2620e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2620e224]
+                    - generic [ref=f2620e228]:
+                      - generic [ref=f2620e229]:
+                        - generic [ref=f2620e230]: 60.5K
+                        - generic [ref=f2620e231]:
+                          - text: Volume
+                          - img [ref=f2620e232]
+                      - generic [ref=f2620e234]:
+                        - generic [ref=f2620e235]: +2700%
+                        - generic [ref=f2620e236]:
+                          - text: Growth
+                          - img [ref=f2620e237]
+                  - generic [ref=f2620e243]:
+                    - generic [ref=f2620e244]:
+                      - text: About the Topic
+                      - img [ref=f2620e247]
+                    - paragraph [ref=f2620e251]: A specialized database designed to efficiently store, index, and query high-dimensional vector data, often utilized in machine learning and AI applications for tasks like similarity search. It differentiates itself by providing optimized performance for handling large-scale vector data, enabling rapid retrieval and analysis of complex datasets. The primary users of vector databases are data scientists and AI researchers who require efficient data management solutions for high-dimensional data processing.
+                  - generic [ref=f2620e252]:
+                    - generic [ref=f2620e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f2620e254]
+                    - generic [ref=f2620e257]:
+                      - img [ref=f2620e260]
+                      - img [ref=f2620e268]
+                      - img [ref=f2620e275]
+                      - img [ref=f2620e282]
+                      - img [ref=f2620e290]
+                      - img [ref=f2620e298]
+                      - img [ref=f2620e305]
+                      - img [ref=f2620e313]
+                    - generic [ref=f2620e318]:
+                      - button [ref=f2620e319] [cursor=pointer]:
+                        - img [ref=f2620e320]
+                      - generic [ref=f2620e324]:
+                        - generic:
+                          - img [ref=f2620e327]
+                          - img [ref=f2620e331]
+                          - img [ref=f2620e334]
+                          - img [ref=f2620e337]
+                          - img [ref=f2620e341]
+                          - img [ref=f2620e345]
+                          - img [ref=f2620e348]
+                          - img [ref=f2620e352]
+                  - generic [ref=f2620e354]:
+                    - generic [ref=f2620e355]: Key Indicators
+                    - generic [ref=f2620e357]:
+                      - generic [ref=f2620e358]:
+                        - heading "Growth" [level=6] [ref=f2620e359]:
+                          - text: Growth
+                          - img [ref=f2620e362]
+                        - list [ref=f2620e364]:
+                          - listitem [ref=f2620e365]:
+                            - generic [ref=f2620e366]: Exploding
+                          - listitem [ref=f2620e367]:
+                            - generic [ref=f2620e368]: Regular
+                          - listitem [ref=f2620e369]:
+                            - generic [ref=f2620e370]: Peaked
+                      - generic [ref=f2620e371]:
+                        - heading "Speed" [level=6] [ref=f2620e372]:
+                          - text: Speed
+                          - img [ref=f2620e375]
+                        - list [ref=f2620e377]:
+                          - listitem [ref=f2620e378]:
+                            - generic [ref=f2620e379]: Exponential
+                          - listitem [ref=f2620e380]:
+                            - generic [ref=f2620e381]: Constant
+                          - listitem [ref=f2620e382]:
+                            - generic [ref=f2620e383]: Stationary
+                      - generic [ref=f2620e384]:
+                        - heading "Seasonality" [level=6] [ref=f2620e385]:
+                          - text: Seasonality
+                          - img [ref=f2620e388]
+                        - list [ref=f2620e390]:
+                          - listitem [ref=f2620e391]:
+                            - generic [ref=f2620e392]: High
+                          - listitem [ref=f2620e393]:
+                            - generic [ref=f2620e394]: Medium
+                          - listitem [ref=f2620e395]:
+                            - generic [ref=f2620e396]: Low
+                      - generic [ref=f2620e397]:
+                        - heading "Volatility" [level=6] [ref=f2620e398]:
+                          - text: Volatility
+                          - img [ref=f2620e401]
+                        - list [ref=f2620e403]:
+                          - listitem [ref=f2620e404]:
+                            - generic [ref=f2620e405]: High
+                          - listitem [ref=f2620e406]:
+                            - generic [ref=f2620e407]: Average
+                          - listitem [ref=f2620e408]:
+                            - generic [ref=f2620e409]: Low
+                      - generic [ref=f2620e410]:
+                        - heading "Sentiment" [level=6] [ref=f2620e411]:
+                          - text: Sentiment
+                          - img [ref=f2620e414]
+                        - list [ref=f2620e416]:
+                          - listitem [ref=f2620e417]:
+                            - generic [ref=f2620e418]: Positive
+                          - listitem [ref=f2620e419]:
+                            - generic [ref=f2620e420]: Neutral
+                          - listitem [ref=f2620e421]:
+                            - generic [ref=f2620e422]: Negative
+                      - generic [ref=f2620e423]:
+                        - heading "Forecast" [level=6] [ref=f2620e424]:
+                          - text: Forecast
+                          - img [ref=f2620e427]
+                        - list [ref=f2620e429]:
+                          - listitem [ref=f2620e430]:
+                            - generic [ref=f2620e431]: Growing
+                          - listitem [ref=f2620e432]:
+                            - generic [ref=f2620e433]: Stationary
+                          - listitem [ref=f2620e434]:
+                            - generic [ref=f2620e435]: Declining
+                  - generic [ref=f2620e436]:
+                    - generic [ref=f2620e437]: Categories
+                    - generic [ref=f2620e439]:
+                      - link "Technology" [ref=f2620e440] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/technology-topics
+                      - link "software" [ref=f2620e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/software-topics
+                      - link "Artificial Intelligence" [ref=f2620e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/ai-topics
+                      - link "Programming" [ref=f2620e443] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/programming-topics
+                      - link "Automation" [ref=f2620e444] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/automation-topics
+                  - generic [ref=f2620e445]:
+                    - generic [ref=f2620e446]: Related Topics
+                    - link "Qdrant +6000% 60.5K" [ref=f2620e450] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/qdrant
+                      - generic [ref=f2620e451]:
+                        - generic [ref=f2620e452]: Qdrant
+                        - generic [ref=f2620e457]:
+                          - generic [ref=f2620e459]: +6000%
+                          - generic [ref=f2620e461]: 60.5K
+                    - link "VectorDB +3100% 2.9K" [ref=f2620e465] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vectordb
+                      - generic [ref=f2620e466]:
+                        - generic [ref=f2620e467]: VectorDB
+                        - generic [ref=f2620e472]:
+                          - generic [ref=f2620e474]: +3100%
+                          - generic [ref=f2620e476]: 2.9K
+                    - link "Pinecone +195% 246K" [ref=f2620e480] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pinecone
+                      - generic [ref=f2620e481]:
+                        - generic [ref=f2620e482]: Pinecone
+                        - generic [ref=f2620e487]:
+                          - generic [ref=f2620e489]: +195%
+                          - generic [ref=f2620e491]: 246K
+                    - link "Milvus +711% 33.1K" [ref=f2620e495] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/milvus-WPk9MoF2
+                      - generic [ref=f2620e496]:
+                        - generic [ref=f2620e497]: Milvus
+                        - generic [ref=f2620e502]:
+                          - generic [ref=f2620e504]: +711%
+                          - generic [ref=f2620e506]: 33.1K
+                    - link "Weaviate +2800% 14.8K" [ref=f2620e510] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/weaviate
+                      - generic [ref=f2620e511]:
+                        - generic [ref=f2620e512]: Weaviate
+                        - generic [ref=f2620e517]:
+                          - generic [ref=f2620e519]: +2800%
+                          - generic [ref=f2620e521]: 14.8K
+                  - generic [ref=f2620e523]:
+                    - generic [ref=f2620e525]:
+                      - img [ref=f2620e527]
+                      - generic [ref=f2620e532]: Related Trends
+                    - generic [ref=f2620e535]:
+                      - generic [ref=f2620e536]:
+                        - link "vector database for rag +81%" [ref=f2620e537] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20for%20rag&geo=ALL
+                          - generic [ref=f2620e538]:
+                            - generic [ref=f2620e539]: vector database for rag
+                            - generic [ref=f2620e547]: +81%
+                        - link "vector database meaning +86%" [ref=f2620e548] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20meaning&geo=ALL
+                          - generic [ref=f2620e549]:
+                            - generic [ref=f2620e550]: vector database meaning
+                            - generic [ref=f2620e558]: +86%
+                        - link "vector database indexing +24%" [ref=f2620e559] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20indexing&geo=ALL
+                          - generic [ref=f2620e560]:
+                            - generic [ref=f2620e561]: vector database indexing
+                            - generic [ref=f2620e569]: +24%
+                        - link "vector database dimensions +67%" [ref=f2620e570] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20dimensions&geo=ALL
+                          - generic [ref=f2620e571]:
+                            - generic [ref=f2620e572]: vector database dimensions
+                            - generic [ref=f2620e580]: +67%
+                        - link "vector database download +250%" [ref=f2620e581] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20download&geo=ALL
+                          - generic [ref=f2620e582]:
+                            - generic [ref=f2620e583]: vector database download
+                            - generic [ref=f2620e591]: +250%
+                        - link "vector database chromadb +250%" [ref=f2620e592] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20chromadb&geo=ALL
+                          - generic [ref=f2620e593]:
+                            - generic [ref=f2620e594]: vector database chromadb
+                            - generic [ref=f2620e602]: +250%
+                        - link "vector database chunking +100%" [ref=f2620e603] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20chunking&geo=ALL
+                          - generic [ref=f2620e604]:
+                            - generic [ref=f2620e605]: vector database chunking
+                            - generic [ref=f2620e613]: +100%
+                        - link "vector database and rag +29%" [ref=f2620e614] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20and%20rag&geo=ALL
+                          - generic [ref=f2620e615]:
+                            - generic [ref=f2620e616]: vector database and rag
+                            - generic [ref=f2620e624]: +29%
+                        - link "vector database algorithms +67%" [ref=f2620e625] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20algorithms&geo=ALL
+                          - generic [ref=f2620e626]:
+                            - generic [ref=f2620e627]: vector database algorithms
+                            - generic [ref=f2620e635]: +67%
+                        - link "vector database architecture diagram +240%" [ref=f2620e636] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20architecture%20diagram&geo=ALL
+                          - generic [ref=f2620e637]:
+                            - generic [ref=f2620e638]: vector database architecture diagram
+                            - generic [ref=f2620e646]: +240%
+                        - link "vector database embedding model +100%" [ref=f2620e647] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20embedding%20model&geo=ALL
+                          - generic [ref=f2620e648]:
+                            - generic [ref=f2620e649]: vector database embedding model
+                            - generic [ref=f2620e657]: +100%
+                        - link "vector database how does it work +200%" [ref=f2620e658] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20how%20does%20it%20work&geo=ALL
+                          - generic [ref=f2620e659]:
+                            - generic [ref=f2620e660]: vector database how does it work
+                            - generic [ref=f2620e668]: +200%
+                        - link "vector database history +100%" [ref=f2620e669] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20history&geo=ALL
+                          - generic [ref=f2620e670]:
+                            - generic [ref=f2620e671]: vector database history
+                            - generic [ref=f2620e679]: +100%
+                        - link "vector database hnsw +100%" [ref=f2620e680] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=vector%20database%20hnsw&geo=ALL
+                          - generic [ref=f2620e681]:
+                            - generic [ref=f2620e682]: vector database hnsw
+                            - generic [ref=f2620e690]: +100%
+                      - generic [ref=f2620e691]:
+                        - generic [ref=f2620e692]: Page 1 of 4
+                        - generic [ref=f2620e693] [cursor=pointer]:
+                          - generic [ref=f2620e694]: Next
+                          - img [ref=f2620e695]
+              - contentinfo [ref=f2620e697]:
+                - paragraph [ref=f2620e698]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2619e39]:
+          - list "유용한 링크" [ref=f2619e41]:
+            - listitem [ref=f2619e42]:
+              - link "쿠키 설정" [ref=f2619e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2619e44]:
+              - link "법률 정보" [ref=f2619e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2619e46]:
+              - link "문의하기" [ref=f2619e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2619e48] [cursor=pointer]
+        - contentinfo [ref=f2619e53]:
+          - generic [ref=f2619e54]:
+            - generic [ref=f2619e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2619e56]
+              - paragraph [ref=f2619e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2619e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2619e59]:
+              - generic [ref=f2619e60]:
+                - paragraph [ref=f2619e61]: Semrush
+                - list [ref=f2619e62]:
+                  - listitem [ref=f2619e63]:
+                    - link "Semrush One" [ref=f2619e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2619e65]:
+                    - link "기능" [ref=f2619e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2619e67]:
+                    - link "가격" [ref=f2619e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2619e69]:
+                    - link "Semrush 비교" [ref=f2619e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2619e71]:
+                    - link "성공사례" [ref=f2619e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2619e73]:
+                    - link "통계 자료 및 수치" [ref=f2619e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2619e75]:
+                    - link "제휴 프로그램" [ref=f2619e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2619e77]:
+                - paragraph [ref=f2619e78]: 추가 도구
+                - list [ref=f2619e79]:
+                  - listitem [ref=f2619e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2619e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2619e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2619e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2619e84]:
+                    - link "엔터프라이즈 SI" [ref=f2619e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2619e86]:
+                    - link "Insights24" [ref=f2619e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2619e88]:
+                    - link "Mfour" [ref=f2619e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2619e90]:
+                    - link "App Center" [ref=f2619e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2619e92]:
+                    - link "상위 웹사이트" [ref=f2619e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2619e94]:
+                    - link "무료 도구" [ref=f2619e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2619e96]:
+                    - link "Sensor" [ref=f2619e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2619e98]:
+                - paragraph [ref=f2619e99]: 회사
+                - list [ref=f2619e100]:
+                  - listitem [ref=f2619e101]:
+                    - link "회사 정보" [ref=f2619e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2619e103]:
+                    - link "뉴스" [ref=f2619e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2619e105]:
+                    - link "지원 가능 직무" [ref=f2619e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2619e107]:
+                    - link "파트너" [ref=f2619e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2619e109]:
+                    - link "Semrush Select" [ref=f2619e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2619e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2619e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2619e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2619e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2619e115]:
+                    - link "문의하기" [ref=f2619e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2619e117]:
+                - generic [ref=f2619e118]:
+                  - paragraph [ref=f2619e119]: 지원
+                  - list [ref=f2619e120]:
+                    - listitem [ref=f2619e121]:
+                      - link "지식 베이스" [ref=f2619e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2619e123]:
+                      - link "아카데미" [ref=f2619e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2619e125]:
+                      - link "Semrush API" [ref=f2619e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2619e127]:
+                  - paragraph [ref=f2619e128]: 업계 뉴스
+                  - list [ref=f2619e129]:
+                    - listitem [ref=f2619e130]:
+                      - link "Semrush 블로그" [ref=f2619e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2619e132]:
+                      - link "웨비나" [ref=f2619e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2619e134]:
+                      - link "앰배서더 프로그램" [ref=f2619e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2619e136]:
+              - list [ref=f2619e137]:
+                - listitem [ref=f2619e138]:
+                  - link "Semrush linkedin" [ref=f2619e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2619e140]:
+                  - link "Semrush instagram" [ref=f2619e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2619e142]:
+                  - link "Semrush tiktok" [ref=f2619e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2619e144]:
+                  - link "Semrush youtube" [ref=f2619e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2619e146]:
+                  - link "Semrush facebook" [ref=f2619e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2619e148]:
+                  - link "Semrush twitter" [ref=f2619e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2619e150]:
+                - link "Adobe" [ref=f2619e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2619e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2619e154]:
+              - listitem [ref=f2619e155]:
+                - link "개인정보처리방침" [ref=f2619e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2619e157]:
+                - link "서비스 약관" [ref=f2619e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2619e159]:
+                - link "쿠키 설정" [ref=f2619e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2619e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2619e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2619e165] [cursor=pointer]:
+    - img [ref=f2619e167]
+    - generic:
+      - img

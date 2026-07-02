@@ -1,0 +1,1067 @@
+- generic [active] [ref=f2960e1]:
+  - generic [ref=f2960e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2960e4]
+    - generic [ref=f2960e5]:
+      - main [ref=f2960e6]:
+        - generic [ref=f2960e8]:
+          - generic [ref=f2960e10]:
+            - generic [ref=f2960e11]:
+              - link "Go to Semrush home" [ref=f2960e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2960e13]
+              - navigation [ref=f2960e15]:
+                - link "My apps" [ref=f2960e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2960e18]: My apps
+                - link "Store" [ref=f2960e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2960e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2960e22]:
+              - link "Exploding Topics" [ref=f2960e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2960e25]: Exploding Topics
+            - generic [ref=f2960e26]:
+              - link "User manual" [ref=f2960e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2960e28]:
+                  - img
+                  - generic [ref=f2960e29]: User manual
+              - button "Send feedback" [ref=f2960e30] [cursor=pointer]:
+                - generic [ref=f2960e31]:
+                  - img
+                  - generic [ref=f2960e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2960e33] [cursor=pointer]:
+                - img [ref=f2960e35]
+          - iframe [ref=f2960e38]:
+            - generic [ref=f2961e81]:
+              - generic [ref=f2961e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2961e83]:
+                  - link [ref=f2961e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2961e85]
+                  - link "Dashboard" [ref=f2961e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2961e105]
+                    - generic [ref=f2961e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2961e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2961e112]
+                    - generic [ref=f2961e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2961e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2961e123]
+                    - generic [ref=f2961e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2961e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2961e131]
+                    - generic [ref=f2961e135]: TikTok Insights
+                    - generic [ref=f2961e136]: BETA
+                  - link "Trend Analysis" [ref=f2961e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2961e139]
+                    - generic [ref=f2961e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2961e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2961e146]
+                    - generic [ref=f2961e149]: Trending Startups
+                    - img [ref=f2961e150]
+                  - link "Trending Products" [ref=f2961e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2961e154]
+                    - generic [ref=f2961e161]: Trending Products
+                  - link "Meta Trends" [ref=f2961e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2961e164]
+                    - generic [ref=f2961e168]: Meta Trends
+                  - link "Reports Library" [ref=f2961e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2961e171]
+                    - generic [ref=f2961e178]: Reports Library
+                  - link "API Access" [ref=f2961e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2961e181]
+                    - generic [ref=f2961e185]: API Access
+              - generic [ref=f2961e186]:
+                - generic [ref=f2961e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f2961e189] [cursor=pointer]:
+                    - img [ref=f2961e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f2961e196]:
+                  - generic [ref=f2961e197]:
+                    - generic [ref=f2961e198]: TIMEFRAME
+                    - generic [ref=f2961e200] [cursor=pointer]:
+                      - generic [ref=f2961e201]: 5 years
+                      - img [ref=f2961e202]
+                  - generic [ref=f2961e204]:
+                    - generic [ref=f2961e205]: category
+                    - generic [ref=f2961e207] [cursor=pointer]:
+                      - generic [ref=f2961e208]: All
+                      - img [ref=f2961e209]
+                  - generic [ref=f2961e211]:
+                    - generic [ref=f2961e212]: Growth
+                    - generic [ref=f2961e214] [cursor=pointer]:
+                      - generic [ref=f2961e215]: all
+                      - img [ref=f2961e216]
+                  - generic [ref=f2961e218]:
+                    - generic [ref=f2961e219]: Volume
+                    - generic [ref=f2961e221] [cursor=pointer]:
+                      - generic [ref=f2961e222]: all
+                      - img [ref=f2961e223]
+                  - generic [ref=f2961e225]:
+                    - generic [ref=f2961e226]: TOTAL FUNDING
+                    - generic [ref=f2961e228] [cursor=pointer]:
+                      - generic [ref=f2961e229]: $10M - $100M
+                      - img [ref=f2961e230]
+                  - generic [ref=f2961e232]:
+                    - generic [ref=f2961e233]: LATEST ROUND
+                    - generic [ref=f2961e235] [cursor=pointer]:
+                      - generic [ref=f2961e236]: all
+                      - img [ref=f2961e237]
+                  - generic [ref=f2961e239]:
+                    - generic [ref=f2961e240]: NO. EMPLOYEES
+                    - generic [ref=f2961e242] [cursor=pointer]:
+                      - generic [ref=f2961e243]: all
+                      - img [ref=f2961e244]
+                  - generic [ref=f2961e246]:
+                    - generic [ref=f2961e247]: LOCATION
+                    - generic [ref=f2961e249] [cursor=pointer]:
+                      - generic [ref=f2961e250]: all
+                      - img [ref=f2961e251]
+                - generic [ref=f2961e253]:
+                  - table [ref=f2961e254] [cursor=pointer]:
+                    - rowgroup [ref=f2961e255]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f2961e256]:
+                        - columnheader "Company Name" [ref=f2961e257]:
+                          - generic [ref=f2961e258]:
+                            - generic [ref=f2961e260]: Company Name
+                            - img [ref=f2961e262]
+                        - columnheader "Growth" [ref=f2961e264]:
+                          - generic [ref=f2961e265]:
+                            - generic [ref=f2961e267]: Growth
+                            - img [ref=f2961e270]
+                            - img [ref=f2961e273]
+                        - columnheader "Volume" [ref=f2961e275]:
+                          - generic [ref=f2961e276]:
+                            - generic [ref=f2961e278]: Volume
+                            - img [ref=f2961e281]
+                            - img [ref=f2961e284]
+                        - columnheader "Total Funding" [ref=f2961e286]:
+                          - generic [ref=f2961e287]:
+                            - generic [ref=f2961e289]: Total Funding
+                            - img [ref=f2961e291]
+                        - columnheader "Latest Round" [ref=f2961e293]:
+                          - generic [ref=f2961e294]:
+                            - generic [ref=f2961e296]: Latest Round
+                            - img [ref=f2961e298]
+                        - columnheader "No. Employees" [ref=f2961e300]:
+                          - generic [ref=f2961e301]:
+                            - generic [ref=f2961e303]: No. Employees
+                            - img [ref=f2961e305]
+                        - columnheader "Categories" [ref=f2961e307]
+                    - rowgroup [ref=f2961e308]:
+                      - row "Kevel Kevel offers infrastructure APIs that allow companies to create custom ad platforms for various types of advertisements, including sponsored listings and native ads. This service helps publishers generate additional revenue streams and lessen their reliance on major ad tech companies such as Google, Amazon, and Facebook. Kevel primarily targets publishers and businesses looking to build and manage their own advertising solutions. +138% 140 $45.1M Series C 51-100 Business Technology Software" [ref=f2961e309]:
+                        - cell "Kevel Kevel offers infrastructure APIs that allow companies to create custom ad platforms for various types of advertisements, including sponsored listings and native ads. This service helps publishers generate additional revenue streams and lessen their reliance on major ad tech companies such as Google, Amazon, and Facebook. Kevel primarily targets publishers and businesses looking to build and manage their own advertising solutions." [ref=f2961e310]:
+                          - generic [ref=f2961e311]:
+                            - img [ref=f2961e313]
+                            - generic [ref=f2961e314]:
+                              - generic [ref=f2961e315]: Kevel
+                              - generic [ref=f2961e316]: Kevel offers infrastructure APIs that allow companies to create custom ad platforms for various types of advertisements, including sponsored listings and native ads. This service helps publishers generate additional revenue streams and lessen their reliance on major ad tech companies such as Google, Amazon, and Facebook. Kevel primarily targets publishers and businesses looking to build and manage their own advertising solutions.
+                        - cell "+138%" [ref=f2961e317]:
+                          - generic [ref=f2961e319]: +138%
+                        - cell "140" [ref=f2961e322]:
+                          - generic [ref=f2961e323]: "140"
+                        - cell "$45.1M" [ref=f2961e324]:
+                          - generic [ref=f2961e325]: $45.1M
+                        - cell "Series C" [ref=f2961e326]:
+                          - generic [ref=f2961e327]: Series C
+                        - cell "51-100" [ref=f2961e328]:
+                          - generic [ref=f2961e329]: 51-100
+                        - cell "Business Technology Software" [ref=f2961e330]:
+                          - generic [ref=f2961e331]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e332]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kevel
+                      - row "Khazna Khazna is an Egypt-based financial technology company offering a mobile application that provides various financial services to underserved populations. The app includes features such as salary advances, bill payments, and buy now, pay later options, aiming to enhance financial inclusion by integrating services like loans and insurance directly into payroll accounts. Khazna primarily targets Egyptian workers earning less than three times the minimum wage, as well as gig economy workers seeking accessible financial solutions. +338% 3.6K $64M Series B 101-250 Finance Personal Finance Investing" [ref=f2961e333]:
+                        - cell "Khazna Khazna is an Egypt-based financial technology company offering a mobile application that provides various financial services to underserved populations. The app includes features such as salary advances, bill payments, and buy now, pay later options, aiming to enhance financial inclusion by integrating services like loans and insurance directly into payroll accounts. Khazna primarily targets Egyptian workers earning less than three times the minimum wage, as well as gig economy workers seeking accessible financial solutions." [ref=f2961e334]:
+                          - generic [ref=f2961e335]:
+                            - img [ref=f2961e337]
+                            - generic [ref=f2961e338]:
+                              - generic [ref=f2961e339]: Khazna
+                              - generic [ref=f2961e340]: Khazna is an Egypt-based financial technology company offering a mobile application that provides various financial services to underserved populations. The app includes features such as salary advances, bill payments, and buy now, pay later options, aiming to enhance financial inclusion by integrating services like loans and insurance directly into payroll accounts. Khazna primarily targets Egyptian workers earning less than three times the minimum wage, as well as gig economy workers seeking accessible financial solutions.
+                        - cell "+338%" [ref=f2961e341]:
+                          - generic [ref=f2961e343]: +338%
+                        - cell "3.6K" [ref=f2961e346]:
+                          - generic [ref=f2961e347]: 3.6K
+                        - cell "$64M" [ref=f2961e348]:
+                          - generic [ref=f2961e349]: $64M
+                        - cell "Series B" [ref=f2961e350]:
+                          - generic [ref=f2961e351]: Series B
+                        - cell "101-250" [ref=f2961e352]:
+                          - generic [ref=f2961e353]: 101-250
+                        - cell "Finance Personal Finance Investing" [ref=f2961e354]:
+                          - generic [ref=f2961e355]:
+                            - text: Finance
+                            - text: Personal Finance
+                            - text: Investing
+                          - link [ref=f2961e356]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/khazna
+                      - row "Kickfin Software company based in Austin, Texas, specializing in cashless tipping solutions for the hospitality industry. The platform allows businesses to manage tip payments efficiently, providing a secure and streamlined process for both employers and employees, and is highly rated on G2. Kickfin primarily serves hospitality businesses looking to modernize their tipping processes and improve financial transparency. +347% 9.9K $13.5M Venture Round 101-250 Business Technology Software" [ref=f2961e357]:
+                        - cell "Kickfin Software company based in Austin, Texas, specializing in cashless tipping solutions for the hospitality industry. The platform allows businesses to manage tip payments efficiently, providing a secure and streamlined process for both employers and employees, and is highly rated on G2. Kickfin primarily serves hospitality businesses looking to modernize their tipping processes and improve financial transparency." [ref=f2961e358]:
+                          - generic [ref=f2961e359]:
+                            - img [ref=f2961e361]
+                            - generic [ref=f2961e362]:
+                              - generic [ref=f2961e363]: Kickfin
+                              - generic [ref=f2961e364]: Software company based in Austin, Texas, specializing in cashless tipping solutions for the hospitality industry. The platform allows businesses to manage tip payments efficiently, providing a secure and streamlined process for both employers and employees, and is highly rated on G2. Kickfin primarily serves hospitality businesses looking to modernize their tipping processes and improve financial transparency.
+                        - cell "+347%" [ref=f2961e365]:
+                          - generic [ref=f2961e367]: +347%
+                        - cell "9.9K" [ref=f2961e370]:
+                          - generic [ref=f2961e371]: 9.9K
+                        - cell "$13.5M" [ref=f2961e372]:
+                          - generic [ref=f2961e373]: $13.5M
+                        - cell "Venture Round" [ref=f2961e374]:
+                          - generic [ref=f2961e375]: Venture Round
+                        - cell "101-250" [ref=f2961e376]:
+                          - generic [ref=f2961e377]: 101-250
+                        - cell "Business Technology Software" [ref=f2961e378]:
+                          - generic [ref=f2961e379]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e380]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kickfin
+                      - row "Kintsugi Traditional Japanese art form that repairs broken pottery using lacquer mixed with powdered gold, silver, or platinum. This technique highlights the cracks and repairs, turning them into a feature of the object's history and beauty, embodying the philosophy of embracing flaws and imperfections. Kintsugi appeals to individuals who appreciate unique, handcrafted art and the cultural significance of wabi-sabi, which values the beauty of imperfection. +109% 450K $30.8M Series A 11-50 Industry Lifestyle & Culture Art" [ref=f2961e381]:
+                        - cell "Kintsugi Traditional Japanese art form that repairs broken pottery using lacquer mixed with powdered gold, silver, or platinum. This technique highlights the cracks and repairs, turning them into a feature of the object's history and beauty, embodying the philosophy of embracing flaws and imperfections. Kintsugi appeals to individuals who appreciate unique, handcrafted art and the cultural significance of wabi-sabi, which values the beauty of imperfection." [ref=f2961e382]:
+                          - generic [ref=f2961e383]:
+                            - img [ref=f2961e385]
+                            - generic [ref=f2961e386]:
+                              - generic [ref=f2961e387]: Kintsugi
+                              - generic [ref=f2961e388]: Traditional Japanese art form that repairs broken pottery using lacquer mixed with powdered gold, silver, or platinum. This technique highlights the cracks and repairs, turning them into a feature of the object's history and beauty, embodying the philosophy of embracing flaws and imperfections. Kintsugi appeals to individuals who appreciate unique, handcrafted art and the cultural significance of wabi-sabi, which values the beauty of imperfection.
+                        - cell "+109%" [ref=f2961e389]:
+                          - generic [ref=f2961e391]: +109%
+                        - cell "450K" [ref=f2961e394]:
+                          - generic [ref=f2961e395]: 450K
+                        - cell "$30.8M" [ref=f2961e396]:
+                          - generic [ref=f2961e397]: $30.8M
+                        - cell "Series A" [ref=f2961e398]:
+                          - generic [ref=f2961e399]: Series A
+                        - cell "11-50" [ref=f2961e400]:
+                          - generic [ref=f2961e401]: 11-50
+                        - cell "Industry Lifestyle & Culture Art" [ref=f2961e402]:
+                          - generic [ref=f2961e403]:
+                            - text: Industry
+                            - text: Lifestyle & Culture
+                            - text: Art
+                          - link [ref=f2961e404]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kintsugi
+                      - row "Kittl Design platform that offers intuitive and easy-to-use tools for creating stunning designs. Kittl differentiates itself by providing a user-friendly interface and a wide range of design templates, making the design process accessible and straightforward for users of all skill levels. The platform is primarily targeted at individuals and businesses seeking to create professional-quality designs without requiring extensive design experience. +2750% 246K $49.6M Series B 51-100 Business Technology Software" [ref=f2961e405]:
+                        - cell "Kittl Design platform that offers intuitive and easy-to-use tools for creating stunning designs. Kittl differentiates itself by providing a user-friendly interface and a wide range of design templates, making the design process accessible and straightforward for users of all skill levels. The platform is primarily targeted at individuals and businesses seeking to create professional-quality designs without requiring extensive design experience." [ref=f2961e406]:
+                          - generic [ref=f2961e407]:
+                            - img [ref=f2961e409]
+                            - generic [ref=f2961e410]:
+                              - generic [ref=f2961e411]: Kittl
+                              - generic [ref=f2961e412]: Design platform that offers intuitive and easy-to-use tools for creating stunning designs. Kittl differentiates itself by providing a user-friendly interface and a wide range of design templates, making the design process accessible and straightforward for users of all skill levels. The platform is primarily targeted at individuals and businesses seeking to create professional-quality designs without requiring extensive design experience.
+                        - cell "+2750%" [ref=f2961e413]:
+                          - generic [ref=f2961e415]: +2750%
+                        - cell "246K" [ref=f2961e418]:
+                          - generic [ref=f2961e419]: 246K
+                        - cell "$49.6M" [ref=f2961e420]:
+                          - generic [ref=f2961e421]: $49.6M
+                        - cell "Series B" [ref=f2961e422]:
+                          - generic [ref=f2961e423]: Series B
+                        - cell "51-100" [ref=f2961e424]:
+                          - generic [ref=f2961e425]: 51-100
+                        - cell "Business Technology Software" [ref=f2961e426]:
+                          - generic [ref=f2961e427]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e428]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kittl
+                      - row "Klover Consumer-facing financial services app that enables users to access their earned wages, savings tools, and rewards quickly. It differentiates itself by offering these services with no interest, no credit checks, and no hidden fees, providing a transparent and user-friendly financial solution. Klover primarily targets individuals seeking immediate access to their earnings and financial tools without the burden of traditional banking fees and credit requirements. +125% 60.5K $89M Bootstrapped 1-10 Business Finance Personal Finance" [ref=f2961e429]:
+                        - cell "Klover Consumer-facing financial services app that enables users to access their earned wages, savings tools, and rewards quickly. It differentiates itself by offering these services with no interest, no credit checks, and no hidden fees, providing a transparent and user-friendly financial solution. Klover primarily targets individuals seeking immediate access to their earnings and financial tools without the burden of traditional banking fees and credit requirements." [ref=f2961e430]:
+                          - generic [ref=f2961e431]:
+                            - img [ref=f2961e433]
+                            - generic [ref=f2961e434]:
+                              - generic [ref=f2961e435]: Klover
+                              - generic [ref=f2961e436]: Consumer-facing financial services app that enables users to access their earned wages, savings tools, and rewards quickly. It differentiates itself by offering these services with no interest, no credit checks, and no hidden fees, providing a transparent and user-friendly financial solution. Klover primarily targets individuals seeking immediate access to their earnings and financial tools without the burden of traditional banking fees and credit requirements.
+                        - cell "+125%" [ref=f2961e437]:
+                          - generic [ref=f2961e439]: +125%
+                        - cell "60.5K" [ref=f2961e442]:
+                          - generic [ref=f2961e443]: 60.5K
+                        - cell "$89M" [ref=f2961e444]:
+                          - generic [ref=f2961e445]: $89M
+                        - cell "Bootstrapped" [ref=f2961e446]:
+                          - generic [ref=f2961e447]: Bootstrapped
+                        - cell "1-10" [ref=f2961e448]:
+                          - generic [ref=f2961e449]: 1-10
+                        - cell "Business Finance Personal Finance" [ref=f2961e450]:
+                          - generic [ref=f2961e451]:
+                            - text: Business
+                            - text: Finance
+                            - text: Personal Finance
+                          - link [ref=f2961e452]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/klover
+                      - row "Knime Open-source data analytics, reporting, and integration platform used for data science applications such as machine learning, data mining, and data visualization. It features a user-friendly interface that allows users to create workflows by dragging and dropping nodes, supports various data sources and formats, and can be extended with additional plugins. The platform is particularly beneficial for data scientists, analysts, and researchers seeking a versatile and extensible tool for comprehensive data analysis and visualization. +29% 49.5K $51.4M Venture Round 251-500 Business Technology Software" [ref=f2961e453]:
+                        - cell "Knime Open-source data analytics, reporting, and integration platform used for data science applications such as machine learning, data mining, and data visualization. It features a user-friendly interface that allows users to create workflows by dragging and dropping nodes, supports various data sources and formats, and can be extended with additional plugins. The platform is particularly beneficial for data scientists, analysts, and researchers seeking a versatile and extensible tool for comprehensive data analysis and visualization." [ref=f2961e454]:
+                          - generic [ref=f2961e455]:
+                            - img [ref=f2961e457]
+                            - generic [ref=f2961e458]:
+                              - generic [ref=f2961e459]: Knime
+                              - generic [ref=f2961e460]: Open-source data analytics, reporting, and integration platform used for data science applications such as machine learning, data mining, and data visualization. It features a user-friendly interface that allows users to create workflows by dragging and dropping nodes, supports various data sources and formats, and can be extended with additional plugins. The platform is particularly beneficial for data scientists, analysts, and researchers seeking a versatile and extensible tool for comprehensive data analysis and visualization.
+                        - cell "+29%" [ref=f2961e461]:
+                          - generic [ref=f2961e463]: +29%
+                        - cell "49.5K" [ref=f2961e466]:
+                          - generic [ref=f2961e467]: 49.5K
+                        - cell "$51.4M" [ref=f2961e468]:
+                          - generic [ref=f2961e469]: $51.4M
+                        - cell "Venture Round" [ref=f2961e470]:
+                          - generic [ref=f2961e471]: Venture Round
+                        - cell "251-500" [ref=f2961e472]:
+                          - generic [ref=f2961e473]: 251-500
+                        - cell "Business Technology Software" [ref=f2961e474]:
+                          - generic [ref=f2961e475]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e476]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/knime
+                      - row "Knock CRM Comprehensive customer relationship management platform designed for multifamily marketing, leasing, and operations teams. It offers advanced sales, communications, and business intelligence tools to enhance portfolio efficiency, setting it apart from other CRM solutions by focusing specifically on the multifamily housing sector. Knock CRM is primarily targeted at property managers, leasing agents, and marketing teams within the multifamily housing industry. +343% 1.3K $46.7M Series C 101-250 Business Technology Software" [ref=f2961e477]:
+                        - cell "Knock CRM Comprehensive customer relationship management platform designed for multifamily marketing, leasing, and operations teams. It offers advanced sales, communications, and business intelligence tools to enhance portfolio efficiency, setting it apart from other CRM solutions by focusing specifically on the multifamily housing sector. Knock CRM is primarily targeted at property managers, leasing agents, and marketing teams within the multifamily housing industry." [ref=f2961e478]:
+                          - generic [ref=f2961e479]:
+                            - img [ref=f2961e481]
+                            - generic [ref=f2961e482]:
+                              - generic [ref=f2961e483]: Knock CRM
+                              - generic [ref=f2961e484]: Comprehensive customer relationship management platform designed for multifamily marketing, leasing, and operations teams. It offers advanced sales, communications, and business intelligence tools to enhance portfolio efficiency, setting it apart from other CRM solutions by focusing specifically on the multifamily housing sector. Knock CRM is primarily targeted at property managers, leasing agents, and marketing teams within the multifamily housing industry.
+                        - cell "+343%" [ref=f2961e485]:
+                          - generic [ref=f2961e487]: +343%
+                        - cell "1.3K" [ref=f2961e490]:
+                          - generic [ref=f2961e491]: 1.3K
+                        - cell "$46.7M" [ref=f2961e492]:
+                          - generic [ref=f2961e493]: $46.7M
+                        - cell "Series C" [ref=f2961e494]:
+                          - generic [ref=f2961e495]: Series C
+                        - cell "101-250" [ref=f2961e496]:
+                          - generic [ref=f2961e497]: 101-250
+                        - cell "Business Technology Software" [ref=f2961e498]:
+                          - generic [ref=f2961e499]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e500]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/knock-crm
+                      - row "Knowify Construction project management software designed for contractors, providing tools for budgeting, project management, invoicing, and business insights. It differentiates itself by integrating directly with QuickBooks, allowing for seamless job cost tracking and financial management. Knowify is primarily targeted at small to medium-sized construction businesses seeking to streamline their operations and improve project efficiency. +293% 8.1K $12M Undisclosed 11-50 Business Technology Software" [ref=f2961e501]:
+                        - cell "Knowify Construction project management software designed for contractors, providing tools for budgeting, project management, invoicing, and business insights. It differentiates itself by integrating directly with QuickBooks, allowing for seamless job cost tracking and financial management. Knowify is primarily targeted at small to medium-sized construction businesses seeking to streamline their operations and improve project efficiency." [ref=f2961e502]:
+                          - generic [ref=f2961e503]:
+                            - img [ref=f2961e505]
+                            - generic [ref=f2961e506]:
+                              - generic [ref=f2961e507]: Knowify
+                              - generic [ref=f2961e508]: Construction project management software designed for contractors, providing tools for budgeting, project management, invoicing, and business insights. It differentiates itself by integrating directly with QuickBooks, allowing for seamless job cost tracking and financial management. Knowify is primarily targeted at small to medium-sized construction businesses seeking to streamline their operations and improve project efficiency.
+                        - cell "+293%" [ref=f2961e509]:
+                          - generic [ref=f2961e511]: +293%
+                        - cell "8.1K" [ref=f2961e514]:
+                          - generic [ref=f2961e515]: 8.1K
+                        - cell "$12M" [ref=f2961e516]:
+                          - generic [ref=f2961e517]: $12M
+                        - cell "Undisclosed" [ref=f2961e518]:
+                          - generic [ref=f2961e519]: Undisclosed
+                        - cell "11-50" [ref=f2961e520]:
+                          - generic [ref=f2961e521]: 11-50
+                        - cell "Business Technology Software" [ref=f2961e522]:
+                          - generic [ref=f2961e523]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e524]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/knowify
+                      - row "Kontent.ai Software company based in Brno, Czechia, offering an AI-powered content management system (CMS). The platform is designed to help content teams plan, create, optimize, and deliver content across various channels quickly, securely, and flexibly, differentiating itself by supporting organizations with stringent governance requirements. Kontent.ai primarily targets organizations in highly regulated industries and those with complex content supply chains. +1600% 1K $39M Private Equity 101-250 Business Technology Software" [ref=f2961e525]:
+                        - cell "Kontent.ai Software company based in Brno, Czechia, offering an AI-powered content management system (CMS). The platform is designed to help content teams plan, create, optimize, and deliver content across various channels quickly, securely, and flexibly, differentiating itself by supporting organizations with stringent governance requirements. Kontent.ai primarily targets organizations in highly regulated industries and those with complex content supply chains." [ref=f2961e526]:
+                          - generic [ref=f2961e527]:
+                            - img [ref=f2961e529]
+                            - generic [ref=f2961e530]:
+                              - generic [ref=f2961e531]: Kontent.ai
+                              - generic [ref=f2961e532]: Software company based in Brno, Czechia, offering an AI-powered content management system (CMS). The platform is designed to help content teams plan, create, optimize, and deliver content across various channels quickly, securely, and flexibly, differentiating itself by supporting organizations with stringent governance requirements. Kontent.ai primarily targets organizations in highly regulated industries and those with complex content supply chains.
+                        - cell "+1600%" [ref=f2961e533]:
+                          - generic [ref=f2961e535]: +1600%
+                        - cell "1K" [ref=f2961e538]:
+                          - generic [ref=f2961e539]: 1K
+                        - cell "$39M" [ref=f2961e540]:
+                          - generic [ref=f2961e541]: $39M
+                        - cell "Private Equity" [ref=f2961e542]:
+                          - generic [ref=f2961e543]: Private Equity
+                        - cell "101-250" [ref=f2961e544]:
+                          - generic [ref=f2961e545]: 101-250
+                        - cell "Business Technology Software" [ref=f2961e546]:
+                          - generic [ref=f2961e547]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e548]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kontentai
+                      - row "Kos protein Plant-based protein supplement that offers a blend of multiple plant-based protein sources to ensure a complete amino acid profile. Kos protein powder differentiates itself by using organic ingredients and incorporating superfoods like quinoa and chia seeds, which enhance its nutritional value. This product is targeted at health-conscious individuals, vegans, and those looking for a sustainable and nutritious protein source. +83% 370 $14.1M Bootstrapped 11-50 Business Health & Wellness Food & Beverage" [ref=f2961e549]:
+                        - cell "Kos protein Plant-based protein supplement that offers a blend of multiple plant-based protein sources to ensure a complete amino acid profile. Kos protein powder differentiates itself by using organic ingredients and incorporating superfoods like quinoa and chia seeds, which enhance its nutritional value. This product is targeted at health-conscious individuals, vegans, and those looking for a sustainable and nutritious protein source." [ref=f2961e550]:
+                          - generic [ref=f2961e551]:
+                            - img [ref=f2961e553]
+                            - generic [ref=f2961e554]:
+                              - generic [ref=f2961e555]: Kos protein
+                              - generic [ref=f2961e556]: Plant-based protein supplement that offers a blend of multiple plant-based protein sources to ensure a complete amino acid profile. Kos protein powder differentiates itself by using organic ingredients and incorporating superfoods like quinoa and chia seeds, which enhance its nutritional value. This product is targeted at health-conscious individuals, vegans, and those looking for a sustainable and nutritious protein source.
+                        - cell "+83%" [ref=f2961e557]:
+                          - generic [ref=f2961e559]: +83%
+                        - cell "370" [ref=f2961e562]:
+                          - generic [ref=f2961e563]: "370"
+                        - cell "$14.1M" [ref=f2961e564]:
+                          - generic [ref=f2961e565]: $14.1M
+                        - cell "Bootstrapped" [ref=f2961e566]:
+                          - generic [ref=f2961e567]: Bootstrapped
+                        - cell "11-50" [ref=f2961e568]:
+                          - generic [ref=f2961e569]: 11-50
+                        - cell "Business Health & Wellness Food & Beverage" [ref=f2961e570]:
+                          - generic [ref=f2961e571]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Food & Beverage
+                          - link [ref=f2961e572]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kos-protein
+                      - row "Kosas Cosmetics brand known for its clean, cruelty-free, and natural beauty products. Kosas differentiates itself by offering items like the DreamBeam SPF 40 PA++++ tinted moisturizer and the Revealer Skin-Improving Foundation SPF 25, which are designed to be safe for sensitive skin and suitable for all skin types. The brand primarily targets individuals seeking high-quality, natural, and skin-friendly beauty products. +291% 90.5K $13.9M Venture Round 101-250 Business Beauty Ecommerce" [ref=f2961e573]:
+                        - cell "Kosas Cosmetics brand known for its clean, cruelty-free, and natural beauty products. Kosas differentiates itself by offering items like the DreamBeam SPF 40 PA++++ tinted moisturizer and the Revealer Skin-Improving Foundation SPF 25, which are designed to be safe for sensitive skin and suitable for all skin types. The brand primarily targets individuals seeking high-quality, natural, and skin-friendly beauty products." [ref=f2961e574]:
+                          - generic [ref=f2961e575]:
+                            - img [ref=f2961e577]
+                            - generic [ref=f2961e578]:
+                              - generic [ref=f2961e579]: Kosas
+                              - generic [ref=f2961e580]: Cosmetics brand known for its clean, cruelty-free, and natural beauty products. Kosas differentiates itself by offering items like the DreamBeam SPF 40 PA++++ tinted moisturizer and the Revealer Skin-Improving Foundation SPF 25, which are designed to be safe for sensitive skin and suitable for all skin types. The brand primarily targets individuals seeking high-quality, natural, and skin-friendly beauty products.
+                        - cell "+291%" [ref=f2961e581]:
+                          - generic [ref=f2961e583]: +291%
+                        - cell "90.5K" [ref=f2961e586]:
+                          - generic [ref=f2961e587]: 90.5K
+                        - cell "$13.9M" [ref=f2961e588]:
+                          - generic [ref=f2961e589]: $13.9M
+                        - cell "Venture Round" [ref=f2961e590]:
+                          - generic [ref=f2961e591]: Venture Round
+                        - cell "101-250" [ref=f2961e592]:
+                          - generic [ref=f2961e593]: 101-250
+                        - cell "Business Beauty Ecommerce" [ref=f2961e594]:
+                          - generic [ref=f2961e595]:
+                            - text: Business
+                            - text: Beauty
+                            - text: Ecommerce
+                          - link [ref=f2961e596]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kosas
+                      - row "KubeCost Tool that provides visibility into Kubernetes spending by breaking down costs across various Kubernetes concepts such as namespaces, deployments, and services. It offers transparent and accurate cost data that is reconciled with actual cloud bills, and it works across major cloud providers as well as on-prem Kubernetes environments, differentiating itself with its comprehensive cost allocation and optimization features. KubeCost is primarily targeted at DevOps teams and financial managers who need detailed insights into Kubernetes-related expenditures to optimize resource usage and control costs. +575% 5.4K $30.5M Series A 51-100 Business Technology Productivity" [ref=f2961e597]:
+                        - cell "KubeCost Tool that provides visibility into Kubernetes spending by breaking down costs across various Kubernetes concepts such as namespaces, deployments, and services. It offers transparent and accurate cost data that is reconciled with actual cloud bills, and it works across major cloud providers as well as on-prem Kubernetes environments, differentiating itself with its comprehensive cost allocation and optimization features. KubeCost is primarily targeted at DevOps teams and financial managers who need detailed insights into Kubernetes-related expenditures to optimize resource usage and control costs." [ref=f2961e598]:
+                          - generic [ref=f2961e599]:
+                            - img [ref=f2961e601]
+                            - generic [ref=f2961e602]:
+                              - generic [ref=f2961e603]: KubeCost
+                              - generic [ref=f2961e604]: Tool that provides visibility into Kubernetes spending by breaking down costs across various Kubernetes concepts such as namespaces, deployments, and services. It offers transparent and accurate cost data that is reconciled with actual cloud bills, and it works across major cloud providers as well as on-prem Kubernetes environments, differentiating itself with its comprehensive cost allocation and optimization features. KubeCost is primarily targeted at DevOps teams and financial managers who need detailed insights into Kubernetes-related expenditures to optimize resource usage and control costs.
+                        - cell "+575%" [ref=f2961e605]:
+                          - generic [ref=f2961e607]: +575%
+                        - cell "5.4K" [ref=f2961e610]:
+                          - generic [ref=f2961e611]: 5.4K
+                        - cell "$30.5M" [ref=f2961e612]:
+                          - generic [ref=f2961e613]: $30.5M
+                        - cell "Series A" [ref=f2961e614]:
+                          - generic [ref=f2961e615]: Series A
+                        - cell "51-100" [ref=f2961e616]:
+                          - generic [ref=f2961e617]: 51-100
+                        - cell "Business Technology Productivity" [ref=f2961e618]:
+                          - generic [ref=f2961e619]:
+                            - text: Business
+                            - text: Technology
+                            - text: Productivity
+                          - link [ref=f2961e620]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/kubecost
+                      - row "La vie bacon Plant-based bacon alternative created by the French startup La Vie, designed to mimic the taste and texture of traditional bacon. Made primarily from rehydrated soy proteins, sunflower oil, salt, and natural flavorings, it aims to provide a vegan and environmentally friendly option for consumers. This product is targeted at individuals seeking plant-based dietary options and those interested in reducing their environmental impact. +2800% 1.3K $55.7M Venture Round 101-250 Health & Wellness Food & Beverage Nutrition" [ref=f2961e621]:
+                        - cell "La vie bacon Plant-based bacon alternative created by the French startup La Vie, designed to mimic the taste and texture of traditional bacon. Made primarily from rehydrated soy proteins, sunflower oil, salt, and natural flavorings, it aims to provide a vegan and environmentally friendly option for consumers. This product is targeted at individuals seeking plant-based dietary options and those interested in reducing their environmental impact." [ref=f2961e622]:
+                          - generic [ref=f2961e623]:
+                            - img [ref=f2961e625]
+                            - generic [ref=f2961e626]:
+                              - generic [ref=f2961e627]: La vie bacon
+                              - generic [ref=f2961e628]: Plant-based bacon alternative created by the French startup La Vie, designed to mimic the taste and texture of traditional bacon. Made primarily from rehydrated soy proteins, sunflower oil, salt, and natural flavorings, it aims to provide a vegan and environmentally friendly option for consumers. This product is targeted at individuals seeking plant-based dietary options and those interested in reducing their environmental impact.
+                        - cell "+2800%" [ref=f2961e629]:
+                          - generic [ref=f2961e631]: +2800%
+                        - cell "1.3K" [ref=f2961e634]:
+                          - generic [ref=f2961e635]: 1.3K
+                        - cell "$55.7M" [ref=f2961e636]:
+                          - generic [ref=f2961e637]: $55.7M
+                        - cell "Venture Round" [ref=f2961e638]:
+                          - generic [ref=f2961e639]: Venture Round
+                        - cell "101-250" [ref=f2961e640]:
+                          - generic [ref=f2961e641]: 101-250
+                        - cell "Health & Wellness Food & Beverage Nutrition" [ref=f2961e642]:
+                          - generic [ref=f2961e643]:
+                            - text: Health & Wellness
+                            - text: Food & Beverage
+                            - text: Nutrition
+                          - link [ref=f2961e644]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/la-vie-bacon
+                      - row "Lalo Lalo Salamanca is a fictional character from the TV show 'Better Call Saul,' known for his charismatic yet menacing personality. He plays a significant role in the series as a member of the Salamanca drug cartel, adding tension and complexity to the storyline. The character appeals to fans of crime dramas and those interested in the 'Breaking Bad' universe. +44% 110K $15.7M Undisclosed 11-50 Business Home Ecommerce" [ref=f2961e645]:
+                        - cell "Lalo Lalo Salamanca is a fictional character from the TV show 'Better Call Saul,' known for his charismatic yet menacing personality. He plays a significant role in the series as a member of the Salamanca drug cartel, adding tension and complexity to the storyline. The character appeals to fans of crime dramas and those interested in the 'Breaking Bad' universe." [ref=f2961e646]:
+                          - generic [ref=f2961e647]:
+                            - img [ref=f2961e649]
+                            - generic [ref=f2961e650]:
+                              - generic [ref=f2961e651]: Lalo
+                              - generic [ref=f2961e652]: Lalo Salamanca is a fictional character from the TV show 'Better Call Saul,' known for his charismatic yet menacing personality. He plays a significant role in the series as a member of the Salamanca drug cartel, adding tension and complexity to the storyline. The character appeals to fans of crime dramas and those interested in the 'Breaking Bad' universe.
+                        - cell "+44%" [ref=f2961e653]:
+                          - generic [ref=f2961e655]: +44%
+                        - cell "110K" [ref=f2961e658]:
+                          - generic [ref=f2961e659]: 110K
+                        - cell "$15.7M" [ref=f2961e660]:
+                          - generic [ref=f2961e661]: $15.7M
+                        - cell "Undisclosed" [ref=f2961e662]:
+                          - generic [ref=f2961e663]: Undisclosed
+                        - cell "11-50" [ref=f2961e664]:
+                          - generic [ref=f2961e665]: 11-50
+                        - cell "Business Home Ecommerce" [ref=f2961e666]:
+                          - generic [ref=f2961e667]:
+                            - text: Business
+                            - text: Home
+                            - text: Ecommerce
+                          - link [ref=f2961e668]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lalo
+                      - row "Lancedb Open-source database designed for AI applications, offering scalable vector search and advanced retrieval capabilities. It differentiates itself by being developer-friendly and tailored specifically for handling AI-related data efficiently. The primary users are developers and organizations working on AI projects that require robust data management and retrieval solutions. +3000% 12.1K $41M Series A 11-50 Technology Software Artificial Intelligence" [ref=f2961e669]:
+                        - cell "Lancedb Open-source database designed for AI applications, offering scalable vector search and advanced retrieval capabilities. It differentiates itself by being developer-friendly and tailored specifically for handling AI-related data efficiently. The primary users are developers and organizations working on AI projects that require robust data management and retrieval solutions." [ref=f2961e670]:
+                          - generic [ref=f2961e671]:
+                            - img [ref=f2961e673]
+                            - generic [ref=f2961e674]:
+                              - generic [ref=f2961e675]: Lancedb
+                              - generic [ref=f2961e676]: Open-source database designed for AI applications, offering scalable vector search and advanced retrieval capabilities. It differentiates itself by being developer-friendly and tailored specifically for handling AI-related data efficiently. The primary users are developers and organizations working on AI projects that require robust data management and retrieval solutions.
+                        - cell "+3000%" [ref=f2961e677]:
+                          - generic [ref=f2961e679]: +3000%
+                        - cell "12.1K" [ref=f2961e682]:
+                          - generic [ref=f2961e683]: 12.1K
+                        - cell "$41M" [ref=f2961e684]:
+                          - generic [ref=f2961e685]: $41M
+                        - cell "Series A" [ref=f2961e686]:
+                          - generic [ref=f2961e687]: Series A
+                        - cell "11-50" [ref=f2961e688]:
+                          - generic [ref=f2961e689]: 11-50
+                        - cell "Technology Software Artificial Intelligence" [ref=f2961e690]:
+                          - generic [ref=f2961e691]:
+                            - text: Technology
+                            - text: Software
+                            - text: Artificial Intelligence
+                          - link [ref=f2961e692]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lancedb-6NhLFxj3
+                      - row "Landbot All-in-one platform designed for creating and managing chatbots, offering tools for monitoring performance, managing conversations, and accessing various resources to optimize chatbot functionality. Landbot differentiates itself by providing a user-friendly interface and a wide range of customization options, enabling businesses to create highly interactive and personalized chatbot experiences without requiring extensive coding knowledge. The platform is primarily targeted at businesses and marketers looking to enhance customer engagement and streamline communication through automated chat solutions. +83% 18.1K $10.2M Debt Financing 51-100 Business Technology Software" [ref=f2961e693]:
+                        - cell "Landbot All-in-one platform designed for creating and managing chatbots, offering tools for monitoring performance, managing conversations, and accessing various resources to optimize chatbot functionality. Landbot differentiates itself by providing a user-friendly interface and a wide range of customization options, enabling businesses to create highly interactive and personalized chatbot experiences without requiring extensive coding knowledge. The platform is primarily targeted at businesses and marketers looking to enhance customer engagement and streamline communication through automated chat solutions." [ref=f2961e694]:
+                          - generic [ref=f2961e695]:
+                            - img [ref=f2961e697]
+                            - generic [ref=f2961e698]:
+                              - generic [ref=f2961e699]: Landbot
+                              - generic [ref=f2961e700]: All-in-one platform designed for creating and managing chatbots, offering tools for monitoring performance, managing conversations, and accessing various resources to optimize chatbot functionality. Landbot differentiates itself by providing a user-friendly interface and a wide range of customization options, enabling businesses to create highly interactive and personalized chatbot experiences without requiring extensive coding knowledge. The platform is primarily targeted at businesses and marketers looking to enhance customer engagement and streamline communication through automated chat solutions.
+                        - cell "+83%" [ref=f2961e701]:
+                          - generic [ref=f2961e703]: +83%
+                        - cell "18.1K" [ref=f2961e706]:
+                          - generic [ref=f2961e707]: 18.1K
+                        - cell "$10.2M" [ref=f2961e708]:
+                          - generic [ref=f2961e709]: $10.2M
+                        - cell "Debt Financing" [ref=f2961e710]:
+                          - generic [ref=f2961e711]: Debt Financing
+                        - cell "51-100" [ref=f2961e712]:
+                          - generic [ref=f2961e713]: 51-100
+                        - cell "Business Technology Software" [ref=f2961e714]:
+                          - generic [ref=f2961e715]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e716]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/landbot
+                      - row "Landing ai Company pioneering the Data-Centric AI movement, enabling businesses with limited data sets to leverage AI effectively. Their flagship product, LandingLens™, simplifies computer vision, making it accessible and user-friendly. The primary beneficiaries are companies looking to transition AI projects from proof-of-concept to full-scale production. +4800% 9.9K $57M Venture Round 51-100 Business Technology Software" [ref=f2961e717]:
+                        - cell "Landing ai Company pioneering the Data-Centric AI movement, enabling businesses with limited data sets to leverage AI effectively. Their flagship product, LandingLens™, simplifies computer vision, making it accessible and user-friendly. The primary beneficiaries are companies looking to transition AI projects from proof-of-concept to full-scale production." [ref=f2961e718]:
+                          - generic [ref=f2961e719]:
+                            - img [ref=f2961e721]
+                            - generic [ref=f2961e722]:
+                              - generic [ref=f2961e723]: Landing ai
+                              - generic [ref=f2961e724]: Company pioneering the Data-Centric AI movement, enabling businesses with limited data sets to leverage AI effectively. Their flagship product, LandingLens™, simplifies computer vision, making it accessible and user-friendly. The primary beneficiaries are companies looking to transition AI projects from proof-of-concept to full-scale production.
+                        - cell "+4800%" [ref=f2961e725]:
+                          - generic [ref=f2961e727]: +4800%
+                        - cell "9.9K" [ref=f2961e730]:
+                          - generic [ref=f2961e731]: 9.9K
+                        - cell "$57M" [ref=f2961e732]:
+                          - generic [ref=f2961e733]: $57M
+                        - cell "Venture Round" [ref=f2961e734]:
+                          - generic [ref=f2961e735]: Venture Round
+                        - cell "51-100" [ref=f2961e736]:
+                          - generic [ref=f2961e737]: 51-100
+                        - cell "Business Technology Software" [ref=f2961e738]:
+                          - generic [ref=f2961e739]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e740]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/landing-ai
+                      - row "Latent ai Software company in New Jersey specializing in adaptive AI solutions for edge devices. It aims to improve efficiency and reduce costs in the prototype-to-deployment lifecycle by providing advanced AI tools tailored for edge computing. The primary beneficiaries of Latent AI's solutions are businesses and developers looking to optimize AI performance on edge devices. +5000% 1.6K $22.5M Venture Round 11-50 Business Technology Software" [ref=f2961e741]:
+                        - cell "Latent ai Software company in New Jersey specializing in adaptive AI solutions for edge devices. It aims to improve efficiency and reduce costs in the prototype-to-deployment lifecycle by providing advanced AI tools tailored for edge computing. The primary beneficiaries of Latent AI's solutions are businesses and developers looking to optimize AI performance on edge devices." [ref=f2961e742]:
+                          - generic [ref=f2961e743]:
+                            - img [ref=f2961e745]
+                            - generic [ref=f2961e746]:
+                              - generic [ref=f2961e747]: Latent ai
+                              - generic [ref=f2961e748]: Software company in New Jersey specializing in adaptive AI solutions for edge devices. It aims to improve efficiency and reduce costs in the prototype-to-deployment lifecycle by providing advanced AI tools tailored for edge computing. The primary beneficiaries of Latent AI's solutions are businesses and developers looking to optimize AI performance on edge devices.
+                        - cell "+5000%" [ref=f2961e749]:
+                          - generic [ref=f2961e751]: +5000%
+                        - cell "1.6K" [ref=f2961e754]:
+                          - generic [ref=f2961e755]: 1.6K
+                        - cell "$22.5M" [ref=f2961e756]:
+                          - generic [ref=f2961e757]: $22.5M
+                        - cell "Venture Round" [ref=f2961e758]:
+                          - generic [ref=f2961e759]: Venture Round
+                        - cell "11-50" [ref=f2961e760]:
+                          - generic [ref=f2961e761]: 11-50
+                        - cell "Business Technology Software" [ref=f2961e762]:
+                          - generic [ref=f2961e763]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e764]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/latent-ai
+                      - row "Launchnotes Company that provides product change communication software designed to help companies deliver better customer experiences by keeping teams and users informed about upcoming product changes. Launchnotes differentiates itself by enabling companies to launch new products, announce new features, share product roadmaps, and collect customer feedback efficiently. The platform is primarily targeted at businesses and product teams seeking to enhance their communication and engagement with customers regarding product updates. +200% 880 $16.8M Series A 11-50 Business Technology Software" [ref=f2961e765]:
+                        - cell "Launchnotes Company that provides product change communication software designed to help companies deliver better customer experiences by keeping teams and users informed about upcoming product changes. Launchnotes differentiates itself by enabling companies to launch new products, announce new features, share product roadmaps, and collect customer feedback efficiently. The platform is primarily targeted at businesses and product teams seeking to enhance their communication and engagement with customers regarding product updates." [ref=f2961e766]:
+                          - generic [ref=f2961e767]:
+                            - img [ref=f2961e769]
+                            - generic [ref=f2961e770]:
+                              - generic [ref=f2961e771]: Launchnotes
+                              - generic [ref=f2961e772]: Company that provides product change communication software designed to help companies deliver better customer experiences by keeping teams and users informed about upcoming product changes. Launchnotes differentiates itself by enabling companies to launch new products, announce new features, share product roadmaps, and collect customer feedback efficiently. The platform is primarily targeted at businesses and product teams seeking to enhance their communication and engagement with customers regarding product updates.
+                        - cell "+200%" [ref=f2961e773]:
+                          - generic [ref=f2961e775]: +200%
+                        - cell "880" [ref=f2961e778]:
+                          - generic [ref=f2961e779]: "880"
+                        - cell "$16.8M" [ref=f2961e780]:
+                          - generic [ref=f2961e781]: $16.8M
+                        - cell "Series A" [ref=f2961e782]:
+                          - generic [ref=f2961e783]: Series A
+                        - cell "11-50" [ref=f2961e784]:
+                          - generic [ref=f2961e785]: 11-50
+                        - cell "Business Technology Software" [ref=f2961e786]:
+                          - generic [ref=f2961e787]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e788]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/launchnotes
+                      - row "Laundryheap Laundryheap is a modern laundry and dry cleaning service provider that offers convenient, professional cleaning with doorstep delivery. The company differentiates itself by providing quick turnaround times, often within 24 hours, and leveraging technology to streamline the booking and tracking process. Laundryheap primarily targets busy professionals and urban residents who seek efficient and reliable laundry solutions. +485% 18.1K $14.3M Series B 101-250 Business Technology Ecommerce" [ref=f2961e789]:
+                        - cell "Laundryheap Laundryheap is a modern laundry and dry cleaning service provider that offers convenient, professional cleaning with doorstep delivery. The company differentiates itself by providing quick turnaround times, often within 24 hours, and leveraging technology to streamline the booking and tracking process. Laundryheap primarily targets busy professionals and urban residents who seek efficient and reliable laundry solutions." [ref=f2961e790]:
+                          - generic [ref=f2961e791]:
+                            - img [ref=f2961e793]
+                            - generic [ref=f2961e794]:
+                              - generic [ref=f2961e795]: Laundryheap
+                              - generic [ref=f2961e796]: Laundryheap is a modern laundry and dry cleaning service provider that offers convenient, professional cleaning with doorstep delivery. The company differentiates itself by providing quick turnaround times, often within 24 hours, and leveraging technology to streamline the booking and tracking process. Laundryheap primarily targets busy professionals and urban residents who seek efficient and reliable laundry solutions.
+                        - cell "+485%" [ref=f2961e797]:
+                          - generic [ref=f2961e799]: +485%
+                        - cell "18.1K" [ref=f2961e802]:
+                          - generic [ref=f2961e803]: 18.1K
+                        - cell "$14.3M" [ref=f2961e804]:
+                          - generic [ref=f2961e805]: $14.3M
+                        - cell "Series B" [ref=f2961e806]:
+                          - generic [ref=f2961e807]: Series B
+                        - cell "101-250" [ref=f2961e808]:
+                          - generic [ref=f2961e809]: 101-250
+                        - cell "Business Technology Ecommerce" [ref=f2961e810]:
+                          - generic [ref=f2961e811]:
+                            - text: Business
+                            - text: Technology
+                            - text: Ecommerce
+                          - link [ref=f2961e812]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/laundryheap
+                      - row "Lawpath Legal software platform in Australia that provides online and transparent legal solutions for businesses and individuals. Lawpath differentiates itself by offering a comprehensive suite of legal services, including document creation, legal advice, and business registration, primarily aimed at small businesses. The platform is particularly beneficial for small business owners and entrepreneurs seeking accessible and cost-effective legal support. +121% 9.9K $24.4M - 11-50 Business Technology Software" [ref=f2961e813]:
+                        - cell "Lawpath Legal software platform in Australia that provides online and transparent legal solutions for businesses and individuals. Lawpath differentiates itself by offering a comprehensive suite of legal services, including document creation, legal advice, and business registration, primarily aimed at small businesses. The platform is particularly beneficial for small business owners and entrepreneurs seeking accessible and cost-effective legal support." [ref=f2961e814]:
+                          - generic [ref=f2961e815]:
+                            - img [ref=f2961e817]
+                            - generic [ref=f2961e818]:
+                              - generic [ref=f2961e819]: Lawpath
+                              - generic [ref=f2961e820]: Legal software platform in Australia that provides online and transparent legal solutions for businesses and individuals. Lawpath differentiates itself by offering a comprehensive suite of legal services, including document creation, legal advice, and business registration, primarily aimed at small businesses. The platform is particularly beneficial for small business owners and entrepreneurs seeking accessible and cost-effective legal support.
+                        - cell "+121%" [ref=f2961e821]:
+                          - generic [ref=f2961e823]: +121%
+                        - cell "9.9K" [ref=f2961e826]:
+                          - generic [ref=f2961e827]: 9.9K
+                        - cell "$24.4M" [ref=f2961e828]:
+                          - generic [ref=f2961e829]: $24.4M
+                        - cell "-" [ref=f2961e830]:
+                          - generic [ref=f2961e831]: "-"
+                        - cell "11-50" [ref=f2961e832]:
+                          - generic [ref=f2961e833]: 11-50
+                        - cell "Business Technology Software" [ref=f2961e834]:
+                          - generic [ref=f2961e835]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e836]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lawpath
+                      - row "Lawvu Software company that offers a comprehensive legal operations platform designed to integrate various elements of legal work into a single system. Lawvu's platform includes features such as customizable intake forms, contract management, invoicing, Outlook integration, and detailed reports and analytics, which streamline the management of legal departments. The primary users of Lawvu are law firms and corporate legal departments seeking to enhance efficiency and organization in their legal operations. +438% 4.4K $47.1M Venture Round 101-250 Business Technology Software" [ref=f2961e837]:
+                        - cell "Lawvu Software company that offers a comprehensive legal operations platform designed to integrate various elements of legal work into a single system. Lawvu's platform includes features such as customizable intake forms, contract management, invoicing, Outlook integration, and detailed reports and analytics, which streamline the management of legal departments. The primary users of Lawvu are law firms and corporate legal departments seeking to enhance efficiency and organization in their legal operations." [ref=f2961e838]:
+                          - generic [ref=f2961e839]:
+                            - img [ref=f2961e841]
+                            - generic [ref=f2961e842]:
+                              - generic [ref=f2961e843]: Lawvu
+                              - generic [ref=f2961e844]: Software company that offers a comprehensive legal operations platform designed to integrate various elements of legal work into a single system. Lawvu's platform includes features such as customizable intake forms, contract management, invoicing, Outlook integration, and detailed reports and analytics, which streamline the management of legal departments. The primary users of Lawvu are law firms and corporate legal departments seeking to enhance efficiency and organization in their legal operations.
+                        - cell "+438%" [ref=f2961e845]:
+                          - generic [ref=f2961e847]: +438%
+                        - cell "4.4K" [ref=f2961e850]:
+                          - generic [ref=f2961e851]: 4.4K
+                        - cell "$47.1M" [ref=f2961e852]:
+                          - generic [ref=f2961e853]: $47.1M
+                        - cell "Venture Round" [ref=f2961e854]:
+                          - generic [ref=f2961e855]: Venture Round
+                        - cell "101-250" [ref=f2961e856]:
+                          - generic [ref=f2961e857]: 101-250
+                        - cell "Business Technology Software" [ref=f2961e858]:
+                          - generic [ref=f2961e859]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e860]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/lawvu
+                      - row "Leapsome People enablement software company based in Berlin, Germany, offering a platform for performance management and employee engagement. The platform integrates tools for goals and OKRs management, performance reviews and 360s, employee engagement surveys, feedback and praise, and 1-on-1 meetings, differentiating itself by providing a comprehensive suite for enhancing people management processes. It is primarily used by forward-thinking companies such as Spotify, Mercedes-Benz, and Babbel to develop, empower, and enable their employees. +467% 14.8K $60M Series A 101-250 Business Technology Software" [ref=f2961e861]:
+                        - cell "Leapsome People enablement software company based in Berlin, Germany, offering a platform for performance management and employee engagement. The platform integrates tools for goals and OKRs management, performance reviews and 360s, employee engagement surveys, feedback and praise, and 1-on-1 meetings, differentiating itself by providing a comprehensive suite for enhancing people management processes. It is primarily used by forward-thinking companies such as Spotify, Mercedes-Benz, and Babbel to develop, empower, and enable their employees." [ref=f2961e862]:
+                          - generic [ref=f2961e863]:
+                            - img [ref=f2961e865]
+                            - generic [ref=f2961e866]:
+                              - generic [ref=f2961e867]: Leapsome
+                              - generic [ref=f2961e868]: People enablement software company based in Berlin, Germany, offering a platform for performance management and employee engagement. The platform integrates tools for goals and OKRs management, performance reviews and 360s, employee engagement surveys, feedback and praise, and 1-on-1 meetings, differentiating itself by providing a comprehensive suite for enhancing people management processes. It is primarily used by forward-thinking companies such as Spotify, Mercedes-Benz, and Babbel to develop, empower, and enable their employees.
+                        - cell "+467%" [ref=f2961e869]:
+                          - generic [ref=f2961e871]: +467%
+                        - cell "14.8K" [ref=f2961e874]:
+                          - generic [ref=f2961e875]: 14.8K
+                        - cell "$60M" [ref=f2961e876]:
+                          - generic [ref=f2961e877]: $60M
+                        - cell "Series A" [ref=f2961e878]:
+                          - generic [ref=f2961e879]: Series A
+                        - cell "101-250" [ref=f2961e880]:
+                          - generic [ref=f2961e881]: 101-250
+                        - cell "Business Technology Software" [ref=f2961e882]:
+                          - generic [ref=f2961e883]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e884]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/leapsome
+                      - row "Leapwork No-code end-to-end test automation platform that enables testers and business users to easily build, maintain, and scale automation. It simplifies the process of creating automated tests without requiring extensive programming knowledge, making it accessible to non-technical users. Leapwork is particularly beneficial for organizations looking to streamline their testing processes and improve efficiency without the need for specialized coding skills. +31% 3.6K $71.9M Series B 251-500 Business Technology Software" [ref=f2961e885]:
+                        - cell "Leapwork No-code end-to-end test automation platform that enables testers and business users to easily build, maintain, and scale automation. It simplifies the process of creating automated tests without requiring extensive programming knowledge, making it accessible to non-technical users. Leapwork is particularly beneficial for organizations looking to streamline their testing processes and improve efficiency without the need for specialized coding skills." [ref=f2961e886]:
+                          - generic [ref=f2961e887]:
+                            - img [ref=f2961e889]
+                            - generic [ref=f2961e890]:
+                              - generic [ref=f2961e891]: Leapwork
+                              - generic [ref=f2961e892]: No-code end-to-end test automation platform that enables testers and business users to easily build, maintain, and scale automation. It simplifies the process of creating automated tests without requiring extensive programming knowledge, making it accessible to non-technical users. Leapwork is particularly beneficial for organizations looking to streamline their testing processes and improve efficiency without the need for specialized coding skills.
+                        - cell "+31%" [ref=f2961e893]:
+                          - generic [ref=f2961e895]: +31%
+                        - cell "3.6K" [ref=f2961e898]:
+                          - generic [ref=f2961e899]: 3.6K
+                        - cell "$71.9M" [ref=f2961e900]:
+                          - generic [ref=f2961e901]: $71.9M
+                        - cell "Series B" [ref=f2961e902]:
+                          - generic [ref=f2961e903]: Series B
+                        - cell "251-500" [ref=f2961e904]:
+                          - generic [ref=f2961e905]: 251-500
+                        - cell "Business Technology Software" [ref=f2961e906]:
+                          - generic [ref=f2961e907]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e908]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/leapwork
+                      - row "LearnUpon A learning management system (LMS) designed to help organizations deliver training programs to their employees, customers, and partners. It offers features such as course creation, content management, reporting, and integrations with other software tools, aiming to make the process of delivering and managing training as efficient and effective as possible. LearnUpon is primarily targeted at businesses and educational institutions seeking a comprehensive solution for their training and development needs. +116% 12.1K $56.7M Private Equity 251-500 Business Technology Software" [ref=f2961e909]:
+                        - cell "LearnUpon A learning management system (LMS) designed to help organizations deliver training programs to their employees, customers, and partners. It offers features such as course creation, content management, reporting, and integrations with other software tools, aiming to make the process of delivering and managing training as efficient and effective as possible. LearnUpon is primarily targeted at businesses and educational institutions seeking a comprehensive solution for their training and development needs." [ref=f2961e910]:
+                          - generic [ref=f2961e911]:
+                            - img [ref=f2961e913]
+                            - generic [ref=f2961e914]:
+                              - generic [ref=f2961e915]: LearnUpon
+                              - generic [ref=f2961e916]: A learning management system (LMS) designed to help organizations deliver training programs to their employees, customers, and partners. It offers features such as course creation, content management, reporting, and integrations with other software tools, aiming to make the process of delivering and managing training as efficient and effective as possible. LearnUpon is primarily targeted at businesses and educational institutions seeking a comprehensive solution for their training and development needs.
+                        - cell "+116%" [ref=f2961e917]:
+                          - generic [ref=f2961e919]: +116%
+                        - cell "12.1K" [ref=f2961e922]:
+                          - generic [ref=f2961e923]: 12.1K
+                        - cell "$56.7M" [ref=f2961e924]:
+                          - generic [ref=f2961e925]: $56.7M
+                        - cell "Private Equity" [ref=f2961e926]:
+                          - generic [ref=f2961e927]: Private Equity
+                        - cell "251-500" [ref=f2961e928]:
+                          - generic [ref=f2961e929]: 251-500
+                        - cell "Business Technology Software" [ref=f2961e930]:
+                          - generic [ref=f2961e931]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2961e932]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/learnupon
+                      - row "LearnWorlds Comprehensive platform designed for creating and selling online courses, offering a range of features to enhance the learning experience. It includes a built-in social community, beautiful templates, a modular pages builder, an assessment engine, automated certificates, and advanced analytics, differentiating itself with its holistic approach to online education. LearnWorlds is targeted at educators, trainers, and businesses looking to develop and monetize online courses with a robust and user-friendly platform. +620% 22.2K $33.1M Series A 101-250 Business Technology Lifestyle & Culture" [ref=f2961e933]:
+                        - cell "LearnWorlds Comprehensive platform designed for creating and selling online courses, offering a range of features to enhance the learning experience. It includes a built-in social community, beautiful templates, a modular pages builder, an assessment engine, automated certificates, and advanced analytics, differentiating itself with its holistic approach to online education. LearnWorlds is targeted at educators, trainers, and businesses looking to develop and monetize online courses with a robust and user-friendly platform." [ref=f2961e934]:
+                          - generic [ref=f2961e935]:
+                            - img [ref=f2961e937]
+                            - generic [ref=f2961e938]:
+                              - generic [ref=f2961e939]: LearnWorlds
+                              - generic [ref=f2961e940]: Comprehensive platform designed for creating and selling online courses, offering a range of features to enhance the learning experience. It includes a built-in social community, beautiful templates, a modular pages builder, an assessment engine, automated certificates, and advanced analytics, differentiating itself with its holistic approach to online education. LearnWorlds is targeted at educators, trainers, and businesses looking to develop and monetize online courses with a robust and user-friendly platform.
+                        - cell "+620%" [ref=f2961e941]:
+                          - generic [ref=f2961e943]: +620%
+                        - cell "22.2K" [ref=f2961e946]:
+                          - generic [ref=f2961e947]: 22.2K
+                        - cell "$33.1M" [ref=f2961e948]:
+                          - generic [ref=f2961e949]: $33.1M
+                        - cell "Series A" [ref=f2961e950]:
+                          - generic [ref=f2961e951]: Series A
+                        - cell "101-250" [ref=f2961e952]:
+                          - generic [ref=f2961e953]: 101-250
+                        - cell "Business Technology Lifestyle & Culture" [ref=f2961e954]:
+                          - generic [ref=f2961e955]:
+                            - text: Business
+                            - text: Technology
+                            - text: Lifestyle & Culture
+                          - link [ref=f2961e956]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/learnworlds
+                      - row "Leaselock Company that provides financial risk technology solutions for the rental housing industry. LeaseLock's key product, LeaseLock Zero Deposit™, allows renters to lease properties without traditional security and pet deposits, using lease insurance instead, which helps optimize asset performance for property owners and operators. The service primarily benefits renters looking to avoid upfront deposit costs and property owners seeking to reduce financial risk and streamline leasing processes. +90% 1.9K $63.5M Undisclosed 101-250 Business Technology Finance" [ref=f2961e957]:
+                        - cell "Leaselock Company that provides financial risk technology solutions for the rental housing industry. LeaseLock's key product, LeaseLock Zero Deposit™, allows renters to lease properties without traditional security and pet deposits, using lease insurance instead, which helps optimize asset performance for property owners and operators. The service primarily benefits renters looking to avoid upfront deposit costs and property owners seeking to reduce financial risk and streamline leasing processes." [ref=f2961e958]:
+                          - generic [ref=f2961e959]:
+                            - img [ref=f2961e961]
+                            - generic [ref=f2961e962]:
+                              - generic [ref=f2961e963]: Leaselock
+                              - generic [ref=f2961e964]: Company that provides financial risk technology solutions for the rental housing industry. LeaseLock's key product, LeaseLock Zero Deposit™, allows renters to lease properties without traditional security and pet deposits, using lease insurance instead, which helps optimize asset performance for property owners and operators. The service primarily benefits renters looking to avoid upfront deposit costs and property owners seeking to reduce financial risk and streamline leasing processes.
+                        - cell "+90%" [ref=f2961e965]:
+                          - generic [ref=f2961e967]: +90%
+                        - cell "1.9K" [ref=f2961e970]:
+                          - generic [ref=f2961e971]: 1.9K
+                        - cell "$63.5M" [ref=f2961e972]:
+                          - generic [ref=f2961e973]: $63.5M
+                        - cell "Undisclosed" [ref=f2961e974]:
+                          - generic [ref=f2961e975]: Undisclosed
+                        - cell "101-250" [ref=f2961e976]:
+                          - generic [ref=f2961e977]: 101-250
+                        - cell "Business Technology Finance" [ref=f2961e978]:
+                          - generic [ref=f2961e979]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2961e980]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/leaselock
+                      - row "Legalfly LegalFly is a legal technology company that offers an AI-powered platform designed to streamline contract review, drafting, and legal discovery processes. The platform distinguishes itself by integrating advanced anonymization techniques, ensuring that sensitive data is protected before processing, and by providing seamless integration with tools like Microsoft Word and SharePoint . LegalFly primarily serves in-house legal teams, law firms, and compliance departments seeking efficient and secure solutions for managing legal documents and workflows +99X+ 4.4K $18.5M Series A 51-100 Technology Artificial Intelligence Startup" [ref=f2961e981]:
+                        - cell "Legalfly LegalFly is a legal technology company that offers an AI-powered platform designed to streamline contract review, drafting, and legal discovery processes. The platform distinguishes itself by integrating advanced anonymization techniques, ensuring that sensitive data is protected before processing, and by providing seamless integration with tools like Microsoft Word and SharePoint . LegalFly primarily serves in-house legal teams, law firms, and compliance departments seeking efficient and secure solutions for managing legal documents and workflows" [ref=f2961e982]:
+                          - generic [ref=f2961e983]:
+                            - img [ref=f2961e985]
+                            - generic [ref=f2961e986]:
+                              - generic [ref=f2961e987]: Legalfly
+                              - generic [ref=f2961e988]: LegalFly is a legal technology company that offers an AI-powered platform designed to streamline contract review, drafting, and legal discovery processes. The platform distinguishes itself by integrating advanced anonymization techniques, ensuring that sensitive data is protected before processing, and by providing seamless integration with tools like Microsoft Word and SharePoint . LegalFly primarily serves in-house legal teams, law firms, and compliance departments seeking efficient and secure solutions for managing legal documents and workflows
+                        - cell "+99X+" [ref=f2961e989]:
+                          - generic [ref=f2961e991]: +99X+
+                        - cell "4.4K" [ref=f2961e994]:
+                          - generic [ref=f2961e995]: 4.4K
+                        - cell "$18.5M" [ref=f2961e996]:
+                          - generic [ref=f2961e997]: $18.5M
+                        - cell "Series A" [ref=f2961e998]:
+                          - generic [ref=f2961e999]: Series A
+                        - cell "51-100" [ref=f2961e1000]:
+                          - generic [ref=f2961e1001]: 51-100
+                        - cell "Technology Artificial Intelligence Startup" [ref=f2961e1002]:
+                          - generic [ref=f2961e1003]:
+                            - text: Technology
+                            - text: Artificial Intelligence
+                            - text: Startup
+                          - link [ref=f2961e1004]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/legalfly
+                      - row "LegalPlace Legal services company based in Paris, France, assisting individuals and businesses with various legal and administrative tasks. They offer services such as creating companies, drafting contracts, and managing vehicle sales, designed to be simple, quick, and efficient. LegalPlace primarily serves individuals and businesses seeking streamlined legal solutions. +300% 74K $27.6M Series B 101-250 Business Legal Productivity" [ref=f2961e1005]:
+                        - cell "LegalPlace Legal services company based in Paris, France, assisting individuals and businesses with various legal and administrative tasks. They offer services such as creating companies, drafting contracts, and managing vehicle sales, designed to be simple, quick, and efficient. LegalPlace primarily serves individuals and businesses seeking streamlined legal solutions." [ref=f2961e1006]:
+                          - generic [ref=f2961e1007]:
+                            - img [ref=f2961e1009]
+                            - generic [ref=f2961e1010]:
+                              - generic [ref=f2961e1011]: LegalPlace
+                              - generic [ref=f2961e1012]: Legal services company based in Paris, France, assisting individuals and businesses with various legal and administrative tasks. They offer services such as creating companies, drafting contracts, and managing vehicle sales, designed to be simple, quick, and efficient. LegalPlace primarily serves individuals and businesses seeking streamlined legal solutions.
+                        - cell "+300%" [ref=f2961e1013]:
+                          - generic [ref=f2961e1015]: +300%
+                        - cell "74K" [ref=f2961e1018]:
+                          - generic [ref=f2961e1019]: 74K
+                        - cell "$27.6M" [ref=f2961e1020]:
+                          - generic [ref=f2961e1021]: $27.6M
+                        - cell "Series B" [ref=f2961e1022]:
+                          - generic [ref=f2961e1023]: Series B
+                        - cell "101-250" [ref=f2961e1024]:
+                          - generic [ref=f2961e1025]: 101-250
+                        - cell "Business Legal Productivity" [ref=f2961e1026]:
+                          - generic [ref=f2961e1027]:
+                            - text: Business
+                            - text: Legal
+                            - text: Productivity
+                          - link [ref=f2961e1028]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/legalplace
+                  - generic [ref=f2961e1029]:
+                    - link "Previous" [ref=f2961e1030] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-10m-100m-alphabetical?page=12
+                      - generic [ref=f2961e1031]:
+                        - img [ref=f2961e1032]
+                        - generic [ref=f2961e1034]: Previous
+                    - generic [ref=f2961e1035]: Page 13 of 28
+                    - link "Next" [ref=f2961e1036] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-10m-100m-alphabetical?page=14
+                      - generic [ref=f2961e1037]:
+                        - generic [ref=f2961e1038]: Next
+                        - img [ref=f2961e1039]
+              - contentinfo [ref=f2961e1041]:
+                - paragraph [ref=f2961e1042]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2960e39]:
+          - list "유용한 링크" [ref=f2960e41]:
+            - listitem [ref=f2960e42]:
+              - link "쿠키 설정" [ref=f2960e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2960e44]:
+              - link "법률 정보" [ref=f2960e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2960e46]:
+              - link "문의하기" [ref=f2960e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2960e48] [cursor=pointer]
+        - contentinfo [ref=f2960e53]:
+          - generic [ref=f2960e54]:
+            - generic [ref=f2960e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2960e56]
+              - paragraph [ref=f2960e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2960e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2960e59]:
+              - generic [ref=f2960e60]:
+                - paragraph [ref=f2960e61]: Semrush
+                - list [ref=f2960e62]:
+                  - listitem [ref=f2960e63]:
+                    - link "Semrush One" [ref=f2960e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2960e65]:
+                    - link "기능" [ref=f2960e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2960e67]:
+                    - link "가격" [ref=f2960e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2960e69]:
+                    - link "Semrush 비교" [ref=f2960e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2960e71]:
+                    - link "성공사례" [ref=f2960e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2960e73]:
+                    - link "통계 자료 및 수치" [ref=f2960e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2960e75]:
+                    - link "제휴 프로그램" [ref=f2960e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2960e77]:
+                - paragraph [ref=f2960e78]: 추가 도구
+                - list [ref=f2960e79]:
+                  - listitem [ref=f2960e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2960e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2960e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2960e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2960e84]:
+                    - link "엔터프라이즈 SI" [ref=f2960e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2960e86]:
+                    - link "Insights24" [ref=f2960e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2960e88]:
+                    - link "Mfour" [ref=f2960e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2960e90]:
+                    - link "App Center" [ref=f2960e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2960e92]:
+                    - link "상위 웹사이트" [ref=f2960e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2960e94]:
+                    - link "무료 도구" [ref=f2960e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2960e96]:
+                    - link "Sensor" [ref=f2960e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2960e98]:
+                - paragraph [ref=f2960e99]: 회사
+                - list [ref=f2960e100]:
+                  - listitem [ref=f2960e101]:
+                    - link "회사 정보" [ref=f2960e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2960e103]:
+                    - link "뉴스" [ref=f2960e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2960e105]:
+                    - link "지원 가능 직무" [ref=f2960e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2960e107]:
+                    - link "파트너" [ref=f2960e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2960e109]:
+                    - link "Semrush Select" [ref=f2960e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2960e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2960e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2960e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2960e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2960e115]:
+                    - link "문의하기" [ref=f2960e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2960e117]:
+                - generic [ref=f2960e118]:
+                  - paragraph [ref=f2960e119]: 지원
+                  - list [ref=f2960e120]:
+                    - listitem [ref=f2960e121]:
+                      - link "지식 베이스" [ref=f2960e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2960e123]:
+                      - link "아카데미" [ref=f2960e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2960e125]:
+                      - link "Semrush API" [ref=f2960e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2960e127]:
+                  - paragraph [ref=f2960e128]: 업계 뉴스
+                  - list [ref=f2960e129]:
+                    - listitem [ref=f2960e130]:
+                      - link "Semrush 블로그" [ref=f2960e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2960e132]:
+                      - link "웨비나" [ref=f2960e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2960e134]:
+                      - link "앰배서더 프로그램" [ref=f2960e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2960e136]:
+              - list [ref=f2960e137]:
+                - listitem [ref=f2960e138]:
+                  - link "Semrush linkedin" [ref=f2960e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2960e140]:
+                  - link "Semrush instagram" [ref=f2960e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2960e142]:
+                  - link "Semrush tiktok" [ref=f2960e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2960e144]:
+                  - link "Semrush youtube" [ref=f2960e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2960e146]:
+                  - link "Semrush facebook" [ref=f2960e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2960e148]:
+                  - link "Semrush twitter" [ref=f2960e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2960e150]:
+                - link "Adobe" [ref=f2960e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2960e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2960e154]:
+              - listitem [ref=f2960e155]:
+                - link "개인정보처리방침" [ref=f2960e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2960e157]:
+                - link "서비스 약관" [ref=f2960e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2960e159]:
+                - link "쿠키 설정" [ref=f2960e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2960e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2960e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2960e165] [cursor=pointer]:
+    - img [ref=f2960e167]
+    - generic:
+      - img

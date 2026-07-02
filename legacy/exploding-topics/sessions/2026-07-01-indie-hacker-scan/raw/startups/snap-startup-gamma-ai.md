@@ -1,0 +1,562 @@
+- generic [active] [ref=f3026e1]:
+  - generic [ref=f3026e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f3026e4]
+    - generic [ref=f3026e5]:
+      - main [ref=f3026e6]:
+        - generic [ref=f3026e8]:
+          - generic [ref=f3026e10]:
+            - generic [ref=f3026e11]:
+              - link "Go to Semrush home" [ref=f3026e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f3026e13]
+              - navigation [ref=f3026e15]:
+                - link "My apps" [ref=f3026e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f3026e18]: My apps
+                - link "Store" [ref=f3026e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f3026e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f3026e22]:
+              - link "Exploding Topics" [ref=f3026e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f3026e25]: Exploding Topics
+            - generic [ref=f3026e26]:
+              - link "User manual" [ref=f3026e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f3026e28]:
+                  - img
+                  - generic [ref=f3026e29]: User manual
+              - button "Send feedback" [ref=f3026e30] [cursor=pointer]:
+                - generic [ref=f3026e31]:
+                  - img
+                  - generic [ref=f3026e32]: Send feedback
+              - button "Open the app settings menu" [ref=f3026e33] [cursor=pointer]:
+                - img [ref=f3026e35]
+          - iframe [ref=f3026e38]:
+            - generic [ref=f3027e81]:
+              - generic [ref=f3027e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f3027e83]:
+                  - link [ref=f3027e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f3027e85]
+                  - link "Dashboard" [ref=f3027e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f3027e105]
+                    - generic [ref=f3027e109]: Dashboard
+                  - link "Trend Tracking" [ref=f3027e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f3027e112]
+                    - generic [ref=f3027e120]: Trend Tracking
+                  - link "Trends Database" [ref=f3027e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f3027e123]
+                    - generic [ref=f3027e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f3027e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f3027e131]
+                    - generic [ref=f3027e135]: TikTok Insights
+                    - generic [ref=f3027e136]: BETA
+                  - link "Trend Analysis" [ref=f3027e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f3027e139]
+                    - generic [ref=f3027e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f3027e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f3027e146]
+                    - generic [ref=f3027e149]: Trending Startups
+                    - img [ref=f3027e150]
+                  - link "Trending Products" [ref=f3027e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f3027e154]
+                    - generic [ref=f3027e161]: Trending Products
+                  - link "Meta Trends" [ref=f3027e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f3027e164]
+                    - generic [ref=f3027e168]: Meta Trends
+                  - link "Reports Library" [ref=f3027e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f3027e171]
+                    - generic [ref=f3027e178]: Reports Library
+                  - link "API Access" [ref=f3027e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f3027e181]
+                    - generic [ref=f3027e185]: API Access
+              - generic [ref=f3027e186]:
+                - generic [ref=f3027e187]:
+                  - generic [ref=f3027e188]: Gamma ai
+                  - generic [ref=f3027e189]:
+                    - button "Export To CSV" [ref=f3027e191] [cursor=pointer]:
+                      - img [ref=f3027e192]
+                      - text: Export To CSV
+                    - generic [ref=f3027e198] [cursor=pointer]: Track Topic
+                - generic [ref=f3027e199]:
+                  - generic [ref=f3027e201]:
+                    - img [ref=f3027e204]
+                    - generic [ref=f3027e205]: Platform that leverages artificial intelligence to assist users in creating professional-quality presentations, documents, and webpages. It offers a user-friendly interface, a wide range of customizable templates, and advanced AI technology to generate content and design layouts based on user input, differentiating itself with its ease of use and intelligent design capabilities. Gamma AI is particularly beneficial for professionals, educators, and businesses seeking efficient and high-quality content creation solutions.
+                    - generic [ref=f3027e206]:
+                      - generic [ref=f3027e207]:
+                        - heading "January 2020" [level=4] [ref=f3027e208]
+                        - paragraph [ref=f3027e209]: Founded Date
+                      - generic [ref=f3027e210]:
+                        - heading "11-50" [level=4] [ref=f3027e211]
+                        - paragraph [ref=f3027e212]: No. Employees
+                      - generic [ref=f3027e213]:
+                        - heading "$23M" [level=4] [ref=f3027e214]
+                        - paragraph [ref=f3027e215]: total Funding
+                      - generic [ref=f3027e216]:
+                        - heading "Series A" [level=4] [ref=f3027e217]
+                        - paragraph [ref=f3027e218]: Latest Round
+                      - generic [ref=f3027e219]:
+                        - heading "San Francisco, California, United States" [level=4] [ref=f3027e220]
+                        - paragraph [ref=f3027e221]: Location
+                      - generic [ref=f3027e222]:
+                        - heading "gamma.app" [level=4] [ref=f3027e223]:
+                          - link "gamma.app" [ref=f3027e224] [cursor=pointer]:
+                            - /url: https://gamma.app/
+                            - text: gamma.app
+                            - img [ref=f3027e225]
+                        - paragraph [ref=f3027e228]: Website
+                      - generic [ref=f3027e229]:
+                        - heading [level=4] [ref=f3027e230]:
+                          - list [ref=f3027e231]:
+                            - listitem [ref=f3027e232]:
+                              - link [ref=f3027e233] [cursor=pointer]:
+                                - /url: https://twitter.com/meetgamma
+                                - img [ref=f3027e234]
+                            - listitem [ref=f3027e237]:
+                              - link [ref=f3027e238] [cursor=pointer]:
+                                - /url: https://www.youtube.com/@meetgamma
+                                - img [ref=f3027e239]
+                            - listitem [ref=f3027e241]:
+                              - link [ref=f3027e242] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/company/gamma-app/
+                                - img [ref=f3027e243]
+                        - paragraph [ref=f3027e246]: Social Platforms
+                  - generic [ref=f3027e250]:
+                    - generic [ref=f3027e251]:
+                      - button "5 years" [ref=f3027e254] [cursor=pointer]:
+                        - generic [ref=f3027e255]: 5 years
+                        - img [ref=f3027e256]
+                      - generic [ref=f3027e259]:
+                        - generic [ref=f3027e260] [cursor=pointer]:
+                          - paragraph [ref=f3027e261]:
+                            - img [ref=f3027e262]
+                          - paragraph [ref=f3027e264]: Forecast
+                          - generic [ref=f3027e265]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f3027e269]
+                    - generic [ref=f3027e273]:
+                      - generic [ref=f3027e274]:
+                        - generic [ref=f3027e275]: 5M
+                        - generic [ref=f3027e276]:
+                          - text: Volume
+                          - img [ref=f3027e277]
+                      - generic [ref=f3027e279]:
+                        - generic [ref=f3027e280]: +7600%
+                        - generic [ref=f3027e281]:
+                          - text: Growth
+                          - img [ref=f3027e282]
+                - generic [ref=f3027e288]:
+                  - generic [ref=f3027e290]:
+                    - generic [ref=f3027e291]:
+                      - text: Channel Breakdown
+                      - img [ref=f3027e292]
+                    - generic [ref=f3027e295]:
+                      - img [ref=f3027e298]
+                      - img [ref=f3027e306]
+                      - img [ref=f3027e313]
+                      - img [ref=f3027e320]
+                      - img [ref=f3027e328]
+                      - img [ref=f3027e336]
+                      - img [ref=f3027e343]
+                      - img [ref=f3027e351]
+                    - generic [ref=f3027e356]:
+                      - button [ref=f3027e357] [cursor=pointer]:
+                        - img [ref=f3027e358]
+                      - generic [ref=f3027e362]:
+                        - generic:
+                          - img [ref=f3027e365]
+                          - img [ref=f3027e369]
+                          - img [ref=f3027e372]
+                          - img [ref=f3027e375]
+                          - img [ref=f3027e379]
+                          - img [ref=f3027e383]
+                          - img [ref=f3027e386]
+                          - img [ref=f3027e390]
+                  - generic [ref=f3027e393]:
+                    - generic [ref=f3027e394]: Key Indicators
+                    - generic [ref=f3027e396]:
+                      - generic [ref=f3027e397]:
+                        - heading "Growth" [level=6] [ref=f3027e398]:
+                          - text: Growth
+                          - img [ref=f3027e401]
+                        - list [ref=f3027e403]:
+                          - listitem [ref=f3027e404]:
+                            - generic [ref=f3027e405]: Exploding
+                          - listitem [ref=f3027e406]:
+                            - generic [ref=f3027e407]: Regular
+                          - listitem [ref=f3027e408]:
+                            - generic [ref=f3027e409]: Peaked
+                      - generic [ref=f3027e410]:
+                        - heading "Speed" [level=6] [ref=f3027e411]:
+                          - text: Speed
+                          - img [ref=f3027e414]
+                        - list [ref=f3027e416]:
+                          - listitem [ref=f3027e417]:
+                            - generic [ref=f3027e418]: Exponential
+                          - listitem [ref=f3027e419]:
+                            - generic [ref=f3027e420]: Constant
+                          - listitem [ref=f3027e421]:
+                            - generic [ref=f3027e422]: Stationary
+                      - generic [ref=f3027e423]:
+                        - heading "Seasonality" [level=6] [ref=f3027e424]:
+                          - text: Seasonality
+                          - img [ref=f3027e427]
+                        - list [ref=f3027e429]:
+                          - listitem [ref=f3027e430]:
+                            - generic [ref=f3027e431]: High
+                          - listitem [ref=f3027e432]:
+                            - generic [ref=f3027e433]: Medium
+                          - listitem [ref=f3027e434]:
+                            - generic [ref=f3027e435]: Low
+                      - generic [ref=f3027e436]:
+                        - heading "Volatility" [level=6] [ref=f3027e437]:
+                          - text: Volatility
+                          - img [ref=f3027e440]
+                        - list [ref=f3027e442]:
+                          - listitem [ref=f3027e443]:
+                            - generic [ref=f3027e444]: High
+                          - listitem [ref=f3027e445]:
+                            - generic [ref=f3027e446]: Average
+                          - listitem [ref=f3027e447]:
+                            - generic [ref=f3027e448]: Low
+                      - generic [ref=f3027e449]:
+                        - heading "Sentiment" [level=6] [ref=f3027e450]:
+                          - text: Sentiment
+                          - img [ref=f3027e453]
+                        - list [ref=f3027e455]:
+                          - listitem [ref=f3027e456]:
+                            - generic [ref=f3027e457]: Positive
+                          - listitem [ref=f3027e458]:
+                            - generic [ref=f3027e459]: Neutral
+                          - listitem [ref=f3027e460]:
+                            - generic [ref=f3027e461]: Negative
+                      - generic [ref=f3027e462]:
+                        - heading "Forecast" [level=6] [ref=f3027e463]:
+                          - text: Forecast
+                          - img [ref=f3027e466]
+                        - list [ref=f3027e468]:
+                          - listitem [ref=f3027e469]:
+                            - generic [ref=f3027e470]: Growing
+                          - listitem [ref=f3027e471]:
+                            - generic [ref=f3027e472]: Stationary
+                          - listitem [ref=f3027e473]:
+                            - generic [ref=f3027e474]: Declining
+                  - generic [ref=f3027e476]:
+                    - generic [ref=f3027e477]: Categories
+                    - generic [ref=f3027e479]:
+                      - link "Business" [ref=f3027e480] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/business-trending-startups
+                      - link "Technology" [ref=f3027e481] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "Industry" [ref=f3027e482] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/industry-trending-startups
+                      - link "Artificial Intelligence" [ref=f3027e483] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/ai-trending-startups
+                      - link "Marketing" [ref=f3027e484] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/marketing-trending-startups
+                - generic [ref=f3027e486]:
+                  - generic [ref=f3027e488]:
+                    - img [ref=f3027e490]
+                    - generic [ref=f3027e494]: Related Startups
+                  - generic [ref=f3027e495]:
+                    - generic [ref=f3027e496] [cursor=pointer]:
+                      - generic [ref=f3027e497]:
+                        - figure [ref=f3027e498]:
+                          - img [ref=f3027e499]
+                        - generic [ref=f3027e500]: Remotehub
+                      - paragraph [ref=f3027e502]: Online community marketplace designed to connect companies with remote professionals. The platform allows companies to post job listings and purchase services, facilitating the process of finding suitable candidates for remote positions and enabling individuals to find appropriate job opportunities. Remotehub primarily targets businesses seeking remote talent and professionals looking for remote work opportunities.
+                      - generic [ref=f3027e506]: +50%
+                      - link [ref=f3027e507]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/remotehub
+                    - generic [ref=f3027e508] [cursor=pointer]:
+                      - generic [ref=f3027e509]:
+                        - figure [ref=f3027e510]:
+                          - img [ref=f3027e511]
+                        - generic [ref=f3027e512]: Midjourney
+                      - paragraph [ref=f3027e514]: Independent research lab that produces a proprietary artificial intelligence program for generating images from textual descriptions. The program allows users to interact with its AI through a Discord bot, which interprets text prompts to create corresponding images, similar to OpenAI's DALL-E and Stable Diffusion. Midjourney primarily targets digital artists, designers, and creative professionals seeking innovative tools for visual content creation.
+                      - generic [ref=f3027e518]: +2000%
+                      - link [ref=f3027e519]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/midjourney
+                    - generic [ref=f3027e520] [cursor=pointer]:
+                      - generic [ref=f3027e521]:
+                        - figure [ref=f3027e522]:
+                          - img [ref=f3027e523]
+                        - generic [ref=f3027e524]: Qualys
+                      - paragraph [ref=f3027e526]: Leading provider of cloud-based security and compliance solutions. The company offers a wide range of services, including vulnerability management, policy compliance, web application scanning, and malware detection, helping organizations identify and manage security risks across their IT infrastructure. Qualys primarily serves businesses and organizations seeking to ensure compliance with regulatory standards and enhance their cybersecurity posture.
+                      - generic [ref=f3027e530]: +70%
+                      - link [ref=f3027e531]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/qualys
+                    - generic [ref=f3027e532] [cursor=pointer]:
+                      - generic [ref=f3027e533]:
+                        - figure [ref=f3027e534]:
+                          - img [ref=f3027e535]
+                        - generic [ref=f3027e536]: Uniphore
+                      - paragraph [ref=f3027e538]: A large B2B AI-native company that focuses on driving business outcomes across multiple industry verticals. Known for its scalable solutions and significant global deployments, it stands out as a prominent player in the enterprise sector. Uniphore primarily targets businesses seeking advanced AI-driven solutions to enhance operational efficiency and customer engagement.
+                      - generic [ref=f3027e542]: +255%
+                      - link [ref=f3027e543]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/uniphore
+                - generic [ref=f3027e545]:
+                  - generic [ref=f3027e547]:
+                    - img [ref=f3027e549]
+                    - generic [ref=f3027e554]: Related Trends
+                  - generic [ref=f3027e557]:
+                    - generic [ref=f3027e558]:
+                      - link "gamma ai ppt +50%" [ref=f3027e559] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20ppt&geo=ALL
+                        - generic [ref=f3027e560]:
+                          - generic [ref=f3027e561]: gamma ai ppt
+                          - generic [ref=f3027e569]: +50%
+                      - link "gamma ai ppt maker +49%" [ref=f3027e570] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20ppt%20maker&geo=ALL
+                        - generic [ref=f3027e571]:
+                          - generic [ref=f3027e572]: gamma ai ppt maker
+                          - generic [ref=f3027e580]: +49%
+                      - link "gamma ai powerpoint +50%" [ref=f3027e581] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20powerpoint&geo=ALL
+                        - generic [ref=f3027e582]:
+                          - generic [ref=f3027e583]: gamma ai powerpoint
+                          - generic [ref=f3027e591]: +50%
+                      - link "gamma ai app +124%" [ref=f3027e592] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20app&geo=ALL
+                        - generic [ref=f3027e593]:
+                          - generic [ref=f3027e594]: gamma ai app
+                          - generic [ref=f3027e602]: +124%
+                      - link "gamma ai presentation maker +235%" [ref=f3027e603] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20presentation%20maker&geo=ALL
+                        - generic [ref=f3027e604]:
+                          - generic [ref=f3027e605]: gamma ai presentation maker
+                          - generic [ref=f3027e613]: +235%
+                      - link "gamma ai ppt generator +236%" [ref=f3027e614] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20ppt%20generator&geo=ALL
+                        - generic [ref=f3027e615]:
+                          - generic [ref=f3027e616]: gamma ai ppt generator
+                          - generic [ref=f3027e624]: +236%
+                      - link "gamma ai use +80%" [ref=f3027e625] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20use&geo=ALL
+                        - generic [ref=f3027e626]:
+                          - generic [ref=f3027e627]: gamma ai use
+                          - generic [ref=f3027e635]: +80%
+                      - link "gamma ai video +23%" [ref=f3027e636] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20video&geo=ALL
+                        - generic [ref=f3027e637]:
+                          - generic [ref=f3027e638]: gamma ai video
+                          - generic [ref=f3027e646]: +23%
+                      - link "gamma ai ppt maker for free +7900%" [ref=f3027e647] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20ppt%20maker%20for%20free&geo=ALL
+                        - generic [ref=f3027e648]:
+                          - generic [ref=f3027e649]: gamma ai ppt maker for free
+                          - generic [ref=f3027e657]: +7900%
+                      - link "gamma ai download +82%" [ref=f3027e658] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20download&geo=ALL
+                        - generic [ref=f3027e659]:
+                          - generic [ref=f3027e660]: gamma ai download
+                          - generic [ref=f3027e668]: +82%
+                      - link "gamma ai google +233%" [ref=f3027e669] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20google&geo=ALL
+                        - generic [ref=f3027e670]:
+                          - generic [ref=f3027e671]: gamma ai google
+                          - generic [ref=f3027e679]: +233%
+                      - link "gamma ai generate ppt +40%" [ref=f3027e680] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20generate%20ppt&geo=ALL
+                        - generic [ref=f3027e681]:
+                          - generic [ref=f3027e682]: gamma ai generate ppt
+                          - generic [ref=f3027e690]: +40%
+                      - link "gamma ai gamma ai +100%" [ref=f3027e691] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20gamma%20ai&geo=ALL
+                        - generic [ref=f3027e692]:
+                          - generic [ref=f3027e693]: gamma ai gamma ai
+                          - generic [ref=f3027e701]: +100%
+                      - link "gamma ai careers +240%" [ref=f3027e702] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=gamma%20ai%20careers&geo=ALL
+                        - generic [ref=f3027e703]:
+                          - generic [ref=f3027e704]: gamma ai careers
+                          - generic [ref=f3027e712]: +240%
+                    - generic [ref=f3027e713]:
+                      - generic [ref=f3027e714]: Page 1 of 9
+                      - generic [ref=f3027e715] [cursor=pointer]:
+                        - generic [ref=f3027e716]: Next
+                        - img [ref=f3027e717]
+              - contentinfo [ref=f3027e719]:
+                - paragraph [ref=f3027e720]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f3026e39]:
+          - list "유용한 링크" [ref=f3026e41]:
+            - listitem [ref=f3026e42]:
+              - link "쿠키 설정" [ref=f3026e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f3026e44]:
+              - link "법률 정보" [ref=f3026e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f3026e46]:
+              - link "문의하기" [ref=f3026e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f3026e48] [cursor=pointer]
+        - contentinfo [ref=f3026e53]:
+          - generic [ref=f3026e54]:
+            - generic [ref=f3026e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f3026e56]
+              - paragraph [ref=f3026e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f3026e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f3026e59]:
+              - generic [ref=f3026e60]:
+                - paragraph [ref=f3026e61]: Semrush
+                - list [ref=f3026e62]:
+                  - listitem [ref=f3026e63]:
+                    - link "Semrush One" [ref=f3026e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f3026e65]:
+                    - link "기능" [ref=f3026e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f3026e67]:
+                    - link "가격" [ref=f3026e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f3026e69]:
+                    - link "Semrush 비교" [ref=f3026e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f3026e71]:
+                    - link "성공사례" [ref=f3026e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f3026e73]:
+                    - link "통계 자료 및 수치" [ref=f3026e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f3026e75]:
+                    - link "제휴 프로그램" [ref=f3026e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f3026e77]:
+                - paragraph [ref=f3026e78]: 추가 도구
+                - list [ref=f3026e79]:
+                  - listitem [ref=f3026e80]:
+                    - link "엔터프라이즈 SEO" [ref=f3026e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3026e82]:
+                    - link "엔터프라이즈 AIO" [ref=f3026e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f3026e84]:
+                    - link "엔터프라이즈 SI" [ref=f3026e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f3026e86]:
+                    - link "Insights24" [ref=f3026e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3026e88]:
+                    - link "Mfour" [ref=f3026e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3026e90]:
+                    - link "App Center" [ref=f3026e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3026e92]:
+                    - link "상위 웹사이트" [ref=f3026e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3026e94]:
+                    - link "무료 도구" [ref=f3026e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f3026e96]:
+                    - link "Sensor" [ref=f3026e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f3026e98]:
+                - paragraph [ref=f3026e99]: 회사
+                - list [ref=f3026e100]:
+                  - listitem [ref=f3026e101]:
+                    - link "회사 정보" [ref=f3026e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f3026e103]:
+                    - link "뉴스" [ref=f3026e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f3026e105]:
+                    - link "지원 가능 직무" [ref=f3026e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f3026e107]:
+                    - link "파트너" [ref=f3026e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f3026e109]:
+                    - link "Semrush Select" [ref=f3026e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f3026e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f3026e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f3026e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f3026e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f3026e115]:
+                    - link "문의하기" [ref=f3026e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f3026e117]:
+                - generic [ref=f3026e118]:
+                  - paragraph [ref=f3026e119]: 지원
+                  - list [ref=f3026e120]:
+                    - listitem [ref=f3026e121]:
+                      - link "지식 베이스" [ref=f3026e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f3026e123]:
+                      - link "아카데미" [ref=f3026e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f3026e125]:
+                      - link "Semrush API" [ref=f3026e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f3026e127]:
+                  - paragraph [ref=f3026e128]: 업계 뉴스
+                  - list [ref=f3026e129]:
+                    - listitem [ref=f3026e130]:
+                      - link "Semrush 블로그" [ref=f3026e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f3026e132]:
+                      - link "웨비나" [ref=f3026e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f3026e134]:
+                      - link "앰배서더 프로그램" [ref=f3026e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f3026e136]:
+              - list [ref=f3026e137]:
+                - listitem [ref=f3026e138]:
+                  - link "Semrush linkedin" [ref=f3026e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f3026e140]:
+                  - link "Semrush instagram" [ref=f3026e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f3026e142]:
+                  - link "Semrush tiktok" [ref=f3026e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f3026e144]:
+                  - link "Semrush youtube" [ref=f3026e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f3026e146]:
+                  - link "Semrush facebook" [ref=f3026e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f3026e148]:
+                  - link "Semrush twitter" [ref=f3026e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f3026e150]:
+                - link "Adobe" [ref=f3026e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f3026e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f3026e154]:
+              - listitem [ref=f3026e155]:
+                - link "개인정보처리방침" [ref=f3026e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f3026e157]:
+                - link "서비스 약관" [ref=f3026e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f3026e159]:
+                - link "쿠키 설정" [ref=f3026e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f3026e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f3026e164]:
+    
+  - button "Open Intercom Messenger" [ref=f3026e165] [cursor=pointer]:
+    - img [ref=f3026e167]
+    - generic:
+      - img

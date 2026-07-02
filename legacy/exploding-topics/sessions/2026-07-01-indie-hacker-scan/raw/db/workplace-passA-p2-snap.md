@@ -1,0 +1,818 @@
+- generic [active] [ref=f1302e1]:
+  - generic [ref=f1302e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1302e4]
+    - generic [ref=f1302e5]:
+      - main [ref=f1302e6]:
+        - generic [ref=f1302e8]:
+          - generic [ref=f1302e10]:
+            - generic [ref=f1302e11]:
+              - link "Go to Semrush home" [ref=f1302e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1302e13]
+              - navigation [ref=f1302e15]:
+                - link "My apps" [ref=f1302e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1302e18]: My apps
+                - link "Store" [ref=f1302e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1302e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1302e22]:
+              - link "Exploding Topics" [ref=f1302e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1302e25]: Exploding Topics
+            - generic [ref=f1302e26]:
+              - link "User manual" [ref=f1302e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1302e28]:
+                  - img
+                  - generic [ref=f1302e29]: User manual
+              - button "Send feedback" [ref=f1302e30] [cursor=pointer]:
+                - generic [ref=f1302e31]:
+                  - img
+                  - generic [ref=f1302e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1302e33] [cursor=pointer]:
+                - img [ref=f1302e35]
+          - iframe [ref=f1302e38]:
+            - generic [ref=f1303e81]:
+              - generic [ref=f1303e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1303e83]:
+                  - link [ref=f1303e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1303e85]
+                  - link "Dashboard" [ref=f1303e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1303e105]
+                    - generic [ref=f1303e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1303e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1303e112]
+                    - generic [ref=f1303e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1303e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1303e123]
+                    - generic [ref=f1303e128]: Trends Database
+                    - img [ref=f1303e129]
+                  - link "TikTok Insights BETA" [ref=f1303e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1303e133]
+                    - generic [ref=f1303e137]: TikTok Insights
+                    - generic [ref=f1303e138]: BETA
+                  - link "Trend Analysis" [ref=f1303e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1303e141]
+                    - generic [ref=f1303e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1303e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1303e148]
+                    - generic [ref=f1303e151]: Trending Startups
+                  - link "Trending Products" [ref=f1303e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1303e154]
+                    - generic [ref=f1303e161]: Trending Products
+                  - link "Meta Trends" [ref=f1303e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1303e164]
+                    - generic [ref=f1303e168]: Meta Trends
+                  - link "Reports Library" [ref=f1303e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1303e171]
+                    - generic [ref=f1303e178]: Reports Library
+                  - link "API Access" [ref=f1303e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1303e181]
+                    - generic [ref=f1303e185]: API Access
+              - generic [ref=f1303e186]:
+                - generic [ref=f1303e187]:
+                  - link "Database" [ref=f1303e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1303e189]: /
+                  - generic [ref=f1303e190]: Workplace
+                - generic [ref=f1303e191]:
+                  - generic [ref=f1303e192]: Workplace Topics
+                  - button "Export Trend Data to CSV" [ref=f1303e194] [cursor=pointer]:
+                    - img [ref=f1303e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1303e199]:
+                  - generic [ref=f1303e200]:
+                    - generic [ref=f1303e201]: Sort By
+                    - generic [ref=f1303e206] [cursor=pointer]:
+                      - generic [ref=f1303e207]: Growth
+                      - img [ref=f1303e208]
+                  - generic [ref=f1303e210]:
+                    - generic [ref=f1303e211]: Timeframe
+                    - generic [ref=f1303e216] [cursor=pointer]:
+                      - generic [ref=f1303e217]: 5 years
+                      - img [ref=f1303e218]
+                  - generic [ref=f1303e220]:
+                    - generic [ref=f1303e221]: Growth
+                    - generic [ref=f1303e226] [cursor=pointer]:
+                      - generic [ref=f1303e227]: exploding
+                      - img [ref=f1303e228]
+                  - generic [ref=f1303e230]:
+                    - generic [ref=f1303e231]: Type
+                    - generic [ref=f1303e236] [cursor=pointer]:
+                      - generic [ref=f1303e237]: brands
+                      - img [ref=f1303e238]
+                  - generic [ref=f1303e240]:
+                    - generic [ref=f1303e241]: Volatility
+                    - generic [ref=f1303e246] [cursor=pointer]:
+                      - generic [ref=f1303e247]: Volatile + Stable
+                      - img [ref=f1303e248]
+                - generic [ref=f1303e251]:
+                  - link "Temus 800 Volume +811% Growth Company specializing in digital transformation, leveraging technology, data, and artificial intelligence to unlock social and economic value. Temus focuses on a holistic approach to catalyze digital capabilities, with an emphasis on environmental and natural capital solutions, differentiating itself by integrating sustainability into its digital strategies. The primary target demographic includes businesses and organizations seeking to enhance their digital capabilities while also prioritizing environmental sustainability. Track Topic" [ref=f1303e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/temus
+                    - link "Temus 800 Volume +811% Growth Company specializing in digital transformation, leveraging technology, data, and artificial intelligence to unlock social and economic value. Temus focuses on a holistic approach to catalyze digital capabilities, with an emphasis on environmental and natural capital solutions, differentiating itself by integrating sustainability into its digital strategies. The primary target demographic includes businesses and organizations seeking to enhance their digital capabilities while also prioritizing environmental sustainability. Track Topic" [ref=f1303e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/temus
+                      - generic [ref=f1303e255]:
+                        - generic [ref=f1303e256]:
+                          - generic [ref=f1303e258]: Temus
+                          - generic [ref=f1303e261]:
+                            - generic [ref=f1303e262]:
+                              - generic [ref=f1303e263]: "800"
+                              - generic [ref=f1303e264]: Volume
+                            - generic [ref=f1303e265]:
+                              - generic [ref=f1303e266]: +811%
+                              - generic [ref=f1303e267]: Growth
+                        - generic [ref=f1303e271]:
+                          - generic [ref=f1303e272]: Company specializing in digital transformation, leveraging technology, data, and artificial intelligence to unlock social and economic value. Temus focuses on a holistic approach to catalyze digital capabilities, with an emphasis on environmental and natural capital solutions, differentiating itself by integrating sustainability into its digital strategies. The primary target demographic includes businesses and organizations seeking to enhance their digital capabilities while also prioritizing environmental sustainability.
+                          - generic [ref=f1303e276]: Track Topic
+                  - link "Notta 201K Volume +800% Growth Tool designed to automatically transcribe and summarize meetings, interviews, or recordings into searchable text. It allows users to upload audio or video files, which are then transcribed within a few minutes, and supports translation of transcriptions into various languages, including Spanish, English, Russian, and German. Notta is particularly useful for professionals and organizations needing efficient and accurate transcription services for documentation and analysis purposes. Track Topic" [ref=f1303e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/notta
+                    - link "Notta 201K Volume +800% Growth Tool designed to automatically transcribe and summarize meetings, interviews, or recordings into searchable text. It allows users to upload audio or video files, which are then transcribed within a few minutes, and supports translation of transcriptions into various languages, including Spanish, English, Russian, and German. Notta is particularly useful for professionals and organizations needing efficient and accurate transcription services for documentation and analysis purposes. Track Topic" [ref=f1303e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/notta
+                      - generic [ref=f1303e280]:
+                        - generic [ref=f1303e281]:
+                          - generic [ref=f1303e283]: Notta
+                          - generic [ref=f1303e286]:
+                            - generic [ref=f1303e287]:
+                              - generic [ref=f1303e288]: 201K
+                              - generic [ref=f1303e289]: Volume
+                            - generic [ref=f1303e290]:
+                              - generic [ref=f1303e291]: +800%
+                              - generic [ref=f1303e292]: Growth
+                        - generic [ref=f1303e296]:
+                          - generic [ref=f1303e297]: Tool designed to automatically transcribe and summarize meetings, interviews, or recordings into searchable text. It allows users to upload audio or video files, which are then transcribed within a few minutes, and supports translation of transcriptions into various languages, including Spanish, English, Russian, and German. Notta is particularly useful for professionals and organizations needing efficient and accurate transcription services for documentation and analysis purposes.
+                          - generic [ref=f1303e301]: Track Topic
+                  - link "SafetyWing 33.1K Volume +757% Growth A company that offers health and insurance products tailored for remote companies and remote workers globally. SafetyWing differentiates itself by providing comprehensive coverage that serves as a replacement for traditional national welfare systems, catering specifically to the needs of the remote workforce. The primary target demographic includes remote workers, digital nomads, and remote-first companies seeking reliable and flexible insurance solutions. Track Topic" [ref=f1303e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/safetywing
+                    - link "SafetyWing 33.1K Volume +757% Growth A company that offers health and insurance products tailored for remote companies and remote workers globally. SafetyWing differentiates itself by providing comprehensive coverage that serves as a replacement for traditional national welfare systems, catering specifically to the needs of the remote workforce. The primary target demographic includes remote workers, digital nomads, and remote-first companies seeking reliable and flexible insurance solutions. Track Topic" [ref=f1303e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/safetywing
+                      - generic [ref=f1303e305]:
+                        - generic [ref=f1303e306]:
+                          - generic [ref=f1303e308]: SafetyWing
+                          - generic [ref=f1303e311]:
+                            - generic [ref=f1303e312]:
+                              - generic [ref=f1303e313]: 33.1K
+                              - generic [ref=f1303e314]: Volume
+                            - generic [ref=f1303e315]:
+                              - generic [ref=f1303e316]: +757%
+                              - generic [ref=f1303e317]: Growth
+                        - generic [ref=f1303e321]:
+                          - generic [ref=f1303e322]: A company that offers health and insurance products tailored for remote companies and remote workers globally. SafetyWing differentiates itself by providing comprehensive coverage that serves as a replacement for traditional national welfare systems, catering specifically to the needs of the remote workforce. The primary target demographic includes remote workers, digital nomads, and remote-first companies seeking reliable and flexible insurance solutions.
+                          - generic [ref=f1303e326]: Track Topic
+                  - link "Raindrop.io 12.1K Volume +733% Growth Versatile bookmarking service that allows users to save and organize various types of content they come across while browsing the internet. The platform offers features such as categorizing bookmarks into collections, adding tags, and using a powerful search function to find saved items quickly, along with collaboration options for sharing collections. It is particularly beneficial for individuals and teams who need an efficient way to manage and access saved content across different devices. Track Topic" [ref=f1303e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/raindropio
+                    - link "Raindrop.io 12.1K Volume +733% Growth Versatile bookmarking service that allows users to save and organize various types of content they come across while browsing the internet. The platform offers features such as categorizing bookmarks into collections, adding tags, and using a powerful search function to find saved items quickly, along with collaboration options for sharing collections. It is particularly beneficial for individuals and teams who need an efficient way to manage and access saved content across different devices. Track Topic" [ref=f1303e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/raindropio
+                      - generic [ref=f1303e330]:
+                        - generic [ref=f1303e331]:
+                          - generic [ref=f1303e333]: Raindrop.io
+                          - generic [ref=f1303e336]:
+                            - generic [ref=f1303e337]:
+                              - generic [ref=f1303e338]: 12.1K
+                              - generic [ref=f1303e339]: Volume
+                            - generic [ref=f1303e340]:
+                              - generic [ref=f1303e341]: +733%
+                              - generic [ref=f1303e342]: Growth
+                        - generic [ref=f1303e346]:
+                          - generic [ref=f1303e347]: Versatile bookmarking service that allows users to save and organize various types of content they come across while browsing the internet. The platform offers features such as categorizing bookmarks into collections, adding tags, and using a powerful search function to find saved items quickly, along with collaboration options for sharing collections. It is particularly beneficial for individuals and teams who need an efficient way to manage and access saved content across different devices.
+                          - generic [ref=f1303e351]: Track Topic
+                  - link "My Digital Office 140 Volume +720% Growth Software company based in Bethesda, Maryland, providing virtual office space for remote teams. They offer free services for small teams without requiring a credit card, differentiating themselves by making it easy for small teams to get started. The primary target demographic includes remote teams and small businesses seeking virtual office solutions. Track Topic" [ref=f1303e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/my-digital-office
+                    - link "My Digital Office 140 Volume +720% Growth Software company based in Bethesda, Maryland, providing virtual office space for remote teams. They offer free services for small teams without requiring a credit card, differentiating themselves by making it easy for small teams to get started. The primary target demographic includes remote teams and small businesses seeking virtual office solutions. Track Topic" [ref=f1303e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/my-digital-office
+                      - generic [ref=f1303e355]:
+                        - generic [ref=f1303e356]:
+                          - generic [ref=f1303e358]: My Digital Office
+                          - generic [ref=f1303e361]:
+                            - generic [ref=f1303e362]:
+                              - generic [ref=f1303e363]: "140"
+                              - generic [ref=f1303e364]: Volume
+                            - generic [ref=f1303e365]:
+                              - generic [ref=f1303e366]: +720%
+                              - generic [ref=f1303e367]: Growth
+                        - generic [ref=f1303e371]:
+                          - generic [ref=f1303e372]: Software company based in Bethesda, Maryland, providing virtual office space for remote teams. They offer free services for small teams without requiring a credit card, differentiating themselves by making it easy for small teams to get started. The primary target demographic includes remote teams and small businesses seeking virtual office solutions.
+                          - generic [ref=f1303e376]: Track Topic
+                  - link "Trusted Health 5.4K Volume +700% Growth Platform that connects healthcare professionals, including nurses and allied health professionals, to over 20,000 personalized travel job opportunities. Trusted Health emphasizes transparency, support, and community engagement, differentiating itself by providing a comprehensive and supportive environment for healthcare workers seeking travel careers. The platform primarily targets healthcare professionals looking for flexible and fulfilling travel job opportunities in the healthcare industry. Track Topic" [ref=f1303e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/trusted-health
+                    - link "Trusted Health 5.4K Volume +700% Growth Platform that connects healthcare professionals, including nurses and allied health professionals, to over 20,000 personalized travel job opportunities. Trusted Health emphasizes transparency, support, and community engagement, differentiating itself by providing a comprehensive and supportive environment for healthcare workers seeking travel careers. The platform primarily targets healthcare professionals looking for flexible and fulfilling travel job opportunities in the healthcare industry. Track Topic" [ref=f1303e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/trusted-health
+                      - generic [ref=f1303e380]:
+                        - generic [ref=f1303e381]:
+                          - generic [ref=f1303e383]: Trusted Health
+                          - generic [ref=f1303e386]:
+                            - generic [ref=f1303e387]:
+                              - generic [ref=f1303e388]: 5.4K
+                              - generic [ref=f1303e389]: Volume
+                            - generic [ref=f1303e390]:
+                              - generic [ref=f1303e391]: +700%
+                              - generic [ref=f1303e392]: Growth
+                        - generic [ref=f1303e396]:
+                          - generic [ref=f1303e397]: Platform that connects healthcare professionals, including nurses and allied health professionals, to over 20,000 personalized travel job opportunities. Trusted Health emphasizes transparency, support, and community engagement, differentiating itself by providing a comprehensive and supportive environment for healthcare workers seeking travel careers. The platform primarily targets healthcare professionals looking for flexible and fulfilling travel job opportunities in the healthcare industry.
+                          - generic [ref=f1303e401]: Track Topic
+                  - link "FlexiSpot 201K Volume +675% Growth Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments. Track Topic" [ref=f1303e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/flexispot
+                    - link "FlexiSpot 201K Volume +675% Growth Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments. Track Topic" [ref=f1303e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/flexispot
+                      - generic [ref=f1303e405]:
+                        - generic [ref=f1303e406]:
+                          - generic [ref=f1303e408]: FlexiSpot
+                          - generic [ref=f1303e411]:
+                            - generic [ref=f1303e412]:
+                              - generic [ref=f1303e413]: 201K
+                              - generic [ref=f1303e414]: Volume
+                            - generic [ref=f1303e415]:
+                              - generic [ref=f1303e416]: +675%
+                              - generic [ref=f1303e417]: Growth
+                        - generic [ref=f1303e421]:
+                          - generic [ref=f1303e422]: Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments.
+                          - generic [ref=f1303e426]: Track Topic
+                  - link "We work remotely 246K Volume +658% Growth Online platform that specializes in listing remote job opportunities, connecting employers with potential employees seeking remote work. It features a wide range of job categories, including web development, software engineering, customer support, and marketing, distinguished by its user-friendly interface and extensive listings. The platform is a popular resource for companies seeking to hire remote workers and individuals looking for remote job opportunities. Track Topic" [ref=f1303e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/we-work-remotely
+                    - link "We work remotely 246K Volume +658% Growth Online platform that specializes in listing remote job opportunities, connecting employers with potential employees seeking remote work. It features a wide range of job categories, including web development, software engineering, customer support, and marketing, distinguished by its user-friendly interface and extensive listings. The platform is a popular resource for companies seeking to hire remote workers and individuals looking for remote job opportunities. Track Topic" [ref=f1303e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/we-work-remotely
+                      - generic [ref=f1303e430]:
+                        - generic [ref=f1303e431]:
+                          - generic [ref=f1303e433]: We work remotely
+                          - generic [ref=f1303e436]:
+                            - generic [ref=f1303e437]:
+                              - generic [ref=f1303e438]: 246K
+                              - generic [ref=f1303e439]: Volume
+                            - generic [ref=f1303e440]:
+                              - generic [ref=f1303e441]: +658%
+                              - generic [ref=f1303e442]: Growth
+                        - generic [ref=f1303e446]:
+                          - generic [ref=f1303e447]: Online platform that specializes in listing remote job opportunities, connecting employers with potential employees seeking remote work. It features a wide range of job categories, including web development, software engineering, customer support, and marketing, distinguished by its user-friendly interface and extensive listings. The platform is a popular resource for companies seeking to hire remote workers and individuals looking for remote job opportunities.
+                          - generic [ref=f1303e451]: Track Topic
+                  - link "figjam 110K Volume +657% Growth Web-based design tool by Figma that enables teams to collaborate in real time, facilitating brainstorming, designing, and building together. FigJam differentiates itself by offering an intuitive interface and seamless integration with other Figma products, enhancing the collaborative design process. It is primarily targeted at design teams, project managers, and creative professionals seeking efficient and interactive collaboration tools. Track Topic" [ref=f1303e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/figjam
+                    - link "figjam 110K Volume +657% Growth Web-based design tool by Figma that enables teams to collaborate in real time, facilitating brainstorming, designing, and building together. FigJam differentiates itself by offering an intuitive interface and seamless integration with other Figma products, enhancing the collaborative design process. It is primarily targeted at design teams, project managers, and creative professionals seeking efficient and interactive collaboration tools. Track Topic" [ref=f1303e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/figjam
+                      - generic [ref=f1303e455]:
+                        - generic [ref=f1303e456]:
+                          - generic [ref=f1303e458]: figjam
+                          - generic [ref=f1303e461]:
+                            - generic [ref=f1303e462]:
+                              - generic [ref=f1303e463]: 110K
+                              - generic [ref=f1303e464]: Volume
+                            - generic [ref=f1303e465]:
+                              - generic [ref=f1303e466]: +657%
+                              - generic [ref=f1303e467]: Growth
+                        - generic [ref=f1303e471]:
+                          - generic [ref=f1303e472]: Web-based design tool by Figma that enables teams to collaborate in real time, facilitating brainstorming, designing, and building together. FigJam differentiates itself by offering an intuitive interface and seamless integration with other Figma products, enhancing the collaborative design process. It is primarily targeted at design teams, project managers, and creative professionals seeking efficient and interactive collaboration tools.
+                          - generic [ref=f1303e476]: Track Topic
+                  - link "Habyt 12.1K Volume +638% Growth Flexible housing solution offering private and shared apartments in over 25 cities globally. Habyt differentiates itself by providing fully furnished, ready-to-move-in living spaces with flexible lease terms, catering to the needs of modern urban dwellers. It primarily targets young professionals, digital nomads, and expatriates seeking convenient and flexible living arrangements. Track Topic" [ref=f1303e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/habyt
+                    - link "Habyt 12.1K Volume +638% Growth Flexible housing solution offering private and shared apartments in over 25 cities globally. Habyt differentiates itself by providing fully furnished, ready-to-move-in living spaces with flexible lease terms, catering to the needs of modern urban dwellers. It primarily targets young professionals, digital nomads, and expatriates seeking convenient and flexible living arrangements. Track Topic" [ref=f1303e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/habyt
+                      - generic [ref=f1303e480]:
+                        - generic [ref=f1303e481]:
+                          - generic [ref=f1303e483]: Habyt
+                          - generic [ref=f1303e486]:
+                            - generic [ref=f1303e487]:
+                              - generic [ref=f1303e488]: 12.1K
+                              - generic [ref=f1303e489]: Volume
+                            - generic [ref=f1303e490]:
+                              - generic [ref=f1303e491]: +638%
+                              - generic [ref=f1303e492]: Growth
+                        - generic [ref=f1303e496]:
+                          - generic [ref=f1303e497]: Flexible housing solution offering private and shared apartments in over 25 cities globally. Habyt differentiates itself by providing fully furnished, ready-to-move-in living spaces with flexible lease terms, catering to the needs of modern urban dwellers. It primarily targets young professionals, digital nomads, and expatriates seeking convenient and flexible living arrangements.
+                          - generic [ref=f1303e501]: Track Topic
+                  - link "Pie insurance 8.1K Volume +571% Growth An insurance company specializing in providing workers' compensation insurance directly to small businesses. Pie Insurance differentiates itself by simplifying the process of obtaining a workers' compensation quote, making it faster and more user-friendly compared to traditional methods, and also partners with various insurance agencies to offer coverage. The primary target demographic for Pie Insurance includes small business owners seeking efficient and straightforward workers' compensation insurance solutions. Track Topic" [ref=f1303e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pie-insurance
+                    - link "Pie insurance 8.1K Volume +571% Growth An insurance company specializing in providing workers' compensation insurance directly to small businesses. Pie Insurance differentiates itself by simplifying the process of obtaining a workers' compensation quote, making it faster and more user-friendly compared to traditional methods, and also partners with various insurance agencies to offer coverage. The primary target demographic for Pie Insurance includes small business owners seeking efficient and straightforward workers' compensation insurance solutions. Track Topic" [ref=f1303e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pie-insurance
+                      - generic [ref=f1303e505]:
+                        - generic [ref=f1303e506]:
+                          - generic [ref=f1303e508]: Pie insurance
+                          - generic [ref=f1303e511]:
+                            - generic [ref=f1303e512]:
+                              - generic [ref=f1303e513]: 8.1K
+                              - generic [ref=f1303e514]: Volume
+                            - generic [ref=f1303e515]:
+                              - generic [ref=f1303e516]: +571%
+                              - generic [ref=f1303e517]: Growth
+                        - generic [ref=f1303e521]:
+                          - generic [ref=f1303e522]: An insurance company specializing in providing workers' compensation insurance directly to small businesses. Pie Insurance differentiates itself by simplifying the process of obtaining a workers' compensation quote, making it faster and more user-friendly compared to traditional methods, and also partners with various insurance agencies to offer coverage. The primary target demographic for Pie Insurance includes small business owners seeking efficient and straightforward workers' compensation insurance solutions.
+                          - generic [ref=f1303e526]: Track Topic
+                  - link "ClickHouse 110K Volume +560% Growth High-performance, column-oriented SQL database management system (DBMS) designed for online analytical processing (OLAP). Known for its speed and efficiency in handling large volumes of data, it is suitable for real-time analytics and complex analytical queries, differentiating itself with fast query performance. ClickHouse is widely used by businesses and organizations that require robust data processing capabilities for critical dashboards, A/B testing, and machine learning signal generation. Track Topic" [ref=f1303e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clickhouse
+                    - link "ClickHouse 110K Volume +560% Growth High-performance, column-oriented SQL database management system (DBMS) designed for online analytical processing (OLAP). Known for its speed and efficiency in handling large volumes of data, it is suitable for real-time analytics and complex analytical queries, differentiating itself with fast query performance. ClickHouse is widely used by businesses and organizations that require robust data processing capabilities for critical dashboards, A/B testing, and machine learning signal generation. Track Topic" [ref=f1303e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clickhouse
+                      - generic [ref=f1303e530]:
+                        - generic [ref=f1303e531]:
+                          - generic [ref=f1303e533]: ClickHouse
+                          - generic [ref=f1303e536]:
+                            - generic [ref=f1303e537]:
+                              - generic [ref=f1303e538]: 110K
+                              - generic [ref=f1303e539]: Volume
+                            - generic [ref=f1303e540]:
+                              - generic [ref=f1303e541]: +560%
+                              - generic [ref=f1303e542]: Growth
+                        - generic [ref=f1303e546]:
+                          - generic [ref=f1303e547]: High-performance, column-oriented SQL database management system (DBMS) designed for online analytical processing (OLAP). Known for its speed and efficiency in handling large volumes of data, it is suitable for real-time analytics and complex analytical queries, differentiating itself with fast query performance. ClickHouse is widely used by businesses and organizations that require robust data processing capabilities for critical dashboards, A/B testing, and machine learning signal generation.
+                          - generic [ref=f1303e551]: Track Topic
+                  - link "Openphone 60 Volume +557% Growth Modern business phone system offering powerful calling, messaging, and a lightweight CRM. It allows users to share a phone number with teammates and provides features like automatic call recording, voicemail transcription, and unified views of interactions, differentiating it from traditional phone systems. OpenPhone is targeted at businesses and teams seeking an efficient and integrated communication solution across multiple platforms. Track Topic" [ref=f1303e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/openphone
+                    - link "Openphone 60 Volume +557% Growth Modern business phone system offering powerful calling, messaging, and a lightweight CRM. It allows users to share a phone number with teammates and provides features like automatic call recording, voicemail transcription, and unified views of interactions, differentiating it from traditional phone systems. OpenPhone is targeted at businesses and teams seeking an efficient and integrated communication solution across multiple platforms. Track Topic" [ref=f1303e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/openphone
+                      - generic [ref=f1303e555]:
+                        - generic [ref=f1303e556]:
+                          - generic [ref=f1303e558]: Openphone
+                          - generic [ref=f1303e561]:
+                            - generic [ref=f1303e562]:
+                              - generic [ref=f1303e563]: "60"
+                              - generic [ref=f1303e564]: Volume
+                            - generic [ref=f1303e565]:
+                              - generic [ref=f1303e566]: +557%
+                              - generic [ref=f1303e567]: Growth
+                        - generic [ref=f1303e571]:
+                          - generic [ref=f1303e572]: Modern business phone system offering powerful calling, messaging, and a lightweight CRM. It allows users to share a phone number with teammates and provides features like automatic call recording, voicemail transcription, and unified views of interactions, differentiating it from traditional phone systems. OpenPhone is targeted at businesses and teams seeking an efficient and integrated communication solution across multiple platforms.
+                          - generic [ref=f1303e576]: Track Topic
+                  - link "Moveworks 18.1K Volume +533% Growth Technology company focused on enhancing employee experience through advanced artificial intelligence solutions. Moveworks differentiates itself by offering a user-friendly interface for self-service, allowing support personnel to concentrate on more impactful tasks. The primary target demographic includes enterprises seeking to improve internal support efficiency and employee satisfaction. Track Topic" [ref=f1303e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/moveworks
+                    - link "Moveworks 18.1K Volume +533% Growth Technology company focused on enhancing employee experience through advanced artificial intelligence solutions. Moveworks differentiates itself by offering a user-friendly interface for self-service, allowing support personnel to concentrate on more impactful tasks. The primary target demographic includes enterprises seeking to improve internal support efficiency and employee satisfaction. Track Topic" [ref=f1303e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/moveworks
+                      - generic [ref=f1303e580]:
+                        - generic [ref=f1303e581]:
+                          - generic [ref=f1303e583]: Moveworks
+                          - generic [ref=f1303e586]:
+                            - generic [ref=f1303e587]:
+                              - generic [ref=f1303e588]: 18.1K
+                              - generic [ref=f1303e589]: Volume
+                            - generic [ref=f1303e590]:
+                              - generic [ref=f1303e591]: +533%
+                              - generic [ref=f1303e592]: Growth
+                        - generic [ref=f1303e596]:
+                          - generic [ref=f1303e597]: Technology company focused on enhancing employee experience through advanced artificial intelligence solutions. Moveworks differentiates itself by offering a user-friendly interface for self-service, allowing support personnel to concentrate on more impactful tasks. The primary target demographic includes enterprises seeking to improve internal support efficiency and employee satisfaction.
+                          - generic [ref=f1303e601]: Track Topic
+                  - link "Sunsama 22.2K Volume +533% Growth Daily planning application that integrates with various work tools to streamline task management. It enhances productivity by allowing users to manually add tasks or drag and drop them from connected apps like Google Calendar, Gmail, Outlook Calendar, ClickUp, Notion, Asana, GitHub, Todoist, and Slack. Sunsama is ideal for professionals and teams looking to efficiently organize their daily tasks and improve workflow management. Track Topic" [ref=f1303e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sunsama
+                    - link "Sunsama 22.2K Volume +533% Growth Daily planning application that integrates with various work tools to streamline task management. It enhances productivity by allowing users to manually add tasks or drag and drop them from connected apps like Google Calendar, Gmail, Outlook Calendar, ClickUp, Notion, Asana, GitHub, Todoist, and Slack. Sunsama is ideal for professionals and teams looking to efficiently organize their daily tasks and improve workflow management. Track Topic" [ref=f1303e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sunsama
+                      - generic [ref=f1303e605]:
+                        - generic [ref=f1303e606]:
+                          - generic [ref=f1303e608]: Sunsama
+                          - generic [ref=f1303e611]:
+                            - generic [ref=f1303e612]:
+                              - generic [ref=f1303e613]: 22.2K
+                              - generic [ref=f1303e614]: Volume
+                            - generic [ref=f1303e615]:
+                              - generic [ref=f1303e616]: +533%
+                              - generic [ref=f1303e617]: Growth
+                        - generic [ref=f1303e621]:
+                          - generic [ref=f1303e622]: Daily planning application that integrates with various work tools to streamline task management. It enhances productivity by allowing users to manually add tasks or drag and drop them from connected apps like Google Calendar, Gmail, Outlook Calendar, ClickUp, Notion, Asana, GitHub, Todoist, and Slack. Sunsama is ideal for professionals and teams looking to efficiently organize their daily tasks and improve workflow management.
+                          - generic [ref=f1303e626]: Track Topic
+                  - link "Awardco 27.1K Volume +515% Growth Awardco is a software company that provides a SaaS employee recognition and engagement solution in collaboration with Amazon Business. The platform aims to enhance the modern employee experience by offering tools for motivation, recognition, and engagement without markups, including custom service awards and spot recognition. Awardco primarily targets businesses looking to improve employee satisfaction and retention through effective recognition programs. Track Topic" [ref=f1303e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/awardco
+                    - link "Awardco 27.1K Volume +515% Growth Awardco is a software company that provides a SaaS employee recognition and engagement solution in collaboration with Amazon Business. The platform aims to enhance the modern employee experience by offering tools for motivation, recognition, and engagement without markups, including custom service awards and spot recognition. Awardco primarily targets businesses looking to improve employee satisfaction and retention through effective recognition programs. Track Topic" [ref=f1303e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/awardco
+                      - generic [ref=f1303e630]:
+                        - generic [ref=f1303e631]:
+                          - generic [ref=f1303e633]: Awardco
+                          - generic [ref=f1303e636]:
+                            - generic [ref=f1303e637]:
+                              - generic [ref=f1303e638]: 27.1K
+                              - generic [ref=f1303e639]: Volume
+                            - generic [ref=f1303e640]:
+                              - generic [ref=f1303e641]: +515%
+                              - generic [ref=f1303e642]: Growth
+                        - generic [ref=f1303e646]:
+                          - generic [ref=f1303e647]: Awardco is a software company that provides a SaaS employee recognition and engagement solution in collaboration with Amazon Business. The platform aims to enhance the modern employee experience by offering tools for motivation, recognition, and engagement without markups, including custom service awards and spot recognition. Awardco primarily targets businesses looking to improve employee satisfaction and retention through effective recognition programs.
+                          - generic [ref=f1303e651]: Track Topic
+                  - link "Remote.co 110K Volume +514% Growth Resource platform for companies that view remote work as an opportunity. It provides expert insights, best practices, and valuable support for organizations that are exploring or already embracing remote work, helping them optimize their remote work strategies and operations. Remote.co primarily targets businesses and HR professionals looking to implement or improve remote work policies and practices. Track Topic" [ref=f1303e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/remoteco-1
+                    - link "Remote.co 110K Volume +514% Growth Resource platform for companies that view remote work as an opportunity. It provides expert insights, best practices, and valuable support for organizations that are exploring or already embracing remote work, helping them optimize their remote work strategies and operations. Remote.co primarily targets businesses and HR professionals looking to implement or improve remote work policies and practices. Track Topic" [ref=f1303e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/remoteco-1
+                      - generic [ref=f1303e655]:
+                        - generic [ref=f1303e656]:
+                          - generic [ref=f1303e658]: Remote.co
+                          - generic [ref=f1303e661]:
+                            - generic [ref=f1303e662]:
+                              - generic [ref=f1303e663]: 110K
+                              - generic [ref=f1303e664]: Volume
+                            - generic [ref=f1303e665]:
+                              - generic [ref=f1303e666]: +514%
+                              - generic [ref=f1303e667]: Growth
+                        - generic [ref=f1303e671]:
+                          - generic [ref=f1303e672]: Resource platform for companies that view remote work as an opportunity. It provides expert insights, best practices, and valuable support for organizations that are exploring or already embracing remote work, helping them optimize their remote work strategies and operations. Remote.co primarily targets businesses and HR professionals looking to implement or improve remote work policies and practices.
+                          - generic [ref=f1303e676]: Track Topic
+                  - link "huanuo 6.6K Volume +514% Growth Huanuo is a company that specializes in ergonomic solutions designed to improve comfort and productivity in the workplace. Their product range includes monitor mounts, standing desks, laptop stands, and other accessories aimed at enhancing posture and reducing strain during prolonged computer use Track Topic" [ref=f1303e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/huanuo
+                    - link "huanuo 6.6K Volume +514% Growth Huanuo is a company that specializes in ergonomic solutions designed to improve comfort and productivity in the workplace. Their product range includes monitor mounts, standing desks, laptop stands, and other accessories aimed at enhancing posture and reducing strain during prolonged computer use Track Topic" [ref=f1303e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/huanuo
+                      - generic [ref=f1303e680]:
+                        - generic [ref=f1303e681]:
+                          - generic [ref=f1303e683]: huanuo
+                          - generic [ref=f1303e686]:
+                            - generic [ref=f1303e687]:
+                              - generic [ref=f1303e688]: 6.6K
+                              - generic [ref=f1303e689]: Volume
+                            - generic [ref=f1303e690]:
+                              - generic [ref=f1303e691]: +514%
+                              - generic [ref=f1303e692]: Growth
+                        - generic [ref=f1303e696]:
+                          - generic [ref=f1303e697]: Huanuo is a company that specializes in ergonomic solutions designed to improve comfort and productivity in the workplace. Their product range includes monitor mounts, standing desks, laptop stands, and other accessories aimed at enhancing posture and reducing strain during prolonged computer use
+                          - generic [ref=f1303e701]: Track Topic
+                  - link "zenscreen 3.6K Volume +500% Growth ZenScreen is a line of portable monitors designed to boost productivity and enable entertainment while on the go. These monitors are compact, versatile, and easy to set up, making them ideal for both professional and personal use. ZenScreen primarily targets mobile professionals, digital nomads, and anyone needing an additional screen for enhanced productivity and convenience. Track Topic" [ref=f1303e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zenscreen
+                    - link "zenscreen 3.6K Volume +500% Growth ZenScreen is a line of portable monitors designed to boost productivity and enable entertainment while on the go. These monitors are compact, versatile, and easy to set up, making them ideal for both professional and personal use. ZenScreen primarily targets mobile professionals, digital nomads, and anyone needing an additional screen for enhanced productivity and convenience. Track Topic" [ref=f1303e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zenscreen
+                      - generic [ref=f1303e705]:
+                        - generic [ref=f1303e706]:
+                          - generic [ref=f1303e708]: zenscreen
+                          - generic [ref=f1303e711]:
+                            - generic [ref=f1303e712]:
+                              - generic [ref=f1303e713]: 3.6K
+                              - generic [ref=f1303e714]: Volume
+                            - generic [ref=f1303e715]:
+                              - generic [ref=f1303e716]: +500%
+                              - generic [ref=f1303e717]: Growth
+                        - generic [ref=f1303e721]:
+                          - generic [ref=f1303e722]: ZenScreen is a line of portable monitors designed to boost productivity and enable entertainment while on the go. These monitors are compact, versatile, and easy to set up, making them ideal for both professional and personal use. ZenScreen primarily targets mobile professionals, digital nomads, and anyone needing an additional screen for enhanced productivity and convenience.
+                          - generic [ref=f1303e726]: Track Topic
+                  - link "Mango display 8.1K Volume +475% Growth This modern digital calendar display integrates with major calendar services to provide a comprehensive view of upcoming events. It offers flexibility by allowing users to choose between list, weekly, or monthly calendar views, enhancing organization and time management. The Mango Display is particularly beneficial for busy families and individuals seeking an efficient way to manage their schedules. Track Topic" [ref=f1303e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mango-display-kuAZzYcg
+                    - link "Mango display 8.1K Volume +475% Growth This modern digital calendar display integrates with major calendar services to provide a comprehensive view of upcoming events. It offers flexibility by allowing users to choose between list, weekly, or monthly calendar views, enhancing organization and time management. The Mango Display is particularly beneficial for busy families and individuals seeking an efficient way to manage their schedules. Track Topic" [ref=f1303e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mango-display-kuAZzYcg
+                      - generic [ref=f1303e730]:
+                        - generic [ref=f1303e731]:
+                          - generic [ref=f1303e733]: Mango display
+                          - generic [ref=f1303e736]:
+                            - generic [ref=f1303e737]:
+                              - generic [ref=f1303e738]: 8.1K
+                              - generic [ref=f1303e739]: Volume
+                            - generic [ref=f1303e740]:
+                              - generic [ref=f1303e741]: +475%
+                              - generic [ref=f1303e742]: Growth
+                        - generic [ref=f1303e746]:
+                          - generic [ref=f1303e747]: This modern digital calendar display integrates with major calendar services to provide a comprehensive view of upcoming events. It offers flexibility by allowing users to choose between list, weekly, or monthly calendar views, enhancing organization and time management. The Mango Display is particularly beneficial for busy families and individuals seeking an efficient way to manage their schedules.
+                          - generic [ref=f1303e751]: Track Topic
+                  - link "Next Insurance 110K Volume +467% Growth Insurance provider offering flexible and instant coverage tailored for small businesses and self-employed individuals. It differentiates itself by providing various types of business insurance, including general liability, professional liability, commercial auto, and workers' compensation, through an easy-to-use digital platform. The primary target demographic includes small business owners and self-employed professionals seeking quick and customizable insurance solutions. Track Topic" [ref=f1303e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/next-insurance
+                    - link "Next Insurance 110K Volume +467% Growth Insurance provider offering flexible and instant coverage tailored for small businesses and self-employed individuals. It differentiates itself by providing various types of business insurance, including general liability, professional liability, commercial auto, and workers' compensation, through an easy-to-use digital platform. The primary target demographic includes small business owners and self-employed professionals seeking quick and customizable insurance solutions. Track Topic" [ref=f1303e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/next-insurance
+                      - generic [ref=f1303e755]:
+                        - generic [ref=f1303e756]:
+                          - generic [ref=f1303e758]: Next Insurance
+                          - generic [ref=f1303e761]:
+                            - generic [ref=f1303e762]:
+                              - generic [ref=f1303e763]: 110K
+                              - generic [ref=f1303e764]: Volume
+                            - generic [ref=f1303e765]:
+                              - generic [ref=f1303e766]: +467%
+                              - generic [ref=f1303e767]: Growth
+                        - generic [ref=f1303e771]:
+                          - generic [ref=f1303e772]: Insurance provider offering flexible and instant coverage tailored for small businesses and self-employed individuals. It differentiates itself by providing various types of business insurance, including general liability, professional liability, commercial auto, and workers' compensation, through an easy-to-use digital platform. The primary target demographic includes small business owners and self-employed professionals seeking quick and customizable insurance solutions.
+                          - generic [ref=f1303e776]: Track Topic
+                  - link "Alignment Health Plan 22.2K Volume +458% Growth Health care company founded in 2003, focusing on a senior-first approach to health care. It differentiates itself by offering personalized care and advanced technology to improve health outcomes for seniors. The primary target demographic is senior citizens seeking comprehensive and tailored health care solutions. Track Topic" [ref=f1303e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/alignment-health-plan
+                    - link "Alignment Health Plan 22.2K Volume +458% Growth Health care company founded in 2003, focusing on a senior-first approach to health care. It differentiates itself by offering personalized care and advanced technology to improve health outcomes for seniors. The primary target demographic is senior citizens seeking comprehensive and tailored health care solutions. Track Topic" [ref=f1303e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/alignment-health-plan
+                      - generic [ref=f1303e780]:
+                        - generic [ref=f1303e781]:
+                          - generic [ref=f1303e783]: Alignment Health Plan
+                          - generic [ref=f1303e786]:
+                            - generic [ref=f1303e787]:
+                              - generic [ref=f1303e788]: 22.2K
+                              - generic [ref=f1303e789]: Volume
+                            - generic [ref=f1303e790]:
+                              - generic [ref=f1303e791]: +458%
+                              - generic [ref=f1303e792]: Growth
+                        - generic [ref=f1303e796]:
+                          - generic [ref=f1303e797]: Health care company founded in 2003, focusing on a senior-first approach to health care. It differentiates itself by offering personalized care and advanced technology to improve health outcomes for seniors. The primary target demographic is senior citizens seeking comprehensive and tailored health care solutions.
+                          - generic [ref=f1303e801]: Track Topic
+                  - link "Lawvu 4.4K Volume +438% Growth Software company that offers a comprehensive legal operations platform designed to integrate various elements of legal work into a single system. Lawvu's platform includes features such as customizable intake forms, contract management, invoicing, Outlook integration, and detailed reports and analytics, which streamline the management of legal departments. The primary users of Lawvu are law firms and corporate legal departments seeking to enhance efficiency and organization in their legal operations. Track Topic" [ref=f1303e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lawvu
+                    - link "Lawvu 4.4K Volume +438% Growth Software company that offers a comprehensive legal operations platform designed to integrate various elements of legal work into a single system. Lawvu's platform includes features such as customizable intake forms, contract management, invoicing, Outlook integration, and detailed reports and analytics, which streamline the management of legal departments. The primary users of Lawvu are law firms and corporate legal departments seeking to enhance efficiency and organization in their legal operations. Track Topic" [ref=f1303e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lawvu
+                      - generic [ref=f1303e805]:
+                        - generic [ref=f1303e806]:
+                          - generic [ref=f1303e808]: Lawvu
+                          - generic [ref=f1303e811]:
+                            - generic [ref=f1303e812]:
+                              - generic [ref=f1303e813]: 4.4K
+                              - generic [ref=f1303e814]: Volume
+                            - generic [ref=f1303e815]:
+                              - generic [ref=f1303e816]: +438%
+                              - generic [ref=f1303e817]: Growth
+                        - generic [ref=f1303e821]:
+                          - generic [ref=f1303e822]: Software company that offers a comprehensive legal operations platform designed to integrate various elements of legal work into a single system. Lawvu's platform includes features such as customizable intake forms, contract management, invoicing, Outlook integration, and detailed reports and analytics, which streamline the management of legal departments. The primary users of Lawvu are law firms and corporate legal departments seeking to enhance efficiency and organization in their legal operations.
+                          - generic [ref=f1303e826]: Track Topic
+                  - link "co-living 22.2K Volume +418% Growth Coliving.com operates a coliving marketplace that helps connect hosts and tenants. The platform charges a commission to hosts when a tenant is successfully placed through it, typically ranging from 5-10% of the lease value depending on its length. Coliving.com is privately held, but the specific details about its registration location are not readily available from the sources reviewed. For further details, checking directly on their official website or contacting their support might be necessary. Track Topic" [ref=f1303e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/co-living
+                    - link "co-living 22.2K Volume +418% Growth Coliving.com operates a coliving marketplace that helps connect hosts and tenants. The platform charges a commission to hosts when a tenant is successfully placed through it, typically ranging from 5-10% of the lease value depending on its length. Coliving.com is privately held, but the specific details about its registration location are not readily available from the sources reviewed. For further details, checking directly on their official website or contacting their support might be necessary. Track Topic" [ref=f1303e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/co-living
+                      - generic [ref=f1303e830]:
+                        - generic [ref=f1303e831]:
+                          - generic [ref=f1303e833]: co-living
+                          - generic [ref=f1303e836]:
+                            - generic [ref=f1303e837]:
+                              - generic [ref=f1303e838]: 22.2K
+                              - generic [ref=f1303e839]: Volume
+                            - generic [ref=f1303e840]:
+                              - generic [ref=f1303e841]: +418%
+                              - generic [ref=f1303e842]: Growth
+                        - generic [ref=f1303e846]:
+                          - generic [ref=f1303e847]: Coliving.com operates a coliving marketplace that helps connect hosts and tenants. The platform charges a commission to hosts when a tenant is successfully placed through it, typically ranging from 5-10% of the lease value depending on its length. Coliving.com is privately held, but the specific details about its registration location are not readily available from the sources reviewed. For further details, checking directly on their official website or contacting their support might be necessary.
+                          - generic [ref=f1303e851]: Track Topic
+                  - link "Build Ops 2.9K Volume +400% Growth BuildOps is an operations platform designed specifically for commercial specialty contractors, providing tools for managing field service, projects, scheduling, and asset tracking. It differentiates itself by offering an end-to-end workflow system tailored to the needs of mechanical, electrical, and plumbing contractors, integrating field and office operations in a single solution. Its target audience includes commercial contractors and service organizations seeking streamlined operations and improved coordination between field technicians and office staff. Track Topic" [ref=f1303e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/build-ops
+                    - link "Build Ops 2.9K Volume +400% Growth BuildOps is an operations platform designed specifically for commercial specialty contractors, providing tools for managing field service, projects, scheduling, and asset tracking. It differentiates itself by offering an end-to-end workflow system tailored to the needs of mechanical, electrical, and plumbing contractors, integrating field and office operations in a single solution. Its target audience includes commercial contractors and service organizations seeking streamlined operations and improved coordination between field technicians and office staff. Track Topic" [ref=f1303e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/build-ops
+                      - generic [ref=f1303e855]:
+                        - generic [ref=f1303e856]:
+                          - generic [ref=f1303e858]: Build Ops
+                          - generic [ref=f1303e861]:
+                            - generic [ref=f1303e862]:
+                              - generic [ref=f1303e863]: 2.9K
+                              - generic [ref=f1303e864]: Volume
+                            - generic [ref=f1303e865]:
+                              - generic [ref=f1303e866]: +400%
+                              - generic [ref=f1303e867]: Growth
+                        - generic [ref=f1303e871]:
+                          - generic [ref=f1303e872]: BuildOps is an operations platform designed specifically for commercial specialty contractors, providing tools for managing field service, projects, scheduling, and asset tracking. It differentiates itself by offering an end-to-end workflow system tailored to the needs of mechanical, electrical, and plumbing contractors, integrating field and office operations in a single solution. Its target audience includes commercial contractors and service organizations seeking streamlined operations and improved coordination between field technicians and office staff.
+                          - generic [ref=f1303e876]: Track Topic
+                  - link "Obsidian md 18.1K Volume +400% Growth Note-taking and knowledge management application that allows users to create a network of linked notes. It uses Markdown for formatting and supports plugins and themes for extensive customization, helping users organize and visualize their thoughts and ideas effectively. Obsidian is particularly beneficial for individuals and professionals who need a robust tool for managing complex information and enhancing productivity. Track Topic" [ref=f1303e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/obsidian-md
+                    - link "Obsidian md 18.1K Volume +400% Growth Note-taking and knowledge management application that allows users to create a network of linked notes. It uses Markdown for formatting and supports plugins and themes for extensive customization, helping users organize and visualize their thoughts and ideas effectively. Obsidian is particularly beneficial for individuals and professionals who need a robust tool for managing complex information and enhancing productivity. Track Topic" [ref=f1303e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/obsidian-md
+                      - generic [ref=f1303e880]:
+                        - generic [ref=f1303e881]:
+                          - generic [ref=f1303e883]: Obsidian md
+                          - generic [ref=f1303e886]:
+                            - generic [ref=f1303e887]:
+                              - generic [ref=f1303e888]: 18.1K
+                              - generic [ref=f1303e889]: Volume
+                            - generic [ref=f1303e890]:
+                              - generic [ref=f1303e891]: +400%
+                              - generic [ref=f1303e892]: Growth
+                        - generic [ref=f1303e896]:
+                          - generic [ref=f1303e897]: Note-taking and knowledge management application that allows users to create a network of linked notes. It uses Markdown for formatting and supports plugins and themes for extensive customization, helping users organize and visualize their thoughts and ideas effectively. Obsidian is particularly beneficial for individuals and professionals who need a robust tool for managing complex information and enhancing productivity.
+                          - generic [ref=f1303e901]: Track Topic
+                  - link "Payactiv 110K Volume +400% Growth Financial wellness platform that provides employees with on-demand access to their earned but unpaid wages. Payactiv differentiates itself by offering a comprehensive suite of financial services, including savings tools, bill payment options, and financial counseling, which help improve employee financial health and reduce financial stress. The platform primarily targets businesses looking to enhance employee satisfaction and retention by offering financial wellness benefits. Track Topic" [ref=f1303e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/payactiv
+                    - link "Payactiv 110K Volume +400% Growth Financial wellness platform that provides employees with on-demand access to their earned but unpaid wages. Payactiv differentiates itself by offering a comprehensive suite of financial services, including savings tools, bill payment options, and financial counseling, which help improve employee financial health and reduce financial stress. The platform primarily targets businesses looking to enhance employee satisfaction and retention by offering financial wellness benefits. Track Topic" [ref=f1303e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/payactiv
+                      - generic [ref=f1303e905]:
+                        - generic [ref=f1303e906]:
+                          - generic [ref=f1303e908]: Payactiv
+                          - generic [ref=f1303e911]:
+                            - generic [ref=f1303e912]:
+                              - generic [ref=f1303e913]: 110K
+                              - generic [ref=f1303e914]: Volume
+                            - generic [ref=f1303e915]:
+                              - generic [ref=f1303e916]: +400%
+                              - generic [ref=f1303e917]: Growth
+                        - generic [ref=f1303e921]:
+                          - generic [ref=f1303e922]: Financial wellness platform that provides employees with on-demand access to their earned but unpaid wages. Payactiv differentiates itself by offering a comprehensive suite of financial services, including savings tools, bill payment options, and financial counseling, which help improve employee financial health and reduce financial stress. The platform primarily targets businesses looking to enhance employee satisfaction and retention by offering financial wellness benefits.
+                          - generic [ref=f1303e926]: Track Topic
+                  - link "smartsuite 8.1K Volume +400% Growth Software company providing a collaborative work management platform designed to assist organizations in planning, tracking, and managing workflows. It offers customizable workflows and over 200 templates to facilitate task coordination across teams, aiming to enhance efficiency in solving business problems. The platform is targeted at businesses and organizations seeking to improve their workflow management and team collaboration. Track Topic" [ref=f1303e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smartsuite
+                    - link "smartsuite 8.1K Volume +400% Growth Software company providing a collaborative work management platform designed to assist organizations in planning, tracking, and managing workflows. It offers customizable workflows and over 200 templates to facilitate task coordination across teams, aiming to enhance efficiency in solving business problems. The platform is targeted at businesses and organizations seeking to improve their workflow management and team collaboration. Track Topic" [ref=f1303e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smartsuite
+                      - generic [ref=f1303e930]:
+                        - generic [ref=f1303e931]:
+                          - generic [ref=f1303e933]: smartsuite
+                          - generic [ref=f1303e936]:
+                            - generic [ref=f1303e937]:
+                              - generic [ref=f1303e938]: 8.1K
+                              - generic [ref=f1303e939]: Volume
+                            - generic [ref=f1303e940]:
+                              - generic [ref=f1303e941]: +400%
+                              - generic [ref=f1303e942]: Growth
+                        - generic [ref=f1303e946]:
+                          - generic [ref=f1303e947]: Software company providing a collaborative work management platform designed to assist organizations in planning, tracking, and managing workflows. It offers customizable workflows and over 200 templates to facilitate task coordination across teams, aiming to enhance efficiency in solving business problems. The platform is targeted at businesses and organizations seeking to improve their workflow management and team collaboration.
+                          - generic [ref=f1303e951]: Track Topic
+                  - link "Ergear 1.9K Volume +392% Growth Company specializing in ergonomic products designed to enhance workspace comfort and efficiency. Ergear offers a range of items including electric standing desks and monitor mounts, which are distinguished by their focus on improving posture and reducing physical strain during work. The primary target demographic includes office workers, remote employees, and anyone seeking to create a more ergonomic and productive workspace. Track Topic" [ref=f1303e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ergear
+                    - link "Ergear 1.9K Volume +392% Growth Company specializing in ergonomic products designed to enhance workspace comfort and efficiency. Ergear offers a range of items including electric standing desks and monitor mounts, which are distinguished by their focus on improving posture and reducing physical strain during work. The primary target demographic includes office workers, remote employees, and anyone seeking to create a more ergonomic and productive workspace. Track Topic" [ref=f1303e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ergear
+                      - generic [ref=f1303e955]:
+                        - generic [ref=f1303e956]:
+                          - generic [ref=f1303e958]: Ergear
+                          - generic [ref=f1303e961]:
+                            - generic [ref=f1303e962]:
+                              - generic [ref=f1303e963]: 1.9K
+                              - generic [ref=f1303e964]: Volume
+                            - generic [ref=f1303e965]:
+                              - generic [ref=f1303e966]: +392%
+                              - generic [ref=f1303e967]: Growth
+                        - generic [ref=f1303e971]:
+                          - generic [ref=f1303e972]: Company specializing in ergonomic products designed to enhance workspace comfort and efficiency. Ergear offers a range of items including electric standing desks and monitor mounts, which are distinguished by their focus on improving posture and reducing physical strain during work. The primary target demographic includes office workers, remote employees, and anyone seeking to create a more ergonomic and productive workspace.
+                          - generic [ref=f1303e976]: Track Topic
+                  - link "6am city 880 Volume +386% Growth Media company that focuses on aggregating, curating, and narrating local content to engage and activate communities. It delivers daily emails with relevant local news and events, aiming to redefine community engagement and communication by providing easily accessible and concise information. The primary audience includes local residents and community members who seek to stay informed about local happenings and events. Track Topic" [ref=f1303e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/6am-city
+                    - link "6am city 880 Volume +386% Growth Media company that focuses on aggregating, curating, and narrating local content to engage and activate communities. It delivers daily emails with relevant local news and events, aiming to redefine community engagement and communication by providing easily accessible and concise information. The primary audience includes local residents and community members who seek to stay informed about local happenings and events. Track Topic" [ref=f1303e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/6am-city
+                      - generic [ref=f1303e980]:
+                        - generic [ref=f1303e981]:
+                          - generic [ref=f1303e983]: 6am city
+                          - generic [ref=f1303e986]:
+                            - generic [ref=f1303e987]:
+                              - generic [ref=f1303e988]: "880"
+                              - generic [ref=f1303e989]: Volume
+                            - generic [ref=f1303e990]:
+                              - generic [ref=f1303e991]: +386%
+                              - generic [ref=f1303e992]: Growth
+                        - generic [ref=f1303e996]:
+                          - generic [ref=f1303e997]: Media company that focuses on aggregating, curating, and narrating local content to engage and activate communities. It delivers daily emails with relevant local news and events, aiming to redefine community engagement and communication by providing easily accessible and concise information. The primary audience includes local residents and community members who seek to stay informed about local happenings and events.
+                          - generic [ref=f1303e1001]: Track Topic
+                - generic [ref=f1303e1003]:
+                  - link [ref=f1303e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?brands=true
+                    - img [ref=f1303e1005]
+                  - link "1" [ref=f1303e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?brands=true
+                  - generic [ref=f1303e1008] [cursor=pointer]: "2"
+                  - link "3" [ref=f1303e1009] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=3&brands=true
+                  - link "4" [ref=f1303e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=4&brands=true
+                  - link [ref=f1303e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/workplace-exploding-topics-by-growth?page=3&brands=true
+                    - img [ref=f1303e1012]
+              - contentinfo [ref=f1303e1014]:
+                - paragraph [ref=f1303e1015]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1302e39]:
+          - list "유용한 링크" [ref=f1302e41]:
+            - listitem [ref=f1302e42]:
+              - link "쿠키 설정" [ref=f1302e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1302e44]:
+              - link "법률 정보" [ref=f1302e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1302e46]:
+              - link "문의하기" [ref=f1302e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1302e48] [cursor=pointer]
+        - contentinfo [ref=f1302e53]:
+          - generic [ref=f1302e54]:
+            - generic [ref=f1302e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1302e56]
+              - paragraph [ref=f1302e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1302e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1302e59]:
+              - generic [ref=f1302e60]:
+                - paragraph [ref=f1302e61]: Semrush
+                - list [ref=f1302e62]:
+                  - listitem [ref=f1302e63]:
+                    - link "Semrush One" [ref=f1302e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1302e65]:
+                    - link "기능" [ref=f1302e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1302e67]:
+                    - link "가격" [ref=f1302e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1302e69]:
+                    - link "Semrush 비교" [ref=f1302e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1302e71]:
+                    - link "성공사례" [ref=f1302e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1302e73]:
+                    - link "통계 자료 및 수치" [ref=f1302e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1302e75]:
+                    - link "제휴 프로그램" [ref=f1302e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1302e77]:
+                - paragraph [ref=f1302e78]: 추가 도구
+                - list [ref=f1302e79]:
+                  - listitem [ref=f1302e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1302e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1302e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1302e84]:
+                    - link "엔터프라이즈 SI" [ref=f1302e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1302e86]:
+                    - link "Insights24" [ref=f1302e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e88]:
+                    - link "Mfour" [ref=f1302e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e90]:
+                    - link "App Center" [ref=f1302e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e92]:
+                    - link "상위 웹사이트" [ref=f1302e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e94]:
+                    - link "무료 도구" [ref=f1302e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1302e96]:
+                    - link "Sensor" [ref=f1302e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1302e98]:
+                - paragraph [ref=f1302e99]: 회사
+                - list [ref=f1302e100]:
+                  - listitem [ref=f1302e101]:
+                    - link "회사 정보" [ref=f1302e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1302e103]:
+                    - link "뉴스" [ref=f1302e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1302e105]:
+                    - link "지원 가능 직무" [ref=f1302e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1302e107]:
+                    - link "파트너" [ref=f1302e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1302e109]:
+                    - link "Semrush Select" [ref=f1302e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1302e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1302e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1302e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1302e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1302e115]:
+                    - link "문의하기" [ref=f1302e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1302e117]:
+                - generic [ref=f1302e118]:
+                  - paragraph [ref=f1302e119]: 지원
+                  - list [ref=f1302e120]:
+                    - listitem [ref=f1302e121]:
+                      - link "지식 베이스" [ref=f1302e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1302e123]:
+                      - link "아카데미" [ref=f1302e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1302e125]:
+                      - link "Semrush API" [ref=f1302e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1302e127]:
+                  - paragraph [ref=f1302e128]: 업계 뉴스
+                  - list [ref=f1302e129]:
+                    - listitem [ref=f1302e130]:
+                      - link "Semrush 블로그" [ref=f1302e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1302e132]:
+                      - link "웨비나" [ref=f1302e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1302e134]:
+                      - link "앰배서더 프로그램" [ref=f1302e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1302e136]:
+              - list [ref=f1302e137]:
+                - listitem [ref=f1302e138]:
+                  - link "Semrush linkedin" [ref=f1302e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1302e140]:
+                  - link "Semrush instagram" [ref=f1302e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1302e142]:
+                  - link "Semrush tiktok" [ref=f1302e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1302e144]:
+                  - link "Semrush youtube" [ref=f1302e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1302e146]:
+                  - link "Semrush facebook" [ref=f1302e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1302e148]:
+                  - link "Semrush twitter" [ref=f1302e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1302e150]:
+                - link "Adobe" [ref=f1302e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1302e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1302e154]:
+              - listitem [ref=f1302e155]:
+                - link "개인정보처리방침" [ref=f1302e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1302e157]:
+                - link "서비스 약관" [ref=f1302e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1302e159]:
+                - link "쿠키 설정" [ref=f1302e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1302e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1302e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1302e165] [cursor=pointer]:
+    - img [ref=f1302e167]
+    - generic:
+      - img

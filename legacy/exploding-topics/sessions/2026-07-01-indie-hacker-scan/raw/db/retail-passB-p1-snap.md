@@ -1,0 +1,813 @@
+- generic [active] [ref=f781e1]:
+  - generic [ref=f781e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f781e4]
+    - generic [ref=f781e5]:
+      - main [ref=f781e6]:
+        - generic [ref=f781e8]:
+          - generic [ref=f781e10]:
+            - generic [ref=f781e11]:
+              - link "Go to Semrush home" [ref=f781e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f781e13]
+              - navigation [ref=f781e15]:
+                - link "My apps" [ref=f781e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f781e18]: My apps
+                - link "Store" [ref=f781e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f781e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f781e22]:
+              - link "Exploding Topics" [ref=f781e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f781e25]: Exploding Topics
+            - generic [ref=f781e26]:
+              - link "User manual" [ref=f781e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f781e28]:
+                  - img
+                  - generic [ref=f781e29]: User manual
+              - button "Send feedback" [ref=f781e30] [cursor=pointer]:
+                - generic [ref=f781e31]:
+                  - img
+                  - generic [ref=f781e32]: Send feedback
+              - button "Open the app settings menu" [ref=f781e33] [cursor=pointer]:
+                - img [ref=f781e35]
+          - iframe [ref=f781e38]:
+            - generic [ref=f782e81]:
+              - generic [ref=f782e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f782e83]:
+                  - link [ref=f782e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f782e85]
+                  - link "Dashboard" [ref=f782e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f782e105]
+                    - generic [ref=f782e109]: Dashboard
+                  - link "Trend Tracking" [ref=f782e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f782e112]
+                    - generic [ref=f782e120]: Trend Tracking
+                  - link "Trends Database" [ref=f782e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f782e123]
+                    - generic [ref=f782e128]: Trends Database
+                    - img [ref=f782e129]
+                  - link "TikTok Insights BETA" [ref=f782e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f782e133]
+                    - generic [ref=f782e137]: TikTok Insights
+                    - generic [ref=f782e138]: BETA
+                  - link "Trend Analysis" [ref=f782e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f782e141]
+                    - generic [ref=f782e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f782e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f782e148]
+                    - generic [ref=f782e151]: Trending Startups
+                  - link "Trending Products" [ref=f782e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f782e154]
+                    - generic [ref=f782e161]: Trending Products
+                  - link "Meta Trends" [ref=f782e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f782e164]
+                    - generic [ref=f782e168]: Meta Trends
+                  - link "Reports Library" [ref=f782e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f782e171]
+                    - generic [ref=f782e178]: Reports Library
+                  - link "API Access" [ref=f782e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f782e181]
+                    - generic [ref=f782e185]: API Access
+              - generic [ref=f782e186]:
+                - generic [ref=f782e187]:
+                  - link "Database" [ref=f782e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f782e189]: /
+                  - generic [ref=f782e190]: Retail
+                - generic [ref=f782e191]:
+                  - generic [ref=f782e192]: Retail Topics
+                  - button "Export Trend Data to CSV" [ref=f782e194] [cursor=pointer]:
+                    - img [ref=f782e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f782e199]:
+                  - generic [ref=f782e200]:
+                    - generic [ref=f782e201]: Sort By
+                    - generic [ref=f782e206] [cursor=pointer]:
+                      - generic [ref=f782e207]: Discovered Date
+                      - img [ref=f782e208]
+                  - generic [ref=f782e210]:
+                    - generic [ref=f782e211]: Timeframe
+                    - generic [ref=f782e216] [cursor=pointer]:
+                      - generic [ref=f782e217]: 5 years
+                      - img [ref=f782e218]
+                  - generic [ref=f782e220]:
+                    - generic [ref=f782e221]: Growth
+                    - generic [ref=f782e226] [cursor=pointer]:
+                      - generic [ref=f782e227]: regular
+                      - img [ref=f782e228]
+                  - generic [ref=f782e230]:
+                    - generic [ref=f782e231]: Type
+                    - generic [ref=f782e236] [cursor=pointer]:
+                      - generic [ref=f782e237]: non-brands
+                      - img [ref=f782e238]
+                  - generic [ref=f782e240]:
+                    - generic [ref=f782e241]: Volatility
+                    - generic [ref=f782e246] [cursor=pointer]:
+                      - generic [ref=f782e247]: Volatile + Stable
+                      - img [ref=f782e248]
+                - generic [ref=f782e251]:
+                  - link "Miniso blind box 27.1K Volume +4500% Growth A mystery box containing themed, collectible items that remain unknown until opened, providing an element of surprise for the purchaser. These boxes often feature a variety of items related to a specific theme or character, differentiating themselves by offering exclusive or limited-edition collectibles. The target demographic includes collectors and enthusiasts who enjoy the thrill of surprise and the potential to acquire unique items. Track Topic" [ref=f782e1154] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/miniso-blind-box-HCkcPZkr
+                    - link "Miniso blind box 27.1K Volume +4500% Growth A mystery box containing themed, collectible items that remain unknown until opened, providing an element of surprise for the purchaser. These boxes often feature a variety of items related to a specific theme or character, differentiating themselves by offering exclusive or limited-edition collectibles. The target demographic includes collectors and enthusiasts who enjoy the thrill of surprise and the potential to acquire unique items. Track Topic" [ref=f782e1155]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/miniso-blind-box-HCkcPZkr
+                      - generic [ref=f782e1156]:
+                        - generic [ref=f782e1157]:
+                          - generic [ref=f782e1159]: Miniso blind box
+                          - generic [ref=f782e1162]:
+                            - generic [ref=f782e1163]:
+                              - generic [ref=f782e1164]: 27.1K
+                              - generic [ref=f782e1165]: Volume
+                            - generic [ref=f782e1166]:
+                              - generic [ref=f782e1167]: +4500%
+                              - generic [ref=f782e1168]: Growth
+                        - generic [ref=f782e1172]:
+                          - generic [ref=f782e1173]: A mystery box containing themed, collectible items that remain unknown until opened, providing an element of surprise for the purchaser. These boxes often feature a variety of items related to a specific theme or character, differentiating themselves by offering exclusive or limited-edition collectibles. The target demographic includes collectors and enthusiasts who enjoy the thrill of surprise and the potential to acquire unique items.
+                          - generic [ref=f782e1177]: Track Topic
+                  - link "Graza olive oil 49.5K Volume +4700% Growth Cold-pressed, single-origin olive oils designed for both cooking and seasoning, known for their high polyphenol content and quality flavor. Graza distinguishes itself with products like the 'Sizzle and Drizzle' combo pack and convenient squeeze bottle packaging, offering recyclable refill cans as an eco-friendly option. These olive oils are popular among consumers who appreciate high-quality, flavorful oils for culinary use. Track Topic" [ref=f782e1178] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/graza-olive-oil-otZuwYxq
+                    - link "Graza olive oil 49.5K Volume +4700% Growth Cold-pressed, single-origin olive oils designed for both cooking and seasoning, known for their high polyphenol content and quality flavor. Graza distinguishes itself with products like the 'Sizzle and Drizzle' combo pack and convenient squeeze bottle packaging, offering recyclable refill cans as an eco-friendly option. These olive oils are popular among consumers who appreciate high-quality, flavorful oils for culinary use. Track Topic" [ref=f782e1179]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/graza-olive-oil-otZuwYxq
+                      - generic [ref=f782e1180]:
+                        - generic [ref=f782e1181]:
+                          - generic [ref=f782e1183]: Graza olive oil
+                          - generic [ref=f782e1186]:
+                            - generic [ref=f782e1187]:
+                              - generic [ref=f782e1188]: 49.5K
+                              - generic [ref=f782e1189]: Volume
+                            - generic [ref=f782e1190]:
+                              - generic [ref=f782e1191]: +4700%
+                              - generic [ref=f782e1192]: Growth
+                        - generic [ref=f782e1196]:
+                          - generic [ref=f782e1197]: Cold-pressed, single-origin olive oils designed for both cooking and seasoning, known for their high polyphenol content and quality flavor. Graza distinguishes itself with products like the 'Sizzle and Drizzle' combo pack and convenient squeeze bottle packaging, offering recyclable refill cans as an eco-friendly option. These olive oils are popular among consumers who appreciate high-quality, flavorful oils for culinary use.
+                          - generic [ref=f782e1201]: Track Topic
+                  - link "Coach bag charms 49.5K Volume +3400% Growth Decorative accessories designed to be attached to handbags, enhancing their appearance with a personal touch. Coach bag charms are known for their quality craftsmanship and come in various designs, materials, and themes, ranging from playful to sophisticated, distinguishing them in the luxury fashion market. These charms primarily appeal to fashion enthusiasts and individuals looking to personalize their handbags with stylish and unique embellishments. Track Topic" [ref=f782e1202] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/coach-bag-charms-jXpEHdKe
+                    - link "Coach bag charms 49.5K Volume +3400% Growth Decorative accessories designed to be attached to handbags, enhancing their appearance with a personal touch. Coach bag charms are known for their quality craftsmanship and come in various designs, materials, and themes, ranging from playful to sophisticated, distinguishing them in the luxury fashion market. These charms primarily appeal to fashion enthusiasts and individuals looking to personalize their handbags with stylish and unique embellishments. Track Topic" [ref=f782e1203]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/coach-bag-charms-jXpEHdKe
+                      - generic [ref=f782e1204]:
+                        - generic [ref=f782e1205]:
+                          - generic [ref=f782e1207]: Coach bag charms
+                          - generic [ref=f782e1210]:
+                            - generic [ref=f782e1211]:
+                              - generic [ref=f782e1212]: 49.5K
+                              - generic [ref=f782e1213]: Volume
+                            - generic [ref=f782e1214]:
+                              - generic [ref=f782e1215]: +3400%
+                              - generic [ref=f782e1216]: Growth
+                        - generic [ref=f782e1220]:
+                          - generic [ref=f782e1221]: Decorative accessories designed to be attached to handbags, enhancing their appearance with a personal touch. Coach bag charms are known for their quality craftsmanship and come in various designs, materials, and themes, ranging from playful to sophisticated, distinguishing them in the luxury fashion market. These charms primarily appeal to fashion enthusiasts and individuals looking to personalize their handbags with stylish and unique embellishments.
+                          - generic [ref=f782e1225]: Track Topic
+                  - link "Boric acid suppositories 110K Volume +6% Growth A treatment option for vaginal infections that works by balancing pH levels and controlling odor. These suppositories are inserted into the vagina, usually at bedtime, and are effective for many women, though they are not recommended for use during pregnancy. They are available over-the-counter and should be used according to the provided instructions, with consultation from a healthcare provider recommended before starting treatment. Track Topic" [ref=f782e1226] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boric-acid-suppositories
+                    - link "Boric acid suppositories 110K Volume +6% Growth A treatment option for vaginal infections that works by balancing pH levels and controlling odor. These suppositories are inserted into the vagina, usually at bedtime, and are effective for many women, though they are not recommended for use during pregnancy. They are available over-the-counter and should be used according to the provided instructions, with consultation from a healthcare provider recommended before starting treatment. Track Topic" [ref=f782e1227]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boric-acid-suppositories
+                      - generic [ref=f782e1228]:
+                        - generic [ref=f782e1229]:
+                          - generic [ref=f782e1231]: Boric acid suppositories
+                          - generic [ref=f782e1234]:
+                            - generic [ref=f782e1235]:
+                              - generic [ref=f782e1236]: 110K
+                              - generic [ref=f782e1237]: Volume
+                            - generic [ref=f782e1238]:
+                              - generic [ref=f782e1239]: +6%
+                              - generic [ref=f782e1240]: Growth
+                        - generic [ref=f782e1244]:
+                          - generic [ref=f782e1245]: A treatment option for vaginal infections that works by balancing pH levels and controlling odor. These suppositories are inserted into the vagina, usually at bedtime, and are effective for many women, though they are not recommended for use during pregnancy. They are available over-the-counter and should be used according to the provided instructions, with consultation from a healthcare provider recommended before starting treatment.
+                          - generic [ref=f782e1249]: Track Topic
+                  - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f782e1250] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                    - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f782e1251]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                      - generic [ref=f782e1252]:
+                        - generic [ref=f782e1253]:
+                          - generic [ref=f782e1255]: Can colander
+                          - generic [ref=f782e1258]:
+                            - generic [ref=f782e1259]:
+                              - generic [ref=f782e1260]: "210"
+                              - generic [ref=f782e1261]: Volume
+                            - generic [ref=f782e1262]:
+                              - generic [ref=f782e1263]: +243%
+                              - generic [ref=f782e1264]: Growth
+                        - generic [ref=f782e1268]:
+                          - generic [ref=f782e1269]: A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes.
+                          - generic [ref=f782e1273]: Track Topic
+                  - link "Lyma laser 18.1K Volume +207% Growth This skincare device utilizes low-level laser therapy to promote skin rejuvenation. It is designed to enhance skin radiance, even out skin tone, and reduce puffiness with regular use over several months, distinguishing itself with its non-invasive approach to skincare. The Lyma Laser is primarily targeted at individuals seeking advanced, at-home skincare solutions for improved skin appearance and health. Track Topic" [ref=f782e1274] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lyma-laser-Bqey62tT
+                    - link "Lyma laser 18.1K Volume +207% Growth This skincare device utilizes low-level laser therapy to promote skin rejuvenation. It is designed to enhance skin radiance, even out skin tone, and reduce puffiness with regular use over several months, distinguishing itself with its non-invasive approach to skincare. The Lyma Laser is primarily targeted at individuals seeking advanced, at-home skincare solutions for improved skin appearance and health. Track Topic" [ref=f782e1275]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lyma-laser-Bqey62tT
+                      - generic [ref=f782e1276]:
+                        - generic [ref=f782e1277]:
+                          - generic [ref=f782e1279]: Lyma laser
+                          - generic [ref=f782e1282]:
+                            - generic [ref=f782e1283]:
+                              - generic [ref=f782e1284]: 18.1K
+                              - generic [ref=f782e1285]: Volume
+                            - generic [ref=f782e1286]:
+                              - generic [ref=f782e1287]: +207%
+                              - generic [ref=f782e1288]: Growth
+                        - generic [ref=f782e1292]:
+                          - generic [ref=f782e1293]: This skincare device utilizes low-level laser therapy to promote skin rejuvenation. It is designed to enhance skin radiance, even out skin tone, and reduce puffiness with regular use over several months, distinguishing itself with its non-invasive approach to skincare. The Lyma Laser is primarily targeted at individuals seeking advanced, at-home skincare solutions for improved skin appearance and health.
+                          - generic [ref=f782e1297]: Track Topic
+                  - link "Tongue scraper 368K Volume +88% Growth A tongue scraper is an oral hygiene tool designed to clean the surface of the tongue. It is typically made of plastic or metal and helps remove bacteria, food debris, fungi, and dead cells, thereby improving oral hygiene and reducing bad breath. This tool is particularly beneficial for individuals looking to enhance their oral care routine and maintain fresher breath. Track Topic" [ref=f782e1298] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tongue-scraper
+                    - link "Tongue scraper 368K Volume +88% Growth A tongue scraper is an oral hygiene tool designed to clean the surface of the tongue. It is typically made of plastic or metal and helps remove bacteria, food debris, fungi, and dead cells, thereby improving oral hygiene and reducing bad breath. This tool is particularly beneficial for individuals looking to enhance their oral care routine and maintain fresher breath. Track Topic" [ref=f782e1299]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tongue-scraper
+                      - generic [ref=f782e1300]:
+                        - generic [ref=f782e1301]:
+                          - generic [ref=f782e1303]: Tongue scraper
+                          - generic [ref=f782e1306]:
+                            - generic [ref=f782e1307]:
+                              - generic [ref=f782e1308]: 368K
+                              - generic [ref=f782e1309]: Volume
+                            - generic [ref=f782e1310]:
+                              - generic [ref=f782e1311]: +88%
+                              - generic [ref=f782e1312]: Growth
+                        - generic [ref=f782e1316]:
+                          - generic [ref=f782e1317]: A tongue scraper is an oral hygiene tool designed to clean the surface of the tongue. It is typically made of plastic or metal and helps remove bacteria, food debris, fungi, and dead cells, thereby improving oral hygiene and reducing bad breath. This tool is particularly beneficial for individuals looking to enhance their oral care routine and maintain fresher breath.
+                          - generic [ref=f782e1321]: Track Topic
+                  - link "Visor glasses 5.4K Volume +80% Growth High-tech eyewear featuring 4K micro OLED displays per eye, designed for virtual or augmented reality applications. These glasses offer a lightweight design, multiple screens, and a wide 100° field of view, providing an immersive visual experience. They are primarily targeted at tech enthusiasts, gamers, and professionals in fields requiring advanced visual displays. Track Topic" [ref=f782e1322] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/visor-glasses
+                    - link "Visor glasses 5.4K Volume +80% Growth High-tech eyewear featuring 4K micro OLED displays per eye, designed for virtual or augmented reality applications. These glasses offer a lightweight design, multiple screens, and a wide 100° field of view, providing an immersive visual experience. They are primarily targeted at tech enthusiasts, gamers, and professionals in fields requiring advanced visual displays. Track Topic" [ref=f782e1323]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/visor-glasses
+                      - generic [ref=f782e1324]:
+                        - generic [ref=f782e1325]:
+                          - generic [ref=f782e1327]: Visor glasses
+                          - generic [ref=f782e1330]:
+                            - generic [ref=f782e1331]:
+                              - generic [ref=f782e1332]: 5.4K
+                              - generic [ref=f782e1333]: Volume
+                            - generic [ref=f782e1334]:
+                              - generic [ref=f782e1335]: +80%
+                              - generic [ref=f782e1336]: Growth
+                        - generic [ref=f782e1340]:
+                          - generic [ref=f782e1341]: High-tech eyewear featuring 4K micro OLED displays per eye, designed for virtual or augmented reality applications. These glasses offer a lightweight design, multiple screens, and a wide 100° field of view, providing an immersive visual experience. They are primarily targeted at tech enthusiasts, gamers, and professionals in fields requiring advanced visual displays.
+                          - generic [ref=f782e1345]: Track Topic
+                  - link "Sink organizer 4.4K Volume +77% Growth Tools and accessories designed to keep the area around and under the kitchen sink tidy and efficient. They come in various types, such as drying racks, sink caddies, sponge trays, under-sink shelves, pull-out drawers, and tension rods, each serving different purposes to enhance organization and accessibility. Sink organizers are beneficial for homeowners looking to maximize space, improve hygiene, and maintain a neat kitchen environment. Track Topic" [ref=f782e1346] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sink-organizer
+                    - link "Sink organizer 4.4K Volume +77% Growth Tools and accessories designed to keep the area around and under the kitchen sink tidy and efficient. They come in various types, such as drying racks, sink caddies, sponge trays, under-sink shelves, pull-out drawers, and tension rods, each serving different purposes to enhance organization and accessibility. Sink organizers are beneficial for homeowners looking to maximize space, improve hygiene, and maintain a neat kitchen environment. Track Topic" [ref=f782e1347]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sink-organizer
+                      - generic [ref=f782e1348]:
+                        - generic [ref=f782e1349]:
+                          - generic [ref=f782e1351]: Sink organizer
+                          - generic [ref=f782e1354]:
+                            - generic [ref=f782e1355]:
+                              - generic [ref=f782e1356]: 4.4K
+                              - generic [ref=f782e1357]: Volume
+                            - generic [ref=f782e1358]:
+                              - generic [ref=f782e1359]: +77%
+                              - generic [ref=f782e1360]: Growth
+                        - generic [ref=f782e1364]:
+                          - generic [ref=f782e1365]: Tools and accessories designed to keep the area around and under the kitchen sink tidy and efficient. They come in various types, such as drying racks, sink caddies, sponge trays, under-sink shelves, pull-out drawers, and tension rods, each serving different purposes to enhance organization and accessibility. Sink organizers are beneficial for homeowners looking to maximize space, improve hygiene, and maintain a neat kitchen environment.
+                          - generic [ref=f782e1369]: Track Topic
+                  - link "Lip oil 110K Volume +322% Growth Cosmetic product designed to enhance the natural beauty of lips by providing a sheer wash of pigment and a glossy finish. It combines the benefits of a lip balm and a lip gloss, offering hydration and shine while subtly enhancing the lips' natural color. Lip oils are often used by individuals seeking a natural, healthy-looking pout with a hint of color. Track Topic" [ref=f782e1370] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lip-oil-veiRBMPE
+                    - link "Lip oil 110K Volume +322% Growth Cosmetic product designed to enhance the natural beauty of lips by providing a sheer wash of pigment and a glossy finish. It combines the benefits of a lip balm and a lip gloss, offering hydration and shine while subtly enhancing the lips' natural color. Lip oils are often used by individuals seeking a natural, healthy-looking pout with a hint of color. Track Topic" [ref=f782e1371]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lip-oil-veiRBMPE
+                      - generic [ref=f782e1372]:
+                        - generic [ref=f782e1373]:
+                          - generic [ref=f782e1375]: Lip oil
+                          - generic [ref=f782e1378]:
+                            - generic [ref=f782e1379]:
+                              - generic [ref=f782e1380]: 110K
+                              - generic [ref=f782e1381]: Volume
+                            - generic [ref=f782e1382]:
+                              - generic [ref=f782e1383]: +322%
+                              - generic [ref=f782e1384]: Growth
+                        - generic [ref=f782e1388]:
+                          - generic [ref=f782e1389]: Cosmetic product designed to enhance the natural beauty of lips by providing a sheer wash of pigment and a glossy finish. It combines the benefits of a lip balm and a lip gloss, offering hydration and shine while subtly enhancing the lips' natural color. Lip oils are often used by individuals seeking a natural, healthy-looking pout with a hint of color.
+                          - generic [ref=f782e1393]: Track Topic
+                  - link "Lick mat 8.1K Volume +188% Growth A flat mat designed for dogs to lick repeatedly, often referred to as Lickimat. These mats are typically coated with ridges and brittles that encourage licking, promoting mental stimulation and slower eating habits. Lick mats are particularly beneficial for dog owners looking to reduce their pet's anxiety and boredom while promoting healthier eating behaviors. Track Topic" [ref=f782e1394] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lick-mat-JKTMSkfY
+                    - link "Lick mat 8.1K Volume +188% Growth A flat mat designed for dogs to lick repeatedly, often referred to as Lickimat. These mats are typically coated with ridges and brittles that encourage licking, promoting mental stimulation and slower eating habits. Lick mats are particularly beneficial for dog owners looking to reduce their pet's anxiety and boredom while promoting healthier eating behaviors. Track Topic" [ref=f782e1395]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lick-mat-JKTMSkfY
+                      - generic [ref=f782e1396]:
+                        - generic [ref=f782e1397]:
+                          - generic [ref=f782e1399]: Lick mat
+                          - generic [ref=f782e1402]:
+                            - generic [ref=f782e1403]:
+                              - generic [ref=f782e1404]: 8.1K
+                              - generic [ref=f782e1405]: Volume
+                            - generic [ref=f782e1406]:
+                              - generic [ref=f782e1407]: +188%
+                              - generic [ref=f782e1408]: Growth
+                        - generic [ref=f782e1412]:
+                          - generic [ref=f782e1413]: A flat mat designed for dogs to lick repeatedly, often referred to as Lickimat. These mats are typically coated with ridges and brittles that encourage licking, promoting mental stimulation and slower eating habits. Lick mats are particularly beneficial for dog owners looking to reduce their pet's anxiety and boredom while promoting healthier eating behaviors.
+                          - generic [ref=f782e1417]: Track Topic
+                  - link "Ai framework 5.4K Volume +3000% Growth Tool that simplifies the creation, testing, and deployment of AI applications. It provides a comprehensive development environment with debugging tools, testing harnesses, and data visualization capabilities, making it a significant time-saver in modern software development. AI frameworks are primarily used by data scientists, machine learning engineers, and software developers to streamline the development process and enhance productivity. Track Topic" [ref=f782e1418] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-framework
+                    - link "Ai framework 5.4K Volume +3000% Growth Tool that simplifies the creation, testing, and deployment of AI applications. It provides a comprehensive development environment with debugging tools, testing harnesses, and data visualization capabilities, making it a significant time-saver in modern software development. AI frameworks are primarily used by data scientists, machine learning engineers, and software developers to streamline the development process and enhance productivity. Track Topic" [ref=f782e1419]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-framework
+                      - generic [ref=f782e1420]:
+                        - generic [ref=f782e1421]:
+                          - generic [ref=f782e1423]: Ai framework
+                          - generic [ref=f782e1426]:
+                            - generic [ref=f782e1427]:
+                              - generic [ref=f782e1428]: 5.4K
+                              - generic [ref=f782e1429]: Volume
+                            - generic [ref=f782e1430]:
+                              - generic [ref=f782e1431]: +3000%
+                              - generic [ref=f782e1432]: Growth
+                        - generic [ref=f782e1436]:
+                          - generic [ref=f782e1437]: Tool that simplifies the creation, testing, and deployment of AI applications. It provides a comprehensive development environment with debugging tools, testing harnesses, and data visualization capabilities, making it a significant time-saver in modern software development. AI frameworks are primarily used by data scientists, machine learning engineers, and software developers to streamline the development process and enhance productivity.
+                          - generic [ref=f782e1441]: Track Topic
+                  - link "Ai strategy 5.4K Volume +3300% Growth Strategic approach that involves developing a clear vision for the use of artificial intelligence within an organization. It includes identifying and prioritizing AI use cases, ensuring enabling factors such as data and technology infrastructure are in place, implementing ethical principles, and establishing governance structures. AI strategy is essential for organizations aiming to leverage AI for competitive advantage, operational efficiency, and innovation. Track Topic" [ref=f782e1442] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-strategy
+                    - link "Ai strategy 5.4K Volume +3300% Growth Strategic approach that involves developing a clear vision for the use of artificial intelligence within an organization. It includes identifying and prioritizing AI use cases, ensuring enabling factors such as data and technology infrastructure are in place, implementing ethical principles, and establishing governance structures. AI strategy is essential for organizations aiming to leverage AI for competitive advantage, operational efficiency, and innovation. Track Topic" [ref=f782e1443]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-strategy
+                      - generic [ref=f782e1444]:
+                        - generic [ref=f782e1445]:
+                          - generic [ref=f782e1447]: Ai strategy
+                          - generic [ref=f782e1450]:
+                            - generic [ref=f782e1451]:
+                              - generic [ref=f782e1452]: 5.4K
+                              - generic [ref=f782e1453]: Volume
+                            - generic [ref=f782e1454]:
+                              - generic [ref=f782e1455]: +3300%
+                              - generic [ref=f782e1456]: Growth
+                        - generic [ref=f782e1460]:
+                          - generic [ref=f782e1461]: Strategic approach that involves developing a clear vision for the use of artificial intelligence within an organization. It includes identifying and prioritizing AI use cases, ensuring enabling factors such as data and technology infrastructure are in place, implementing ethical principles, and establishing governance structures. AI strategy is essential for organizations aiming to leverage AI for competitive advantage, operational efficiency, and innovation.
+                          - generic [ref=f782e1465]: Track Topic
+                  - link "Citronella diffuser 720 Volume +4% Growth A device that disperses citronella oil into the air to repel mosquitoes and other biting insects. It releases the citronella fragrance, which can keep insects at bay for an extended period, often up to 60 days, while also adding a pleasant scent to the environment. This product is particularly useful for individuals seeking to create a bug-free outdoor area during the summer months. Track Topic" [ref=f782e1466] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/citronella-diffuser
+                    - link "Citronella diffuser 720 Volume +4% Growth A device that disperses citronella oil into the air to repel mosquitoes and other biting insects. It releases the citronella fragrance, which can keep insects at bay for an extended period, often up to 60 days, while also adding a pleasant scent to the environment. This product is particularly useful for individuals seeking to create a bug-free outdoor area during the summer months. Track Topic" [ref=f782e1467]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/citronella-diffuser
+                      - generic [ref=f782e1468]:
+                        - generic [ref=f782e1469]:
+                          - generic [ref=f782e1471]: Citronella diffuser
+                          - generic [ref=f782e1474]:
+                            - generic [ref=f782e1475]:
+                              - generic [ref=f782e1476]: "720"
+                              - generic [ref=f782e1477]: Volume
+                            - generic [ref=f782e1478]:
+                              - generic [ref=f782e1479]: +4%
+                              - generic [ref=f782e1480]: Growth
+                        - generic [ref=f782e1484]:
+                          - generic [ref=f782e1485]: A device that disperses citronella oil into the air to repel mosquitoes and other biting insects. It releases the citronella fragrance, which can keep insects at bay for an extended period, often up to 60 days, while also adding a pleasant scent to the environment. This product is particularly useful for individuals seeking to create a bug-free outdoor area during the summer months.
+                          - generic [ref=f782e1489]: Track Topic
+                  - link "Lifevac 110K Volume +345% Growth Portable, non-invasive suction device designed to clear upper airway obstructions in choking emergencies. It is suitable for both children and adults, easy to use, and can be included in travel and first aid kits, differentiating itself by its simplicity and effectiveness in critical situations. LifeVac is primarily targeted at individuals and families seeking a reliable emergency tool for choking incidents, as well as institutions like schools and restaurants that require comprehensive first aid solutions. Track Topic" [ref=f782e1490] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lifevac
+                    - link "Lifevac 110K Volume +345% Growth Portable, non-invasive suction device designed to clear upper airway obstructions in choking emergencies. It is suitable for both children and adults, easy to use, and can be included in travel and first aid kits, differentiating itself by its simplicity and effectiveness in critical situations. LifeVac is primarily targeted at individuals and families seeking a reliable emergency tool for choking incidents, as well as institutions like schools and restaurants that require comprehensive first aid solutions. Track Topic" [ref=f782e1491]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lifevac
+                      - generic [ref=f782e1492]:
+                        - generic [ref=f782e1493]:
+                          - generic [ref=f782e1495]: Lifevac
+                          - generic [ref=f782e1498]:
+                            - generic [ref=f782e1499]:
+                              - generic [ref=f782e1500]: 110K
+                              - generic [ref=f782e1501]: Volume
+                            - generic [ref=f782e1502]:
+                              - generic [ref=f782e1503]: +345%
+                              - generic [ref=f782e1504]: Growth
+                        - generic [ref=f782e1508]:
+                          - generic [ref=f782e1509]: Portable, non-invasive suction device designed to clear upper airway obstructions in choking emergencies. It is suitable for both children and adults, easy to use, and can be included in travel and first aid kits, differentiating itself by its simplicity and effectiveness in critical situations. LifeVac is primarily targeted at individuals and families seeking a reliable emergency tool for choking incidents, as well as institutions like schools and restaurants that require comprehensive first aid solutions.
+                          - generic [ref=f782e1513]: Track Topic
+                  - link "Leatherman 368K Volume +38% Growth American brand specializing in high-quality multi-tools and knives, founded in 1983 by Tim Leatherman and Steve Berliner. Known for their durability and versatility, Leatherman products are popular among outdoor enthusiasts, military personnel, and professionals who require reliable tools for various tasks. The brand primarily targets individuals who need robust, multifunctional tools for outdoor activities, professional use, and everyday carry. Track Topic" [ref=f782e1514] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/leatherman
+                    - link "Leatherman 368K Volume +38% Growth American brand specializing in high-quality multi-tools and knives, founded in 1983 by Tim Leatherman and Steve Berliner. Known for their durability and versatility, Leatherman products are popular among outdoor enthusiasts, military personnel, and professionals who require reliable tools for various tasks. The brand primarily targets individuals who need robust, multifunctional tools for outdoor activities, professional use, and everyday carry. Track Topic" [ref=f782e1515]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/leatherman
+                      - generic [ref=f782e1516]:
+                        - generic [ref=f782e1517]:
+                          - generic [ref=f782e1519]: Leatherman
+                          - generic [ref=f782e1522]:
+                            - generic [ref=f782e1523]:
+                              - generic [ref=f782e1524]: 368K
+                              - generic [ref=f782e1525]: Volume
+                            - generic [ref=f782e1526]:
+                              - generic [ref=f782e1527]: +38%
+                              - generic [ref=f782e1528]: Growth
+                        - generic [ref=f782e1532]:
+                          - generic [ref=f782e1533]: American brand specializing in high-quality multi-tools and knives, founded in 1983 by Tim Leatherman and Steve Berliner. Known for their durability and versatility, Leatherman products are popular among outdoor enthusiasts, military personnel, and professionals who require reliable tools for various tasks. The brand primarily targets individuals who need robust, multifunctional tools for outdoor activities, professional use, and everyday carry.
+                          - generic [ref=f782e1537]: Track Topic
+                  - link "Buy now, pay later 110K Volume +60% Growth Buy now, pay later (BNPL) is a short-term financing option that allows consumers to make purchases and defer payments to a later date, often without interest. This payment method is typically offered by retailers at the point of sale, both online and in physical stores, and is facilitated by companies such as Afterpay, Klarna, and Affirm. BNPL is particularly popular among younger consumers who prefer to manage their cash flow without using traditional credit cards. Track Topic" [ref=f782e1538] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/buy-now-pay-later
+                    - link "Buy now, pay later 110K Volume +60% Growth Buy now, pay later (BNPL) is a short-term financing option that allows consumers to make purchases and defer payments to a later date, often without interest. This payment method is typically offered by retailers at the point of sale, both online and in physical stores, and is facilitated by companies such as Afterpay, Klarna, and Affirm. BNPL is particularly popular among younger consumers who prefer to manage their cash flow without using traditional credit cards. Track Topic" [ref=f782e1539]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/buy-now-pay-later
+                      - generic [ref=f782e1540]:
+                        - generic [ref=f782e1541]:
+                          - generic [ref=f782e1543]: Buy now, pay later
+                          - generic [ref=f782e1546]:
+                            - generic [ref=f782e1547]:
+                              - generic [ref=f782e1548]: 110K
+                              - generic [ref=f782e1549]: Volume
+                            - generic [ref=f782e1550]:
+                              - generic [ref=f782e1551]: +60%
+                              - generic [ref=f782e1552]: Growth
+                        - generic [ref=f782e1556]:
+                          - generic [ref=f782e1557]: Buy now, pay later (BNPL) is a short-term financing option that allows consumers to make purchases and defer payments to a later date, often without interest. This payment method is typically offered by retailers at the point of sale, both online and in physical stores, and is facilitated by companies such as Afterpay, Klarna, and Affirm. BNPL is particularly popular among younger consumers who prefer to manage their cash flow without using traditional credit cards.
+                          - generic [ref=f782e1561]: Track Topic
+                  - link "Wide-leg jeans 301K Volume +1300% Growth Wide-leg jeans are a popular style for 2023, characterized by a long and loose silhouette. This slightly retro style has been seen on runways from designers like Jacquemus and Veronica Beard, offering a fresh alternative to classic jeans. They are particularly appealing to fashion-forward individuals seeking a blend of comfort and trendiness in their wardrobe. Track Topic" [ref=f782e1562] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wide-leg-jeans
+                    - link "Wide-leg jeans 301K Volume +1300% Growth Wide-leg jeans are a popular style for 2023, characterized by a long and loose silhouette. This slightly retro style has been seen on runways from designers like Jacquemus and Veronica Beard, offering a fresh alternative to classic jeans. They are particularly appealing to fashion-forward individuals seeking a blend of comfort and trendiness in their wardrobe. Track Topic" [ref=f782e1563]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wide-leg-jeans
+                      - generic [ref=f782e1564]:
+                        - generic [ref=f782e1565]:
+                          - generic [ref=f782e1567]: Wide-leg jeans
+                          - generic [ref=f782e1570]:
+                            - generic [ref=f782e1571]:
+                              - generic [ref=f782e1572]: 301K
+                              - generic [ref=f782e1573]: Volume
+                            - generic [ref=f782e1574]:
+                              - generic [ref=f782e1575]: +1300%
+                              - generic [ref=f782e1576]: Growth
+                        - generic [ref=f782e1580]:
+                          - generic [ref=f782e1581]: Wide-leg jeans are a popular style for 2023, characterized by a long and loose silhouette. This slightly retro style has been seen on runways from designers like Jacquemus and Veronica Beard, offering a fresh alternative to classic jeans. They are particularly appealing to fashion-forward individuals seeking a blend of comfort and trendiness in their wardrobe.
+                          - generic [ref=f782e1585]: Track Topic
+                  - link "Virtual styling 320 Volume +400% Growth Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores. Track Topic" [ref=f782e1586] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/virtual-styling
+                    - link "Virtual styling 320 Volume +400% Growth Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores. Track Topic" [ref=f782e1587]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/virtual-styling
+                      - generic [ref=f782e1588]:
+                        - generic [ref=f782e1589]:
+                          - generic [ref=f782e1591]: Virtual styling
+                          - generic [ref=f782e1594]:
+                            - generic [ref=f782e1595]:
+                              - generic [ref=f782e1596]: "320"
+                              - generic [ref=f782e1597]: Volume
+                            - generic [ref=f782e1598]:
+                              - generic [ref=f782e1599]: +400%
+                              - generic [ref=f782e1600]: Growth
+                        - generic [ref=f782e1604]:
+                          - generic [ref=f782e1605]: Virtual styling is a service where professional stylists provide fashion and wardrobe advice remotely, often through video calls, online platforms, or apps. These stylists help clients define their best looks, create targeted shopping lists based on their needs and lifestyle, and recommend pieces that can be purchased online. This service is convenient for those who prefer personalized fashion advice without the need to visit physical stores.
+                          - generic [ref=f782e1609]: Track Topic
+                  - link "Lip mask 7.4K Volume +120% Growth A gel-based product designed to be applied to the lips for a specified duration, ranging from fifteen minutes to overnight. It primarily serves to hydrate and nourish the lips, enhancing their appearance by making them look fuller and plumper. Lip masks are particularly beneficial for individuals with dry or chapped lips seeking intensive moisture and rejuvenation. Track Topic" [ref=f782e1610] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lip-mask
+                    - link "Lip mask 7.4K Volume +120% Growth A gel-based product designed to be applied to the lips for a specified duration, ranging from fifteen minutes to overnight. It primarily serves to hydrate and nourish the lips, enhancing their appearance by making them look fuller and plumper. Lip masks are particularly beneficial for individuals with dry or chapped lips seeking intensive moisture and rejuvenation. Track Topic" [ref=f782e1611]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lip-mask
+                      - generic [ref=f782e1612]:
+                        - generic [ref=f782e1613]:
+                          - generic [ref=f782e1615]: Lip mask
+                          - generic [ref=f782e1618]:
+                            - generic [ref=f782e1619]:
+                              - generic [ref=f782e1620]: 7.4K
+                              - generic [ref=f782e1621]: Volume
+                            - generic [ref=f782e1622]:
+                              - generic [ref=f782e1623]: +120%
+                              - generic [ref=f782e1624]: Growth
+                        - generic [ref=f782e1628]:
+                          - generic [ref=f782e1629]: A gel-based product designed to be applied to the lips for a specified duration, ranging from fifteen minutes to overnight. It primarily serves to hydrate and nourish the lips, enhancing their appearance by making them look fuller and plumper. Lip masks are particularly beneficial for individuals with dry or chapped lips seeking intensive moisture and rejuvenation.
+                          - generic [ref=f782e1633]: Track Topic
+                  - link "Smart trash cans 3.6K Volume +3200% Growth Advanced waste disposal units that incorporate technology to enhance functionality and convenience. These trash cans often feature motion sensors for touch-free operation, voice control capabilities, and dual compartments for separating recyclables from regular waste, promoting better waste management practices. They are particularly beneficial for households seeking hygienic and efficient waste disposal solutions. Track Topic" [ref=f782e1634] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-trash-cans
+                    - link "Smart trash cans 3.6K Volume +3200% Growth Advanced waste disposal units that incorporate technology to enhance functionality and convenience. These trash cans often feature motion sensors for touch-free operation, voice control capabilities, and dual compartments for separating recyclables from regular waste, promoting better waste management practices. They are particularly beneficial for households seeking hygienic and efficient waste disposal solutions. Track Topic" [ref=f782e1635]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-trash-cans
+                      - generic [ref=f782e1636]:
+                        - generic [ref=f782e1637]:
+                          - generic [ref=f782e1639]: Smart trash cans
+                          - generic [ref=f782e1642]:
+                            - generic [ref=f782e1643]:
+                              - generic [ref=f782e1644]: 3.6K
+                              - generic [ref=f782e1645]: Volume
+                            - generic [ref=f782e1646]:
+                              - generic [ref=f782e1647]: +3200%
+                              - generic [ref=f782e1648]: Growth
+                        - generic [ref=f782e1652]:
+                          - generic [ref=f782e1653]: Advanced waste disposal units that incorporate technology to enhance functionality and convenience. These trash cans often feature motion sensors for touch-free operation, voice control capabilities, and dual compartments for separating recyclables from regular waste, promoting better waste management practices. They are particularly beneficial for households seeking hygienic and efficient waste disposal solutions.
+                          - generic [ref=f782e1657]: Track Topic
+                  - link "Denon dj 22.2K Volume +39% Growth Manufacturer of professional audio and disc jockey (DJ) equipment, offering a range of products including CD players, recorders, audio players, handheld recorders, DJ turntables, and mixers. Denon DJ is known for its high-quality, innovative products that enhance the performance of live artists, setting it apart from competitors with its advanced technology and reliability. The primary target demographic includes professional DJs, live performers, and audio enthusiasts seeking top-tier equipment for their performances and recordings. Track Topic" [ref=f782e1658] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/denon-dj
+                    - link "Denon dj 22.2K Volume +39% Growth Manufacturer of professional audio and disc jockey (DJ) equipment, offering a range of products including CD players, recorders, audio players, handheld recorders, DJ turntables, and mixers. Denon DJ is known for its high-quality, innovative products that enhance the performance of live artists, setting it apart from competitors with its advanced technology and reliability. The primary target demographic includes professional DJs, live performers, and audio enthusiasts seeking top-tier equipment for their performances and recordings. Track Topic" [ref=f782e1659]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/denon-dj
+                      - generic [ref=f782e1660]:
+                        - generic [ref=f782e1661]:
+                          - generic [ref=f782e1663]: Denon dj
+                          - generic [ref=f782e1666]:
+                            - generic [ref=f782e1667]:
+                              - generic [ref=f782e1668]: 22.2K
+                              - generic [ref=f782e1669]: Volume
+                            - generic [ref=f782e1670]:
+                              - generic [ref=f782e1671]: +39%
+                              - generic [ref=f782e1672]: Growth
+                        - generic [ref=f782e1676]:
+                          - generic [ref=f782e1677]: Manufacturer of professional audio and disc jockey (DJ) equipment, offering a range of products including CD players, recorders, audio players, handheld recorders, DJ turntables, and mixers. Denon DJ is known for its high-quality, innovative products that enhance the performance of live artists, setting it apart from competitors with its advanced technology and reliability. The primary target demographic includes professional DJs, live performers, and audio enthusiasts seeking top-tier equipment for their performances and recordings.
+                          - generic [ref=f782e1681]: Track Topic
+                  - link "Wax seals 40.5K Volume +17% Growth Wax seals are traditional methods used to authenticate and secure documents by imprinting a unique design into melted wax. Historically, they were used to sign contracts, agreements, and letters, serving as a means of verifying the authenticity and integrity of documents. Wax seals are primarily utilized by individuals and organizations seeking to add a touch of historical elegance and security to their correspondence and official documents. Track Topic" [ref=f782e1682] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wax-seals
+                    - link "Wax seals 40.5K Volume +17% Growth Wax seals are traditional methods used to authenticate and secure documents by imprinting a unique design into melted wax. Historically, they were used to sign contracts, agreements, and letters, serving as a means of verifying the authenticity and integrity of documents. Wax seals are primarily utilized by individuals and organizations seeking to add a touch of historical elegance and security to their correspondence and official documents. Track Topic" [ref=f782e1683]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wax-seals
+                      - generic [ref=f782e1684]:
+                        - generic [ref=f782e1685]:
+                          - generic [ref=f782e1687]: Wax seals
+                          - generic [ref=f782e1690]:
+                            - generic [ref=f782e1691]:
+                              - generic [ref=f782e1692]: 40.5K
+                              - generic [ref=f782e1693]: Volume
+                            - generic [ref=f782e1694]:
+                              - generic [ref=f782e1695]: +17%
+                              - generic [ref=f782e1696]: Growth
+                        - generic [ref=f782e1700]:
+                          - generic [ref=f782e1701]: Wax seals are traditional methods used to authenticate and secure documents by imprinting a unique design into melted wax. Historically, they were used to sign contracts, agreements, and letters, serving as a means of verifying the authenticity and integrity of documents. Wax seals are primarily utilized by individuals and organizations seeking to add a touch of historical elegance and security to their correspondence and official documents.
+                          - generic [ref=f782e1705]: Track Topic
+                  - link "Bachelor of commerce 60.5K Volume +91% Growth Undergraduate degree focusing on commerce and related subjects, designed to provide students with a broad range of managerial skills. The curriculum typically includes courses in accounting, finance, business management, economics, marketing, and business law, with some programs offering specializations in areas such as international business and human resource management. This degree is aimed at individuals seeking careers in accounting, finance, marketing, human resources, and management, and is globally recognized. Track Topic" [ref=f782e1706] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bachelor-of-commerce
+                    - link "Bachelor of commerce 60.5K Volume +91% Growth Undergraduate degree focusing on commerce and related subjects, designed to provide students with a broad range of managerial skills. The curriculum typically includes courses in accounting, finance, business management, economics, marketing, and business law, with some programs offering specializations in areas such as international business and human resource management. This degree is aimed at individuals seeking careers in accounting, finance, marketing, human resources, and management, and is globally recognized. Track Topic" [ref=f782e1707]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bachelor-of-commerce
+                      - generic [ref=f782e1708]:
+                        - generic [ref=f782e1709]:
+                          - generic [ref=f782e1711]: Bachelor of commerce
+                          - generic [ref=f782e1714]:
+                            - generic [ref=f782e1715]:
+                              - generic [ref=f782e1716]: 60.5K
+                              - generic [ref=f782e1717]: Volume
+                            - generic [ref=f782e1718]:
+                              - generic [ref=f782e1719]: +91%
+                              - generic [ref=f782e1720]: Growth
+                        - generic [ref=f782e1724]:
+                          - generic [ref=f782e1725]: Undergraduate degree focusing on commerce and related subjects, designed to provide students with a broad range of managerial skills. The curriculum typically includes courses in accounting, finance, business management, economics, marketing, and business law, with some programs offering specializations in areas such as international business and human resource management. This degree is aimed at individuals seeking careers in accounting, finance, marketing, human resources, and management, and is globally recognized.
+                          - generic [ref=f782e1729]: Track Topic
+                  - link "Export & import business 14.8K Volume +533% Growth The export and import business involves the buying and selling of goods and services across international borders. It allows companies to expand their markets, increase sales, and diversify revenue streams by exporting, while importing helps meet consumer demand, reduce costs, or obtain products not available locally. This business is essential for companies looking to engage in international trade and benefit from global market opportunities. Track Topic" [ref=f782e1730] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/export-and-import-business
+                    - link "Export & import business 14.8K Volume +533% Growth The export and import business involves the buying and selling of goods and services across international borders. It allows companies to expand their markets, increase sales, and diversify revenue streams by exporting, while importing helps meet consumer demand, reduce costs, or obtain products not available locally. This business is essential for companies looking to engage in international trade and benefit from global market opportunities. Track Topic" [ref=f782e1731]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/export-and-import-business
+                      - generic [ref=f782e1732]:
+                        - generic [ref=f782e1733]:
+                          - generic [ref=f782e1735]: Export & import business
+                          - generic [ref=f782e1738]:
+                            - generic [ref=f782e1739]:
+                              - generic [ref=f782e1740]: 14.8K
+                              - generic [ref=f782e1741]: Volume
+                            - generic [ref=f782e1742]:
+                              - generic [ref=f782e1743]: +533%
+                              - generic [ref=f782e1744]: Growth
+                        - generic [ref=f782e1748]:
+                          - generic [ref=f782e1749]: The export and import business involves the buying and selling of goods and services across international borders. It allows companies to expand their markets, increase sales, and diversify revenue streams by exporting, while importing helps meet consumer demand, reduce costs, or obtain products not available locally. This business is essential for companies looking to engage in international trade and benefit from global market opportunities.
+                          - generic [ref=f782e1753]: Track Topic
+                  - link "Pioneer DJ 135K Volume +79% Growth Brand specializing in DJ products, including media players, DJ software controllers, turntables, DJ mixers, headphones, and effects units. It differentiates itself by offering high-quality, reliable equipment that is widely used by professional DJs around the world. The target demographic includes professional and aspiring DJs seeking top-tier performance and durability in their equipment. Track Topic" [ref=f782e1754] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pioneer-dj
+                    - link "Pioneer DJ 135K Volume +79% Growth Brand specializing in DJ products, including media players, DJ software controllers, turntables, DJ mixers, headphones, and effects units. It differentiates itself by offering high-quality, reliable equipment that is widely used by professional DJs around the world. The target demographic includes professional and aspiring DJs seeking top-tier performance and durability in their equipment. Track Topic" [ref=f782e1755]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pioneer-dj
+                      - generic [ref=f782e1756]:
+                        - generic [ref=f782e1757]:
+                          - generic [ref=f782e1759]: Pioneer DJ
+                          - generic [ref=f782e1762]:
+                            - generic [ref=f782e1763]:
+                              - generic [ref=f782e1764]: 135K
+                              - generic [ref=f782e1765]: Volume
+                            - generic [ref=f782e1766]:
+                              - generic [ref=f782e1767]: +79%
+                              - generic [ref=f782e1768]: Growth
+                        - generic [ref=f782e1772]:
+                          - generic [ref=f782e1773]: Brand specializing in DJ products, including media players, DJ software controllers, turntables, DJ mixers, headphones, and effects units. It differentiates itself by offering high-quality, reliable equipment that is widely used by professional DJs around the world. The target demographic includes professional and aspiring DJs seeking top-tier performance and durability in their equipment.
+                          - generic [ref=f782e1777]: Track Topic
+                  - link "Dr Dennis Gross 49.5K Volume +88% Growth A board-certified dermatologist and dermatologic surgeon with over 25 years of experience, known for his expertise in skincare. He is the founder of Dr. Dennis Gross Dermatology, an exclusive dermatology practice located on 5th Avenue in Manhattan, New York, and has developed a line of skincare products under the brand name Dr. Dennis Gross Skincare, based on his professional experience as a clinician, practicing dermatologist, and researcher. The target demographic for his products and services includes individuals seeking advanced dermatological care and high-quality skincare solutions. Track Topic" [ref=f782e1778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dr-dennis-gross
+                    - link "Dr Dennis Gross 49.5K Volume +88% Growth A board-certified dermatologist and dermatologic surgeon with over 25 years of experience, known for his expertise in skincare. He is the founder of Dr. Dennis Gross Dermatology, an exclusive dermatology practice located on 5th Avenue in Manhattan, New York, and has developed a line of skincare products under the brand name Dr. Dennis Gross Skincare, based on his professional experience as a clinician, practicing dermatologist, and researcher. The target demographic for his products and services includes individuals seeking advanced dermatological care and high-quality skincare solutions. Track Topic" [ref=f782e1779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dr-dennis-gross
+                      - generic [ref=f782e1780]:
+                        - generic [ref=f782e1781]:
+                          - generic [ref=f782e1783]: Dr Dennis Gross
+                          - generic [ref=f782e1786]:
+                            - generic [ref=f782e1787]:
+                              - generic [ref=f782e1788]: 49.5K
+                              - generic [ref=f782e1789]: Volume
+                            - generic [ref=f782e1790]:
+                              - generic [ref=f782e1791]: +88%
+                              - generic [ref=f782e1792]: Growth
+                        - generic [ref=f782e1796]:
+                          - generic [ref=f782e1797]: A board-certified dermatologist and dermatologic surgeon with over 25 years of experience, known for his expertise in skincare. He is the founder of Dr. Dennis Gross Dermatology, an exclusive dermatology practice located on 5th Avenue in Manhattan, New York, and has developed a line of skincare products under the brand name Dr. Dennis Gross Skincare, based on his professional experience as a clinician, practicing dermatologist, and researcher. The target demographic for his products and services includes individuals seeking advanced dermatological care and high-quality skincare solutions.
+                          - generic [ref=f782e1801]: Track Topic
+                  - link "Two person table 720 Volume +50% Growth A small dining set designed to accommodate two people, typically including a table and two chairs. These sets are ideal for small spaces and are available in various styles and materials, offering both functionality and aesthetic appeal. Two person tables are particularly suited for couples, small apartments, and compact dining areas. Track Topic" [ref=f782e1802] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/two-person-table
+                    - link "Two person table 720 Volume +50% Growth A small dining set designed to accommodate two people, typically including a table and two chairs. These sets are ideal for small spaces and are available in various styles and materials, offering both functionality and aesthetic appeal. Two person tables are particularly suited for couples, small apartments, and compact dining areas. Track Topic" [ref=f782e1803]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/two-person-table
+                      - generic [ref=f782e1804]:
+                        - generic [ref=f782e1805]:
+                          - generic [ref=f782e1807]: Two person table
+                          - generic [ref=f782e1810]:
+                            - generic [ref=f782e1811]:
+                              - generic [ref=f782e1812]: "720"
+                              - generic [ref=f782e1813]: Volume
+                            - generic [ref=f782e1814]:
+                              - generic [ref=f782e1815]: +50%
+                              - generic [ref=f782e1816]: Growth
+                        - generic [ref=f782e1820]:
+                          - generic [ref=f782e1821]: A small dining set designed to accommodate two people, typically including a table and two chairs. These sets are ideal for small spaces and are available in various styles and materials, offering both functionality and aesthetic appeal. Two person tables are particularly suited for couples, small apartments, and compact dining areas.
+                          - generic [ref=f782e1825]: Track Topic
+                  - link "Togo sofa 49.5K Volume +73% Growth A distinctive piece of furniture designed by Michel Ducaroy for Ligne Roset in 1973, known for its unique design and comfort. It features a hunk of foam generously quilted with polyester, giving it a wrinkled, crumpled appearance often compared to the wrinkles of a Shar-Pei dog or a newborn. The Togo sofa is celebrated for its ergonomic design and has become an iconic piece in modern furniture design, appealing to those who value both aesthetics and comfort in their living spaces. Track Topic" [ref=f782e1826] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/togo-sofa
+                    - link "Togo sofa 49.5K Volume +73% Growth A distinctive piece of furniture designed by Michel Ducaroy for Ligne Roset in 1973, known for its unique design and comfort. It features a hunk of foam generously quilted with polyester, giving it a wrinkled, crumpled appearance often compared to the wrinkles of a Shar-Pei dog or a newborn. The Togo sofa is celebrated for its ergonomic design and has become an iconic piece in modern furniture design, appealing to those who value both aesthetics and comfort in their living spaces. Track Topic" [ref=f782e1827]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/togo-sofa
+                      - generic [ref=f782e1828]:
+                        - generic [ref=f782e1829]:
+                          - generic [ref=f782e1831]: Togo sofa
+                          - generic [ref=f782e1834]:
+                            - generic [ref=f782e1835]:
+                              - generic [ref=f782e1836]: 49.5K
+                              - generic [ref=f782e1837]: Volume
+                            - generic [ref=f782e1838]:
+                              - generic [ref=f782e1839]: +73%
+                              - generic [ref=f782e1840]: Growth
+                        - generic [ref=f782e1844]:
+                          - generic [ref=f782e1845]: A distinctive piece of furniture designed by Michel Ducaroy for Ligne Roset in 1973, known for its unique design and comfort. It features a hunk of foam generously quilted with polyester, giving it a wrinkled, crumpled appearance often compared to the wrinkles of a Shar-Pei dog or a newborn. The Togo sofa is celebrated for its ergonomic design and has become an iconic piece in modern furniture design, appealing to those who value both aesthetics and comfort in their living spaces.
+                          - generic [ref=f782e1849]: Track Topic
+                  - link "Stacked jeans 49.5K Volume +150% Growth A style of jeans characterized by their extra length and tapered fit from the knee down to the ankle, resulting in excess fabric that stacks on top of itself. This design creates a unique, layered appearance that differentiates it from other jean styles, offering a modern and edgy look. Stacked jeans are particularly popular among fashion-forward individuals and those seeking a distinctive, streetwear-inspired aesthetic. Track Topic" [ref=f782e1850] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stacked-jeans
+                    - link "Stacked jeans 49.5K Volume +150% Growth A style of jeans characterized by their extra length and tapered fit from the knee down to the ankle, resulting in excess fabric that stacks on top of itself. This design creates a unique, layered appearance that differentiates it from other jean styles, offering a modern and edgy look. Stacked jeans are particularly popular among fashion-forward individuals and those seeking a distinctive, streetwear-inspired aesthetic. Track Topic" [ref=f782e1851]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stacked-jeans
+                      - generic [ref=f782e1852]:
+                        - generic [ref=f782e1853]:
+                          - generic [ref=f782e1855]: Stacked jeans
+                          - generic [ref=f782e1858]:
+                            - generic [ref=f782e1859]:
+                              - generic [ref=f782e1860]: 49.5K
+                              - generic [ref=f782e1861]: Volume
+                            - generic [ref=f782e1862]:
+                              - generic [ref=f782e1863]: +150%
+                              - generic [ref=f782e1864]: Growth
+                        - generic [ref=f782e1868]:
+                          - generic [ref=f782e1869]: A style of jeans characterized by their extra length and tapered fit from the knee down to the ankle, resulting in excess fabric that stacks on top of itself. This design creates a unique, layered appearance that differentiates it from other jean styles, offering a modern and edgy look. Stacked jeans are particularly popular among fashion-forward individuals and those seeking a distinctive, streetwear-inspired aesthetic.
+                          - generic [ref=f782e1873]: Track Topic
+                - generic [ref=f782e1875]:
+                  - generic [ref=f782e1876] [cursor=pointer]: "1"
+                  - link "2" [ref=f782e1877] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=2&brands=false
+                  - link "3" [ref=f782e1878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=3&brands=false
+                  - link [ref=f782e1879] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f782e1880]
+              - contentinfo [ref=f782e1152]:
+                - paragraph [ref=f782e1153]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f781e39]:
+          - list "유용한 링크" [ref=f781e41]:
+            - listitem [ref=f781e42]:
+              - link "쿠키 설정" [ref=f781e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f781e44]:
+              - link "법률 정보" [ref=f781e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f781e46]:
+              - link "문의하기" [ref=f781e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f781e48] [cursor=pointer]
+        - contentinfo [ref=f781e53]:
+          - generic [ref=f781e54]:
+            - generic [ref=f781e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f781e56]
+              - paragraph [ref=f781e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f781e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f781e59]:
+              - generic [ref=f781e60]:
+                - paragraph [ref=f781e61]: Semrush
+                - list [ref=f781e62]:
+                  - listitem [ref=f781e63]:
+                    - link "Semrush One" [ref=f781e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f781e65]:
+                    - link "기능" [ref=f781e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f781e67]:
+                    - link "가격" [ref=f781e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f781e69]:
+                    - link "Semrush 비교" [ref=f781e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f781e71]:
+                    - link "성공사례" [ref=f781e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f781e73]:
+                    - link "통계 자료 및 수치" [ref=f781e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f781e75]:
+                    - link "제휴 프로그램" [ref=f781e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f781e77]:
+                - paragraph [ref=f781e78]: 추가 도구
+                - list [ref=f781e79]:
+                  - listitem [ref=f781e80]:
+                    - link "엔터프라이즈 SEO" [ref=f781e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f781e82]:
+                    - link "엔터프라이즈 AIO" [ref=f781e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f781e84]:
+                    - link "엔터프라이즈 SI" [ref=f781e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f781e86]:
+                    - link "Insights24" [ref=f781e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f781e88]:
+                    - link "Mfour" [ref=f781e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f781e90]:
+                    - link "App Center" [ref=f781e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f781e92]:
+                    - link "상위 웹사이트" [ref=f781e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f781e94]:
+                    - link "무료 도구" [ref=f781e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f781e96]:
+                    - link "Sensor" [ref=f781e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f781e98]:
+                - paragraph [ref=f781e99]: 회사
+                - list [ref=f781e100]:
+                  - listitem [ref=f781e101]:
+                    - link "회사 정보" [ref=f781e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f781e103]:
+                    - link "뉴스" [ref=f781e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f781e105]:
+                    - link "지원 가능 직무" [ref=f781e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f781e107]:
+                    - link "파트너" [ref=f781e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f781e109]:
+                    - link "Semrush Select" [ref=f781e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f781e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f781e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f781e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f781e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f781e115]:
+                    - link "문의하기" [ref=f781e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f781e117]:
+                - generic [ref=f781e118]:
+                  - paragraph [ref=f781e119]: 지원
+                  - list [ref=f781e120]:
+                    - listitem [ref=f781e121]:
+                      - link "지식 베이스" [ref=f781e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f781e123]:
+                      - link "아카데미" [ref=f781e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f781e125]:
+                      - link "Semrush API" [ref=f781e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f781e127]:
+                  - paragraph [ref=f781e128]: 업계 뉴스
+                  - list [ref=f781e129]:
+                    - listitem [ref=f781e130]:
+                      - link "Semrush 블로그" [ref=f781e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f781e132]:
+                      - link "웨비나" [ref=f781e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f781e134]:
+                      - link "앰배서더 프로그램" [ref=f781e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f781e136]:
+              - list [ref=f781e137]:
+                - listitem [ref=f781e138]:
+                  - link "Semrush linkedin" [ref=f781e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f781e140]:
+                  - link "Semrush instagram" [ref=f781e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f781e142]:
+                  - link "Semrush tiktok" [ref=f781e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f781e144]:
+                  - link "Semrush youtube" [ref=f781e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f781e146]:
+                  - link "Semrush facebook" [ref=f781e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f781e148]:
+                  - link "Semrush twitter" [ref=f781e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f781e150]:
+                - link "Adobe" [ref=f781e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f781e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f781e154]:
+              - listitem [ref=f781e155]:
+                - link "개인정보처리방침" [ref=f781e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f781e157]:
+                - link "서비스 약관" [ref=f781e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f781e159]:
+                - link "쿠키 설정" [ref=f781e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f781e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f781e164]:
+    
+  - button "Open Intercom Messenger" [ref=f781e165] [cursor=pointer]:
+    - img [ref=f781e167]
+    - generic:
+      - img

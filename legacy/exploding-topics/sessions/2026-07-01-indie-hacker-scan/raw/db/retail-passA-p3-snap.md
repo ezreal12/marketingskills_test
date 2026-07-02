@@ -1,0 +1,820 @@
+- generic [active] [ref=f770e1]:
+  - generic [ref=f770e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f770e4]
+    - generic [ref=f770e5]:
+      - main [ref=f770e6]:
+        - generic [ref=f770e8]:
+          - generic [ref=f770e10]:
+            - generic [ref=f770e11]:
+              - link "Go to Semrush home" [ref=f770e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f770e13]
+              - navigation [ref=f770e15]:
+                - link "My apps" [ref=f770e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f770e18]: My apps
+                - link "Store" [ref=f770e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f770e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f770e22]:
+              - link "Exploding Topics" [ref=f770e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f770e25]: Exploding Topics
+            - generic [ref=f770e26]:
+              - link "User manual" [ref=f770e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f770e28]:
+                  - img
+                  - generic [ref=f770e29]: User manual
+              - button "Send feedback" [ref=f770e30] [cursor=pointer]:
+                - generic [ref=f770e31]:
+                  - img
+                  - generic [ref=f770e32]: Send feedback
+              - button "Open the app settings menu" [ref=f770e33] [cursor=pointer]:
+                - img [ref=f770e35]
+          - iframe [ref=f770e38]:
+            - generic [ref=f771e81]:
+              - generic [ref=f771e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f771e83]:
+                  - link [ref=f771e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f771e85]
+                  - link "Dashboard" [ref=f771e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f771e105]
+                    - generic [ref=f771e109]: Dashboard
+                  - link "Trend Tracking" [ref=f771e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f771e112]
+                    - generic [ref=f771e120]: Trend Tracking
+                  - link "Trends Database" [ref=f771e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f771e123]
+                    - generic [ref=f771e128]: Trends Database
+                    - img [ref=f771e129]
+                  - link "TikTok Insights BETA" [ref=f771e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f771e133]
+                    - generic [ref=f771e137]: TikTok Insights
+                    - generic [ref=f771e138]: BETA
+                  - link "Trend Analysis" [ref=f771e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f771e141]
+                    - generic [ref=f771e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f771e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f771e148]
+                    - generic [ref=f771e151]: Trending Startups
+                  - link "Trending Products" [ref=f771e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f771e154]
+                    - generic [ref=f771e161]: Trending Products
+                  - link "Meta Trends" [ref=f771e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f771e164]
+                    - generic [ref=f771e168]: Meta Trends
+                  - link "Reports Library" [ref=f771e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f771e171]
+                    - generic [ref=f771e178]: Reports Library
+                  - link "API Access" [ref=f771e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f771e181]
+                    - generic [ref=f771e185]: API Access
+              - generic [ref=f771e186]:
+                - generic [ref=f771e187]:
+                  - link "Database" [ref=f771e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f771e189]: /
+                  - generic [ref=f771e190]: Retail
+                - generic [ref=f771e191]:
+                  - generic [ref=f771e192]: Retail Topics
+                  - button "Export Trend Data to CSV" [ref=f771e194] [cursor=pointer]:
+                    - img [ref=f771e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f771e199]:
+                  - generic [ref=f771e200]:
+                    - generic [ref=f771e201]: Sort By
+                    - generic [ref=f771e206] [cursor=pointer]:
+                      - generic [ref=f771e207]: Growth
+                      - img [ref=f771e208]
+                  - generic [ref=f771e210]:
+                    - generic [ref=f771e211]: Timeframe
+                    - generic [ref=f771e216] [cursor=pointer]:
+                      - generic [ref=f771e217]: 5 years
+                      - img [ref=f771e218]
+                  - generic [ref=f771e220]:
+                    - generic [ref=f771e221]: Growth
+                    - generic [ref=f771e226] [cursor=pointer]:
+                      - generic [ref=f771e227]: exploding
+                      - img [ref=f771e228]
+                  - generic [ref=f771e230]:
+                    - generic [ref=f771e231]: Type
+                    - generic [ref=f771e236] [cursor=pointer]:
+                      - generic [ref=f771e237]: brands
+                      - img [ref=f771e238]
+                  - generic [ref=f771e240]:
+                    - generic [ref=f771e241]: Volatility
+                    - generic [ref=f771e246] [cursor=pointer]:
+                      - generic [ref=f771e247]: Volatile + Stable
+                      - img [ref=f771e248]
+                - generic [ref=f771e251]:
+                  - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f771e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                    - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f771e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                      - generic [ref=f771e255]:
+                        - generic [ref=f771e256]:
+                          - generic [ref=f771e258]: Edikted
+                          - generic [ref=f771e261]:
+                            - generic [ref=f771e262]:
+                              - generic [ref=f771e263]: 1.5M
+                              - generic [ref=f771e264]: Volume
+                            - generic [ref=f771e265]:
+                              - generic [ref=f771e266]: +1467%
+                              - generic [ref=f771e267]: Growth
+                        - generic [ref=f771e271]:
+                          - generic [ref=f771e272]: Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok.
+                          - generic [ref=f771e276]: Track Topic
+                  - link "Ecoflow 673K Volume +1440% Growth Company specializing in the development, manufacturing, and distribution of energy storage batteries. EcoFlow Technology Ltd. offers a range of products including portable home batteries, outdoor batteries, and professional batteries, differentiating itself with innovative energy solutions and high-performance products. The company's target demographic includes homeowners, outdoor enthusiasts, and professionals in need of reliable and portable energy storage solutions. Track Topic" [ref=f771e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ecoflow
+                    - link "Ecoflow 673K Volume +1440% Growth Company specializing in the development, manufacturing, and distribution of energy storage batteries. EcoFlow Technology Ltd. offers a range of products including portable home batteries, outdoor batteries, and professional batteries, differentiating itself with innovative energy solutions and high-performance products. The company's target demographic includes homeowners, outdoor enthusiasts, and professionals in need of reliable and portable energy storage solutions. Track Topic" [ref=f771e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ecoflow
+                      - generic [ref=f771e280]:
+                        - generic [ref=f771e281]:
+                          - generic [ref=f771e283]: Ecoflow
+                          - generic [ref=f771e286]:
+                            - generic [ref=f771e287]:
+                              - generic [ref=f771e288]: 673K
+                              - generic [ref=f771e289]: Volume
+                            - generic [ref=f771e290]:
+                              - generic [ref=f771e291]: +1440%
+                              - generic [ref=f771e292]: Growth
+                        - generic [ref=f771e296]:
+                          - generic [ref=f771e297]: Company specializing in the development, manufacturing, and distribution of energy storage batteries. EcoFlow Technology Ltd. offers a range of products including portable home batteries, outdoor batteries, and professional batteries, differentiating itself with innovative energy solutions and high-performance products. The company's target demographic includes homeowners, outdoor enthusiasts, and professionals in need of reliable and portable energy storage solutions.
+                          - generic [ref=f771e301]: Track Topic
+                  - link "Kitsch hair 9.9K Volume +1433% Growth Female-owned brand offering vegan and cruelty-free hair and body care products. Kitsch differentiates itself with a range of rice bar shampoos, conditioners, and rosemary oil designed for hair growth, providing moisturizing and volumizing benefits. The brand primarily targets individuals seeking ethical, sustainable, and effective hair care solutions. Track Topic" [ref=f771e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kitsch-hair
+                    - link "Kitsch hair 9.9K Volume +1433% Growth Female-owned brand offering vegan and cruelty-free hair and body care products. Kitsch differentiates itself with a range of rice bar shampoos, conditioners, and rosemary oil designed for hair growth, providing moisturizing and volumizing benefits. The brand primarily targets individuals seeking ethical, sustainable, and effective hair care solutions. Track Topic" [ref=f771e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kitsch-hair
+                      - generic [ref=f771e305]:
+                        - generic [ref=f771e306]:
+                          - generic [ref=f771e308]: Kitsch hair
+                          - generic [ref=f771e311]:
+                            - generic [ref=f771e312]:
+                              - generic [ref=f771e313]: 9.9K
+                              - generic [ref=f771e314]: Volume
+                            - generic [ref=f771e315]:
+                              - generic [ref=f771e316]: +1433%
+                              - generic [ref=f771e317]: Growth
+                        - generic [ref=f771e321]:
+                          - generic [ref=f771e322]: Female-owned brand offering vegan and cruelty-free hair and body care products. Kitsch differentiates itself with a range of rice bar shampoos, conditioners, and rosemary oil designed for hair growth, providing moisturizing and volumizing benefits. The brand primarily targets individuals seeking ethical, sustainable, and effective hair care solutions.
+                          - generic [ref=f771e326]: Track Topic
+                  - link "Cardtrader 450K Volume +1417% Growth Online marketplace where individuals and shops can buy and sell trading cards for games such as Magic the Gathering (MTG), Yu-Gi-Oh!, and Pokémon TCG. It differentiates itself by offering a wide range of cards and a user-friendly platform that facilitates easy transactions between buyers and sellers. The platform primarily targets trading card enthusiasts and collectors looking for a reliable and comprehensive marketplace to buy and sell their cards. Track Topic" [ref=f771e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cardtrader
+                    - link "Cardtrader 450K Volume +1417% Growth Online marketplace where individuals and shops can buy and sell trading cards for games such as Magic the Gathering (MTG), Yu-Gi-Oh!, and Pokémon TCG. It differentiates itself by offering a wide range of cards and a user-friendly platform that facilitates easy transactions between buyers and sellers. The platform primarily targets trading card enthusiasts and collectors looking for a reliable and comprehensive marketplace to buy and sell their cards. Track Topic" [ref=f771e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cardtrader
+                      - generic [ref=f771e330]:
+                        - generic [ref=f771e331]:
+                          - generic [ref=f771e333]: Cardtrader
+                          - generic [ref=f771e336]:
+                            - generic [ref=f771e337]:
+                              - generic [ref=f771e338]: 450K
+                              - generic [ref=f771e339]: Volume
+                            - generic [ref=f771e340]:
+                              - generic [ref=f771e341]: +1417%
+                              - generic [ref=f771e342]: Growth
+                        - generic [ref=f771e346]:
+                          - generic [ref=f771e347]: Online marketplace where individuals and shops can buy and sell trading cards for games such as Magic the Gathering (MTG), Yu-Gi-Oh!, and Pokémon TCG. It differentiates itself by offering a wide range of cards and a user-friendly platform that facilitates easy transactions between buyers and sellers. The platform primarily targets trading card enthusiasts and collectors looking for a reliable and comprehensive marketplace to buy and sell their cards.
+                          - generic [ref=f771e351]: Track Topic
+                  - link "Piglet in Bed 60.5K Volume +1350% Growth Brand specializing in comfortable and high-quality bedding and loungewear. Piglet in Bed differentiates itself by emphasizing sincere comfort in both its products and shopping experience, offering free delivery on orders over $60, a rewards program, and easy 90-day returns. The brand primarily targets individuals seeking premium, cozy home textiles and loungewear. Track Topic" [ref=f771e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/piglet-in-bed
+                    - link "Piglet in Bed 60.5K Volume +1350% Growth Brand specializing in comfortable and high-quality bedding and loungewear. Piglet in Bed differentiates itself by emphasizing sincere comfort in both its products and shopping experience, offering free delivery on orders over $60, a rewards program, and easy 90-day returns. The brand primarily targets individuals seeking premium, cozy home textiles and loungewear. Track Topic" [ref=f771e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/piglet-in-bed
+                      - generic [ref=f771e355]:
+                        - generic [ref=f771e356]:
+                          - generic [ref=f771e358]: Piglet in Bed
+                          - generic [ref=f771e361]:
+                            - generic [ref=f771e362]:
+                              - generic [ref=f771e363]: 60.5K
+                              - generic [ref=f771e364]: Volume
+                            - generic [ref=f771e365]:
+                              - generic [ref=f771e366]: +1350%
+                              - generic [ref=f771e367]: Growth
+                        - generic [ref=f771e371]:
+                          - generic [ref=f771e372]: Brand specializing in comfortable and high-quality bedding and loungewear. Piglet in Bed differentiates itself by emphasizing sincere comfort in both its products and shopping experience, offering free delivery on orders over $60, a rewards program, and easy 90-day returns. The brand primarily targets individuals seeking premium, cozy home textiles and loungewear.
+                          - generic [ref=f771e376]: Track Topic
+                  - link "OneSkin 40.5K Volume +1350% Growth Longevity-focused company developing products aimed at extending skin and body health by targeting the aging process. OneSkin differentiates itself by utilizing principles of aging and longevity science to create products designed to improve skin health and potentially slow down aging. The target demographic includes individuals interested in anti-aging solutions and maintaining long-term skin health. Track Topic" [ref=f771e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/oneskin
+                    - link "OneSkin 40.5K Volume +1350% Growth Longevity-focused company developing products aimed at extending skin and body health by targeting the aging process. OneSkin differentiates itself by utilizing principles of aging and longevity science to create products designed to improve skin health and potentially slow down aging. The target demographic includes individuals interested in anti-aging solutions and maintaining long-term skin health. Track Topic" [ref=f771e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/oneskin
+                      - generic [ref=f771e380]:
+                        - generic [ref=f771e381]:
+                          - generic [ref=f771e383]: OneSkin
+                          - generic [ref=f771e386]:
+                            - generic [ref=f771e387]:
+                              - generic [ref=f771e388]: 40.5K
+                              - generic [ref=f771e389]: Volume
+                            - generic [ref=f771e390]:
+                              - generic [ref=f771e391]: +1350%
+                              - generic [ref=f771e392]: Growth
+                        - generic [ref=f771e396]:
+                          - generic [ref=f771e397]: Longevity-focused company developing products aimed at extending skin and body health by targeting the aging process. OneSkin differentiates itself by utilizing principles of aging and longevity science to create products designed to improve skin health and potentially slow down aging. The target demographic includes individuals interested in anti-aging solutions and maintaining long-term skin health.
+                          - generic [ref=f771e401]: Track Topic
+                  - link "euhomy 6.6K Volume +1320% Growth Euhomy is a brand that offers a range of portable and compact refrigeration solutions, including car refrigerators, countertop ice makers, and beverage coolers. The brand differentiates itself by providing high-quality, energy-efficient products that are designed for convenience and ease of use, making them suitable for both home and travel purposes. Euhomy's products are primarily targeted at individuals seeking reliable and portable refrigeration options for various settings, including homes, offices, and outdoor activities. Track Topic" [ref=f771e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/euhomy
+                    - link "euhomy 6.6K Volume +1320% Growth Euhomy is a brand that offers a range of portable and compact refrigeration solutions, including car refrigerators, countertop ice makers, and beverage coolers. The brand differentiates itself by providing high-quality, energy-efficient products that are designed for convenience and ease of use, making them suitable for both home and travel purposes. Euhomy's products are primarily targeted at individuals seeking reliable and portable refrigeration options for various settings, including homes, offices, and outdoor activities. Track Topic" [ref=f771e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/euhomy
+                      - generic [ref=f771e405]:
+                        - generic [ref=f771e406]:
+                          - generic [ref=f771e408]: euhomy
+                          - generic [ref=f771e411]:
+                            - generic [ref=f771e412]:
+                              - generic [ref=f771e413]: 6.6K
+                              - generic [ref=f771e414]: Volume
+                            - generic [ref=f771e415]:
+                              - generic [ref=f771e416]: +1320%
+                              - generic [ref=f771e417]: Growth
+                        - generic [ref=f771e421]:
+                          - generic [ref=f771e422]: Euhomy is a brand that offers a range of portable and compact refrigeration solutions, including car refrigerators, countertop ice makers, and beverage coolers. The brand differentiates itself by providing high-quality, energy-efficient products that are designed for convenience and ease of use, making them suitable for both home and travel purposes. Euhomy's products are primarily targeted at individuals seeking reliable and portable refrigeration options for various settings, including homes, offices, and outdoor activities.
+                          - generic [ref=f771e426]: Track Topic
+                  - link "Gymreapers 40.5K Volume +1300% Growth Fitness brand that offers high-quality gym and weightlifting gear, including weightlifting belts, training shorts, and weightlifting shirts. Gymreapers differentiates itself by providing durable and well-reviewed products that cater to serious fitness enthusiasts and weightlifters. The brand primarily targets individuals who are dedicated to strength training and seek reliable, performance-enhancing gym equipment. Track Topic" [ref=f771e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gymreapers
+                    - link "Gymreapers 40.5K Volume +1300% Growth Fitness brand that offers high-quality gym and weightlifting gear, including weightlifting belts, training shorts, and weightlifting shirts. Gymreapers differentiates itself by providing durable and well-reviewed products that cater to serious fitness enthusiasts and weightlifters. The brand primarily targets individuals who are dedicated to strength training and seek reliable, performance-enhancing gym equipment. Track Topic" [ref=f771e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gymreapers
+                      - generic [ref=f771e430]:
+                        - generic [ref=f771e431]:
+                          - generic [ref=f771e433]: Gymreapers
+                          - generic [ref=f771e436]:
+                            - generic [ref=f771e437]:
+                              - generic [ref=f771e438]: 40.5K
+                              - generic [ref=f771e439]: Volume
+                            - generic [ref=f771e440]:
+                              - generic [ref=f771e441]: +1300%
+                              - generic [ref=f771e442]: Growth
+                        - generic [ref=f771e446]:
+                          - generic [ref=f771e447]: Fitness brand that offers high-quality gym and weightlifting gear, including weightlifting belts, training shorts, and weightlifting shirts. Gymreapers differentiates itself by providing durable and well-reviewed products that cater to serious fitness enthusiasts and weightlifters. The brand primarily targets individuals who are dedicated to strength training and seek reliable, performance-enhancing gym equipment.
+                          - generic [ref=f771e451]: Track Topic
+                  - link "Petpooja 74K Volume +1300% Growth Petpooja is a company that offers Point of Sale (POS) solutions specifically designed for the restaurant industry. Their platform provides a range of services including menu management, order management, online payment processing, table management, kitchen staff management, and customer relationship management (CRM) solutions, helping restaurants manage reports and analytics related to daily and monthly sales, profits, taxes, and online orders, including GST compliance. Petpooja primarily targets restaurant owners and managers seeking comprehensive and efficient POS systems to streamline their operations and enhance customer service. Track Topic" [ref=f771e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/petpooja
+                    - link "Petpooja 74K Volume +1300% Growth Petpooja is a company that offers Point of Sale (POS) solutions specifically designed for the restaurant industry. Their platform provides a range of services including menu management, order management, online payment processing, table management, kitchen staff management, and customer relationship management (CRM) solutions, helping restaurants manage reports and analytics related to daily and monthly sales, profits, taxes, and online orders, including GST compliance. Petpooja primarily targets restaurant owners and managers seeking comprehensive and efficient POS systems to streamline their operations and enhance customer service. Track Topic" [ref=f771e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/petpooja
+                      - generic [ref=f771e455]:
+                        - generic [ref=f771e456]:
+                          - generic [ref=f771e458]: Petpooja
+                          - generic [ref=f771e461]:
+                            - generic [ref=f771e462]:
+                              - generic [ref=f771e463]: 74K
+                              - generic [ref=f771e464]: Volume
+                            - generic [ref=f771e465]:
+                              - generic [ref=f771e466]: +1300%
+                              - generic [ref=f771e467]: Growth
+                        - generic [ref=f771e471]:
+                          - generic [ref=f771e472]: Petpooja is a company that offers Point of Sale (POS) solutions specifically designed for the restaurant industry. Their platform provides a range of services including menu management, order management, online payment processing, table management, kitchen staff management, and customer relationship management (CRM) solutions, helping restaurants manage reports and analytics related to daily and monthly sales, profits, taxes, and online orders, including GST compliance. Petpooja primarily targets restaurant owners and managers seeking comprehensive and efficient POS systems to streamline their operations and enhance customer service.
+                          - generic [ref=f771e476]: Track Topic
+                  - link "Valeton 22.2K Volume +1300% Growth Company specializing in producing music gear, particularly multi-effects processors for guitars and basses. Valeton's products include features like reverb, delay, looper, distortion, and overdrive, differentiating themselves with a wide range of effects in compact and affordable units. The target demographic includes guitarists and bassists looking for versatile and budget-friendly effects processors. Track Topic" [ref=f771e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/valeton
+                    - link "Valeton 22.2K Volume +1300% Growth Company specializing in producing music gear, particularly multi-effects processors for guitars and basses. Valeton's products include features like reverb, delay, looper, distortion, and overdrive, differentiating themselves with a wide range of effects in compact and affordable units. The target demographic includes guitarists and bassists looking for versatile and budget-friendly effects processors. Track Topic" [ref=f771e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/valeton
+                      - generic [ref=f771e480]:
+                        - generic [ref=f771e481]:
+                          - generic [ref=f771e483]: Valeton
+                          - generic [ref=f771e486]:
+                            - generic [ref=f771e487]:
+                              - generic [ref=f771e488]: 22.2K
+                              - generic [ref=f771e489]: Volume
+                            - generic [ref=f771e490]:
+                              - generic [ref=f771e491]: +1300%
+                              - generic [ref=f771e492]: Growth
+                        - generic [ref=f771e496]:
+                          - generic [ref=f771e497]: Company specializing in producing music gear, particularly multi-effects processors for guitars and basses. Valeton's products include features like reverb, delay, looper, distortion, and overdrive, differentiating themselves with a wide range of effects in compact and affordable units. The target demographic includes guitarists and bassists looking for versatile and budget-friendly effects processors.
+                          - generic [ref=f771e501]: Track Topic
+                  - link "Afnan perfumes 40.5K Volume +1280% Growth Founded in 2007 by Imran Fazlani, this brand is known for its unique and crafted fragrances designed to inspire experiences through quality and design. The company offers a wide range of scents and continuously explores new collections, setting itself apart with its commitment to innovation and high-quality ingredients. Afnan Perfumes primarily targets fragrance enthusiasts and individuals seeking distinctive, high-quality perfumes. Track Topic" [ref=f771e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/afnan-perfumes
+                    - link "Afnan perfumes 40.5K Volume +1280% Growth Founded in 2007 by Imran Fazlani, this brand is known for its unique and crafted fragrances designed to inspire experiences through quality and design. The company offers a wide range of scents and continuously explores new collections, setting itself apart with its commitment to innovation and high-quality ingredients. Afnan Perfumes primarily targets fragrance enthusiasts and individuals seeking distinctive, high-quality perfumes. Track Topic" [ref=f771e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/afnan-perfumes
+                      - generic [ref=f771e505]:
+                        - generic [ref=f771e506]:
+                          - generic [ref=f771e508]: Afnan perfumes
+                          - generic [ref=f771e511]:
+                            - generic [ref=f771e512]:
+                              - generic [ref=f771e513]: 40.5K
+                              - generic [ref=f771e514]: Volume
+                            - generic [ref=f771e515]:
+                              - generic [ref=f771e516]: +1280%
+                              - generic [ref=f771e517]: Growth
+                        - generic [ref=f771e521]:
+                          - generic [ref=f771e522]: Founded in 2007 by Imran Fazlani, this brand is known for its unique and crafted fragrances designed to inspire experiences through quality and design. The company offers a wide range of scents and continuously explores new collections, setting itself apart with its commitment to innovation and high-quality ingredients. Afnan Perfumes primarily targets fragrance enthusiasts and individuals seeking distinctive, high-quality perfumes.
+                          - generic [ref=f771e526]: Track Topic
+                  - link "District Vision 40.5K Volume +1267% Growth A company that researches and develops sports sunglasses and tools specifically designed for runners. District Vision focuses on creating high-quality products that cater to the unique needs of athletes, differentiating itself through its commitment to performance and innovation. The primary target demographic includes runners and athletes seeking specialized eyewear and accessories to enhance their performance. Track Topic" [ref=f771e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/district-vision
+                    - link "District Vision 40.5K Volume +1267% Growth A company that researches and develops sports sunglasses and tools specifically designed for runners. District Vision focuses on creating high-quality products that cater to the unique needs of athletes, differentiating itself through its commitment to performance and innovation. The primary target demographic includes runners and athletes seeking specialized eyewear and accessories to enhance their performance. Track Topic" [ref=f771e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/district-vision
+                      - generic [ref=f771e530]:
+                        - generic [ref=f771e531]:
+                          - generic [ref=f771e533]: District Vision
+                          - generic [ref=f771e536]:
+                            - generic [ref=f771e537]:
+                              - generic [ref=f771e538]: 40.5K
+                              - generic [ref=f771e539]: Volume
+                            - generic [ref=f771e540]:
+                              - generic [ref=f771e541]: +1267%
+                              - generic [ref=f771e542]: Growth
+                        - generic [ref=f771e546]:
+                          - generic [ref=f771e547]: A company that researches and develops sports sunglasses and tools specifically designed for runners. District Vision focuses on creating high-quality products that cater to the unique needs of athletes, differentiating itself through its commitment to performance and innovation. The primary target demographic includes runners and athletes seeking specialized eyewear and accessories to enhance their performance.
+                          - generic [ref=f771e551]: Track Topic
+                  - link "INNBeauty Project 9.9K Volume +1250% Growth Skincare brand offering a range of products aimed at enhancing skin health and appearance. The brand differentiates itself by incorporating a variety of active ingredients such as peptides, Vitamin C, ceramides, and bio-retinol to address specific skin concerns like elasticity, sun protection, and anti-aging. INNBeauty Project primarily targets individuals seeking effective and specialized skincare solutions. Track Topic" [ref=f771e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/innbeauty-project
+                    - link "INNBeauty Project 9.9K Volume +1250% Growth Skincare brand offering a range of products aimed at enhancing skin health and appearance. The brand differentiates itself by incorporating a variety of active ingredients such as peptides, Vitamin C, ceramides, and bio-retinol to address specific skin concerns like elasticity, sun protection, and anti-aging. INNBeauty Project primarily targets individuals seeking effective and specialized skincare solutions. Track Topic" [ref=f771e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/innbeauty-project
+                      - generic [ref=f771e555]:
+                        - generic [ref=f771e556]:
+                          - generic [ref=f771e558]: INNBeauty Project
+                          - generic [ref=f771e561]:
+                            - generic [ref=f771e562]:
+                              - generic [ref=f771e563]: 9.9K
+                              - generic [ref=f771e564]: Volume
+                            - generic [ref=f771e565]:
+                              - generic [ref=f771e566]: +1250%
+                              - generic [ref=f771e567]: Growth
+                        - generic [ref=f771e571]:
+                          - generic [ref=f771e572]: Skincare brand offering a range of products aimed at enhancing skin health and appearance. The brand differentiates itself by incorporating a variety of active ingredients such as peptides, Vitamin C, ceramides, and bio-retinol to address specific skin concerns like elasticity, sun protection, and anti-aging. INNBeauty Project primarily targets individuals seeking effective and specialized skincare solutions.
+                          - generic [ref=f771e576]: Track Topic
+                  - link "levoit 60.5K Volume +1233% Growth A brand specializing in home appliances, particularly air purifiers and humidifiers, aimed at improving indoor air quality. Known for modern designs, user-friendly features, and effective performance, the brand offers products that are both affordable and efficient. Levoit primarily targets consumers looking to enhance their home environment with reliable and cost-effective air quality solutions. Track Topic" [ref=f771e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/levoit
+                    - link "levoit 60.5K Volume +1233% Growth A brand specializing in home appliances, particularly air purifiers and humidifiers, aimed at improving indoor air quality. Known for modern designs, user-friendly features, and effective performance, the brand offers products that are both affordable and efficient. Levoit primarily targets consumers looking to enhance their home environment with reliable and cost-effective air quality solutions. Track Topic" [ref=f771e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/levoit
+                      - generic [ref=f771e580]:
+                        - generic [ref=f771e581]:
+                          - generic [ref=f771e583]: levoit
+                          - generic [ref=f771e586]:
+                            - generic [ref=f771e587]:
+                              - generic [ref=f771e588]: 60.5K
+                              - generic [ref=f771e589]: Volume
+                            - generic [ref=f771e590]:
+                              - generic [ref=f771e591]: +1233%
+                              - generic [ref=f771e592]: Growth
+                        - generic [ref=f771e596]:
+                          - generic [ref=f771e597]: A brand specializing in home appliances, particularly air purifiers and humidifiers, aimed at improving indoor air quality. Known for modern designs, user-friendly features, and effective performance, the brand offers products that are both affordable and efficient. Levoit primarily targets consumers looking to enhance their home environment with reliable and cost-effective air quality solutions.
+                          - generic [ref=f771e601]: Track Topic
+                  - link "Autods 165K Volume +1217% Growth Comprehensive dropshipping platform designed to automate and streamline the dropshipping process. It offers features such as price monitoring, automatic order fulfillment, and integration with major suppliers like Amazon and Wayfair, helping dropshippers manage their businesses more efficiently by automating tasks that would otherwise require manual intervention. AutoDS primarily targets dropshippers looking to optimize their operations and reduce manual workload. Track Topic" [ref=f771e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/autods
+                    - link "Autods 165K Volume +1217% Growth Comprehensive dropshipping platform designed to automate and streamline the dropshipping process. It offers features such as price monitoring, automatic order fulfillment, and integration with major suppliers like Amazon and Wayfair, helping dropshippers manage their businesses more efficiently by automating tasks that would otherwise require manual intervention. AutoDS primarily targets dropshippers looking to optimize their operations and reduce manual workload. Track Topic" [ref=f771e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/autods
+                      - generic [ref=f771e605]:
+                        - generic [ref=f771e606]:
+                          - generic [ref=f771e608]: Autods
+                          - generic [ref=f771e611]:
+                            - generic [ref=f771e612]:
+                              - generic [ref=f771e613]: 165K
+                              - generic [ref=f771e614]: Volume
+                            - generic [ref=f771e615]:
+                              - generic [ref=f771e616]: +1217%
+                              - generic [ref=f771e617]: Growth
+                        - generic [ref=f771e621]:
+                          - generic [ref=f771e622]: Comprehensive dropshipping platform designed to automate and streamline the dropshipping process. It offers features such as price monitoring, automatic order fulfillment, and integration with major suppliers like Amazon and Wayfair, helping dropshippers manage their businesses more efficiently by automating tasks that would otherwise require manual intervention. AutoDS primarily targets dropshippers looking to optimize their operations and reduce manual workload.
+                          - generic [ref=f771e626]: Track Topic
+                  - link "Saltair 110K Volume +1180% Growth Saltair is a body and hair care brand that integrates advanced skincare ingredients with nourishing oils and exotic botanicals to create effective and sensorial products. Emphasizing inclusivity, sustainability, and transparency, Saltair offers a range of products, including body washes, lotions, deodorants, and hair care items, all formulated to cater to diverse skin and hair types while being vegan, cruelty-free, and paraben-free. The brand primarily targets individuals seeking high-quality, eco-conscious personal care products that promote self-care and well-being. Track Topic" [ref=f771e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/saltair
+                    - link "Saltair 110K Volume +1180% Growth Saltair is a body and hair care brand that integrates advanced skincare ingredients with nourishing oils and exotic botanicals to create effective and sensorial products. Emphasizing inclusivity, sustainability, and transparency, Saltair offers a range of products, including body washes, lotions, deodorants, and hair care items, all formulated to cater to diverse skin and hair types while being vegan, cruelty-free, and paraben-free. The brand primarily targets individuals seeking high-quality, eco-conscious personal care products that promote self-care and well-being. Track Topic" [ref=f771e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/saltair
+                      - generic [ref=f771e630]:
+                        - generic [ref=f771e631]:
+                          - generic [ref=f771e633]: Saltair
+                          - generic [ref=f771e636]:
+                            - generic [ref=f771e637]:
+                              - generic [ref=f771e638]: 110K
+                              - generic [ref=f771e639]: Volume
+                            - generic [ref=f771e640]:
+                              - generic [ref=f771e641]: +1180%
+                              - generic [ref=f771e642]: Growth
+                        - generic [ref=f771e646]:
+                          - generic [ref=f771e647]: Saltair is a body and hair care brand that integrates advanced skincare ingredients with nourishing oils and exotic botanicals to create effective and sensorial products. Emphasizing inclusivity, sustainability, and transparency, Saltair offers a range of products, including body washes, lotions, deodorants, and hair care items, all formulated to cater to diverse skin and hair types while being vegan, cruelty-free, and paraben-free. The brand primarily targets individuals seeking high-quality, eco-conscious personal care products that promote self-care and well-being.
+                          - generic [ref=f771e651]: Track Topic
+                  - link "Cymbiotika 90.5K Volume +1160% Growth A company based in San Diego, California, specializing in vitamins and supplements. It offers products designed to improve energy levels, mental focus, physical stamina, and overall health, differentiating itself by providing cutting-edge, pure products. The target demographic includes individuals seeking to enhance their overall well-being and unlock their full potential. Track Topic" [ref=f771e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cymbiotika
+                    - link "Cymbiotika 90.5K Volume +1160% Growth A company based in San Diego, California, specializing in vitamins and supplements. It offers products designed to improve energy levels, mental focus, physical stamina, and overall health, differentiating itself by providing cutting-edge, pure products. The target demographic includes individuals seeking to enhance their overall well-being and unlock their full potential. Track Topic" [ref=f771e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cymbiotika
+                      - generic [ref=f771e655]:
+                        - generic [ref=f771e656]:
+                          - generic [ref=f771e658]: Cymbiotika
+                          - generic [ref=f771e661]:
+                            - generic [ref=f771e662]:
+                              - generic [ref=f771e663]: 90.5K
+                              - generic [ref=f771e664]: Volume
+                            - generic [ref=f771e665]:
+                              - generic [ref=f771e666]: +1160%
+                              - generic [ref=f771e667]: Growth
+                        - generic [ref=f771e671]:
+                          - generic [ref=f771e672]: A company based in San Diego, California, specializing in vitamins and supplements. It offers products designed to improve energy levels, mental focus, physical stamina, and overall health, differentiating itself by providing cutting-edge, pure products. The target demographic includes individuals seeking to enhance their overall well-being and unlock their full potential.
+                          - generic [ref=f771e676]: Track Topic
+                  - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f771e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                    - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f771e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                      - generic [ref=f771e680]:
+                        - generic [ref=f771e681]:
+                          - generic [ref=f771e683]: Jellycat
+                          - generic [ref=f771e686]:
+                            - generic [ref=f771e687]:
+                              - generic [ref=f771e688]: 6.12M
+                              - generic [ref=f771e689]: Volume
+                            - generic [ref=f771e690]:
+                              - generic [ref=f771e691]: +1150%
+                              - generic [ref=f771e692]: Growth
+                        - generic [ref=f771e696]:
+                          - generic [ref=f771e697]: London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys.
+                          - generic [ref=f771e701]: Track Topic
+                  - link "bedsure 18.1K Volume +1150% Growth Bedsure is an internet-first brand established in 2016, specializing in a wide range of bedding products. The company offers items such as mattresses, pillows, blankets, duvets, quilts, sheets, and even pet mattresses, distinguishing itself with a rapid growth rate and extensive product catalog. Bedsure primarily targets consumers looking for affordable and diverse bedding solutions available online. Track Topic" [ref=f771e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bedsure
+                    - link "bedsure 18.1K Volume +1150% Growth Bedsure is an internet-first brand established in 2016, specializing in a wide range of bedding products. The company offers items such as mattresses, pillows, blankets, duvets, quilts, sheets, and even pet mattresses, distinguishing itself with a rapid growth rate and extensive product catalog. Bedsure primarily targets consumers looking for affordable and diverse bedding solutions available online. Track Topic" [ref=f771e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bedsure
+                      - generic [ref=f771e705]:
+                        - generic [ref=f771e706]:
+                          - generic [ref=f771e708]: bedsure
+                          - generic [ref=f771e711]:
+                            - generic [ref=f771e712]:
+                              - generic [ref=f771e713]: 18.1K
+                              - generic [ref=f771e714]: Volume
+                            - generic [ref=f771e715]:
+                              - generic [ref=f771e716]: +1150%
+                              - generic [ref=f771e717]: Growth
+                        - generic [ref=f771e721]:
+                          - generic [ref=f771e722]: Bedsure is an internet-first brand established in 2016, specializing in a wide range of bedding products. The company offers items such as mattresses, pillows, blankets, duvets, quilts, sheets, and even pet mattresses, distinguishing itself with a rapid growth rate and extensive product catalog. Bedsure primarily targets consumers looking for affordable and diverse bedding solutions available online.
+                          - generic [ref=f771e726]: Track Topic
+                  - link "onn. 110K Volume +1150% Growth Walmart's in-house electronics brand that offers a range of affordable electronic products. The brand is known for providing budget-friendly options such as TVs, audio equipment, and accessories, differentiating itself by being exclusively available through Walmart. The target demographic includes cost-conscious consumers looking for reliable electronics at competitive prices. Track Topic" [ref=f771e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/onn
+                    - link "onn. 110K Volume +1150% Growth Walmart's in-house electronics brand that offers a range of affordable electronic products. The brand is known for providing budget-friendly options such as TVs, audio equipment, and accessories, differentiating itself by being exclusively available through Walmart. The target demographic includes cost-conscious consumers looking for reliable electronics at competitive prices. Track Topic" [ref=f771e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/onn
+                      - generic [ref=f771e730]:
+                        - generic [ref=f771e731]:
+                          - generic [ref=f771e733]: onn.
+                          - generic [ref=f771e736]:
+                            - generic [ref=f771e737]:
+                              - generic [ref=f771e738]: 110K
+                              - generic [ref=f771e739]: Volume
+                            - generic [ref=f771e740]:
+                              - generic [ref=f771e741]: +1150%
+                              - generic [ref=f771e742]: Growth
+                        - generic [ref=f771e746]:
+                          - generic [ref=f771e747]: Walmart's in-house electronics brand that offers a range of affordable electronic products. The brand is known for providing budget-friendly options such as TVs, audio equipment, and accessories, differentiating itself by being exclusively available through Walmart. The target demographic includes cost-conscious consumers looking for reliable electronics at competitive prices.
+                          - generic [ref=f771e751]: Track Topic
+                  - link "Perfect Supplements 8.1K Volume +1125% Growth A small, family-owned business that provides nutrient-dense, minimally processed, ethically and sustainably sourced, all-natural superfood ingredients. The company differentiates itself by ensuring its products are free of toxic pesticides and sourced from humanely raised animals, including grass-fed, pastured, and free-range options, while supporting ethical and Fair Trade practices. Perfect Supplements primarily targets health-conscious consumers who value ethically sourced, high-quality superfoods and support for local farming and community initiatives. Track Topic" [ref=f771e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/perfect-supplements
+                    - link "Perfect Supplements 8.1K Volume +1125% Growth A small, family-owned business that provides nutrient-dense, minimally processed, ethically and sustainably sourced, all-natural superfood ingredients. The company differentiates itself by ensuring its products are free of toxic pesticides and sourced from humanely raised animals, including grass-fed, pastured, and free-range options, while supporting ethical and Fair Trade practices. Perfect Supplements primarily targets health-conscious consumers who value ethically sourced, high-quality superfoods and support for local farming and community initiatives. Track Topic" [ref=f771e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/perfect-supplements
+                      - generic [ref=f771e755]:
+                        - generic [ref=f771e756]:
+                          - generic [ref=f771e758]: Perfect Supplements
+                          - generic [ref=f771e761]:
+                            - generic [ref=f771e762]:
+                              - generic [ref=f771e763]: 8.1K
+                              - generic [ref=f771e764]: Volume
+                            - generic [ref=f771e765]:
+                              - generic [ref=f771e766]: +1125%
+                              - generic [ref=f771e767]: Growth
+                        - generic [ref=f771e771]:
+                          - generic [ref=f771e772]: A small, family-owned business that provides nutrient-dense, minimally processed, ethically and sustainably sourced, all-natural superfood ingredients. The company differentiates itself by ensuring its products are free of toxic pesticides and sourced from humanely raised animals, including grass-fed, pastured, and free-range options, while supporting ethical and Fair Trade practices. Perfect Supplements primarily targets health-conscious consumers who value ethically sourced, high-quality superfoods and support for local farming and community initiatives.
+                          - generic [ref=f771e776]: Track Topic
+                  - link "Primally Pure 110K Volume +1120% Growth Company that offers natural and non-toxic skincare and personal care products. Known for high-quality items such as natural deodorants and skincare tools, Primally Pure differentiates itself with a strong customer satisfaction rating and a 60-day return policy. The target demographic includes individuals seeking clean, natural, and effective personal care solutions. Track Topic" [ref=f771e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/primally-pure
+                    - link "Primally Pure 110K Volume +1120% Growth Company that offers natural and non-toxic skincare and personal care products. Known for high-quality items such as natural deodorants and skincare tools, Primally Pure differentiates itself with a strong customer satisfaction rating and a 60-day return policy. The target demographic includes individuals seeking clean, natural, and effective personal care solutions. Track Topic" [ref=f771e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/primally-pure
+                      - generic [ref=f771e780]:
+                        - generic [ref=f771e781]:
+                          - generic [ref=f771e783]: Primally Pure
+                          - generic [ref=f771e786]:
+                            - generic [ref=f771e787]:
+                              - generic [ref=f771e788]: 110K
+                              - generic [ref=f771e789]: Volume
+                            - generic [ref=f771e790]:
+                              - generic [ref=f771e791]: +1120%
+                              - generic [ref=f771e792]: Growth
+                        - generic [ref=f771e796]:
+                          - generic [ref=f771e797]: Company that offers natural and non-toxic skincare and personal care products. Known for high-quality items such as natural deodorants and skincare tools, Primally Pure differentiates itself with a strong customer satisfaction rating and a 60-day return policy. The target demographic includes individuals seeking clean, natural, and effective personal care solutions.
+                          - generic [ref=f771e801]: Track Topic
+                  - link "Cornbread hemp 5.4K Volume +1100% Growth Cornbread Hemp is a company that specializes in hemp-derived CBD products, offering full-spectrum, flower-only, and USDA organic options. The company emphasizes the natural medicinal benefits of cannabis, aiming to make it accessible to everyone, and is known for the quality and effectiveness of its products, such as CBD oils with a floral and earthy taste. Cornbread Hemp primarily targets individuals seeking natural and organic CBD solutions for wellness and medicinal purposes. Track Topic" [ref=f771e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cornbread-hemp
+                    - link "Cornbread hemp 5.4K Volume +1100% Growth Cornbread Hemp is a company that specializes in hemp-derived CBD products, offering full-spectrum, flower-only, and USDA organic options. The company emphasizes the natural medicinal benefits of cannabis, aiming to make it accessible to everyone, and is known for the quality and effectiveness of its products, such as CBD oils with a floral and earthy taste. Cornbread Hemp primarily targets individuals seeking natural and organic CBD solutions for wellness and medicinal purposes. Track Topic" [ref=f771e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cornbread-hemp
+                      - generic [ref=f771e805]:
+                        - generic [ref=f771e806]:
+                          - generic [ref=f771e808]: Cornbread hemp
+                          - generic [ref=f771e811]:
+                            - generic [ref=f771e812]:
+                              - generic [ref=f771e813]: 5.4K
+                              - generic [ref=f771e814]: Volume
+                            - generic [ref=f771e815]:
+                              - generic [ref=f771e816]: +1100%
+                              - generic [ref=f771e817]: Growth
+                        - generic [ref=f771e821]:
+                          - generic [ref=f771e822]: Cornbread Hemp is a company that specializes in hemp-derived CBD products, offering full-spectrum, flower-only, and USDA organic options. The company emphasizes the natural medicinal benefits of cannabis, aiming to make it accessible to everyone, and is known for the quality and effectiveness of its products, such as CBD oils with a floral and earthy taste. Cornbread Hemp primarily targets individuals seeking natural and organic CBD solutions for wellness and medicinal purposes.
+                          - generic [ref=f771e826]: Track Topic
+                  - link "Cotton Heritage 4.4K Volume +1100% Growth A mill-direct, WRAP-Certified company specializing in producing ethically made garments with superior printability. Cotton Heritage offers premium quality apparel blanks, differentiating itself through its commitment to ethical production practices and high standards of garment quality. The company's products are primarily targeted at businesses and individuals seeking high-quality, ethically produced apparel for printing and customization. Track Topic" [ref=f771e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cotton-heritage
+                    - link "Cotton Heritage 4.4K Volume +1100% Growth A mill-direct, WRAP-Certified company specializing in producing ethically made garments with superior printability. Cotton Heritage offers premium quality apparel blanks, differentiating itself through its commitment to ethical production practices and high standards of garment quality. The company's products are primarily targeted at businesses and individuals seeking high-quality, ethically produced apparel for printing and customization. Track Topic" [ref=f771e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cotton-heritage
+                      - generic [ref=f771e830]:
+                        - generic [ref=f771e831]:
+                          - generic [ref=f771e833]: Cotton Heritage
+                          - generic [ref=f771e836]:
+                            - generic [ref=f771e837]:
+                              - generic [ref=f771e838]: 4.4K
+                              - generic [ref=f771e839]: Volume
+                            - generic [ref=f771e840]:
+                              - generic [ref=f771e841]: +1100%
+                              - generic [ref=f771e842]: Growth
+                        - generic [ref=f771e846]:
+                          - generic [ref=f771e847]: A mill-direct, WRAP-Certified company specializing in producing ethically made garments with superior printability. Cotton Heritage offers premium quality apparel blanks, differentiating itself through its commitment to ethical production practices and high standards of garment quality. The company's products are primarily targeted at businesses and individuals seeking high-quality, ethically produced apparel for printing and customization.
+                          - generic [ref=f771e851]: Track Topic
+                  - link "The natural nipple 10 Volume +1100% Growth A company focused on improving infant health through a personalized infant feeding system. This system is designed to mimic the unique shape, feel, and flow preferred by mothers, providing a more natural feeding experience for babies. The primary beneficiaries of this product are infants and their parents seeking a more natural and effective feeding solution. Track Topic" [ref=f771e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-natural-nipple
+                    - link "The natural nipple 10 Volume +1100% Growth A company focused on improving infant health through a personalized infant feeding system. This system is designed to mimic the unique shape, feel, and flow preferred by mothers, providing a more natural feeding experience for babies. The primary beneficiaries of this product are infants and their parents seeking a more natural and effective feeding solution. Track Topic" [ref=f771e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-natural-nipple
+                      - generic [ref=f771e855]:
+                        - generic [ref=f771e856]:
+                          - generic [ref=f771e858]: The natural nipple
+                          - generic [ref=f771e861]:
+                            - generic [ref=f771e862]:
+                              - generic [ref=f771e863]: "10"
+                              - generic [ref=f771e864]: Volume
+                            - generic [ref=f771e865]:
+                              - generic [ref=f771e866]: +1100%
+                              - generic [ref=f771e867]: Growth
+                        - generic [ref=f771e871]:
+                          - generic [ref=f771e872]: A company focused on improving infant health through a personalized infant feeding system. This system is designed to mimic the unique shape, feel, and flow preferred by mothers, providing a more natural feeding experience for babies. The primary beneficiaries of this product are infants and their parents seeking a more natural and effective feeding solution.
+                          - generic [ref=f771e876]: Track Topic
+                  - link "adidas Essentials 8.1K Volume +1100% Growth The adidas Essentials collection features clothes and shoes designed for comfort and performance. This collection includes sporty and stylish basics that cater to both your look and lifestyle, offering versatile options for everyday wear. The target demographic for adidas Essentials includes individuals seeking functional yet fashionable athletic wear for casual and active use. Track Topic" [ref=f771e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/adidas-essentials
+                    - link "adidas Essentials 8.1K Volume +1100% Growth The adidas Essentials collection features clothes and shoes designed for comfort and performance. This collection includes sporty and stylish basics that cater to both your look and lifestyle, offering versatile options for everyday wear. The target demographic for adidas Essentials includes individuals seeking functional yet fashionable athletic wear for casual and active use. Track Topic" [ref=f771e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/adidas-essentials
+                      - generic [ref=f771e880]:
+                        - generic [ref=f771e881]:
+                          - generic [ref=f771e883]: adidas Essentials
+                          - generic [ref=f771e886]:
+                            - generic [ref=f771e887]:
+                              - generic [ref=f771e888]: 8.1K
+                              - generic [ref=f771e889]: Volume
+                            - generic [ref=f771e890]:
+                              - generic [ref=f771e891]: +1100%
+                              - generic [ref=f771e892]: Growth
+                        - generic [ref=f771e896]:
+                          - generic [ref=f771e897]: The adidas Essentials collection features clothes and shoes designed for comfort and performance. This collection includes sporty and stylish basics that cater to both your look and lifestyle, offering versatile options for everyday wear. The target demographic for adidas Essentials includes individuals seeking functional yet fashionable athletic wear for casual and active use.
+                          - generic [ref=f771e901]: Track Topic
+                  - link "sniffspot 60.5K Volume +1088% Growth Company that offers private dog parks for safe exercise and training. It allows dog owners to rent private spaces where their dogs can play and train in a secure environment, differentiating itself by providing exclusive, safe, and controlled environments for dogs. The service is primarily targeted at dog owners seeking safe and private areas for their pets to exercise and have fun. Track Topic" [ref=f771e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sniffspot
+                    - link "sniffspot 60.5K Volume +1088% Growth Company that offers private dog parks for safe exercise and training. It allows dog owners to rent private spaces where their dogs can play and train in a secure environment, differentiating itself by providing exclusive, safe, and controlled environments for dogs. The service is primarily targeted at dog owners seeking safe and private areas for their pets to exercise and have fun. Track Topic" [ref=f771e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sniffspot
+                      - generic [ref=f771e905]:
+                        - generic [ref=f771e906]:
+                          - generic [ref=f771e908]: sniffspot
+                          - generic [ref=f771e911]:
+                            - generic [ref=f771e912]:
+                              - generic [ref=f771e913]: 60.5K
+                              - generic [ref=f771e914]: Volume
+                            - generic [ref=f771e915]:
+                              - generic [ref=f771e916]: +1088%
+                              - generic [ref=f771e917]: Growth
+                        - generic [ref=f771e921]:
+                          - generic [ref=f771e922]: Company that offers private dog parks for safe exercise and training. It allows dog owners to rent private spaces where their dogs can play and train in a secure environment, differentiating itself by providing exclusive, safe, and controlled environments for dogs. The service is primarily targeted at dog owners seeking safe and private areas for their pets to exercise and have fun.
+                          - generic [ref=f771e926]: Track Topic
+                  - link "Adornia 2.4K Volume +1075% Growth Jewelry brand launched in 2012 by Mo as a home-based business, initially selling through trunk shows at various venues. Adornia specializes in trendy, high-quality, and affordable fashion jewelry, aiming to empower individuals through its unique designs. The brand primarily targets fashion-conscious individuals seeking stylish and affordable jewelry options. Track Topic" [ref=f771e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/adornia
+                    - link "Adornia 2.4K Volume +1075% Growth Jewelry brand launched in 2012 by Mo as a home-based business, initially selling through trunk shows at various venues. Adornia specializes in trendy, high-quality, and affordable fashion jewelry, aiming to empower individuals through its unique designs. The brand primarily targets fashion-conscious individuals seeking stylish and affordable jewelry options. Track Topic" [ref=f771e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/adornia
+                      - generic [ref=f771e930]:
+                        - generic [ref=f771e931]:
+                          - generic [ref=f771e933]: Adornia
+                          - generic [ref=f771e936]:
+                            - generic [ref=f771e937]:
+                              - generic [ref=f771e938]: 2.4K
+                              - generic [ref=f771e939]: Volume
+                            - generic [ref=f771e940]:
+                              - generic [ref=f771e941]: +1075%
+                              - generic [ref=f771e942]: Growth
+                        - generic [ref=f771e946]:
+                          - generic [ref=f771e947]: Jewelry brand launched in 2012 by Mo as a home-based business, initially selling through trunk shows at various venues. Adornia specializes in trendy, high-quality, and affordable fashion jewelry, aiming to empower individuals through its unique designs. The brand primarily targets fashion-conscious individuals seeking stylish and affordable jewelry options.
+                          - generic [ref=f771e951]: Track Topic
+                  - link "Cssbuy 165K Volume +1075% Growth E-commerce platform that caters to overseas customers who wish to purchase products from China. It acts as a purchasing agent, helping users buy items from Chinese online stores and then shipping them internationally, providing a convenient solution for accessing Chinese markets. Cssbuy primarily targets international shoppers looking for a reliable way to purchase and receive products from China. Track Topic" [ref=f771e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cssbuy
+                    - link "Cssbuy 165K Volume +1075% Growth E-commerce platform that caters to overseas customers who wish to purchase products from China. It acts as a purchasing agent, helping users buy items from Chinese online stores and then shipping them internationally, providing a convenient solution for accessing Chinese markets. Cssbuy primarily targets international shoppers looking for a reliable way to purchase and receive products from China. Track Topic" [ref=f771e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cssbuy
+                      - generic [ref=f771e955]:
+                        - generic [ref=f771e956]:
+                          - generic [ref=f771e958]: Cssbuy
+                          - generic [ref=f771e961]:
+                            - generic [ref=f771e962]:
+                              - generic [ref=f771e963]: 165K
+                              - generic [ref=f771e964]: Volume
+                            - generic [ref=f771e965]:
+                              - generic [ref=f771e966]: +1075%
+                              - generic [ref=f771e967]: Growth
+                        - generic [ref=f771e971]:
+                          - generic [ref=f771e972]: E-commerce platform that caters to overseas customers who wish to purchase products from China. It acts as a purchasing agent, helping users buy items from Chinese online stores and then shipping them internationally, providing a convenient solution for accessing Chinese markets. Cssbuy primarily targets international shoppers looking for a reliable way to purchase and receive products from China.
+                          - generic [ref=f771e976]: Track Topic
+                  - link "Eco-worthy 49.5K Volume +1075% Growth Company specializing in renewable energy products, particularly solar power systems. They offer a range of products including solar panels, solar charge controllers, inverters, and complete solar power kits, designed for residential, commercial, and off-grid applications. Eco-worthy targets individuals and businesses seeking affordable and efficient renewable energy solutions to reduce reliance on fossil fuels and promote sustainable living. Track Topic" [ref=f771e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/eco-worthy
+                    - link "Eco-worthy 49.5K Volume +1075% Growth Company specializing in renewable energy products, particularly solar power systems. They offer a range of products including solar panels, solar charge controllers, inverters, and complete solar power kits, designed for residential, commercial, and off-grid applications. Eco-worthy targets individuals and businesses seeking affordable and efficient renewable energy solutions to reduce reliance on fossil fuels and promote sustainable living. Track Topic" [ref=f771e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/eco-worthy
+                      - generic [ref=f771e980]:
+                        - generic [ref=f771e981]:
+                          - generic [ref=f771e983]: Eco-worthy
+                          - generic [ref=f771e986]:
+                            - generic [ref=f771e987]:
+                              - generic [ref=f771e988]: 49.5K
+                              - generic [ref=f771e989]: Volume
+                            - generic [ref=f771e990]:
+                              - generic [ref=f771e991]: +1075%
+                              - generic [ref=f771e992]: Growth
+                        - generic [ref=f771e996]:
+                          - generic [ref=f771e997]: Company specializing in renewable energy products, particularly solar power systems. They offer a range of products including solar panels, solar charge controllers, inverters, and complete solar power kits, designed for residential, commercial, and off-grid applications. Eco-worthy targets individuals and businesses seeking affordable and efficient renewable energy solutions to reduce reliance on fossil fuels and promote sustainable living.
+                          - generic [ref=f771e1001]: Track Topic
+                - generic [ref=f771e1003]:
+                  - link [ref=f771e1004] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f771e1005]
+                  - link "1" [ref=f771e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-growth?brands=true
+                  - link "2" [ref=f771e1008] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-growth?page=2&brands=true
+                  - generic [ref=f771e1009] [cursor=pointer]: "3"
+                  - link "4" [ref=f771e1010] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-growth?page=4&brands=true
+                  - link "5" [ref=f771e1011] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-growth?page=5&brands=true
+                  - link [ref=f771e1012] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-growth?page=4&brands=true
+                    - img [ref=f771e1013]
+              - contentinfo [ref=f771e1015]:
+                - paragraph [ref=f771e1016]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f770e39]:
+          - list "유용한 링크" [ref=f770e41]:
+            - listitem [ref=f770e42]:
+              - link "쿠키 설정" [ref=f770e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f770e44]:
+              - link "법률 정보" [ref=f770e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f770e46]:
+              - link "문의하기" [ref=f770e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f770e48] [cursor=pointer]
+        - contentinfo [ref=f770e53]:
+          - generic [ref=f770e54]:
+            - generic [ref=f770e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f770e56]
+              - paragraph [ref=f770e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f770e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f770e59]:
+              - generic [ref=f770e60]:
+                - paragraph [ref=f770e61]: Semrush
+                - list [ref=f770e62]:
+                  - listitem [ref=f770e63]:
+                    - link "Semrush One" [ref=f770e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f770e65]:
+                    - link "기능" [ref=f770e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f770e67]:
+                    - link "가격" [ref=f770e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f770e69]:
+                    - link "Semrush 비교" [ref=f770e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f770e71]:
+                    - link "성공사례" [ref=f770e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f770e73]:
+                    - link "통계 자료 및 수치" [ref=f770e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f770e75]:
+                    - link "제휴 프로그램" [ref=f770e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f770e77]:
+                - paragraph [ref=f770e78]: 추가 도구
+                - list [ref=f770e79]:
+                  - listitem [ref=f770e80]:
+                    - link "엔터프라이즈 SEO" [ref=f770e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f770e82]:
+                    - link "엔터프라이즈 AIO" [ref=f770e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f770e84]:
+                    - link "엔터프라이즈 SI" [ref=f770e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f770e86]:
+                    - link "Insights24" [ref=f770e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f770e88]:
+                    - link "Mfour" [ref=f770e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f770e90]:
+                    - link "App Center" [ref=f770e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f770e92]:
+                    - link "상위 웹사이트" [ref=f770e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f770e94]:
+                    - link "무료 도구" [ref=f770e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f770e96]:
+                    - link "Sensor" [ref=f770e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f770e98]:
+                - paragraph [ref=f770e99]: 회사
+                - list [ref=f770e100]:
+                  - listitem [ref=f770e101]:
+                    - link "회사 정보" [ref=f770e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f770e103]:
+                    - link "뉴스" [ref=f770e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f770e105]:
+                    - link "지원 가능 직무" [ref=f770e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f770e107]:
+                    - link "파트너" [ref=f770e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f770e109]:
+                    - link "Semrush Select" [ref=f770e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f770e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f770e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f770e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f770e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f770e115]:
+                    - link "문의하기" [ref=f770e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f770e117]:
+                - generic [ref=f770e118]:
+                  - paragraph [ref=f770e119]: 지원
+                  - list [ref=f770e120]:
+                    - listitem [ref=f770e121]:
+                      - link "지식 베이스" [ref=f770e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f770e123]:
+                      - link "아카데미" [ref=f770e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f770e125]:
+                      - link "Semrush API" [ref=f770e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f770e127]:
+                  - paragraph [ref=f770e128]: 업계 뉴스
+                  - list [ref=f770e129]:
+                    - listitem [ref=f770e130]:
+                      - link "Semrush 블로그" [ref=f770e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f770e132]:
+                      - link "웨비나" [ref=f770e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f770e134]:
+                      - link "앰배서더 프로그램" [ref=f770e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f770e136]:
+              - list [ref=f770e137]:
+                - listitem [ref=f770e138]:
+                  - link "Semrush linkedin" [ref=f770e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f770e140]:
+                  - link "Semrush instagram" [ref=f770e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f770e142]:
+                  - link "Semrush tiktok" [ref=f770e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f770e144]:
+                  - link "Semrush youtube" [ref=f770e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f770e146]:
+                  - link "Semrush facebook" [ref=f770e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f770e148]:
+                  - link "Semrush twitter" [ref=f770e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f770e150]:
+                - link "Adobe" [ref=f770e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f770e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f770e154]:
+              - listitem [ref=f770e155]:
+                - link "개인정보처리방침" [ref=f770e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f770e157]:
+                - link "서비스 약관" [ref=f770e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f770e159]:
+                - link "쿠키 설정" [ref=f770e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f770e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f770e164]:
+    
+  - button "Open Intercom Messenger" [ref=f770e165] [cursor=pointer]:
+    - img [ref=f770e167]
+    - generic:
+      - img

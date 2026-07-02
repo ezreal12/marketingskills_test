@@ -1,0 +1,745 @@
+- generic [active] [ref=f1133e1]:
+  - generic [ref=f1133e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1133e4]
+    - generic [ref=f1133e5]:
+      - main [ref=f1133e6]:
+        - generic [ref=f1133e8]:
+          - generic [ref=f1133e10]:
+            - generic [ref=f1133e11]:
+              - link "Go to Semrush home" [ref=f1133e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1133e13]
+              - navigation [ref=f1133e15]:
+                - link "My apps" [ref=f1133e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1133e18]: My apps
+                - link "Store" [ref=f1133e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1133e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1133e22]:
+              - link "Exploding Topics" [ref=f1133e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1133e25]: Exploding Topics
+            - generic [ref=f1133e26]:
+              - link "User manual" [ref=f1133e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1133e28]:
+                  - img
+                  - generic [ref=f1133e29]: User manual
+              - button "Send feedback" [ref=f1133e30] [cursor=pointer]:
+                - generic [ref=f1133e31]:
+                  - img
+                  - generic [ref=f1133e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1133e33] [cursor=pointer]:
+                - img [ref=f1133e35]
+          - iframe [ref=f1133e38]:
+            - generic [ref=f1134e81]:
+              - generic [ref=f1134e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1134e83]:
+                  - link [ref=f1134e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1134e85]
+                  - link "Dashboard" [ref=f1134e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1134e105]
+                    - generic [ref=f1134e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1134e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1134e112]
+                    - generic [ref=f1134e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1134e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1134e123]
+                    - generic [ref=f1134e128]: Trends Database
+                    - img [ref=f1134e129]
+                  - link "TikTok Insights BETA" [ref=f1134e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1134e133]
+                    - generic [ref=f1134e137]: TikTok Insights
+                    - generic [ref=f1134e138]: BETA
+                  - link "Trend Analysis" [ref=f1134e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1134e141]
+                    - generic [ref=f1134e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1134e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1134e148]
+                    - generic [ref=f1134e151]: Trending Startups
+                  - link "Trending Products" [ref=f1134e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1134e154]
+                    - generic [ref=f1134e161]: Trending Products
+                  - link "Meta Trends" [ref=f1134e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1134e164]
+                    - generic [ref=f1134e168]: Meta Trends
+                  - link "Reports Library" [ref=f1134e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1134e171]
+                    - generic [ref=f1134e178]: Reports Library
+                  - link "API Access" [ref=f1134e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1134e181]
+                    - generic [ref=f1134e185]: API Access
+              - generic [ref=f1134e186]:
+                - generic [ref=f1134e187]:
+                  - link "Database" [ref=f1134e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f1134e189]: /
+                  - generic [ref=f1134e190]: Human Resources
+                - generic [ref=f1134e191]:
+                  - generic [ref=f1134e192]: Human Resources Topics
+                  - button "Export Trend Data to CSV" [ref=f1134e194] [cursor=pointer]:
+                    - img [ref=f1134e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f1134e199]:
+                  - generic [ref=f1134e200]:
+                    - generic [ref=f1134e201]: Sort By
+                    - generic [ref=f1134e206] [cursor=pointer]:
+                      - generic [ref=f1134e207]: Growth
+                      - img [ref=f1134e208]
+                  - generic [ref=f1134e210]:
+                    - generic [ref=f1134e211]: Timeframe
+                    - generic [ref=f1134e216] [cursor=pointer]:
+                      - generic [ref=f1134e217]: 5 years
+                      - img [ref=f1134e218]
+                  - generic [ref=f1134e220]:
+                    - generic [ref=f1134e221]: Growth
+                    - generic [ref=f1134e226] [cursor=pointer]:
+                      - generic [ref=f1134e227]: exploding
+                      - img [ref=f1134e228]
+                  - generic [ref=f1134e230]:
+                    - generic [ref=f1134e231]: Type
+                    - generic [ref=f1134e236] [cursor=pointer]:
+                      - generic [ref=f1134e237]: brands
+                      - img [ref=f1134e238]
+                  - generic [ref=f1134e240]:
+                    - generic [ref=f1134e241]: Volatility
+                    - generic [ref=f1134e246] [cursor=pointer]:
+                      - generic [ref=f1134e247]: Volatile + Stable
+                      - img [ref=f1134e248]
+                - generic [ref=f1134e251]:
+                  - link "Vervoe 2.4K Volume +250% Growth Software company based in Melbourne, Australia, offering an AI-powered skill testing platform designed to revolutionize the hiring process. Vervoe differentiates itself by enabling businesses to create unique, tailored assessments that are instantly auto-gradable, allowing companies to test candidates for any skill and automatically grade their responses at scale. The platform primarily benefits employers seeking to make hiring decisions based on candidates' actual job performance rather than their resumes. Track Topic" [ref=f1134e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vervoe
+                    - link "Vervoe 2.4K Volume +250% Growth Software company based in Melbourne, Australia, offering an AI-powered skill testing platform designed to revolutionize the hiring process. Vervoe differentiates itself by enabling businesses to create unique, tailored assessments that are instantly auto-gradable, allowing companies to test candidates for any skill and automatically grade their responses at scale. The platform primarily benefits employers seeking to make hiring decisions based on candidates' actual job performance rather than their resumes. Track Topic" [ref=f1134e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vervoe
+                      - generic [ref=f1134e255]:
+                        - generic [ref=f1134e256]:
+                          - generic [ref=f1134e258]: Vervoe
+                          - generic [ref=f1134e261]:
+                            - generic [ref=f1134e262]:
+                              - generic [ref=f1134e263]: 2.4K
+                              - generic [ref=f1134e264]: Volume
+                            - generic [ref=f1134e265]:
+                              - generic [ref=f1134e266]: +250%
+                              - generic [ref=f1134e267]: Growth
+                        - generic [ref=f1134e271]:
+                          - generic [ref=f1134e272]: Software company based in Melbourne, Australia, offering an AI-powered skill testing platform designed to revolutionize the hiring process. Vervoe differentiates itself by enabling businesses to create unique, tailored assessments that are instantly auto-gradable, allowing companies to test candidates for any skill and automatically grade their responses at scale. The platform primarily benefits employers seeking to make hiring decisions based on candidates' actual job performance rather than their resumes.
+                          - generic [ref=f1134e276]: Track Topic
+                  - link "DevRev 12.1K Volume +244% Growth DevRev is an AI-native platform that unifies customer support and product development, aiming to connect makers (developers) to customers through data, design, and AI. It offers solutions like DevRev Build, which integrates customer feedback with product planning and engineering, and DevRev Support, which connects support to product development with omni-channel communication and real-time insights. Founded by Dheeraj Pandey, former CEO of Nutanix, DevRev has secured significant funding, including a $100.8 million Series A round, bringing its valuation to $1.15 billion Track Topic" [ref=f1134e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/devrev
+                    - link "DevRev 12.1K Volume +244% Growth DevRev is an AI-native platform that unifies customer support and product development, aiming to connect makers (developers) to customers through data, design, and AI. It offers solutions like DevRev Build, which integrates customer feedback with product planning and engineering, and DevRev Support, which connects support to product development with omni-channel communication and real-time insights. Founded by Dheeraj Pandey, former CEO of Nutanix, DevRev has secured significant funding, including a $100.8 million Series A round, bringing its valuation to $1.15 billion Track Topic" [ref=f1134e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/devrev
+                      - generic [ref=f1134e280]:
+                        - generic [ref=f1134e281]:
+                          - generic [ref=f1134e283]: DevRev
+                          - generic [ref=f1134e286]:
+                            - generic [ref=f1134e287]:
+                              - generic [ref=f1134e288]: 12.1K
+                              - generic [ref=f1134e289]: Volume
+                            - generic [ref=f1134e290]:
+                              - generic [ref=f1134e291]: +244%
+                              - generic [ref=f1134e292]: Growth
+                        - generic [ref=f1134e296]:
+                          - generic [ref=f1134e297]: DevRev is an AI-native platform that unifies customer support and product development, aiming to connect makers (developers) to customers through data, design, and AI. It offers solutions like DevRev Build, which integrates customer feedback with product planning and engineering, and DevRev Support, which connects support to product development with omni-channel communication and real-time insights. Founded by Dheeraj Pandey, former CEO of Nutanix, DevRev has secured significant funding, including a $100.8 million Series A round, bringing its valuation to $1.15 billion
+                          - generic [ref=f1134e301]: Track Topic
+                  - link "Yoobic 14.8K Volume +226% Growth Yoobic is a comprehensive platform designed to optimize communication, training, and process management for the deskless workforce. It differentiates itself by offering an all-in-one digital solution that enhances the efficiency and productivity of employees who do not work at a desk, such as retail staff, field workers, and warehouse employees. Yoobic primarily targets businesses with a significant number of deskless employees, aiming to streamline their operations and improve overall performance. Track Topic" [ref=f1134e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yoobic
+                    - link "Yoobic 14.8K Volume +226% Growth Yoobic is a comprehensive platform designed to optimize communication, training, and process management for the deskless workforce. It differentiates itself by offering an all-in-one digital solution that enhances the efficiency and productivity of employees who do not work at a desk, such as retail staff, field workers, and warehouse employees. Yoobic primarily targets businesses with a significant number of deskless employees, aiming to streamline their operations and improve overall performance. Track Topic" [ref=f1134e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yoobic
+                      - generic [ref=f1134e305]:
+                        - generic [ref=f1134e306]:
+                          - generic [ref=f1134e308]: Yoobic
+                          - generic [ref=f1134e311]:
+                            - generic [ref=f1134e312]:
+                              - generic [ref=f1134e313]: 14.8K
+                              - generic [ref=f1134e314]: Volume
+                            - generic [ref=f1134e315]:
+                              - generic [ref=f1134e316]: +226%
+                              - generic [ref=f1134e317]: Growth
+                        - generic [ref=f1134e321]:
+                          - generic [ref=f1134e322]: Yoobic is a comprehensive platform designed to optimize communication, training, and process management for the deskless workforce. It differentiates itself by offering an all-in-one digital solution that enhances the efficiency and productivity of employees who do not work at a desk, such as retail staff, field workers, and warehouse employees. Yoobic primarily targets businesses with a significant number of deskless employees, aiming to streamline their operations and improve overall performance.
+                          - generic [ref=f1134e326]: Track Topic
+                  - link "Findem 3.6K Volume +220% Growth Company that offers a platform utilizing AI to generate dynamic, multidimensional talent data. This enables organizations to build and evolve their workforce with precision and efficiency, differentiating itself through a new approach to talent acquisition and management. Findem primarily targets HR professionals and organizations seeking advanced tools for workforce development and talent management. Track Topic" [ref=f1134e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/findem
+                    - link "Findem 3.6K Volume +220% Growth Company that offers a platform utilizing AI to generate dynamic, multidimensional talent data. This enables organizations to build and evolve their workforce with precision and efficiency, differentiating itself through a new approach to talent acquisition and management. Findem primarily targets HR professionals and organizations seeking advanced tools for workforce development and talent management. Track Topic" [ref=f1134e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/findem
+                      - generic [ref=f1134e330]:
+                        - generic [ref=f1134e331]:
+                          - generic [ref=f1134e333]: Findem
+                          - generic [ref=f1134e336]:
+                            - generic [ref=f1134e337]:
+                              - generic [ref=f1134e338]: 3.6K
+                              - generic [ref=f1134e339]: Volume
+                            - generic [ref=f1134e340]:
+                              - generic [ref=f1134e341]: +220%
+                              - generic [ref=f1134e342]: Growth
+                        - generic [ref=f1134e346]:
+                          - generic [ref=f1134e347]: Company that offers a platform utilizing AI to generate dynamic, multidimensional talent data. This enables organizations to build and evolve their workforce with precision and efficiency, differentiating itself through a new approach to talent acquisition and management. Findem primarily targets HR professionals and organizations seeking advanced tools for workforce development and talent management.
+                          - generic [ref=f1134e351]: Track Topic
+                  - link "Ubits 49.5K Volume +213% Growth Educational consultant based in Bogotá, Colombia, specializing in online learning and corporate training development. UBITS offers a range of services to help businesses design and optimize their training strategies, differentiating itself through its focus on tailored, scalable solutions for corporate clients. The primary target demographic for UBITS includes businesses and organizations seeking to enhance their employee training programs through effective and innovative online learning solutions. Track Topic" [ref=f1134e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ubits
+                    - link "Ubits 49.5K Volume +213% Growth Educational consultant based in Bogotá, Colombia, specializing in online learning and corporate training development. UBITS offers a range of services to help businesses design and optimize their training strategies, differentiating itself through its focus on tailored, scalable solutions for corporate clients. The primary target demographic for UBITS includes businesses and organizations seeking to enhance their employee training programs through effective and innovative online learning solutions. Track Topic" [ref=f1134e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ubits
+                      - generic [ref=f1134e355]:
+                        - generic [ref=f1134e356]:
+                          - generic [ref=f1134e358]: Ubits
+                          - generic [ref=f1134e361]:
+                            - generic [ref=f1134e362]:
+                              - generic [ref=f1134e363]: 49.5K
+                              - generic [ref=f1134e364]: Volume
+                            - generic [ref=f1134e365]:
+                              - generic [ref=f1134e366]: +213%
+                              - generic [ref=f1134e367]: Growth
+                        - generic [ref=f1134e371]:
+                          - generic [ref=f1134e372]: Educational consultant based in Bogotá, Colombia, specializing in online learning and corporate training development. UBITS offers a range of services to help businesses design and optimize their training strategies, differentiating itself through its focus on tailored, scalable solutions for corporate clients. The primary target demographic for UBITS includes businesses and organizations seeking to enhance their employee training programs through effective and innovative online learning solutions.
+                          - generic [ref=f1134e376]: Track Topic
+                  - link "Lazy apply 2.4K Volume +200% Growth LazyApply is an AI-powered job application automation tool designed to streamline the job search process by applying to multiple positions across platforms like LinkedIn, Indeed, and ZipRecruiter with a single click. Utilizing its Job GPT technology, LazyApply automatically fills out applications and generates customized cover letters based on user-provided information, significantly reducing the time and effort required in manual job applications. This service is particularly beneficial for job seekers aiming to increase their application reach efficiently and enhance their chances of securing interviews Track Topic" [ref=f1134e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lazy-apply-vHzKWc6M
+                    - link "Lazy apply 2.4K Volume +200% Growth LazyApply is an AI-powered job application automation tool designed to streamline the job search process by applying to multiple positions across platforms like LinkedIn, Indeed, and ZipRecruiter with a single click. Utilizing its Job GPT technology, LazyApply automatically fills out applications and generates customized cover letters based on user-provided information, significantly reducing the time and effort required in manual job applications. This service is particularly beneficial for job seekers aiming to increase their application reach efficiently and enhance their chances of securing interviews Track Topic" [ref=f1134e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lazy-apply-vHzKWc6M
+                      - generic [ref=f1134e380]:
+                        - generic [ref=f1134e381]:
+                          - generic [ref=f1134e383]: Lazy apply
+                          - generic [ref=f1134e386]:
+                            - generic [ref=f1134e387]:
+                              - generic [ref=f1134e388]: 2.4K
+                              - generic [ref=f1134e389]: Volume
+                            - generic [ref=f1134e390]:
+                              - generic [ref=f1134e391]: +200%
+                              - generic [ref=f1134e392]: Growth
+                        - generic [ref=f1134e396]:
+                          - generic [ref=f1134e397]: LazyApply is an AI-powered job application automation tool designed to streamline the job search process by applying to multiple positions across platforms like LinkedIn, Indeed, and ZipRecruiter with a single click. Utilizing its Job GPT technology, LazyApply automatically fills out applications and generates customized cover letters based on user-provided information, significantly reducing the time and effort required in manual job applications. This service is particularly beneficial for job seekers aiming to increase their application reach efficiently and enhance their chances of securing interviews
+                          - generic [ref=f1134e401]: Track Topic
+                  - link "Papaya Global 9.9K Volume +188% Growth Global workforce payroll and payments platform offering an end-to-end solution for businesses' global workforce needs. It differentiates itself by providing comprehensive services for onboarding and compliantly paying workers across the globe, ensuring seamless international payroll management. The platform is primarily targeted at businesses with a global workforce seeking efficient and compliant payroll solutions. Track Topic" [ref=f1134e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/papaya-global
+                    - link "Papaya Global 9.9K Volume +188% Growth Global workforce payroll and payments platform offering an end-to-end solution for businesses' global workforce needs. It differentiates itself by providing comprehensive services for onboarding and compliantly paying workers across the globe, ensuring seamless international payroll management. The platform is primarily targeted at businesses with a global workforce seeking efficient and compliant payroll solutions. Track Topic" [ref=f1134e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/papaya-global
+                      - generic [ref=f1134e405]:
+                        - generic [ref=f1134e406]:
+                          - generic [ref=f1134e408]: Papaya Global
+                          - generic [ref=f1134e411]:
+                            - generic [ref=f1134e412]:
+                              - generic [ref=f1134e413]: 9.9K
+                              - generic [ref=f1134e414]: Volume
+                            - generic [ref=f1134e415]:
+                              - generic [ref=f1134e416]: +188%
+                              - generic [ref=f1134e417]: Growth
+                        - generic [ref=f1134e421]:
+                          - generic [ref=f1134e422]: Global workforce payroll and payments platform offering an end-to-end solution for businesses' global workforce needs. It differentiates itself by providing comprehensive services for onboarding and compliantly paying workers across the globe, ensuring seamless international payroll management. The platform is primarily targeted at businesses with a global workforce seeking efficient and compliant payroll solutions.
+                          - generic [ref=f1134e426]: Track Topic
+                  - link "Spill chat 90 Volume +179% Growth Spill chat is a feature within the Spill platform designed to facilitate mental health support in the workplace through text-based communication. It allows employees to engage in real-time conversations with professional counselors, providing immediate access to mental health assistance and advice. This feature is particularly beneficial for employees seeking quick, confidential support without the need for scheduling formal counseling sessions. Track Topic" [ref=f1134e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spill-chat
+                    - link "Spill chat 90 Volume +179% Growth Spill chat is a feature within the Spill platform designed to facilitate mental health support in the workplace through text-based communication. It allows employees to engage in real-time conversations with professional counselors, providing immediate access to mental health assistance and advice. This feature is particularly beneficial for employees seeking quick, confidential support without the need for scheduling formal counseling sessions. Track Topic" [ref=f1134e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spill-chat
+                      - generic [ref=f1134e430]:
+                        - generic [ref=f1134e431]:
+                          - generic [ref=f1134e433]: Spill chat
+                          - generic [ref=f1134e436]:
+                            - generic [ref=f1134e437]:
+                              - generic [ref=f1134e438]: "90"
+                              - generic [ref=f1134e439]: Volume
+                            - generic [ref=f1134e440]:
+                              - generic [ref=f1134e441]: +179%
+                              - generic [ref=f1134e442]: Growth
+                        - generic [ref=f1134e446]:
+                          - generic [ref=f1134e447]: Spill chat is a feature within the Spill platform designed to facilitate mental health support in the workplace through text-based communication. It allows employees to engage in real-time conversations with professional counselors, providing immediate access to mental health assistance and advice. This feature is particularly beneficial for employees seeking quick, confidential support without the need for scheduling formal counseling sessions.
+                          - generic [ref=f1134e451]: Track Topic
+                  - link "agsi 5.4K Volume +175% Growth AGSI can refer to different organizations or associations depending on the context. One possible meaning is the Association of Garda Sergeants and Inspectors, established in 1978 in Dublin, Ireland, representing the interests of Garda Sergeants and Inspectors. Another possible meaning is the Association for Global Strategic Information, which focuses on global strategic information. Track Topic" [ref=f1134e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/agsi
+                    - link "agsi 5.4K Volume +175% Growth AGSI can refer to different organizations or associations depending on the context. One possible meaning is the Association of Garda Sergeants and Inspectors, established in 1978 in Dublin, Ireland, representing the interests of Garda Sergeants and Inspectors. Another possible meaning is the Association for Global Strategic Information, which focuses on global strategic information. Track Topic" [ref=f1134e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/agsi
+                      - generic [ref=f1134e455]:
+                        - generic [ref=f1134e456]:
+                          - generic [ref=f1134e458]: agsi
+                          - generic [ref=f1134e461]:
+                            - generic [ref=f1134e462]:
+                              - generic [ref=f1134e463]: 5.4K
+                              - generic [ref=f1134e464]: Volume
+                            - generic [ref=f1134e465]:
+                              - generic [ref=f1134e466]: +175%
+                              - generic [ref=f1134e467]: Growth
+                        - generic [ref=f1134e471]:
+                          - generic [ref=f1134e472]: AGSI can refer to different organizations or associations depending on the context. One possible meaning is the Association of Garda Sergeants and Inspectors, established in 1978 in Dublin, Ireland, representing the interests of Garda Sergeants and Inspectors. Another possible meaning is the Association for Global Strategic Information, which focuses on global strategic information.
+                          - generic [ref=f1134e476]: Track Topic
+                  - link "Monitask 5.4K Volume +174% Growth Employee monitoring software designed to help employers track their employees' computer activity and productivity. Monitask offers HR and time tracking solutions for SMBs and enterprises, featuring easy setup, detailed reporting, and responsive customer service, which differentiates it from competitors. The software is primarily targeted at businesses seeking to enhance employee productivity and streamline HR processes. Track Topic" [ref=f1134e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/monitask
+                    - link "Monitask 5.4K Volume +174% Growth Employee monitoring software designed to help employers track their employees' computer activity and productivity. Monitask offers HR and time tracking solutions for SMBs and enterprises, featuring easy setup, detailed reporting, and responsive customer service, which differentiates it from competitors. The software is primarily targeted at businesses seeking to enhance employee productivity and streamline HR processes. Track Topic" [ref=f1134e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/monitask
+                      - generic [ref=f1134e480]:
+                        - generic [ref=f1134e481]:
+                          - generic [ref=f1134e483]: Monitask
+                          - generic [ref=f1134e486]:
+                            - generic [ref=f1134e487]:
+                              - generic [ref=f1134e488]: 5.4K
+                              - generic [ref=f1134e489]: Volume
+                            - generic [ref=f1134e490]:
+                              - generic [ref=f1134e491]: +174%
+                              - generic [ref=f1134e492]: Growth
+                        - generic [ref=f1134e496]:
+                          - generic [ref=f1134e497]: Employee monitoring software designed to help employers track their employees' computer activity and productivity. Monitask offers HR and time tracking solutions for SMBs and enterprises, featuring easy setup, detailed reporting, and responsive customer service, which differentiates it from competitors. The software is primarily targeted at businesses seeking to enhance employee productivity and streamline HR processes.
+                          - generic [ref=f1134e501]: Track Topic
+                  - link "Truv 6.6K Volume +173% Growth Truv is a platform that facilitates the verification of income, employment, assets, and insurance, as well as the switching of direct deposits. By integrating with over 50 payroll providers and more than 9,200 employers, covering approximately 120 million Americans, Truv streamlines processes for mortgage lending, consumer lending, tenant screening, and background checks. This platform is particularly beneficial for financial institutions, employers, and property managers seeking efficient and accurate verification solutions. Track Topic" [ref=f1134e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/truv
+                    - link "Truv 6.6K Volume +173% Growth Truv is a platform that facilitates the verification of income, employment, assets, and insurance, as well as the switching of direct deposits. By integrating with over 50 payroll providers and more than 9,200 employers, covering approximately 120 million Americans, Truv streamlines processes for mortgage lending, consumer lending, tenant screening, and background checks. This platform is particularly beneficial for financial institutions, employers, and property managers seeking efficient and accurate verification solutions. Track Topic" [ref=f1134e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/truv
+                      - generic [ref=f1134e505]:
+                        - generic [ref=f1134e506]:
+                          - generic [ref=f1134e508]: Truv
+                          - generic [ref=f1134e511]:
+                            - generic [ref=f1134e512]:
+                              - generic [ref=f1134e513]: 6.6K
+                              - generic [ref=f1134e514]: Volume
+                            - generic [ref=f1134e515]:
+                              - generic [ref=f1134e516]: +173%
+                              - generic [ref=f1134e517]: Growth
+                        - generic [ref=f1134e521]:
+                          - generic [ref=f1134e522]: Truv is a platform that facilitates the verification of income, employment, assets, and insurance, as well as the switching of direct deposits. By integrating with over 50 payroll providers and more than 9,200 employers, covering approximately 120 million Americans, Truv streamlines processes for mortgage lending, consumer lending, tenant screening, and background checks. This platform is particularly beneficial for financial institutions, employers, and property managers seeking efficient and accurate verification solutions.
+                          - generic [ref=f1134e526]: Track Topic
+                  - link "Happy HR 450K Volume +167% Growth Company that provides HR solutions through its software platform, which includes a dashboard with a range of HR reports. The platform offers real-time insights into the current state of HR health, allowing users to monitor various HR events and metrics to manage HR functions more effectively. Happy HR primarily targets organizations seeking to streamline and enhance their HR management processes through comprehensive and real-time data insights. Track Topic" [ref=f1134e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/happy-hr
+                    - link "Happy HR 450K Volume +167% Growth Company that provides HR solutions through its software platform, which includes a dashboard with a range of HR reports. The platform offers real-time insights into the current state of HR health, allowing users to monitor various HR events and metrics to manage HR functions more effectively. Happy HR primarily targets organizations seeking to streamline and enhance their HR management processes through comprehensive and real-time data insights. Track Topic" [ref=f1134e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/happy-hr
+                      - generic [ref=f1134e530]:
+                        - generic [ref=f1134e531]:
+                          - generic [ref=f1134e533]: Happy HR
+                          - generic [ref=f1134e536]:
+                            - generic [ref=f1134e537]:
+                              - generic [ref=f1134e538]: 450K
+                              - generic [ref=f1134e539]: Volume
+                            - generic [ref=f1134e540]:
+                              - generic [ref=f1134e541]: +167%
+                              - generic [ref=f1134e542]: Growth
+                        - generic [ref=f1134e546]:
+                          - generic [ref=f1134e547]: Company that provides HR solutions through its software platform, which includes a dashboard with a range of HR reports. The platform offers real-time insights into the current state of HR health, allowing users to monitor various HR events and metrics to manage HR functions more effectively. Happy HR primarily targets organizations seeking to streamline and enhance their HR management processes through comprehensive and real-time data insights.
+                          - generic [ref=f1134e551]: Track Topic
+                  - link "staffany 5.4K Volume +144% Growth Software company based in Singapore that provides a platform designed to help F&B businesses streamline their workforce management. The platform offers tools for shift scheduling, time and attendance tracking, and team communication, differentiating itself by being entirely online and accessible from anywhere with an internet connection. StaffAny primarily targets F&B businesses looking to improve efficiency and communication in managing their teams. Track Topic" [ref=f1134e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/staffany
+                    - link "staffany 5.4K Volume +144% Growth Software company based in Singapore that provides a platform designed to help F&B businesses streamline their workforce management. The platform offers tools for shift scheduling, time and attendance tracking, and team communication, differentiating itself by being entirely online and accessible from anywhere with an internet connection. StaffAny primarily targets F&B businesses looking to improve efficiency and communication in managing their teams. Track Topic" [ref=f1134e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/staffany
+                      - generic [ref=f1134e555]:
+                        - generic [ref=f1134e556]:
+                          - generic [ref=f1134e558]: staffany
+                          - generic [ref=f1134e561]:
+                            - generic [ref=f1134e562]:
+                              - generic [ref=f1134e563]: 5.4K
+                              - generic [ref=f1134e564]: Volume
+                            - generic [ref=f1134e565]:
+                              - generic [ref=f1134e566]: +144%
+                              - generic [ref=f1134e567]: Growth
+                        - generic [ref=f1134e571]:
+                          - generic [ref=f1134e572]: Software company based in Singapore that provides a platform designed to help F&B businesses streamline their workforce management. The platform offers tools for shift scheduling, time and attendance tracking, and team communication, differentiating itself by being entirely online and accessible from anywhere with an internet connection. StaffAny primarily targets F&B businesses looking to improve efficiency and communication in managing their teams.
+                          - generic [ref=f1134e576]: Track Topic
+                  - link "7shifts 74K Volume +139% Growth Workforce management software tailored for the restaurant industry, offering features such as employee scheduling, time tracking, team communication, labor compliance, and reporting. It helps restaurant managers and owners streamline operations, reduce labor costs, and enhance team productivity by providing a comprehensive suite of tools designed specifically for the unique needs of the restaurant sector. The primary users of this software are restaurant managers and owners looking to optimize their workforce management processes. Track Topic" [ref=f1134e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/7shifts
+                    - link "7shifts 74K Volume +139% Growth Workforce management software tailored for the restaurant industry, offering features such as employee scheduling, time tracking, team communication, labor compliance, and reporting. It helps restaurant managers and owners streamline operations, reduce labor costs, and enhance team productivity by providing a comprehensive suite of tools designed specifically for the unique needs of the restaurant sector. The primary users of this software are restaurant managers and owners looking to optimize their workforce management processes. Track Topic" [ref=f1134e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/7shifts
+                      - generic [ref=f1134e580]:
+                        - generic [ref=f1134e581]:
+                          - generic [ref=f1134e583]: 7shifts
+                          - generic [ref=f1134e586]:
+                            - generic [ref=f1134e587]:
+                              - generic [ref=f1134e588]: 74K
+                              - generic [ref=f1134e589]: Volume
+                            - generic [ref=f1134e590]:
+                              - generic [ref=f1134e591]: +139%
+                              - generic [ref=f1134e592]: Growth
+                        - generic [ref=f1134e596]:
+                          - generic [ref=f1134e597]: Workforce management software tailored for the restaurant industry, offering features such as employee scheduling, time tracking, team communication, labor compliance, and reporting. It helps restaurant managers and owners streamline operations, reduce labor costs, and enhance team productivity by providing a comprehensive suite of tools designed specifically for the unique needs of the restaurant sector. The primary users of this software are restaurant managers and owners looking to optimize their workforce management processes.
+                          - generic [ref=f1134e601]: Track Topic
+                  - link "BambooHR 201K Volume +130% Growth Human resources software as a service (SaaS) provider that offers a comprehensive platform for managing various HR functions. BambooHR consolidates employee, payroll, time, and benefit information into one place, enhancing data accuracy and streamlining HR processes, and includes features like an applicant tracking system and an employee benefits tracker. The platform is primarily targeted at small to medium-sized businesses seeking to improve their HR management efficiency. Track Topic" [ref=f1134e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bamboohr
+                    - link "BambooHR 201K Volume +130% Growth Human resources software as a service (SaaS) provider that offers a comprehensive platform for managing various HR functions. BambooHR consolidates employee, payroll, time, and benefit information into one place, enhancing data accuracy and streamlining HR processes, and includes features like an applicant tracking system and an employee benefits tracker. The platform is primarily targeted at small to medium-sized businesses seeking to improve their HR management efficiency. Track Topic" [ref=f1134e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bamboohr
+                      - generic [ref=f1134e605]:
+                        - generic [ref=f1134e606]:
+                          - generic [ref=f1134e608]: BambooHR
+                          - generic [ref=f1134e611]:
+                            - generic [ref=f1134e612]:
+                              - generic [ref=f1134e613]: 201K
+                              - generic [ref=f1134e614]: Volume
+                            - generic [ref=f1134e615]:
+                              - generic [ref=f1134e616]: +130%
+                              - generic [ref=f1134e617]: Growth
+                        - generic [ref=f1134e621]:
+                          - generic [ref=f1134e622]: Human resources software as a service (SaaS) provider that offers a comprehensive platform for managing various HR functions. BambooHR consolidates employee, payroll, time, and benefit information into one place, enhancing data accuracy and streamlining HR processes, and includes features like an applicant tracking system and an employee benefits tracker. The platform is primarily targeted at small to medium-sized businesses seeking to improve their HR management efficiency.
+                          - generic [ref=f1134e626]: Track Topic
+                  - link "Gigpro 6.6K Volume +130% Growth Gigpro is a gig economy marketplace tailored for the hospitality industry, facilitating the connection between businesses and independent contractors. It enables businesses to fill shifts, recruit staff, and manage staffing needs efficiently, while allowing contractors to pick up shifts, seek employment, and earn extra income. Gigpro primarily benefits hospitality businesses in need of flexible staffing solutions and independent contractors looking for temporary work opportunities. Track Topic" [ref=f1134e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gigpro
+                    - link "Gigpro 6.6K Volume +130% Growth Gigpro is a gig economy marketplace tailored for the hospitality industry, facilitating the connection between businesses and independent contractors. It enables businesses to fill shifts, recruit staff, and manage staffing needs efficiently, while allowing contractors to pick up shifts, seek employment, and earn extra income. Gigpro primarily benefits hospitality businesses in need of flexible staffing solutions and independent contractors looking for temporary work opportunities. Track Topic" [ref=f1134e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gigpro
+                      - generic [ref=f1134e630]:
+                        - generic [ref=f1134e631]:
+                          - generic [ref=f1134e633]: Gigpro
+                          - generic [ref=f1134e636]:
+                            - generic [ref=f1134e637]:
+                              - generic [ref=f1134e638]: 6.6K
+                              - generic [ref=f1134e639]: Volume
+                            - generic [ref=f1134e640]:
+                              - generic [ref=f1134e641]: +130%
+                              - generic [ref=f1134e642]: Growth
+                        - generic [ref=f1134e646]:
+                          - generic [ref=f1134e647]: Gigpro is a gig economy marketplace tailored for the hospitality industry, facilitating the connection between businesses and independent contractors. It enables businesses to fill shifts, recruit staff, and manage staffing needs efficiently, while allowing contractors to pick up shifts, seek employment, and earn extra income. Gigpro primarily benefits hospitality businesses in need of flexible staffing solutions and independent contractors looking for temporary work opportunities.
+                          - generic [ref=f1134e651]: Track Topic
+                  - link "Allswell 22.2K Volume +125% Growth Mattress and bedding company specializing in hybrid memory foam and coil mattresses. The company differentiates itself by offering affordable luxury mattresses that combine the support of coils with the comfort of memory foam, aiming to provide a balanced sleep experience. Allswell Home primarily targets budget-conscious consumers seeking high-quality, comfortable, and supportive bedding solutions. Track Topic" [ref=f1134e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/allswell
+                    - link "Allswell 22.2K Volume +125% Growth Mattress and bedding company specializing in hybrid memory foam and coil mattresses. The company differentiates itself by offering affordable luxury mattresses that combine the support of coils with the comfort of memory foam, aiming to provide a balanced sleep experience. Allswell Home primarily targets budget-conscious consumers seeking high-quality, comfortable, and supportive bedding solutions. Track Topic" [ref=f1134e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/allswell
+                      - generic [ref=f1134e655]:
+                        - generic [ref=f1134e656]:
+                          - generic [ref=f1134e658]: Allswell
+                          - generic [ref=f1134e661]:
+                            - generic [ref=f1134e662]:
+                              - generic [ref=f1134e663]: 22.2K
+                              - generic [ref=f1134e664]: Volume
+                            - generic [ref=f1134e665]:
+                              - generic [ref=f1134e666]: +125%
+                              - generic [ref=f1134e667]: Growth
+                        - generic [ref=f1134e671]:
+                          - generic [ref=f1134e672]: Mattress and bedding company specializing in hybrid memory foam and coil mattresses. The company differentiates itself by offering affordable luxury mattresses that combine the support of coils with the comfort of memory foam, aiming to provide a balanced sleep experience. Allswell Home primarily targets budget-conscious consumers seeking high-quality, comfortable, and supportive bedding solutions.
+                          - generic [ref=f1134e676]: Track Topic
+                  - link "Checkr 90.5K Volume +120% Growth Software company that provides solutions to help businesses make faster and fairer hiring decisions. Checkr distinguishes itself by streamlining the background check process, offering a competitive advantage to companies through efficient and comprehensive screening services. The primary target demographic for Checkr includes businesses and organizations seeking to optimize their hiring processes and ensure compliance with employment regulations. Track Topic" [ref=f1134e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/checkr
+                    - link "Checkr 90.5K Volume +120% Growth Software company that provides solutions to help businesses make faster and fairer hiring decisions. Checkr distinguishes itself by streamlining the background check process, offering a competitive advantage to companies through efficient and comprehensive screening services. The primary target demographic for Checkr includes businesses and organizations seeking to optimize their hiring processes and ensure compliance with employment regulations. Track Topic" [ref=f1134e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/checkr
+                      - generic [ref=f1134e680]:
+                        - generic [ref=f1134e681]:
+                          - generic [ref=f1134e683]: Checkr
+                          - generic [ref=f1134e686]:
+                            - generic [ref=f1134e687]:
+                              - generic [ref=f1134e688]: 90.5K
+                              - generic [ref=f1134e689]: Volume
+                            - generic [ref=f1134e690]:
+                              - generic [ref=f1134e691]: +120%
+                              - generic [ref=f1134e692]: Growth
+                        - generic [ref=f1134e696]:
+                          - generic [ref=f1134e697]: Software company that provides solutions to help businesses make faster and fairer hiring decisions. Checkr distinguishes itself by streamlining the background check process, offering a competitive advantage to companies through efficient and comprehensive screening services. The primary target demographic for Checkr includes businesses and organizations seeking to optimize their hiring processes and ensure compliance with employment regulations.
+                          - generic [ref=f1134e701]: Track Topic
+                  - link "DAMAC Properties 18.1K Volume +120% Growth An Emirati property development company based in Dubai, United Arab Emirates, founded in 1982 by Hussain Sajwani. The company specializes in developing luxury properties, including apartments and villas, and is known for its high-end real estate projects. DAMAC Properties primarily targets affluent individuals and investors seeking premium real estate in Dubai and the UAE. Track Topic" [ref=f1134e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/damac-properties
+                    - link "DAMAC Properties 18.1K Volume +120% Growth An Emirati property development company based in Dubai, United Arab Emirates, founded in 1982 by Hussain Sajwani. The company specializes in developing luxury properties, including apartments and villas, and is known for its high-end real estate projects. DAMAC Properties primarily targets affluent individuals and investors seeking premium real estate in Dubai and the UAE. Track Topic" [ref=f1134e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/damac-properties
+                      - generic [ref=f1134e705]:
+                        - generic [ref=f1134e706]:
+                          - generic [ref=f1134e708]: DAMAC Properties
+                          - generic [ref=f1134e711]:
+                            - generic [ref=f1134e712]:
+                              - generic [ref=f1134e713]: 18.1K
+                              - generic [ref=f1134e714]: Volume
+                            - generic [ref=f1134e715]:
+                              - generic [ref=f1134e716]: +120%
+                              - generic [ref=f1134e717]: Growth
+                        - generic [ref=f1134e721]:
+                          - generic [ref=f1134e722]: An Emirati property development company based in Dubai, United Arab Emirates, founded in 1982 by Hussain Sajwani. The company specializes in developing luxury properties, including apartments and villas, and is known for its high-end real estate projects. DAMAC Properties primarily targets affluent individuals and investors seeking premium real estate in Dubai and the UAE.
+                          - generic [ref=f1134e726]: Track Topic
+                  - link "Time is ltd. 720 Volume +120% Growth Time is Ltd. is a company that offers an advanced analytical SaaS platform designed to provide a holistic view of an organization's collaboration patterns. Their platform aims to enhance employee engagement and experience, reduce turnover, increase productivity, enhance collaboration, and ultimately improve the bottom line for businesses. The primary target demographic for Time is Ltd. includes medium to large enterprises seeking to optimize their internal communication and collaboration processes. Track Topic" [ref=f1134e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/time-is-ltd
+                    - link "Time is ltd. 720 Volume +120% Growth Time is Ltd. is a company that offers an advanced analytical SaaS platform designed to provide a holistic view of an organization's collaboration patterns. Their platform aims to enhance employee engagement and experience, reduce turnover, increase productivity, enhance collaboration, and ultimately improve the bottom line for businesses. The primary target demographic for Time is Ltd. includes medium to large enterprises seeking to optimize their internal communication and collaboration processes. Track Topic" [ref=f1134e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/time-is-ltd
+                      - generic [ref=f1134e730]:
+                        - generic [ref=f1134e731]:
+                          - generic [ref=f1134e733]: Time is ltd.
+                          - generic [ref=f1134e736]:
+                            - generic [ref=f1134e737]:
+                              - generic [ref=f1134e738]: "720"
+                              - generic [ref=f1134e739]: Volume
+                            - generic [ref=f1134e740]:
+                              - generic [ref=f1134e741]: +120%
+                              - generic [ref=f1134e742]: Growth
+                        - generic [ref=f1134e746]:
+                          - generic [ref=f1134e747]: Time is Ltd. is a company that offers an advanced analytical SaaS platform designed to provide a holistic view of an organization's collaboration patterns. Their platform aims to enhance employee engagement and experience, reduce turnover, increase productivity, enhance collaboration, and ultimately improve the bottom line for businesses. The primary target demographic for Time is Ltd. includes medium to large enterprises seeking to optimize their internal communication and collaboration processes.
+                          - generic [ref=f1134e751]: Track Topic
+                  - link "Strive Health 4.4K Volume +119% Growth Leading company in value-based kidney care that partners with healthcare payors and providers to improve the lives of kidney patients. Strive Health differentiates itself by focusing on comprehensive care models that aim to enhance patient outcomes and reduce healthcare costs through early intervention and coordinated care. The primary beneficiaries of Strive Health's services are kidney patients and the healthcare organizations that serve them. Track Topic" [ref=f1134e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/strive-health
+                    - link "Strive Health 4.4K Volume +119% Growth Leading company in value-based kidney care that partners with healthcare payors and providers to improve the lives of kidney patients. Strive Health differentiates itself by focusing on comprehensive care models that aim to enhance patient outcomes and reduce healthcare costs through early intervention and coordinated care. The primary beneficiaries of Strive Health's services are kidney patients and the healthcare organizations that serve them. Track Topic" [ref=f1134e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/strive-health
+                      - generic [ref=f1134e755]:
+                        - generic [ref=f1134e756]:
+                          - generic [ref=f1134e758]: Strive Health
+                          - generic [ref=f1134e761]:
+                            - generic [ref=f1134e762]:
+                              - generic [ref=f1134e763]: 4.4K
+                              - generic [ref=f1134e764]: Volume
+                            - generic [ref=f1134e765]:
+                              - generic [ref=f1134e766]: +119%
+                              - generic [ref=f1134e767]: Growth
+                        - generic [ref=f1134e771]:
+                          - generic [ref=f1134e772]: Leading company in value-based kidney care that partners with healthcare payors and providers to improve the lives of kidney patients. Strive Health differentiates itself by focusing on comprehensive care models that aim to enhance patient outcomes and reduce healthcare costs through early intervention and coordinated care. The primary beneficiaries of Strive Health's services are kidney patients and the healthcare organizations that serve them.
+                          - generic [ref=f1134e776]: Track Topic
+                  - link "USAble Life 2.9K Volume +100% Growth Insurance provider offering affordable life, disability, and supplemental insurance for businesses, families, and individuals. USAble Life differentiates itself by providing a range of products including accident, critical illness, and hospital insurance, aimed at comprehensive coverage and financial protection. The target demographic includes businesses seeking employee benefits, as well as families and individuals looking for affordable insurance solutions. Track Topic" [ref=f1134e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/usable-life
+                    - link "USAble Life 2.9K Volume +100% Growth Insurance provider offering affordable life, disability, and supplemental insurance for businesses, families, and individuals. USAble Life differentiates itself by providing a range of products including accident, critical illness, and hospital insurance, aimed at comprehensive coverage and financial protection. The target demographic includes businesses seeking employee benefits, as well as families and individuals looking for affordable insurance solutions. Track Topic" [ref=f1134e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/usable-life
+                      - generic [ref=f1134e780]:
+                        - generic [ref=f1134e781]:
+                          - generic [ref=f1134e783]: USAble Life
+                          - generic [ref=f1134e786]:
+                            - generic [ref=f1134e787]:
+                              - generic [ref=f1134e788]: 2.9K
+                              - generic [ref=f1134e789]: Volume
+                            - generic [ref=f1134e790]:
+                              - generic [ref=f1134e791]: +100%
+                              - generic [ref=f1134e792]: Growth
+                        - generic [ref=f1134e796]:
+                          - generic [ref=f1134e797]: Insurance provider offering affordable life, disability, and supplemental insurance for businesses, families, and individuals. USAble Life differentiates itself by providing a range of products including accident, critical illness, and hospital insurance, aimed at comprehensive coverage and financial protection. The target demographic includes businesses seeking employee benefits, as well as families and individuals looking for affordable insurance solutions.
+                          - generic [ref=f1134e801]: Track Topic
+                  - link "onow 2.9K Volume +75% Growth Organization that empowers young female migrants in Myanmar by providing financial education and entrepreneurship opportunities. ONOW uses a data-driven and tech-enabled approach to deliver its programs, aiming to enhance financial literacy and entrepreneurial skills among its participants. The primary beneficiaries of ONOW's initiatives are young female migrants in Myanmar seeking to improve their economic prospects and financial independence. Track Topic" [ref=f1134e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/onow
+                    - link "onow 2.9K Volume +75% Growth Organization that empowers young female migrants in Myanmar by providing financial education and entrepreneurship opportunities. ONOW uses a data-driven and tech-enabled approach to deliver its programs, aiming to enhance financial literacy and entrepreneurial skills among its participants. The primary beneficiaries of ONOW's initiatives are young female migrants in Myanmar seeking to improve their economic prospects and financial independence. Track Topic" [ref=f1134e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/onow
+                      - generic [ref=f1134e805]:
+                        - generic [ref=f1134e806]:
+                          - generic [ref=f1134e808]: onow
+                          - generic [ref=f1134e811]:
+                            - generic [ref=f1134e812]:
+                              - generic [ref=f1134e813]: 2.9K
+                              - generic [ref=f1134e814]: Volume
+                            - generic [ref=f1134e815]:
+                              - generic [ref=f1134e816]: +75%
+                              - generic [ref=f1134e817]: Growth
+                        - generic [ref=f1134e821]:
+                          - generic [ref=f1134e822]: Organization that empowers young female migrants in Myanmar by providing financial education and entrepreneurship opportunities. ONOW uses a data-driven and tech-enabled approach to deliver its programs, aiming to enhance financial literacy and entrepreneurial skills among its participants. The primary beneficiaries of ONOW's initiatives are young female migrants in Myanmar seeking to improve their economic prospects and financial independence.
+                          - generic [ref=f1134e826]: Track Topic
+                  - link "Yumuuv 2.4K Volume +64% Growth Team wellness app designed to organize various types of workplace wellness challenges. The platform aims to increase happiness and engagement among employees by providing structured wellness activities and tracking progress. Yumuuv is primarily targeted at companies looking to enhance employee well-being and foster a healthier, more engaged workforce. Track Topic" [ref=f1134e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yumuuv
+                    - link "Yumuuv 2.4K Volume +64% Growth Team wellness app designed to organize various types of workplace wellness challenges. The platform aims to increase happiness and engagement among employees by providing structured wellness activities and tracking progress. Yumuuv is primarily targeted at companies looking to enhance employee well-being and foster a healthier, more engaged workforce. Track Topic" [ref=f1134e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yumuuv
+                      - generic [ref=f1134e830]:
+                        - generic [ref=f1134e831]:
+                          - generic [ref=f1134e833]: Yumuuv
+                          - generic [ref=f1134e836]:
+                            - generic [ref=f1134e837]:
+                              - generic [ref=f1134e838]: 2.4K
+                              - generic [ref=f1134e839]: Volume
+                            - generic [ref=f1134e840]:
+                              - generic [ref=f1134e841]: +64%
+                              - generic [ref=f1134e842]: Growth
+                        - generic [ref=f1134e846]:
+                          - generic [ref=f1134e847]: Team wellness app designed to organize various types of workplace wellness challenges. The platform aims to increase happiness and engagement among employees by providing structured wellness activities and tracking progress. Yumuuv is primarily targeted at companies looking to enhance employee well-being and foster a healthier, more engaged workforce.
+                          - generic [ref=f1134e851]: Track Topic
+                  - link "Springpod 49.5K Volume +52% Growth Career guidance service that provides students with virtual work experience and university course previews. Springpod differentiates itself by offering these opportunities for free, helping students enhance their CVs and personal statements while gaining a better understanding of the world of work and higher education. The platform primarily targets students who are exploring career options and seeking to make informed decisions about their future education and employment paths. Track Topic" [ref=f1134e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/springpod
+                    - link "Springpod 49.5K Volume +52% Growth Career guidance service that provides students with virtual work experience and university course previews. Springpod differentiates itself by offering these opportunities for free, helping students enhance their CVs and personal statements while gaining a better understanding of the world of work and higher education. The platform primarily targets students who are exploring career options and seeking to make informed decisions about their future education and employment paths. Track Topic" [ref=f1134e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/springpod
+                      - generic [ref=f1134e855]:
+                        - generic [ref=f1134e856]:
+                          - generic [ref=f1134e858]: Springpod
+                          - generic [ref=f1134e861]:
+                            - generic [ref=f1134e862]:
+                              - generic [ref=f1134e863]: 49.5K
+                              - generic [ref=f1134e864]: Volume
+                            - generic [ref=f1134e865]:
+                              - generic [ref=f1134e866]: +52%
+                              - generic [ref=f1134e867]: Growth
+                        - generic [ref=f1134e871]:
+                          - generic [ref=f1134e872]: Career guidance service that provides students with virtual work experience and university course previews. Springpod differentiates itself by offering these opportunities for free, helping students enhance their CVs and personal statements while gaining a better understanding of the world of work and higher education. The platform primarily targets students who are exploring career options and seeking to make informed decisions about their future education and employment paths.
+                          - generic [ref=f1134e876]: Track Topic
+                  - link "Espresa 2.9K Volume +25% Growth Company that enhances workplace environments by offering benefits such as Lifestyle Spending Accounts, well-being programs, recognition, and community engagement initiatives. Espresa differentiates itself by providing solutions in multiple languages, aiming to drive global employee engagement. The company's services are primarily targeted at businesses looking to improve employee satisfaction and engagement through comprehensive benefits and well-being programs. Track Topic" [ref=f1134e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/espresa
+                    - link "Espresa 2.9K Volume +25% Growth Company that enhances workplace environments by offering benefits such as Lifestyle Spending Accounts, well-being programs, recognition, and community engagement initiatives. Espresa differentiates itself by providing solutions in multiple languages, aiming to drive global employee engagement. The company's services are primarily targeted at businesses looking to improve employee satisfaction and engagement through comprehensive benefits and well-being programs. Track Topic" [ref=f1134e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/espresa
+                      - generic [ref=f1134e880]:
+                        - generic [ref=f1134e881]:
+                          - generic [ref=f1134e883]: Espresa
+                          - generic [ref=f1134e886]:
+                            - generic [ref=f1134e887]:
+                              - generic [ref=f1134e888]: 2.9K
+                              - generic [ref=f1134e889]: Volume
+                            - generic [ref=f1134e890]:
+                              - generic [ref=f1134e891]: +25%
+                              - generic [ref=f1134e892]: Growth
+                        - generic [ref=f1134e896]:
+                          - generic [ref=f1134e897]: Company that enhances workplace environments by offering benefits such as Lifestyle Spending Accounts, well-being programs, recognition, and community engagement initiatives. Espresa differentiates itself by providing solutions in multiple languages, aiming to drive global employee engagement. The company's services are primarily targeted at businesses looking to improve employee satisfaction and engagement through comprehensive benefits and well-being programs.
+                          - generic [ref=f1134e901]: Track Topic
+                - generic [ref=f1134e903]:
+                  - link [ref=f1134e904] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f1134e905]
+                  - link "1" [ref=f1134e907] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?brands=true
+                  - link "2" [ref=f1134e908] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/hr-exploding-topics-by-growth?page=2&brands=true
+                  - generic [ref=f1134e909] [cursor=pointer]: "3"
+              - contentinfo [ref=f1134e910]:
+                - paragraph [ref=f1134e911]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1133e39]:
+          - list "유용한 링크" [ref=f1133e41]:
+            - listitem [ref=f1133e42]:
+              - link "쿠키 설정" [ref=f1133e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1133e44]:
+              - link "법률 정보" [ref=f1133e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1133e46]:
+              - link "문의하기" [ref=f1133e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1133e48] [cursor=pointer]
+        - contentinfo [ref=f1133e53]:
+          - generic [ref=f1133e54]:
+            - generic [ref=f1133e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1133e56]
+              - paragraph [ref=f1133e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1133e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1133e59]:
+              - generic [ref=f1133e60]:
+                - paragraph [ref=f1133e61]: Semrush
+                - list [ref=f1133e62]:
+                  - listitem [ref=f1133e63]:
+                    - link "Semrush One" [ref=f1133e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1133e65]:
+                    - link "기능" [ref=f1133e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1133e67]:
+                    - link "가격" [ref=f1133e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1133e69]:
+                    - link "Semrush 비교" [ref=f1133e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1133e71]:
+                    - link "성공사례" [ref=f1133e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1133e73]:
+                    - link "통계 자료 및 수치" [ref=f1133e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1133e75]:
+                    - link "제휴 프로그램" [ref=f1133e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1133e77]:
+                - paragraph [ref=f1133e78]: 추가 도구
+                - list [ref=f1133e79]:
+                  - listitem [ref=f1133e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1133e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1133e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1133e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1133e84]:
+                    - link "엔터프라이즈 SI" [ref=f1133e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1133e86]:
+                    - link "Insights24" [ref=f1133e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1133e88]:
+                    - link "Mfour" [ref=f1133e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1133e90]:
+                    - link "App Center" [ref=f1133e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1133e92]:
+                    - link "상위 웹사이트" [ref=f1133e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1133e94]:
+                    - link "무료 도구" [ref=f1133e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1133e96]:
+                    - link "Sensor" [ref=f1133e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1133e98]:
+                - paragraph [ref=f1133e99]: 회사
+                - list [ref=f1133e100]:
+                  - listitem [ref=f1133e101]:
+                    - link "회사 정보" [ref=f1133e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1133e103]:
+                    - link "뉴스" [ref=f1133e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1133e105]:
+                    - link "지원 가능 직무" [ref=f1133e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1133e107]:
+                    - link "파트너" [ref=f1133e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1133e109]:
+                    - link "Semrush Select" [ref=f1133e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1133e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1133e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1133e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1133e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1133e115]:
+                    - link "문의하기" [ref=f1133e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1133e117]:
+                - generic [ref=f1133e118]:
+                  - paragraph [ref=f1133e119]: 지원
+                  - list [ref=f1133e120]:
+                    - listitem [ref=f1133e121]:
+                      - link "지식 베이스" [ref=f1133e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1133e123]:
+                      - link "아카데미" [ref=f1133e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1133e125]:
+                      - link "Semrush API" [ref=f1133e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1133e127]:
+                  - paragraph [ref=f1133e128]: 업계 뉴스
+                  - list [ref=f1133e129]:
+                    - listitem [ref=f1133e130]:
+                      - link "Semrush 블로그" [ref=f1133e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1133e132]:
+                      - link "웨비나" [ref=f1133e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1133e134]:
+                      - link "앰배서더 프로그램" [ref=f1133e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1133e136]:
+              - list [ref=f1133e137]:
+                - listitem [ref=f1133e138]:
+                  - link "Semrush linkedin" [ref=f1133e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1133e140]:
+                  - link "Semrush instagram" [ref=f1133e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1133e142]:
+                  - link "Semrush tiktok" [ref=f1133e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1133e144]:
+                  - link "Semrush youtube" [ref=f1133e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1133e146]:
+                  - link "Semrush facebook" [ref=f1133e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1133e148]:
+                  - link "Semrush twitter" [ref=f1133e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1133e150]:
+                - link "Adobe" [ref=f1133e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1133e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1133e154]:
+              - listitem [ref=f1133e155]:
+                - link "개인정보처리방침" [ref=f1133e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1133e157]:
+                - link "서비스 약관" [ref=f1133e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1133e159]:
+                - link "쿠키 설정" [ref=f1133e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1133e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1133e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1133e165] [cursor=pointer]:
+    - img [ref=f1133e167]
+    - generic:
+      - img

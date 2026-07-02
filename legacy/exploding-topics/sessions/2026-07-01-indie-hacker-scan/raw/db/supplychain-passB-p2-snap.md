@@ -1,0 +1,488 @@
+- generic [active] [ref=f924e1]:
+  - generic [ref=f924e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f924e4]
+    - generic [ref=f924e5]:
+      - main [ref=f924e6]:
+        - generic [ref=f924e8]:
+          - generic [ref=f924e10]:
+            - generic [ref=f924e11]:
+              - link "Go to Semrush home" [ref=f924e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f924e13]
+              - navigation [ref=f924e15]:
+                - link "My apps" [ref=f924e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f924e18]: My apps
+                - link "Store" [ref=f924e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f924e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f924e22]:
+              - link "Exploding Topics" [ref=f924e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f924e25]: Exploding Topics
+            - generic [ref=f924e26]:
+              - link "User manual" [ref=f924e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f924e28]:
+                  - img
+                  - generic [ref=f924e29]: User manual
+              - button "Send feedback" [ref=f924e30] [cursor=pointer]:
+                - generic [ref=f924e31]:
+                  - img
+                  - generic [ref=f924e32]: Send feedback
+              - button "Open the app settings menu" [ref=f924e33] [cursor=pointer]:
+                - img [ref=f924e35]
+          - iframe [ref=f924e38]:
+            - generic [ref=f925e81]:
+              - generic [ref=f925e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f925e83]:
+                  - link [ref=f925e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f925e85]
+                  - link "Dashboard" [ref=f925e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f925e105]
+                    - generic [ref=f925e109]: Dashboard
+                  - link "Trend Tracking" [ref=f925e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f925e112]
+                    - generic [ref=f925e120]: Trend Tracking
+                  - link "Trends Database" [ref=f925e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f925e123]
+                    - generic [ref=f925e128]: Trends Database
+                    - img [ref=f925e129]
+                  - link "TikTok Insights BETA" [ref=f925e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f925e133]
+                    - generic [ref=f925e137]: TikTok Insights
+                    - generic [ref=f925e138]: BETA
+                  - link "Trend Analysis" [ref=f925e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f925e141]
+                    - generic [ref=f925e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f925e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f925e148]
+                    - generic [ref=f925e151]: Trending Startups
+                  - link "Trending Products" [ref=f925e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f925e154]
+                    - generic [ref=f925e161]: Trending Products
+                  - link "Meta Trends" [ref=f925e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f925e164]
+                    - generic [ref=f925e168]: Meta Trends
+                  - link "Reports Library" [ref=f925e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f925e171]
+                    - generic [ref=f925e178]: Reports Library
+                  - link "API Access" [ref=f925e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f925e181]
+                    - generic [ref=f925e185]: API Access
+              - generic [ref=f925e186]:
+                - generic [ref=f925e187]:
+                  - link "Database" [ref=f925e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f925e189]: /
+                  - generic [ref=f925e190]: Supply Chain & Logistics
+                - generic [ref=f925e191]:
+                  - generic [ref=f925e192]: Supply Chain & Logistics Topics
+                  - button "Export Trend Data to CSV" [ref=f925e194] [cursor=pointer]:
+                    - img [ref=f925e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f925e199]:
+                  - generic [ref=f925e200]:
+                    - generic [ref=f925e201]: Sort By
+                    - generic [ref=f925e206] [cursor=pointer]:
+                      - generic [ref=f925e207]: Discovered Date
+                      - img [ref=f925e208]
+                  - generic [ref=f925e210]:
+                    - generic [ref=f925e211]: Timeframe
+                    - generic [ref=f925e216] [cursor=pointer]:
+                      - generic [ref=f925e217]: 5 years
+                      - img [ref=f925e218]
+                  - generic [ref=f925e220]:
+                    - generic [ref=f925e221]: Growth
+                    - generic [ref=f925e226] [cursor=pointer]:
+                      - generic [ref=f925e227]: regular
+                      - img [ref=f925e228]
+                  - generic [ref=f925e230]:
+                    - generic [ref=f925e231]: Type
+                    - generic [ref=f925e236] [cursor=pointer]:
+                      - generic [ref=f925e237]: non-brands
+                      - img [ref=f925e238]
+                  - generic [ref=f925e240]:
+                    - generic [ref=f925e241]: Volatility
+                    - generic [ref=f925e246] [cursor=pointer]:
+                      - generic [ref=f925e247]: Volatile + Stable
+                      - img [ref=f925e248]
+                - generic [ref=f925e251]:
+                  - link "Crypto operating system 140 Volume +1500% Growth A blockchain-based operating system utilizes blockchain ledger technology to manage computer systems or networks, either partially or entirely. This type of operating system enhances security, transparency, and decentralization by using blockchain as a foundational support system, enabling the execution of smart contracts and decentralized applications (dApps) while ensuring data integrity through cryptographic methods. It is particularly beneficial for developers and organizations seeking to leverage blockchain technology for secure and transparent operations. Track Topic" [ref=f925e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crypto-operating-system
+                    - link "Crypto operating system 140 Volume +1500% Growth A blockchain-based operating system utilizes blockchain ledger technology to manage computer systems or networks, either partially or entirely. This type of operating system enhances security, transparency, and decentralization by using blockchain as a foundational support system, enabling the execution of smart contracts and decentralized applications (dApps) while ensuring data integrity through cryptographic methods. It is particularly beneficial for developers and organizations seeking to leverage blockchain technology for secure and transparent operations. Track Topic" [ref=f925e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crypto-operating-system
+                      - generic [ref=f925e255]:
+                        - generic [ref=f925e256]:
+                          - generic [ref=f925e258]: Crypto operating system
+                          - generic [ref=f925e261]:
+                            - generic [ref=f925e262]:
+                              - generic [ref=f925e263]: "140"
+                              - generic [ref=f925e264]: Volume
+                            - generic [ref=f925e265]:
+                              - generic [ref=f925e266]: +1500%
+                              - generic [ref=f925e267]: Growth
+                        - generic [ref=f925e271]:
+                          - generic [ref=f925e272]: A blockchain-based operating system utilizes blockchain ledger technology to manage computer systems or networks, either partially or entirely. This type of operating system enhances security, transparency, and decentralization by using blockchain as a foundational support system, enabling the execution of smart contracts and decentralized applications (dApps) while ensuring data integrity through cryptographic methods. It is particularly beneficial for developers and organizations seeking to leverage blockchain technology for secure and transparent operations.
+                          - generic [ref=f925e276]: Track Topic
+                  - link "IIoT 12.1K Volume +105% Growth The Industrial Internet of Things (IIoT) involves the integration of smart sensors, connectivity, data analytics, edge computing, cloud computing, and security measures to enhance industrial processes and operations. It aims to improve efficiency, reduce costs, and increase safety and reliability in industrial settings by enabling real-time monitoring and data-driven decision-making. IIoT primarily benefits industries such as manufacturing, energy, and transportation, where operational efficiency and safety are critical. Track Topic" [ref=f925e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/iiot
+                    - link "IIoT 12.1K Volume +105% Growth The Industrial Internet of Things (IIoT) involves the integration of smart sensors, connectivity, data analytics, edge computing, cloud computing, and security measures to enhance industrial processes and operations. It aims to improve efficiency, reduce costs, and increase safety and reliability in industrial settings by enabling real-time monitoring and data-driven decision-making. IIoT primarily benefits industries such as manufacturing, energy, and transportation, where operational efficiency and safety are critical. Track Topic" [ref=f925e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/iiot
+                      - generic [ref=f925e280]:
+                        - generic [ref=f925e281]:
+                          - generic [ref=f925e283]: IIoT
+                          - generic [ref=f925e286]:
+                            - generic [ref=f925e287]:
+                              - generic [ref=f925e288]: 12.1K
+                              - generic [ref=f925e289]: Volume
+                            - generic [ref=f925e290]:
+                              - generic [ref=f925e291]: +105%
+                              - generic [ref=f925e292]: Growth
+                        - generic [ref=f925e296]:
+                          - generic [ref=f925e297]: The Industrial Internet of Things (IIoT) involves the integration of smart sensors, connectivity, data analytics, edge computing, cloud computing, and security measures to enhance industrial processes and operations. It aims to improve efficiency, reduce costs, and increase safety and reliability in industrial settings by enabling real-time monitoring and data-driven decision-making. IIoT primarily benefits industries such as manufacturing, energy, and transportation, where operational efficiency and safety are critical.
+                          - generic [ref=f925e301]: Track Topic
+                  - link "Micro-Fulfillment 880 Volume +2600% Growth Micro-fulfillment involves the use of small-scale automated fulfillment centers located near urban areas to expedite order processing and delivery. This method aims to enhance delivery speed and customer satisfaction by positioning inventory closer to consumers, thereby reducing shipping times. The primary beneficiaries of micro-fulfillment are e-commerce businesses and their customers who demand quick and efficient order fulfillment. Track Topic" [ref=f925e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/micro-fulfillment
+                    - link "Micro-Fulfillment 880 Volume +2600% Growth Micro-fulfillment involves the use of small-scale automated fulfillment centers located near urban areas to expedite order processing and delivery. This method aims to enhance delivery speed and customer satisfaction by positioning inventory closer to consumers, thereby reducing shipping times. The primary beneficiaries of micro-fulfillment are e-commerce businesses and their customers who demand quick and efficient order fulfillment. Track Topic" [ref=f925e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/micro-fulfillment
+                      - generic [ref=f925e305]:
+                        - generic [ref=f925e306]:
+                          - generic [ref=f925e308]: Micro-Fulfillment
+                          - generic [ref=f925e311]:
+                            - generic [ref=f925e312]:
+                              - generic [ref=f925e313]: "880"
+                              - generic [ref=f925e314]: Volume
+                            - generic [ref=f925e315]:
+                              - generic [ref=f925e316]: +2600%
+                              - generic [ref=f925e317]: Growth
+                        - generic [ref=f925e321]:
+                          - generic [ref=f925e322]: Micro-fulfillment involves the use of small-scale automated fulfillment centers located near urban areas to expedite order processing and delivery. This method aims to enhance delivery speed and customer satisfaction by positioning inventory closer to consumers, thereby reducing shipping times. The primary beneficiaries of micro-fulfillment are e-commerce businesses and their customers who demand quick and efficient order fulfillment.
+                          - generic [ref=f925e326]: Track Topic
+                  - link "Contingent worker 22.2K Volume +51% Growth Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences. Track Topic" [ref=f925e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/contingent-worker
+                    - link "Contingent worker 22.2K Volume +51% Growth Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences. Track Topic" [ref=f925e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/contingent-worker
+                      - generic [ref=f925e330]:
+                        - generic [ref=f925e331]:
+                          - generic [ref=f925e333]: Contingent worker
+                          - generic [ref=f925e336]:
+                            - generic [ref=f925e337]:
+                              - generic [ref=f925e338]: 22.2K
+                              - generic [ref=f925e339]: Volume
+                            - generic [ref=f925e340]:
+                              - generic [ref=f925e341]: +51%
+                              - generic [ref=f925e342]: Growth
+                        - generic [ref=f925e346]:
+                          - generic [ref=f925e347]: Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences.
+                          - generic [ref=f925e351]: Track Topic
+                  - link "Exynos 40.5K Volume +24% Growth A series of ARM-based System on Chips (SoCs) developed by Samsung Electronics, used in various mobile devices like smartphones and tablets. These processors are known for their high performance, energy efficiency, and advanced graphics capabilities, often competing with Qualcomm's Snapdragon and Apple's A-series chips. Exynos processors are primarily targeted at users seeking high-performance mobile devices with efficient power consumption and advanced features. Track Topic" [ref=f925e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/exynos
+                    - link "Exynos 40.5K Volume +24% Growth A series of ARM-based System on Chips (SoCs) developed by Samsung Electronics, used in various mobile devices like smartphones and tablets. These processors are known for their high performance, energy efficiency, and advanced graphics capabilities, often competing with Qualcomm's Snapdragon and Apple's A-series chips. Exynos processors are primarily targeted at users seeking high-performance mobile devices with efficient power consumption and advanced features. Track Topic" [ref=f925e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/exynos
+                      - generic [ref=f925e355]:
+                        - generic [ref=f925e356]:
+                          - generic [ref=f925e358]: Exynos
+                          - generic [ref=f925e361]:
+                            - generic [ref=f925e362]:
+                              - generic [ref=f925e363]: 40.5K
+                              - generic [ref=f925e364]: Volume
+                            - generic [ref=f925e365]:
+                              - generic [ref=f925e366]: +24%
+                              - generic [ref=f925e367]: Growth
+                        - generic [ref=f925e371]:
+                          - generic [ref=f925e372]: A series of ARM-based System on Chips (SoCs) developed by Samsung Electronics, used in various mobile devices like smartphones and tablets. These processors are known for their high performance, energy efficiency, and advanced graphics capabilities, often competing with Qualcomm's Snapdragon and Apple's A-series chips. Exynos processors are primarily targeted at users seeking high-performance mobile devices with efficient power consumption and advanced features.
+                          - generic [ref=f925e376]: Track Topic
+                  - link "Blockchain certificates 320 Volume +514% Growth Digital certificates stored on a blockchain, leveraging its decentralized and immutable nature to provide a secure and verifiable way to issue, store, and share certificates. These certificates ensure integrity, transparency, and security, making them suitable for academic credentials, professional certifications, and other verifiable documents. Blockchain certificates are particularly beneficial for institutions and individuals seeking a reliable and tamper-proof method of credential verification. Track Topic" [ref=f925e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blockchain-certificates
+                    - link "Blockchain certificates 320 Volume +514% Growth Digital certificates stored on a blockchain, leveraging its decentralized and immutable nature to provide a secure and verifiable way to issue, store, and share certificates. These certificates ensure integrity, transparency, and security, making them suitable for academic credentials, professional certifications, and other verifiable documents. Blockchain certificates are particularly beneficial for institutions and individuals seeking a reliable and tamper-proof method of credential verification. Track Topic" [ref=f925e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blockchain-certificates
+                      - generic [ref=f925e380]:
+                        - generic [ref=f925e381]:
+                          - generic [ref=f925e383]: Blockchain certificates
+                          - generic [ref=f925e386]:
+                            - generic [ref=f925e387]:
+                              - generic [ref=f925e388]: "320"
+                              - generic [ref=f925e389]: Volume
+                            - generic [ref=f925e390]:
+                              - generic [ref=f925e391]: +514%
+                              - generic [ref=f925e392]: Growth
+                        - generic [ref=f925e396]:
+                          - generic [ref=f925e397]: Digital certificates stored on a blockchain, leveraging its decentralized and immutable nature to provide a secure and verifiable way to issue, store, and share certificates. These certificates ensure integrity, transparency, and security, making them suitable for academic credentials, professional certifications, and other verifiable documents. Blockchain certificates are particularly beneficial for institutions and individuals seeking a reliable and tamper-proof method of credential verification.
+                          - generic [ref=f925e401]: Track Topic
+                  - link "Vendor-managed inventory 4.4K Volume +2900% Growth Vendor-managed inventory (VMI) is a supply chain practice where the supplier is responsible for managing and replenishing inventory for the customer. This approach allows the vendor to monitor the customer's inventory levels and make decisions about restocking quantities and timing, leading to improved inventory turnover and reduced stockouts. VMI primarily benefits retailers and distributors by enhancing inventory management, reducing costs, and improving supply chain efficiency. Track Topic" [ref=f925e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vendor-managed-inventory
+                    - link "Vendor-managed inventory 4.4K Volume +2900% Growth Vendor-managed inventory (VMI) is a supply chain practice where the supplier is responsible for managing and replenishing inventory for the customer. This approach allows the vendor to monitor the customer's inventory levels and make decisions about restocking quantities and timing, leading to improved inventory turnover and reduced stockouts. VMI primarily benefits retailers and distributors by enhancing inventory management, reducing costs, and improving supply chain efficiency. Track Topic" [ref=f925e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vendor-managed-inventory
+                      - generic [ref=f925e405]:
+                        - generic [ref=f925e406]:
+                          - generic [ref=f925e408]: Vendor-managed inventory
+                          - generic [ref=f925e411]:
+                            - generic [ref=f925e412]:
+                              - generic [ref=f925e413]: 4.4K
+                              - generic [ref=f925e414]: Volume
+                            - generic [ref=f925e415]:
+                              - generic [ref=f925e416]: +2900%
+                              - generic [ref=f925e417]: Growth
+                        - generic [ref=f925e421]:
+                          - generic [ref=f925e422]: Vendor-managed inventory (VMI) is a supply chain practice where the supplier is responsible for managing and replenishing inventory for the customer. This approach allows the vendor to monitor the customer's inventory levels and make decisions about restocking quantities and timing, leading to improved inventory turnover and reduced stockouts. VMI primarily benefits retailers and distributors by enhancing inventory management, reducing costs, and improving supply chain efficiency.
+                          - generic [ref=f925e426]: Track Topic
+                  - link "cloudfront 74K Volume +140% Growth Content delivery network (CDN) service provided by Amazon Web Services (AWS) designed to deliver web content with low latency and high transfer speeds. It achieves this by caching content at edge locations around the world, reducing the distance data has to travel to reach end-users, thereby improving performance. Amazon CloudFront is particularly beneficial for businesses and developers looking to enhance the speed and reliability of their web applications and media content delivery. Track Topic" [ref=f925e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloudfront
+                    - link "cloudfront 74K Volume +140% Growth Content delivery network (CDN) service provided by Amazon Web Services (AWS) designed to deliver web content with low latency and high transfer speeds. It achieves this by caching content at edge locations around the world, reducing the distance data has to travel to reach end-users, thereby improving performance. Amazon CloudFront is particularly beneficial for businesses and developers looking to enhance the speed and reliability of their web applications and media content delivery. Track Topic" [ref=f925e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloudfront
+                      - generic [ref=f925e430]:
+                        - generic [ref=f925e431]:
+                          - generic [ref=f925e433]: cloudfront
+                          - generic [ref=f925e436]:
+                            - generic [ref=f925e437]:
+                              - generic [ref=f925e438]: 74K
+                              - generic [ref=f925e439]: Volume
+                            - generic [ref=f925e440]:
+                              - generic [ref=f925e441]: +140%
+                              - generic [ref=f925e442]: Growth
+                        - generic [ref=f925e446]:
+                          - generic [ref=f925e447]: Content delivery network (CDN) service provided by Amazon Web Services (AWS) designed to deliver web content with low latency and high transfer speeds. It achieves this by caching content at edge locations around the world, reducing the distance data has to travel to reach end-users, thereby improving performance. Amazon CloudFront is particularly beneficial for businesses and developers looking to enhance the speed and reliability of their web applications and media content delivery.
+                          - generic [ref=f925e451]: Track Topic
+                  - link "Enterprise Knowledge Graph 480 Volume +6100% Growth A system that organizes and connects all the data relevant to an organization into a cohesive, artificial data brain. This system consolidates, standardizes, and reconciles siloed information to create organizational knowledge, enhancing decision-making, maximizing data reuse, and improving data precision, meaning, and flexibility. It is primarily beneficial for organizations seeking to augment their decision-making processes through a unified and comprehensive view of their data. Track Topic" [ref=f925e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-knowledge-graph
+                    - link "Enterprise Knowledge Graph 480 Volume +6100% Growth A system that organizes and connects all the data relevant to an organization into a cohesive, artificial data brain. This system consolidates, standardizes, and reconciles siloed information to create organizational knowledge, enhancing decision-making, maximizing data reuse, and improving data precision, meaning, and flexibility. It is primarily beneficial for organizations seeking to augment their decision-making processes through a unified and comprehensive view of their data. Track Topic" [ref=f925e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-knowledge-graph
+                      - generic [ref=f925e455]:
+                        - generic [ref=f925e456]:
+                          - generic [ref=f925e458]: Enterprise Knowledge Graph
+                          - generic [ref=f925e461]:
+                            - generic [ref=f925e462]:
+                              - generic [ref=f925e463]: "480"
+                              - generic [ref=f925e464]: Volume
+                            - generic [ref=f925e465]:
+                              - generic [ref=f925e466]: +6100%
+                              - generic [ref=f925e467]: Growth
+                        - generic [ref=f925e471]:
+                          - generic [ref=f925e472]: A system that organizes and connects all the data relevant to an organization into a cohesive, artificial data brain. This system consolidates, standardizes, and reconciles siloed information to create organizational knowledge, enhancing decision-making, maximizing data reuse, and improving data precision, meaning, and flexibility. It is primarily beneficial for organizations seeking to augment their decision-making processes through a unified and comprehensive view of their data.
+                          - generic [ref=f925e476]: Track Topic
+                  - link "Kanban 301K Volume +18% Growth Visual workflow management method used to visualize work, maximize efficiency, and improve continuously. Originating from the Toyota Production System, it is now widely used in various industries, especially in software development and project management, by utilizing a Kanban board to represent different stages of the workflow and setting limits on work in progress. Kanban primarily benefits teams and organizations looking to enhance their workflow efficiency and effectiveness through incremental, evolutionary change. Track Topic" [ref=f925e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kanban
+                    - link "Kanban 301K Volume +18% Growth Visual workflow management method used to visualize work, maximize efficiency, and improve continuously. Originating from the Toyota Production System, it is now widely used in various industries, especially in software development and project management, by utilizing a Kanban board to represent different stages of the workflow and setting limits on work in progress. Kanban primarily benefits teams and organizations looking to enhance their workflow efficiency and effectiveness through incremental, evolutionary change. Track Topic" [ref=f925e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kanban
+                      - generic [ref=f925e480]:
+                        - generic [ref=f925e481]:
+                          - generic [ref=f925e483]: Kanban
+                          - generic [ref=f925e486]:
+                            - generic [ref=f925e487]:
+                              - generic [ref=f925e488]: 301K
+                              - generic [ref=f925e489]: Volume
+                            - generic [ref=f925e490]:
+                              - generic [ref=f925e491]: +18%
+                              - generic [ref=f925e492]: Growth
+                        - generic [ref=f925e496]:
+                          - generic [ref=f925e497]: Visual workflow management method used to visualize work, maximize efficiency, and improve continuously. Originating from the Toyota Production System, it is now widely used in various industries, especially in software development and project management, by utilizing a Kanban board to represent different stages of the workflow and setting limits on work in progress. Kanban primarily benefits teams and organizations looking to enhance their workflow efficiency and effectiveness through incremental, evolutionary change.
+                          - generic [ref=f925e501]: Track Topic
+                  - link "Tobacconist 135K Volume +76% Growth A retailer who specializes in selling tobacco products and related accessories. This can include items such as cigars, cigarettes, pipe tobacco, and various smoking accessories like lighters, pipes, and humidors. Tobacconists often have specialized knowledge about different types of tobacco and can provide recommendations and advice to customers. Track Topic" [ref=f925e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tobacconist
+                    - link "Tobacconist 135K Volume +76% Growth A retailer who specializes in selling tobacco products and related accessories. This can include items such as cigars, cigarettes, pipe tobacco, and various smoking accessories like lighters, pipes, and humidors. Tobacconists often have specialized knowledge about different types of tobacco and can provide recommendations and advice to customers. Track Topic" [ref=f925e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tobacconist
+                      - generic [ref=f925e505]:
+                        - generic [ref=f925e506]:
+                          - generic [ref=f925e508]: Tobacconist
+                          - generic [ref=f925e511]:
+                            - generic [ref=f925e512]:
+                              - generic [ref=f925e513]: 135K
+                              - generic [ref=f925e514]: Volume
+                            - generic [ref=f925e515]:
+                              - generic [ref=f925e516]: +76%
+                              - generic [ref=f925e517]: Growth
+                        - generic [ref=f925e521]:
+                          - generic [ref=f925e522]: A retailer who specializes in selling tobacco products and related accessories. This can include items such as cigars, cigarettes, pipe tobacco, and various smoking accessories like lighters, pipes, and humidors. Tobacconists often have specialized knowledge about different types of tobacco and can provide recommendations and advice to customers.
+                          - generic [ref=f925e526]: Track Topic
+                - generic [ref=f925e528]:
+                  - link [ref=f925e529] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-regular-topics-by-discovered-date?brands=false
+                    - img [ref=f925e530]
+                  - link "1" [ref=f925e532] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-regular-topics-by-discovered-date?brands=false
+                  - generic [ref=f925e533] [cursor=pointer]: "2"
+              - contentinfo [ref=f925e534]:
+                - paragraph [ref=f925e535]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f924e39]:
+          - list "유용한 링크" [ref=f924e41]:
+            - listitem [ref=f924e42]:
+              - link "쿠키 설정" [ref=f924e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f924e44]:
+              - link "법률 정보" [ref=f924e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f924e46]:
+              - link "문의하기" [ref=f924e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f924e48] [cursor=pointer]
+        - contentinfo [ref=f924e53]:
+          - generic [ref=f924e54]:
+            - generic [ref=f924e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f924e56]
+              - paragraph [ref=f924e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f924e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f924e59]:
+              - generic [ref=f924e60]:
+                - paragraph [ref=f924e61]: Semrush
+                - list [ref=f924e62]:
+                  - listitem [ref=f924e63]:
+                    - link "Semrush One" [ref=f924e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f924e65]:
+                    - link "기능" [ref=f924e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f924e67]:
+                    - link "가격" [ref=f924e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f924e69]:
+                    - link "Semrush 비교" [ref=f924e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f924e71]:
+                    - link "성공사례" [ref=f924e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f924e73]:
+                    - link "통계 자료 및 수치" [ref=f924e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f924e75]:
+                    - link "제휴 프로그램" [ref=f924e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f924e77]:
+                - paragraph [ref=f924e78]: 추가 도구
+                - list [ref=f924e79]:
+                  - listitem [ref=f924e80]:
+                    - link "엔터프라이즈 SEO" [ref=f924e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f924e82]:
+                    - link "엔터프라이즈 AIO" [ref=f924e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f924e84]:
+                    - link "엔터프라이즈 SI" [ref=f924e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f924e86]:
+                    - link "Insights24" [ref=f924e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f924e88]:
+                    - link "Mfour" [ref=f924e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f924e90]:
+                    - link "App Center" [ref=f924e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f924e92]:
+                    - link "상위 웹사이트" [ref=f924e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f924e94]:
+                    - link "무료 도구" [ref=f924e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f924e96]:
+                    - link "Sensor" [ref=f924e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f924e98]:
+                - paragraph [ref=f924e99]: 회사
+                - list [ref=f924e100]:
+                  - listitem [ref=f924e101]:
+                    - link "회사 정보" [ref=f924e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f924e103]:
+                    - link "뉴스" [ref=f924e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f924e105]:
+                    - link "지원 가능 직무" [ref=f924e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f924e107]:
+                    - link "파트너" [ref=f924e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f924e109]:
+                    - link "Semrush Select" [ref=f924e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f924e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f924e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f924e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f924e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f924e115]:
+                    - link "문의하기" [ref=f924e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f924e117]:
+                - generic [ref=f924e118]:
+                  - paragraph [ref=f924e119]: 지원
+                  - list [ref=f924e120]:
+                    - listitem [ref=f924e121]:
+                      - link "지식 베이스" [ref=f924e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f924e123]:
+                      - link "아카데미" [ref=f924e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f924e125]:
+                      - link "Semrush API" [ref=f924e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f924e127]:
+                  - paragraph [ref=f924e128]: 업계 뉴스
+                  - list [ref=f924e129]:
+                    - listitem [ref=f924e130]:
+                      - link "Semrush 블로그" [ref=f924e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f924e132]:
+                      - link "웨비나" [ref=f924e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f924e134]:
+                      - link "앰배서더 프로그램" [ref=f924e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f924e136]:
+              - list [ref=f924e137]:
+                - listitem [ref=f924e138]:
+                  - link "Semrush linkedin" [ref=f924e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f924e140]:
+                  - link "Semrush instagram" [ref=f924e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f924e142]:
+                  - link "Semrush tiktok" [ref=f924e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f924e144]:
+                  - link "Semrush youtube" [ref=f924e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f924e146]:
+                  - link "Semrush facebook" [ref=f924e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f924e148]:
+                  - link "Semrush twitter" [ref=f924e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f924e150]:
+                - link "Adobe" [ref=f924e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f924e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f924e154]:
+              - listitem [ref=f924e155]:
+                - link "개인정보처리방침" [ref=f924e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f924e157]:
+                - link "서비스 약관" [ref=f924e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f924e159]:
+                - link "쿠키 설정" [ref=f924e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f924e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f924e164]:
+    
+  - button "Open Intercom Messenger" [ref=f924e165] [cursor=pointer]:
+    - img [ref=f924e167]
+    - generic:
+      - img

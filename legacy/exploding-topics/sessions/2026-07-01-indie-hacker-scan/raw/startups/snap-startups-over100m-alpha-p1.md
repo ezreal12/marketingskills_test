@@ -1,0 +1,1064 @@
+- generic [ref=f2905e1]:
+  - generic [ref=f2905e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2905e4]
+    - generic [ref=f2905e5]:
+      - main [ref=f2905e6]:
+        - generic [ref=f2905e8]:
+          - generic [ref=f2905e10]:
+            - generic [ref=f2905e11]:
+              - link "Go to Semrush home" [ref=f2905e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2905e13]
+              - navigation [ref=f2905e15]:
+                - link "My apps" [ref=f2905e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2905e18]: My apps
+                - link "Store" [ref=f2905e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2905e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2905e22]:
+              - link "Exploding Topics" [ref=f2905e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2905e25]: Exploding Topics
+            - generic [ref=f2905e26]:
+              - link "User manual" [ref=f2905e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2905e28]:
+                  - img
+                  - generic [ref=f2905e29]: User manual
+              - button "Send feedback" [ref=f2905e30] [cursor=pointer]:
+                - generic [ref=f2905e31]:
+                  - img
+                  - generic [ref=f2905e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2905e33] [cursor=pointer]:
+                - img [ref=f2905e35]
+          - iframe [active] [ref=f2905e38]:
+            - generic [ref=f2906e81]:
+              - generic [ref=f2906e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2906e83]:
+                  - link [ref=f2906e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2906e85]
+                  - link "Dashboard" [ref=f2906e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2906e105]
+                    - generic [ref=f2906e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2906e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2906e112]
+                    - generic [ref=f2906e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2906e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2906e123]
+                    - generic [ref=f2906e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2906e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2906e131]
+                    - generic [ref=f2906e135]: TikTok Insights
+                    - generic [ref=f2906e136]: BETA
+                  - link "Trend Analysis" [ref=f2906e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2906e139]
+                    - generic [ref=f2906e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2906e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2906e146]
+                    - generic [ref=f2906e149]: Trending Startups
+                    - img [ref=f2906e150]
+                  - link "Trending Products" [ref=f2906e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2906e154]
+                    - generic [ref=f2906e161]: Trending Products
+                  - link "Meta Trends" [ref=f2906e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2906e164]
+                    - generic [ref=f2906e168]: Meta Trends
+                  - link "Reports Library" [ref=f2906e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2906e171]
+                    - generic [ref=f2906e178]: Reports Library
+                  - link "API Access" [ref=f2906e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2906e181]
+                    - generic [ref=f2906e185]: API Access
+              - generic [ref=f2906e186]:
+                - generic [ref=f2906e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f2906e189] [cursor=pointer]:
+                    - img [ref=f2906e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f2906e196]:
+                  - generic [ref=f2906e197]:
+                    - generic [ref=f2906e198]: TIMEFRAME
+                    - generic [ref=f2906e200] [cursor=pointer]:
+                      - generic [ref=f2906e201]: 5 years
+                      - img [ref=f2906e202]
+                  - generic [ref=f2906e204]:
+                    - generic [ref=f2906e205]: category
+                    - generic [ref=f2906e207] [cursor=pointer]:
+                      - generic [ref=f2906e208]: All
+                      - img [ref=f2906e209]
+                  - generic [ref=f2906e211]:
+                    - generic [ref=f2906e212]: Growth
+                    - generic [ref=f2906e214] [cursor=pointer]:
+                      - generic [ref=f2906e215]: all
+                      - img [ref=f2906e216]
+                  - generic [ref=f2906e218]:
+                    - generic [ref=f2906e219]: Volume
+                    - generic [ref=f2906e221] [cursor=pointer]:
+                      - generic [ref=f2906e222]: all
+                      - img [ref=f2906e223]
+                  - generic [ref=f2906e225]:
+                    - generic [ref=f2906e226]: TOTAL FUNDING
+                    - generic [ref=f2906e228] [cursor=pointer]:
+                      - generic [ref=f2906e229]: Over $100M
+                      - img [ref=f2906e230]
+                  - generic [ref=f2906e232]:
+                    - generic [ref=f2906e233]: LATEST ROUND
+                    - generic [ref=f2906e235] [cursor=pointer]:
+                      - generic [ref=f2906e236]: all
+                      - img [ref=f2906e237]
+                  - generic [ref=f2906e239]:
+                    - generic [ref=f2906e240]: NO. EMPLOYEES
+                    - generic [ref=f2906e242] [cursor=pointer]:
+                      - generic [ref=f2906e243]: all
+                      - img [ref=f2906e244]
+                  - generic [ref=f2906e246]:
+                    - generic [ref=f2906e247]: LOCATION
+                    - generic [ref=f2906e249] [cursor=pointer]:
+                      - generic [ref=f2906e250]: all
+                      - img [ref=f2906e251]
+                - generic [ref=f2906e1038]:
+                  - table [ref=f2906e1039] [cursor=pointer]:
+                    - rowgroup [ref=f2906e1040]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f2906e1041]:
+                        - columnheader "Company Name" [ref=f2906e1042]:
+                          - generic [ref=f2906e1043]:
+                            - generic [ref=f2906e1045]: Company Name
+                            - img [ref=f2906e1047]
+                        - columnheader "Growth" [ref=f2906e1049]:
+                          - generic [ref=f2906e1050]:
+                            - generic [ref=f2906e1052]: Growth
+                            - img [ref=f2906e1055]
+                            - img [ref=f2906e1058]
+                        - columnheader "Volume" [ref=f2906e1060]:
+                          - generic [ref=f2906e1061]:
+                            - generic [ref=f2906e1063]: Volume
+                            - img [ref=f2906e1066]
+                            - img [ref=f2906e1069]
+                        - columnheader "Total Funding" [ref=f2906e1071]:
+                          - generic [ref=f2906e1072]:
+                            - generic [ref=f2906e1074]: Total Funding
+                            - img [ref=f2906e1076]
+                        - columnheader "Latest Round" [ref=f2906e1078]:
+                          - generic [ref=f2906e1079]:
+                            - generic [ref=f2906e1081]: Latest Round
+                            - img [ref=f2906e1083]
+                        - columnheader "No. Employees" [ref=f2906e1085]:
+                          - generic [ref=f2906e1086]:
+                            - generic [ref=f2906e1088]: No. Employees
+                            - img [ref=f2906e1090]
+                        - columnheader "Categories" [ref=f2906e1092]
+                    - rowgroup [ref=f2906e1093]:
+                      - row "42dot Company that develops an urban mobility operating system (UMOS) designed to meet the needs of shopping, fast delivery, and transportation. Their UMOS integrates self-driving cars, drones, and automated delivery robots to provide comprehensive mobility services, differentiating itself through advanced automation and integration capabilities. The primary target demographic includes urban residents and businesses seeking efficient and innovative transportation and delivery solutions. +1233% 5.4K $1B - 501-1000 Business Technology Software" [ref=f2906e1094]:
+                        - cell "42dot Company that develops an urban mobility operating system (UMOS) designed to meet the needs of shopping, fast delivery, and transportation. Their UMOS integrates self-driving cars, drones, and automated delivery robots to provide comprehensive mobility services, differentiating itself through advanced automation and integration capabilities. The primary target demographic includes urban residents and businesses seeking efficient and innovative transportation and delivery solutions." [ref=f2906e1095]:
+                          - generic [ref=f2906e1096]:
+                            - img [ref=f2906e1098]
+                            - generic [ref=f2906e1099]:
+                              - generic [ref=f2906e1100]: 42dot
+                              - generic [ref=f2906e1101]: Company that develops an urban mobility operating system (UMOS) designed to meet the needs of shopping, fast delivery, and transportation. Their UMOS integrates self-driving cars, drones, and automated delivery robots to provide comprehensive mobility services, differentiating itself through advanced automation and integration capabilities. The primary target demographic includes urban residents and businesses seeking efficient and innovative transportation and delivery solutions.
+                        - cell "+1233%" [ref=f2906e1102]:
+                          - generic [ref=f2906e1104]: +1233%
+                        - cell "5.4K" [ref=f2906e1107]:
+                          - generic [ref=f2906e1108]: 5.4K
+                        - cell "$1B" [ref=f2906e1109]:
+                          - generic [ref=f2906e1110]: $1B
+                        - cell "-" [ref=f2906e1111]:
+                          - generic [ref=f2906e1112]: "-"
+                        - cell "501-1000" [ref=f2906e1113]:
+                          - generic [ref=f2906e1114]: 501-1000
+                        - cell "Business Technology Software" [ref=f2906e1115]:
+                          - generic [ref=f2906e1116]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1117]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/42dot
+                      - row "7ai Security-focused solutions provider aimed at assisting security leaders by minimizing decision-making complexity and reducing operational noise. The company differentiates itself by offering streamlined security operations, enhancing efficiency and effectiveness in managing security tasks. Its services are primarily targeted at security professionals and organizations seeking to optimize their security operations and decision-making processes. +7300% 5.4K $166M Series A 101-250 Business Technology Cybersecurity" [ref=f2906e1118]:
+                        - cell "7ai Security-focused solutions provider aimed at assisting security leaders by minimizing decision-making complexity and reducing operational noise. The company differentiates itself by offering streamlined security operations, enhancing efficiency and effectiveness in managing security tasks. Its services are primarily targeted at security professionals and organizations seeking to optimize their security operations and decision-making processes." [ref=f2906e1119]:
+                          - generic [ref=f2906e1120]:
+                            - img [ref=f2906e1122]
+                            - generic [ref=f2906e1123]:
+                              - generic [ref=f2906e1124]: 7ai
+                              - generic [ref=f2906e1125]: Security-focused solutions provider aimed at assisting security leaders by minimizing decision-making complexity and reducing operational noise. The company differentiates itself by offering streamlined security operations, enhancing efficiency and effectiveness in managing security tasks. Its services are primarily targeted at security professionals and organizations seeking to optimize their security operations and decision-making processes.
+                        - cell "+7300%" [ref=f2906e1126]:
+                          - generic [ref=f2906e1128]: +7300%
+                        - cell "5.4K" [ref=f2906e1131]:
+                          - generic [ref=f2906e1132]: 5.4K
+                        - cell "$166M" [ref=f2906e1133]:
+                          - generic [ref=f2906e1134]: $166M
+                        - cell "Series A" [ref=f2906e1135]:
+                          - generic [ref=f2906e1136]: Series A
+                        - cell "101-250" [ref=f2906e1137]:
+                          - generic [ref=f2906e1138]: 101-250
+                        - cell "Business Technology Cybersecurity" [ref=f2906e1139]:
+                          - generic [ref=f2906e1140]:
+                            - text: Business
+                            - text: Technology
+                            - text: Cybersecurity
+                          - link [ref=f2906e1141]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/7ai-hjSnB4CT
+                      - row "7shifts Workforce management software tailored for the restaurant industry, offering features such as employee scheduling, time tracking, team communication, labor compliance, and reporting. It helps restaurant managers and owners streamline operations, reduce labor costs, and enhance team productivity by providing a comprehensive suite of tools designed specifically for the unique needs of the restaurant sector. The primary users of this software are restaurant managers and owners looking to optimize their workforce management processes. +139% 74K $131M Series C 1001-5000 Business Technology Software" [ref=f2906e1142]:
+                        - cell "7shifts Workforce management software tailored for the restaurant industry, offering features such as employee scheduling, time tracking, team communication, labor compliance, and reporting. It helps restaurant managers and owners streamline operations, reduce labor costs, and enhance team productivity by providing a comprehensive suite of tools designed specifically for the unique needs of the restaurant sector. The primary users of this software are restaurant managers and owners looking to optimize their workforce management processes." [ref=f2906e1143]:
+                          - generic [ref=f2906e1144]:
+                            - img [ref=f2906e1146]
+                            - generic [ref=f2906e1147]:
+                              - generic [ref=f2906e1148]: 7shifts
+                              - generic [ref=f2906e1149]: Workforce management software tailored for the restaurant industry, offering features such as employee scheduling, time tracking, team communication, labor compliance, and reporting. It helps restaurant managers and owners streamline operations, reduce labor costs, and enhance team productivity by providing a comprehensive suite of tools designed specifically for the unique needs of the restaurant sector. The primary users of this software are restaurant managers and owners looking to optimize their workforce management processes.
+                        - cell "+139%" [ref=f2906e1150]:
+                          - generic [ref=f2906e1152]: +139%
+                        - cell "74K" [ref=f2906e1155]:
+                          - generic [ref=f2906e1156]: 74K
+                        - cell "$131M" [ref=f2906e1157]:
+                          - generic [ref=f2906e1158]: $131M
+                        - cell "Series C" [ref=f2906e1159]:
+                          - generic [ref=f2906e1160]: Series C
+                        - cell "1001-5000" [ref=f2906e1161]:
+                          - generic [ref=f2906e1162]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2906e1163]:
+                          - generic [ref=f2906e1164]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1165]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/7shifts
+                      - row "Aalyria A company that emerged from Google, focusing on advancing satellite communications and Wi-Fi on airplanes, as well as other cellular connectivity solutions. Aalyria sets itself apart by managing high-speed, secure, and intricate communications networks across diverse environments such as land, sea, air, near space, and deep space. The primary beneficiaries of Aalyria's innovations are industries and organizations requiring robust and expansive communication networks, including aerospace, maritime, and telecommunications sectors. +3800% 2.4K $135M Series A 101-250 Business Technology Telecommunication" [ref=f2906e1166]:
+                        - cell "Aalyria A company that emerged from Google, focusing on advancing satellite communications and Wi-Fi on airplanes, as well as other cellular connectivity solutions. Aalyria sets itself apart by managing high-speed, secure, and intricate communications networks across diverse environments such as land, sea, air, near space, and deep space. The primary beneficiaries of Aalyria's innovations are industries and organizations requiring robust and expansive communication networks, including aerospace, maritime, and telecommunications sectors." [ref=f2906e1167]:
+                          - generic [ref=f2906e1168]:
+                            - img [ref=f2906e1170]
+                            - generic [ref=f2906e1171]:
+                              - generic [ref=f2906e1172]: Aalyria
+                              - generic [ref=f2906e1173]: A company that emerged from Google, focusing on advancing satellite communications and Wi-Fi on airplanes, as well as other cellular connectivity solutions. Aalyria sets itself apart by managing high-speed, secure, and intricate communications networks across diverse environments such as land, sea, air, near space, and deep space. The primary beneficiaries of Aalyria's innovations are industries and organizations requiring robust and expansive communication networks, including aerospace, maritime, and telecommunications sectors.
+                        - cell "+3800%" [ref=f2906e1174]:
+                          - generic [ref=f2906e1176]: +3800%
+                        - cell "2.4K" [ref=f2906e1179]:
+                          - generic [ref=f2906e1180]: 2.4K
+                        - cell "$135M" [ref=f2906e1181]:
+                          - generic [ref=f2906e1182]: $135M
+                        - cell "Series A" [ref=f2906e1183]:
+                          - generic [ref=f2906e1184]: Series A
+                        - cell "101-250" [ref=f2906e1185]:
+                          - generic [ref=f2906e1186]: 101-250
+                        - cell "Business Technology Telecommunication" [ref=f2906e1187]:
+                          - generic [ref=f2906e1188]:
+                            - text: Business
+                            - text: Technology
+                            - text: Telecommunication
+                          - link [ref=f2906e1189]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aalyria-fAhesa8v
+                      - row "Abnormal Security Email security company specializing in protecting enterprises from targeted email attacks. It employs a data science approach to offer comprehensive email protection, detection, and response, differentiating itself by using AI to understand human behavior and guard against phishing, socially-engineered threats, and cloud account takeovers. The primary beneficiaries of Abnormal Security's services are large enterprises seeking advanced email security solutions to protect their digital communications and data. +1533% 5.4K $534M Series D 1001-5000 Business Technology Software" [ref=f2906e1190]:
+                        - cell "Abnormal Security Email security company specializing in protecting enterprises from targeted email attacks. It employs a data science approach to offer comprehensive email protection, detection, and response, differentiating itself by using AI to understand human behavior and guard against phishing, socially-engineered threats, and cloud account takeovers. The primary beneficiaries of Abnormal Security's services are large enterprises seeking advanced email security solutions to protect their digital communications and data." [ref=f2906e1191]:
+                          - generic [ref=f2906e1192]:
+                            - img [ref=f2906e1194]
+                            - generic [ref=f2906e1195]:
+                              - generic [ref=f2906e1196]: Abnormal Security
+                              - generic [ref=f2906e1197]: Email security company specializing in protecting enterprises from targeted email attacks. It employs a data science approach to offer comprehensive email protection, detection, and response, differentiating itself by using AI to understand human behavior and guard against phishing, socially-engineered threats, and cloud account takeovers. The primary beneficiaries of Abnormal Security's services are large enterprises seeking advanced email security solutions to protect their digital communications and data.
+                        - cell "+1533%" [ref=f2906e1198]:
+                          - generic [ref=f2906e1200]: +1533%
+                        - cell "5.4K" [ref=f2906e1203]:
+                          - generic [ref=f2906e1204]: 5.4K
+                        - cell "$534M" [ref=f2906e1205]:
+                          - generic [ref=f2906e1206]: $534M
+                        - cell "Series D" [ref=f2906e1207]:
+                          - generic [ref=f2906e1208]: Series D
+                        - cell "1001-5000" [ref=f2906e1209]:
+                          - generic [ref=f2906e1210]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2906e1211]:
+                          - generic [ref=f2906e1212]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1213]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/abnormal-security-1
+                      - row "Aceable An education technology company that provides online licensing courses designed to be convenient and engaging. Aceable differentiates itself by offering mobile-friendly courses developed by experts and educators, making learning accessible and enjoyable. The primary target demographic includes individuals seeking to obtain licenses in areas such as driving, real estate, and other professional fields. +48% 135K $105.7M - 251-500 Business Industry Lifestyle & Culture" [ref=f2906e1214]:
+                        - cell "Aceable An education technology company that provides online licensing courses designed to be convenient and engaging. Aceable differentiates itself by offering mobile-friendly courses developed by experts and educators, making learning accessible and enjoyable. The primary target demographic includes individuals seeking to obtain licenses in areas such as driving, real estate, and other professional fields." [ref=f2906e1215]:
+                          - generic [ref=f2906e1216]:
+                            - img [ref=f2906e1218]
+                            - generic [ref=f2906e1219]:
+                              - generic [ref=f2906e1220]: Aceable
+                              - generic [ref=f2906e1221]: An education technology company that provides online licensing courses designed to be convenient and engaging. Aceable differentiates itself by offering mobile-friendly courses developed by experts and educators, making learning accessible and enjoyable. The primary target demographic includes individuals seeking to obtain licenses in areas such as driving, real estate, and other professional fields.
+                        - cell "+48%" [ref=f2906e1222]:
+                          - generic [ref=f2906e1224]: +48%
+                        - cell "135K" [ref=f2906e1227]:
+                          - generic [ref=f2906e1228]: 135K
+                        - cell "$105.7M" [ref=f2906e1229]:
+                          - generic [ref=f2906e1230]: $105.7M
+                        - cell "-" [ref=f2906e1231]:
+                          - generic [ref=f2906e1232]: "-"
+                        - cell "251-500" [ref=f2906e1233]:
+                          - generic [ref=f2906e1234]: 251-500
+                        - cell "Business Industry Lifestyle & Culture" [ref=f2906e1235]:
+                          - generic [ref=f2906e1236]:
+                            - text: Business
+                            - text: Industry
+                            - text: Lifestyle & Culture
+                          - link [ref=f2906e1237]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aceable
+                      - row "ActiveCampaign Cloud-based platform offering email marketing, marketing automation, sales automation, CRM integration, customer experience automation, analytics, and reporting. It helps businesses automate marketing and sales processes, improve customer engagement, and drive growth through personalized and data-driven strategies, differentiating itself with a comprehensive suite of tools and numerous integrations. ActiveCampaign primarily targets small to medium-sized businesses looking to enhance their marketing and sales efficiency through automation. +94% 74K $360M - 1001-5000 Business Technology Software" [ref=f2906e1238]:
+                        - cell "ActiveCampaign Cloud-based platform offering email marketing, marketing automation, sales automation, CRM integration, customer experience automation, analytics, and reporting. It helps businesses automate marketing and sales processes, improve customer engagement, and drive growth through personalized and data-driven strategies, differentiating itself with a comprehensive suite of tools and numerous integrations. ActiveCampaign primarily targets small to medium-sized businesses looking to enhance their marketing and sales efficiency through automation." [ref=f2906e1239]:
+                          - generic [ref=f2906e1240]:
+                            - img [ref=f2906e1242]
+                            - generic [ref=f2906e1243]:
+                              - generic [ref=f2906e1244]: ActiveCampaign
+                              - generic [ref=f2906e1245]: Cloud-based platform offering email marketing, marketing automation, sales automation, CRM integration, customer experience automation, analytics, and reporting. It helps businesses automate marketing and sales processes, improve customer engagement, and drive growth through personalized and data-driven strategies, differentiating itself with a comprehensive suite of tools and numerous integrations. ActiveCampaign primarily targets small to medium-sized businesses looking to enhance their marketing and sales efficiency through automation.
+                        - cell "+94%" [ref=f2906e1246]:
+                          - generic [ref=f2906e1248]: +94%
+                        - cell "74K" [ref=f2906e1251]:
+                          - generic [ref=f2906e1252]: 74K
+                        - cell "$360M" [ref=f2906e1253]:
+                          - generic [ref=f2906e1254]: $360M
+                        - cell "-" [ref=f2906e1255]:
+                          - generic [ref=f2906e1256]: "-"
+                        - cell "1001-5000" [ref=f2906e1257]:
+                          - generic [ref=f2906e1258]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2906e1259]:
+                          - generic [ref=f2906e1260]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1261]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/activecampaign
+                      - row "Ada Health A company that provides artificial intelligence (AI) and machine learning tools for healthcare. It differentiates itself by offering a symptom assessment app that uses AI to help users understand their health conditions and guide them to appropriate care. The primary target demographic includes individuals seeking preliminary health assessments and healthcare providers looking for AI-driven diagnostic support. +1000% 12.1K $189.5M Series B 101-250 Business Technology Health & Wellness" [ref=f2906e1262]:
+                        - cell "Ada Health A company that provides artificial intelligence (AI) and machine learning tools for healthcare. It differentiates itself by offering a symptom assessment app that uses AI to help users understand their health conditions and guide them to appropriate care. The primary target demographic includes individuals seeking preliminary health assessments and healthcare providers looking for AI-driven diagnostic support." [ref=f2906e1263]:
+                          - generic [ref=f2906e1264]:
+                            - img [ref=f2906e1266]
+                            - generic [ref=f2906e1267]:
+                              - generic [ref=f2906e1268]: Ada Health
+                              - generic [ref=f2906e1269]: A company that provides artificial intelligence (AI) and machine learning tools for healthcare. It differentiates itself by offering a symptom assessment app that uses AI to help users understand their health conditions and guide them to appropriate care. The primary target demographic includes individuals seeking preliminary health assessments and healthcare providers looking for AI-driven diagnostic support.
+                        - cell "+1000%" [ref=f2906e1270]:
+                          - generic [ref=f2906e1272]: +1000%
+                        - cell "12.1K" [ref=f2906e1275]:
+                          - generic [ref=f2906e1276]: 12.1K
+                        - cell "$189.5M" [ref=f2906e1277]:
+                          - generic [ref=f2906e1278]: $189.5M
+                        - cell "Series B" [ref=f2906e1279]:
+                          - generic [ref=f2906e1280]: Series B
+                        - cell "101-250" [ref=f2906e1281]:
+                          - generic [ref=f2906e1282]: 101-250
+                        - cell "Business Technology Health & Wellness" [ref=f2906e1283]:
+                          - generic [ref=f2906e1284]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2906e1285]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/ada-health
+                      - row "Addi Technology company providing credit and banking solutions through a mobile application. Addi enables users to apply for credit at the point of purchase in partner stores and make interest-free installment payments, differentiating itself by offering a seamless and convenient financing option. The service primarily targets consumers seeking flexible payment solutions and businesses looking to offer financing options to their customers. +172% 301K $667.3M Debt Financing 251-500 Business Fashion Industry" [ref=f2906e1286]:
+                        - cell "Addi Technology company providing credit and banking solutions through a mobile application. Addi enables users to apply for credit at the point of purchase in partner stores and make interest-free installment payments, differentiating itself by offering a seamless and convenient financing option. The service primarily targets consumers seeking flexible payment solutions and businesses looking to offer financing options to their customers." [ref=f2906e1287]:
+                          - generic [ref=f2906e1288]:
+                            - img [ref=f2906e1290]
+                            - generic [ref=f2906e1291]:
+                              - generic [ref=f2906e1292]: Addi
+                              - generic [ref=f2906e1293]: Technology company providing credit and banking solutions through a mobile application. Addi enables users to apply for credit at the point of purchase in partner stores and make interest-free installment payments, differentiating itself by offering a seamless and convenient financing option. The service primarily targets consumers seeking flexible payment solutions and businesses looking to offer financing options to their customers.
+                        - cell "+172%" [ref=f2906e1294]:
+                          - generic [ref=f2906e1296]: +172%
+                        - cell "301K" [ref=f2906e1299]:
+                          - generic [ref=f2906e1300]: 301K
+                        - cell "$667.3M" [ref=f2906e1301]:
+                          - generic [ref=f2906e1302]: $667.3M
+                        - cell "Debt Financing" [ref=f2906e1303]:
+                          - generic [ref=f2906e1304]: Debt Financing
+                        - cell "251-500" [ref=f2906e1305]:
+                          - generic [ref=f2906e1306]: 251-500
+                        - cell "Business Fashion Industry" [ref=f2906e1307]:
+                          - generic [ref=f2906e1308]:
+                            - text: Business
+                            - text: Fashion
+                            - text: Industry
+                          - link [ref=f2906e1309]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/addi
+                      - row "Addx Management consulting and technology services provider offering a range of services including program, acquisition, and financial management, business and knowledge consulting, information technology, governance, and security services. Addx Corporation differentiates itself by integrating comprehensive management solutions with advanced technology to enhance operational efficiency and strategic decision-making for its clients. The company's services are primarily targeted at government agencies, defense contractors, and large enterprises seeking specialized consulting and technology solutions. +200% 12.1K $140.9M Series B 251-500 Business Technology Finance" [ref=f2906e1310]:
+                        - cell "Addx Management consulting and technology services provider offering a range of services including program, acquisition, and financial management, business and knowledge consulting, information technology, governance, and security services. Addx Corporation differentiates itself by integrating comprehensive management solutions with advanced technology to enhance operational efficiency and strategic decision-making for its clients. The company's services are primarily targeted at government agencies, defense contractors, and large enterprises seeking specialized consulting and technology solutions." [ref=f2906e1311]:
+                          - generic [ref=f2906e1312]:
+                            - img [ref=f2906e1314]
+                            - generic [ref=f2906e1315]:
+                              - generic [ref=f2906e1316]: Addx
+                              - generic [ref=f2906e1317]: Management consulting and technology services provider offering a range of services including program, acquisition, and financial management, business and knowledge consulting, information technology, governance, and security services. Addx Corporation differentiates itself by integrating comprehensive management solutions with advanced technology to enhance operational efficiency and strategic decision-making for its clients. The company's services are primarily targeted at government agencies, defense contractors, and large enterprises seeking specialized consulting and technology solutions.
+                        - cell "+200%" [ref=f2906e1318]:
+                          - generic [ref=f2906e1320]: +200%
+                        - cell "12.1K" [ref=f2906e1323]:
+                          - generic [ref=f2906e1324]: 12.1K
+                        - cell "$140.9M" [ref=f2906e1325]:
+                          - generic [ref=f2906e1326]: $140.9M
+                        - cell "Series B" [ref=f2906e1327]:
+                          - generic [ref=f2906e1328]: Series B
+                        - cell "251-500" [ref=f2906e1329]:
+                          - generic [ref=f2906e1330]: 251-500
+                        - cell "Business Technology Finance" [ref=f2906e1331]:
+                          - generic [ref=f2906e1332]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2906e1333]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/addx
+                      - row "adidas Essentials The adidas Essentials collection features clothes and shoes designed for comfort and performance. This collection includes sporty and stylish basics that cater to both your look and lifestyle, offering versatile options for everyday wear. The target demographic for adidas Essentials includes individuals seeking functional yet fashionable athletic wear for casual and active use. +1100% 8.1K $450M Post IPO Debt 10000+ Business Health & Wellness Fashion" [ref=f2906e1334]:
+                        - cell "adidas Essentials The adidas Essentials collection features clothes and shoes designed for comfort and performance. This collection includes sporty and stylish basics that cater to both your look and lifestyle, offering versatile options for everyday wear. The target demographic for adidas Essentials includes individuals seeking functional yet fashionable athletic wear for casual and active use." [ref=f2906e1335]:
+                          - generic [ref=f2906e1336]:
+                            - img [ref=f2906e1338]
+                            - generic [ref=f2906e1339]:
+                              - generic [ref=f2906e1340]: adidas Essentials
+                              - generic [ref=f2906e1341]: The adidas Essentials collection features clothes and shoes designed for comfort and performance. This collection includes sporty and stylish basics that cater to both your look and lifestyle, offering versatile options for everyday wear. The target demographic for adidas Essentials includes individuals seeking functional yet fashionable athletic wear for casual and active use.
+                        - cell "+1100%" [ref=f2906e1342]:
+                          - generic [ref=f2906e1344]: +1100%
+                        - cell "8.1K" [ref=f2906e1347]:
+                          - generic [ref=f2906e1348]: 8.1K
+                        - cell "$450M" [ref=f2906e1349]:
+                          - generic [ref=f2906e1350]: $450M
+                        - cell "Post IPO Debt" [ref=f2906e1351]:
+                          - generic [ref=f2906e1352]: Post IPO Debt
+                        - cell "10000+" [ref=f2906e1353]:
+                          - generic [ref=f2906e1354]: 10000+
+                        - cell "Business Health & Wellness Fashion" [ref=f2906e1355]:
+                          - generic [ref=f2906e1356]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Fashion
+                          - link [ref=f2906e1357]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/adidas-essentials
+                      - row "Adyen A leading financial technology company that provides comprehensive payment solutions. Adyen differentiates itself by offering a unified platform that supports various payment methods and currencies, ensuring seamless transactions for businesses worldwide. The company's services are primarily targeted at large enterprises and online merchants seeking efficient and scalable payment processing solutions. +263% 165K $266M Public 1001-5000 Business Technology Finance" [ref=f2906e1358]:
+                        - cell "Adyen A leading financial technology company that provides comprehensive payment solutions. Adyen differentiates itself by offering a unified platform that supports various payment methods and currencies, ensuring seamless transactions for businesses worldwide. The company's services are primarily targeted at large enterprises and online merchants seeking efficient and scalable payment processing solutions." [ref=f2906e1359]:
+                          - generic [ref=f2906e1360]:
+                            - img [ref=f2906e1362]
+                            - generic [ref=f2906e1363]:
+                              - generic [ref=f2906e1364]: Adyen
+                              - generic [ref=f2906e1365]: A leading financial technology company that provides comprehensive payment solutions. Adyen differentiates itself by offering a unified platform that supports various payment methods and currencies, ensuring seamless transactions for businesses worldwide. The company's services are primarily targeted at large enterprises and online merchants seeking efficient and scalable payment processing solutions.
+                        - cell "+263%" [ref=f2906e1366]:
+                          - generic [ref=f2906e1368]: +263%
+                        - cell "165K" [ref=f2906e1371]:
+                          - generic [ref=f2906e1372]: 165K
+                        - cell "$266M" [ref=f2906e1373]:
+                          - generic [ref=f2906e1374]: $266M
+                        - cell "Public" [ref=f2906e1375]:
+                          - generic [ref=f2906e1376]: Public
+                        - cell "1001-5000" [ref=f2906e1377]:
+                          - generic [ref=f2906e1378]: 1001-5000
+                        - cell "Business Technology Finance" [ref=f2906e1379]:
+                          - generic [ref=f2906e1380]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2906e1381]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/adyen
+                      - row "Agentic AI Corporation Bright Data is a web data platform that offers tools and infrastructure for large-scale online data collection and analysis. It distinguishes itself with a global proxy network, AI-ready datasets, and customizable APIs and scrapers that enable real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and developers seeking reliable data solutions for business intelligence, market analysis, and AI training. +7200% 20 $200M Private Equity 1-10 Artificial Intelligence Technology Business" [ref=f2906e1382]:
+                        - cell "Agentic AI Corporation Bright Data is a web data platform that offers tools and infrastructure for large-scale online data collection and analysis. It distinguishes itself with a global proxy network, AI-ready datasets, and customizable APIs and scrapers that enable real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and developers seeking reliable data solutions for business intelligence, market analysis, and AI training." [ref=f2906e1383]:
+                          - generic [ref=f2906e1384]:
+                            - img [ref=f2906e1386]
+                            - generic [ref=f2906e1387]:
+                              - generic [ref=f2906e1388]: Agentic AI Corporation
+                              - generic [ref=f2906e1389]: Bright Data is a web data platform that offers tools and infrastructure for large-scale online data collection and analysis. It distinguishes itself with a global proxy network, AI-ready datasets, and customizable APIs and scrapers that enable real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and developers seeking reliable data solutions for business intelligence, market analysis, and AI training.
+                        - cell "+7200%" [ref=f2906e1390]:
+                          - generic [ref=f2906e1392]: +7200%
+                        - cell "20" [ref=f2906e1395]:
+                          - generic [ref=f2906e1396]: "20"
+                        - cell "$200M" [ref=f2906e1397]:
+                          - generic [ref=f2906e1398]: $200M
+                        - cell "Private Equity" [ref=f2906e1399]:
+                          - generic [ref=f2906e1400]: Private Equity
+                        - cell "1-10" [ref=f2906e1401]:
+                          - generic [ref=f2906e1402]: 1-10
+                        - cell "Artificial Intelligence Technology Business" [ref=f2906e1403]:
+                          - generic [ref=f2906e1404]:
+                            - text: Artificial Intelligence
+                            - text: Technology
+                            - text: Business
+                          - link [ref=f2906e1405]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/agentic-ai-corporation
+                      - row "Agicap Software company based in Lyon, France, specializing in cash flow management solutions for small and medium-sized enterprises (SMEs) and intermediate-sized enterprises (ETIs). The platform centralizes and processes financial data in real-time, offering features such as automated cash flow tracking, reliable cash flow forecasting, and alerts for payment delays or overdrafts, which differentiates it from competitors. Agicap primarily targets SMEs and ETIs looking to enhance their financial management through effective cash flow solutions. +170% 27.1K $166.9M - 501-1000 Business Technology Finance" [ref=f2906e1406]:
+                        - cell "Agicap Software company based in Lyon, France, specializing in cash flow management solutions for small and medium-sized enterprises (SMEs) and intermediate-sized enterprises (ETIs). The platform centralizes and processes financial data in real-time, offering features such as automated cash flow tracking, reliable cash flow forecasting, and alerts for payment delays or overdrafts, which differentiates it from competitors. Agicap primarily targets SMEs and ETIs looking to enhance their financial management through effective cash flow solutions." [ref=f2906e1407]:
+                          - generic [ref=f2906e1408]:
+                            - img [ref=f2906e1410]
+                            - generic [ref=f2906e1411]:
+                              - generic [ref=f2906e1412]: Agicap
+                              - generic [ref=f2906e1413]: Software company based in Lyon, France, specializing in cash flow management solutions for small and medium-sized enterprises (SMEs) and intermediate-sized enterprises (ETIs). The platform centralizes and processes financial data in real-time, offering features such as automated cash flow tracking, reliable cash flow forecasting, and alerts for payment delays or overdrafts, which differentiates it from competitors. Agicap primarily targets SMEs and ETIs looking to enhance their financial management through effective cash flow solutions.
+                        - cell "+170%" [ref=f2906e1414]:
+                          - generic [ref=f2906e1416]: +170%
+                        - cell "27.1K" [ref=f2906e1419]:
+                          - generic [ref=f2906e1420]: 27.1K
+                        - cell "$166.9M" [ref=f2906e1421]:
+                          - generic [ref=f2906e1422]: $166.9M
+                        - cell "-" [ref=f2906e1423]:
+                          - generic [ref=f2906e1424]: "-"
+                        - cell "501-1000" [ref=f2906e1425]:
+                          - generic [ref=f2906e1426]: 501-1000
+                        - cell "Business Technology Finance" [ref=f2906e1427]:
+                          - generic [ref=f2906e1428]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2906e1429]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/agicap
+                      - row "Agile robots A robotics company focused on developing humanoid robots with advanced AI capabilities. Agile Robots distinguishes itself by partnering with Google DeepMind to integrate AI intelligence into its robots, leveraging foundation models for enhanced functionality and adaptability. The company's products are primarily aimed at industries seeking automation solutions that require sophisticated human-like interaction and decision-making capabilities. +2325% 14.8K $380M Venture Round 1001-5000 Technology Health & Wellness Robotics" [ref=f2906e1430]:
+                        - cell "Agile robots A robotics company focused on developing humanoid robots with advanced AI capabilities. Agile Robots distinguishes itself by partnering with Google DeepMind to integrate AI intelligence into its robots, leveraging foundation models for enhanced functionality and adaptability. The company's products are primarily aimed at industries seeking automation solutions that require sophisticated human-like interaction and decision-making capabilities." [ref=f2906e1431]:
+                          - generic [ref=f2906e1432]:
+                            - img [ref=f2906e1434]
+                            - generic [ref=f2906e1435]:
+                              - generic [ref=f2906e1436]: Agile robots
+                              - generic [ref=f2906e1437]: A robotics company focused on developing humanoid robots with advanced AI capabilities. Agile Robots distinguishes itself by partnering with Google DeepMind to integrate AI intelligence into its robots, leveraging foundation models for enhanced functionality and adaptability. The company's products are primarily aimed at industries seeking automation solutions that require sophisticated human-like interaction and decision-making capabilities.
+                        - cell "+2325%" [ref=f2906e1438]:
+                          - generic [ref=f2906e1440]: +2325%
+                        - cell "14.8K" [ref=f2906e1443]:
+                          - generic [ref=f2906e1444]: 14.8K
+                        - cell "$380M" [ref=f2906e1445]:
+                          - generic [ref=f2906e1446]: $380M
+                        - cell "Venture Round" [ref=f2906e1447]:
+                          - generic [ref=f2906e1448]: Venture Round
+                        - cell "1001-5000" [ref=f2906e1449]:
+                          - generic [ref=f2906e1450]: 1001-5000
+                        - cell "Technology Health & Wellness Robotics" [ref=f2906e1451]:
+                          - generic [ref=f2906e1452]:
+                            - text: Technology
+                            - text: Health & Wellness
+                            - text: Robotics
+                          - link [ref=f2906e1453]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/agile-robots
+                      - row "Agility robotics A company specializing in the development of bipedal robots designed to assist in tasks such as package delivery and warehouse logistics. Agility Robotics differentiates itself by creating robots like 'Digit' that are capable of working alongside humans in diverse environments, enhancing operational efficiency and flexibility. The company's innovations primarily benefit industries seeking automation solutions for logistics and delivery tasks, including e-commerce and warehousing sectors. +2500% 14.8K $578M - 251-500 Technology Robotics Automation" [ref=f2906e1454]:
+                        - cell "Agility robotics A company specializing in the development of bipedal robots designed to assist in tasks such as package delivery and warehouse logistics. Agility Robotics differentiates itself by creating robots like 'Digit' that are capable of working alongside humans in diverse environments, enhancing operational efficiency and flexibility. The company's innovations primarily benefit industries seeking automation solutions for logistics and delivery tasks, including e-commerce and warehousing sectors." [ref=f2906e1455]:
+                          - generic [ref=f2906e1456]:
+                            - img [ref=f2906e1458]
+                            - generic [ref=f2906e1459]:
+                              - generic [ref=f2906e1460]: Agility robotics
+                              - generic [ref=f2906e1461]: A company specializing in the development of bipedal robots designed to assist in tasks such as package delivery and warehouse logistics. Agility Robotics differentiates itself by creating robots like 'Digit' that are capable of working alongside humans in diverse environments, enhancing operational efficiency and flexibility. The company's innovations primarily benefit industries seeking automation solutions for logistics and delivery tasks, including e-commerce and warehousing sectors.
+                        - cell "+2500%" [ref=f2906e1462]:
+                          - generic [ref=f2906e1464]: +2500%
+                        - cell "14.8K" [ref=f2906e1467]:
+                          - generic [ref=f2906e1468]: 14.8K
+                        - cell "$578M" [ref=f2906e1469]:
+                          - generic [ref=f2906e1470]: $578M
+                        - cell "-" [ref=f2906e1471]:
+                          - generic [ref=f2906e1472]: "-"
+                        - cell "251-500" [ref=f2906e1473]:
+                          - generic [ref=f2906e1474]: 251-500
+                        - cell "Technology Robotics Automation" [ref=f2906e1475]:
+                          - generic [ref=f2906e1476]:
+                            - text: Technology
+                            - text: Robotics
+                            - text: Automation
+                          - link [ref=f2906e1477]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/agility-robotics
+                      - row "Aidoc Israeli health technology company founded in 2016, headquartered in Tel Aviv-Yafo, Israel, specializing in computer-aided triage and notification systems. Aidoc's solutions are FDA and CE mark approved for various medical conditions, including stroke, pulmonary embolism, and cervical fracture, distinguishing it by its comprehensive support for physician decision-making. The primary users of Aidoc's technology are hospitals and healthcare providers seeking to enhance diagnostic accuracy and efficiency. +358% 14.8K $414M Undisclosed 251-500 Business Technology Health & Wellness" [ref=f2906e1478]:
+                        - cell "Aidoc Israeli health technology company founded in 2016, headquartered in Tel Aviv-Yafo, Israel, specializing in computer-aided triage and notification systems. Aidoc's solutions are FDA and CE mark approved for various medical conditions, including stroke, pulmonary embolism, and cervical fracture, distinguishing it by its comprehensive support for physician decision-making. The primary users of Aidoc's technology are hospitals and healthcare providers seeking to enhance diagnostic accuracy and efficiency." [ref=f2906e1479]:
+                          - generic [ref=f2906e1480]:
+                            - img [ref=f2906e1482]
+                            - generic [ref=f2906e1483]:
+                              - generic [ref=f2906e1484]: Aidoc
+                              - generic [ref=f2906e1485]: Israeli health technology company founded in 2016, headquartered in Tel Aviv-Yafo, Israel, specializing in computer-aided triage and notification systems. Aidoc's solutions are FDA and CE mark approved for various medical conditions, including stroke, pulmonary embolism, and cervical fracture, distinguishing it by its comprehensive support for physician decision-making. The primary users of Aidoc's technology are hospitals and healthcare providers seeking to enhance diagnostic accuracy and efficiency.
+                        - cell "+358%" [ref=f2906e1486]:
+                          - generic [ref=f2906e1488]: +358%
+                        - cell "14.8K" [ref=f2906e1491]:
+                          - generic [ref=f2906e1492]: 14.8K
+                        - cell "$414M" [ref=f2906e1493]:
+                          - generic [ref=f2906e1494]: $414M
+                        - cell "Undisclosed" [ref=f2906e1495]:
+                          - generic [ref=f2906e1496]: Undisclosed
+                        - cell "251-500" [ref=f2906e1497]:
+                          - generic [ref=f2906e1498]: 251-500
+                        - cell "Business Technology Health & Wellness" [ref=f2906e1499]:
+                          - generic [ref=f2906e1500]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2906e1501]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aidoc
+                      - row "Aimlabs Aimlabs is an aim-training shooter game developed and published by State Space Labs, Inc., designed to help players practice and optimize their gameplay in first or third-person shooter settings. It differentiates itself by incorporating insights from neuroscientists, designers, developers, and computer vision experts, offering a scientifically-backed approach to improving aim and reaction times. The game primarily targets gamers looking to enhance their shooting skills, available on platforms such as Microsoft Windows, Android, and iOS. +231% 60.5K $117.2M Undisclosed 51-100 Technology Entertainment Industry" [ref=f2906e1502]:
+                        - cell "Aimlabs Aimlabs is an aim-training shooter game developed and published by State Space Labs, Inc., designed to help players practice and optimize their gameplay in first or third-person shooter settings. It differentiates itself by incorporating insights from neuroscientists, designers, developers, and computer vision experts, offering a scientifically-backed approach to improving aim and reaction times. The game primarily targets gamers looking to enhance their shooting skills, available on platforms such as Microsoft Windows, Android, and iOS." [ref=f2906e1503]:
+                          - generic [ref=f2906e1504]:
+                            - img [ref=f2906e1506]
+                            - generic [ref=f2906e1507]:
+                              - generic [ref=f2906e1508]: Aimlabs
+                              - generic [ref=f2906e1509]: Aimlabs is an aim-training shooter game developed and published by State Space Labs, Inc., designed to help players practice and optimize their gameplay in first or third-person shooter settings. It differentiates itself by incorporating insights from neuroscientists, designers, developers, and computer vision experts, offering a scientifically-backed approach to improving aim and reaction times. The game primarily targets gamers looking to enhance their shooting skills, available on platforms such as Microsoft Windows, Android, and iOS.
+                        - cell "+231%" [ref=f2906e1510]:
+                          - generic [ref=f2906e1512]: +231%
+                        - cell "60.5K" [ref=f2906e1515]:
+                          - generic [ref=f2906e1516]: 60.5K
+                        - cell "$117.2M" [ref=f2906e1517]:
+                          - generic [ref=f2906e1518]: $117.2M
+                        - cell "Undisclosed" [ref=f2906e1519]:
+                          - generic [ref=f2906e1520]: Undisclosed
+                        - cell "51-100" [ref=f2906e1521]:
+                          - generic [ref=f2906e1522]: 51-100
+                        - cell "Technology Entertainment Industry" [ref=f2906e1523]:
+                          - generic [ref=f2906e1524]:
+                            - text: Technology
+                            - text: Entertainment
+                            - text: Industry
+                          - link [ref=f2906e1525]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aimlabs
+                      - row "Air Tanzania Government-owned airline established in 1977, following the dissolution of East African Airways. It operates a fleet of 15 aircraft, including various models such as Dash 8-Q300, Dash 8-Q400, Airbus A220-300, Boeing 737 Max 9, Boeing 787-8 Dreamliner, and a Boeing 767-300F cargo freighter, with plans to expand further. The airline primarily serves domestic and regional travelers, aiming to provide reliable air transport within and beyond Tanzania. +160% 165K $1.4B Bootstrapped 251-500 Business Industry Lifestyle & Culture" [ref=f2906e1526]:
+                        - cell "Air Tanzania Government-owned airline established in 1977, following the dissolution of East African Airways. It operates a fleet of 15 aircraft, including various models such as Dash 8-Q300, Dash 8-Q400, Airbus A220-300, Boeing 737 Max 9, Boeing 787-8 Dreamliner, and a Boeing 767-300F cargo freighter, with plans to expand further. The airline primarily serves domestic and regional travelers, aiming to provide reliable air transport within and beyond Tanzania." [ref=f2906e1527]:
+                          - generic [ref=f2906e1528]:
+                            - img [ref=f2906e1530]
+                            - generic [ref=f2906e1531]:
+                              - generic [ref=f2906e1532]: Air Tanzania
+                              - generic [ref=f2906e1533]: Government-owned airline established in 1977, following the dissolution of East African Airways. It operates a fleet of 15 aircraft, including various models such as Dash 8-Q300, Dash 8-Q400, Airbus A220-300, Boeing 737 Max 9, Boeing 787-8 Dreamliner, and a Boeing 767-300F cargo freighter, with plans to expand further. The airline primarily serves domestic and regional travelers, aiming to provide reliable air transport within and beyond Tanzania.
+                        - cell "+160%" [ref=f2906e1534]:
+                          - generic [ref=f2906e1536]: +160%
+                        - cell "165K" [ref=f2906e1539]:
+                          - generic [ref=f2906e1540]: 165K
+                        - cell "$1.4B" [ref=f2906e1541]:
+                          - generic [ref=f2906e1542]: $1.4B
+                        - cell "Bootstrapped" [ref=f2906e1543]:
+                          - generic [ref=f2906e1544]: Bootstrapped
+                        - cell "251-500" [ref=f2906e1545]:
+                          - generic [ref=f2906e1546]: 251-500
+                        - cell "Business Industry Lifestyle & Culture" [ref=f2906e1547]:
+                          - generic [ref=f2906e1548]:
+                            - text: Business
+                            - text: Industry
+                            - text: Lifestyle & Culture
+                          - link [ref=f2906e1549]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/air-tanzania
+                      - row "Airbyte Data integration platform and ELT (Extract, Load, Transform) tool designed to help organizations seamlessly integrate, transform, and load data from various sources. It offers an open-source version, customizable connectors, and user-friendly features, making it a robust and flexible solution for data integration needs. Airbyte primarily targets data engineers, analysts, and organizations looking for efficient and reliable data integration solutions. +1267% 33.1K $181.2M Series B 101-250 Business Technology Software" [ref=f2906e1550]:
+                        - cell "Airbyte Data integration platform and ELT (Extract, Load, Transform) tool designed to help organizations seamlessly integrate, transform, and load data from various sources. It offers an open-source version, customizable connectors, and user-friendly features, making it a robust and flexible solution for data integration needs. Airbyte primarily targets data engineers, analysts, and organizations looking for efficient and reliable data integration solutions." [ref=f2906e1551]:
+                          - generic [ref=f2906e1552]:
+                            - img [ref=f2906e1554]
+                            - generic [ref=f2906e1555]:
+                              - generic [ref=f2906e1556]: Airbyte
+                              - generic [ref=f2906e1557]: Data integration platform and ELT (Extract, Load, Transform) tool designed to help organizations seamlessly integrate, transform, and load data from various sources. It offers an open-source version, customizable connectors, and user-friendly features, making it a robust and flexible solution for data integration needs. Airbyte primarily targets data engineers, analysts, and organizations looking for efficient and reliable data integration solutions.
+                        - cell "+1267%" [ref=f2906e1558]:
+                          - generic [ref=f2906e1560]: +1267%
+                        - cell "33.1K" [ref=f2906e1563]:
+                          - generic [ref=f2906e1564]: 33.1K
+                        - cell "$181.2M" [ref=f2906e1565]:
+                          - generic [ref=f2906e1566]: $181.2M
+                        - cell "Series B" [ref=f2906e1567]:
+                          - generic [ref=f2906e1568]: Series B
+                        - cell "101-250" [ref=f2906e1569]:
+                          - generic [ref=f2906e1570]: 101-250
+                        - cell "Business Technology Software" [ref=f2906e1571]:
+                          - generic [ref=f2906e1572]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1573]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/airbyte
+                      - row "Aircall Cloud-based call center software designed for customer-centric teams, offering solutions to make phone support easy to manage, accessible, transparent, and collaborative. Aircall differentiates itself by integrating seamlessly with various CRM and helpdesk tools, providing a comprehensive and user-friendly interface for managing customer interactions. The software is primarily targeted at businesses and customer support teams looking to enhance their phone support operations and improve customer satisfaction. +222% 74K $237.5M Undisclosed 501-1000 Business Technology Software" [ref=f2906e1574]:
+                        - cell "Aircall Cloud-based call center software designed for customer-centric teams, offering solutions to make phone support easy to manage, accessible, transparent, and collaborative. Aircall differentiates itself by integrating seamlessly with various CRM and helpdesk tools, providing a comprehensive and user-friendly interface for managing customer interactions. The software is primarily targeted at businesses and customer support teams looking to enhance their phone support operations and improve customer satisfaction." [ref=f2906e1575]:
+                          - generic [ref=f2906e1576]:
+                            - img [ref=f2906e1578]
+                            - generic [ref=f2906e1579]:
+                              - generic [ref=f2906e1580]: Aircall
+                              - generic [ref=f2906e1581]: Cloud-based call center software designed for customer-centric teams, offering solutions to make phone support easy to manage, accessible, transparent, and collaborative. Aircall differentiates itself by integrating seamlessly with various CRM and helpdesk tools, providing a comprehensive and user-friendly interface for managing customer interactions. The software is primarily targeted at businesses and customer support teams looking to enhance their phone support operations and improve customer satisfaction.
+                        - cell "+222%" [ref=f2906e1582]:
+                          - generic [ref=f2906e1584]: +222%
+                        - cell "74K" [ref=f2906e1587]:
+                          - generic [ref=f2906e1588]: 74K
+                        - cell "$237.5M" [ref=f2906e1589]:
+                          - generic [ref=f2906e1590]: $237.5M
+                        - cell "Undisclosed" [ref=f2906e1591]:
+                          - generic [ref=f2906e1592]: Undisclosed
+                        - cell "501-1000" [ref=f2906e1593]:
+                          - generic [ref=f2906e1594]: 501-1000
+                        - cell "Business Technology Software" [ref=f2906e1595]:
+                          - generic [ref=f2906e1596]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1597]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aircall
+                      - row "Airslate Global SaaS technology company based in Brookline, Massachusetts, specializing in no-code business process automation and document management solutions. The company's portfolio includes products like airSlate, pdfFiller, signNow, and USLegal, which help users digitally transform their businesses for increased efficiency and ease of operation. Airslate primarily serves businesses and organizations looking to streamline their workflows and improve document management through software integrations with CRMs and apps. +291% 3.6K $181.5M Series B 501-1000 Business Technology Software" [ref=f2906e1598]:
+                        - cell "Airslate Global SaaS technology company based in Brookline, Massachusetts, specializing in no-code business process automation and document management solutions. The company's portfolio includes products like airSlate, pdfFiller, signNow, and USLegal, which help users digitally transform their businesses for increased efficiency and ease of operation. Airslate primarily serves businesses and organizations looking to streamline their workflows and improve document management through software integrations with CRMs and apps." [ref=f2906e1599]:
+                          - generic [ref=f2906e1600]:
+                            - img [ref=f2906e1602]
+                            - generic [ref=f2906e1603]:
+                              - generic [ref=f2906e1604]: Airslate
+                              - generic [ref=f2906e1605]: Global SaaS technology company based in Brookline, Massachusetts, specializing in no-code business process automation and document management solutions. The company's portfolio includes products like airSlate, pdfFiller, signNow, and USLegal, which help users digitally transform their businesses for increased efficiency and ease of operation. Airslate primarily serves businesses and organizations looking to streamline their workflows and improve document management through software integrations with CRMs and apps.
+                        - cell "+291%" [ref=f2906e1606]:
+                          - generic [ref=f2906e1608]: +291%
+                        - cell "3.6K" [ref=f2906e1611]:
+                          - generic [ref=f2906e1612]: 3.6K
+                        - cell "$181.5M" [ref=f2906e1613]:
+                          - generic [ref=f2906e1614]: $181.5M
+                        - cell "Series B" [ref=f2906e1615]:
+                          - generic [ref=f2906e1616]: Series B
+                        - cell "501-1000" [ref=f2906e1617]:
+                          - generic [ref=f2906e1618]: 501-1000
+                        - cell "Business Technology Software" [ref=f2906e1619]:
+                          - generic [ref=f2906e1620]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1621]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/airslate
+                      - row "Airwallex Multinational financial technology company offering a range of financial services and software as a service (SaaS). Founded in 2015 in Melbourne, Australia, it provides digital payment solutions for both personal and business purposes, including accepting payments, moving money, and simplifying financial operations. Airwallex primarily targets businesses and individuals seeking efficient and streamlined financial services on a global scale. +1300% 201K $1.8B - 1001-5000 Business Technology Finance" [ref=f2906e1622]:
+                        - cell "Airwallex Multinational financial technology company offering a range of financial services and software as a service (SaaS). Founded in 2015 in Melbourne, Australia, it provides digital payment solutions for both personal and business purposes, including accepting payments, moving money, and simplifying financial operations. Airwallex primarily targets businesses and individuals seeking efficient and streamlined financial services on a global scale." [ref=f2906e1623]:
+                          - generic [ref=f2906e1624]:
+                            - img [ref=f2906e1626]
+                            - generic [ref=f2906e1627]:
+                              - generic [ref=f2906e1628]: Airwallex
+                              - generic [ref=f2906e1629]: Multinational financial technology company offering a range of financial services and software as a service (SaaS). Founded in 2015 in Melbourne, Australia, it provides digital payment solutions for both personal and business purposes, including accepting payments, moving money, and simplifying financial operations. Airwallex primarily targets businesses and individuals seeking efficient and streamlined financial services on a global scale.
+                        - cell "+1300%" [ref=f2906e1630]:
+                          - generic [ref=f2906e1632]: +1300%
+                        - cell "201K" [ref=f2906e1635]:
+                          - generic [ref=f2906e1636]: 201K
+                        - cell "$1.8B" [ref=f2906e1637]:
+                          - generic [ref=f2906e1638]: $1.8B
+                        - cell "-" [ref=f2906e1639]:
+                          - generic [ref=f2906e1640]: "-"
+                        - cell "1001-5000" [ref=f2906e1641]:
+                          - generic [ref=f2906e1642]: 1001-5000
+                        - cell "Business Technology Finance" [ref=f2906e1643]:
+                          - generic [ref=f2906e1644]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f2906e1645]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/airwallex
+                      - row "Aisera Company that provides AI-driven solutions for customer service, IT service management, and other enterprise functions. Their platform leverages artificial intelligence to automate and enhance various service experiences, aiming to improve efficiency and user satisfaction. Aisera's solutions often include AI chatbots, virtual assistants, and other tools designed to streamline workflows and provide intelligent responses to user queries. +571% 3.6K $164.4M Series D 251-500 Business Technology Software" [ref=f2906e1646]:
+                        - cell "Aisera Company that provides AI-driven solutions for customer service, IT service management, and other enterprise functions. Their platform leverages artificial intelligence to automate and enhance various service experiences, aiming to improve efficiency and user satisfaction. Aisera's solutions often include AI chatbots, virtual assistants, and other tools designed to streamline workflows and provide intelligent responses to user queries." [ref=f2906e1647]:
+                          - generic [ref=f2906e1648]:
+                            - img [ref=f2906e1650]
+                            - generic [ref=f2906e1651]:
+                              - generic [ref=f2906e1652]: Aisera
+                              - generic [ref=f2906e1653]: Company that provides AI-driven solutions for customer service, IT service management, and other enterprise functions. Their platform leverages artificial intelligence to automate and enhance various service experiences, aiming to improve efficiency and user satisfaction. Aisera's solutions often include AI chatbots, virtual assistants, and other tools designed to streamline workflows and provide intelligent responses to user queries.
+                        - cell "+571%" [ref=f2906e1654]:
+                          - generic [ref=f2906e1656]: +571%
+                        - cell "3.6K" [ref=f2906e1659]:
+                          - generic [ref=f2906e1660]: 3.6K
+                        - cell "$164.4M" [ref=f2906e1661]:
+                          - generic [ref=f2906e1662]: $164.4M
+                        - cell "Series D" [ref=f2906e1663]:
+                          - generic [ref=f2906e1664]: Series D
+                        - cell "251-500" [ref=f2906e1665]:
+                          - generic [ref=f2906e1666]: 251-500
+                        - cell "Business Technology Software" [ref=f2906e1667]:
+                          - generic [ref=f2906e1668]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1669]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/aisera
+                      - row "Akur8 Akur8 is a cloud-based, SaaS-native platform that leverages proprietary machine learning algorithms to automate Generalized Additive Modeling (GAM) and Generalized Linear Modeling (GLM) for insurance pricing. The platform accelerates the rate-making process by enabling rapid data upload, visualization, preparation, and model building, while maintaining full transparency, auditability, and control over the models created. Akur8 primarily serves actuaries and pricing teams within insurance companies, aiming to enhance efficiency and accuracy in developing predictive models for risk assessment and pricing strategies. +556% 2.9K $187M - 101-250 Insurance Technology Artificial Intelligence" [ref=f2906e1670]:
+                        - cell "Akur8 Akur8 is a cloud-based, SaaS-native platform that leverages proprietary machine learning algorithms to automate Generalized Additive Modeling (GAM) and Generalized Linear Modeling (GLM) for insurance pricing. The platform accelerates the rate-making process by enabling rapid data upload, visualization, preparation, and model building, while maintaining full transparency, auditability, and control over the models created. Akur8 primarily serves actuaries and pricing teams within insurance companies, aiming to enhance efficiency and accuracy in developing predictive models for risk assessment and pricing strategies." [ref=f2906e1671]:
+                          - generic [ref=f2906e1672]:
+                            - img [ref=f2906e1674]
+                            - generic [ref=f2906e1675]:
+                              - generic [ref=f2906e1676]: Akur8
+                              - generic [ref=f2906e1677]: Akur8 is a cloud-based, SaaS-native platform that leverages proprietary machine learning algorithms to automate Generalized Additive Modeling (GAM) and Generalized Linear Modeling (GLM) for insurance pricing. The platform accelerates the rate-making process by enabling rapid data upload, visualization, preparation, and model building, while maintaining full transparency, auditability, and control over the models created. Akur8 primarily serves actuaries and pricing teams within insurance companies, aiming to enhance efficiency and accuracy in developing predictive models for risk assessment and pricing strategies.
+                        - cell "+556%" [ref=f2906e1678]:
+                          - generic [ref=f2906e1680]: +556%
+                        - cell "2.9K" [ref=f2906e1683]:
+                          - generic [ref=f2906e1684]: 2.9K
+                        - cell "$187M" [ref=f2906e1685]:
+                          - generic [ref=f2906e1686]: $187M
+                        - cell "-" [ref=f2906e1687]:
+                          - generic [ref=f2906e1688]: "-"
+                        - cell "101-250" [ref=f2906e1689]:
+                          - generic [ref=f2906e1690]: 101-250
+                        - cell "Insurance Technology Artificial Intelligence" [ref=f2906e1691]:
+                          - generic [ref=f2906e1692]:
+                            - text: Insurance
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f2906e1693]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/akur8
+                      - row "Algolia Search and discovery API designed to create fast and relevant search experiences for websites and applications. It offers features such as instant search, customizable ranking, faceting, filtering, and analytics, making it a reliable and easy-to-integrate solution for robust search capabilities. Algolia is primarily targeted at developers and businesses seeking to enhance their search functionality with high speed and relevance. +96% 49.5K $334.2M Series D 1001-5000 Business Technology Software" [ref=f2906e1694]:
+                        - cell "Algolia Search and discovery API designed to create fast and relevant search experiences for websites and applications. It offers features such as instant search, customizable ranking, faceting, filtering, and analytics, making it a reliable and easy-to-integrate solution for robust search capabilities. Algolia is primarily targeted at developers and businesses seeking to enhance their search functionality with high speed and relevance." [ref=f2906e1695]:
+                          - generic [ref=f2906e1696]:
+                            - img [ref=f2906e1698]
+                            - generic [ref=f2906e1699]:
+                              - generic [ref=f2906e1700]: Algolia
+                              - generic [ref=f2906e1701]: Search and discovery API designed to create fast and relevant search experiences for websites and applications. It offers features such as instant search, customizable ranking, faceting, filtering, and analytics, making it a reliable and easy-to-integrate solution for robust search capabilities. Algolia is primarily targeted at developers and businesses seeking to enhance their search functionality with high speed and relevance.
+                        - cell "+96%" [ref=f2906e1702]:
+                          - generic [ref=f2906e1704]: +96%
+                        - cell "49.5K" [ref=f2906e1707]:
+                          - generic [ref=f2906e1708]: 49.5K
+                        - cell "$334.2M" [ref=f2906e1709]:
+                          - generic [ref=f2906e1710]: $334.2M
+                        - cell "Series D" [ref=f2906e1711]:
+                          - generic [ref=f2906e1712]: Series D
+                        - cell "1001-5000" [ref=f2906e1713]:
+                          - generic [ref=f2906e1714]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2906e1715]:
+                          - generic [ref=f2906e1716]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1717]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/algolia
+                      - row "Alibaba cloud A leading cloud computing service provider under the Alibaba Group, offering a wide range of cloud services including computing, storage, and networking. Alibaba Cloud differentiates itself with its advanced AI technologies, such as the Tongyi Large Language Models (LLMs), which have demonstrated superior performance in multiple benchmarks. The primary users of Alibaba Cloud are businesses and developers seeking robust, scalable cloud solutions and cutting-edge AI capabilities. +356% 60.5K $1.2B Series B 1001-5000 Business Technology Software" [ref=f2906e1718]:
+                        - cell "Alibaba cloud A leading cloud computing service provider under the Alibaba Group, offering a wide range of cloud services including computing, storage, and networking. Alibaba Cloud differentiates itself with its advanced AI technologies, such as the Tongyi Large Language Models (LLMs), which have demonstrated superior performance in multiple benchmarks. The primary users of Alibaba Cloud are businesses and developers seeking robust, scalable cloud solutions and cutting-edge AI capabilities." [ref=f2906e1719]:
+                          - generic [ref=f2906e1720]:
+                            - img [ref=f2906e1722]
+                            - generic [ref=f2906e1723]:
+                              - generic [ref=f2906e1724]: Alibaba cloud
+                              - generic [ref=f2906e1725]: A leading cloud computing service provider under the Alibaba Group, offering a wide range of cloud services including computing, storage, and networking. Alibaba Cloud differentiates itself with its advanced AI technologies, such as the Tongyi Large Language Models (LLMs), which have demonstrated superior performance in multiple benchmarks. The primary users of Alibaba Cloud are businesses and developers seeking robust, scalable cloud solutions and cutting-edge AI capabilities.
+                        - cell "+356%" [ref=f2906e1726]:
+                          - generic [ref=f2906e1728]: +356%
+                        - cell "60.5K" [ref=f2906e1731]:
+                          - generic [ref=f2906e1732]: 60.5K
+                        - cell "$1.2B" [ref=f2906e1733]:
+                          - generic [ref=f2906e1734]: $1.2B
+                        - cell "Series B" [ref=f2906e1735]:
+                          - generic [ref=f2906e1736]: Series B
+                        - cell "1001-5000" [ref=f2906e1737]:
+                          - generic [ref=f2906e1738]: 1001-5000
+                        - cell "Business Technology Software" [ref=f2906e1739]:
+                          - generic [ref=f2906e1740]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1741]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/alibaba-cloud
+                      - row "Alignment Health Plan Health care company founded in 2003, focusing on a senior-first approach to health care. It differentiates itself by offering personalized care and advanced technology to improve health outcomes for seniors. The primary target demographic is senior citizens seeking comprehensive and tailored health care solutions. +458% 22.2K $1B - 51-100 Business Health & Wellness Healthcare" [ref=f2906e1742]:
+                        - cell "Alignment Health Plan Health care company founded in 2003, focusing on a senior-first approach to health care. It differentiates itself by offering personalized care and advanced technology to improve health outcomes for seniors. The primary target demographic is senior citizens seeking comprehensive and tailored health care solutions." [ref=f2906e1743]:
+                          - generic [ref=f2906e1744]:
+                            - img [ref=f2906e1746]
+                            - generic [ref=f2906e1747]:
+                              - generic [ref=f2906e1748]: Alignment Health Plan
+                              - generic [ref=f2906e1749]: Health care company founded in 2003, focusing on a senior-first approach to health care. It differentiates itself by offering personalized care and advanced technology to improve health outcomes for seniors. The primary target demographic is senior citizens seeking comprehensive and tailored health care solutions.
+                        - cell "+458%" [ref=f2906e1750]:
+                          - generic [ref=f2906e1752]: +458%
+                        - cell "22.2K" [ref=f2906e1755]:
+                          - generic [ref=f2906e1756]: 22.2K
+                        - cell "$1B" [ref=f2906e1757]:
+                          - generic [ref=f2906e1758]: $1B
+                        - cell "-" [ref=f2906e1759]:
+                          - generic [ref=f2906e1760]: "-"
+                        - cell "51-100" [ref=f2906e1761]:
+                          - generic [ref=f2906e1762]: 51-100
+                        - cell "Business Health & Wellness Healthcare" [ref=f2906e1763]:
+                          - generic [ref=f2906e1764]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Healthcare
+                          - link [ref=f2906e1765]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/alignment-health-plan
+                      - row "Alivecor AliveCor, Inc. develops electrocardiogram (ECG) recorders that are compact and wireless, allowing mobile platforms to function as heart monitors. The company's products are distinguished by their portability and ease of use, making heart monitoring accessible and convenient for users. AliveCor primarily serves individuals who require regular heart monitoring, including patients with heart conditions and healthcare providers seeking efficient diagnostic tools. +81% 12.1K $154.2M - 101-250 Business Technology Health & Wellness" [ref=f2906e1766]:
+                        - cell "Alivecor AliveCor, Inc. develops electrocardiogram (ECG) recorders that are compact and wireless, allowing mobile platforms to function as heart monitors. The company's products are distinguished by their portability and ease of use, making heart monitoring accessible and convenient for users. AliveCor primarily serves individuals who require regular heart monitoring, including patients with heart conditions and healthcare providers seeking efficient diagnostic tools." [ref=f2906e1767]:
+                          - generic [ref=f2906e1768]:
+                            - img [ref=f2906e1770]
+                            - generic [ref=f2906e1771]:
+                              - generic [ref=f2906e1772]: Alivecor
+                              - generic [ref=f2906e1773]: AliveCor, Inc. develops electrocardiogram (ECG) recorders that are compact and wireless, allowing mobile platforms to function as heart monitors. The company's products are distinguished by their portability and ease of use, making heart monitoring accessible and convenient for users. AliveCor primarily serves individuals who require regular heart monitoring, including patients with heart conditions and healthcare providers seeking efficient diagnostic tools.
+                        - cell "+81%" [ref=f2906e1774]:
+                          - generic [ref=f2906e1776]: +81%
+                        - cell "12.1K" [ref=f2906e1779]:
+                          - generic [ref=f2906e1780]: 12.1K
+                        - cell "$154.2M" [ref=f2906e1781]:
+                          - generic [ref=f2906e1782]: $154.2M
+                        - cell "-" [ref=f2906e1783]:
+                          - generic [ref=f2906e1784]: "-"
+                        - cell "101-250" [ref=f2906e1785]:
+                          - generic [ref=f2906e1786]: 101-250
+                        - cell "Business Technology Health & Wellness" [ref=f2906e1787]:
+                          - generic [ref=f2906e1788]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f2906e1789]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/alivecor-1
+                      - row "Alkira A software company based in San Jose, California, specializing in cloud networking solutions. The company provides integrated network and security services, end-to-end operational visibility, advanced controls, and governance, all delivered as-a-service, allowing users to design, provision, and manage networks across various cloud environments without hardware or software installations. Their solutions are primarily targeted at global Fortune-100 enterprises, leading integrators, and managed service providers. +186% 9.9K $176M - 101-250 Business Technology Software" [ref=f2906e1790]:
+                        - cell "Alkira A software company based in San Jose, California, specializing in cloud networking solutions. The company provides integrated network and security services, end-to-end operational visibility, advanced controls, and governance, all delivered as-a-service, allowing users to design, provision, and manage networks across various cloud environments without hardware or software installations. Their solutions are primarily targeted at global Fortune-100 enterprises, leading integrators, and managed service providers." [ref=f2906e1791]:
+                          - generic [ref=f2906e1792]:
+                            - img [ref=f2906e1794]
+                            - generic [ref=f2906e1795]:
+                              - generic [ref=f2906e1796]: Alkira
+                              - generic [ref=f2906e1797]: A software company based in San Jose, California, specializing in cloud networking solutions. The company provides integrated network and security services, end-to-end operational visibility, advanced controls, and governance, all delivered as-a-service, allowing users to design, provision, and manage networks across various cloud environments without hardware or software installations. Their solutions are primarily targeted at global Fortune-100 enterprises, leading integrators, and managed service providers.
+                        - cell "+186%" [ref=f2906e1798]:
+                          - generic [ref=f2906e1800]: +186%
+                        - cell "9.9K" [ref=f2906e1803]:
+                          - generic [ref=f2906e1804]: 9.9K
+                        - cell "$176M" [ref=f2906e1805]:
+                          - generic [ref=f2906e1806]: $176M
+                        - cell "-" [ref=f2906e1807]:
+                          - generic [ref=f2906e1808]: "-"
+                        - cell "101-250" [ref=f2906e1809]:
+                          - generic [ref=f2906e1810]: 101-250
+                        - cell "Business Technology Software" [ref=f2906e1811]:
+                          - generic [ref=f2906e1812]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f2906e1813]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/alkira
+                  - generic [ref=f2906e1814]:
+                    - link [ref=f2906e1815] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m-alphabetical
+                    - generic [ref=f2906e1816]: Page 1 of 23
+                    - link "Next" [ref=f2906e1817] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-over-100m-alphabetical?page=2
+                      - generic [ref=f2906e1818]:
+                        - generic [ref=f2906e1819]: Next
+                        - img [ref=f2906e1820]
+              - contentinfo [ref=f2906e1036]:
+                - paragraph [ref=f2906e1037]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2905e39]:
+          - list "유용한 링크" [ref=f2905e41]:
+            - listitem [ref=f2905e42]:
+              - link "쿠키 설정" [ref=f2905e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2905e44]:
+              - link "법률 정보" [ref=f2905e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2905e46]:
+              - link "문의하기" [ref=f2905e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2905e48] [cursor=pointer]
+        - contentinfo [ref=f2905e53]:
+          - generic [ref=f2905e54]:
+            - generic [ref=f2905e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2905e56]
+              - paragraph [ref=f2905e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2905e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2905e59]:
+              - generic [ref=f2905e60]:
+                - paragraph [ref=f2905e61]: Semrush
+                - list [ref=f2905e62]:
+                  - listitem [ref=f2905e63]:
+                    - link "Semrush One" [ref=f2905e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2905e65]:
+                    - link "기능" [ref=f2905e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2905e67]:
+                    - link "가격" [ref=f2905e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2905e69]:
+                    - link "Semrush 비교" [ref=f2905e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2905e71]:
+                    - link "성공사례" [ref=f2905e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2905e73]:
+                    - link "통계 자료 및 수치" [ref=f2905e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2905e75]:
+                    - link "제휴 프로그램" [ref=f2905e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2905e77]:
+                - paragraph [ref=f2905e78]: 추가 도구
+                - list [ref=f2905e79]:
+                  - listitem [ref=f2905e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2905e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2905e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2905e84]:
+                    - link "엔터프라이즈 SI" [ref=f2905e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2905e86]:
+                    - link "Insights24" [ref=f2905e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e88]:
+                    - link "Mfour" [ref=f2905e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e90]:
+                    - link "App Center" [ref=f2905e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e92]:
+                    - link "상위 웹사이트" [ref=f2905e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e94]:
+                    - link "무료 도구" [ref=f2905e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2905e96]:
+                    - link "Sensor" [ref=f2905e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2905e98]:
+                - paragraph [ref=f2905e99]: 회사
+                - list [ref=f2905e100]:
+                  - listitem [ref=f2905e101]:
+                    - link "회사 정보" [ref=f2905e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2905e103]:
+                    - link "뉴스" [ref=f2905e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2905e105]:
+                    - link "지원 가능 직무" [ref=f2905e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2905e107]:
+                    - link "파트너" [ref=f2905e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2905e109]:
+                    - link "Semrush Select" [ref=f2905e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2905e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2905e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2905e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2905e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2905e115]:
+                    - link "문의하기" [ref=f2905e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2905e117]:
+                - generic [ref=f2905e118]:
+                  - paragraph [ref=f2905e119]: 지원
+                  - list [ref=f2905e120]:
+                    - listitem [ref=f2905e121]:
+                      - link "지식 베이스" [ref=f2905e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2905e123]:
+                      - link "아카데미" [ref=f2905e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2905e125]:
+                      - link "Semrush API" [ref=f2905e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2905e127]:
+                  - paragraph [ref=f2905e128]: 업계 뉴스
+                  - list [ref=f2905e129]:
+                    - listitem [ref=f2905e130]:
+                      - link "Semrush 블로그" [ref=f2905e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2905e132]:
+                      - link "웨비나" [ref=f2905e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2905e134]:
+                      - link "앰배서더 프로그램" [ref=f2905e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2905e136]:
+              - list [ref=f2905e137]:
+                - listitem [ref=f2905e138]:
+                  - link "Semrush linkedin" [ref=f2905e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2905e140]:
+                  - link "Semrush instagram" [ref=f2905e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2905e142]:
+                  - link "Semrush tiktok" [ref=f2905e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2905e144]:
+                  - link "Semrush youtube" [ref=f2905e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2905e146]:
+                  - link "Semrush facebook" [ref=f2905e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2905e148]:
+                  - link "Semrush twitter" [ref=f2905e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2905e150]:
+                - link "Adobe" [ref=f2905e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2905e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2905e154]:
+              - listitem [ref=f2905e155]:
+                - link "개인정보처리방침" [ref=f2905e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2905e157]:
+                - link "서비스 약관" [ref=f2905e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2905e159]:
+                - link "쿠키 설정" [ref=f2905e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2905e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2905e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2905e165] [cursor=pointer]:
+    - img [ref=f2905e167]
+    - generic:
+      - img

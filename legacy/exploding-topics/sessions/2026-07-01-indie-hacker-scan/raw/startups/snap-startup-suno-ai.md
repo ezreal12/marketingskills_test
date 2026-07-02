@@ -1,0 +1,556 @@
+- generic [active] [ref=f2850e1]:
+  - generic [ref=f2850e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f2850e4]
+    - generic [ref=f2850e5]:
+      - main [ref=f2850e6]:
+        - generic [ref=f2850e8]:
+          - generic [ref=f2850e10]:
+            - generic [ref=f2850e11]:
+              - link "Go to Semrush home" [ref=f2850e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f2850e13]
+              - navigation [ref=f2850e15]:
+                - link "My apps" [ref=f2850e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f2850e18]: My apps
+                - link "Store" [ref=f2850e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f2850e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f2850e22]:
+              - link "Exploding Topics" [ref=f2850e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f2850e25]: Exploding Topics
+            - generic [ref=f2850e26]:
+              - link "User manual" [ref=f2850e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f2850e28]:
+                  - img
+                  - generic [ref=f2850e29]: User manual
+              - button "Send feedback" [ref=f2850e30] [cursor=pointer]:
+                - generic [ref=f2850e31]:
+                  - img
+                  - generic [ref=f2850e32]: Send feedback
+              - button "Open the app settings menu" [ref=f2850e33] [cursor=pointer]:
+                - img [ref=f2850e35]
+          - iframe [ref=f2850e38]:
+            - generic [ref=f2851e81]:
+              - generic [ref=f2851e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f2851e83]:
+                  - link [ref=f2851e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2851e85]
+                  - link "Dashboard" [ref=f2851e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f2851e105]
+                    - generic [ref=f2851e109]: Dashboard
+                  - link "Trend Tracking" [ref=f2851e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f2851e112]
+                    - generic [ref=f2851e120]: Trend Tracking
+                  - link "Trends Database" [ref=f2851e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f2851e123]
+                    - generic [ref=f2851e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f2851e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f2851e131]
+                    - generic [ref=f2851e135]: TikTok Insights
+                    - generic [ref=f2851e136]: BETA
+                  - link "Trend Analysis" [ref=f2851e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f2851e139]
+                    - generic [ref=f2851e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f2851e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f2851e146]
+                    - generic [ref=f2851e149]: Trending Startups
+                    - img [ref=f2851e150]
+                  - link "Trending Products" [ref=f2851e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f2851e154]
+                    - generic [ref=f2851e161]: Trending Products
+                  - link "Meta Trends" [ref=f2851e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f2851e164]
+                    - generic [ref=f2851e168]: Meta Trends
+                  - link "Reports Library" [ref=f2851e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f2851e171]
+                    - generic [ref=f2851e178]: Reports Library
+                  - link "API Access" [ref=f2851e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f2851e181]
+                    - generic [ref=f2851e185]: API Access
+              - generic [ref=f2851e186]:
+                - generic [ref=f2851e187]:
+                  - generic [ref=f2851e188]: Suno ai
+                  - generic [ref=f2851e189]:
+                    - button "Export To CSV" [ref=f2851e191] [cursor=pointer]:
+                      - img [ref=f2851e192]
+                      - text: Export To CSV
+                    - generic [ref=f2851e198] [cursor=pointer]: Track Topic
+                - generic [ref=f2851e199]:
+                  - generic [ref=f2851e201]:
+                    - img [ref=f2851e204]
+                    - generic [ref=f2851e205]: Generative artificial intelligence music creation program designed to generate realistic songs that combine vocals and instrumentation, or are purely instrumental. Developed by Suno, Inc, it aims to make music creation accessible to everyone, distinguishing itself with its user-friendly interface and advanced AI capabilities. Suno AI primarily targets musicians, composers, and hobbyists looking to create high-quality music with minimal effort.
+                    - generic [ref=f2851e206]:
+                      - generic [ref=f2851e207]:
+                        - heading "January 2022" [level=4] [ref=f2851e208]
+                        - paragraph [ref=f2851e209]: Founded Date
+                      - generic [ref=f2851e210]:
+                        - heading "101-250" [level=4] [ref=f2851e211]
+                        - paragraph [ref=f2851e212]: No. Employees
+                      - generic [ref=f2851e213]:
+                        - heading "$375M" [level=4] [ref=f2851e214]
+                        - paragraph [ref=f2851e215]: total Funding
+                      - generic [ref=f2851e216]:
+                        - heading "Series B" [level=4] [ref=f2851e217]
+                        - paragraph [ref=f2851e218]: Latest Round
+                      - generic [ref=f2851e219]:
+                        - heading "Cambridge, United States, North America" [level=4] [ref=f2851e220]
+                        - paragraph [ref=f2851e221]: Location
+                      - generic [ref=f2851e222]:
+                        - heading "www.suno.ai" [level=4] [ref=f2851e223]:
+                          - link "www.suno.ai" [ref=f2851e224] [cursor=pointer]:
+                            - /url: https://www.suno.ai/
+                            - text: www.suno.ai
+                            - img [ref=f2851e225]
+                        - paragraph [ref=f2851e228]: Website
+                      - generic [ref=f2851e229]:
+                        - heading [level=4] [ref=f2851e230]:
+                          - list [ref=f2851e231]:
+                            - listitem [ref=f2851e232]:
+                              - link [ref=f2851e233] [cursor=pointer]:
+                                - /url: https://twitter.com/suno_ai_
+                                - img [ref=f2851e234]
+                            - listitem [ref=f2851e237]:
+                              - link [ref=f2851e238] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/company/suno-ai
+                                - img [ref=f2851e239]
+                        - paragraph [ref=f2851e242]: Social Platforms
+                  - generic [ref=f2851e246]:
+                    - generic [ref=f2851e247]:
+                      - button "5 years" [ref=f2851e250] [cursor=pointer]:
+                        - generic [ref=f2851e251]: 5 years
+                        - img [ref=f2851e252]
+                      - generic [ref=f2851e255]:
+                        - generic [ref=f2851e256] [cursor=pointer]:
+                          - paragraph [ref=f2851e257]:
+                            - img [ref=f2851e258]
+                          - paragraph [ref=f2851e260]: Forecast
+                          - generic [ref=f2851e261]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f2851e265]
+                    - generic [ref=f2851e269]:
+                      - generic [ref=f2851e270]:
+                        - generic [ref=f2851e271]: 5M
+                        - generic [ref=f2851e272]:
+                          - text: Volume
+                          - img [ref=f2851e273]
+                      - generic [ref=f2851e275]:
+                        - generic [ref=f2851e276]: +7700%
+                        - generic [ref=f2851e277]:
+                          - text: Growth
+                          - img [ref=f2851e278]
+                - generic [ref=f2851e284]:
+                  - generic [ref=f2851e286]:
+                    - generic [ref=f2851e287]:
+                      - text: Channel Breakdown
+                      - img [ref=f2851e288]
+                    - generic [ref=f2851e291]:
+                      - img [ref=f2851e294]
+                      - img [ref=f2851e302]
+                      - img [ref=f2851e309]
+                      - img [ref=f2851e316]
+                      - img [ref=f2851e324]
+                      - img [ref=f2851e332]
+                      - img [ref=f2851e339]
+                      - img [ref=f2851e347]
+                    - generic [ref=f2851e352]:
+                      - button [ref=f2851e353] [cursor=pointer]:
+                        - img [ref=f2851e354]
+                      - generic [ref=f2851e358]:
+                        - generic:
+                          - img [ref=f2851e361]
+                          - img [ref=f2851e365]
+                          - img [ref=f2851e368]
+                          - img [ref=f2851e371]
+                          - img [ref=f2851e375]
+                          - img [ref=f2851e379]
+                          - img [ref=f2851e382]
+                          - img [ref=f2851e386]
+                  - generic [ref=f2851e389]:
+                    - generic [ref=f2851e390]: Key Indicators
+                    - generic [ref=f2851e392]:
+                      - generic [ref=f2851e393]:
+                        - heading "Growth" [level=6] [ref=f2851e394]:
+                          - text: Growth
+                          - img [ref=f2851e397]
+                        - list [ref=f2851e399]:
+                          - listitem [ref=f2851e400]:
+                            - generic [ref=f2851e401]: Exploding
+                          - listitem [ref=f2851e402]:
+                            - generic [ref=f2851e403]: Regular
+                          - listitem [ref=f2851e404]:
+                            - generic [ref=f2851e405]: Peaked
+                      - generic [ref=f2851e406]:
+                        - heading "Speed" [level=6] [ref=f2851e407]:
+                          - text: Speed
+                          - img [ref=f2851e410]
+                        - list [ref=f2851e412]:
+                          - listitem [ref=f2851e413]:
+                            - generic [ref=f2851e414]: Exponential
+                          - listitem [ref=f2851e415]:
+                            - generic [ref=f2851e416]: Constant
+                          - listitem [ref=f2851e417]:
+                            - generic [ref=f2851e418]: Stationary
+                      - generic [ref=f2851e419]:
+                        - heading "Seasonality" [level=6] [ref=f2851e420]:
+                          - text: Seasonality
+                          - img [ref=f2851e423]
+                        - list [ref=f2851e425]:
+                          - listitem [ref=f2851e426]:
+                            - generic [ref=f2851e427]: High
+                          - listitem [ref=f2851e428]:
+                            - generic [ref=f2851e429]: Medium
+                          - listitem [ref=f2851e430]:
+                            - generic [ref=f2851e431]: Low
+                      - generic [ref=f2851e432]:
+                        - heading "Volatility" [level=6] [ref=f2851e433]:
+                          - text: Volatility
+                          - img [ref=f2851e436]
+                        - list [ref=f2851e438]:
+                          - listitem [ref=f2851e439]:
+                            - generic [ref=f2851e440]: High
+                          - listitem [ref=f2851e441]:
+                            - generic [ref=f2851e442]: Average
+                          - listitem [ref=f2851e443]:
+                            - generic [ref=f2851e444]: Low
+                      - generic [ref=f2851e445]:
+                        - heading "Sentiment" [level=6] [ref=f2851e446]:
+                          - text: Sentiment
+                          - img [ref=f2851e449]
+                        - list [ref=f2851e451]:
+                          - listitem [ref=f2851e452]:
+                            - generic [ref=f2851e453]: Positive
+                          - listitem [ref=f2851e454]:
+                            - generic [ref=f2851e455]: Neutral
+                          - listitem [ref=f2851e456]:
+                            - generic [ref=f2851e457]: Negative
+                      - generic [ref=f2851e458]:
+                        - heading "Forecast" [level=6] [ref=f2851e459]:
+                          - text: Forecast
+                          - img [ref=f2851e462]
+                        - list [ref=f2851e464]:
+                          - listitem [ref=f2851e465]:
+                            - generic [ref=f2851e466]: Growing
+                          - listitem [ref=f2851e467]:
+                            - generic [ref=f2851e468]: Stationary
+                          - listitem [ref=f2851e469]:
+                            - generic [ref=f2851e470]: Declining
+                  - generic [ref=f2851e472]:
+                    - generic [ref=f2851e473]: Categories
+                    - generic [ref=f2851e475]:
+                      - link "Business" [ref=f2851e476] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/business-trending-startups
+                      - link "Technology" [ref=f2851e477] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "Entertainment" [ref=f2851e478] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/entertainment-trending-startups
+                      - link "Artificial Intelligence" [ref=f2851e479] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/ai-trending-startups
+                - generic [ref=f2851e481]:
+                  - generic [ref=f2851e483]:
+                    - img [ref=f2851e485]
+                    - generic [ref=f2851e489]: Related Startups
+                  - generic [ref=f2851e490]:
+                    - generic [ref=f2851e491] [cursor=pointer]:
+                      - generic [ref=f2851e492]:
+                        - figure [ref=f2851e493]:
+                          - img [ref=f2851e494]
+                        - generic [ref=f2851e495]: toolost
+                      - paragraph [ref=f2851e497]: Music distribution service that assists artists in distributing their music to over 450 platforms. Toolost differentiates itself by offering extensive reach across major streaming services such as Spotify, Apple Music, Tidal, Google Play, TikTok, Deezer, and Amazon, providing artists with a broad audience base. This service is particularly beneficial for independent musicians and artists seeking to maximize their music's exposure and accessibility across multiple digital platforms.
+                      - generic [ref=f2851e501]: +8200%
+                      - link [ref=f2851e502]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/toolost
+                    - generic [ref=f2851e503] [cursor=pointer]:
+                      - generic [ref=f2851e504]:
+                        - figure [ref=f2851e505]:
+                          - img [ref=f2851e506]
+                        - generic [ref=f2851e507]: memusic
+                      - paragraph [ref=f2851e509]: MeMusic.io is an online platform designed to provide personalized music recommendations and engagement tools for users. It utilizes advanced algorithms to curate playlists and connect users with music that aligns with their individual tastes and preferences, enhancing the listening experience. The platform primarily targets music enthusiasts and individuals looking for tailored music discovery and interactive listening features.
+                      - generic [ref=f2851e513]: +400%
+                      - link [ref=f2851e514]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/memusic
+                    - generic [ref=f2851e515] [cursor=pointer]:
+                      - generic [ref=f2851e516]:
+                        - figure [ref=f2851e517]:
+                          - img [ref=f2851e518]
+                        - generic [ref=f2851e519]: Tunetank
+                      - paragraph [ref=f2851e521]: Platform offering royalty-free background music for various uses. It provides unlimited downloads and diverse playlists, ensuring users can find music that fits their specific needs without copyright concerns. Tunetank is ideal for content creators, filmmakers, and businesses seeking hassle-free music for their projects.
+                      - generic [ref=f2851e525]: +340%
+                      - link [ref=f2851e526]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/tunetank
+                    - generic [ref=f2851e527] [cursor=pointer]:
+                      - generic [ref=f2851e528]:
+                        - figure [ref=f2851e529]:
+                          - img [ref=f2851e530]
+                        - generic [ref=f2851e531]: Soundful
+                      - paragraph [ref=f2851e533]: Intelligence-driven music platform that enables creators and artists to be inspired, create, and monetize music. Soundful differentiates itself by leveraging AI technology to assist in music production, offering tools and resources that streamline the creative process and enhance productivity. The platform primarily targets musicians, producers, and content creators looking to efficiently produce high-quality music and generate revenue from their work.
+                      - generic [ref=f2851e537]: +800%
+                      - link [ref=f2851e538]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/soundful
+                - generic [ref=f2851e540]:
+                  - generic [ref=f2851e542]:
+                    - img [ref=f2851e544]
+                    - generic [ref=f2851e549]: Related Trends
+                  - generic [ref=f2851e552]:
+                    - generic [ref=f2851e553]:
+                      - link "suno ai music +307%" [ref=f2851e554] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20music&geo=ALL
+                        - generic [ref=f2851e555]:
+                          - generic [ref=f2851e556]: suno ai music
+                          - generic [ref=f2851e564]: +307%
+                      - link "suno ai free +82%" [ref=f2851e565] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20free&geo=ALL
+                        - generic [ref=f2851e566]:
+                          - generic [ref=f2851e567]: suno ai free
+                          - generic [ref=f2851e575]: +82%
+                      - link "suno ai music generator +232%" [ref=f2851e576] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20music%20generator&geo=ALL
+                        - generic [ref=f2851e577]:
+                          - generic [ref=f2851e578]: suno ai music generator
+                          - generic [ref=f2851e586]: +232%
+                      - link "suno ai login +22%" [ref=f2851e587] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20login&geo=ALL
+                        - generic [ref=f2851e588]:
+                          - generic [ref=f2851e589]: suno ai login
+                          - generic [ref=f2851e597]: +22%
+                      - link "suno ai app +123%" [ref=f2851e598] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20app&geo=ALL
+                        - generic [ref=f2851e599]:
+                          - generic [ref=f2851e600]: suno ai app
+                          - generic [ref=f2851e608]: +123%
+                      - link "suno ai downloader +22%" [ref=f2851e609] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20downloader&geo=ALL
+                        - generic [ref=f2851e610]:
+                          - generic [ref=f2851e611]: suno ai downloader
+                          - generic [ref=f2851e619]: +22%
+                      - link "suno ai music generator free +132%" [ref=f2851e620] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20music%20generator%20free&geo=ALL
+                        - generic [ref=f2851e621]:
+                          - generic [ref=f2851e622]: suno ai music generator free
+                          - generic [ref=f2851e630]: +132%
+                      - link "suno ai music download +175%" [ref=f2851e631] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20music%20download&geo=ALL
+                        - generic [ref=f2851e632]:
+                          - generic [ref=f2851e633]: suno ai music download
+                          - generic [ref=f2851e641]: +175%
+                      - link "suno ai tutorial +50%" [ref=f2851e642] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20tutorial&geo=ALL
+                        - generic [ref=f2851e643]:
+                          - generic [ref=f2851e644]: suno ai tutorial
+                          - generic [ref=f2851e652]: +50%
+                      - link "suno ai songs +402%" [ref=f2851e653] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20songs&geo=ALL
+                        - generic [ref=f2851e654]:
+                          - generic [ref=f2851e655]: suno ai songs
+                          - generic [ref=f2851e663]: +402%
+                      - link "suno ai studio +7150%" [ref=f2851e664] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20studio&geo=ALL
+                        - generic [ref=f2851e665]:
+                          - generic [ref=f2851e666]: suno ai studio
+                          - generic [ref=f2851e674]: +7150%
+                      - link "suno ai v5 +376%" [ref=f2851e675] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20v5&geo=ALL
+                        - generic [ref=f2851e676]:
+                          - generic [ref=f2851e677]: suno ai v5
+                          - generic [ref=f2851e685]: +376%
+                      - link "suno ai cover +39%" [ref=f2851e686] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20cover&geo=ALL
+                        - generic [ref=f2851e687]:
+                          - generic [ref=f2851e688]: suno ai cover
+                          - generic [ref=f2851e696]: +39%
+                      - link "suno ai own voice +29%" [ref=f2851e697] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=suno%20ai%20own%20voice&geo=ALL
+                        - generic [ref=f2851e698]:
+                          - generic [ref=f2851e699]: suno ai own voice
+                          - generic [ref=f2851e707]: +29%
+                    - generic [ref=f2851e708]:
+                      - generic [ref=f2851e709]: Page 1 of 9
+                      - generic [ref=f2851e710] [cursor=pointer]:
+                        - generic [ref=f2851e711]: Next
+                        - img [ref=f2851e712]
+              - contentinfo [ref=f2851e714]:
+                - paragraph [ref=f2851e715]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f2850e39]:
+          - list "유용한 링크" [ref=f2850e41]:
+            - listitem [ref=f2850e42]:
+              - link "쿠키 설정" [ref=f2850e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f2850e44]:
+              - link "법률 정보" [ref=f2850e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f2850e46]:
+              - link "문의하기" [ref=f2850e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f2850e48] [cursor=pointer]
+        - contentinfo [ref=f2850e53]:
+          - generic [ref=f2850e54]:
+            - generic [ref=f2850e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f2850e56]
+              - paragraph [ref=f2850e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f2850e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f2850e59]:
+              - generic [ref=f2850e60]:
+                - paragraph [ref=f2850e61]: Semrush
+                - list [ref=f2850e62]:
+                  - listitem [ref=f2850e63]:
+                    - link "Semrush One" [ref=f2850e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f2850e65]:
+                    - link "기능" [ref=f2850e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f2850e67]:
+                    - link "가격" [ref=f2850e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f2850e69]:
+                    - link "Semrush 비교" [ref=f2850e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f2850e71]:
+                    - link "성공사례" [ref=f2850e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f2850e73]:
+                    - link "통계 자료 및 수치" [ref=f2850e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f2850e75]:
+                    - link "제휴 프로그램" [ref=f2850e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2850e77]:
+                - paragraph [ref=f2850e78]: 추가 도구
+                - list [ref=f2850e79]:
+                  - listitem [ref=f2850e80]:
+                    - link "엔터프라이즈 SEO" [ref=f2850e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2850e82]:
+                    - link "엔터프라이즈 AIO" [ref=f2850e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f2850e84]:
+                    - link "엔터프라이즈 SI" [ref=f2850e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f2850e86]:
+                    - link "Insights24" [ref=f2850e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2850e88]:
+                    - link "Mfour" [ref=f2850e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2850e90]:
+                    - link "App Center" [ref=f2850e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2850e92]:
+                    - link "상위 웹사이트" [ref=f2850e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2850e94]:
+                    - link "무료 도구" [ref=f2850e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f2850e96]:
+                    - link "Sensor" [ref=f2850e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f2850e98]:
+                - paragraph [ref=f2850e99]: 회사
+                - list [ref=f2850e100]:
+                  - listitem [ref=f2850e101]:
+                    - link "회사 정보" [ref=f2850e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f2850e103]:
+                    - link "뉴스" [ref=f2850e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f2850e105]:
+                    - link "지원 가능 직무" [ref=f2850e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f2850e107]:
+                    - link "파트너" [ref=f2850e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f2850e109]:
+                    - link "Semrush Select" [ref=f2850e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f2850e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f2850e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f2850e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f2850e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f2850e115]:
+                    - link "문의하기" [ref=f2850e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f2850e117]:
+                - generic [ref=f2850e118]:
+                  - paragraph [ref=f2850e119]: 지원
+                  - list [ref=f2850e120]:
+                    - listitem [ref=f2850e121]:
+                      - link "지식 베이스" [ref=f2850e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f2850e123]:
+                      - link "아카데미" [ref=f2850e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f2850e125]:
+                      - link "Semrush API" [ref=f2850e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f2850e127]:
+                  - paragraph [ref=f2850e128]: 업계 뉴스
+                  - list [ref=f2850e129]:
+                    - listitem [ref=f2850e130]:
+                      - link "Semrush 블로그" [ref=f2850e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f2850e132]:
+                      - link "웨비나" [ref=f2850e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f2850e134]:
+                      - link "앰배서더 프로그램" [ref=f2850e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f2850e136]:
+              - list [ref=f2850e137]:
+                - listitem [ref=f2850e138]:
+                  - link "Semrush linkedin" [ref=f2850e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f2850e140]:
+                  - link "Semrush instagram" [ref=f2850e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f2850e142]:
+                  - link "Semrush tiktok" [ref=f2850e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f2850e144]:
+                  - link "Semrush youtube" [ref=f2850e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f2850e146]:
+                  - link "Semrush facebook" [ref=f2850e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f2850e148]:
+                  - link "Semrush twitter" [ref=f2850e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f2850e150]:
+                - link "Adobe" [ref=f2850e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f2850e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f2850e154]:
+              - listitem [ref=f2850e155]:
+                - link "개인정보처리방침" [ref=f2850e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f2850e157]:
+                - link "서비스 약관" [ref=f2850e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f2850e159]:
+                - link "쿠키 설정" [ref=f2850e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f2850e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f2850e164]:
+    
+  - button "Open Intercom Messenger" [ref=f2850e165] [cursor=pointer]:
+    - img [ref=f2850e167]
+    - generic:
+      - img

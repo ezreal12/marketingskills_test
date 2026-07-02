@@ -1,0 +1,558 @@
+- generic [active] [ref=f44e1]:
+  - generic [ref=f44e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f44e4]
+    - generic [ref=f44e5]:
+      - main [ref=f44e6]:
+        - generic [ref=f44e8]:
+          - generic [ref=f44e10]:
+            - generic [ref=f44e11]:
+              - link "Go to Semrush home" [ref=f44e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f44e13]
+              - navigation [ref=f44e15]:
+                - link "My apps" [ref=f44e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f44e18]: My apps
+                - link "Store" [ref=f44e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f44e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f44e22]:
+              - link "Exploding Topics" [ref=f44e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f44e25]: Exploding Topics
+            - generic [ref=f44e26]:
+              - link "User manual" [ref=f44e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f44e28]:
+                  - img
+                  - generic [ref=f44e29]: User manual
+              - button "Send feedback" [ref=f44e30] [cursor=pointer]:
+                - generic [ref=f44e31]:
+                  - img
+                  - generic [ref=f44e32]: Send feedback
+              - button "Open the app settings menu" [ref=f44e33] [cursor=pointer]:
+                - img [ref=f44e35]
+          - iframe [ref=f44e38]:
+            - generic [ref=f45e81]:
+              - generic [ref=f45e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f45e83]:
+                  - link [ref=f45e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f45e85]
+                  - link "Dashboard" [ref=f45e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f45e105]
+                    - generic [ref=f45e109]: Dashboard
+                  - link "Trend Tracking" [ref=f45e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f45e112]
+                    - generic [ref=f45e120]: Trend Tracking
+                  - link "Trends Database" [ref=f45e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f45e123]
+                    - generic [ref=f45e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f45e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f45e131]
+                    - generic [ref=f45e135]: TikTok Insights
+                    - generic [ref=f45e136]: BETA
+                  - link "Trend Analysis" [ref=f45e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f45e139]
+                    - generic [ref=f45e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f45e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f45e146]
+                    - generic [ref=f45e149]: Trending Startups
+                    - img [ref=f45e150]
+                  - link "Trending Products" [ref=f45e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f45e154]
+                    - generic [ref=f45e161]: Trending Products
+                  - link "Meta Trends" [ref=f45e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f45e164]
+                    - generic [ref=f45e168]: Meta Trends
+                  - link "Reports Library" [ref=f45e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f45e171]
+                    - generic [ref=f45e178]: Reports Library
+                  - link "API Access" [ref=f45e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f45e181]
+                    - generic [ref=f45e185]: API Access
+              - generic [ref=f45e186]:
+                - generic [ref=f45e187]:
+                  - generic [ref=f45e188]: LangChain
+                  - generic [ref=f45e189]:
+                    - button "Export To CSV" [ref=f45e191] [cursor=pointer]:
+                      - img [ref=f45e192]
+                      - text: Export To CSV
+                    - generic [ref=f45e198] [cursor=pointer]: Track Topic
+                - generic [ref=f45e199]:
+                  - generic [ref=f45e201]:
+                    - img [ref=f45e204]
+                    - generic [ref=f45e205]: Framework designed to simplify the development of applications that leverage large language models (LLMs). It provides tools and abstractions to facilitate the integration of LLMs into various applications, such as chatbots and data analysis tools, focusing on managing complexities like prompt engineering, model selection, and response handling. LangChain is particularly useful for developers looking to build sophisticated applications requiring natural language understanding and generation capabilities.
+                    - generic [ref=f45e206]:
+                      - generic [ref=f45e207]:
+                        - heading "January 2023" [level=4] [ref=f45e208]
+                        - paragraph [ref=f45e209]: Founded Date
+                      - generic [ref=f45e210]:
+                        - heading "101-250" [level=4] [ref=f45e211]
+                        - paragraph [ref=f45e212]: No. Employees
+                      - generic [ref=f45e213]:
+                        - heading "$160M" [level=4] [ref=f45e214]
+                        - paragraph [ref=f45e215]: total Funding
+                      - generic [ref=f45e216]:
+                        - heading "Series B" [level=4] [ref=f45e217]
+                        - paragraph [ref=f45e218]: Latest Round
+                      - generic [ref=f45e219]:
+                        - heading "San Francisco, United States, North America" [level=4] [ref=f45e220]
+                        - paragraph [ref=f45e221]: Location
+                      - generic [ref=f45e222]:
+                        - heading "www.langchain.com" [level=4] [ref=f45e223]:
+                          - link "www.langchain.com" [ref=f45e224] [cursor=pointer]:
+                            - /url: https://www.langchain.com/
+                            - text: www.langchain.com
+                            - img [ref=f45e225]
+                        - paragraph [ref=f45e228]: Website
+                      - generic [ref=f45e229]:
+                        - heading [level=4] [ref=f45e230]:
+                          - list [ref=f45e231]:
+                            - listitem [ref=f45e232]:
+                              - link [ref=f45e233] [cursor=pointer]:
+                                - /url: https://www.linkedin.com/company/langchain/
+                                - img [ref=f45e234]
+                            - listitem [ref=f45e237]:
+                              - link [ref=f45e238] [cursor=pointer]:
+                                - /url: https://twitter.com/LangChainAI
+                                - img [ref=f45e239]
+                        - paragraph [ref=f45e242]: Social Platforms
+                  - generic [ref=f45e246]:
+                    - generic [ref=f45e247]:
+                      - button "5 years" [ref=f45e250] [cursor=pointer]:
+                        - generic [ref=f45e251]: 5 years
+                        - img [ref=f45e252]
+                      - generic [ref=f45e255]:
+                        - generic [ref=f45e256] [cursor=pointer]:
+                          - paragraph [ref=f45e257]:
+                            - img [ref=f45e258]
+                          - paragraph [ref=f45e260]: Forecast
+                          - generic [ref=f45e261]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f45e265]
+                    - generic [ref=f45e269]:
+                      - generic [ref=f45e270]:
+                        - generic [ref=f45e271]: 368K
+                        - generic [ref=f45e272]:
+                          - text: Volume
+                          - img [ref=f45e273]
+                      - generic [ref=f45e275]:
+                        - generic [ref=f45e276]: +3800%
+                        - generic [ref=f45e277]:
+                          - text: Growth
+                          - img [ref=f45e278]
+                - generic [ref=f45e284]:
+                  - generic [ref=f45e286]:
+                    - generic [ref=f45e287]:
+                      - text: Channel Breakdown
+                      - img [ref=f45e288]
+                    - generic [ref=f45e291]:
+                      - img [ref=f45e294]
+                      - img [ref=f45e302]
+                      - img [ref=f45e309]
+                      - img [ref=f45e316]
+                      - img [ref=f45e324]
+                      - img [ref=f45e332]
+                      - img [ref=f45e339]
+                      - img [ref=f45e347]
+                    - generic [ref=f45e352]:
+                      - button [ref=f45e353] [cursor=pointer]:
+                        - img [ref=f45e354]
+                      - generic [ref=f45e358]:
+                        - generic:
+                          - img [ref=f45e361]
+                          - img [ref=f45e365]
+                          - img [ref=f45e368]
+                          - img [ref=f45e371]
+                          - img [ref=f45e375]
+                          - img [ref=f45e379]
+                          - img [ref=f45e382]
+                          - img [ref=f45e386]
+                  - generic [ref=f45e389]:
+                    - generic [ref=f45e390]: Key Indicators
+                    - generic [ref=f45e392]:
+                      - generic [ref=f45e393]:
+                        - heading "Growth" [level=6] [ref=f45e394]:
+                          - text: Growth
+                          - img [ref=f45e397]
+                        - list [ref=f45e399]:
+                          - listitem [ref=f45e400]:
+                            - generic [ref=f45e401]: Exploding
+                          - listitem [ref=f45e402]:
+                            - generic [ref=f45e403]: Regular
+                          - listitem [ref=f45e404]:
+                            - generic [ref=f45e405]: Peaked
+                      - generic [ref=f45e406]:
+                        - heading "Speed" [level=6] [ref=f45e407]:
+                          - text: Speed
+                          - img [ref=f45e410]
+                        - list [ref=f45e412]:
+                          - listitem [ref=f45e413]:
+                            - generic [ref=f45e414]: Exponential
+                          - listitem [ref=f45e415]:
+                            - generic [ref=f45e416]: Constant
+                          - listitem [ref=f45e417]:
+                            - generic [ref=f45e418]: Stationary
+                      - generic [ref=f45e419]:
+                        - heading "Seasonality" [level=6] [ref=f45e420]:
+                          - text: Seasonality
+                          - img [ref=f45e423]
+                        - list [ref=f45e425]:
+                          - listitem [ref=f45e426]:
+                            - generic [ref=f45e427]: High
+                          - listitem [ref=f45e428]:
+                            - generic [ref=f45e429]: Medium
+                          - listitem [ref=f45e430]:
+                            - generic [ref=f45e431]: Low
+                      - generic [ref=f45e432]:
+                        - heading "Volatility" [level=6] [ref=f45e433]:
+                          - text: Volatility
+                          - img [ref=f45e436]
+                        - list [ref=f45e438]:
+                          - listitem [ref=f45e439]:
+                            - generic [ref=f45e440]: High
+                          - listitem [ref=f45e441]:
+                            - generic [ref=f45e442]: Average
+                          - listitem [ref=f45e443]:
+                            - generic [ref=f45e444]: Low
+                      - generic [ref=f45e445]:
+                        - heading "Sentiment" [level=6] [ref=f45e446]:
+                          - text: Sentiment
+                          - img [ref=f45e449]
+                        - list [ref=f45e451]:
+                          - listitem [ref=f45e452]:
+                            - generic [ref=f45e453]: Positive
+                          - listitem [ref=f45e454]:
+                            - generic [ref=f45e455]: Neutral
+                          - listitem [ref=f45e456]:
+                            - generic [ref=f45e457]: Negative
+                      - generic [ref=f45e458]:
+                        - heading "Forecast" [level=6] [ref=f45e459]:
+                          - text: Forecast
+                          - img [ref=f45e462]
+                        - list [ref=f45e464]:
+                          - listitem [ref=f45e465]:
+                            - generic [ref=f45e466]: Growing
+                          - listitem [ref=f45e467]:
+                            - generic [ref=f45e468]: Stationary
+                          - listitem [ref=f45e469]:
+                            - generic [ref=f45e470]: Declining
+                  - generic [ref=f45e472]:
+                    - generic [ref=f45e473]: Categories
+                    - generic [ref=f45e475]:
+                      - link "Business" [ref=f45e476] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/business-trending-startups
+                      - link "Technology" [ref=f45e477] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/technology-trending-startups
+                      - link "Artificial Intelligence" [ref=f45e478] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/ai-trending-startups
+                      - link "Programming" [ref=f45e479] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/programming-trending-startups
+                      - link "Productivity" [ref=f45e480] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/productivity-trending-startups
+                - generic [ref=f45e482]:
+                  - generic [ref=f45e484]:
+                    - img [ref=f45e486]
+                    - generic [ref=f45e490]: Related Startups
+                  - generic [ref=f45e491]:
+                    - generic [ref=f45e492] [cursor=pointer]:
+                      - generic [ref=f45e493]:
+                        - figure [ref=f45e494]:
+                          - img [ref=f45e495]
+                        - generic [ref=f45e496]: Quiknode
+                      - paragraph [ref=f45e498]: Platform that provides elastic node APIs for various blockchain networks, including Ethereum, Polygon, BNB Smart Chain, Solana, Avalanche, Fantom, Stacks, Arbitrum, Aptos, XRP Ledger, zkSync, and Arbitrum Nova. It processes billions of requests daily for top businesses and web3 projects, offering RPC (Remote Procedure Call) and REST APIs with unparalleled latency, ensuring reliable and scalable infrastructure for interacting with blockchain networks. Quiknode is designed to support the needs of developers and enterprises seeking efficient and robust blockchain solutions.
+                      - generic [ref=f45e502]: +3700%
+                      - link [ref=f45e503]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/quiknode
+                    - generic [ref=f45e504] [cursor=pointer]:
+                      - generic [ref=f45e505]:
+                        - figure [ref=f45e506]:
+                          - img [ref=f45e507]
+                        - generic [ref=f45e508]: appwrite
+                      - paragraph [ref=f45e510]: Open-source backend-as-a-service (BaaS) platform designed to simplify and accelerate the development of web, mobile, and server applications. It offers a suite of backend services including authentication, real-time database, storage, serverless functions, and built-in security features, differentiating itself with comprehensive tools that streamline backend management. Appwrite is particularly beneficial for developers seeking to offload backend tasks and focus on frontend and core functionalities.
+                      - generic [ref=f45e514]: +1400%
+                      - link [ref=f45e515]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/appwrite
+                    - generic [ref=f45e516] [cursor=pointer]:
+                      - generic [ref=f45e517]:
+                        - figure [ref=f45e518]:
+                          - img [ref=f45e519]
+                        - generic [ref=f45e520]: LayerZero
+                      - paragraph [ref=f45e522]: Blockchain technology that facilitates cross-chain communication, allowing applications to move data across different blockchains. It achieves this without relying on expensive on-chain light nodes or non-secure middle chains, using Ultra-Light Nodes, blockchain endpoints, decentralized third-party oracles, and relayers to ensure secure and efficient data transfer. This technology is particularly beneficial for decentralized applications that require interoperability between various blockchain networks.
+                      - generic [ref=f45e526]: +1100%
+                      - link [ref=f45e527]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/layerzero
+                    - generic [ref=f45e528] [cursor=pointer]:
+                      - generic [ref=f45e529]:
+                        - figure [ref=f45e530]:
+                          - img [ref=f45e531]
+                        - generic [ref=f45e532]: Coderabbit
+                      - paragraph [ref=f45e534]: AI-powered code reviewer designed to provide context-aware feedback on pull requests quickly. It aims to streamline the code review process by reducing the time and effort required for manual reviews, offering a fresh perspective and identifying potential issues that might be overlooked. This tool is particularly beneficial for software development teams seeking to enhance the quality and efficiency of their code review process.
+                      - generic [ref=f45e538]: +7000%
+                      - link [ref=f45e539]:
+                        - /url: https://semrush.com/app/exploding-topics/startup/coderabbit-upTK3zNc
+                - generic [ref=f45e541]:
+                  - generic [ref=f45e543]:
+                    - img [ref=f45e545]
+                    - generic [ref=f45e550]: Related Trends
+                  - generic [ref=f45e553]:
+                    - generic [ref=f45e554]:
+                      - link "langchain vs langgraph +124%" [ref=f45e555] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20vs%20langgraph&geo=ALL
+                        - generic [ref=f45e556]:
+                          - generic [ref=f45e557]: langchain vs langgraph
+                          - generic [ref=f45e565]: +124%
+                      - link "langchain campusx +25%" [ref=f45e566] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20campusx&geo=ALL
+                        - generic [ref=f45e567]:
+                          - generic [ref=f45e568]: langchain campusx
+                          - generic [ref=f45e576]: +25%
+                      - link "langchain deep agents +99X+" [ref=f45e577] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20deep%20agents&geo=ALL
+                        - generic [ref=f45e578]:
+                          - generic [ref=f45e579]: langchain deep agents
+                          - generic [ref=f45e587]: +99X+
+                      - link "langchain explained +24%" [ref=f45e588] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20explained&geo=ALL
+                        - generic [ref=f45e589]:
+                          - generic [ref=f45e590]: langchain explained
+                          - generic [ref=f45e598]: +24%
+                      - link "langchain documentation +22%" [ref=f45e599] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20documentation&geo=ALL
+                        - generic [ref=f45e600]:
+                          - generic [ref=f45e601]: langchain documentation
+                          - generic [ref=f45e609]: +22%
+                      - link "langchain academy +175%" [ref=f45e610] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20academy&geo=ALL
+                        - generic [ref=f45e611]:
+                          - generic [ref=f45e612]: langchain academy
+                          - generic [ref=f45e620]: +175%
+                      - link "langchain docs +125%" [ref=f45e621] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20docs&geo=ALL
+                        - generic [ref=f45e622]:
+                          - generic [ref=f45e623]: langchain docs
+                          - generic [ref=f45e631]: +125%
+                      - link "langchain fleet +99X+" [ref=f45e632] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20fleet&geo=ALL
+                        - generic [ref=f45e633]:
+                          - generic [ref=f45e634]: langchain fleet
+                          - generic [ref=f45e642]: +99X+
+                      - link "langchain fundraising +33%" [ref=f45e643] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20fundraising&geo=ALL
+                        - generic [ref=f45e644]:
+                          - generic [ref=f45e645]: langchain fundraising
+                          - generic [ref=f45e653]: +33%
+                      - link "langchain blog +164%" [ref=f45e654] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20blog&geo=ALL
+                        - generic [ref=f45e655]:
+                          - generic [ref=f45e656]: langchain blog
+                          - generic [ref=f45e664]: +164%
+                      - link "langchain basics +24%" [ref=f45e665] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20basics&geo=ALL
+                        - generic [ref=f45e666]:
+                          - generic [ref=f45e667]: langchain basics
+                          - generic [ref=f45e675]: +24%
+                      - link "langchain glassdoor +550%" [ref=f45e676] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20glassdoor&geo=ALL
+                        - generic [ref=f45e677]:
+                          - generic [ref=f45e678]: langchain glassdoor
+                          - generic [ref=f45e686]: +550%
+                      - link "langchain guardrails +23%" [ref=f45e687] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20guardrails&geo=ALL
+                        - generic [ref=f45e688]:
+                          - generic [ref=f45e689]: langchain guardrails
+                          - generic [ref=f45e697]: +23%
+                      - link "langchain context engineering +99X+" [ref=f45e698] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/pro/search?query=langchain%20context%20engineering&geo=ALL
+                        - generic [ref=f45e699]:
+                          - generic [ref=f45e700]: langchain context engineering
+                          - generic [ref=f45e708]: +99X+
+                    - generic [ref=f45e709]:
+                      - generic [ref=f45e710]: Page 1 of 7
+                      - generic [ref=f45e711] [cursor=pointer]:
+                        - generic [ref=f45e712]: Next
+                        - img [ref=f45e713]
+              - contentinfo [ref=f45e715]:
+                - paragraph [ref=f45e716]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f44e39]:
+          - list "유용한 링크" [ref=f44e41]:
+            - listitem [ref=f44e42]:
+              - link "쿠키 설정" [ref=f44e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f44e44]:
+              - link "법률 정보" [ref=f44e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f44e46]:
+              - link "문의하기" [ref=f44e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f44e48] [cursor=pointer]
+        - contentinfo [ref=f44e53]:
+          - generic [ref=f44e54]:
+            - generic [ref=f44e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f44e56]
+              - paragraph [ref=f44e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f44e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f44e59]:
+              - generic [ref=f44e60]:
+                - paragraph [ref=f44e61]: Semrush
+                - list [ref=f44e62]:
+                  - listitem [ref=f44e63]:
+                    - link "Semrush One" [ref=f44e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f44e65]:
+                    - link "기능" [ref=f44e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f44e67]:
+                    - link "가격" [ref=f44e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f44e69]:
+                    - link "Semrush 비교" [ref=f44e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f44e71]:
+                    - link "성공사례" [ref=f44e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f44e73]:
+                    - link "통계 자료 및 수치" [ref=f44e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f44e75]:
+                    - link "제휴 프로그램" [ref=f44e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f44e77]:
+                - paragraph [ref=f44e78]: 추가 도구
+                - list [ref=f44e79]:
+                  - listitem [ref=f44e80]:
+                    - link "엔터프라이즈 SEO" [ref=f44e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f44e82]:
+                    - link "엔터프라이즈 AIO" [ref=f44e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f44e84]:
+                    - link "엔터프라이즈 SI" [ref=f44e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f44e86]:
+                    - link "Insights24" [ref=f44e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f44e88]:
+                    - link "Mfour" [ref=f44e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f44e90]:
+                    - link "App Center" [ref=f44e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f44e92]:
+                    - link "상위 웹사이트" [ref=f44e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f44e94]:
+                    - link "무료 도구" [ref=f44e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f44e96]:
+                    - link "Sensor" [ref=f44e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f44e98]:
+                - paragraph [ref=f44e99]: 회사
+                - list [ref=f44e100]:
+                  - listitem [ref=f44e101]:
+                    - link "회사 정보" [ref=f44e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f44e103]:
+                    - link "뉴스" [ref=f44e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f44e105]:
+                    - link "지원 가능 직무" [ref=f44e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f44e107]:
+                    - link "파트너" [ref=f44e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f44e109]:
+                    - link "Semrush Select" [ref=f44e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f44e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f44e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f44e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f44e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f44e115]:
+                    - link "문의하기" [ref=f44e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f44e117]:
+                - generic [ref=f44e118]:
+                  - paragraph [ref=f44e119]: 지원
+                  - list [ref=f44e120]:
+                    - listitem [ref=f44e121]:
+                      - link "지식 베이스" [ref=f44e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f44e123]:
+                      - link "아카데미" [ref=f44e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f44e125]:
+                      - link "Semrush API" [ref=f44e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f44e127]:
+                  - paragraph [ref=f44e128]: 업계 뉴스
+                  - list [ref=f44e129]:
+                    - listitem [ref=f44e130]:
+                      - link "Semrush 블로그" [ref=f44e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f44e132]:
+                      - link "웨비나" [ref=f44e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f44e134]:
+                      - link "앰배서더 프로그램" [ref=f44e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f44e136]:
+              - list [ref=f44e137]:
+                - listitem [ref=f44e138]:
+                  - link "Semrush linkedin" [ref=f44e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f44e140]:
+                  - link "Semrush instagram" [ref=f44e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f44e142]:
+                  - link "Semrush tiktok" [ref=f44e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f44e144]:
+                  - link "Semrush youtube" [ref=f44e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f44e146]:
+                  - link "Semrush facebook" [ref=f44e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f44e148]:
+                  - link "Semrush twitter" [ref=f44e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f44e150]:
+                - link "Adobe" [ref=f44e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f44e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f44e154]:
+              - listitem [ref=f44e155]:
+                - link "개인정보처리방침" [ref=f44e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f44e157]:
+                - link "서비스 약관" [ref=f44e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f44e159]:
+                - link "쿠키 설정" [ref=f44e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f44e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f44e164]:
+    
+  - button "Open Intercom Messenger" [ref=f44e165] [cursor=pointer]:
+    - img [ref=f44e167]
+    - generic:
+      - img

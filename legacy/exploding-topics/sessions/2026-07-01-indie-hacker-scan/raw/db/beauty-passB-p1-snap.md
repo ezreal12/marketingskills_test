@@ -1,0 +1,813 @@
+- generic [active] [ref=f220e1]:
+  - generic [ref=f220e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f220e4]
+    - generic [ref=f220e5]:
+      - main [ref=f220e6]:
+        - generic [ref=f220e8]:
+          - generic [ref=f220e10]:
+            - generic [ref=f220e11]:
+              - link "Go to Semrush home" [ref=f220e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f220e13]
+              - navigation [ref=f220e15]:
+                - link "My apps" [ref=f220e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f220e18]: My apps
+                - link "Store" [ref=f220e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f220e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f220e22]:
+              - link "Exploding Topics" [ref=f220e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f220e25]: Exploding Topics
+            - generic [ref=f220e26]:
+              - link "User manual" [ref=f220e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f220e28]:
+                  - img
+                  - generic [ref=f220e29]: User manual
+              - button "Send feedback" [ref=f220e30] [cursor=pointer]:
+                - generic [ref=f220e31]:
+                  - img
+                  - generic [ref=f220e32]: Send feedback
+              - button "Open the app settings menu" [ref=f220e33] [cursor=pointer]:
+                - img [ref=f220e35]
+          - iframe [ref=f220e38]:
+            - generic [ref=f221e81]:
+              - generic [ref=f221e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f221e83]:
+                  - link [ref=f221e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f221e85]
+                  - link "Dashboard" [ref=f221e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f221e105]
+                    - generic [ref=f221e109]: Dashboard
+                  - link "Trend Tracking" [ref=f221e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f221e112]
+                    - generic [ref=f221e120]: Trend Tracking
+                  - link "Trends Database" [ref=f221e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f221e123]
+                    - generic [ref=f221e128]: Trends Database
+                    - img [ref=f221e129]
+                  - link "TikTok Insights BETA" [ref=f221e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f221e133]
+                    - generic [ref=f221e137]: TikTok Insights
+                    - generic [ref=f221e138]: BETA
+                  - link "Trend Analysis" [ref=f221e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f221e141]
+                    - generic [ref=f221e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f221e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f221e148]
+                    - generic [ref=f221e151]: Trending Startups
+                  - link "Trending Products" [ref=f221e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f221e154]
+                    - generic [ref=f221e161]: Trending Products
+                  - link "Meta Trends" [ref=f221e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f221e164]
+                    - generic [ref=f221e168]: Meta Trends
+                  - link "Reports Library" [ref=f221e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f221e171]
+                    - generic [ref=f221e178]: Reports Library
+                  - link "API Access" [ref=f221e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f221e181]
+                    - generic [ref=f221e185]: API Access
+              - generic [ref=f221e186]:
+                - generic [ref=f221e187]:
+                  - link "Database" [ref=f221e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f221e189]: /
+                  - generic [ref=f221e190]: Beauty
+                - generic [ref=f221e191]:
+                  - generic [ref=f221e192]: Beauty Topics
+                  - button "Export Trend Data to CSV" [ref=f221e194] [cursor=pointer]:
+                    - img [ref=f221e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f221e199]:
+                  - generic [ref=f221e200]:
+                    - generic [ref=f221e201]: Sort By
+                    - generic [ref=f221e206] [cursor=pointer]:
+                      - generic [ref=f221e207]: Discovered Date
+                      - img [ref=f221e208]
+                  - generic [ref=f221e210]:
+                    - generic [ref=f221e211]: Timeframe
+                    - generic [ref=f221e216] [cursor=pointer]:
+                      - generic [ref=f221e217]: 5 years
+                      - img [ref=f221e218]
+                  - generic [ref=f221e220]:
+                    - generic [ref=f221e221]: Growth
+                    - generic [ref=f221e226] [cursor=pointer]:
+                      - generic [ref=f221e227]: regular
+                      - img [ref=f221e228]
+                  - generic [ref=f221e230]:
+                    - generic [ref=f221e231]: Type
+                    - generic [ref=f221e236] [cursor=pointer]:
+                      - generic [ref=f221e237]: non-brands
+                      - img [ref=f221e238]
+                  - generic [ref=f221e240]:
+                    - generic [ref=f221e241]: Volatility
+                    - generic [ref=f221e246] [cursor=pointer]:
+                      - generic [ref=f221e247]: Volatile + Stable
+                      - img [ref=f221e248]
+                - generic [ref=f221e251]:
+                  - link "Cream eyeshadow 12.1K Volume +185% Growth This makeup product features a creamy texture, offering ease of application and vibrant color payoff. It is available in various finishes such as matte, shimmer, and metallic, providing versatility and long-lasting wear. Cream eyeshadow is ideal for makeup enthusiasts seeking a quick and effective way to enhance their eye makeup with rich colors and diverse finishes. Track Topic" [ref=f221e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cream-eyeshadow-akF3mg8E
+                    - link "Cream eyeshadow 12.1K Volume +185% Growth This makeup product features a creamy texture, offering ease of application and vibrant color payoff. It is available in various finishes such as matte, shimmer, and metallic, providing versatility and long-lasting wear. Cream eyeshadow is ideal for makeup enthusiasts seeking a quick and effective way to enhance their eye makeup with rich colors and diverse finishes. Track Topic" [ref=f221e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cream-eyeshadow-akF3mg8E
+                      - generic [ref=f221e255]:
+                        - generic [ref=f221e256]:
+                          - generic [ref=f221e258]: Cream eyeshadow
+                          - generic [ref=f221e261]:
+                            - generic [ref=f221e262]:
+                              - generic [ref=f221e263]: 12.1K
+                              - generic [ref=f221e264]: Volume
+                            - generic [ref=f221e265]:
+                              - generic [ref=f221e266]: +185%
+                              - generic [ref=f221e267]: Growth
+                        - generic [ref=f221e271]:
+                          - generic [ref=f221e272]: This makeup product features a creamy texture, offering ease of application and vibrant color payoff. It is available in various finishes such as matte, shimmer, and metallic, providing versatility and long-lasting wear. Cream eyeshadow is ideal for makeup enthusiasts seeking a quick and effective way to enhance their eye makeup with rich colors and diverse finishes.
+                          - generic [ref=f221e276]: Track Topic
+                  - link "Tonka bean fragrance 6.6K Volume +720% Growth Known for its warm, sweet, and slightly spicy aroma, this fragrance features notes of vanilla, almond, cinnamon, and cloves. It is commonly utilized in both men's and women's perfumes, particularly in oriental and gourmand fragrances, offering a rich and comforting scent profile. The fragrance appeals to individuals seeking a luxurious and exotic scent experience, often favored by those who appreciate complex and layered aromas. Track Topic" [ref=f221e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tonka-bean-fragrance
+                    - link "Tonka bean fragrance 6.6K Volume +720% Growth Known for its warm, sweet, and slightly spicy aroma, this fragrance features notes of vanilla, almond, cinnamon, and cloves. It is commonly utilized in both men's and women's perfumes, particularly in oriental and gourmand fragrances, offering a rich and comforting scent profile. The fragrance appeals to individuals seeking a luxurious and exotic scent experience, often favored by those who appreciate complex and layered aromas. Track Topic" [ref=f221e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tonka-bean-fragrance
+                      - generic [ref=f221e280]:
+                        - generic [ref=f221e281]:
+                          - generic [ref=f221e283]: Tonka bean fragrance
+                          - generic [ref=f221e286]:
+                            - generic [ref=f221e287]:
+                              - generic [ref=f221e288]: 6.6K
+                              - generic [ref=f221e289]: Volume
+                            - generic [ref=f221e290]:
+                              - generic [ref=f221e291]: +720%
+                              - generic [ref=f221e292]: Growth
+                        - generic [ref=f221e296]:
+                          - generic [ref=f221e297]: Known for its warm, sweet, and slightly spicy aroma, this fragrance features notes of vanilla, almond, cinnamon, and cloves. It is commonly utilized in both men's and women's perfumes, particularly in oriental and gourmand fragrances, offering a rich and comforting scent profile. The fragrance appeals to individuals seeking a luxurious and exotic scent experience, often favored by those who appreciate complex and layered aromas.
+                          - generic [ref=f221e301]: Track Topic
+                  - link "Stacked lobes 9.9K Volume +7000% Growth A style of ear piercing that involves adding multiple holes above or offset from the original lobe piercing to create a layered effect. This piercing style allows for creative expression through the arrangement of various earrings, offering a unique and personalized look. It is popular among individuals seeking to enhance their ear jewelry collection with a modern and fashionable aesthetic. Track Topic" [ref=f221e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stacked-lobes
+                    - link "Stacked lobes 9.9K Volume +7000% Growth A style of ear piercing that involves adding multiple holes above or offset from the original lobe piercing to create a layered effect. This piercing style allows for creative expression through the arrangement of various earrings, offering a unique and personalized look. It is popular among individuals seeking to enhance their ear jewelry collection with a modern and fashionable aesthetic. Track Topic" [ref=f221e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stacked-lobes
+                      - generic [ref=f221e305]:
+                        - generic [ref=f221e306]:
+                          - generic [ref=f221e308]: Stacked lobes
+                          - generic [ref=f221e311]:
+                            - generic [ref=f221e312]:
+                              - generic [ref=f221e313]: 9.9K
+                              - generic [ref=f221e314]: Volume
+                            - generic [ref=f221e315]:
+                              - generic [ref=f221e316]: +7000%
+                              - generic [ref=f221e317]: Growth
+                        - generic [ref=f221e321]:
+                          - generic [ref=f221e322]: A style of ear piercing that involves adding multiple holes above or offset from the original lobe piercing to create a layered effect. This piercing style allows for creative expression through the arrangement of various earrings, offering a unique and personalized look. It is popular among individuals seeking to enhance their ear jewelry collection with a modern and fashionable aesthetic.
+                          - generic [ref=f221e326]: Track Topic
+                  - link "Tallow body lotion 590 Volume +99X+ Growth Skincare product derived from rendered animal fat, known for its moisturizing properties and vitamin-rich composition. Tallow body lotion is often included in natural skincare lines due to its ability to deeply nourish and hydrate the skin, making it a popular choice for those seeking natural alternatives. It is particularly beneficial for individuals with dry or sensitive skin who require intensive moisture and skin barrier support. Track Topic" [ref=f221e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-lotion
+                    - link "Tallow body lotion 590 Volume +99X+ Growth Skincare product derived from rendered animal fat, known for its moisturizing properties and vitamin-rich composition. Tallow body lotion is often included in natural skincare lines due to its ability to deeply nourish and hydrate the skin, making it a popular choice for those seeking natural alternatives. It is particularly beneficial for individuals with dry or sensitive skin who require intensive moisture and skin barrier support. Track Topic" [ref=f221e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-lotion
+                      - generic [ref=f221e330]:
+                        - generic [ref=f221e331]:
+                          - generic [ref=f221e333]: Tallow body lotion
+                          - generic [ref=f221e336]:
+                            - generic [ref=f221e337]:
+                              - generic [ref=f221e338]: "590"
+                              - generic [ref=f221e339]: Volume
+                            - generic [ref=f221e340]:
+                              - generic [ref=f221e341]: +99X+
+                              - generic [ref=f221e342]: Growth
+                        - generic [ref=f221e346]:
+                          - generic [ref=f221e347]: Skincare product derived from rendered animal fat, known for its moisturizing properties and vitamin-rich composition. Tallow body lotion is often included in natural skincare lines due to its ability to deeply nourish and hydrate the skin, making it a popular choice for those seeking natural alternatives. It is particularly beneficial for individuals with dry or sensitive skin who require intensive moisture and skin barrier support.
+                          - generic [ref=f221e351]: Track Topic
+                  - link "Tallow body wash 720 Volume +9400% Growth This type of cleanser incorporates rendered animal fat, known as tallow, as a key ingredient. It is appreciated for its moisturizing and skin-softening qualities, providing a creamy lather and being rich in vitamins that support skin health. Tallow body wash is typically preferred by individuals seeking natural or traditional skincare solutions. Track Topic" [ref=f221e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-wash
+                    - link "Tallow body wash 720 Volume +9400% Growth This type of cleanser incorporates rendered animal fat, known as tallow, as a key ingredient. It is appreciated for its moisturizing and skin-softening qualities, providing a creamy lather and being rich in vitamins that support skin health. Tallow body wash is typically preferred by individuals seeking natural or traditional skincare solutions. Track Topic" [ref=f221e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tallow-body-wash
+                      - generic [ref=f221e355]:
+                        - generic [ref=f221e356]:
+                          - generic [ref=f221e358]: Tallow body wash
+                          - generic [ref=f221e361]:
+                            - generic [ref=f221e362]:
+                              - generic [ref=f221e363]: "720"
+                              - generic [ref=f221e364]: Volume
+                            - generic [ref=f221e365]:
+                              - generic [ref=f221e366]: +9400%
+                              - generic [ref=f221e367]: Growth
+                        - generic [ref=f221e371]:
+                          - generic [ref=f221e372]: This type of cleanser incorporates rendered animal fat, known as tallow, as a key ingredient. It is appreciated for its moisturizing and skin-softening qualities, providing a creamy lather and being rich in vitamins that support skin health. Tallow body wash is typically preferred by individuals seeking natural or traditional skincare solutions.
+                          - generic [ref=f221e376]: Track Topic
+                  - link "Whipped shower foam 1.3K Volume +1100% Growth A type of body wash product that is dispensed in a foam form, often resembling whipped cream. It is designed to provide a luxurious and creamy lather for cleansing the skin, offering ease of use, rich texture, and moisturizing properties. These products are typically marketed towards individuals seeking a more indulgent shower experience with various scents and formulations to cater to different skin types and preferences. Track Topic" [ref=f221e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/whipped-shower-foam-9nejxu2R
+                    - link "Whipped shower foam 1.3K Volume +1100% Growth A type of body wash product that is dispensed in a foam form, often resembling whipped cream. It is designed to provide a luxurious and creamy lather for cleansing the skin, offering ease of use, rich texture, and moisturizing properties. These products are typically marketed towards individuals seeking a more indulgent shower experience with various scents and formulations to cater to different skin types and preferences. Track Topic" [ref=f221e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/whipped-shower-foam-9nejxu2R
+                      - generic [ref=f221e380]:
+                        - generic [ref=f221e381]:
+                          - generic [ref=f221e383]: Whipped shower foam
+                          - generic [ref=f221e386]:
+                            - generic [ref=f221e387]:
+                              - generic [ref=f221e388]: 1.3K
+                              - generic [ref=f221e389]: Volume
+                            - generic [ref=f221e390]:
+                              - generic [ref=f221e391]: +1100%
+                              - generic [ref=f221e392]: Growth
+                        - generic [ref=f221e396]:
+                          - generic [ref=f221e397]: A type of body wash product that is dispensed in a foam form, often resembling whipped cream. It is designed to provide a luxurious and creamy lather for cleansing the skin, offering ease of use, rich texture, and moisturizing properties. These products are typically marketed towards individuals seeking a more indulgent shower experience with various scents and formulations to cater to different skin types and preferences.
+                          - generic [ref=f221e401]: Track Topic
+                  - link "Ectoin serum 3.6K Volume +7400% Growth Skincare product that incorporates Ectoin, a compound recognized for its protective and hydrating properties, enhancing the skin's barrier function. Ectoin serum is distinguished by its ability to shield the skin from environmental stressors while maintaining moisture, thereby promoting improved skin health. This product is primarily targeted at individuals seeking to protect and hydrate their skin, particularly those exposed to harsh environmental conditions. Track Topic" [ref=f221e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ectoin-serum-sJ4TLoLe
+                    - link "Ectoin serum 3.6K Volume +7400% Growth Skincare product that incorporates Ectoin, a compound recognized for its protective and hydrating properties, enhancing the skin's barrier function. Ectoin serum is distinguished by its ability to shield the skin from environmental stressors while maintaining moisture, thereby promoting improved skin health. This product is primarily targeted at individuals seeking to protect and hydrate their skin, particularly those exposed to harsh environmental conditions. Track Topic" [ref=f221e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ectoin-serum-sJ4TLoLe
+                      - generic [ref=f221e405]:
+                        - generic [ref=f221e406]:
+                          - generic [ref=f221e408]: Ectoin serum
+                          - generic [ref=f221e411]:
+                            - generic [ref=f221e412]:
+                              - generic [ref=f221e413]: 3.6K
+                              - generic [ref=f221e414]: Volume
+                            - generic [ref=f221e415]:
+                              - generic [ref=f221e416]: +7400%
+                              - generic [ref=f221e417]: Growth
+                        - generic [ref=f221e421]:
+                          - generic [ref=f221e422]: Skincare product that incorporates Ectoin, a compound recognized for its protective and hydrating properties, enhancing the skin's barrier function. Ectoin serum is distinguished by its ability to shield the skin from environmental stressors while maintaining moisture, thereby promoting improved skin health. This product is primarily targeted at individuals seeking to protect and hydrate their skin, particularly those exposed to harsh environmental conditions.
+                          - generic [ref=f221e426]: Track Topic
+                  - link "Highlighter powder 8.1K Volume +107% Growth Cosmetic product designed to add a luminous glow to the face, enhancing features such as cheekbones and brow bones. Available in various shades and finishes, it is used to create a radiant, dewy look that highlights facial contours. Highlighter powder is popular among makeup enthusiasts and professionals seeking to enhance facial features with a subtle or dramatic glow. Track Topic" [ref=f221e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/highlighter-powder-NLAriWfg
+                    - link "Highlighter powder 8.1K Volume +107% Growth Cosmetic product designed to add a luminous glow to the face, enhancing features such as cheekbones and brow bones. Available in various shades and finishes, it is used to create a radiant, dewy look that highlights facial contours. Highlighter powder is popular among makeup enthusiasts and professionals seeking to enhance facial features with a subtle or dramatic glow. Track Topic" [ref=f221e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/highlighter-powder-NLAriWfg
+                      - generic [ref=f221e430]:
+                        - generic [ref=f221e431]:
+                          - generic [ref=f221e433]: Highlighter powder
+                          - generic [ref=f221e436]:
+                            - generic [ref=f221e437]:
+                              - generic [ref=f221e438]: 8.1K
+                              - generic [ref=f221e439]: Volume
+                            - generic [ref=f221e440]:
+                              - generic [ref=f221e441]: +107%
+                              - generic [ref=f221e442]: Growth
+                        - generic [ref=f221e446]:
+                          - generic [ref=f221e447]: Cosmetic product designed to add a luminous glow to the face, enhancing features such as cheekbones and brow bones. Available in various shades and finishes, it is used to create a radiant, dewy look that highlights facial contours. Highlighter powder is popular among makeup enthusiasts and professionals seeking to enhance facial features with a subtle or dramatic glow.
+                          - generic [ref=f221e451]: Track Topic
+                  - link "Peptide lip gloss 1.9K Volume +8200% Growth Cosmetic products that incorporate synthetic peptides to provide hydration and potentially improve lip appearance by promoting collagen production. These lip glosses are known for their moisturizing properties, though some users find them sticky. They are primarily targeted at individuals seeking enhanced lip hydration and a fuller appearance. Track Topic" [ref=f221e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/peptide-lip-gloss-RZ4f2Luh
+                    - link "Peptide lip gloss 1.9K Volume +8200% Growth Cosmetic products that incorporate synthetic peptides to provide hydration and potentially improve lip appearance by promoting collagen production. These lip glosses are known for their moisturizing properties, though some users find them sticky. They are primarily targeted at individuals seeking enhanced lip hydration and a fuller appearance. Track Topic" [ref=f221e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/peptide-lip-gloss-RZ4f2Luh
+                      - generic [ref=f221e455]:
+                        - generic [ref=f221e456]:
+                          - generic [ref=f221e458]: Peptide lip gloss
+                          - generic [ref=f221e461]:
+                            - generic [ref=f221e462]:
+                              - generic [ref=f221e463]: 1.9K
+                              - generic [ref=f221e464]: Volume
+                            - generic [ref=f221e465]:
+                              - generic [ref=f221e466]: +8200%
+                              - generic [ref=f221e467]: Growth
+                        - generic [ref=f221e471]:
+                          - generic [ref=f221e472]: Cosmetic products that incorporate synthetic peptides to provide hydration and potentially improve lip appearance by promoting collagen production. These lip glosses are known for their moisturizing properties, though some users find them sticky. They are primarily targeted at individuals seeking enhanced lip hydration and a fuller appearance.
+                          - generic [ref=f221e476]: Track Topic
+                  - link "Vitamin C Cream 40.5K Volume +228% Growth Skincare product that typically contains vitamin C as a key ingredient, known for its antioxidant properties. It is used to brighten the skin, reduce the appearance of fine lines and wrinkles, and improve overall skin tone and texture, often boosting collagen production and protecting against sun damage. These creams are popular among individuals seeking to reduce hyperpigmentation and enhance skin radiance. Track Topic" [ref=f221e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vitamin-c-cream
+                    - link "Vitamin C Cream 40.5K Volume +228% Growth Skincare product that typically contains vitamin C as a key ingredient, known for its antioxidant properties. It is used to brighten the skin, reduce the appearance of fine lines and wrinkles, and improve overall skin tone and texture, often boosting collagen production and protecting against sun damage. These creams are popular among individuals seeking to reduce hyperpigmentation and enhance skin radiance. Track Topic" [ref=f221e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vitamin-c-cream
+                      - generic [ref=f221e480]:
+                        - generic [ref=f221e481]:
+                          - generic [ref=f221e483]: Vitamin C Cream
+                          - generic [ref=f221e486]:
+                            - generic [ref=f221e487]:
+                              - generic [ref=f221e488]: 40.5K
+                              - generic [ref=f221e489]: Volume
+                            - generic [ref=f221e490]:
+                              - generic [ref=f221e491]: +228%
+                              - generic [ref=f221e492]: Growth
+                        - generic [ref=f221e496]:
+                          - generic [ref=f221e497]: Skincare product that typically contains vitamin C as a key ingredient, known for its antioxidant properties. It is used to brighten the skin, reduce the appearance of fine lines and wrinkles, and improve overall skin tone and texture, often boosting collagen production and protecting against sun damage. These creams are popular among individuals seeking to reduce hyperpigmentation and enhance skin radiance.
+                          - generic [ref=f221e501]: Track Topic
+                  - link "Temporary Eye Tightener 2.9K Volume +4400% Growth Temporary eye tightener is a cosmetic skincare product designed to reduce the appearance of under-eye puffiness, fine lines, and wrinkles for a short period. It typically contains fast-acting ingredients such as silicates or peptides that contract the skin temporarily, resulting in a smoother and firmer look around the eyes. This product is primarily targeted at individuals seeking quick, non-invasive solutions for a more youthful eye appearance, often for events or daily cosmetic enhancement. Track Topic" [ref=f221e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/temporary-eye-tightener
+                    - link "Temporary Eye Tightener 2.9K Volume +4400% Growth Temporary eye tightener is a cosmetic skincare product designed to reduce the appearance of under-eye puffiness, fine lines, and wrinkles for a short period. It typically contains fast-acting ingredients such as silicates or peptides that contract the skin temporarily, resulting in a smoother and firmer look around the eyes. This product is primarily targeted at individuals seeking quick, non-invasive solutions for a more youthful eye appearance, often for events or daily cosmetic enhancement. Track Topic" [ref=f221e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/temporary-eye-tightener
+                      - generic [ref=f221e505]:
+                        - generic [ref=f221e506]:
+                          - generic [ref=f221e508]: Temporary Eye Tightener
+                          - generic [ref=f221e511]:
+                            - generic [ref=f221e512]:
+                              - generic [ref=f221e513]: 2.9K
+                              - generic [ref=f221e514]: Volume
+                            - generic [ref=f221e515]:
+                              - generic [ref=f221e516]: +4400%
+                              - generic [ref=f221e517]: Growth
+                        - generic [ref=f221e521]:
+                          - generic [ref=f221e522]: Temporary eye tightener is a cosmetic skincare product designed to reduce the appearance of under-eye puffiness, fine lines, and wrinkles for a short period. It typically contains fast-acting ingredients such as silicates or peptides that contract the skin temporarily, resulting in a smoother and firmer look around the eyes. This product is primarily targeted at individuals seeking quick, non-invasive solutions for a more youthful eye appearance, often for events or daily cosmetic enhancement.
+                          - generic [ref=f221e526]: Track Topic
+                  - link "Depuffing wand 1.9K Volume +8200% Growth A beauty tool designed to alleviate under-eye puffiness and dark circles through the application of cold and heat treatments. It enhances skin radiance by stimulating circulation and reducing swelling, offering a non-invasive solution for a refreshed appearance. This tool is primarily targeted at individuals seeking to improve the appearance of their under-eye area, often appealing to those with concerns about tired or aged-looking eyes. Track Topic" [ref=f221e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/depuffing-wand
+                    - link "Depuffing wand 1.9K Volume +8200% Growth A beauty tool designed to alleviate under-eye puffiness and dark circles through the application of cold and heat treatments. It enhances skin radiance by stimulating circulation and reducing swelling, offering a non-invasive solution for a refreshed appearance. This tool is primarily targeted at individuals seeking to improve the appearance of their under-eye area, often appealing to those with concerns about tired or aged-looking eyes. Track Topic" [ref=f221e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/depuffing-wand
+                      - generic [ref=f221e530]:
+                        - generic [ref=f221e531]:
+                          - generic [ref=f221e533]: Depuffing wand
+                          - generic [ref=f221e536]:
+                            - generic [ref=f221e537]:
+                              - generic [ref=f221e538]: 1.9K
+                              - generic [ref=f221e539]: Volume
+                            - generic [ref=f221e540]:
+                              - generic [ref=f221e541]: +8200%
+                              - generic [ref=f221e542]: Growth
+                        - generic [ref=f221e546]:
+                          - generic [ref=f221e547]: A beauty tool designed to alleviate under-eye puffiness and dark circles through the application of cold and heat treatments. It enhances skin radiance by stimulating circulation and reducing swelling, offering a non-invasive solution for a refreshed appearance. This tool is primarily targeted at individuals seeking to improve the appearance of their under-eye area, often appealing to those with concerns about tired or aged-looking eyes.
+                          - generic [ref=f221e551]: Track Topic
+                  - link "Ashwagandha mask 0-100 Volume +1475% Growth Ashwagandha face mask is a skincare treatment that utilizes the adaptogenic and antioxidant properties of ashwagandha to reduce stress-related skin concerns. It helps calm inflammation, improve texture, and restore skin balance, particularly beneficial for stressed or sensitive skin types. This mask is targeted at individuals seeking relaxation-focused skincare with holistic, botanical ingredients. Track Topic" [ref=f221e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ashwagandha-mask
+                    - link "Ashwagandha mask 0-100 Volume +1475% Growth Ashwagandha face mask is a skincare treatment that utilizes the adaptogenic and antioxidant properties of ashwagandha to reduce stress-related skin concerns. It helps calm inflammation, improve texture, and restore skin balance, particularly beneficial for stressed or sensitive skin types. This mask is targeted at individuals seeking relaxation-focused skincare with holistic, botanical ingredients. Track Topic" [ref=f221e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ashwagandha-mask
+                      - generic [ref=f221e555]:
+                        - generic [ref=f221e556]:
+                          - generic [ref=f221e558]: Ashwagandha mask
+                          - generic [ref=f221e561]:
+                            - generic [ref=f221e562]:
+                              - generic [ref=f221e563]: 0-100
+                              - generic [ref=f221e564]: Volume
+                            - generic [ref=f221e565]:
+                              - generic [ref=f221e566]: +1475%
+                              - generic [ref=f221e567]: Growth
+                        - generic [ref=f221e571]:
+                          - generic [ref=f221e572]: Ashwagandha face mask is a skincare treatment that utilizes the adaptogenic and antioxidant properties of ashwagandha to reduce stress-related skin concerns. It helps calm inflammation, improve texture, and restore skin balance, particularly beneficial for stressed or sensitive skin types. This mask is targeted at individuals seeking relaxation-focused skincare with holistic, botanical ingredients.
+                          - generic [ref=f221e576]: Track Topic
+                  - link "Hair Steamer 40.5K Volume +235% Growth A device designed to hydrate and condition hair by using steam to open hair cuticles, allowing for better moisture and nutrient absorption. This tool enhances the effectiveness of hair treatments, making it a valuable addition to hair care routines for improved hair health and manageability. Hair steamers are particularly beneficial for individuals with dry, damaged, or curly hair seeking enhanced hydration and treatment penetration. Track Topic" [ref=f221e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hair-steamer
+                    - link "Hair Steamer 40.5K Volume +235% Growth A device designed to hydrate and condition hair by using steam to open hair cuticles, allowing for better moisture and nutrient absorption. This tool enhances the effectiveness of hair treatments, making it a valuable addition to hair care routines for improved hair health and manageability. Hair steamers are particularly beneficial for individuals with dry, damaged, or curly hair seeking enhanced hydration and treatment penetration. Track Topic" [ref=f221e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hair-steamer
+                      - generic [ref=f221e580]:
+                        - generic [ref=f221e581]:
+                          - generic [ref=f221e583]: Hair Steamer
+                          - generic [ref=f221e586]:
+                            - generic [ref=f221e587]:
+                              - generic [ref=f221e588]: 40.5K
+                              - generic [ref=f221e589]: Volume
+                            - generic [ref=f221e590]:
+                              - generic [ref=f221e591]: +235%
+                              - generic [ref=f221e592]: Growth
+                        - generic [ref=f221e596]:
+                          - generic [ref=f221e597]: A device designed to hydrate and condition hair by using steam to open hair cuticles, allowing for better moisture and nutrient absorption. This tool enhances the effectiveness of hair treatments, making it a valuable addition to hair care routines for improved hair health and manageability. Hair steamers are particularly beneficial for individuals with dry, damaged, or curly hair seeking enhanced hydration and treatment penetration.
+                          - generic [ref=f221e601]: Track Topic
+                  - link "Persimmon soap 49.5K Volume +7300% Growth This soap is recognized for its ability to neutralize body odors, particularly targeting compounds like 2-nonenal. It often incorporates additional ingredients such as green tea extract and vitamin E, which provide extra skin benefits and enhance its deodorizing effectiveness. The product is especially beneficial for individuals seeking a natural solution to body odor and those interested in skincare products with added health benefits. Track Topic" [ref=f221e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/persimmon-soap-C8PW9Lwx
+                    - link "Persimmon soap 49.5K Volume +7300% Growth This soap is recognized for its ability to neutralize body odors, particularly targeting compounds like 2-nonenal. It often incorporates additional ingredients such as green tea extract and vitamin E, which provide extra skin benefits and enhance its deodorizing effectiveness. The product is especially beneficial for individuals seeking a natural solution to body odor and those interested in skincare products with added health benefits. Track Topic" [ref=f221e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/persimmon-soap-C8PW9Lwx
+                      - generic [ref=f221e605]:
+                        - generic [ref=f221e606]:
+                          - generic [ref=f221e608]: Persimmon soap
+                          - generic [ref=f221e611]:
+                            - generic [ref=f221e612]:
+                              - generic [ref=f221e613]: 49.5K
+                              - generic [ref=f221e614]: Volume
+                            - generic [ref=f221e615]:
+                              - generic [ref=f221e616]: +7300%
+                              - generic [ref=f221e617]: Growth
+                        - generic [ref=f221e621]:
+                          - generic [ref=f221e622]: This soap is recognized for its ability to neutralize body odors, particularly targeting compounds like 2-nonenal. It often incorporates additional ingredients such as green tea extract and vitamin E, which provide extra skin benefits and enhance its deodorizing effectiveness. The product is especially beneficial for individuals seeking a natural solution to body odor and those interested in skincare products with added health benefits.
+                          - generic [ref=f221e626]: Track Topic
+                  - link "Tretinoin cream 673K Volume +172% Growth This medication is commonly used in dermatology as a topical retinoid derived from vitamin A, primarily for treating acne and sun-damaged skin. It promotes cell turnover, helping to clear clogged pores and reduce the appearance of fine lines and wrinkles, while also improving skin texture and tone. The cream is typically recommended for individuals with acne-prone or aging skin, but it requires careful use due to potential side effects like skin irritation and increased sensitivity to sunlight. Track Topic" [ref=f221e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tretinoin-cream
+                    - link "Tretinoin cream 673K Volume +172% Growth This medication is commonly used in dermatology as a topical retinoid derived from vitamin A, primarily for treating acne and sun-damaged skin. It promotes cell turnover, helping to clear clogged pores and reduce the appearance of fine lines and wrinkles, while also improving skin texture and tone. The cream is typically recommended for individuals with acne-prone or aging skin, but it requires careful use due to potential side effects like skin irritation and increased sensitivity to sunlight. Track Topic" [ref=f221e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tretinoin-cream
+                      - generic [ref=f221e630]:
+                        - generic [ref=f221e631]:
+                          - generic [ref=f221e633]: Tretinoin cream
+                          - generic [ref=f221e636]:
+                            - generic [ref=f221e637]:
+                              - generic [ref=f221e638]: 673K
+                              - generic [ref=f221e639]: Volume
+                            - generic [ref=f221e640]:
+                              - generic [ref=f221e641]: +172%
+                              - generic [ref=f221e642]: Growth
+                        - generic [ref=f221e646]:
+                          - generic [ref=f221e647]: This medication is commonly used in dermatology as a topical retinoid derived from vitamin A, primarily for treating acne and sun-damaged skin. It promotes cell turnover, helping to clear clogged pores and reduce the appearance of fine lines and wrinkles, while also improving skin texture and tone. The cream is typically recommended for individuals with acne-prone or aging skin, but it requires careful use due to potential side effects like skin irritation and increased sensitivity to sunlight.
+                          - generic [ref=f221e651]: Track Topic
+                  - link "Pistachio body butter 390 Volume +6100% Growth Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine. Track Topic" [ref=f221e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pistachio-body-butter-yBzYbnvS
+                    - link "Pistachio body butter 390 Volume +6100% Growth Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine. Track Topic" [ref=f221e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pistachio-body-butter-yBzYbnvS
+                      - generic [ref=f221e655]:
+                        - generic [ref=f221e656]:
+                          - generic [ref=f221e658]: Pistachio body butter
+                          - generic [ref=f221e661]:
+                            - generic [ref=f221e662]:
+                              - generic [ref=f221e663]: "390"
+                              - generic [ref=f221e664]: Volume
+                            - generic [ref=f221e665]:
+                              - generic [ref=f221e666]: +6100%
+                              - generic [ref=f221e667]: Growth
+                        - generic [ref=f221e671]:
+                          - generic [ref=f221e672]: Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine.
+                          - generic [ref=f221e676]: Track Topic
+                  - link "Red light for hair growth 9.9K Volume +7500% Growth Red light therapy is a non-invasive treatment that uses red or near-infrared light to stimulate hair growth by increasing blood flow to the scalp and stimulating hair follicles. It is used to treat hair loss conditions like androgenetic alopecia and is considered safe with minimal side effects. This therapy is primarily targeted at individuals experiencing hair thinning or loss, seeking a non-surgical solution to improve hair density and health. Track Topic" [ref=f221e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/red-light-for-hair-growth-ZFSC4pGs
+                    - link "Red light for hair growth 9.9K Volume +7500% Growth Red light therapy is a non-invasive treatment that uses red or near-infrared light to stimulate hair growth by increasing blood flow to the scalp and stimulating hair follicles. It is used to treat hair loss conditions like androgenetic alopecia and is considered safe with minimal side effects. This therapy is primarily targeted at individuals experiencing hair thinning or loss, seeking a non-surgical solution to improve hair density and health. Track Topic" [ref=f221e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/red-light-for-hair-growth-ZFSC4pGs
+                      - generic [ref=f221e680]:
+                        - generic [ref=f221e681]:
+                          - generic [ref=f221e683]: Red light for hair growth
+                          - generic [ref=f221e686]:
+                            - generic [ref=f221e687]:
+                              - generic [ref=f221e688]: 9.9K
+                              - generic [ref=f221e689]: Volume
+                            - generic [ref=f221e690]:
+                              - generic [ref=f221e691]: +7500%
+                              - generic [ref=f221e692]: Growth
+                        - generic [ref=f221e696]:
+                          - generic [ref=f221e697]: Red light therapy is a non-invasive treatment that uses red or near-infrared light to stimulate hair growth by increasing blood flow to the scalp and stimulating hair follicles. It is used to treat hair loss conditions like androgenetic alopecia and is considered safe with minimal side effects. This therapy is primarily targeted at individuals experiencing hair thinning or loss, seeking a non-surgical solution to improve hair density and health.
+                          - generic [ref=f221e701]: Track Topic
+                  - link "Exosomes facial 2.4K Volume +5100% Growth Skincare treatment utilizing exosomes derived from stem cells to enhance skin rejuvenation, improve texture, and diminish signs of aging. This facial treatment delivers growth factors and beneficial molecules directly to the skin, setting it apart by promoting cellular regeneration and repair. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health. Track Topic" [ref=f221e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/exosomes-facial-Ku7DksnR
+                    - link "Exosomes facial 2.4K Volume +5100% Growth Skincare treatment utilizing exosomes derived from stem cells to enhance skin rejuvenation, improve texture, and diminish signs of aging. This facial treatment delivers growth factors and beneficial molecules directly to the skin, setting it apart by promoting cellular regeneration and repair. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health. Track Topic" [ref=f221e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/exosomes-facial-Ku7DksnR
+                      - generic [ref=f221e705]:
+                        - generic [ref=f221e706]:
+                          - generic [ref=f221e708]: Exosomes facial
+                          - generic [ref=f221e711]:
+                            - generic [ref=f221e712]:
+                              - generic [ref=f221e713]: 2.4K
+                              - generic [ref=f221e714]: Volume
+                            - generic [ref=f221e715]:
+                              - generic [ref=f221e716]: +5100%
+                              - generic [ref=f221e717]: Growth
+                        - generic [ref=f221e721]:
+                          - generic [ref=f221e722]: Skincare treatment utilizing exosomes derived from stem cells to enhance skin rejuvenation, improve texture, and diminish signs of aging. This facial treatment delivers growth factors and beneficial molecules directly to the skin, setting it apart by promoting cellular regeneration and repair. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health.
+                          - generic [ref=f221e726]: Track Topic
+                  - link "Exosomes for hair growth 1.9K Volume +6600% Growth Exosomes are small extracellular vesicles that are being researched for their potential role in promoting hair growth by stimulating dermal papilla cells and hair follicle stem cells. This process may enhance the hair growth cycle and improve hair density and thickness, offering a novel approach to hair restoration. The primary beneficiaries of this research are individuals experiencing hair thinning or loss, seeking innovative treatments to improve hair health and appearance. Track Topic" [ref=f221e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/exosomes-for-hair-growth-4FzYQq5G
+                    - link "Exosomes for hair growth 1.9K Volume +6600% Growth Exosomes are small extracellular vesicles that are being researched for their potential role in promoting hair growth by stimulating dermal papilla cells and hair follicle stem cells. This process may enhance the hair growth cycle and improve hair density and thickness, offering a novel approach to hair restoration. The primary beneficiaries of this research are individuals experiencing hair thinning or loss, seeking innovative treatments to improve hair health and appearance. Track Topic" [ref=f221e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/exosomes-for-hair-growth-4FzYQq5G
+                      - generic [ref=f221e730]:
+                        - generic [ref=f221e731]:
+                          - generic [ref=f221e733]: Exosomes for hair growth
+                          - generic [ref=f221e736]:
+                            - generic [ref=f221e737]:
+                              - generic [ref=f221e738]: 1.9K
+                              - generic [ref=f221e739]: Volume
+                            - generic [ref=f221e740]:
+                              - generic [ref=f221e741]: +6600%
+                              - generic [ref=f221e742]: Growth
+                        - generic [ref=f221e746]:
+                          - generic [ref=f221e747]: Exosomes are small extracellular vesicles that are being researched for their potential role in promoting hair growth by stimulating dermal papilla cells and hair follicle stem cells. This process may enhance the hair growth cycle and improve hair density and thickness, offering a novel approach to hair restoration. The primary beneficiaries of this research are individuals experiencing hair thinning or loss, seeking innovative treatments to improve hair health and appearance.
+                          - generic [ref=f221e751]: Track Topic
+                  - link "Exosome skincare 2.9K Volume +5800% Growth This skincare approach utilizes exosomes, which are small vesicles that facilitate cell communication, for their regenerative and anti-aging benefits. Exosome skincare is distinguished by its ability to enhance skin texture, elasticity, and hydration, as evidenced by studies showing improved outcomes when combined with treatments like microneedling. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health. Track Topic" [ref=f221e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/exosome-skincare-QLecuNS3
+                    - link "Exosome skincare 2.9K Volume +5800% Growth This skincare approach utilizes exosomes, which are small vesicles that facilitate cell communication, for their regenerative and anti-aging benefits. Exosome skincare is distinguished by its ability to enhance skin texture, elasticity, and hydration, as evidenced by studies showing improved outcomes when combined with treatments like microneedling. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health. Track Topic" [ref=f221e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/exosome-skincare-QLecuNS3
+                      - generic [ref=f221e755]:
+                        - generic [ref=f221e756]:
+                          - generic [ref=f221e758]: Exosome skincare
+                          - generic [ref=f221e761]:
+                            - generic [ref=f221e762]:
+                              - generic [ref=f221e763]: 2.9K
+                              - generic [ref=f221e764]: Volume
+                            - generic [ref=f221e765]:
+                              - generic [ref=f221e766]: +5800%
+                              - generic [ref=f221e767]: Growth
+                        - generic [ref=f221e771]:
+                          - generic [ref=f221e772]: This skincare approach utilizes exosomes, which are small vesicles that facilitate cell communication, for their regenerative and anti-aging benefits. Exosome skincare is distinguished by its ability to enhance skin texture, elasticity, and hydration, as evidenced by studies showing improved outcomes when combined with treatments like microneedling. It is primarily targeted at individuals seeking advanced anti-aging solutions and improved skin health.
+                          - generic [ref=f221e776]: Track Topic
+                  - link "Plated skin science 8.1K Volume +6200% Growth This approach involves skincare treatments utilizing platelet-derived exosomes to rejuvenate skin and hair, aiming to promote a youthful appearance. It differentiates itself by focusing on the use of exosomes, which are small vesicles that can facilitate cell communication and regeneration, potentially offering advanced anti-aging benefits. The target demographic includes individuals seeking innovative and scientifically-backed skincare solutions for anti-aging and skin rejuvenation. Track Topic" [ref=f221e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plated-skin-science-NjBHg5ih
+                    - link "Plated skin science 8.1K Volume +6200% Growth This approach involves skincare treatments utilizing platelet-derived exosomes to rejuvenate skin and hair, aiming to promote a youthful appearance. It differentiates itself by focusing on the use of exosomes, which are small vesicles that can facilitate cell communication and regeneration, potentially offering advanced anti-aging benefits. The target demographic includes individuals seeking innovative and scientifically-backed skincare solutions for anti-aging and skin rejuvenation. Track Topic" [ref=f221e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plated-skin-science-NjBHg5ih
+                      - generic [ref=f221e780]:
+                        - generic [ref=f221e781]:
+                          - generic [ref=f221e783]: Plated skin science
+                          - generic [ref=f221e786]:
+                            - generic [ref=f221e787]:
+                              - generic [ref=f221e788]: 8.1K
+                              - generic [ref=f221e789]: Volume
+                            - generic [ref=f221e790]:
+                              - generic [ref=f221e791]: +6200%
+                              - generic [ref=f221e792]: Growth
+                        - generic [ref=f221e796]:
+                          - generic [ref=f221e797]: This approach involves skincare treatments utilizing platelet-derived exosomes to rejuvenate skin and hair, aiming to promote a youthful appearance. It differentiates itself by focusing on the use of exosomes, which are small vesicles that can facilitate cell communication and regeneration, potentially offering advanced anti-aging benefits. The target demographic includes individuals seeking innovative and scientifically-backed skincare solutions for anti-aging and skin rejuvenation.
+                          - generic [ref=f221e801]: Track Topic
+                  - link "Pdrn cream 40.5K Volume +6900% Growth A skincare product that utilizes Polydeoxyribonucleotide (PDRN) to promote skin healing, enhance collagen production, and improve skin elasticity. PDRN cream is distinguished by its regenerative properties, which aid in repairing damaged skin and providing anti-aging benefits. It is primarily targeted at individuals seeking to rejuvenate their skin, reduce signs of aging, and improve overall skin health. Track Topic" [ref=f221e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pdrn-cream-qeuDSvDS
+                    - link "Pdrn cream 40.5K Volume +6900% Growth A skincare product that utilizes Polydeoxyribonucleotide (PDRN) to promote skin healing, enhance collagen production, and improve skin elasticity. PDRN cream is distinguished by its regenerative properties, which aid in repairing damaged skin and providing anti-aging benefits. It is primarily targeted at individuals seeking to rejuvenate their skin, reduce signs of aging, and improve overall skin health. Track Topic" [ref=f221e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pdrn-cream-qeuDSvDS
+                      - generic [ref=f221e805]:
+                        - generic [ref=f221e806]:
+                          - generic [ref=f221e808]: Pdrn cream
+                          - generic [ref=f221e811]:
+                            - generic [ref=f221e812]:
+                              - generic [ref=f221e813]: 40.5K
+                              - generic [ref=f221e814]: Volume
+                            - generic [ref=f221e815]:
+                              - generic [ref=f221e816]: +6900%
+                              - generic [ref=f221e817]: Growth
+                        - generic [ref=f221e821]:
+                          - generic [ref=f221e822]: A skincare product that utilizes Polydeoxyribonucleotide (PDRN) to promote skin healing, enhance collagen production, and improve skin elasticity. PDRN cream is distinguished by its regenerative properties, which aid in repairing damaged skin and providing anti-aging benefits. It is primarily targeted at individuals seeking to rejuvenate their skin, reduce signs of aging, and improve overall skin health.
+                          - generic [ref=f221e826]: Track Topic
+                  - link "Pdrn toner 2.9K Volume +6400% Growth An anti-aging skincare product designed to reverse signs of aging by smoothing fine lines, softening dryness, and reviving tired skin. Pdrn toner is distinguished by its ability to enhance skin texture and hydration, providing a rejuvenated appearance. It is primarily targeted at individuals seeking to improve skin elasticity and reduce visible signs of aging. Track Topic" [ref=f221e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pdrn-toner-rBqL9YyX
+                    - link "Pdrn toner 2.9K Volume +6400% Growth An anti-aging skincare product designed to reverse signs of aging by smoothing fine lines, softening dryness, and reviving tired skin. Pdrn toner is distinguished by its ability to enhance skin texture and hydration, providing a rejuvenated appearance. It is primarily targeted at individuals seeking to improve skin elasticity and reduce visible signs of aging. Track Topic" [ref=f221e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pdrn-toner-rBqL9YyX
+                      - generic [ref=f221e830]:
+                        - generic [ref=f221e831]:
+                          - generic [ref=f221e833]: Pdrn toner
+                          - generic [ref=f221e836]:
+                            - generic [ref=f221e837]:
+                              - generic [ref=f221e838]: 2.9K
+                              - generic [ref=f221e839]: Volume
+                            - generic [ref=f221e840]:
+                              - generic [ref=f221e841]: +6400%
+                              - generic [ref=f221e842]: Growth
+                        - generic [ref=f221e846]:
+                          - generic [ref=f221e847]: An anti-aging skincare product designed to reverse signs of aging by smoothing fine lines, softening dryness, and reviving tired skin. Pdrn toner is distinguished by its ability to enhance skin texture and hydration, providing a rejuvenated appearance. It is primarily targeted at individuals seeking to improve skin elasticity and reduce visible signs of aging.
+                          - generic [ref=f221e851]: Track Topic
+                  - link "Cherry cola lip gloss 14.8K Volume +4400% Growth This lip gloss is part of a collaborative collection between Glamlite and Coca-Cola, inspired by the flavors of popular beverages. It is designed to provide a sweet, smooth, and attractive finish to the lips, differentiating itself with its unique cherry cola scent and flavor. The product is targeted at makeup enthusiasts and individuals who enjoy novelty beauty items with a nostalgic twist. Track Topic" [ref=f221e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cherry-cola-lip-gloss-spiaTdDG
+                    - link "Cherry cola lip gloss 14.8K Volume +4400% Growth This lip gloss is part of a collaborative collection between Glamlite and Coca-Cola, inspired by the flavors of popular beverages. It is designed to provide a sweet, smooth, and attractive finish to the lips, differentiating itself with its unique cherry cola scent and flavor. The product is targeted at makeup enthusiasts and individuals who enjoy novelty beauty items with a nostalgic twist. Track Topic" [ref=f221e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cherry-cola-lip-gloss-spiaTdDG
+                      - generic [ref=f221e855]:
+                        - generic [ref=f221e856]:
+                          - generic [ref=f221e858]: Cherry cola lip gloss
+                          - generic [ref=f221e861]:
+                            - generic [ref=f221e862]:
+                              - generic [ref=f221e863]: 14.8K
+                              - generic [ref=f221e864]: Volume
+                            - generic [ref=f221e865]:
+                              - generic [ref=f221e866]: +4400%
+                              - generic [ref=f221e867]: Growth
+                        - generic [ref=f221e871]:
+                          - generic [ref=f221e872]: This lip gloss is part of a collaborative collection between Glamlite and Coca-Cola, inspired by the flavors of popular beverages. It is designed to provide a sweet, smooth, and attractive finish to the lips, differentiating itself with its unique cherry cola scent and flavor. The product is targeted at makeup enthusiasts and individuals who enjoy novelty beauty items with a nostalgic twist.
+                          - generic [ref=f221e876]: Track Topic
+                  - link "Propolis lip balm 1K Volume +3300% Growth This moisturizing and soothing lip balm incorporates propolis, honey, and beeswax, known for their antibacterial and anti-inflammatory properties, which aid in healing chapped or cracked lips. It stands out by offering a variety of flavors such as Original, Sweet Honey, Orange Cremesicle, Rosemary Lime, Minty Lemongrass, and Raspberry Thyme, catering to diverse preferences. The product is particularly beneficial for individuals seeking natural remedies for lip care and those who prefer flavored lip balms with healing properties. Track Topic" [ref=f221e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/propolis-lip-balm-wpNA3pjY
+                    - link "Propolis lip balm 1K Volume +3300% Growth This moisturizing and soothing lip balm incorporates propolis, honey, and beeswax, known for their antibacterial and anti-inflammatory properties, which aid in healing chapped or cracked lips. It stands out by offering a variety of flavors such as Original, Sweet Honey, Orange Cremesicle, Rosemary Lime, Minty Lemongrass, and Raspberry Thyme, catering to diverse preferences. The product is particularly beneficial for individuals seeking natural remedies for lip care and those who prefer flavored lip balms with healing properties. Track Topic" [ref=f221e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/propolis-lip-balm-wpNA3pjY
+                      - generic [ref=f221e880]:
+                        - generic [ref=f221e881]:
+                          - generic [ref=f221e883]: Propolis lip balm
+                          - generic [ref=f221e886]:
+                            - generic [ref=f221e887]:
+                              - generic [ref=f221e888]: 1K
+                              - generic [ref=f221e889]: Volume
+                            - generic [ref=f221e890]:
+                              - generic [ref=f221e891]: +3300%
+                              - generic [ref=f221e892]: Growth
+                        - generic [ref=f221e896]:
+                          - generic [ref=f221e897]: This moisturizing and soothing lip balm incorporates propolis, honey, and beeswax, known for their antibacterial and anti-inflammatory properties, which aid in healing chapped or cracked lips. It stands out by offering a variety of flavors such as Original, Sweet Honey, Orange Cremesicle, Rosemary Lime, Minty Lemongrass, and Raspberry Thyme, catering to diverse preferences. The product is particularly beneficial for individuals seeking natural remedies for lip care and those who prefer flavored lip balms with healing properties.
+                          - generic [ref=f221e901]: Track Topic
+                  - link "Peptide lip balm 6.6K Volume +4400% Growth This lip care product is formulated to nourish and moisturize lips, incorporating peptides known for their skin-repairing and anti-aging benefits. It aims to enhance lip appearance by providing a glossy and plump look, often including ingredients like Shea Butter for added hydration. Peptide lip balms are particularly appealing to individuals seeking to improve lip texture and appearance, often targeting those interested in anti-aging skincare solutions. Track Topic" [ref=f221e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/peptide-lip-balm-rwdCr9uz
+                    - link "Peptide lip balm 6.6K Volume +4400% Growth This lip care product is formulated to nourish and moisturize lips, incorporating peptides known for their skin-repairing and anti-aging benefits. It aims to enhance lip appearance by providing a glossy and plump look, often including ingredients like Shea Butter for added hydration. Peptide lip balms are particularly appealing to individuals seeking to improve lip texture and appearance, often targeting those interested in anti-aging skincare solutions. Track Topic" [ref=f221e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/peptide-lip-balm-rwdCr9uz
+                      - generic [ref=f221e905]:
+                        - generic [ref=f221e906]:
+                          - generic [ref=f221e908]: Peptide lip balm
+                          - generic [ref=f221e911]:
+                            - generic [ref=f221e912]:
+                              - generic [ref=f221e913]: 6.6K
+                              - generic [ref=f221e914]: Volume
+                            - generic [ref=f221e915]:
+                              - generic [ref=f221e916]: +4400%
+                              - generic [ref=f221e917]: Growth
+                        - generic [ref=f221e921]:
+                          - generic [ref=f221e922]: This lip care product is formulated to nourish and moisturize lips, incorporating peptides known for their skin-repairing and anti-aging benefits. It aims to enhance lip appearance by providing a glossy and plump look, often including ingredients like Shea Butter for added hydration. Peptide lip balms are particularly appealing to individuals seeking to improve lip texture and appearance, often targeting those interested in anti-aging skincare solutions.
+                          - generic [ref=f221e926]: Track Topic
+                  - link "Scalp microbiome 480 Volume +2500% Growth The community of microorganisms residing on the scalp plays a crucial role in maintaining scalp health and influencing conditions such as dandruff and hair loss. An imbalance in this microbiome can lead to various scalp issues, highlighting its importance in the development of targeted treatments. This topic is particularly relevant to dermatologists, trichologists, and individuals experiencing scalp-related problems who are seeking effective solutions. Track Topic" [ref=f221e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scalp-microbiome-u6RyPE5Z
+                    - link "Scalp microbiome 480 Volume +2500% Growth The community of microorganisms residing on the scalp plays a crucial role in maintaining scalp health and influencing conditions such as dandruff and hair loss. An imbalance in this microbiome can lead to various scalp issues, highlighting its importance in the development of targeted treatments. This topic is particularly relevant to dermatologists, trichologists, and individuals experiencing scalp-related problems who are seeking effective solutions. Track Topic" [ref=f221e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalp-microbiome-u6RyPE5Z
+                      - generic [ref=f221e930]:
+                        - generic [ref=f221e931]:
+                          - generic [ref=f221e933]: Scalp microbiome
+                          - generic [ref=f221e936]:
+                            - generic [ref=f221e937]:
+                              - generic [ref=f221e938]: "480"
+                              - generic [ref=f221e939]: Volume
+                            - generic [ref=f221e940]:
+                              - generic [ref=f221e941]: +2500%
+                              - generic [ref=f221e942]: Growth
+                        - generic [ref=f221e946]:
+                          - generic [ref=f221e947]: The community of microorganisms residing on the scalp plays a crucial role in maintaining scalp health and influencing conditions such as dandruff and hair loss. An imbalance in this microbiome can lead to various scalp issues, highlighting its importance in the development of targeted treatments. This topic is particularly relevant to dermatologists, trichologists, and individuals experiencing scalp-related problems who are seeking effective solutions.
+                          - generic [ref=f221e951]: Track Topic
+                  - link "Hyaluronic acid scalp serum 480 Volume +2700% Growth A hair care product formulated to hydrate the scalp and hair, utilizing hyaluronic acid to seal the cuticle and lock in moisture. This serum helps reduce frizz and promotes overall hair health by addressing scalp dryness, distinguishing itself by its ability to enhance moisture retention. It is particularly beneficial for individuals experiencing dry scalp or frizzy hair, seeking to improve hair texture and health. Track Topic" [ref=f221e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hyaluronic-acid-scalp-serum-6qYyDWmx
+                    - link "Hyaluronic acid scalp serum 480 Volume +2700% Growth A hair care product formulated to hydrate the scalp and hair, utilizing hyaluronic acid to seal the cuticle and lock in moisture. This serum helps reduce frizz and promotes overall hair health by addressing scalp dryness, distinguishing itself by its ability to enhance moisture retention. It is particularly beneficial for individuals experiencing dry scalp or frizzy hair, seeking to improve hair texture and health. Track Topic" [ref=f221e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hyaluronic-acid-scalp-serum-6qYyDWmx
+                      - generic [ref=f221e955]:
+                        - generic [ref=f221e956]:
+                          - generic [ref=f221e958]: Hyaluronic acid scalp serum
+                          - generic [ref=f221e961]:
+                            - generic [ref=f221e962]:
+                              - generic [ref=f221e963]: "480"
+                              - generic [ref=f221e964]: Volume
+                            - generic [ref=f221e965]:
+                              - generic [ref=f221e966]: +2700%
+                              - generic [ref=f221e967]: Growth
+                        - generic [ref=f221e971]:
+                          - generic [ref=f221e972]: A hair care product formulated to hydrate the scalp and hair, utilizing hyaluronic acid to seal the cuticle and lock in moisture. This serum helps reduce frizz and promotes overall hair health by addressing scalp dryness, distinguishing itself by its ability to enhance moisture retention. It is particularly beneficial for individuals experiencing dry scalp or frizzy hair, seeking to improve hair texture and health.
+                          - generic [ref=f221e976]: Track Topic
+                  - link "Silicone face tape 1.6K Volume +2400% Growth Beauty product used to temporarily lift and tighten the skin, often for cosmetic purposes. It is typically used to create a more youthful appearance by smoothing out wrinkles and fine lines, and can be hidden under makeup or hair. The tape is popular for special occasions or photo shoots where a temporary lift is desired. Track Topic" [ref=f221e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/silicone-face-tape-NyAysPxA
+                    - link "Silicone face tape 1.6K Volume +2400% Growth Beauty product used to temporarily lift and tighten the skin, often for cosmetic purposes. It is typically used to create a more youthful appearance by smoothing out wrinkles and fine lines, and can be hidden under makeup or hair. The tape is popular for special occasions or photo shoots where a temporary lift is desired. Track Topic" [ref=f221e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/silicone-face-tape-NyAysPxA
+                      - generic [ref=f221e980]:
+                        - generic [ref=f221e981]:
+                          - generic [ref=f221e983]: Silicone face tape
+                          - generic [ref=f221e986]:
+                            - generic [ref=f221e987]:
+                              - generic [ref=f221e988]: 1.6K
+                              - generic [ref=f221e989]: Volume
+                            - generic [ref=f221e990]:
+                              - generic [ref=f221e991]: +2400%
+                              - generic [ref=f221e992]: Growth
+                        - generic [ref=f221e996]:
+                          - generic [ref=f221e997]: Beauty product used to temporarily lift and tighten the skin, often for cosmetic purposes. It is typically used to create a more youthful appearance by smoothing out wrinkles and fine lines, and can be hidden under makeup or hair. The tape is popular for special occasions or photo shoots where a temporary lift is desired.
+                          - generic [ref=f221e1001]: Track Topic
+                - generic [ref=f221e1003]:
+                  - generic [ref=f221e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f221e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/beauty-regular-topics-by-discovered-date?page=2&brands=false
+                  - link "3" [ref=f221e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/beauty-regular-topics-by-discovered-date?page=3&brands=false
+                  - link [ref=f221e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/beauty-regular-topics-by-discovered-date?page=2&brands=false
+                    - img [ref=f221e1008]
+              - contentinfo [ref=f221e1010]:
+                - paragraph [ref=f221e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f220e39]:
+          - list "유용한 링크" [ref=f220e41]:
+            - listitem [ref=f220e42]:
+              - link "쿠키 설정" [ref=f220e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f220e44]:
+              - link "법률 정보" [ref=f220e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f220e46]:
+              - link "문의하기" [ref=f220e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f220e48] [cursor=pointer]
+        - contentinfo [ref=f220e53]:
+          - generic [ref=f220e54]:
+            - generic [ref=f220e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f220e56]
+              - paragraph [ref=f220e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f220e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f220e59]:
+              - generic [ref=f220e60]:
+                - paragraph [ref=f220e61]: Semrush
+                - list [ref=f220e62]:
+                  - listitem [ref=f220e63]:
+                    - link "Semrush One" [ref=f220e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f220e65]:
+                    - link "기능" [ref=f220e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f220e67]:
+                    - link "가격" [ref=f220e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f220e69]:
+                    - link "Semrush 비교" [ref=f220e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f220e71]:
+                    - link "성공사례" [ref=f220e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f220e73]:
+                    - link "통계 자료 및 수치" [ref=f220e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f220e75]:
+                    - link "제휴 프로그램" [ref=f220e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f220e77]:
+                - paragraph [ref=f220e78]: 추가 도구
+                - list [ref=f220e79]:
+                  - listitem [ref=f220e80]:
+                    - link "엔터프라이즈 SEO" [ref=f220e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e82]:
+                    - link "엔터프라이즈 AIO" [ref=f220e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f220e84]:
+                    - link "엔터프라이즈 SI" [ref=f220e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f220e86]:
+                    - link "Insights24" [ref=f220e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e88]:
+                    - link "Mfour" [ref=f220e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e90]:
+                    - link "App Center" [ref=f220e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e92]:
+                    - link "상위 웹사이트" [ref=f220e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e94]:
+                    - link "무료 도구" [ref=f220e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e96]:
+                    - link "Sensor" [ref=f220e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f220e98]:
+                - paragraph [ref=f220e99]: 회사
+                - list [ref=f220e100]:
+                  - listitem [ref=f220e101]:
+                    - link "회사 정보" [ref=f220e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f220e103]:
+                    - link "뉴스" [ref=f220e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f220e105]:
+                    - link "지원 가능 직무" [ref=f220e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f220e107]:
+                    - link "파트너" [ref=f220e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f220e109]:
+                    - link "Semrush Select" [ref=f220e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f220e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f220e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f220e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f220e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f220e115]:
+                    - link "문의하기" [ref=f220e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f220e117]:
+                - generic [ref=f220e118]:
+                  - paragraph [ref=f220e119]: 지원
+                  - list [ref=f220e120]:
+                    - listitem [ref=f220e121]:
+                      - link "지식 베이스" [ref=f220e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f220e123]:
+                      - link "아카데미" [ref=f220e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f220e125]:
+                      - link "Semrush API" [ref=f220e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f220e127]:
+                  - paragraph [ref=f220e128]: 업계 뉴스
+                  - list [ref=f220e129]:
+                    - listitem [ref=f220e130]:
+                      - link "Semrush 블로그" [ref=f220e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f220e132]:
+                      - link "웨비나" [ref=f220e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f220e134]:
+                      - link "앰배서더 프로그램" [ref=f220e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f220e136]:
+              - list [ref=f220e137]:
+                - listitem [ref=f220e138]:
+                  - link "Semrush linkedin" [ref=f220e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f220e140]:
+                  - link "Semrush instagram" [ref=f220e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f220e142]:
+                  - link "Semrush tiktok" [ref=f220e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f220e144]:
+                  - link "Semrush youtube" [ref=f220e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f220e146]:
+                  - link "Semrush facebook" [ref=f220e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f220e148]:
+                  - link "Semrush twitter" [ref=f220e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f220e150]:
+                - link "Adobe" [ref=f220e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f220e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f220e154]:
+              - listitem [ref=f220e155]:
+                - link "개인정보처리방침" [ref=f220e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f220e157]:
+                - link "서비스 약관" [ref=f220e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f220e159]:
+                - link "쿠키 설정" [ref=f220e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f220e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f220e164]:
+    
+  - button "Open Intercom Messenger" [ref=f220e165] [cursor=pointer]:
+    - img [ref=f220e167]
+    - generic:
+      - img

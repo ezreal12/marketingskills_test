@@ -1,0 +1,337 @@
+- generic [ref=f1768e1]:
+  - generic [ref=f1768e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1768e4]
+    - generic [ref=f1768e5]:
+      - main [ref=f1768e6]:
+        - generic [ref=f1768e8]:
+          - generic [ref=f1768e10]:
+            - generic [ref=f1768e11]:
+              - link "Go to Semrush home" [ref=f1768e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1768e13]
+              - navigation [ref=f1768e15]:
+                - link "My apps" [ref=f1768e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1768e18]: My apps
+                - link "Store" [ref=f1768e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1768e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1768e22]:
+              - link "Exploding Topics" [ref=f1768e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1768e25]: Exploding Topics
+            - generic [ref=f1768e26]:
+              - link "User manual" [ref=f1768e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1768e28]:
+                  - img
+                  - generic [ref=f1768e29]: User manual
+              - button "Send feedback" [ref=f1768e30] [cursor=pointer]:
+                - generic [ref=f1768e31]:
+                  - img
+                  - generic [ref=f1768e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1768e33] [cursor=pointer]:
+                - img [ref=f1768e35]
+          - iframe [active] [ref=f1768e38]:
+            - generic [ref=f1769e2631]:
+              - generic [ref=f1769e2632]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1769e2633]:
+                  - link [ref=f1769e2634] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1769e2635]
+                  - link "Dashboard" [ref=f1769e2653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1769e2655]
+                    - generic [ref=f1769e2659]: Dashboard
+                  - link "Trend Tracking" [ref=f1769e2660] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1769e2662]
+                    - generic [ref=f1769e2670]: Trend Tracking
+                  - link "Trends Database" [ref=f1769e2671] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1769e2673]
+                    - generic [ref=f1769e2678]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1769e2679] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1769e2681]
+                    - generic [ref=f1769e2685]: TikTok Insights
+                    - generic [ref=f1769e2686]: BETA
+                  - link "Trend Analysis" [ref=f1769e2687] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1769e2689]
+                    - generic [ref=f1769e2693]: Trend Analysis
+                  - link "Trending Startups" [ref=f1769e2694] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1769e2696]
+                    - generic [ref=f1769e2699]: Trending Startups
+                  - link "Trending Products" [ref=f1769e2700] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1769e2702]
+                    - generic [ref=f1769e2709]: Trending Products
+                  - link "Meta Trends" [ref=f1769e2710] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1769e2712]
+                    - generic [ref=f1769e2716]: Meta Trends
+                    - img [ref=f1769e2717]
+                  - link "Reports Library" [ref=f1769e2719] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1769e2721]
+                    - generic [ref=f1769e2728]: Reports Library
+                  - link "API Access" [ref=f1769e2729] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1769e2731]
+                    - generic [ref=f1769e2735]: API Access
+              - generic [ref=f1769e2736]:
+                - generic [ref=f1769e2737]:
+                  - link "All Meta Trends" [ref=f1769e2738] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                  - generic [ref=f1769e2739]: /
+                  - generic [ref=f1769e2740]: Holiday Tech Gifts
+                - generic [ref=f1769e2741]:
+                  - text: Holiday Tech Gifts
+                  - generic [ref=f1769e2742]:
+                    - generic [ref=f1769e2747]:
+                      - generic [ref=f1769e2748]: Inner Ring
+                      - img [ref=f1769e2750]
+                    - generic [ref=f1769e2753]:
+                      - generic [ref=f1769e2754]: Outer Ring
+                      - img [ref=f1769e2756]
+                - generic [ref=f1769e2758]:
+                  - generic [ref=f1769e2759]:
+                    - generic [ref=f1769e2760]:
+                      - generic [ref=f1769e2762]: Background & Analysis
+                      - generic [ref=f1769e2763]:
+                        - paragraph [ref=f1769e2764]: Global holiday tech spending reached $142 billion, up 7.5% year-over-year. Smart home devices—such as video doorbells, robot vacuums, and connected lighting—saw a 14% sales increase, driven by rising home automation interest. Wearables, especially smartwatches and fitness trackers, remained top sellers, with Apple, Garmin, and Whoop leading category growth.
+                        - paragraph [ref=f1769e2765]: Notably, AI-powered gadgets—like smart assistants and translation earbuds—experienced a 28% uptick, indicating rising consumer comfort with emerging tech. Gifting trends are also increasingly influenced by sustainability, with brands offering energy-efficient tech and recycled packaging seeing higher conversion rates.
+                        - paragraph [ref=f1769e2766]: Gen Z and Millennials are the largest drivers of this trend, favoring multifunctional and health-centric devices. As holiday shoppers seek out practical yet cutting-edge presents, tech gifts are cementing their place as seasonal staples across global markets.
+                      - button "Read More" [ref=f1769e2767] [cursor=pointer]:
+                        - generic [ref=f1769e2768]: Read More
+                        - img [ref=f1769e2770]
+                    - generic [ref=f1769e2773]:
+                      - generic [ref=f1769e2775]: Related Meta Trends
+                      - generic [ref=f1769e2776]:
+                        - generic [ref=f1769e2777]:
+                          - link "AI in Education" [ref=f1769e2778] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-enhanced-learning
+                            - heading "AI in Education" [level=4] [ref=f1769e2779]
+                          - link "View Trend" [ref=f1769e2780] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/ai-enhanced-learning
+                            - generic [ref=f1769e2781]: View Trend
+                            - img [ref=f1769e2782]
+                        - generic [ref=f1769e2784]:
+                          - link "Men's Essentials" [ref=f1769e2785] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mens-essentials
+                            - heading "Men's Essentials" [level=4] [ref=f1769e2786]
+                          - link "View Trend" [ref=f1769e2787] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/mens-essentials
+                            - generic [ref=f1769e2788]: View Trend
+                            - img [ref=f1769e2789]
+                        - generic [ref=f1769e2791]:
+                          - link "Portable Everything" [ref=f1769e2792] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Portable-Everything
+                            - heading "Portable Everything" [level=4] [ref=f1769e2793]
+                          - link "View Trend" [ref=f1769e2794] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/Portable-Everything
+                            - generic [ref=f1769e2795]: View Trend
+                            - img [ref=f1769e2796]
+                        - generic [ref=f1769e2798]:
+                          - link "Remote Work Tech" [ref=f1769e2799] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/remote-work-tech
+                            - heading "Remote Work Tech" [level=4] [ref=f1769e2800]
+                          - link "View Trend" [ref=f1769e2801] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/remote-work-tech
+                            - generic [ref=f1769e2802]: View Trend
+                            - img [ref=f1769e2803]
+                  - generic [ref=f1769e2807]:
+                    - img
+                    - generic [ref=f1769e2808]:
+                      - generic [ref=f1769e2809]: Holiday Tech Gifts
+                      - generic [ref=f1769e2810]:
+                        - generic [ref=f1769e2812] [cursor=pointer]: AI Shoes
+                        - generic [ref=f1769e2814] [cursor=pointer]: AI Pet camera
+                        - generic [ref=f1769e2816] [cursor=pointer]: 5.4 Earphones
+                        - generic [ref=f1769e2818] [cursor=pointer]: AI Mini PC
+                        - generic [ref=f1769e2820] [cursor=pointer]: AI Air Purifier
+                        - generic [ref=f1769e2822] [cursor=pointer]: Viwoods
+                        - generic [ref=f1769e2824] [cursor=pointer]: Ai thermostat
+                        - generic [ref=f1769e2826] [cursor=pointer]: AI Translator Headphones
+                      - generic [ref=f1769e2827]:
+                        - generic [ref=f1769e2829] [cursor=pointer]: Plaud Note
+                        - generic [ref=f1769e2831] [cursor=pointer]: AI dishwasher
+                        - generic [ref=f1769e2833] [cursor=pointer]: AI earbuds
+                        - generic [ref=f1769e2835] [cursor=pointer]: Smartphone camera grip
+                        - generic [ref=f1769e2837] [cursor=pointer]: Feno toothbrush
+                        - generic [ref=f1769e2839] [cursor=pointer]: Rfid pet feeder
+              - contentinfo [ref=f1769e2840]:
+                - paragraph [ref=f1769e2841]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1768e39]:
+          - list "유용한 링크" [ref=f1768e41]:
+            - listitem [ref=f1768e42]:
+              - link "쿠키 설정" [ref=f1768e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1768e44]:
+              - link "법률 정보" [ref=f1768e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1768e46]:
+              - link "문의하기" [ref=f1768e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1768e48] [cursor=pointer]
+        - contentinfo [ref=f1768e53]:
+          - generic [ref=f1768e54]:
+            - generic [ref=f1768e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1768e56]
+              - paragraph [ref=f1768e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1768e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1768e59]:
+              - generic [ref=f1768e60]:
+                - paragraph [ref=f1768e61]: Semrush
+                - list [ref=f1768e62]:
+                  - listitem [ref=f1768e63]:
+                    - link "Semrush One" [ref=f1768e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1768e65]:
+                    - link "기능" [ref=f1768e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1768e67]:
+                    - link "가격" [ref=f1768e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1768e69]:
+                    - link "Semrush 비교" [ref=f1768e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1768e71]:
+                    - link "성공사례" [ref=f1768e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1768e73]:
+                    - link "통계 자료 및 수치" [ref=f1768e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1768e75]:
+                    - link "제휴 프로그램" [ref=f1768e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1768e77]:
+                - paragraph [ref=f1768e78]: 추가 도구
+                - list [ref=f1768e79]:
+                  - listitem [ref=f1768e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1768e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1768e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1768e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1768e84]:
+                    - link "엔터프라이즈 SI" [ref=f1768e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1768e86]:
+                    - link "Insights24" [ref=f1768e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1768e88]:
+                    - link "Mfour" [ref=f1768e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1768e90]:
+                    - link "App Center" [ref=f1768e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1768e92]:
+                    - link "상위 웹사이트" [ref=f1768e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1768e94]:
+                    - link "무료 도구" [ref=f1768e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1768e96]:
+                    - link "Sensor" [ref=f1768e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1768e98]:
+                - paragraph [ref=f1768e99]: 회사
+                - list [ref=f1768e100]:
+                  - listitem [ref=f1768e101]:
+                    - link "회사 정보" [ref=f1768e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1768e103]:
+                    - link "뉴스" [ref=f1768e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1768e105]:
+                    - link "지원 가능 직무" [ref=f1768e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1768e107]:
+                    - link "파트너" [ref=f1768e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1768e109]:
+                    - link "Semrush Select" [ref=f1768e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1768e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1768e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1768e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1768e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1768e115]:
+                    - link "문의하기" [ref=f1768e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1768e117]:
+                - generic [ref=f1768e118]:
+                  - paragraph [ref=f1768e119]: 지원
+                  - list [ref=f1768e120]:
+                    - listitem [ref=f1768e121]:
+                      - link "지식 베이스" [ref=f1768e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1768e123]:
+                      - link "아카데미" [ref=f1768e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1768e125]:
+                      - link "Semrush API" [ref=f1768e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1768e127]:
+                  - paragraph [ref=f1768e128]: 업계 뉴스
+                  - list [ref=f1768e129]:
+                    - listitem [ref=f1768e130]:
+                      - link "Semrush 블로그" [ref=f1768e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1768e132]:
+                      - link "웨비나" [ref=f1768e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1768e134]:
+                      - link "앰배서더 프로그램" [ref=f1768e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1768e136]:
+              - list [ref=f1768e137]:
+                - listitem [ref=f1768e138]:
+                  - link "Semrush linkedin" [ref=f1768e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1768e140]:
+                  - link "Semrush instagram" [ref=f1768e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1768e142]:
+                  - link "Semrush tiktok" [ref=f1768e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1768e144]:
+                  - link "Semrush youtube" [ref=f1768e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1768e146]:
+                  - link "Semrush facebook" [ref=f1768e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1768e148]:
+                  - link "Semrush twitter" [ref=f1768e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1768e150]:
+                - link "Adobe" [ref=f1768e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1768e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1768e154]:
+              - listitem [ref=f1768e155]:
+                - link "개인정보처리방침" [ref=f1768e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1768e157]:
+                - link "서비스 약관" [ref=f1768e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1768e159]:
+                - link "쿠키 설정" [ref=f1768e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1768e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1768e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1768e165] [cursor=pointer]:
+    - img [ref=f1768e167]
+    - generic:
+      - img
