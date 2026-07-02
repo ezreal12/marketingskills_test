@@ -2,7 +2,7 @@
 name: exploding-topics
 description: When the user wants to research exploding trends, discover trending startups or products, analyze TikTok-driven categories, explore meta trend narratives, or read weekly trend reports using the Exploding Topics Pro app. Use when the user mentions "exploding topics," "trending topics," "ET Pro," "trend database," "trending startups," "trending products," "TikTok insights," "meta trends," "trend reports," or wants to explore what's growing in search volume. All interactions use the authenticated Pro app at https://ko.semrush.com/app/exploding-topics/pro/ via Playwright MCP. Never use the public marketing site explodingtopics.com.
 metadata:
-  version: 2.1.0
+  version: 2.2.0
 ---
 
 # Exploding Topics Pro App
@@ -117,6 +117,8 @@ Replace binary ✅/⚠️/❌ with a **weighted score** so candidates are ranked
 Before deep-diving, run the **black-swan gate** — ANY hit = auto-reject (details in `opportunity-evaluation.md` §5):
 
 1. ≥70% revenue on one platform · 2. overlaps a Big-Tech roadmap (about to be bundled free) · 3. on the EU AI Act prohibited list · 4. margin ≤0 if the dependency API raises prices · 5. depends on an AI model at risk of deprecation.
+
+**A hit only auto-rejects if it covers the whole addressable segment.** A partial/segment-limited overlap (e.g. only the enterprise slice, not the developer slice) is a caution folded into the score, not an auto-reject — see `opportunity-evaluation.md` §5A "Partial vs. full hit."
 
 Then score **API-dependency**, **regulatory class** (most indie SaaS = minimal; hiring/credit/health/insurance = high), and **defensibility** (Motte-and-Bailey — "code is no longer a moat"; can a real moat be stacked after entry?).
 

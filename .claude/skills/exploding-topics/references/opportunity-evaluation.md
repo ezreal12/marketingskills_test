@@ -149,6 +149,8 @@ Lives beside the workflow, not inside it · vague ICP · 7 channels at once · $
 4. **Margin goes ≤0 if the dependency API raises prices**
 5. **The AI model it depends on risks deprecation**
 
+**Partial vs. full hit (added, IMPORTANT) — this distinction cost multiple verification rounds to discover ad hoc in a past session; codify it up front instead of rediscovering it each time.** A hit is only a true auto-reject when it applies to the ENTIRE addressable segment with no carve-out. If the overlap only touches a subset — e.g. a Big-Tech roadmap overlap hits only the enterprise/consumer-companion slice of the audience while the developer/regulated-industry slice is insulated — classify it as a **partial hit**, not an auto-reject: fold it into the ADD/SUBTRACT score as a caution instead. Document explicitly which customer segment is exposed vs. insulated, with evidence (not just asserted). Applying the gate at the whole-candidate level when the actual hit is segment-limited is itself a scoring error — the binary framing of "ANY hit" must not be allowed to collapse this distinction. The same principle applies one level up, at the audience-selection stage (CLAUDE.md Rule 6-3 Method D): a funded competitor kills the specific product angle it occupies, not the whole audience — check whether an unoccupied angle remains before discarding the audience entirely.
+
 ### 5B. API-dependency score
 Full reliance on one OpenAI/Anthropic API = high risk. Real events: OpenAI 11 incidents in 28 days (2026-01); Assistants v1 shutdown (2024-12); Sora shutdown (2026-04). Mitigate with a multi-model abstraction layer + proprietary data pipeline. Compound SLA: two 99.9% dependencies chain to 99.8% (~17.5 hrs/yr downtime); p99 agent-loop cost can be 80× the median.
 
