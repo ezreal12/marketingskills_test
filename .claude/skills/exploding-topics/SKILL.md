@@ -2,7 +2,7 @@
 name: exploding-topics
 description: When the user wants to research exploding trends, discover trending startups or products, analyze TikTok-driven categories, explore meta trend narratives, or read weekly trend reports using the Exploding Topics Pro app. Use when the user mentions "exploding topics," "trending topics," "ET Pro," "trend database," "trending startups," "trending products," "TikTok insights," "meta trends," "trend reports," or wants to explore what's growing in search volume. All interactions use the authenticated Pro app at https://ko.semrush.com/app/exploding-topics/pro/ via Playwright MCP. Never use the public marketing site explodingtopics.com.
 metadata:
-  version: 2.0.0
+  version: 2.1.0
 ---
 
 # Exploding Topics Pro App
@@ -50,6 +50,8 @@ Run **both passes** on every category — one pass alone = incomplete:
 | **B — Opportunity hunt** | Discovered Date / Lowest Volume | regular | Low | non-brands | Empty slots → **where TO go** |
 
 **✅ opportunities live in Pass B** — the zone the last scan never opened. Also sweep **Meta Trends** (all sections, not just AI) and feed each sub-trend chip into the candidate list.
+
+**Warning alone is not enough.** A mechanical Stage 1 Triage cut on Growth/Speed/Forecast naturally re-skews the survivor pool back toward Pass A even when candidates were sourced from Pass B rows — impressive momentum is exactly what Pass A has and Pass B by definition lacks. Don't auto-kill a Pass B candidate merely for having unglamorous growth numbers. If a full session's worth of candidates ends up dominated by Pass A-flavored picks despite this warning, that's a signal the funnel silently reverted, not that Pass B was empty — enforce a hard floor (e.g. require a minimum share of Stage 1 survivors, such as ≥40%, to trace back to Pass B rows) rather than relying on the warning to self-correct.
 
 ## Section 2 — Trap Alerts: do not be fooled
 
@@ -117,6 +119,8 @@ Before deep-diving, run the **black-swan gate** — ANY hit = auto-reject (detai
 1. ≥70% revenue on one platform · 2. overlaps a Big-Tech roadmap (about to be bundled free) · 3. on the EU AI Act prohibited list · 4. margin ≤0 if the dependency API raises prices · 5. depends on an AI model at risk of deprecation.
 
 Then score **API-dependency**, **regulatory class** (most indie SaaS = minimal; hiring/credit/health/insurance = high), and **defensibility** (Motte-and-Bailey — "code is no longer a moat"; can a real moat be stacked after entry?).
+
+**Run this gate before Stage 2, not after.** The funding check (Trending Startups, ≥$10M raised by an existing player) and the Big-Tech-roadmap check are both cheap (a few minutes via Trending Startups + a WebSearch) and are exactly what this gate is for. Deferring them to Stage 3 means paying the full cost of Stage 2 Mid-dive on a candidate that was killable from the start — treat this as a 5-minute pre-Stage-2 checkpoint, not a Stage 3 formality.
 
 ## Section 7 — Demand Cross-Check: verify real demand OUTSIDE ET
 
