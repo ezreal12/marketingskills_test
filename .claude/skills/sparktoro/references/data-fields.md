@@ -45,11 +45,10 @@ Example values are real data from the "Purpose-driven job seekers valuing equity
 | Est. Market Value | range with M/B suffix | $6.2-$7.8B |
 | Methodology | cited paragraph | "Base population from LinkedIn Workforce Insights (US professionals open to new opportunities), filtered by 76% who value purpose-driven work per Deloitte Global Human Capital Trends; market value from IBISWorld Online Employment Services revenue." |
 
-### AI Insights Summary
-- Toggle button: "View insights" / "Hide insights".
-- Each insight card has three labeled blocks: **Finding** · **Why it matters** · **Action** (key entities bolded, e.g. "idealist.org (affinity 92)").
-- Carousel (multiple insights, pagination dots).
-- Footer: "AI-generated insights derived from your real audience data".
+### AI Insights Summary — ⛔ excluded
+Toggle button "View insights" exists on Overview but is excluded from this skill: SparkToro's own
+footer text labels it "AI-generated insights derived from your real audience data". Don't open it,
+cite it, or use it. See SKILL.md "Excluded Data".
 
 ### Preview widgets (each links to its full sub-page)
 Gender · Age Range Distribution · Social Networks (bar) · Search & AI Tools (bar) · Websites (table) + "And here are a few hidden gems" · YouTube Channels · Podcasts · Highest Affinity Keywords · AI Prompt Topics · Social Accounts · SubReddits. Plus a "Use This Data To Take Action" CTA card.
@@ -80,6 +79,8 @@ All four chart pages have an **"Export Demographic Data"** button. Chart geometr
 | Age Range Distribution | bar (18-25/26-35/36-50/51-65/66+) | 20.6% / 40.6% / 29% / 8.3% / 1.4% |
 
 ### Bio/Profile Terms — "Bio Keywords" (/bio-keywords)
+*(Playwright only — the `get_bio_keywords` MCP tool is excluded; read this page directly. See SKILL.md.)*
+
 Table of terms appearing in audience social bios. Buttons: `Add to List`, `Export .csv`, `Select All` checkbox.
 
 | Column | Format | Example | Tooltip (verbatim) |
@@ -159,6 +160,8 @@ Top: bar chart (subscribers + affinity). Buttons: `Chart Customizations` · `Add
 | Last Video | date "Mon D, 'YY" | May 29, '26 | — |
 
 ### Podcasts (/podcasts)
+*(Playwright only — the `get_podcasts` MCP tool is excluded; read this page directly. See SKILL.md.)*
+
 Top: bar chart "Audience Affinity (highest to lowest)" + Reviews. Buttons: `Chart Customizations` · `Add to List` · `Export .csv`.
 | Column | Format | Example |
 |---|---|---|
@@ -172,18 +175,16 @@ Top: bar chart "Audience Affinity (highest to lowest)" + Reviews. Buttons: `Char
 ## Keywords & Prompts
 
 ### Keywords (/keywords)
+*(Playwright only — the `get_search_keywords` MCP tool is excluded and doesn't return real Volume/CPC anyway. See SKILL.md.)*
+
 Top: bar chart (search volume by keyword, ordered by affinity). Buttons: `Add to List` · `Export .csv` · `Intro Video` · `Chart Customizations`. Same 4 columns + tooltips as Bio Keywords (Affinity / Volume / CPC / Volume History), plus 6 per-keyword search links.
 Example: "impactful careers" — Affinity 100/100, Volume 30/month, CPC $3.33.
 
-### AI Prompt Topics (/prompts)
-Buttons: `Add to List` · `Export .csv`. Topics audiences explore in AI tools (each topic shows Google-AI + SparkToro icons).
-| Column | Format | Example |
-|---|---|---|
-| Topic | text | Nonprofit Career Opportunities |
-| Affinity | X/100 | 98/100 |
-| Example Prompts | button → modal | — |
-
-**Example Prompts modal**: title = topic + "Examples of prompts around this topic users are likely to use in AI tools"; a numbered list of 5 real example prompts (each clickable); footer buttons `Copy All` · `Export .csv`. (Example prompt 1: "What are some key skills and qualifications that employers look for in candidates seeking nonprofit career opportunities, and how can I effectively develop these skills?")
+### AI Prompt Topics (/prompts) — ⛔ excluded
+Excluded from this skill (see SKILL.md "Excluded Data"): SparkToro's own methodology feeds real
+search keywords into an AI and asks it to generate "likely" prompts — these are not prompts anyone
+was observed typing. Kept here only as a factual record that the page exists in the app; do not
+read, cite, or act on it.
 
 ---
 

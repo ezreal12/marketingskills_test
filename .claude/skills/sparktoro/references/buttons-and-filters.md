@@ -80,8 +80,8 @@ Opens a menu listing `Create New` plus any existing lists. (With no lists yet, o
 ### Websites: `Compare Affinity to:` selector
 A month button (e.g. "Mar 2026") sets the baseline for the "Change in Affinity from {YYYY-MM}" column and the affinity line chart comparison.
 
-### `Example Prompts` modal (AI Prompt Topics)
-Per-topic button → modal: topic title + "Examples of prompts around this topic users are likely to use in AI tools" + 5 numbered example prompts (clickable) + `Copy All` · `Export .csv` · `Close`.
+(The AI Prompt Topics page and its "Example Prompts" modal exist in the app but are excluded from
+this skill — see SKILL.md "Excluded Data".)
 
 ---
 

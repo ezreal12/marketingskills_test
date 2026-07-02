@@ -65,8 +65,8 @@ A report lives at `/product/report/{reportId}/{section}`. Example reportId: `707
 /product/report/{id}/podcasts
 
 # Keywords & Prompts
-/product/report/{id}/prompts                     ← "AI Prompt Topics"
-/product/report/{id}/keywords
+/product/report/{id}/prompts                     ← "AI Prompt Topics" (⛔ excluded, see SKILL.md)
+/product/report/{id}/keywords                     ← Playwright only (get_search_keywords MCP tool excluded)
 
 # Social Accounts
 /product/report/{id}/social                      ← "All Accounts"

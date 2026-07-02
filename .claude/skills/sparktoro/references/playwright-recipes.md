@@ -32,18 +32,17 @@ If `browser_navigate` errors with "Browser is already in use … profile", a sta
 1. browser_navigate("…/product/report/{id}/overview")
 2. browser_wait_for(time=3)              # widgets stream in
 3. browser_snapshot(filename="overview.md")
-   → TAM card, AI Insights, preview widgets (each links to its sub-page)
-4. To expand AI Insights:
-   browser_click(<"View insights" ref>) → browser_snapshot(filename="ai-insights.md")
-   → each card = Finding / Why it matters / Action
-5. Walk every sub-page by URL (see site-map.md), snapshotting each:
+   → TAM card, preview widgets (each links to its sub-page).
+   Do NOT click "View insights" — the AI Insights Summary is excluded, see SKILL.md.
+4. Walk every sub-page by URL (see site-map.md), snapshotting each:
    demographics/geography, demographics/gender-age, bio-keywords,
    demographics/employment, demographics/education,
    networks, ai, productivity, entertainment, lifestyle, finance, sports, ecommerce,
    websites, websites-gems, press, websites-broad,
-   youtube, podcasts, keywords, prompts,
+   youtube, podcasts, keywords,
    social, social-gems, reddit/subreddits
 ```
+Skip `/prompts` (AI Prompt Topics) — excluded, see SKILL.md.
 
 Sub-tab dropdowns: the Demographics/Platforms/Websites/YouTube/Keywords/Social tab labels are buttons that reveal a sub-menu of links. Click the tab label, then `browser_snapshot(target=<that listitem ref>)` to read the sub-page URLs — or just navigate directly by URL.
 
@@ -116,20 +115,7 @@ There are no category dropdowns inside report tables — refinement is by **sort
 
 ---
 
-## Recipe 7: AI Prompt Topics → example prompts
-
-```
-1. browser_navigate("…/report/{id}/prompts")
-2. browser_snapshot(filename="prompts.md")  → Topic · Affinity · "Example Prompts"
-3. browser_click(<"Example Prompts" ref on a topic>)
-4. browser_snapshot(filename="example-prompts.md")
-   → 5 numbered real example prompts + Copy All / Export .csv
-5. Close, repeat per topic of interest.
-```
-
----
-
-## Recipe 8: Run a Take Action (spends a credit)
+## Recipe 7: Run a Take Action (spends a credit)
 
 ⚠️ Generating spends 1 free-action credit. Opening the form does NOT.
 ```
@@ -145,7 +131,7 @@ There are no category dropdowns inside report tables — refinement is by **sort
 
 ---
 
-## Recipe 9: Build a List
+## Recipe 8: Build a List
 
 ```
 1. browser_navigate("…/product/lists")
@@ -158,7 +144,7 @@ There are no category dropdowns inside report tables — refinement is by **sort
 
 ---
 
-## Recipe 10: Organize Projects
+## Recipe 9: Organize Projects
 
 ```
 1. browser_navigate("…/product/projects")  (→ /all)
@@ -183,3 +169,4 @@ There are no category dropdowns inside report tables — refinement is by **sort
 | Browser "already in use" error | Remove `SingletonCookie`/`SingletonLock` from the profile dir (Recipe 0) |
 | Entering credentials | Never — the persistent profile handles auth; if logged out, ask the user |
 | Using browsermcp | Playwright MCP only (`mcp__playwright__browser_*`) |
+| Calling `get_prompts`/`get_brands`/`get_bio_keywords`/`get_search_keywords`/`get_podcasts`, or opening "View insights" | Excluded — AI-generated or unverified processing. Use the equivalent browser page instead, or skip entirely for the first two. See SKILL.md |

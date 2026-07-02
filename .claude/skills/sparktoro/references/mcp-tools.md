@@ -1,12 +1,23 @@
-# SparkToro — MCP Tools (Primary Interface)
+# SparkToro — MCP Tools
 
-The SparkToro MCP server is the **primary** way this skill reads audience data. It returns
-structured JSON directly — no browser, no DOM scraping, no snapshots, no CSV export.
+The SparkToro MCP server handles report creation and most section reads. It returns
+structured JSON directly — no browser, no DOM scraping, no snapshots, no CSV export. It does not
+replace Playwright; each interface owns a distinct, non-overlapping set of features (see SKILL.md).
 
 **Live-verified 2026-07-01** against the authenticated server (`initialize` + `tools/list` +
 sample `tools/call` over the OAuth-authenticated JSON-RPC endpoint). Raw evidence:
 `sparktoro/2026-07-01-mcp-api-investigation/raw/oauth/` (tools-list, get_quota, list_reports,
 server-instructions — all captured verbatim).
+
+## ⛔ Excluded tools — never call these
+
+`get_prompts` and `get_brands` return AI-inferred content, not observed data (see SKILL.md
+"Excluded Data"). `get_bio_keywords`, `get_search_keywords`, and `get_podcasts` call OpenAI
+internally on first fetch with undocumented downstream processing — use the equivalent
+Playwright page instead (`/bio-keywords`, `/keywords`, `/podcasts`), which surfaces real,
+licensed third-party data (MarketMuse volume/CPC, real episode counts/hosts) that these MCP
+tools don't even return. All 5 are marked ⛔ in the tables below and kept only as a factual
+record of what the server exposes — none should be called by this skill.
 
 ---
 
@@ -47,7 +58,7 @@ server-instructions — all captured verbatim).
 |---|---|---|---|
 | `get_demographics` | `(report_id, location?)` | Gender split, age distribution, salary bands, job titles by role & seniority, company size (`location` = input country filter, not a returned field) | Demographics → Gender & Age, Job & Salary |
 | `get_tam` | `(report_id, location?)` | Estimated population, YoY growth, estimated annual market value (USD), + rationale | Overview (TAM) |
-| `get_bio_keywords` | `(report_id, location?)` | Words/phrases the audience uses in social bios | Demographics → Bio/Profile Terms |
+| `get_bio_keywords` ⛔ | `(report_id, location?)` | Words/phrases the audience uses in social bios | Demographics → Bio/Profile Terms (use Playwright instead) |
 
 ### Channels (affinity targets)
 | Tool | Signature | Returns | Replaces |
@@ -56,17 +67,17 @@ server-instructions — all captured verbatim).
 | `get_networks` | `(report_id, location?)` | Social networks that over-index for the audience | Platforms → Social Networks |
 | `get_websites` | `(report_id, location?)` | Websites visited — domains, affinity, monthly-visit est., domain authority | Websites → High Affinity / All Websites |
 | `get_press` | `(report_id, location?)` | News/press outlets, journalists, beats | Websites → Press & Media |
-| `get_podcasts` | `(report_id, location?)` | Podcasts — titles, hosts, networks, descriptions, affinity | YouTube & Podcasts → Podcasts |
+| `get_podcasts` ⛔ | `(report_id, location?)` | Podcasts — titles, hosts, networks, descriptions, affinity | YouTube & Podcasts → Podcasts (use Playwright instead) |
 | `get_youtube` | `(report_id, location?)` | YouTube channels — names, subscriber counts, affinity | YouTube & Podcasts → YouTube |
 | `get_reddit` | `(report_id, location?)` | Subreddits — community names, member counts, affinity | Social Accounts → Reddit |
-| `get_brands` | `(report_id, location?)` | Brands/products the audience resonates with, scored 25–100 + category tag | (no dedicated report page; new via MCP) |
+| `get_brands` ⛔ | `(report_id, location?)` | Brands/products the audience resonates with, scored 25–100 + category tag | No dedicated report page anywhere in the app — pure AI inference, excluded |
 
 ### Behavior & intent
 | Tool | Signature | Returns | Replaces |
 |---|---|---|---|
-| `get_search_keywords` | `(report_id, location?)` | Search keywords ranked by audience affinity | Keywords & Prompts → Keywords |
+| `get_search_keywords` ⛔ | `(report_id, location?)` | Search keywords ranked by audience affinity | Keywords & Prompts → Keywords (use Playwright instead, has real Volume/CPC) |
 | `get_apps` | `(report_id, app_type, location?)` | Apps/websites used, **one category per call**. `app_type` **required**, enum: `ai`, `productivity`, `entertainment`, `lifestyle`, `finance`, `sports`, `ecommerce` | Platforms → Search & AI / Productivity / Entertainment / Lifestyle / Finance / Sports / E-commerce |
-| `get_prompts` | `(report_id, location?)` | Likely AI-assistant prompts the audience uses | Keywords & Prompts → AI Prompt Topics |
+| `get_prompts` ⛔ | `(report_id, location?)` | Likely AI-assistant prompts the audience uses | Keywords & Prompts → AI Prompt Topics — excluded entirely, see SKILL.md |
 
 Scope granted: **read** all audience research **and create** new reports.
 
@@ -83,9 +94,11 @@ Scope granted: **read** all audience research **and create** new reports.
 - **Reuse reports**: each `create_report` spends quota; section tools are free once a report exists.
 - **Free plan** can only use: `create_report`, `get_report_status`, `list_reports`, `get_quota`,
   `get_demographics`, `get_networks`, `get_websites`, and `get_apps` with `app_type="ai"` only.
-  Paid plans unlock every section + every app category. (Check live with `get_quota`.)
-- **Cold-path latency**: `get_bio_keywords`, `get_search_keywords`, `get_podcasts`, `get_brands`,
-  `get_prompts` call OpenAI on first fetch (up to ~2 min); cached calls are sub-second. Retry once on timeout.
+  Paid plans unlock every section + every app category. (Check live with `get_quota`.) This skill
+  additionally excludes 5 tools regardless of plan — see "Excluded tools" above.
+- **Cold-path latency**: the 5 excluded tools (`get_bio_keywords`, `get_search_keywords`,
+  `get_podcasts`, `get_brands`, `get_prompts`) call OpenAI on first fetch (up to ~2 min) — one
+  more reason this skill avoids them, on top of the data-integrity concern above.
 - **`score` (0–100)** is a *relative ranking* within a result set, not a quality/confidence grade.
 - **Audience size is NOT in section responses** — use `get_tam` for population/market; never quote
   internal `source_count`/`match_count` as audience size.
@@ -106,40 +119,41 @@ Scope granted: **read** all audience research **and create** new reports.
 | Report page (browser) | MCP tool | Status |
 |---|---|---|
 | Audience Research → Create (Describe) | `create_report` + `get_report_status` | ✅ full (`location`=country code; finer geo in prompt) |
-| Audience Research → Import (email CSV) | — | ❌ Playwright, Agency-only |
+| Audience Research → Import (email CSV) | — | 🔶 Playwright only, Agency-only |
 | Overview (TAM) | `get_tam` | ✅ (population, YoY growth, market value USD, rationale) |
 | Demographics → Geography | `get_demographics` (`location` is an input filter) | 🟡 geographic *distribution* not enumerated in the tool's returned fields → confirm via sample call or Playwright |
 | Demographics → Gender & Age | `get_demographics` | ✅ |
-| Demographics → Bio/Profile Terms | `get_bio_keywords` | ✅ |
+| Demographics → Bio/Profile Terms | `get_bio_keywords` ⛔ | 🔶 Playwright only (`/bio-keywords`) — MCP tool excluded, see above |
 | Demographics → Job & Salary | `get_demographics` | ✅ (salary bands, job titles by role & seniority, company size) |
-| Demographics → Skills & Education | — | ❌ **not in `get_demographics` fields** → Playwright |
+| Demographics → Skills & Education | — | 🔶 Playwright only — not in `get_demographics` fields |
 | Platforms → Social Networks | `get_networks` | ✅ |
 | Platforms → Search&AI / Productivity / Entertainment / Lifestyle / Finance / Sports / E-commerce | `get_apps(app_type=…)` | ✅ one category per call (7 categories) |
-| Platforms → "vs US Average" column / View-History timeseries | — | ❌ app presentation only → Playwright if needed |
+| Platforms → "vs US Average" column / View-History timeseries | — | 🔶 Playwright only — app presentation, not returned by the tools |
 | Websites → High Affinity / All Websites | `get_websites` | ✅ (affinity, monthly-visit est., domain authority) |
 | Websites → Press & Media | `get_press` | ✅ |
-| Websites → Hidden Gems | — | ❌ no gems tool → Playwright |
+| Websites → Hidden Gems | — | 🔶 Playwright only — no MCP tool exists |
 | YouTube | `get_youtube` | ✅ (subscriber counts + affinity) |
-| Podcasts | `get_podcasts` | ✅ |
-| Keywords | `get_search_keywords` | ✅ ranked by affinity (🟡 Google Volume/CPC/Volume-History not returned → Playwright if needed) |
-| AI Prompt Topics | `get_prompts` | ✅ (🟡 Example-Prompts modal text not returned) |
+| Podcasts | `get_podcasts` ⛔ | 🔶 Playwright only (`/podcasts`) — MCP tool excluded, see above |
+| Keywords | `get_search_keywords` ⛔ | 🔶 Playwright only (`/keywords`) — MCP tool excluded, doesn't return real Volume/CPC anyway |
+| AI Prompt Topics | `get_prompts` ⛔ | ⛔ **Excluded entirely** — AI-generated content, not observed prompts |
 | Social Accounts → All Accounts | `get_social` | ✅ (follower counts + affinity; 🟡 SparkScore not field-named) |
 | Social Accounts → Reddit | `get_reddit` | ✅ |
-| Social Accounts → Hidden Gems | — | ❌ no gems tool → Playwright |
-| (Brands) | `get_brands` | ✅ new via MCP (no dedicated report page) |
-| Take Action | — | 🔵 no MCP tool; pull data via MCP and generate the action yourself (SKILL Mode 6) |
-| Lists (save / Get Contact Info / share) | — | ❌ Playwright only |
-| Projects (create / organize) | — | ❌ Playwright only |
+| Social Accounts → Hidden Gems | — | 🔶 Playwright only — no MCP tool exists |
+| (Brands) | `get_brands` ⛔ | ⛔ **Excluded entirely** — pure AI inference, no real-data page exists to cross-check |
+| Take Action | — | 🔵 no MCP tool; pull allowed data via MCP and generate the action yourself (SKILL Mode 6) |
+| Lists (save / Get Contact Info / share) | — | 🔶 Playwright only |
+| Projects (create / organize) | — | 🔶 Playwright only |
 
 Legend: ✅ MCP does it · 🟡 MCP returns the section but a specific app-only column isn't in the JSON ·
-❌ MCP has no tool → Playwright fallback · 🔵 done by the AI, not a tool.
+🔶 MCP has no tool (or is excluded) → this feature belongs to Playwright, not as a backup but as its
+sole owner · ⛔ excluded entirely, don't use via either interface · 🔵 done by the AI, not a tool.
 
 ---
 
 ## REST API — NOT a path for this skill (unavailable on this account)
 
-The two operative interfaces for this skill are **MCP (primary)** and **Playwright (fallback)** — never
-the REST API. Do not build any data step on the REST API.
+The two operative interfaces for this skill are **MCP** and **Playwright**, each owning its own
+scope (see SKILL.md) — never the REST API. Do not build any data step on the REST API.
 
 **Why:** `https://api.sparktoro.com/v3/` mirrors the same data over REST (`POST /v3/describe/process`,
 `GET /v3/search/{demographics-new|podcasts|websites|social-new|bio-keywords}?report_id=…`), but it needs
@@ -149,8 +163,8 @@ generation isn't open on your account yet. Join the waitlist…"* with only a **
 The `/api` landing page markets "Get an API key," but the real account dashboard is waitlist-gated, so
 the REST API **cannot be called with this login at all**.
 
-**Consequence for the skill:** anything the MCP can't return is done via the **Playwright fallback**
-(read the report page in-app), NOT via the API. If SparkToro later grants this account an API key, the
+**Consequence for the skill:** anything the MCP can't (or shouldn't) return is read via **Playwright**
+(the report page in-app), NOT via the API. If SparkToro later grants this account an API key, the
 REST API would only be relevant to *external* apps/dashboards/pipelines outside this assistant — the
 skill itself would still use MCP + Playwright.
 
