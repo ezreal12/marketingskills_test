@@ -334,3 +334,52 @@
 - [x] Stage2+역검증 영구무료QR생성기(Qrfy) — 확인(Trustpilot 10,808건, 배치3 최고) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage2/permanent-free-qr-generator-crossval.md — 2026-07-03 13:05
 - [x] Stage2+역검증 VoIP콜분석레이어(Krispcall) — 부분확인(Krispcall 무펀딩 재확인, 시장규모 10배편차 발견) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage2/voip-call-analytics-layer-crossval.md — 2026-07-03 13:10
 - **배치3(10개) 전체 완료 — 2026-07-03 13:10. 결과: 확인 1개(영구무료QR생성기) / 부분확인 6개(Global capability center·Thcp vape·Etsy세금부기·회계법인종량제OCR·필드근무자위치관리·VoIP콜분석레이어) / 미확인 3개(Ai mapping부동산각도·wokwi시뮬레이터→실물·센서알림레이어). 신규 반증/경쟁신호 5건 발견(THCP규제전환·Ai mapping데이터오염·AirGradient자체alert·Craftybase등경쟁·AutoEntry종량제기존). ET 3개는 Playwright로 Channel Breakdown+Related Trends+15yr 전부 확인, URL경계(ko.semrush.com/app/exploding-topics/) 준수. 접근실패 3건 신규(gaps.md 기록). candidates.md "## Stage 2 Mid-dive + 상호역검증 결과 — 배치3" 표 작성 + "## 전체 요약(배치1+2+3, 30개)" 집계 완료. 세션 마지막 배치 — Stage 2 Mid-dive 전체(30개) 완료.**
+
+## Stage 3 Deep-dive — 3개 후보 (Birch toner / Hidden elixir / Filtered showerhead)
+- [x] 착수 — 2026-07-03 11:00
+- [x] Stage3 Birch toner — 스코어 38.5/100 REJECT (Round Lab/Then I Met You 등 복수브랜드 경쟁 신규발견, Ulta 4.9★/55리뷰 확인) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/birch-toner.md — 2026-07-03 11:40
+- [x] Stage3 Hidden elixir — 스코어 61/100 HOLD (Amazon 116개 경쟁ASIN·top ASIN 월2만+ 주문 확인, WADA Monitoring List 부분 리스크) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/hidden-elixir.md — 2026-07-03 11:40
+- [x] Stage3 Filtered showerhead — 스코어 48.5/100 REJECT(경계선) (AquaBliss 1만+리뷰 부트스트랩 경쟁사 신규발견, NSF177 미인증시 FTC클레임 리스크 부분히트) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/filtered-showerhead.md — 2026-07-03 11:40
+- **3개 후보 Stage3 완료 — 2026-07-03 11:40. Reddit 원문 스레드는 3개 후보 전부 재차 미확보(gaps.md 갱신, 누적 2~3회 실패 — 규칙2 browsermcp 재조사 대상). 시장규모 1차소스: Statista(Birch, 거시수준)·CRN(Hidden elixir, 일반수준)·WQA(Showerhead, 일반수준) 전부 부분 성공(세그먼트 전용 데이터는 미확보). 규칙4 적대적 검증 미실행 — 다음 단계로 필요.**
+
+## Stage 3 Deep-dive — 3개 후보 (Performance UGC / Pistachio body butter / Negative ion brush)
+- [x] 착수 — 2026-07-03 10:59
+- [x] Stage3 Performance UGC — 스코어 56/100 HOLD (구인공고 다수 확인·Billo $2.3M만 확인, Statista influencer market $33B 1차소스) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/performance-ugc.md — 2026-07-03 11:04
+- [x] Stage3 Pistachio body butter — 스코어 21/100 REJECT(리스크게이트 FULL HIT, Sol de Janeiro 단일SKU종속 확정) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/pistachio-body-butter.md — 2026-07-03 11:04
+- [x] Stage3 Negative ion brush — 스코어 62.5/100 HOLD(리스크게이트 PARTIAL HIT, MiroPure 9천+리뷰 2차소스 교차확인, IBISWorld 부분1차소스) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/negative-ion-brush.md — 2026-07-03 11:04
+- **3개 후보 Stage3 완료 — 2026-07-03 11:04. Reddit VOC 검색 3개 후보 전부 실패(gaps.md 갱신). Amazon MiroPure 직접 WebFetch 실패(HTTP 500), 2차소스로 대체. 시장규모 1차소스: Statista(Performance UGC, 산업전체수준)·Statista(Pistachio, 산업전체수준)·IBISWorld(Negative ion brush, 2024년 데이터, 노후화 플래그)만 부분 확보 — 니치 전용 수치는 3개 전부 미확보.**
+
+## Stage 3 Deep-dive — 2개 후보 (Water Chiller For Cold Plunge / Ai novel writing)
+- [x] 착수 — 2026-07-03 10:59
+- [x] Stage3 Water Chiller For Cold Plunge — 스코어 38.5/100 REJECT(중국OEM칠러 공급망 집중 PARTIAL HIT, UL/ETL인증 장벽 확인, 칠러 세그먼트 시장규모 1차소스 전부 실패) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/water-chiller-cold-plunge.md — 2026-07-03 11:05
+- [x] Stage3 Ai novel writing — 스코어 56/100 HOLD(Authors Guild v. OpenAI 소송 리스크 PARTIAL HIT, Publishers Weekly+BLS+ALLi 1차소스 확보, Sudowrite $1.8M ARR/NovelAI $5M ARR 확인) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/ai-novel-writing.md — 2026-07-03 11:05
+- **2개 후보 Stage3 완료 — 2026-07-03 11:05. Reddit 다크퍼널 검색(칠러 특정/r-writingwithai/r-selfpublish) 전부 0건(gaps.md 갱신). Water Chiller 칠러 세그먼트 시장규모 1차소스 재검색 5개 기관 전부 시도했으나 전부 실패(재시도했으나 실패로 확정). Ai novel writing은 배치1 원본 Publishers Weekly 수치 중 자기출판 신간 수를 4.2M→3.5M로 보정(Bowker 기준).**
+
+## Stage 3 배치A(8개) 전체 완료 — 2026-07-03 11:07
+- 8개 후보 전부 완료: Performance UGC(56, HOLD) / Pistachio body butter(21, REJECT) / Negative ion brush(62.5, HOLD) / Birch toner(38.5, REJECT) / Hidden elixir(61, HOLD) / Filtered showerhead(48.5, REJECT-경계선) / Water Chiller For Cold Plunge(38.5, REJECT) / Ai novel writing(56, HOLD)
+- 8개 후보 3개 서브에이전트(병렬) 통해 조사, raw 백업 8개 파일 전부 확인됨(sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/)
+- 규칙4 적대적 검증 아직 미실행 — 다음 단계로 신규 general-purpose 에이전트(fork 아님) 투입 필요
+
+## Stage 3 Deep-dive — 배치B(8개: Boho tribal braids/Non tarnish bracelet/Maximalist jewelry/Token gating/Healthy indulgence/Thca roll/Beef heart supplement/Public bookcase)
+- [x] 착수 — 2026-07-03 11:11 — 3개 병렬 서브에이전트 투입(Fashion 3종 / Finance·Food·Industry 3종 / Lifestyle·Retail 2종), 각 에이전트는 raw 백업만 작성하고 progress/gaps/candidates는 오케스트레이터가 중앙통합
+- [x] Stage3 Boho tribal braids — 24/100 REJECT — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/boho-tribal-braids.md — 2026-07-03 11:16
+- [x] Stage3 Non tarnish bracelet — 35/100 REJECT — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/non-tarnish-bracelet.md — 2026-07-03 11:17
+- [x] Stage3 Maximalist jewelry — 33/100 REJECT — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/maximalist-jewelry.md — 2026-07-03 11:18
+- [x] Stage3 Token gating — 30/100 REJECT(WTP 붕괴 — 선두경쟁사 전원 무료, 신규 5B API의존도 FULL HIT) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/token-gating.md — 2026-07-03 11:16
+- [x] Stage3 Healthy indulgence — 40/100 REJECT(경계선, Halo Top 매출붕괴 반증사례 확보) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/healthy-indulgence.md — 2026-07-03 11:16
+- [x] Stage3 Thca roll — 56.5(사전)→REJECT(규제 자동기각 오버라이드 — 5C FULL HIT: 2026-11-12 연방 total-THC 재정의 신규확인) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/thca-roll.md — 2026-07-03 11:18
+- [x] Stage3 Beef heart supplement — 30/100 REJECT($694.89M 수치 재검증 결과 §7 명시적 거부목록(datainsightsmarket.com) 단독소스로 확정 — 배치2 판정 정정) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/beef-heart-supplement.md — 2026-07-03 11:16
+- [x] Stage3 Public bookcase — 18/100 REJECT(명확 — 5D FULL HIT: Little Free Library 비영리 네트워크효과로 상업화 불가 확정, 대체각도 검토 절차 수행 결과 생존각도 없음) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/public-bookcase.md — 2026-07-03 11:17
+- **배치B(8개) 전체 완료 — 2026-07-03 11:19. 결과: REJECT 8개 / HOLD 0개 / 70+ 딥다이브우선 0개(배치A의 HOLD 4개와 대조). 신규 핵심 발견: Thca roll 연방규제 자동기각(2026-11-12 total-THC 재정의), Public bookcase 5D FULL HIT(LFL 네트워크효과), Beef heart supplement 시장규모 수치 §7 거부목록 소스로 정정, Token gating WTP 붕괴(경쟁사 무료). Reddit 재시도 8개 전부 신규 쿼리로 재도전했으나 성공 0건 — Healthy indulgence·Thca roll·Beef heart supplement는 §4-2-4 예외(원래 조용한 채널/규제산업)로 처리, 나머지는 진짜 갭으로 유지. candidates.md "### Stage 3 배치B" 표+집계 작성 완료. gaps.md에 신규 접근실패 33건 append 완료. 규칙4 적대적 검증 아직 미실행 — 배치A+배치B 합쳐 16개 전체에 대해 다음 단계로 신규 general-purpose 에이전트(fork 아님) 투입 필요.**
+
+## Stage 3 Deep-dive — 배치C(8개: Ai interview practice/Global capability center/Thcp vape/Etsy세금부기SaaS/회계법인종량제OCR/필드근무자위치관리/QR생성기/VoIP콜분석레이어)
+- [x] 착수 — 2026-07-03 11:22 — 3개 병렬 서브에이전트 투입(HR·SupplyChain·Legal 3종 / Etsy세금·OCR·필드근무자 3종 / QR생성기·VoIP콜분석 2종), 각 에이전트는 raw 백업만 작성하고 progress/gaps/candidates는 오케스트레이터가 중앙통합
+- [x] Stage3 Ai interview practice — 55/100 HOLD(원 Stage2 "확인"에서 하향, LinkedIn 자체 AI인터뷰코칭 기능 출시로 §5A PARTIAL HIT, Cluely $20.3M/Interviewing.io $13M $10M+초과 신규확인) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/ai-interview-practice.md — 2026-07-03 11:29
+- [x] Stage3 Global capability center — 24.5/100 REJECT(구인공고에 GCC설립담당 전담 buyer role 부재로 B2B셀프서브 궁합 갭 해소 확정, 5D 콜드스타트 데이터부담) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/global-capability-center.md — 2026-07-03 11:30
+- [x] Stage3 Thcp vape — REJECT 확정(§5C FULL HIT — Thca roll과 완전히 동일한 2026-11-12 연방 total-THC 재정의 대상, 6개 독립소스 교차확인) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/thcp-vape.md — 2026-07-03 11:28
+- [x] Stage3 Etsy 세금/부기 SaaS — 38.5/100 REJECT(A2X 287리뷰4.9·Craftybase TinySeed펀딩·Taxomate가 니치 장악, FlyFin/Everlance가 세금예측 차별화도 이미 커버) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/etsy-tax-bookkeeping-saas.md — 2026-07-03 11:28
+- [x] Stage3 회계법인용 시즌별 종량제 OCR — 23/100 REJECT(결정적 반증 — AutoEntry가 은행명세서OCR도 이미 크레딧종량제로 완전 커버, 가정 공백 소멸 확정) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/accounting-firm-seasonal-ocr.md — 2026-07-03 11:28
+- [x] Stage3 필드근무자 위치기반 업무관리 — REJECT(리스크게이트 FULL HIT — ServiceTitan $1.1B/Housecall Pro $175M이 GPS를 FSM 표준기능화, Method D 킬 확정) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/field-worker-location-management.md — 2026-07-03 11:29
+- [x] Stage3 "영구무료" QR생성기 — 35.5/100 REJECT(QRLynx·Hovercode·QRCodeKIT 등 5-6개 소규모경쟁자가 동일 "영구무료"포지셔닝 선점, Canva무료QR 내장 PARTIAL HIT) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/permanent-free-qr-generator.md — 2026-07-03 11:30
+- [x] Stage3 VoIP콜분석레이어 — 18/100 REJECT(Aircall/CloudTalk/Dialpad/JustCall 대부분 이미 네이티브 통화분석 제공, "레이어" 공백이 애초가정보다 훨씬 좁음, VoIP시장규모 10배편차 구조적갭 재확인) — backup: sessions/2026-07-02-indiehacker-blank-slate/raw/stage3/voip-call-analytics-layer.md — 2026-07-03 11:31
+- **배치C(8개) 전체 완료 — 2026-07-03 11:34. 결과: HOLD 1개(Ai interview practice 55) / REJECT 7개 / 70+ 딥다이브우선 0개. 핵심 신규발견: Thcp vape가 Thca roll과 동일 규제전환대상 확정, Method E 발굴 5종 전부 "이미 경쟁자가 메운 인접틈새"로 재확인(AutoEntry·A2X/Craftybase·ServiceTitan/Housecall Pro·QRLynx등·Aircall/CloudTalk/Dialpad), Global capability center B2B셀프서브 궁합갭 해소(구인공고 전담buyer부재로 REJECT 확정), Ai interview practice만 HOLD 유지하되 LinkedIn 빅테크로드맵 부분히트로 하향. candidates.md "### Stage 3 배치C" 표+집계 작성 완료 + "### Stage 3 전체 요약(배치A+B+C, 24개)" 신규 작성(70+ 0개/HOLD 5개/REJECT 19개, 리스크게이트FULL HIT자동기각 5개, 최종 HOLD 생존후보 5개 목록: Negative ion brush 62.5·Hidden elixir 61·Performance UGC 56·Ai novel writing 56·Ai interview practice 55). 세션 마지막 Stage3 배치 — Stage 3 Deep-dive 전체(24개) 완료. 규칙4 적대적 검증 아직 미실행 — 배치A+B+C 24개 전체에 대해 다음 단계로 신규 general-purpose 에이전트(fork 아님) 투입 필요.**

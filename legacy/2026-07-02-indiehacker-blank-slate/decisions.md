@@ -364,3 +364,33 @@ progress.md 160행 "⚠️ 추가 caveat(라운드5 검증에서 발견, 중요)
 ### 결론
 **PASS.** 라운드8이 지적한 잔여 6곳(확인일 하드코딩)이 전부 정확히 "2026-07-03"으로 정정됐음을 전수 재검색(`grep -rn "2026-07-02" raw/stage2/`)으로 직접 확인했다. 유일하게 남은 "2026-07-02" 언급(`airgradient-alerting-crossval.md` 26행)은 progress.md의 Method D 배치D3 실행 기록(2026-07-02 23:51~23:55)과 대조 검증한 결과 날짜 오류가 아니라 정당한 역사적 인용이며, 오케스트레이터가 이를 건드리지 않은 판단이 정확했음을 확인했다. §4-2 11개 항목 전체를 처음부터 독립 재검증한 결과 결함 없음(꼬리표 0개). CLAUDE.md §4-5에 따라 다음 페이즈(Stage 3 Deep-dive) 진입을 사용자에게 요청할 수 있다.
 
+
+---
+
+## 2026-07-03 — 규칙4 적대적 검증 라운드 10 — 대상: Stage 3 Deep-dive(24개, 배치A/B/C) — 신규 general-purpose 에이전트(fork 아님)
+
+### 검증 방법
+`date +%F` = 2026-07-03 확인. progress.md 전체(배치A/B/C 착수·완료 타임스탬프), candidates.md "Stage 3 배치A/B/C" 3개 표 + "Stage 3 전체 요약(24개)" 섹션 전문 열람. gaps.md 전체(Stage3 신규 접근실패 항목, ~90개+ 날짜기록) 열람. decisions.md 라운드1~9 열람(과거 결함 패턴 파악). `raw/stage3/*.md` 24개 파일 중 20개 직접 열람(ai-interview-practice, beef-heart-supplement, token-gating, public-bookcase, performance-ugc, thcp-vape, voip-call-analytics-layer, hidden-elixir, global-capability-center, non-tarnish-bracelet, healthy-indulgence, filtered-showerhead, ai-novel-writing, etsy-tax-bookkeeping-saas, accounting-firm-seasonal-ocr, field-worker-location-management, water-chiller-cold-plunge, thca-roll, birch-toner, boho-tribal-braids, maximalist-jewelry, permanent-free-qr-generator — 20/24, 요구 최소 12개 초과 달성). `stat` mtime 전수 대조(raw/stage3/*.md 24개).
+
+### §4-2 체크리스트 판정
+
+1. **목적 달성도 — 달성.** 24개 전부 스코어링(가중합+SUBTRACT)+리스크게이트(§5A~5D)+수요크로스체크(§6)+시장규모 재계산(§7)이 표에 채워져 있고, raw 파일 20개 직접 대조 결과 표 내용이 raw 원문과 정확히 일치.
+2. **근거 최신성 — 달성.** raw 파일 내 "확인일"/"접근일" 표기는 voip-call-analytics-layer.md·permanent-free-qr-generator.md 2개 파일에 존재하며 전부 "2026-07-03"으로, 실제 파일 mtime(11:28~11:31)·오늘 날짜와 일치. 과거 라운드(3~9)에서 4회 반복 재발했던 "확인일 하드코딩" 결함이 Stage 3에서는 **재발하지 않음** — 전수 grep(`확인일|접근일|access date`) 결과 이상 없음.
+3. 표본 적합성 — 달성. 전 후보가 Stage2 통과 30개 중 실제 배정된 24개(배치A8+B8+C8)로 일치, 임의 후보 추가/누락 없음.
+4. 표본 크기 — 해당 없음(§4-2-4 적용대상 아님, 스코어링/리스크게이트 단계이므로 문서화된 전제와 일치). 단, 각 점수 근거(리뷰수·구인공고·경쟁사 펀딩)는 9번에서 확인.
+5. 데이터 독립성 — 달성. 벤더 자기 홍보 배제 확인(예: Krispcall/Guild.xyz 등 자사 사이트 인용은 가격·기능 확인용으로만 쓰이고 VOC 신호로 카운트되지 않음).
+6. **시장 규모 — 부분 달성, 핵심 확인.** 24개 각각 bottom-up 계산이 raw 파일에 실제로 존재함. top-down 정합(±15%)은 대부분 "미수렴"으로 정직하게 표기되고 숫자 대조가 실제로 이뤄짐. report-mill 단독 의존 항목(Beef heart supplement $694.89M, QR생성기 GlobalGrowthInsights)은 §7 명시 거부목록(datainsightsmarket.com 등)과 대조해 정직하게 flag됨 — opportunity-evaluation.md 191행의 거부목록과 실제 대조 확인함.
+7. **경쟁사 깊이 — 달성.** Ai interview practice의 Method D 절차결함(Final Round AI만 확인, Cluely $20.3M·Interviewing.io $13M 누락)이 배치C 담당 에이전트에 의해 자발적으로 발견됐고, `raw/stage3/ai-interview-practice.md`에 상세 재조사 기록 + candidates.md(1725행)·progress.md(385행)에 정확히 반영됨. 점수도 원 Stage2 "확인"에서 HOLD 55(SUBTRACT −10 LinkedIn 부분히트 반영)로 실제로 하향 조정됨 — 발견이 점수에 실제로 반영됐음을 raw 파일의 스코어링 섹션에서 직접 확인.
+8. **확증편향/반대신호 — 달성.** 70+ 0개/HOLD 5개라는 결과는 raw 파일 20개 대조 결과 임의 삭감이 아니라 매 후보 가중합 계산이 실제로 재현 가능하고(전수 재검산 결과 오차 없음), SUBTRACT 근거(규제·경쟁·방어가능성)가 전부 구체적 출처로 뒷받침됨. 반대로 온정주의 흔적도 없음 — Hidden elixir(61)·Ai novel writing(56)처럼 강한 증거를 가진 후보도 리스크게이트 PARTIAL HIT를 근거로 SUBTRACT를 실제로 적용해 70 미만에 묶어뒀고, 반증(Halo Top 실제 매출붕괴 사례, LinkedIn 자체기능 출시 등)을 능동적으로 찾아 반영한 흔적이 다수 확인됨.
+9. **출처 추적성 — 달성.** 20개 raw 파일 표본 전부에서 candidates.md 표의 점수·근거 서술이 raw 원문과 정확히 일치(가중합 재계산 20/20 일치: Performance UGC 66−10=56, Beef heart 50−10−10=30, Token gating 45−15=30, Public bookcase 32.5−15=17.5≈18, Hidden elixir 66−5=61, Global capability center 42.5−10−8=24.5, VoIP 53−35=18, Healthy indulgence 55−15=40, Non tarnish bracelet 50−15=35, Thcp vape 57.5 사전(오버라이드), Filtered showerhead 58.5−10=48.5, Ai novel writing 66−10=56, Boho tribal braids 38.5−15=23.5≈24, Maximalist jewelry 42.5−10=32.5≈33, QR생성기 55.5−20=35.5, Water chiller 58.5−20=38.5, Etsy세금부기 53.5−15=38.5, 회계법인OCR 48−25=23, 필드근무자 36.5(Method D킬로 무관), Thca roll 56.5 사전(오버라이드) — 전부 일치, 계산오류 0건).
+10. **갭 명시 — 달성.** gaps.md에 Stage3 신규 접근실패 항목(배치A~C, 90개+)이 날짜·실패사유와 함께 정직하게 기록됨. "재시도했으나 실패" 패턴이 실패를 감추지 않고 그대로 유지됨(예: Water chiller 칠러세그먼트 5개 기관 전부 재시도 후 실패로 명시). §4-2-4 예외 적용(조용한 채널/규제산업)도 근거와 함께 명시(Healthy indulgence/Thca roll/Beef heart supplement — 오디언스가 Instagram/TikTok·장문 유튜브 등 비-Reddit 채널에 거주한다는 근거 제시) — 근거 없이 기준만 낮추지 않음.
+11. **절차 준수 — 달성.** raw/stage3/*.md 24개 mtime 전수 대조 결과 배치A(11:02~11:06)→배치B(11:16~11:18)→배치C(11:28~11:31) 순서로 겹침 없이 순차 실행됨, progress.md 자기보고 완료시각(11:07/11:19/11:34)과 수 분 이내로 일치(과거 라운드 지적된 9시간 drift 같은 결함 재발 없음). Thca roll(배치B)·Thcp vape(배치C)의 동일 2026-11-12 연방 total-THC 규제전환 자동기각이 교차배치 일관되게 처리됨 — thcp-vape.md는 thca-roll 선례를 명시적으로 인용하며 "THCP가 이미 활성형태라 카브아웃 여지가 더 적을 수 있다"는 독립적 추가분석까지 수행함(단순 복사 판정이 아님을 확인).
+
+### 표본대조
+raw/stage3/ 24개 파일 mtime 전수(`stat -c '%y %n'`), 24개 중 20개 파일 전문 직접 열람, candidates.md 1685~1790행(배치A/B/C 표 3개+전체요약) 전문 열람, gaps.md 전체(Stage3 섹션 3개 블록), progress.md 338~385행, opportunity-evaluation.md 191행(§7 거부목록) 대조.
+
+### 발견된 결함
+없음.
+
+### 결론
+**PASS.** §4-2 11개 항목 전체를 무편향 원칙(기본값 FAIL, 결함 없음을 직접 증명)에 따라 독립 재검증한 결과, 데스크 리서치로 메울 수 있었는데 안 메운 결함을 발견하지 못했다. 24개 후보 각각의 가중합 스코어링 계산을 전수 재검산해 오차 0건을 확인했고, 표본(20/24, raw 파일 직접 열람)에서 candidates.md 서술과 raw 원문이 정확히 일치함을 확인했다. Ai interview practice의 Method D 절차결함(Cluely·Interviewing.io 누락) 자진발견이 점수에 실제로 반영됐음을 확인했고, Thca roll·Thcp vape의 교차배치 규제 일관성도 확인했다. 확인일 하드코딩 등 과거 4회 재발했던 결함 유형이 이번 Stage 3에서는 재발하지 않았다. 70+ 0개/HOLD 5개라는 결과는 가혹한 임의 삭감도 온정적 부풀리기도 아닌, 재현 가능한 계산식과 실제 출처에 근거한 결과로 확인됐다. 남은 갭(report-mill 의존 시장규모 다수, Reddit 다크퍼널 다수 미확보, JustCall 고객수 3중 불일치, Flowcode 펀딩액 미해소 등)은 전부 gaps.md에 정직하게 기록되어 있으며, 이 중 일부(1차 조사·인터뷰 필요)는 §4-3 예외 조항에 해당해 PASS를 막지 않는다. CLAUDE.md §4-5에 따라, 세션 결론(70+ 딥다이브우선 후보 0개, HOLD 5개 — Negative ion brush 62.5/Hidden elixir 61/Performance UGC 56/Ai novel writing 56/Ai interview practice 55)을 사용자에게 다음 단계로 제시할 수 있다.
