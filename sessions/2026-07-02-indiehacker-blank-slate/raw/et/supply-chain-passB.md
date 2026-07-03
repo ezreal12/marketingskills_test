@@ -1,0 +1,811 @@
+- generic [active] [ref=f527e1]:
+  - generic [ref=f527e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f527e4]
+    - generic [ref=f527e5]:
+      - main [ref=f527e6]:
+        - generic [ref=f527e8]:
+          - generic [ref=f527e10]:
+            - generic [ref=f527e11]:
+              - link "Go to Semrush home" [ref=f527e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f527e13]
+              - navigation [ref=f527e15]:
+                - link "My apps" [ref=f527e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f527e18]: My apps
+                - link "Store" [ref=f527e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f527e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f527e22]:
+              - link "Exploding Topics" [ref=f527e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f527e25]: Exploding Topics
+            - generic [ref=f527e26]:
+              - link "User manual" [ref=f527e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f527e28]:
+                  - img
+                  - generic [ref=f527e29]: User manual
+              - button "Send feedback" [ref=f527e30] [cursor=pointer]:
+                - generic [ref=f527e31]:
+                  - img
+                  - generic [ref=f527e32]: Send feedback
+              - button "Open the app settings menu" [ref=f527e33] [cursor=pointer]:
+                - img [ref=f527e35]
+          - iframe [ref=f527e38]:
+            - generic [ref=f528e81]:
+              - generic [ref=f528e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f528e83]:
+                  - link [ref=f528e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f528e85]
+                  - link "Dashboard" [ref=f528e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f528e105]
+                    - generic [ref=f528e109]: Dashboard
+                  - link "Trend Tracking" [ref=f528e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f528e112]
+                    - generic [ref=f528e120]: Trend Tracking
+                  - link "Trends Database" [ref=f528e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f528e123]
+                    - generic [ref=f528e128]: Trends Database
+                    - img [ref=f528e129]
+                  - link "TikTok Insights BETA" [ref=f528e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f528e133]
+                    - generic [ref=f528e137]: TikTok Insights
+                    - generic [ref=f528e138]: BETA
+                  - link "Trend Analysis" [ref=f528e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f528e141]
+                    - generic [ref=f528e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f528e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f528e148]
+                    - generic [ref=f528e151]: Trending Startups
+                  - link "Trending Products" [ref=f528e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f528e154]
+                    - generic [ref=f528e161]: Trending Products
+                  - link "Meta Trends" [ref=f528e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f528e164]
+                    - generic [ref=f528e168]: Meta Trends
+                  - link "Reports Library" [ref=f528e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f528e171]
+                    - generic [ref=f528e178]: Reports Library
+                  - link "API Access" [ref=f528e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f528e181]
+                    - generic [ref=f528e185]: API Access
+              - generic [ref=f528e186]:
+                - generic [ref=f528e187]:
+                  - link "Database" [ref=f528e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f528e189]: /
+                  - generic [ref=f528e190]: Supply Chain & Logistics
+                - generic [ref=f528e191]:
+                  - generic [ref=f528e192]: Supply Chain & Logistics Topics
+                  - button "Export Trend Data to CSV" [ref=f528e194] [cursor=pointer]:
+                    - img [ref=f528e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f528e199]:
+                  - generic [ref=f528e200]:
+                    - generic [ref=f528e201]: Sort By
+                    - generic [ref=f528e206] [cursor=pointer]:
+                      - generic [ref=f528e207]: Lowest Volume
+                      - img [ref=f528e208]
+                  - generic [ref=f528e210]:
+                    - generic [ref=f528e211]: Timeframe
+                    - generic [ref=f528e216] [cursor=pointer]:
+                      - generic [ref=f528e217]: 5 years
+                      - img [ref=f528e218]
+                  - generic [ref=f528e220]:
+                    - generic [ref=f528e221]: Growth
+                    - generic [ref=f528e226] [cursor=pointer]:
+                      - generic [ref=f528e227]: regular
+                      - img [ref=f528e228]
+                  - generic [ref=f528e230]:
+                    - generic [ref=f528e231]: Type
+                    - generic [ref=f528e236] [cursor=pointer]:
+                      - generic [ref=f528e237]: non-brands
+                      - img [ref=f528e238]
+                  - generic [ref=f528e240]:
+                    - generic [ref=f528e241]: Volatility
+                    - generic [ref=f528e246] [cursor=pointer]:
+                      - generic [ref=f528e247]: Volatile + Stable
+                      - img [ref=f528e248]
+                - generic [ref=f528e251]:
+                  - link "Commodity data software 0-100 Volume +1300% Growth Specialized software designed to manage, analyze, and visualize data related to commodities such as oil, gas, metals, and agricultural products. It helps users quickly see trends, visualize future supply and demand, and integrate data with other systems, supporting complex strategies like arbitrage, derivative pricing, and swaps. This software is primarily used by traders, analysts, and companies involved in the commodities market to transform raw market data into actionable market intelligence for better decision-making and strategic planning. Track Topic" [ref=f528e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/commodity-data-software
+                    - link "Commodity data software 0-100 Volume +1300% Growth Specialized software designed to manage, analyze, and visualize data related to commodities such as oil, gas, metals, and agricultural products. It helps users quickly see trends, visualize future supply and demand, and integrate data with other systems, supporting complex strategies like arbitrage, derivative pricing, and swaps. This software is primarily used by traders, analysts, and companies involved in the commodities market to transform raw market data into actionable market intelligence for better decision-making and strategic planning. Track Topic" [ref=f528e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/commodity-data-software
+                      - generic [ref=f528e255]:
+                        - generic [ref=f528e256]:
+                          - generic [ref=f528e258]: Commodity data software
+                          - generic [ref=f528e261]:
+                            - generic [ref=f528e262]:
+                              - generic [ref=f528e263]: 0-100
+                              - generic [ref=f528e264]: Volume
+                            - generic [ref=f528e265]:
+                              - generic [ref=f528e266]: +1300%
+                              - generic [ref=f528e267]: Growth
+                        - generic [ref=f528e271]:
+                          - generic [ref=f528e272]: Specialized software designed to manage, analyze, and visualize data related to commodities such as oil, gas, metals, and agricultural products. It helps users quickly see trends, visualize future supply and demand, and integrate data with other systems, supporting complex strategies like arbitrage, derivative pricing, and swaps. This software is primarily used by traders, analysts, and companies involved in the commodities market to transform raw market data into actionable market intelligence for better decision-making and strategic planning.
+                          - generic [ref=f528e276]: Track Topic
+                  - link "Esg fashion 40 Volume +1167% Growth ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains. Track Topic" [ref=f528e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/esg-fashion
+                    - link "Esg fashion 40 Volume +1167% Growth ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains. Track Topic" [ref=f528e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/esg-fashion
+                      - generic [ref=f528e280]:
+                        - generic [ref=f528e281]:
+                          - generic [ref=f528e283]: Esg fashion
+                          - generic [ref=f528e286]:
+                            - generic [ref=f528e287]:
+                              - generic [ref=f528e288]: "40"
+                              - generic [ref=f528e289]: Volume
+                            - generic [ref=f528e290]:
+                              - generic [ref=f528e291]: +1167%
+                              - generic [ref=f528e292]: Growth
+                        - generic [ref=f528e296]:
+                          - generic [ref=f528e297]: ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains.
+                          - generic [ref=f528e301]: Track Topic
+                  - link "Construction job costing software 50 Volume +4800% Growth Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency. Track Topic" [ref=f528e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-job-costing-software
+                    - link "Construction job costing software 50 Volume +4800% Growth Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency. Track Topic" [ref=f528e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-job-costing-software
+                      - generic [ref=f528e305]:
+                        - generic [ref=f528e306]:
+                          - generic [ref=f528e308]: Construction job costing software
+                          - generic [ref=f528e311]:
+                            - generic [ref=f528e312]:
+                              - generic [ref=f528e313]: "50"
+                              - generic [ref=f528e314]: Volume
+                            - generic [ref=f528e315]:
+                              - generic [ref=f528e316]: +4800%
+                              - generic [ref=f528e317]: Growth
+                        - generic [ref=f528e321]:
+                          - generic [ref=f528e322]: Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency.
+                          - generic [ref=f528e326]: Track Topic
+                  - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f528e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                    - link "scoutly 50 Volume +112% Growth Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling. Track Topic" [ref=f528e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scoutly
+                      - generic [ref=f528e330]:
+                        - generic [ref=f528e331]:
+                          - generic [ref=f528e333]: scoutly
+                          - generic [ref=f528e336]:
+                            - generic [ref=f528e337]:
+                              - generic [ref=f528e338]: "50"
+                              - generic [ref=f528e339]: Volume
+                            - generic [ref=f528e340]:
+                              - generic [ref=f528e341]: +112%
+                              - generic [ref=f528e342]: Growth
+                        - generic [ref=f528e346]:
+                          - generic [ref=f528e347]: Mobile application developed by ASellerTool that provides pricing information for Amazon items without requiring an internet connection. Scoutly is particularly useful for retail arbitrage, enabling users to find valuable items from various sources and resell them on Amazon or eBay for profit, often in combination with TurboLister for efficient listing and shipment management. The app is primarily targeted at individuals and businesses engaged in retail arbitrage and online reselling.
+                          - generic [ref=f528e351]: Track Topic
+                  - link "Configure, price and quote 90 Volume +88% Growth Software tool used by companies to assist sales teams in configuring products or services, setting pricing based on various factors, and generating quotes for customers. CPQ software streamlines the sales process by automating the configuration, pricing, and quoting tasks, reducing errors and improving efficiency, particularly for complex products with many customizable options. This tool is primarily targeted at sales teams in industries with intricate product offerings, such as manufacturing, technology, and telecommunications, aiming to enhance accuracy and speed in the sales cycle. Track Topic" [ref=f528e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/configure-price-and-quote
+                    - link "Configure, price and quote 90 Volume +88% Growth Software tool used by companies to assist sales teams in configuring products or services, setting pricing based on various factors, and generating quotes for customers. CPQ software streamlines the sales process by automating the configuration, pricing, and quoting tasks, reducing errors and improving efficiency, particularly for complex products with many customizable options. This tool is primarily targeted at sales teams in industries with intricate product offerings, such as manufacturing, technology, and telecommunications, aiming to enhance accuracy and speed in the sales cycle. Track Topic" [ref=f528e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/configure-price-and-quote
+                      - generic [ref=f528e355]:
+                        - generic [ref=f528e356]:
+                          - generic [ref=f528e358]: Configure, price and quote
+                          - generic [ref=f528e361]:
+                            - generic [ref=f528e362]:
+                              - generic [ref=f528e363]: "90"
+                              - generic [ref=f528e364]: Volume
+                            - generic [ref=f528e365]:
+                              - generic [ref=f528e366]: +88%
+                              - generic [ref=f528e367]: Growth
+                        - generic [ref=f528e371]:
+                          - generic [ref=f528e372]: Software tool used by companies to assist sales teams in configuring products or services, setting pricing based on various factors, and generating quotes for customers. CPQ software streamlines the sales process by automating the configuration, pricing, and quoting tasks, reducing errors and improving efficiency, particularly for complex products with many customizable options. This tool is primarily targeted at sales teams in industries with intricate product offerings, such as manufacturing, technology, and telecommunications, aiming to enhance accuracy and speed in the sales cycle.
+                          - generic [ref=f528e376]: Track Topic
+                  - link "Crypto operating system 140 Volume +1500% Growth A blockchain-based operating system utilizes blockchain ledger technology to manage computer systems or networks, either partially or entirely. This type of operating system enhances security, transparency, and decentralization by using blockchain as a foundational support system, enabling the execution of smart contracts and decentralized applications (dApps) while ensuring data integrity through cryptographic methods. It is particularly beneficial for developers and organizations seeking to leverage blockchain technology for secure and transparent operations. Track Topic" [ref=f528e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crypto-operating-system
+                    - link "Crypto operating system 140 Volume +1500% Growth A blockchain-based operating system utilizes blockchain ledger technology to manage computer systems or networks, either partially or entirely. This type of operating system enhances security, transparency, and decentralization by using blockchain as a foundational support system, enabling the execution of smart contracts and decentralized applications (dApps) while ensuring data integrity through cryptographic methods. It is particularly beneficial for developers and organizations seeking to leverage blockchain technology for secure and transparent operations. Track Topic" [ref=f528e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crypto-operating-system
+                      - generic [ref=f528e380]:
+                        - generic [ref=f528e381]:
+                          - generic [ref=f528e383]: Crypto operating system
+                          - generic [ref=f528e386]:
+                            - generic [ref=f528e387]:
+                              - generic [ref=f528e388]: "140"
+                              - generic [ref=f528e389]: Volume
+                            - generic [ref=f528e390]:
+                              - generic [ref=f528e391]: +1500%
+                              - generic [ref=f528e392]: Growth
+                        - generic [ref=f528e396]:
+                          - generic [ref=f528e397]: A blockchain-based operating system utilizes blockchain ledger technology to manage computer systems or networks, either partially or entirely. This type of operating system enhances security, transparency, and decentralization by using blockchain as a foundational support system, enabling the execution of smart contracts and decentralized applications (dApps) while ensuring data integrity through cryptographic methods. It is particularly beneficial for developers and organizations seeking to leverage blockchain technology for secure and transparent operations.
+                          - generic [ref=f528e401]: Track Topic
+                  - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f528e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                    - link "Mini inkless printer 170 Volume +2000% Growth Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners. Track Topic" [ref=f528e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mini-inkless-printer
+                      - generic [ref=f528e405]:
+                        - generic [ref=f528e406]:
+                          - generic [ref=f528e408]: Mini inkless printer
+                          - generic [ref=f528e411]:
+                            - generic [ref=f528e412]:
+                              - generic [ref=f528e413]: "170"
+                              - generic [ref=f528e414]: Volume
+                            - generic [ref=f528e415]:
+                              - generic [ref=f528e416]: +2000%
+                              - generic [ref=f528e417]: Growth
+                        - generic [ref=f528e421]:
+                          - generic [ref=f528e422]: Compact, portable devices that use thermal printing technology, eliminating the need for ink cartridges. They connect wirelessly via Bluetooth to smartphones and other devices, making them ideal for printing notes, stickers, labels, and small photos on the go. These printers are particularly useful for individuals who need a convenient and mobile printing solution, such as students, travelers, and small business owners.
+                          - generic [ref=f528e426]: Track Topic
+                  - link "B2B BNPL 320 Volume +3600% Growth Business-to-Business Buy Now, Pay Later (B2B BNPL) is a financial solution that allows businesses to purchase goods or services and defer payment to a later date. This model helps businesses manage cash flow by avoiding immediate financial strain and often involves larger transaction amounts, longer payment terms, and more complex agreements compared to consumer BNPL. Suppliers benefit from this model by closing sales more efficiently and maintaining predictable cash flow. Track Topic" [ref=f528e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/b2b-bnpl
+                    - link "B2B BNPL 320 Volume +3600% Growth Business-to-Business Buy Now, Pay Later (B2B BNPL) is a financial solution that allows businesses to purchase goods or services and defer payment to a later date. This model helps businesses manage cash flow by avoiding immediate financial strain and often involves larger transaction amounts, longer payment terms, and more complex agreements compared to consumer BNPL. Suppliers benefit from this model by closing sales more efficiently and maintaining predictable cash flow. Track Topic" [ref=f528e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/b2b-bnpl
+                      - generic [ref=f528e430]:
+                        - generic [ref=f528e431]:
+                          - generic [ref=f528e433]: B2B BNPL
+                          - generic [ref=f528e436]:
+                            - generic [ref=f528e437]:
+                              - generic [ref=f528e438]: "320"
+                              - generic [ref=f528e439]: Volume
+                            - generic [ref=f528e440]:
+                              - generic [ref=f528e441]: +3600%
+                              - generic [ref=f528e442]: Growth
+                        - generic [ref=f528e446]:
+                          - generic [ref=f528e447]: Business-to-Business Buy Now, Pay Later (B2B BNPL) is a financial solution that allows businesses to purchase goods or services and defer payment to a later date. This model helps businesses manage cash flow by avoiding immediate financial strain and often involves larger transaction amounts, longer payment terms, and more complex agreements compared to consumer BNPL. Suppliers benefit from this model by closing sales more efficiently and maintaining predictable cash flow.
+                          - generic [ref=f528e451]: Track Topic
+                  - link "Blockchain certificates 320 Volume +514% Growth Digital certificates stored on a blockchain, leveraging its decentralized and immutable nature to provide a secure and verifiable way to issue, store, and share certificates. These certificates ensure integrity, transparency, and security, making them suitable for academic credentials, professional certifications, and other verifiable documents. Blockchain certificates are particularly beneficial for institutions and individuals seeking a reliable and tamper-proof method of credential verification. Track Topic" [ref=f528e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blockchain-certificates
+                    - link "Blockchain certificates 320 Volume +514% Growth Digital certificates stored on a blockchain, leveraging its decentralized and immutable nature to provide a secure and verifiable way to issue, store, and share certificates. These certificates ensure integrity, transparency, and security, making them suitable for academic credentials, professional certifications, and other verifiable documents. Blockchain certificates are particularly beneficial for institutions and individuals seeking a reliable and tamper-proof method of credential verification. Track Topic" [ref=f528e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blockchain-certificates
+                      - generic [ref=f528e455]:
+                        - generic [ref=f528e456]:
+                          - generic [ref=f528e458]: Blockchain certificates
+                          - generic [ref=f528e461]:
+                            - generic [ref=f528e462]:
+                              - generic [ref=f528e463]: "320"
+                              - generic [ref=f528e464]: Volume
+                            - generic [ref=f528e465]:
+                              - generic [ref=f528e466]: +514%
+                              - generic [ref=f528e467]: Growth
+                        - generic [ref=f528e471]:
+                          - generic [ref=f528e472]: Digital certificates stored on a blockchain, leveraging its decentralized and immutable nature to provide a secure and verifiable way to issue, store, and share certificates. These certificates ensure integrity, transparency, and security, making them suitable for academic credentials, professional certifications, and other verifiable documents. Blockchain certificates are particularly beneficial for institutions and individuals seeking a reliable and tamper-proof method of credential verification.
+                          - generic [ref=f528e476]: Track Topic
+                  - link "Drone startups 320 Volume +1333% Growth Emerging companies in the drone industry are focusing on innovative applications such as delivery, defense, and robotics. These startups, including Quantum Systems, Zipline, Shield AI, Corvus Robotics, Move AI, Argo Space, and Stark Drones Corporation, are distinguished by their specialized technologies and solutions that cater to various sectors. The primary beneficiaries of these advancements are industries seeking to enhance operational efficiency and capabilities through the use of drone technology. Track Topic" [ref=f528e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/drone-startups-tmNDs56B
+                    - link "Drone startups 320 Volume +1333% Growth Emerging companies in the drone industry are focusing on innovative applications such as delivery, defense, and robotics. These startups, including Quantum Systems, Zipline, Shield AI, Corvus Robotics, Move AI, Argo Space, and Stark Drones Corporation, are distinguished by their specialized technologies and solutions that cater to various sectors. The primary beneficiaries of these advancements are industries seeking to enhance operational efficiency and capabilities through the use of drone technology. Track Topic" [ref=f528e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/drone-startups-tmNDs56B
+                      - generic [ref=f528e480]:
+                        - generic [ref=f528e481]:
+                          - generic [ref=f528e483]: Drone startups
+                          - generic [ref=f528e486]:
+                            - generic [ref=f528e487]:
+                              - generic [ref=f528e488]: "320"
+                              - generic [ref=f528e489]: Volume
+                            - generic [ref=f528e490]:
+                              - generic [ref=f528e491]: +1333%
+                              - generic [ref=f528e492]: Growth
+                        - generic [ref=f528e496]:
+                          - generic [ref=f528e497]: Emerging companies in the drone industry are focusing on innovative applications such as delivery, defense, and robotics. These startups, including Quantum Systems, Zipline, Shield AI, Corvus Robotics, Move AI, Argo Space, and Stark Drones Corporation, are distinguished by their specialized technologies and solutions that cater to various sectors. The primary beneficiaries of these advancements are industries seeking to enhance operational efficiency and capabilities through the use of drone technology.
+                          - generic [ref=f528e501]: Track Topic
+                  - link "Enterprise Knowledge Graph 480 Volume +6100% Growth A system that organizes and connects all the data relevant to an organization into a cohesive, artificial data brain. This system consolidates, standardizes, and reconciles siloed information to create organizational knowledge, enhancing decision-making, maximizing data reuse, and improving data precision, meaning, and flexibility. It is primarily beneficial for organizations seeking to augment their decision-making processes through a unified and comprehensive view of their data. Track Topic" [ref=f528e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-knowledge-graph
+                    - link "Enterprise Knowledge Graph 480 Volume +6100% Growth A system that organizes and connects all the data relevant to an organization into a cohesive, artificial data brain. This system consolidates, standardizes, and reconciles siloed information to create organizational knowledge, enhancing decision-making, maximizing data reuse, and improving data precision, meaning, and flexibility. It is primarily beneficial for organizations seeking to augment their decision-making processes through a unified and comprehensive view of their data. Track Topic" [ref=f528e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-knowledge-graph
+                      - generic [ref=f528e505]:
+                        - generic [ref=f528e506]:
+                          - generic [ref=f528e508]: Enterprise Knowledge Graph
+                          - generic [ref=f528e511]:
+                            - generic [ref=f528e512]:
+                              - generic [ref=f528e513]: "480"
+                              - generic [ref=f528e514]: Volume
+                            - generic [ref=f528e515]:
+                              - generic [ref=f528e516]: +6100%
+                              - generic [ref=f528e517]: Growth
+                        - generic [ref=f528e521]:
+                          - generic [ref=f528e522]: A system that organizes and connects all the data relevant to an organization into a cohesive, artificial data brain. This system consolidates, standardizes, and reconciles siloed information to create organizational knowledge, enhancing decision-making, maximizing data reuse, and improving data precision, meaning, and flexibility. It is primarily beneficial for organizations seeking to augment their decision-making processes through a unified and comprehensive view of their data.
+                          - generic [ref=f528e526]: Track Topic
+                  - link "Decentralized identifier 590 Volume +2600% Growth A decentralized identifier (DID) is a new type of identifier that enables verifiable, self-sovereign digital identities. DIDs are designed to be decentralized, meaning they do not rely on a central authority or intermediary, and they use cryptographic techniques to ensure the security and integrity of identity data. This technology is particularly beneficial for individuals and organizations seeking greater control over their digital identities and privacy-preserving interactions. Track Topic" [ref=f528e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/decentralized-identifier
+                    - link "Decentralized identifier 590 Volume +2600% Growth A decentralized identifier (DID) is a new type of identifier that enables verifiable, self-sovereign digital identities. DIDs are designed to be decentralized, meaning they do not rely on a central authority or intermediary, and they use cryptographic techniques to ensure the security and integrity of identity data. This technology is particularly beneficial for individuals and organizations seeking greater control over their digital identities and privacy-preserving interactions. Track Topic" [ref=f528e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/decentralized-identifier
+                      - generic [ref=f528e530]:
+                        - generic [ref=f528e531]:
+                          - generic [ref=f528e533]: Decentralized identifier
+                          - generic [ref=f528e536]:
+                            - generic [ref=f528e537]:
+                              - generic [ref=f528e538]: "590"
+                              - generic [ref=f528e539]: Volume
+                            - generic [ref=f528e540]:
+                              - generic [ref=f528e541]: +2600%
+                              - generic [ref=f528e542]: Growth
+                        - generic [ref=f528e546]:
+                          - generic [ref=f528e547]: A decentralized identifier (DID) is a new type of identifier that enables verifiable, self-sovereign digital identities. DIDs are designed to be decentralized, meaning they do not rely on a central authority or intermediary, and they use cryptographic techniques to ensure the security and integrity of identity data. This technology is particularly beneficial for individuals and organizations seeking greater control over their digital identities and privacy-preserving interactions.
+                          - generic [ref=f528e551]: Track Topic
+                  - link "Micro-Fulfillment 880 Volume +2600% Growth Micro-fulfillment involves the use of small-scale automated fulfillment centers located near urban areas to expedite order processing and delivery. This method aims to enhance delivery speed and customer satisfaction by positioning inventory closer to consumers, thereby reducing shipping times. The primary beneficiaries of micro-fulfillment are e-commerce businesses and their customers who demand quick and efficient order fulfillment. Track Topic" [ref=f528e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/micro-fulfillment
+                    - link "Micro-Fulfillment 880 Volume +2600% Growth Micro-fulfillment involves the use of small-scale automated fulfillment centers located near urban areas to expedite order processing and delivery. This method aims to enhance delivery speed and customer satisfaction by positioning inventory closer to consumers, thereby reducing shipping times. The primary beneficiaries of micro-fulfillment are e-commerce businesses and their customers who demand quick and efficient order fulfillment. Track Topic" [ref=f528e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/micro-fulfillment
+                      - generic [ref=f528e555]:
+                        - generic [ref=f528e556]:
+                          - generic [ref=f528e558]: Micro-Fulfillment
+                          - generic [ref=f528e561]:
+                            - generic [ref=f528e562]:
+                              - generic [ref=f528e563]: "880"
+                              - generic [ref=f528e564]: Volume
+                            - generic [ref=f528e565]:
+                              - generic [ref=f528e566]: +2600%
+                              - generic [ref=f528e567]: Growth
+                        - generic [ref=f528e571]:
+                          - generic [ref=f528e572]: Micro-fulfillment involves the use of small-scale automated fulfillment centers located near urban areas to expedite order processing and delivery. This method aims to enhance delivery speed and customer satisfaction by positioning inventory closer to consumers, thereby reducing shipping times. The primary beneficiaries of micro-fulfillment are e-commerce businesses and their customers who demand quick and efficient order fulfillment.
+                          - generic [ref=f528e576]: Track Topic
+                  - link "Carbon accounting software 1K Volume +5100% Growth Software designed to help organizations measure, manage, and report their greenhouse gas emissions and carbon footprints. It is crucial for complying with environmental regulations, enhancing consumer trust, and promoting sustainability, often including features for data collection, emissions calculation, and reporting. This software is primarily targeted at businesses and organizations committed to reducing their environmental impact and adhering to regulatory requirements. Track Topic" [ref=f528e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/carbon-accounting-software
+                    - link "Carbon accounting software 1K Volume +5100% Growth Software designed to help organizations measure, manage, and report their greenhouse gas emissions and carbon footprints. It is crucial for complying with environmental regulations, enhancing consumer trust, and promoting sustainability, often including features for data collection, emissions calculation, and reporting. This software is primarily targeted at businesses and organizations committed to reducing their environmental impact and adhering to regulatory requirements. Track Topic" [ref=f528e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/carbon-accounting-software
+                      - generic [ref=f528e580]:
+                        - generic [ref=f528e581]:
+                          - generic [ref=f528e583]: Carbon accounting software
+                          - generic [ref=f528e586]:
+                            - generic [ref=f528e587]:
+                              - generic [ref=f528e588]: 1K
+                              - generic [ref=f528e589]: Volume
+                            - generic [ref=f528e590]:
+                              - generic [ref=f528e591]: +5100%
+                              - generic [ref=f528e592]: Growth
+                        - generic [ref=f528e596]:
+                          - generic [ref=f528e597]: Software designed to help organizations measure, manage, and report their greenhouse gas emissions and carbon footprints. It is crucial for complying with environmental regulations, enhancing consumer trust, and promoting sustainability, often including features for data collection, emissions calculation, and reporting. This software is primarily targeted at businesses and organizations committed to reducing their environmental impact and adhering to regulatory requirements.
+                          - generic [ref=f528e601]: Track Topic
+                  - link "Frozen kimbap 1.9K Volume +4300% Growth A Korean dish resembling sushi rolls, typically made with cooked ingredients wrapped in seaweed and rice. This convenient, ready-to-eat version of traditional kimbap is stored in the freezer and can be quickly prepared by thawing or microwaving, offering a quick meal or snack option. It is popular among individuals seeking a fast and easy meal solution, often including a variety of fillings such as vegetables, meat, or seafood. Track Topic" [ref=f528e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/frozen-kimbap-eMnfezpF
+                    - link "Frozen kimbap 1.9K Volume +4300% Growth A Korean dish resembling sushi rolls, typically made with cooked ingredients wrapped in seaweed and rice. This convenient, ready-to-eat version of traditional kimbap is stored in the freezer and can be quickly prepared by thawing or microwaving, offering a quick meal or snack option. It is popular among individuals seeking a fast and easy meal solution, often including a variety of fillings such as vegetables, meat, or seafood. Track Topic" [ref=f528e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/frozen-kimbap-eMnfezpF
+                      - generic [ref=f528e605]:
+                        - generic [ref=f528e606]:
+                          - generic [ref=f528e608]: Frozen kimbap
+                          - generic [ref=f528e611]:
+                            - generic [ref=f528e612]:
+                              - generic [ref=f528e613]: 1.9K
+                              - generic [ref=f528e614]: Volume
+                            - generic [ref=f528e615]:
+                              - generic [ref=f528e616]: +4300%
+                              - generic [ref=f528e617]: Growth
+                        - generic [ref=f528e621]:
+                          - generic [ref=f528e622]: A Korean dish resembling sushi rolls, typically made with cooked ingredients wrapped in seaweed and rice. This convenient, ready-to-eat version of traditional kimbap is stored in the freezer and can be quickly prepared by thawing or microwaving, offering a quick meal or snack option. It is popular among individuals seeking a fast and easy meal solution, often including a variety of fillings such as vegetables, meat, or seafood.
+                          - generic [ref=f528e626]: Track Topic
+                  - link "Flywheel effect 3.6K Volume +171% Growth Concept that describes how small, consistent efforts can build momentum over time, leading to significant results. It is often used in business and organizational contexts to illustrate how sustained effort and incremental improvements can lead to exponential growth and success, as popularized by Jim Collins in his book 'Good to Great.' This concept is particularly relevant for businesses and organizations aiming for long-term success through persistent and consistent efforts. Track Topic" [ref=f528e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/flywheel-effect
+                    - link "Flywheel effect 3.6K Volume +171% Growth Concept that describes how small, consistent efforts can build momentum over time, leading to significant results. It is often used in business and organizational contexts to illustrate how sustained effort and incremental improvements can lead to exponential growth and success, as popularized by Jim Collins in his book 'Good to Great.' This concept is particularly relevant for businesses and organizations aiming for long-term success through persistent and consistent efforts. Track Topic" [ref=f528e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/flywheel-effect
+                      - generic [ref=f528e630]:
+                        - generic [ref=f528e631]:
+                          - generic [ref=f528e633]: Flywheel effect
+                          - generic [ref=f528e636]:
+                            - generic [ref=f528e637]:
+                              - generic [ref=f528e638]: 3.6K
+                              - generic [ref=f528e639]: Volume
+                            - generic [ref=f528e640]:
+                              - generic [ref=f528e641]: +171%
+                              - generic [ref=f528e642]: Growth
+                        - generic [ref=f528e646]:
+                          - generic [ref=f528e647]: Concept that describes how small, consistent efforts can build momentum over time, leading to significant results. It is often used in business and organizational contexts to illustrate how sustained effort and incremental improvements can lead to exponential growth and success, as popularized by Jim Collins in his book 'Good to Great.' This concept is particularly relevant for businesses and organizations aiming for long-term success through persistent and consistent efforts.
+                          - generic [ref=f528e651]: Track Topic
+                  - link "Duty drawback 4.4K Volume +36% Growth A refund program for customs duties, taxes, and fees paid on imported merchandise that is later exported or destroyed. The duty drawback program aims to encourage U.S. businesses to export more by reducing the costs associated with importing goods that are subsequently exported. It is administered by the U.S. Customs and Border Protection (CBP) and benefits businesses involved in international trade. Track Topic" [ref=f528e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/duty-drawback
+                    - link "Duty drawback 4.4K Volume +36% Growth A refund program for customs duties, taxes, and fees paid on imported merchandise that is later exported or destroyed. The duty drawback program aims to encourage U.S. businesses to export more by reducing the costs associated with importing goods that are subsequently exported. It is administered by the U.S. Customs and Border Protection (CBP) and benefits businesses involved in international trade. Track Topic" [ref=f528e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/duty-drawback
+                      - generic [ref=f528e655]:
+                        - generic [ref=f528e656]:
+                          - generic [ref=f528e658]: Duty drawback
+                          - generic [ref=f528e661]:
+                            - generic [ref=f528e662]:
+                              - generic [ref=f528e663]: 4.4K
+                              - generic [ref=f528e664]: Volume
+                            - generic [ref=f528e665]:
+                              - generic [ref=f528e666]: +36%
+                              - generic [ref=f528e667]: Growth
+                        - generic [ref=f528e671]:
+                          - generic [ref=f528e672]: A refund program for customs duties, taxes, and fees paid on imported merchandise that is later exported or destroyed. The duty drawback program aims to encourage U.S. businesses to export more by reducing the costs associated with importing goods that are subsequently exported. It is administered by the U.S. Customs and Border Protection (CBP) and benefits businesses involved in international trade.
+                          - generic [ref=f528e676]: Track Topic
+                  - link "Vendor-managed inventory 4.4K Volume +2900% Growth Vendor-managed inventory (VMI) is a supply chain practice where the supplier is responsible for managing and replenishing inventory for the customer. This approach allows the vendor to monitor the customer's inventory levels and make decisions about restocking quantities and timing, leading to improved inventory turnover and reduced stockouts. VMI primarily benefits retailers and distributors by enhancing inventory management, reducing costs, and improving supply chain efficiency. Track Topic" [ref=f528e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vendor-managed-inventory
+                    - link "Vendor-managed inventory 4.4K Volume +2900% Growth Vendor-managed inventory (VMI) is a supply chain practice where the supplier is responsible for managing and replenishing inventory for the customer. This approach allows the vendor to monitor the customer's inventory levels and make decisions about restocking quantities and timing, leading to improved inventory turnover and reduced stockouts. VMI primarily benefits retailers and distributors by enhancing inventory management, reducing costs, and improving supply chain efficiency. Track Topic" [ref=f528e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vendor-managed-inventory
+                      - generic [ref=f528e680]:
+                        - generic [ref=f528e681]:
+                          - generic [ref=f528e683]: Vendor-managed inventory
+                          - generic [ref=f528e686]:
+                            - generic [ref=f528e687]:
+                              - generic [ref=f528e688]: 4.4K
+                              - generic [ref=f528e689]: Volume
+                            - generic [ref=f528e690]:
+                              - generic [ref=f528e691]: +2900%
+                              - generic [ref=f528e692]: Growth
+                        - generic [ref=f528e696]:
+                          - generic [ref=f528e697]: Vendor-managed inventory (VMI) is a supply chain practice where the supplier is responsible for managing and replenishing inventory for the customer. This approach allows the vendor to monitor the customer's inventory levels and make decisions about restocking quantities and timing, leading to improved inventory turnover and reduced stockouts. VMI primarily benefits retailers and distributors by enhancing inventory management, reducing costs, and improving supply chain efficiency.
+                          - generic [ref=f528e701]: Track Topic
+                  - link "Ai mapping 5.4K Volume +1900% Growth The use of artificial intelligence in mapping enhances the creation and analysis of maps across diverse environments, including indoor, outdoor, underwater, and outer space settings. AI mapping improves the accuracy and efficiency of mapping systems by leveraging advanced AI technologies, which can process large datasets and provide real-time updates. This technology is particularly beneficial for industries and professionals involved in navigation, geospatial analysis, and environmental monitoring. Track Topic" [ref=f528e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-mapping-wtcst5jF
+                    - link "Ai mapping 5.4K Volume +1900% Growth The use of artificial intelligence in mapping enhances the creation and analysis of maps across diverse environments, including indoor, outdoor, underwater, and outer space settings. AI mapping improves the accuracy and efficiency of mapping systems by leveraging advanced AI technologies, which can process large datasets and provide real-time updates. This technology is particularly beneficial for industries and professionals involved in navigation, geospatial analysis, and environmental monitoring. Track Topic" [ref=f528e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-mapping-wtcst5jF
+                      - generic [ref=f528e705]:
+                        - generic [ref=f528e706]:
+                          - generic [ref=f528e708]: Ai mapping
+                          - generic [ref=f528e711]:
+                            - generic [ref=f528e712]:
+                              - generic [ref=f528e713]: 5.4K
+                              - generic [ref=f528e714]: Volume
+                            - generic [ref=f528e715]:
+                              - generic [ref=f528e716]: +1900%
+                              - generic [ref=f528e717]: Growth
+                        - generic [ref=f528e721]:
+                          - generic [ref=f528e722]: The use of artificial intelligence in mapping enhances the creation and analysis of maps across diverse environments, including indoor, outdoor, underwater, and outer space settings. AI mapping improves the accuracy and efficiency of mapping systems by leveraging advanced AI technologies, which can process large datasets and provide real-time updates. This technology is particularly beneficial for industries and professionals involved in navigation, geospatial analysis, and environmental monitoring.
+                          - generic [ref=f528e726]: Track Topic
+                  - link "Ai strategy 5.4K Volume +3300% Growth Strategic approach that involves developing a clear vision for the use of artificial intelligence within an organization. It includes identifying and prioritizing AI use cases, ensuring enabling factors such as data and technology infrastructure are in place, implementing ethical principles, and establishing governance structures. AI strategy is essential for organizations aiming to leverage AI for competitive advantage, operational efficiency, and innovation. Track Topic" [ref=f528e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-strategy
+                    - link "Ai strategy 5.4K Volume +3300% Growth Strategic approach that involves developing a clear vision for the use of artificial intelligence within an organization. It includes identifying and prioritizing AI use cases, ensuring enabling factors such as data and technology infrastructure are in place, implementing ethical principles, and establishing governance structures. AI strategy is essential for organizations aiming to leverage AI for competitive advantage, operational efficiency, and innovation. Track Topic" [ref=f528e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-strategy
+                      - generic [ref=f528e730]:
+                        - generic [ref=f528e731]:
+                          - generic [ref=f528e733]: Ai strategy
+                          - generic [ref=f528e736]:
+                            - generic [ref=f528e737]:
+                              - generic [ref=f528e738]: 5.4K
+                              - generic [ref=f528e739]: Volume
+                            - generic [ref=f528e740]:
+                              - generic [ref=f528e741]: +3300%
+                              - generic [ref=f528e742]: Growth
+                        - generic [ref=f528e746]:
+                          - generic [ref=f528e747]: Strategic approach that involves developing a clear vision for the use of artificial intelligence within an organization. It includes identifying and prioritizing AI use cases, ensuring enabling factors such as data and technology infrastructure are in place, implementing ethical principles, and establishing governance structures. AI strategy is essential for organizations aiming to leverage AI for competitive advantage, operational efficiency, and innovation.
+                          - generic [ref=f528e751]: Track Topic
+                  - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f528e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                    - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f528e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                      - generic [ref=f528e755]:
+                        - generic [ref=f528e756]:
+                          - generic [ref=f528e758]: Global capability center
+                          - generic [ref=f528e761]:
+                            - generic [ref=f528e762]:
+                              - generic [ref=f528e763]: 8.1K
+                              - generic [ref=f528e764]: Volume
+                            - generic [ref=f528e765]:
+                              - generic [ref=f528e766]: +7000%
+                              - generic [ref=f528e767]: Growth
+                        - generic [ref=f528e771]:
+                          - generic [ref=f528e772]: Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions.
+                          - generic [ref=f528e776]: Track Topic
+                  - link "Business Process Outsourcing 9.9K Volume +150% Growth Business Process Outsourcing (BPO) involves contracting standard business functions to be handled by a third-party service provider. It is commonly used for tasks such as customer service, payroll, human resources, accounting, and other administrative functions, allowing companies to reduce costs, improve efficiency, and focus on their core business activities. BPO services are primarily targeted at businesses looking to streamline operations and enhance productivity by leveraging specialized external expertise. Track Topic" [ref=f528e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-process-outsourcing
+                    - link "Business Process Outsourcing 9.9K Volume +150% Growth Business Process Outsourcing (BPO) involves contracting standard business functions to be handled by a third-party service provider. It is commonly used for tasks such as customer service, payroll, human resources, accounting, and other administrative functions, allowing companies to reduce costs, improve efficiency, and focus on their core business activities. BPO services are primarily targeted at businesses looking to streamline operations and enhance productivity by leveraging specialized external expertise. Track Topic" [ref=f528e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-process-outsourcing
+                      - generic [ref=f528e780]:
+                        - generic [ref=f528e781]:
+                          - generic [ref=f528e783]: Business Process Outsourcing
+                          - generic [ref=f528e786]:
+                            - generic [ref=f528e787]:
+                              - generic [ref=f528e788]: 9.9K
+                              - generic [ref=f528e789]: Volume
+                            - generic [ref=f528e790]:
+                              - generic [ref=f528e791]: +150%
+                              - generic [ref=f528e792]: Growth
+                        - generic [ref=f528e796]:
+                          - generic [ref=f528e797]: Business Process Outsourcing (BPO) involves contracting standard business functions to be handled by a third-party service provider. It is commonly used for tasks such as customer service, payroll, human resources, accounting, and other administrative functions, allowing companies to reduce costs, improve efficiency, and focus on their core business activities. BPO services are primarily targeted at businesses looking to streamline operations and enhance productivity by leveraging specialized external expertise.
+                          - generic [ref=f528e801]: Track Topic
+                  - link "Business process management 12.1K Volume +116% Growth Systematic approach to improving an organization's business processes through design, modeling, execution, monitoring, and optimization. BPM aims to enhance efficiency, effectiveness, and agility in operations by aligning processes with strategic goals, often utilizing various methodologies and tools. It is particularly beneficial for organizations seeking to streamline operations, reduce costs, and improve overall performance. Track Topic" [ref=f528e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-process-management
+                    - link "Business process management 12.1K Volume +116% Growth Systematic approach to improving an organization's business processes through design, modeling, execution, monitoring, and optimization. BPM aims to enhance efficiency, effectiveness, and agility in operations by aligning processes with strategic goals, often utilizing various methodologies and tools. It is particularly beneficial for organizations seeking to streamline operations, reduce costs, and improve overall performance. Track Topic" [ref=f528e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-process-management
+                      - generic [ref=f528e805]:
+                        - generic [ref=f528e806]:
+                          - generic [ref=f528e808]: Business process management
+                          - generic [ref=f528e811]:
+                            - generic [ref=f528e812]:
+                              - generic [ref=f528e813]: 12.1K
+                              - generic [ref=f528e814]: Volume
+                            - generic [ref=f528e815]:
+                              - generic [ref=f528e816]: +116%
+                              - generic [ref=f528e817]: Growth
+                        - generic [ref=f528e821]:
+                          - generic [ref=f528e822]: Systematic approach to improving an organization's business processes through design, modeling, execution, monitoring, and optimization. BPM aims to enhance efficiency, effectiveness, and agility in operations by aligning processes with strategic goals, often utilizing various methodologies and tools. It is particularly beneficial for organizations seeking to streamline operations, reduce costs, and improve overall performance.
+                          - generic [ref=f528e826]: Track Topic
+                  - link "IIoT 12.1K Volume +105% Growth The Industrial Internet of Things (IIoT) involves the integration of smart sensors, connectivity, data analytics, edge computing, cloud computing, and security measures to enhance industrial processes and operations. It aims to improve efficiency, reduce costs, and increase safety and reliability in industrial settings by enabling real-time monitoring and data-driven decision-making. IIoT primarily benefits industries such as manufacturing, energy, and transportation, where operational efficiency and safety are critical. Track Topic" [ref=f528e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/iiot
+                    - link "IIoT 12.1K Volume +105% Growth The Industrial Internet of Things (IIoT) involves the integration of smart sensors, connectivity, data analytics, edge computing, cloud computing, and security measures to enhance industrial processes and operations. It aims to improve efficiency, reduce costs, and increase safety and reliability in industrial settings by enabling real-time monitoring and data-driven decision-making. IIoT primarily benefits industries such as manufacturing, energy, and transportation, where operational efficiency and safety are critical. Track Topic" [ref=f528e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/iiot
+                      - generic [ref=f528e830]:
+                        - generic [ref=f528e831]:
+                          - generic [ref=f528e833]: IIoT
+                          - generic [ref=f528e836]:
+                            - generic [ref=f528e837]:
+                              - generic [ref=f528e838]: 12.1K
+                              - generic [ref=f528e839]: Volume
+                            - generic [ref=f528e840]:
+                              - generic [ref=f528e841]: +105%
+                              - generic [ref=f528e842]: Growth
+                        - generic [ref=f528e846]:
+                          - generic [ref=f528e847]: The Industrial Internet of Things (IIoT) involves the integration of smart sensors, connectivity, data analytics, edge computing, cloud computing, and security measures to enhance industrial processes and operations. It aims to improve efficiency, reduce costs, and increase safety and reliability in industrial settings by enabling real-time monitoring and data-driven decision-making. IIoT primarily benefits industries such as manufacturing, energy, and transportation, where operational efficiency and safety are critical.
+                          - generic [ref=f528e851]: Track Topic
+                  - link "Export & import business 14.8K Volume +533% Growth The export and import business involves the buying and selling of goods and services across international borders. It allows companies to expand their markets, increase sales, and diversify revenue streams by exporting, while importing helps meet consumer demand, reduce costs, or obtain products not available locally. This business is essential for companies looking to engage in international trade and benefit from global market opportunities. Track Topic" [ref=f528e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/export-and-import-business
+                    - link "Export & import business 14.8K Volume +533% Growth The export and import business involves the buying and selling of goods and services across international borders. It allows companies to expand their markets, increase sales, and diversify revenue streams by exporting, while importing helps meet consumer demand, reduce costs, or obtain products not available locally. This business is essential for companies looking to engage in international trade and benefit from global market opportunities. Track Topic" [ref=f528e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/export-and-import-business
+                      - generic [ref=f528e855]:
+                        - generic [ref=f528e856]:
+                          - generic [ref=f528e858]: Export & import business
+                          - generic [ref=f528e861]:
+                            - generic [ref=f528e862]:
+                              - generic [ref=f528e863]: 14.8K
+                              - generic [ref=f528e864]: Volume
+                            - generic [ref=f528e865]:
+                              - generic [ref=f528e866]: +533%
+                              - generic [ref=f528e867]: Growth
+                        - generic [ref=f528e871]:
+                          - generic [ref=f528e872]: The export and import business involves the buying and selling of goods and services across international borders. It allows companies to expand their markets, increase sales, and diversify revenue streams by exporting, while importing helps meet consumer demand, reduce costs, or obtain products not available locally. This business is essential for companies looking to engage in international trade and benefit from global market opportunities.
+                          - generic [ref=f528e876]: Track Topic
+                  - link "Wax melter 14.8K Volume +6% Growth A device used to melt wax for various purposes, such as candle making, crafting, or industrial applications. It typically consists of a heating element and a container to hold the wax, heating it to a liquid state for easier use in molds or other processes. Wax melters are commonly used by candle makers, crafters, and industries requiring wax as a lubricant or coating. Track Topic" [ref=f528e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wax-melter
+                    - link "Wax melter 14.8K Volume +6% Growth A device used to melt wax for various purposes, such as candle making, crafting, or industrial applications. It typically consists of a heating element and a container to hold the wax, heating it to a liquid state for easier use in molds or other processes. Wax melters are commonly used by candle makers, crafters, and industries requiring wax as a lubricant or coating. Track Topic" [ref=f528e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wax-melter
+                      - generic [ref=f528e880]:
+                        - generic [ref=f528e881]:
+                          - generic [ref=f528e883]: Wax melter
+                          - generic [ref=f528e886]:
+                            - generic [ref=f528e887]:
+                              - generic [ref=f528e888]: 14.8K
+                              - generic [ref=f528e889]: Volume
+                            - generic [ref=f528e890]:
+                              - generic [ref=f528e891]: +6%
+                              - generic [ref=f528e892]: Growth
+                        - generic [ref=f528e896]:
+                          - generic [ref=f528e897]: A device used to melt wax for various purposes, such as candle making, crafting, or industrial applications. It typically consists of a heating element and a container to hold the wax, heating it to a liquid state for easier use in molds or other processes. Wax melters are commonly used by candle makers, crafters, and industries requiring wax as a lubricant or coating.
+                          - generic [ref=f528e901]: Track Topic
+                  - link "Go to market strategy 18.1K Volume +137% Growth A Go to Market (GTM) strategy is a comprehensive plan that outlines how a company will introduce and sell its products or services to customers. It includes key components such as market research, target audience identification, value proposition, marketing and sales tactics, pricing strategy, distribution plan, and metrics for success, ensuring a structured approach to market entry. This strategy is essential for businesses aiming to successfully launch and gain traction in competitive markets. Track Topic" [ref=f528e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/go-to-market-strategy
+                    - link "Go to market strategy 18.1K Volume +137% Growth A Go to Market (GTM) strategy is a comprehensive plan that outlines how a company will introduce and sell its products or services to customers. It includes key components such as market research, target audience identification, value proposition, marketing and sales tactics, pricing strategy, distribution plan, and metrics for success, ensuring a structured approach to market entry. This strategy is essential for businesses aiming to successfully launch and gain traction in competitive markets. Track Topic" [ref=f528e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/go-to-market-strategy
+                      - generic [ref=f528e905]:
+                        - generic [ref=f528e906]:
+                          - generic [ref=f528e908]: Go to market strategy
+                          - generic [ref=f528e911]:
+                            - generic [ref=f528e912]:
+                              - generic [ref=f528e913]: 18.1K
+                              - generic [ref=f528e914]: Volume
+                            - generic [ref=f528e915]:
+                              - generic [ref=f528e916]: +137%
+                              - generic [ref=f528e917]: Growth
+                        - generic [ref=f528e921]:
+                          - generic [ref=f528e922]: A Go to Market (GTM) strategy is a comprehensive plan that outlines how a company will introduce and sell its products or services to customers. It includes key components such as market research, target audience identification, value proposition, marketing and sales tactics, pricing strategy, distribution plan, and metrics for success, ensuring a structured approach to market entry. This strategy is essential for businesses aiming to successfully launch and gain traction in competitive markets.
+                          - generic [ref=f528e926]: Track Topic
+                  - link "Smell proof bag 18.1K Volume +30% Growth Specialized containers designed to neutralize and contain odors, often made from materials like Mylar. These bags may include features such as locks and dog-tested effectiveness, differentiating them from standard storage bags. Smell-proof bags are particularly useful for individuals who need to discreetly store items with strong odors, such as travelers, outdoor enthusiasts, and those handling aromatic substances. Track Topic" [ref=f528e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smell-proof-bag
+                    - link "Smell proof bag 18.1K Volume +30% Growth Specialized containers designed to neutralize and contain odors, often made from materials like Mylar. These bags may include features such as locks and dog-tested effectiveness, differentiating them from standard storage bags. Smell-proof bags are particularly useful for individuals who need to discreetly store items with strong odors, such as travelers, outdoor enthusiasts, and those handling aromatic substances. Track Topic" [ref=f528e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smell-proof-bag
+                      - generic [ref=f528e930]:
+                        - generic [ref=f528e931]:
+                          - generic [ref=f528e933]: Smell proof bag
+                          - generic [ref=f528e936]:
+                            - generic [ref=f528e937]:
+                              - generic [ref=f528e938]: 18.1K
+                              - generic [ref=f528e939]: Volume
+                            - generic [ref=f528e940]:
+                              - generic [ref=f528e941]: +30%
+                              - generic [ref=f528e942]: Growth
+                        - generic [ref=f528e946]:
+                          - generic [ref=f528e947]: Specialized containers designed to neutralize and contain odors, often made from materials like Mylar. These bags may include features such as locks and dog-tested effectiveness, differentiating them from standard storage bags. Smell-proof bags are particularly useful for individuals who need to discreetly store items with strong odors, such as travelers, outdoor enthusiasts, and those handling aromatic substances.
+                          - generic [ref=f528e951]: Track Topic
+                  - link "Contingent worker 22.2K Volume +51% Growth Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences. Track Topic" [ref=f528e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/contingent-worker
+                    - link "Contingent worker 22.2K Volume +51% Growth Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences. Track Topic" [ref=f528e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/contingent-worker
+                      - generic [ref=f528e955]:
+                        - generic [ref=f528e956]:
+                          - generic [ref=f528e958]: Contingent worker
+                          - generic [ref=f528e961]:
+                            - generic [ref=f528e962]:
+                              - generic [ref=f528e963]: 22.2K
+                              - generic [ref=f528e964]: Volume
+                            - generic [ref=f528e965]:
+                              - generic [ref=f528e966]: +51%
+                              - generic [ref=f528e967]: Growth
+                        - generic [ref=f528e971]:
+                          - generic [ref=f528e972]: Individuals who are not employed on a permanent or full-time basis by a company. They work on a temporary, part-time, or contract basis, often hired to complete specific projects, fill in for absent employees, or manage increased workloads during peak periods. This category includes freelancers, independent contractors, consultants, and temporary staff, and it primarily benefits employers needing flexible labor solutions and workers seeking autonomy and varied work experiences.
+                          - generic [ref=f528e976]: Track Topic
+                  - link "Dao tracking 33.1K Volume +104% Growth Technology used for tracking and tracing items throughout their lifecycle. It is designed to provide detailed information about the location and status of items, enhancing transparency and efficiency in supply chain management. This technology can be used by both senders and receivers to monitor the movement and condition of parcels or products, ensuring they reach their destination safely and on time. Track Topic" [ref=f528e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dao-tracking
+                    - link "Dao tracking 33.1K Volume +104% Growth Technology used for tracking and tracing items throughout their lifecycle. It is designed to provide detailed information about the location and status of items, enhancing transparency and efficiency in supply chain management. This technology can be used by both senders and receivers to monitor the movement and condition of parcels or products, ensuring they reach their destination safely and on time. Track Topic" [ref=f528e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dao-tracking
+                      - generic [ref=f528e980]:
+                        - generic [ref=f528e981]:
+                          - generic [ref=f528e983]: Dao tracking
+                          - generic [ref=f528e986]:
+                            - generic [ref=f528e987]:
+                              - generic [ref=f528e988]: 33.1K
+                              - generic [ref=f528e989]: Volume
+                            - generic [ref=f528e990]:
+                              - generic [ref=f528e991]: +104%
+                              - generic [ref=f528e992]: Growth
+                        - generic [ref=f528e996]:
+                          - generic [ref=f528e997]: Technology used for tracking and tracing items throughout their lifecycle. It is designed to provide detailed information about the location and status of items, enhancing transparency and efficiency in supply chain management. This technology can be used by both senders and receivers to monitor the movement and condition of parcels or products, ensuring they reach their destination safely and on time.
+                          - generic [ref=f528e1001]: Track Topic
+                - generic [ref=f528e1003]:
+                  - generic [ref=f528e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f528e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link [ref=f528e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f528e1007]
+              - contentinfo [ref=f528e1009]:
+                - paragraph [ref=f528e1010]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f527e39]:
+          - list "유용한 링크" [ref=f527e41]:
+            - listitem [ref=f527e42]:
+              - link "쿠키 설정" [ref=f527e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f527e44]:
+              - link "법률 정보" [ref=f527e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f527e46]:
+              - link "문의하기" [ref=f527e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f527e48] [cursor=pointer]
+        - contentinfo [ref=f527e53]:
+          - generic [ref=f527e54]:
+            - generic [ref=f527e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f527e56]
+              - paragraph [ref=f527e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f527e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f527e59]:
+              - generic [ref=f527e60]:
+                - paragraph [ref=f527e61]: Semrush
+                - list [ref=f527e62]:
+                  - listitem [ref=f527e63]:
+                    - link "Semrush One" [ref=f527e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f527e65]:
+                    - link "기능" [ref=f527e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f527e67]:
+                    - link "가격" [ref=f527e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f527e69]:
+                    - link "Semrush 비교" [ref=f527e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f527e71]:
+                    - link "성공사례" [ref=f527e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f527e73]:
+                    - link "통계 자료 및 수치" [ref=f527e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f527e75]:
+                    - link "제휴 프로그램" [ref=f527e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f527e77]:
+                - paragraph [ref=f527e78]: 추가 도구
+                - list [ref=f527e79]:
+                  - listitem [ref=f527e80]:
+                    - link "엔터프라이즈 SEO" [ref=f527e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f527e82]:
+                    - link "엔터프라이즈 AIO" [ref=f527e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f527e84]:
+                    - link "엔터프라이즈 SI" [ref=f527e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f527e86]:
+                    - link "Insights24" [ref=f527e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f527e88]:
+                    - link "Mfour" [ref=f527e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f527e90]:
+                    - link "App Center" [ref=f527e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f527e92]:
+                    - link "상위 웹사이트" [ref=f527e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f527e94]:
+                    - link "무료 도구" [ref=f527e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f527e96]:
+                    - link "Sensor" [ref=f527e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f527e98]:
+                - paragraph [ref=f527e99]: 회사
+                - list [ref=f527e100]:
+                  - listitem [ref=f527e101]:
+                    - link "회사 정보" [ref=f527e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f527e103]:
+                    - link "뉴스" [ref=f527e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f527e105]:
+                    - link "지원 가능 직무" [ref=f527e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f527e107]:
+                    - link "파트너" [ref=f527e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f527e109]:
+                    - link "Semrush Select" [ref=f527e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f527e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f527e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f527e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f527e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f527e115]:
+                    - link "문의하기" [ref=f527e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f527e117]:
+                - generic [ref=f527e118]:
+                  - paragraph [ref=f527e119]: 지원
+                  - list [ref=f527e120]:
+                    - listitem [ref=f527e121]:
+                      - link "지식 베이스" [ref=f527e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f527e123]:
+                      - link "아카데미" [ref=f527e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f527e125]:
+                      - link "Semrush API" [ref=f527e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f527e127]:
+                  - paragraph [ref=f527e128]: 업계 뉴스
+                  - list [ref=f527e129]:
+                    - listitem [ref=f527e130]:
+                      - link "Semrush 블로그" [ref=f527e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f527e132]:
+                      - link "웨비나" [ref=f527e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f527e134]:
+                      - link "앰배서더 프로그램" [ref=f527e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f527e136]:
+              - list [ref=f527e137]:
+                - listitem [ref=f527e138]:
+                  - link "Semrush linkedin" [ref=f527e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f527e140]:
+                  - link "Semrush instagram" [ref=f527e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f527e142]:
+                  - link "Semrush tiktok" [ref=f527e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f527e144]:
+                  - link "Semrush youtube" [ref=f527e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f527e146]:
+                  - link "Semrush facebook" [ref=f527e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f527e148]:
+                  - link "Semrush twitter" [ref=f527e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f527e150]:
+                - link "Adobe" [ref=f527e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f527e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f527e154]:
+              - listitem [ref=f527e155]:
+                - link "개인정보처리방침" [ref=f527e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f527e157]:
+                - link "서비스 약관" [ref=f527e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f527e159]:
+                - link "쿠키 설정" [ref=f527e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f527e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f527e164]:
+    
+  - button "Open Intercom Messenger" [ref=f527e165] [cursor=pointer]:
+    - img [ref=f527e167]
+    - generic:
+      - img

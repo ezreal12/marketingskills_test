@@ -1,0 +1,1064 @@
+- generic [active] [ref=f748e1]:
+  - generic [ref=f748e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f748e4]
+    - generic [ref=f748e5]:
+      - main [ref=f748e6]:
+        - generic [ref=f748e8]:
+          - generic [ref=f748e10]:
+            - generic [ref=f748e11]:
+              - link "Go to Semrush home" [ref=f748e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f748e13]
+              - navigation [ref=f748e15]:
+                - link "My apps" [ref=f748e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f748e18]: My apps
+                - link "Store" [ref=f748e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f748e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f748e22]:
+              - link "Exploding Topics" [ref=f748e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f748e25]: Exploding Topics
+            - generic [ref=f748e26]:
+              - link "User manual" [ref=f748e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f748e28]:
+                  - img
+                  - generic [ref=f748e29]: User manual
+              - button "Send feedback" [ref=f748e30] [cursor=pointer]:
+                - generic [ref=f748e31]:
+                  - img
+                  - generic [ref=f748e32]: Send feedback
+              - button "Open the app settings menu" [ref=f748e33] [cursor=pointer]:
+                - img [ref=f748e35]
+          - iframe [ref=f748e38]:
+            - generic [ref=f749e81]:
+              - generic [ref=f749e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f749e83]:
+                  - link [ref=f749e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f749e85]
+                  - link "Dashboard" [ref=f749e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f749e105]
+                    - generic [ref=f749e109]: Dashboard
+                  - link "Trend Tracking" [ref=f749e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f749e112]
+                    - generic [ref=f749e120]: Trend Tracking
+                  - link "Trends Database" [ref=f749e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f749e123]
+                    - generic [ref=f749e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f749e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f749e131]
+                    - generic [ref=f749e135]: TikTok Insights
+                    - generic [ref=f749e136]: BETA
+                  - link "Trend Analysis" [ref=f749e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f749e139]
+                    - generic [ref=f749e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f749e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f749e146]
+                    - generic [ref=f749e149]: Trending Startups
+                    - img [ref=f749e150]
+                  - link "Trending Products" [ref=f749e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f749e154]
+                    - generic [ref=f749e161]: Trending Products
+                  - link "Meta Trends" [ref=f749e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f749e164]
+                    - generic [ref=f749e168]: Meta Trends
+                  - link "Reports Library" [ref=f749e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f749e171]
+                    - generic [ref=f749e178]: Reports Library
+                  - link "API Access" [ref=f749e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f749e181]
+                    - generic [ref=f749e185]: API Access
+              - generic [ref=f749e186]:
+                - generic [ref=f749e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f749e189] [cursor=pointer]:
+                    - img [ref=f749e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f749e196]:
+                  - generic [ref=f749e197]:
+                    - generic [ref=f749e198]: TIMEFRAME
+                    - generic [ref=f749e200] [cursor=pointer]:
+                      - generic [ref=f749e201]: 5 years
+                      - img [ref=f749e202]
+                  - generic [ref=f749e204]:
+                    - generic [ref=f749e205]: category
+                    - generic [ref=f749e207] [cursor=pointer]:
+                      - generic [ref=f749e208]: All
+                      - img [ref=f749e209]
+                  - generic [ref=f749e211]:
+                    - generic [ref=f749e212]: Growth
+                    - generic [ref=f749e214] [cursor=pointer]:
+                      - generic [ref=f749e215]: all
+                      - img [ref=f749e216]
+                  - generic [ref=f749e218]:
+                    - generic [ref=f749e219]: Volume
+                    - generic [ref=f749e221] [cursor=pointer]:
+                      - generic [ref=f749e222]: all
+                      - img [ref=f749e223]
+                  - generic [ref=f749e225]:
+                    - generic [ref=f749e226]: TOTAL FUNDING
+                    - generic [ref=f749e228] [cursor=pointer]:
+                      - generic [ref=f749e229]: all
+                      - img [ref=f749e230]
+                  - generic [ref=f749e232]:
+                    - generic [ref=f749e233]: LATEST ROUND
+                    - generic [ref=f749e235] [cursor=pointer]:
+                      - generic [ref=f749e236]: bootstrapped
+                      - img [ref=f749e237]
+                  - generic [ref=f749e239]:
+                    - generic [ref=f749e240]: NO. EMPLOYEES
+                    - generic [ref=f749e242] [cursor=pointer]:
+                      - generic [ref=f749e243]: all
+                      - img [ref=f749e244]
+                  - generic [ref=f749e246]:
+                    - generic [ref=f749e247]: LOCATION
+                    - generic [ref=f749e249] [cursor=pointer]:
+                      - generic [ref=f749e250]: all
+                      - img [ref=f749e251]
+                - generic [ref=f749e253]:
+                  - table [ref=f749e254] [cursor=pointer]:
+                    - rowgroup [ref=f749e255]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f749e256]:
+                        - columnheader "Company Name" [ref=f749e257]:
+                          - generic [ref=f749e258]:
+                            - generic [ref=f749e260]: Company Name
+                            - img [ref=f749e262]
+                        - columnheader "Growth" [ref=f749e264]:
+                          - generic [ref=f749e265]:
+                            - generic [ref=f749e267]: Growth
+                            - img [ref=f749e270]
+                            - img [ref=f749e273]
+                        - columnheader "Volume" [ref=f749e275]:
+                          - generic [ref=f749e276]:
+                            - generic [ref=f749e278]: Volume
+                            - img [ref=f749e281]
+                            - img [ref=f749e284]
+                        - columnheader "Total Funding" [ref=f749e286]:
+                          - generic [ref=f749e287]:
+                            - generic [ref=f749e289]: Total Funding
+                            - img [ref=f749e291]
+                        - columnheader "Latest Round" [ref=f749e293]:
+                          - generic [ref=f749e294]:
+                            - generic [ref=f749e296]: Latest Round
+                            - img [ref=f749e298]
+                        - columnheader "No. Employees" [ref=f749e300]:
+                          - generic [ref=f749e301]:
+                            - generic [ref=f749e303]: No. Employees
+                            - img [ref=f749e305]
+                        - columnheader "Categories" [ref=f749e307]
+                    - rowgroup [ref=f749e308]:
+                      - row "Courtsite Courtsite is a software company based in Shah Alam, Malaysia, specializing in an online badminton booking platform. The platform allows users to search for and book badminton sport facilities, providing a convenient and efficient way to secure court time. Courtsite primarily targets badminton enthusiasts and sports facility managers looking for a streamlined booking process. +7500% 40.5K Undisclosed Bootstrapped 11-50 Business Technology Entertainment" [ref=f749e309]:
+                        - cell "Courtsite Courtsite is a software company based in Shah Alam, Malaysia, specializing in an online badminton booking platform. The platform allows users to search for and book badminton sport facilities, providing a convenient and efficient way to secure court time. Courtsite primarily targets badminton enthusiasts and sports facility managers looking for a streamlined booking process." [ref=f749e310]:
+                          - generic [ref=f749e311]:
+                            - img [ref=f749e313]
+                            - generic [ref=f749e314]:
+                              - generic [ref=f749e315]: Courtsite
+                              - generic [ref=f749e316]: Courtsite is a software company based in Shah Alam, Malaysia, specializing in an online badminton booking platform. The platform allows users to search for and book badminton sport facilities, providing a convenient and efficient way to secure court time. Courtsite primarily targets badminton enthusiasts and sports facility managers looking for a streamlined booking process.
+                        - cell "+7500%" [ref=f749e317]:
+                          - generic [ref=f749e319]: +7500%
+                        - cell "40.5K" [ref=f749e322]:
+                          - generic [ref=f749e323]: 40.5K
+                        - cell "Undisclosed" [ref=f749e324]:
+                          - generic [ref=f749e325]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e326]:
+                          - generic [ref=f749e327]: Bootstrapped
+                        - cell "11-50" [ref=f749e328]:
+                          - generic [ref=f749e329]: 11-50
+                        - cell "Business Technology Entertainment" [ref=f749e330]:
+                          - generic [ref=f749e331]:
+                            - text: Business
+                            - text: Technology
+                            - text: Entertainment
+                          - link [ref=f749e332]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/courtsite
+                      - row "VTOMAN Global brand specializing in the research, development, manufacturing, and distribution of lithium-ion battery products. The company offers a range of products including portable power stations, cordless automotive power tools, and other eco-friendly car tools, setting itself apart with a focus on innovation and sustainability. VTOMAN primarily targets consumers seeking reliable, portable, and environmentally friendly power solutions for automotive and outdoor use. +7500% 12.1K Undisclosed Bootstrapped 1-10 Business Technology Industry" [ref=f749e333]:
+                        - cell "VTOMAN Global brand specializing in the research, development, manufacturing, and distribution of lithium-ion battery products. The company offers a range of products including portable power stations, cordless automotive power tools, and other eco-friendly car tools, setting itself apart with a focus on innovation and sustainability. VTOMAN primarily targets consumers seeking reliable, portable, and environmentally friendly power solutions for automotive and outdoor use." [ref=f749e334]:
+                          - generic [ref=f749e335]:
+                            - img [ref=f749e337]
+                            - generic [ref=f749e338]:
+                              - generic [ref=f749e339]: VTOMAN
+                              - generic [ref=f749e340]: Global brand specializing in the research, development, manufacturing, and distribution of lithium-ion battery products. The company offers a range of products including portable power stations, cordless automotive power tools, and other eco-friendly car tools, setting itself apart with a focus on innovation and sustainability. VTOMAN primarily targets consumers seeking reliable, portable, and environmentally friendly power solutions for automotive and outdoor use.
+                        - cell "+7500%" [ref=f749e341]:
+                          - generic [ref=f749e343]: +7500%
+                        - cell "12.1K" [ref=f749e346]:
+                          - generic [ref=f749e347]: 12.1K
+                        - cell "Undisclosed" [ref=f749e348]:
+                          - generic [ref=f749e349]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e350]:
+                          - generic [ref=f749e351]: Bootstrapped
+                        - cell "1-10" [ref=f749e352]:
+                          - generic [ref=f749e353]: 1-10
+                        - cell "Business Technology Industry" [ref=f749e354]:
+                          - generic [ref=f749e355]:
+                            - text: Business
+                            - text: Technology
+                            - text: Industry
+                          - link [ref=f749e356]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/vtoman
+                      - row "Plaud ai Plaud AI offers a ChatGPT-powered voice recorder, the Plaud Note, which allows users to record, transcribe, and summarize audio with ease. The device is designed for professionals and students, enabling efficient note-taking during meetings, lectures, and calls through automated transcription and summarization. It features dual-mode recording, up to 30 hours of continuous recording, and integrates seamlessly with the Plaud app for enhanced functionality. +7400% 90.5K Undisclosed Bootstrapped 251-500 Productivity Artificial Intelligence Product" [ref=f749e357]:
+                        - cell "Plaud ai Plaud AI offers a ChatGPT-powered voice recorder, the Plaud Note, which allows users to record, transcribe, and summarize audio with ease. The device is designed for professionals and students, enabling efficient note-taking during meetings, lectures, and calls through automated transcription and summarization. It features dual-mode recording, up to 30 hours of continuous recording, and integrates seamlessly with the Plaud app for enhanced functionality." [ref=f749e358]:
+                          - generic [ref=f749e359]:
+                            - img [ref=f749e361]
+                            - generic [ref=f749e362]:
+                              - generic [ref=f749e363]: Plaud ai
+                              - generic [ref=f749e364]: Plaud AI offers a ChatGPT-powered voice recorder, the Plaud Note, which allows users to record, transcribe, and summarize audio with ease. The device is designed for professionals and students, enabling efficient note-taking during meetings, lectures, and calls through automated transcription and summarization. It features dual-mode recording, up to 30 hours of continuous recording, and integrates seamlessly with the Plaud app for enhanced functionality.
+                        - cell "+7400%" [ref=f749e365]:
+                          - generic [ref=f749e367]: +7400%
+                        - cell "90.5K" [ref=f749e370]:
+                          - generic [ref=f749e371]: 90.5K
+                        - cell "Undisclosed" [ref=f749e372]:
+                          - generic [ref=f749e373]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e374]:
+                          - generic [ref=f749e375]: Bootstrapped
+                        - cell "251-500" [ref=f749e376]:
+                          - generic [ref=f749e377]: 251-500
+                        - cell "Productivity Artificial Intelligence Product" [ref=f749e378]:
+                          - generic [ref=f749e379]:
+                            - text: Productivity
+                            - text: Artificial Intelligence
+                            - text: Product
+                          - link [ref=f749e380]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/plaud-ai-1
+                      - row "Ultima Markets Financial services company offering a wide range of CFD (Contract for Difference) financial instruments, including currency pairs, metals, commodities, and indices. Ultima Markets differentiates itself by emphasizing continuous improvement and systematic enhancement of trading conditions, with a strong focus on client satisfaction. The company's services are primarily targeted at traders and investors seeking diverse financial instruments and superior trading conditions. +7300% 40.5K Undisclosed Bootstrapped 1001-5000 Business Finance Investing" [ref=f749e381]:
+                        - cell "Ultima Markets Financial services company offering a wide range of CFD (Contract for Difference) financial instruments, including currency pairs, metals, commodities, and indices. Ultima Markets differentiates itself by emphasizing continuous improvement and systematic enhancement of trading conditions, with a strong focus on client satisfaction. The company's services are primarily targeted at traders and investors seeking diverse financial instruments and superior trading conditions." [ref=f749e382]:
+                          - generic [ref=f749e383]:
+                            - img [ref=f749e385]
+                            - generic [ref=f749e386]:
+                              - generic [ref=f749e387]: Ultima Markets
+                              - generic [ref=f749e388]: Financial services company offering a wide range of CFD (Contract for Difference) financial instruments, including currency pairs, metals, commodities, and indices. Ultima Markets differentiates itself by emphasizing continuous improvement and systematic enhancement of trading conditions, with a strong focus on client satisfaction. The company's services are primarily targeted at traders and investors seeking diverse financial instruments and superior trading conditions.
+                        - cell "+7300%" [ref=f749e389]:
+                          - generic [ref=f749e391]: +7300%
+                        - cell "40.5K" [ref=f749e394]:
+                          - generic [ref=f749e395]: 40.5K
+                        - cell "Undisclosed" [ref=f749e396]:
+                          - generic [ref=f749e397]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e398]:
+                          - generic [ref=f749e399]: Bootstrapped
+                        - cell "1001-5000" [ref=f749e400]:
+                          - generic [ref=f749e401]: 1001-5000
+                        - cell "Business Finance Investing" [ref=f749e402]:
+                          - generic [ref=f749e403]:
+                            - text: Business
+                            - text: Finance
+                            - text: Investing
+                          - link [ref=f749e404]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/ultima-markets
+                      - row "Dfyne Dfyne is a fitness and lifestyle brand that offers a wide range of activewear and accessories designed for both men and women. Their product lineup includes leggings, sports bras, hoodies, and other athletic clothing, all aimed at providing comfort and performance for workouts and everyday wear. Dfyne primarily targets fitness enthusiasts and active individuals looking for stylish and functional athletic apparel +7300% 1.22M Undisclosed Bootstrapped 101-250 Fashion Sports Sports & Outdoors" [ref=f749e405]:
+                        - cell "Dfyne Dfyne is a fitness and lifestyle brand that offers a wide range of activewear and accessories designed for both men and women. Their product lineup includes leggings, sports bras, hoodies, and other athletic clothing, all aimed at providing comfort and performance for workouts and everyday wear. Dfyne primarily targets fitness enthusiasts and active individuals looking for stylish and functional athletic apparel" [ref=f749e406]:
+                          - generic [ref=f749e407]:
+                            - img [ref=f749e409]
+                            - generic [ref=f749e410]:
+                              - generic [ref=f749e411]: Dfyne
+                              - generic [ref=f749e412]: Dfyne is a fitness and lifestyle brand that offers a wide range of activewear and accessories designed for both men and women. Their product lineup includes leggings, sports bras, hoodies, and other athletic clothing, all aimed at providing comfort and performance for workouts and everyday wear. Dfyne primarily targets fitness enthusiasts and active individuals looking for stylish and functional athletic apparel
+                        - cell "+7300%" [ref=f749e413]:
+                          - generic [ref=f749e415]: +7300%
+                        - cell "1.22M" [ref=f749e418]:
+                          - generic [ref=f749e419]: 1.22M
+                        - cell "Undisclosed" [ref=f749e420]:
+                          - generic [ref=f749e421]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e422]:
+                          - generic [ref=f749e423]: Bootstrapped
+                        - cell "101-250" [ref=f749e424]:
+                          - generic [ref=f749e425]: 101-250
+                        - cell "Fashion Sports Sports & Outdoors" [ref=f749e426]:
+                          - generic [ref=f749e427]:
+                            - text: Fashion
+                            - text: Sports
+                            - text: Sports & Outdoors
+                          - link [ref=f749e428]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/dfyne
+                      - row "Hugo Insurance Insurance company focused on making car insurance accessible to a wide range of customers. Hugo Insurance differentiates itself by offering budget-friendly options for full coverage and emphasizing quick and easy access to proof of insurance. The target demographic includes individuals seeking affordable and convenient car insurance solutions. +7300% 368K Undisclosed Bootstrapped 11-50 Business Finance Insurance" [ref=f749e429]:
+                        - cell "Hugo Insurance Insurance company focused on making car insurance accessible to a wide range of customers. Hugo Insurance differentiates itself by offering budget-friendly options for full coverage and emphasizing quick and easy access to proof of insurance. The target demographic includes individuals seeking affordable and convenient car insurance solutions." [ref=f749e430]:
+                          - generic [ref=f749e431]:
+                            - img [ref=f749e433]
+                            - generic [ref=f749e434]:
+                              - generic [ref=f749e435]: Hugo Insurance
+                              - generic [ref=f749e436]: Insurance company focused on making car insurance accessible to a wide range of customers. Hugo Insurance differentiates itself by offering budget-friendly options for full coverage and emphasizing quick and easy access to proof of insurance. The target demographic includes individuals seeking affordable and convenient car insurance solutions.
+                        - cell "+7300%" [ref=f749e437]:
+                          - generic [ref=f749e439]: +7300%
+                        - cell "368K" [ref=f749e442]:
+                          - generic [ref=f749e443]: 368K
+                        - cell "Undisclosed" [ref=f749e444]:
+                          - generic [ref=f749e445]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e446]:
+                          - generic [ref=f749e447]: Bootstrapped
+                        - cell "11-50" [ref=f749e448]:
+                          - generic [ref=f749e449]: 11-50
+                        - cell "Business Finance Insurance" [ref=f749e450]:
+                          - generic [ref=f749e451]:
+                            - text: Business
+                            - text: Finance
+                            - text: Insurance
+                          - link [ref=f749e452]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/hugo-insurance
+                      - row "MDhair Service that analyzes hair and provides dermatologist-formulated customized hair loss treatments. MDhair differentiates itself by offering personalized treatment plans based on individual hair analysis and providing unlimited medical support to its users. The service is primarily targeted at individuals experiencing hair loss who seek tailored, professional treatment solutions. +7200% 27.1K Bootstrapped Bootstrapped 1-10 Beauty Health & Wellness Hair Care" [ref=f749e453]:
+                        - cell "MDhair Service that analyzes hair and provides dermatologist-formulated customized hair loss treatments. MDhair differentiates itself by offering personalized treatment plans based on individual hair analysis and providing unlimited medical support to its users. The service is primarily targeted at individuals experiencing hair loss who seek tailored, professional treatment solutions." [ref=f749e454]:
+                          - generic [ref=f749e455]:
+                            - img [ref=f749e457]
+                            - generic [ref=f749e458]:
+                              - generic [ref=f749e459]: MDhair
+                              - generic [ref=f749e460]: Service that analyzes hair and provides dermatologist-formulated customized hair loss treatments. MDhair differentiates itself by offering personalized treatment plans based on individual hair analysis and providing unlimited medical support to its users. The service is primarily targeted at individuals experiencing hair loss who seek tailored, professional treatment solutions.
+                        - cell "+7200%" [ref=f749e461]:
+                          - generic [ref=f749e463]: +7200%
+                        - cell "27.1K" [ref=f749e466]:
+                          - generic [ref=f749e467]: 27.1K
+                        - cell "Bootstrapped" [ref=f749e468]:
+                          - generic [ref=f749e469]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e470]:
+                          - generic [ref=f749e471]: Bootstrapped
+                        - cell "1-10" [ref=f749e472]:
+                          - generic [ref=f749e473]: 1-10
+                        - cell "Beauty Health & Wellness Hair Care" [ref=f749e474]:
+                          - generic [ref=f749e475]:
+                            - text: Beauty
+                            - text: Health & Wellness
+                            - text: Hair Care
+                          - link [ref=f749e476]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/mdhair
+                      - row "RedteaGO Service designed to enhance international travel by offering eSIM solutions. It allows users to activate their eSIM quickly and easily from their phone, ensuring a stable and fast network connection at their destination. The service is flexible and convenient, allowing users to keep their physical SIM card while enjoying the benefits of an eSIM. +7200% 9.9K $10M Bootstrapped 1-10 Telecommunication Travel Business" [ref=f749e477]:
+                        - cell "RedteaGO Service designed to enhance international travel by offering eSIM solutions. It allows users to activate their eSIM quickly and easily from their phone, ensuring a stable and fast network connection at their destination. The service is flexible and convenient, allowing users to keep their physical SIM card while enjoying the benefits of an eSIM." [ref=f749e478]:
+                          - generic [ref=f749e479]:
+                            - img [ref=f749e481]
+                            - generic [ref=f749e482]:
+                              - generic [ref=f749e483]: RedteaGO
+                              - generic [ref=f749e484]: Service designed to enhance international travel by offering eSIM solutions. It allows users to activate their eSIM quickly and easily from their phone, ensuring a stable and fast network connection at their destination. The service is flexible and convenient, allowing users to keep their physical SIM card while enjoying the benefits of an eSIM.
+                        - cell "+7200%" [ref=f749e485]:
+                          - generic [ref=f749e487]: +7200%
+                        - cell "9.9K" [ref=f749e490]:
+                          - generic [ref=f749e491]: 9.9K
+                        - cell "$10M" [ref=f749e492]:
+                          - generic [ref=f749e493]: $10M
+                        - cell "Bootstrapped" [ref=f749e494]:
+                          - generic [ref=f749e495]: Bootstrapped
+                        - cell "1-10" [ref=f749e496]:
+                          - generic [ref=f749e497]: 1-10
+                        - cell "Telecommunication Travel Business" [ref=f749e498]:
+                          - generic [ref=f749e499]:
+                            - text: Telecommunication
+                            - text: Travel
+                            - text: Business
+                          - link [ref=f749e500]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/redteago
+                      - row "Pawfy Pawfy is a brand that offers various pet products, particularly soft chews designed to address different health needs of pets. These products, such as Pain Relief Soft Chews, Hip & Joint Soft Chews, and Skin & Coat Soft Chews, are formulated to provide specific health benefits and are priced around $40. Pawfy's target demographic includes pet owners seeking specialized, convenient health supplements for their pets. +7200% 40.5K Bootstrapped Bootstrapped 1-10 Pets Ecommerce CPG" [ref=f749e501]:
+                        - cell "Pawfy Pawfy is a brand that offers various pet products, particularly soft chews designed to address different health needs of pets. These products, such as Pain Relief Soft Chews, Hip & Joint Soft Chews, and Skin & Coat Soft Chews, are formulated to provide specific health benefits and are priced around $40. Pawfy's target demographic includes pet owners seeking specialized, convenient health supplements for their pets." [ref=f749e502]:
+                          - generic [ref=f749e503]:
+                            - img [ref=f749e505]
+                            - generic [ref=f749e506]:
+                              - generic [ref=f749e507]: Pawfy
+                              - generic [ref=f749e508]: Pawfy is a brand that offers various pet products, particularly soft chews designed to address different health needs of pets. These products, such as Pain Relief Soft Chews, Hip & Joint Soft Chews, and Skin & Coat Soft Chews, are formulated to provide specific health benefits and are priced around $40. Pawfy's target demographic includes pet owners seeking specialized, convenient health supplements for their pets.
+                        - cell "+7200%" [ref=f749e509]:
+                          - generic [ref=f749e511]: +7200%
+                        - cell "40.5K" [ref=f749e514]:
+                          - generic [ref=f749e515]: 40.5K
+                        - cell "Bootstrapped" [ref=f749e516]:
+                          - generic [ref=f749e517]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e518]:
+                          - generic [ref=f749e519]: Bootstrapped
+                        - cell "1-10" [ref=f749e520]:
+                          - generic [ref=f749e521]: 1-10
+                        - cell "Pets Ecommerce CPG" [ref=f749e522]:
+                          - generic [ref=f749e523]:
+                            - text: Pets
+                            - text: Ecommerce
+                            - text: CPG
+                          - link [ref=f749e524]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/pawfy
+                      - row "Upscale.media AI-powered tool that automatically upscales images in just a few seconds. It helps individuals, agencies, and e-commerce companies increase productivity and revenue through bulk AI design tools, offering a quick and efficient solution for image enhancement. The primary users of this tool are professionals and businesses in need of high-quality image upscaling for various applications. +7100% 90.5K Undisclosed Bootstrapped 501-1,000 Artificial Intelligence Design Media" [ref=f749e525]:
+                        - cell "Upscale.media AI-powered tool that automatically upscales images in just a few seconds. It helps individuals, agencies, and e-commerce companies increase productivity and revenue through bulk AI design tools, offering a quick and efficient solution for image enhancement. The primary users of this tool are professionals and businesses in need of high-quality image upscaling for various applications." [ref=f749e526]:
+                          - generic [ref=f749e527]:
+                            - img [ref=f749e529]
+                            - generic [ref=f749e530]:
+                              - generic [ref=f749e531]: Upscale.media
+                              - generic [ref=f749e532]: AI-powered tool that automatically upscales images in just a few seconds. It helps individuals, agencies, and e-commerce companies increase productivity and revenue through bulk AI design tools, offering a quick and efficient solution for image enhancement. The primary users of this tool are professionals and businesses in need of high-quality image upscaling for various applications.
+                        - cell "+7100%" [ref=f749e533]:
+                          - generic [ref=f749e535]: +7100%
+                        - cell "90.5K" [ref=f749e538]:
+                          - generic [ref=f749e539]: 90.5K
+                        - cell "Undisclosed" [ref=f749e540]:
+                          - generic [ref=f749e541]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e542]:
+                          - generic [ref=f749e543]: Bootstrapped
+                        - cell "501-1,000" [ref=f749e544]:
+                          - generic [ref=f749e545]: 501-1,000
+                        - cell "Artificial Intelligence Design Media" [ref=f749e546]:
+                          - generic [ref=f749e547]:
+                            - text: Artificial Intelligence
+                            - text: Design
+                            - text: Media
+                          - link [ref=f749e548]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/upscalemedia
+                      - row "Biodance Self-development system that utilizes music, movement, and interaction to improve emotional, physical, and spiritual well-being. Developed by Rolando Toro in the 1960s, it distinguishes itself by fostering personal growth and social connection through expressive dance and group dynamics. Biodance primarily benefits individuals seeking holistic wellness and personal transformation through creative and interactive experiences. +7000% 165K $9.5M Bootstrapped 51-200 Beauty Health & Wellness Ecommerce" [ref=f749e549]:
+                        - cell "Biodance Self-development system that utilizes music, movement, and interaction to improve emotional, physical, and spiritual well-being. Developed by Rolando Toro in the 1960s, it distinguishes itself by fostering personal growth and social connection through expressive dance and group dynamics. Biodance primarily benefits individuals seeking holistic wellness and personal transformation through creative and interactive experiences." [ref=f749e550]:
+                          - generic [ref=f749e551]:
+                            - img [ref=f749e553]
+                            - generic [ref=f749e554]:
+                              - generic [ref=f749e555]: Biodance
+                              - generic [ref=f749e556]: Self-development system that utilizes music, movement, and interaction to improve emotional, physical, and spiritual well-being. Developed by Rolando Toro in the 1960s, it distinguishes itself by fostering personal growth and social connection through expressive dance and group dynamics. Biodance primarily benefits individuals seeking holistic wellness and personal transformation through creative and interactive experiences.
+                        - cell "+7000%" [ref=f749e557]:
+                          - generic [ref=f749e559]: +7000%
+                        - cell "165K" [ref=f749e562]:
+                          - generic [ref=f749e563]: 165K
+                        - cell "$9.5M" [ref=f749e564]:
+                          - generic [ref=f749e565]: $9.5M
+                        - cell "Bootstrapped" [ref=f749e566]:
+                          - generic [ref=f749e567]: Bootstrapped
+                        - cell "51-200" [ref=f749e568]:
+                          - generic [ref=f749e569]: 51-200
+                        - cell "Beauty Health & Wellness Ecommerce" [ref=f749e570]:
+                          - generic [ref=f749e571]:
+                            - text: Beauty
+                            - text: Health & Wellness
+                            - text: Ecommerce
+                          - link [ref=f749e572]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/biodance-ipkirz9J
+                      - row "Team ai Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. +7000% 3.6K Undisclosed Bootstrapped 11-50 Business Marketing Productivity" [ref=f749e573]:
+                        - cell "Team ai Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities." [ref=f749e574]:
+                          - generic [ref=f749e575]:
+                            - img [ref=f749e577]
+                            - generic [ref=f749e578]:
+                              - generic [ref=f749e579]: Team ai
+                              - generic [ref=f749e580]: Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities.
+                        - cell "+7000%" [ref=f749e581]:
+                          - generic [ref=f749e583]: +7000%
+                        - cell "3.6K" [ref=f749e586]:
+                          - generic [ref=f749e587]: 3.6K
+                        - cell "Undisclosed" [ref=f749e588]:
+                          - generic [ref=f749e589]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e590]:
+                          - generic [ref=f749e591]: Bootstrapped
+                        - cell "11-50" [ref=f749e592]:
+                          - generic [ref=f749e593]: 11-50
+                        - cell "Business Marketing Productivity" [ref=f749e594]:
+                          - generic [ref=f749e595]:
+                            - text: Business
+                            - text: Marketing
+                            - text: Productivity
+                          - link [ref=f749e596]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/team-ai
+                      - row "Silonn Environmental protection brand focused on providing safe water and sanitation solutions. Silonn is also known for being a leading merchant of ice makers and related products, offering reliable and efficient appliances for both residential and commercial use. The brand primarily targets environmentally conscious consumers and businesses seeking sustainable water and ice solutions. +7000% 480 Undisclosed Bootstrapped 11-50 Home Industry Kitchen" [ref=f749e597]:
+                        - cell "Silonn Environmental protection brand focused on providing safe water and sanitation solutions. Silonn is also known for being a leading merchant of ice makers and related products, offering reliable and efficient appliances for both residential and commercial use. The brand primarily targets environmentally conscious consumers and businesses seeking sustainable water and ice solutions." [ref=f749e598]:
+                          - generic [ref=f749e599]:
+                            - img [ref=f749e601]
+                            - generic [ref=f749e602]:
+                              - generic [ref=f749e603]: Silonn
+                              - generic [ref=f749e604]: Environmental protection brand focused on providing safe water and sanitation solutions. Silonn is also known for being a leading merchant of ice makers and related products, offering reliable and efficient appliances for both residential and commercial use. The brand primarily targets environmentally conscious consumers and businesses seeking sustainable water and ice solutions.
+                        - cell "+7000%" [ref=f749e605]:
+                          - generic [ref=f749e607]: +7000%
+                        - cell "480" [ref=f749e610]:
+                          - generic [ref=f749e611]: "480"
+                        - cell "Undisclosed" [ref=f749e612]:
+                          - generic [ref=f749e613]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e614]:
+                          - generic [ref=f749e615]: Bootstrapped
+                        - cell "11-50" [ref=f749e616]:
+                          - generic [ref=f749e617]: 11-50
+                        - cell "Home Industry Kitchen" [ref=f749e618]:
+                          - generic [ref=f749e619]:
+                            - text: Home
+                            - text: Industry
+                            - text: Kitchen
+                          - link [ref=f749e620]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/silonn
+                      - row "Steve ai Steve.ai is an AI-powered video creation platform designed to simplify the process of generating animated and live-action videos. It enables users to convert text or scripts into professional-grade videos by leveraging artificial intelligence for automated scene selection, animation, and media integration. Steve.ai is aimed at marketers, content creators, educators, and small businesses looking for a quick and cost-effective way to produce engaging video content. +7000% 135K Bootstrapped Bootstrapped 101-250 Business Technology Software" [ref=f749e621]:
+                        - cell "Steve ai Steve.ai is an AI-powered video creation platform designed to simplify the process of generating animated and live-action videos. It enables users to convert text or scripts into professional-grade videos by leveraging artificial intelligence for automated scene selection, animation, and media integration. Steve.ai is aimed at marketers, content creators, educators, and small businesses looking for a quick and cost-effective way to produce engaging video content." [ref=f749e622]:
+                          - generic [ref=f749e623]:
+                            - img [ref=f749e625]
+                            - generic [ref=f749e626]:
+                              - generic [ref=f749e627]: Steve ai
+                              - generic [ref=f749e628]: Steve.ai is an AI-powered video creation platform designed to simplify the process of generating animated and live-action videos. It enables users to convert text or scripts into professional-grade videos by leveraging artificial intelligence for automated scene selection, animation, and media integration. Steve.ai is aimed at marketers, content creators, educators, and small businesses looking for a quick and cost-effective way to produce engaging video content.
+                        - cell "+7000%" [ref=f749e629]:
+                          - generic [ref=f749e631]: +7000%
+                        - cell "135K" [ref=f749e634]:
+                          - generic [ref=f749e635]: 135K
+                        - cell "Bootstrapped" [ref=f749e636]:
+                          - generic [ref=f749e637]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e638]:
+                          - generic [ref=f749e639]: Bootstrapped
+                        - cell "101-250" [ref=f749e640]:
+                          - generic [ref=f749e641]: 101-250
+                        - cell "Business Technology Software" [ref=f749e642]:
+                          - generic [ref=f749e643]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f749e644]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/steve-ai
+                      - row "wokwi IoT and embedded system simulator supporting various hardware platforms like ESP32, STM32, Arduino, and Raspberry Pi Pico. It enables users to simulate projects including displays, sensors, motors, and WiFi within their development environment, such as VS Code, ensuring code and firmware binaries remain secure by running locally on the user's computer. Wokwi is particularly useful for developers and hobbyists working on embedded systems and IoT projects who seek a secure and efficient simulation tool. +6900% 550K Bootstrapped Bootstrapped 1-10 Technology Software Artificial Intelligence" [ref=f749e645]:
+                        - cell "wokwi IoT and embedded system simulator supporting various hardware platforms like ESP32, STM32, Arduino, and Raspberry Pi Pico. It enables users to simulate projects including displays, sensors, motors, and WiFi within their development environment, such as VS Code, ensuring code and firmware binaries remain secure by running locally on the user's computer. Wokwi is particularly useful for developers and hobbyists working on embedded systems and IoT projects who seek a secure and efficient simulation tool." [ref=f749e646]:
+                          - generic [ref=f749e647]:
+                            - img [ref=f749e649]
+                            - generic [ref=f749e650]:
+                              - generic [ref=f749e651]: wokwi
+                              - generic [ref=f749e652]: IoT and embedded system simulator supporting various hardware platforms like ESP32, STM32, Arduino, and Raspberry Pi Pico. It enables users to simulate projects including displays, sensors, motors, and WiFi within their development environment, such as VS Code, ensuring code and firmware binaries remain secure by running locally on the user's computer. Wokwi is particularly useful for developers and hobbyists working on embedded systems and IoT projects who seek a secure and efficient simulation tool.
+                        - cell "+6900%" [ref=f749e653]:
+                          - generic [ref=f749e655]: +6900%
+                        - cell "550K" [ref=f749e658]:
+                          - generic [ref=f749e659]: 550K
+                        - cell "Bootstrapped" [ref=f749e660]:
+                          - generic [ref=f749e661]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e662]:
+                          - generic [ref=f749e663]: Bootstrapped
+                        - cell "1-10" [ref=f749e664]:
+                          - generic [ref=f749e665]: 1-10
+                        - cell "Technology Software Artificial Intelligence" [ref=f749e666]:
+                          - generic [ref=f749e667]:
+                            - text: Technology
+                            - text: Software
+                            - text: Artificial Intelligence
+                          - link [ref=f749e668]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/wokwi
+                      - row "duckdb An OLAP (Online Analytical Processing) database designed for data professionals to analyze data quickly and efficiently. It uses a SQL query execution engine capable of handling complex queries on large datasets, providing high performance and ease of use. DuckDB is primarily targeted at data scientists and analysts who require robust tools for data analysis and manipulation. +6900% 45.5M Undisclosed Bootstrapped 11-50 Business Technology Productivity" [ref=f749e669]:
+                        - cell "duckdb An OLAP (Online Analytical Processing) database designed for data professionals to analyze data quickly and efficiently. It uses a SQL query execution engine capable of handling complex queries on large datasets, providing high performance and ease of use. DuckDB is primarily targeted at data scientists and analysts who require robust tools for data analysis and manipulation." [ref=f749e670]:
+                          - generic [ref=f749e671]:
+                            - img [ref=f749e673]
+                            - generic [ref=f749e674]:
+                              - generic [ref=f749e675]: duckdb
+                              - generic [ref=f749e676]: An OLAP (Online Analytical Processing) database designed for data professionals to analyze data quickly and efficiently. It uses a SQL query execution engine capable of handling complex queries on large datasets, providing high performance and ease of use. DuckDB is primarily targeted at data scientists and analysts who require robust tools for data analysis and manipulation.
+                        - cell "+6900%" [ref=f749e677]:
+                          - generic [ref=f749e679]: +6900%
+                        - cell "45.5M" [ref=f749e682]:
+                          - generic [ref=f749e683]: 45.5M
+                        - cell "Undisclosed" [ref=f749e684]:
+                          - generic [ref=f749e685]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e686]:
+                          - generic [ref=f749e687]: Bootstrapped
+                        - cell "11-50" [ref=f749e688]:
+                          - generic [ref=f749e689]: 11-50
+                        - cell "Business Technology Productivity" [ref=f749e690]:
+                          - generic [ref=f749e691]:
+                            - text: Business
+                            - text: Technology
+                            - text: Productivity
+                          - link [ref=f749e692]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/duckdb
+                      - row "Oqhair A business specializing in the sale of human hair bundles and lace front wigs, providing customers with options for hair styling and customization. It differentiates itself by offering free worldwide shipping, coupons, and a 30-day return policy, enhancing customer convenience and satisfaction. The target demographic includes individuals seeking high-quality hair extensions and wigs for personal use or professional styling purposes. +6900% 8.1K Undisclosed Bootstrapped 11-50 Hair Care Beauty Entertainment" [ref=f749e693]:
+                        - cell "Oqhair A business specializing in the sale of human hair bundles and lace front wigs, providing customers with options for hair styling and customization. It differentiates itself by offering free worldwide shipping, coupons, and a 30-day return policy, enhancing customer convenience and satisfaction. The target demographic includes individuals seeking high-quality hair extensions and wigs for personal use or professional styling purposes." [ref=f749e694]:
+                          - generic [ref=f749e695]:
+                            - img [ref=f749e697]
+                            - generic [ref=f749e698]:
+                              - generic [ref=f749e699]: Oqhair
+                              - generic [ref=f749e700]: A business specializing in the sale of human hair bundles and lace front wigs, providing customers with options for hair styling and customization. It differentiates itself by offering free worldwide shipping, coupons, and a 30-day return policy, enhancing customer convenience and satisfaction. The target demographic includes individuals seeking high-quality hair extensions and wigs for personal use or professional styling purposes.
+                        - cell "+6900%" [ref=f749e701]:
+                          - generic [ref=f749e703]: +6900%
+                        - cell "8.1K" [ref=f749e706]:
+                          - generic [ref=f749e707]: 8.1K
+                        - cell "Undisclosed" [ref=f749e708]:
+                          - generic [ref=f749e709]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e710]:
+                          - generic [ref=f749e711]: Bootstrapped
+                        - cell "11-50" [ref=f749e712]:
+                          - generic [ref=f749e713]: 11-50
+                        - cell "Hair Care Beauty Entertainment" [ref=f749e714]:
+                          - generic [ref=f749e715]:
+                            - text: Hair Care
+                            - text: Beauty
+                            - text: Entertainment
+                          - link [ref=f749e716]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/oqhair
+                      - row "Word ai Tool that allows users to rewrite text while preserving the original meaning. It works by recognizing the words in a paragraph and intelligently rewording them when the user clicks 'Rewrite,' making it useful for creating unique content without altering the core idea. Word AI is particularly beneficial for content creators, marketers, and writers who need to generate original content efficiently. +6900% 8.1K Undisclosed Bootstrapped 1-10 Technology Artificial Intelligence Business" [ref=f749e717]:
+                        - cell "Word ai Tool that allows users to rewrite text while preserving the original meaning. It works by recognizing the words in a paragraph and intelligently rewording them when the user clicks 'Rewrite,' making it useful for creating unique content without altering the core idea. Word AI is particularly beneficial for content creators, marketers, and writers who need to generate original content efficiently." [ref=f749e718]:
+                          - generic [ref=f749e719]:
+                            - img [ref=f749e721]
+                            - generic [ref=f749e722]:
+                              - generic [ref=f749e723]: Word ai
+                              - generic [ref=f749e724]: Tool that allows users to rewrite text while preserving the original meaning. It works by recognizing the words in a paragraph and intelligently rewording them when the user clicks 'Rewrite,' making it useful for creating unique content without altering the core idea. Word AI is particularly beneficial for content creators, marketers, and writers who need to generate original content efficiently.
+                        - cell "+6900%" [ref=f749e725]:
+                          - generic [ref=f749e727]: +6900%
+                        - cell "8.1K" [ref=f749e730]:
+                          - generic [ref=f749e731]: 8.1K
+                        - cell "Undisclosed" [ref=f749e732]:
+                          - generic [ref=f749e733]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e734]:
+                          - generic [ref=f749e735]: Bootstrapped
+                        - cell "1-10" [ref=f749e736]:
+                          - generic [ref=f749e737]: 1-10
+                        - cell "Technology Artificial Intelligence Business" [ref=f749e738]:
+                          - generic [ref=f749e739]:
+                            - text: Technology
+                            - text: Artificial Intelligence
+                            - text: Business
+                          - link [ref=f749e740]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/word-ai
+                      - row "Make ai Make AI refers to the process of developing artificial intelligence systems and applications that can perform tasks typically requiring human intelligence. This involves the use of machine learning algorithms, neural networks, and other advanced computational techniques to create systems capable of learning, reasoning, and self-improvement. The primary beneficiaries of Make AI are businesses and industries seeking to automate processes, enhance decision-making, and improve efficiency through intelligent systems. +6900% 40.5K Undisclosed Bootstrapped 251-500 Technology Startup Artificial Intelligence" [ref=f749e741]:
+                        - cell "Make ai Make AI refers to the process of developing artificial intelligence systems and applications that can perform tasks typically requiring human intelligence. This involves the use of machine learning algorithms, neural networks, and other advanced computational techniques to create systems capable of learning, reasoning, and self-improvement. The primary beneficiaries of Make AI are businesses and industries seeking to automate processes, enhance decision-making, and improve efficiency through intelligent systems." [ref=f749e742]:
+                          - generic [ref=f749e743]:
+                            - img [ref=f749e745]
+                            - generic [ref=f749e746]:
+                              - generic [ref=f749e747]: Make ai
+                              - generic [ref=f749e748]: Make AI refers to the process of developing artificial intelligence systems and applications that can perform tasks typically requiring human intelligence. This involves the use of machine learning algorithms, neural networks, and other advanced computational techniques to create systems capable of learning, reasoning, and self-improvement. The primary beneficiaries of Make AI are businesses and industries seeking to automate processes, enhance decision-making, and improve efficiency through intelligent systems.
+                        - cell "+6900%" [ref=f749e749]:
+                          - generic [ref=f749e751]: +6900%
+                        - cell "40.5K" [ref=f749e754]:
+                          - generic [ref=f749e755]: 40.5K
+                        - cell "Undisclosed" [ref=f749e756]:
+                          - generic [ref=f749e757]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e758]:
+                          - generic [ref=f749e759]: Bootstrapped
+                        - cell "251-500" [ref=f749e760]:
+                          - generic [ref=f749e761]: 251-500
+                        - cell "Technology Startup Artificial Intelligence" [ref=f749e762]:
+                          - generic [ref=f749e763]:
+                            - text: Technology
+                            - text: Startup
+                            - text: Artificial Intelligence
+                          - link [ref=f749e764]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/make-ai
+                      - row "Allmatters Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options. +6900% 1K Bootstrapped Bootstrapped 11-50 Business Health & Wellness Lifestyle & Culture" [ref=f749e765]:
+                        - cell "Allmatters Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options." [ref=f749e766]:
+                          - generic [ref=f749e767]:
+                            - img [ref=f749e769]
+                            - generic [ref=f749e770]:
+                              - generic [ref=f749e771]: Allmatters
+                              - generic [ref=f749e772]: Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options.
+                        - cell "+6900%" [ref=f749e773]:
+                          - generic [ref=f749e775]: +6900%
+                        - cell "1K" [ref=f749e778]:
+                          - generic [ref=f749e779]: 1K
+                        - cell "Bootstrapped" [ref=f749e780]:
+                          - generic [ref=f749e781]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e782]:
+                          - generic [ref=f749e783]: Bootstrapped
+                        - cell "11-50" [ref=f749e784]:
+                          - generic [ref=f749e785]: 11-50
+                        - cell "Business Health & Wellness Lifestyle & Culture" [ref=f749e786]:
+                          - generic [ref=f749e787]:
+                            - text: Business
+                            - text: Health & Wellness
+                            - text: Lifestyle & Culture
+                          - link [ref=f749e788]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/allmatters
+                      - row "Beauty of joseon Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin. +6800% 823K Bootstrapped Bootstrapped 11-50 Beauty Retail Skincare" [ref=f749e789]:
+                        - cell "Beauty of joseon Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin." [ref=f749e790]:
+                          - generic [ref=f749e791]:
+                            - img [ref=f749e793]
+                            - generic [ref=f749e794]:
+                              - generic [ref=f749e795]: Beauty of joseon
+                              - generic [ref=f749e796]: Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin.
+                        - cell "+6800%" [ref=f749e797]:
+                          - generic [ref=f749e799]: +6800%
+                        - cell "823K" [ref=f749e802]:
+                          - generic [ref=f749e803]: 823K
+                        - cell "Bootstrapped" [ref=f749e804]:
+                          - generic [ref=f749e805]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e806]:
+                          - generic [ref=f749e807]: Bootstrapped
+                        - cell "11-50" [ref=f749e808]:
+                          - generic [ref=f749e809]: 11-50
+                        - cell "Beauty Retail Skincare" [ref=f749e810]:
+                          - generic [ref=f749e811]:
+                            - text: Beauty
+                            - text: Retail
+                            - text: Skincare
+                          - link [ref=f749e812]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/beauty-of-joseon
+                      - row "Holbrook pickleball The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport. +6800% 3.6K Undisclosed Bootstrapped 1-10 Business Entertainment Industry" [ref=f749e813]:
+                        - cell "Holbrook pickleball The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport." [ref=f749e814]:
+                          - generic [ref=f749e815]:
+                            - img [ref=f749e817]
+                            - generic [ref=f749e818]:
+                              - generic [ref=f749e819]: Holbrook pickleball
+                              - generic [ref=f749e820]: The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport.
+                        - cell "+6800%" [ref=f749e821]:
+                          - generic [ref=f749e823]: +6800%
+                        - cell "3.6K" [ref=f749e826]:
+                          - generic [ref=f749e827]: 3.6K
+                        - cell "Undisclosed" [ref=f749e828]:
+                          - generic [ref=f749e829]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e830]:
+                          - generic [ref=f749e831]: Bootstrapped
+                        - cell "1-10" [ref=f749e832]:
+                          - generic [ref=f749e833]: 1-10
+                        - cell "Business Entertainment Industry" [ref=f749e834]:
+                          - generic [ref=f749e835]:
+                            - text: Business
+                            - text: Entertainment
+                            - text: Industry
+                          - link [ref=f749e836]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/holbrook-pickleball
+                      - row "Taste salud Taste Salud is a brand that offers a hydration and immunity drink mix designed to help with dehydration and boost immunity. The product is distinguished by its gluten-free, vegan, non-GMO, dairy-free, and soy-free formulation, and it includes beneficial ingredients like electrolytes and elderberry. It is targeted at health-conscious individuals seeking convenient and effective hydration and immune support solutions. +6800% 18.1K Bootstrapped Bootstrapped 1-10 Health & Wellness Food & Beverage Beverages" [ref=f749e837]:
+                        - cell "Taste salud Taste Salud is a brand that offers a hydration and immunity drink mix designed to help with dehydration and boost immunity. The product is distinguished by its gluten-free, vegan, non-GMO, dairy-free, and soy-free formulation, and it includes beneficial ingredients like electrolytes and elderberry. It is targeted at health-conscious individuals seeking convenient and effective hydration and immune support solutions." [ref=f749e838]:
+                          - generic [ref=f749e839]:
+                            - img [ref=f749e841]
+                            - generic [ref=f749e842]:
+                              - generic [ref=f749e843]: Taste salud
+                              - generic [ref=f749e844]: Taste Salud is a brand that offers a hydration and immunity drink mix designed to help with dehydration and boost immunity. The product is distinguished by its gluten-free, vegan, non-GMO, dairy-free, and soy-free formulation, and it includes beneficial ingredients like electrolytes and elderberry. It is targeted at health-conscious individuals seeking convenient and effective hydration and immune support solutions.
+                        - cell "+6800%" [ref=f749e845]:
+                          - generic [ref=f749e847]: +6800%
+                        - cell "18.1K" [ref=f749e850]:
+                          - generic [ref=f749e851]: 18.1K
+                        - cell "Bootstrapped" [ref=f749e852]:
+                          - generic [ref=f749e853]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e854]:
+                          - generic [ref=f749e855]: Bootstrapped
+                        - cell "1-10" [ref=f749e856]:
+                          - generic [ref=f749e857]: 1-10
+                        - cell "Health & Wellness Food & Beverage Beverages" [ref=f749e858]:
+                          - generic [ref=f749e859]:
+                            - text: Health & Wellness
+                            - text: Food & Beverage
+                            - text: Beverages
+                          - link [ref=f749e860]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/taste-salud
+                      - row "onewill Australia's most advanced Will-writing platform designed to help individuals create legally binding Wills online. OneWill differentiates itself by offering a user-friendly interface and comprehensive guidance throughout the Will-writing process, ensuring that users can easily and accurately document their final wishes. The platform primarily targets individuals seeking a convenient and reliable way to prepare their Wills without the need for traditional legal services. +6700% 2.9K Undisclosed Bootstrapped 1-10 Art" [ref=f749e861]:
+                        - cell "onewill Australia's most advanced Will-writing platform designed to help individuals create legally binding Wills online. OneWill differentiates itself by offering a user-friendly interface and comprehensive guidance throughout the Will-writing process, ensuring that users can easily and accurately document their final wishes. The platform primarily targets individuals seeking a convenient and reliable way to prepare their Wills without the need for traditional legal services." [ref=f749e862]:
+                          - generic [ref=f749e863]:
+                            - img [ref=f749e865]
+                            - generic [ref=f749e866]:
+                              - generic [ref=f749e867]: onewill
+                              - generic [ref=f749e868]: Australia's most advanced Will-writing platform designed to help individuals create legally binding Wills online. OneWill differentiates itself by offering a user-friendly interface and comprehensive guidance throughout the Will-writing process, ensuring that users can easily and accurately document their final wishes. The platform primarily targets individuals seeking a convenient and reliable way to prepare their Wills without the need for traditional legal services.
+                        - cell "+6700%" [ref=f749e869]:
+                          - generic [ref=f749e871]: +6700%
+                        - cell "2.9K" [ref=f749e874]:
+                          - generic [ref=f749e875]: 2.9K
+                        - cell "Undisclosed" [ref=f749e876]:
+                          - generic [ref=f749e877]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e878]:
+                          - generic [ref=f749e879]: Bootstrapped
+                        - cell "1-10" [ref=f749e880]:
+                          - generic [ref=f749e881]: 1-10
+                        - cell "Art" [ref=f749e882]:
+                          - generic [ref=f749e883]: Art
+                          - link [ref=f749e884]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/onewill
+                      - row "Codeberg Non-profit, collaborative organization focused on providing services for the development and distribution of free/libre content and Free and Open-Source Software (FOSS). It is funded through donations and operates with the primary goal of supporting the FOSS community, differentiating itself by its commitment to open-source principles and community-driven development. Codeberg primarily benefits developers, contributors, and users of FOSS who seek a reliable platform for hosting and collaborating on open-source projects. +6700% 49.5K Undisclosed Bootstrapped 501-1000 Technology Software Programming" [ref=f749e885]:
+                        - cell "Codeberg Non-profit, collaborative organization focused on providing services for the development and distribution of free/libre content and Free and Open-Source Software (FOSS). It is funded through donations and operates with the primary goal of supporting the FOSS community, differentiating itself by its commitment to open-source principles and community-driven development. Codeberg primarily benefits developers, contributors, and users of FOSS who seek a reliable platform for hosting and collaborating on open-source projects." [ref=f749e886]:
+                          - generic [ref=f749e887]:
+                            - img [ref=f749e889]
+                            - generic [ref=f749e890]:
+                              - generic [ref=f749e891]: Codeberg
+                              - generic [ref=f749e892]: Non-profit, collaborative organization focused on providing services for the development and distribution of free/libre content and Free and Open-Source Software (FOSS). It is funded through donations and operates with the primary goal of supporting the FOSS community, differentiating itself by its commitment to open-source principles and community-driven development. Codeberg primarily benefits developers, contributors, and users of FOSS who seek a reliable platform for hosting and collaborating on open-source projects.
+                        - cell "+6700%" [ref=f749e893]:
+                          - generic [ref=f749e895]: +6700%
+                        - cell "49.5K" [ref=f749e898]:
+                          - generic [ref=f749e899]: 49.5K
+                        - cell "Undisclosed" [ref=f749e900]:
+                          - generic [ref=f749e901]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e902]:
+                          - generic [ref=f749e903]: Bootstrapped
+                        - cell "501-1000" [ref=f749e904]:
+                          - generic [ref=f749e905]: 501-1000
+                        - cell "Technology Software Programming" [ref=f749e906]:
+                          - generic [ref=f749e907]:
+                            - text: Technology
+                            - text: Software
+                            - text: Programming
+                          - link [ref=f749e908]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/codeberg
+                      - row "Controlio Web-based cloud system designed for employee surveillance on work PCs running Windows or Mac. It allows employers to monitor web and application usage, view live or on-demand screen activity, track keystrokes, web searches, and file copying activities, providing detailed insights into employee activities on their computers. This software is used to ensure productivity and security within an organization, primarily targeting employers and IT administrators who need to oversee and manage employee computer usage. +6700% 2.9K Bootstrapped Bootstrapped 101-250 Business Technology Cybersecurity" [ref=f749e909]:
+                        - cell "Controlio Web-based cloud system designed for employee surveillance on work PCs running Windows or Mac. It allows employers to monitor web and application usage, view live or on-demand screen activity, track keystrokes, web searches, and file copying activities, providing detailed insights into employee activities on their computers. This software is used to ensure productivity and security within an organization, primarily targeting employers and IT administrators who need to oversee and manage employee computer usage." [ref=f749e910]:
+                          - generic [ref=f749e911]:
+                            - img [ref=f749e913]
+                            - generic [ref=f749e914]:
+                              - generic [ref=f749e915]: Controlio
+                              - generic [ref=f749e916]: Web-based cloud system designed for employee surveillance on work PCs running Windows or Mac. It allows employers to monitor web and application usage, view live or on-demand screen activity, track keystrokes, web searches, and file copying activities, providing detailed insights into employee activities on their computers. This software is used to ensure productivity and security within an organization, primarily targeting employers and IT administrators who need to oversee and manage employee computer usage.
+                        - cell "+6700%" [ref=f749e917]:
+                          - generic [ref=f749e919]: +6700%
+                        - cell "2.9K" [ref=f749e922]:
+                          - generic [ref=f749e923]: 2.9K
+                        - cell "Bootstrapped" [ref=f749e924]:
+                          - generic [ref=f749e925]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e926]:
+                          - generic [ref=f749e927]: Bootstrapped
+                        - cell "101-250" [ref=f749e928]:
+                          - generic [ref=f749e929]: 101-250
+                        - cell "Business Technology Cybersecurity" [ref=f749e930]:
+                          - generic [ref=f749e931]:
+                            - text: Business
+                            - text: Technology
+                            - text: Cybersecurity
+                          - link [ref=f749e932]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/controlio
+                      - row "yeoreo Brand specializing in women's gym wear, including leggings, shorts, tops, and other workout and yoga apparel. Yeoreo differentiates itself by promoting trendy and fashionable gym wear through its online store and social media presence, particularly on TikTok. The brand primarily targets women who are looking for stylish and functional workout clothing. +6700% 40.5K Bootstrapped Bootstrapped 1-10 Business Fashion Retail" [ref=f749e933]:
+                        - cell "yeoreo Brand specializing in women's gym wear, including leggings, shorts, tops, and other workout and yoga apparel. Yeoreo differentiates itself by promoting trendy and fashionable gym wear through its online store and social media presence, particularly on TikTok. The brand primarily targets women who are looking for stylish and functional workout clothing." [ref=f749e934]:
+                          - generic [ref=f749e935]:
+                            - img [ref=f749e937]
+                            - generic [ref=f749e938]:
+                              - generic [ref=f749e939]: yeoreo
+                              - generic [ref=f749e940]: Brand specializing in women's gym wear, including leggings, shorts, tops, and other workout and yoga apparel. Yeoreo differentiates itself by promoting trendy and fashionable gym wear through its online store and social media presence, particularly on TikTok. The brand primarily targets women who are looking for stylish and functional workout clothing.
+                        - cell "+6700%" [ref=f749e941]:
+                          - generic [ref=f749e943]: +6700%
+                        - cell "40.5K" [ref=f749e946]:
+                          - generic [ref=f749e947]: 40.5K
+                        - cell "Bootstrapped" [ref=f749e948]:
+                          - generic [ref=f749e949]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e950]:
+                          - generic [ref=f749e951]: Bootstrapped
+                        - cell "1-10" [ref=f749e952]:
+                          - generic [ref=f749e953]: 1-10
+                        - cell "Business Fashion Retail" [ref=f749e954]:
+                          - generic [ref=f749e955]:
+                            - text: Business
+                            - text: Fashion
+                            - text: Retail
+                          - link [ref=f749e956]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/yeoreo
+                      - row "everbee Software service provider specializing in Etsy product research and revenue analytics. It helps users analyze product performance and market trends on the Etsy platform, offering insights to optimize their listings and sales strategies. Everbee is primarily targeted at Etsy sellers looking to enhance their market understanding and improve their business performance. +6600% 40.5K Bootstrapped Bootstrapped 1-10 Business Technology Ecommerce" [ref=f749e957]:
+                        - cell "everbee Software service provider specializing in Etsy product research and revenue analytics. It helps users analyze product performance and market trends on the Etsy platform, offering insights to optimize their listings and sales strategies. Everbee is primarily targeted at Etsy sellers looking to enhance their market understanding and improve their business performance." [ref=f749e958]:
+                          - generic [ref=f749e959]:
+                            - img [ref=f749e961]
+                            - generic [ref=f749e962]:
+                              - generic [ref=f749e963]: everbee
+                              - generic [ref=f749e964]: Software service provider specializing in Etsy product research and revenue analytics. It helps users analyze product performance and market trends on the Etsy platform, offering insights to optimize their listings and sales strategies. Everbee is primarily targeted at Etsy sellers looking to enhance their market understanding and improve their business performance.
+                        - cell "+6600%" [ref=f749e965]:
+                          - generic [ref=f749e967]: +6600%
+                        - cell "40.5K" [ref=f749e970]:
+                          - generic [ref=f749e971]: 40.5K
+                        - cell "Bootstrapped" [ref=f749e972]:
+                          - generic [ref=f749e973]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e974]:
+                          - generic [ref=f749e975]: Bootstrapped
+                        - cell "1-10" [ref=f749e976]:
+                          - generic [ref=f749e977]: 1-10
+                        - cell "Business Technology Ecommerce" [ref=f749e978]:
+                          - generic [ref=f749e979]:
+                            - text: Business
+                            - text: Technology
+                            - text: Ecommerce
+                          - link [ref=f749e980]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/everbee
+                      - row "GirlfriendGPT An AI designed for NSFW roleplaying and intimate interactions, allowing users to engage in uncensored and unrestricted fantasy-based conversations. GirlfriendGPT provides a platform for users to explore various scenarios and fantasies in a private and controlled environment, differentiating itself by offering a more personalized and interactive experience compared to traditional chatbots. This AI is primarily targeted at adults seeking virtual companionship and intimate roleplaying experiences. +6600% 90.5K Undisclosed Bootstrapped 1-10 Technology Lifestyle & Culture Artificial Intelligence" [ref=f749e981]:
+                        - cell "GirlfriendGPT An AI designed for NSFW roleplaying and intimate interactions, allowing users to engage in uncensored and unrestricted fantasy-based conversations. GirlfriendGPT provides a platform for users to explore various scenarios and fantasies in a private and controlled environment, differentiating itself by offering a more personalized and interactive experience compared to traditional chatbots. This AI is primarily targeted at adults seeking virtual companionship and intimate roleplaying experiences." [ref=f749e982]:
+                          - generic [ref=f749e983]:
+                            - img [ref=f749e985]
+                            - generic [ref=f749e986]:
+                              - generic [ref=f749e987]: GirlfriendGPT
+                              - generic [ref=f749e988]: An AI designed for NSFW roleplaying and intimate interactions, allowing users to engage in uncensored and unrestricted fantasy-based conversations. GirlfriendGPT provides a platform for users to explore various scenarios and fantasies in a private and controlled environment, differentiating itself by offering a more personalized and interactive experience compared to traditional chatbots. This AI is primarily targeted at adults seeking virtual companionship and intimate roleplaying experiences.
+                        - cell "+6600%" [ref=f749e989]:
+                          - generic [ref=f749e991]: +6600%
+                        - cell "90.5K" [ref=f749e994]:
+                          - generic [ref=f749e995]: 90.5K
+                        - cell "Undisclosed" [ref=f749e996]:
+                          - generic [ref=f749e997]: Undisclosed
+                        - cell "Bootstrapped" [ref=f749e998]:
+                          - generic [ref=f749e999]: Bootstrapped
+                        - cell "1-10" [ref=f749e1000]:
+                          - generic [ref=f749e1001]: 1-10
+                        - cell "Technology Lifestyle & Culture Artificial Intelligence" [ref=f749e1002]:
+                          - generic [ref=f749e1003]:
+                            - text: Technology
+                            - text: Lifestyle & Culture
+                            - text: Artificial Intelligence
+                          - link [ref=f749e1004]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/girlfriendgpt
+                      - row "Owala Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. +6600% 2.24M Bootstrapped Bootstrapped 1-10 Business Entertainment Ecommerce" [ref=f749e1005]:
+                        - cell "Owala Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use." [ref=f749e1006]:
+                          - generic [ref=f749e1007]:
+                            - img [ref=f749e1009]
+                            - generic [ref=f749e1010]:
+                              - generic [ref=f749e1011]: Owala
+                              - generic [ref=f749e1012]: Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use.
+                        - cell "+6600%" [ref=f749e1013]:
+                          - generic [ref=f749e1015]: +6600%
+                        - cell "2.24M" [ref=f749e1018]:
+                          - generic [ref=f749e1019]: 2.24M
+                        - cell "Bootstrapped" [ref=f749e1020]:
+                          - generic [ref=f749e1021]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f749e1022]:
+                          - generic [ref=f749e1023]: Bootstrapped
+                        - cell "1-10" [ref=f749e1024]:
+                          - generic [ref=f749e1025]: 1-10
+                        - cell "Business Entertainment Ecommerce" [ref=f749e1026]:
+                          - generic [ref=f749e1027]:
+                            - text: Business
+                            - text: Entertainment
+                            - text: Ecommerce
+                          - link [ref=f749e1028]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/owala
+                  - generic [ref=f749e1029]:
+                    - link "Previous" [ref=f749e1030] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-bootstrapped
+                      - generic [ref=f749e1031]:
+                        - img [ref=f749e1032]
+                        - generic [ref=f749e1034]: Previous
+                    - generic [ref=f749e1035]: Page 2 of 50
+                    - link "Next" [ref=f749e1036] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-bootstrapped?page=3
+                      - generic [ref=f749e1037]:
+                        - generic [ref=f749e1038]: Next
+                        - img [ref=f749e1039]
+              - contentinfo [ref=f749e1041]:
+                - paragraph [ref=f749e1042]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f748e39]:
+          - list "유용한 링크" [ref=f748e41]:
+            - listitem [ref=f748e42]:
+              - link "쿠키 설정" [ref=f748e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f748e44]:
+              - link "법률 정보" [ref=f748e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f748e46]:
+              - link "문의하기" [ref=f748e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f748e48] [cursor=pointer]
+        - contentinfo [ref=f748e53]:
+          - generic [ref=f748e54]:
+            - generic [ref=f748e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f748e56]
+              - paragraph [ref=f748e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f748e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f748e59]:
+              - generic [ref=f748e60]:
+                - paragraph [ref=f748e61]: Semrush
+                - list [ref=f748e62]:
+                  - listitem [ref=f748e63]:
+                    - link "Semrush One" [ref=f748e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f748e65]:
+                    - link "기능" [ref=f748e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f748e67]:
+                    - link "가격" [ref=f748e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f748e69]:
+                    - link "Semrush 비교" [ref=f748e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f748e71]:
+                    - link "성공사례" [ref=f748e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f748e73]:
+                    - link "통계 자료 및 수치" [ref=f748e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f748e75]:
+                    - link "제휴 프로그램" [ref=f748e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f748e77]:
+                - paragraph [ref=f748e78]: 추가 도구
+                - list [ref=f748e79]:
+                  - listitem [ref=f748e80]:
+                    - link "엔터프라이즈 SEO" [ref=f748e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e82]:
+                    - link "엔터프라이즈 AIO" [ref=f748e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f748e84]:
+                    - link "엔터프라이즈 SI" [ref=f748e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f748e86]:
+                    - link "Insights24" [ref=f748e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e88]:
+                    - link "Mfour" [ref=f748e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e90]:
+                    - link "App Center" [ref=f748e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e92]:
+                    - link "상위 웹사이트" [ref=f748e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e94]:
+                    - link "무료 도구" [ref=f748e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f748e96]:
+                    - link "Sensor" [ref=f748e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f748e98]:
+                - paragraph [ref=f748e99]: 회사
+                - list [ref=f748e100]:
+                  - listitem [ref=f748e101]:
+                    - link "회사 정보" [ref=f748e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f748e103]:
+                    - link "뉴스" [ref=f748e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f748e105]:
+                    - link "지원 가능 직무" [ref=f748e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f748e107]:
+                    - link "파트너" [ref=f748e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f748e109]:
+                    - link "Semrush Select" [ref=f748e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f748e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f748e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f748e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f748e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f748e115]:
+                    - link "문의하기" [ref=f748e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f748e117]:
+                - generic [ref=f748e118]:
+                  - paragraph [ref=f748e119]: 지원
+                  - list [ref=f748e120]:
+                    - listitem [ref=f748e121]:
+                      - link "지식 베이스" [ref=f748e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f748e123]:
+                      - link "아카데미" [ref=f748e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f748e125]:
+                      - link "Semrush API" [ref=f748e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f748e127]:
+                  - paragraph [ref=f748e128]: 업계 뉴스
+                  - list [ref=f748e129]:
+                    - listitem [ref=f748e130]:
+                      - link "Semrush 블로그" [ref=f748e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f748e132]:
+                      - link "웨비나" [ref=f748e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f748e134]:
+                      - link "앰배서더 프로그램" [ref=f748e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f748e136]:
+              - list [ref=f748e137]:
+                - listitem [ref=f748e138]:
+                  - link "Semrush linkedin" [ref=f748e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f748e140]:
+                  - link "Semrush instagram" [ref=f748e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f748e142]:
+                  - link "Semrush tiktok" [ref=f748e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f748e144]:
+                  - link "Semrush youtube" [ref=f748e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f748e146]:
+                  - link "Semrush facebook" [ref=f748e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f748e148]:
+                  - link "Semrush twitter" [ref=f748e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f748e150]:
+                - link "Adobe" [ref=f748e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f748e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f748e154]:
+              - listitem [ref=f748e155]:
+                - link "개인정보처리방침" [ref=f748e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f748e157]:
+                - link "서비스 약관" [ref=f748e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f748e159]:
+                - link "쿠키 설정" [ref=f748e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f748e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f748e164]:
+    
+  - button "Open Intercom Messenger" [ref=f748e165] [cursor=pointer]:
+    - img [ref=f748e167]
+    - generic:
+      - img

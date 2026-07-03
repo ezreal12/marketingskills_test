@@ -1,0 +1,517 @@
+- generic [active] [ref=f211e1]:
+  - generic [ref=f211e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f211e4]
+    - generic [ref=f211e5]:
+      - main [ref=f211e6]:
+        - generic [ref=f211e8]:
+          - generic [ref=f211e10]:
+            - generic [ref=f211e11]:
+              - link "Go to Semrush home" [ref=f211e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f211e13]
+              - navigation [ref=f211e15]:
+                - link "My apps" [ref=f211e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f211e18]: My apps
+                - link "Store" [ref=f211e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f211e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f211e22]:
+              - link "Exploding Topics" [ref=f211e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f211e25]: Exploding Topics
+            - generic [ref=f211e26]:
+              - link "User manual" [ref=f211e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f211e28]:
+                  - img
+                  - generic [ref=f211e29]: User manual
+              - button "Send feedback" [ref=f211e30] [cursor=pointer]:
+                - generic [ref=f211e31]:
+                  - img
+                  - generic [ref=f211e32]: Send feedback
+              - button "Open the app settings menu" [ref=f211e33] [cursor=pointer]:
+                - img [ref=f211e35]
+          - iframe [ref=f211e38]:
+            - generic [ref=f212e81]:
+              - generic [ref=f212e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f212e83]:
+                  - link [ref=f212e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f212e85]
+                  - link "Dashboard" [ref=f212e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f212e105]
+                    - generic [ref=f212e109]: Dashboard
+                  - link "Trend Tracking" [ref=f212e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f212e112]
+                    - generic [ref=f212e120]: Trend Tracking
+                  - link "Trends Database" [ref=f212e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f212e123]
+                    - generic [ref=f212e128]: Trends Database
+                    - img [ref=f212e129]
+                  - link "TikTok Insights BETA" [ref=f212e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f212e133]
+                    - generic [ref=f212e137]: TikTok Insights
+                    - generic [ref=f212e138]: BETA
+                  - link "Trend Analysis" [ref=f212e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f212e141]
+                    - generic [ref=f212e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f212e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f212e148]
+                    - generic [ref=f212e151]: Trending Startups
+                  - link "Trending Products" [ref=f212e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f212e154]
+                    - generic [ref=f212e161]: Trending Products
+                  - link "Meta Trends" [ref=f212e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f212e164]
+                    - generic [ref=f212e168]: Meta Trends
+                  - link "Reports Library" [ref=f212e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f212e171]
+                    - generic [ref=f212e178]: Reports Library
+                  - link "API Access" [ref=f212e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f212e181]
+                    - generic [ref=f212e185]: API Access
+              - generic [ref=f212e187]:
+                - generic [ref=f212e189]:
+                  - heading "Non tarnish bracelet" [level=1] [ref=f212e191]
+                  - generic [ref=f212e192]:
+                    - button "Export To CSV" [ref=f212e194] [cursor=pointer]:
+                      - img [ref=f212e195]
+                      - text: Export To CSV
+                    - link "Product Details" [ref=f212e199] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/product/non-tarnish-bracelet
+                      - generic [ref=f212e200]: Product Details
+                    - generic [ref=f212e204] [cursor=pointer]: Track Topic
+                - generic [ref=f212e205]:
+                  - generic [ref=f212e208]:
+                    - generic [ref=f212e209]:
+                      - button "5 years" [ref=f212e212] [cursor=pointer]:
+                        - generic [ref=f212e213]: 5 years
+                        - img [ref=f212e214]
+                      - generic [ref=f212e217]:
+                        - generic [ref=f212e218] [cursor=pointer]:
+                          - paragraph [ref=f212e219]:
+                            - img [ref=f212e220]
+                          - paragraph [ref=f212e222]: Forecast
+                          - generic [ref=f212e223]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f212e227]
+                    - generic [ref=f212e231]:
+                      - generic [ref=f212e232]:
+                        - generic [ref=f212e233]: "880"
+                        - generic [ref=f212e234]:
+                          - text: Volume
+                          - img [ref=f212e235]
+                      - generic [ref=f212e237]:
+                        - generic [ref=f212e238]: +4100%
+                        - generic [ref=f212e239]:
+                          - text: Growth
+                          - img [ref=f212e240]
+                  - generic [ref=f212e246]:
+                    - generic [ref=f212e247]:
+                      - text: About the Topic
+                      - img [ref=f212e250]
+                    - paragraph [ref=f212e254]: Jewelry pieces designed to resist tarnishing, often made from materials like stainless steel, gold-filled, titanium, or coated sterling silver. These bracelets offer benefits such as low maintenance, durability, and hypoallergenic properties, making them a practical choice for everyday wear. Non-tarnish bracelets are particularly appealing to individuals seeking long-lasting, low-maintenance jewelry that retains its appearance over time.
+                  - generic [ref=f212e255]:
+                    - generic [ref=f212e256]:
+                      - text: Channel Breakdown
+                      - img [ref=f212e257]
+                    - generic [ref=f212e260]:
+                      - img [ref=f212e263]
+                      - img [ref=f212e270]
+                      - img [ref=f212e277]
+                      - img [ref=f212e284]
+                      - img [ref=f212e292]
+                      - img [ref=f212e299]
+                      - img [ref=f212e306]
+                      - img [ref=f212e313]
+                    - generic [ref=f212e318]:
+                      - button [ref=f212e319] [cursor=pointer]:
+                        - img [ref=f212e320]
+                      - generic [ref=f212e324]:
+                        - generic:
+                          - img [ref=f212e327]
+                          - img [ref=f212e331]
+                          - img [ref=f212e334]
+                          - img [ref=f212e337]
+                          - img [ref=f212e341]
+                          - img [ref=f212e345]
+                          - img [ref=f212e348]
+                          - img [ref=f212e352]
+                  - generic [ref=f212e354]:
+                    - generic [ref=f212e355]: Key Indicators
+                    - generic [ref=f212e357]:
+                      - generic [ref=f212e358]:
+                        - heading "Growth" [level=6] [ref=f212e359]:
+                          - text: Growth
+                          - img [ref=f212e362]
+                        - list [ref=f212e364]:
+                          - listitem [ref=f212e365]:
+                            - generic [ref=f212e366]: Exploding
+                          - listitem [ref=f212e367]:
+                            - generic [ref=f212e368]: Regular
+                          - listitem [ref=f212e369]:
+                            - generic [ref=f212e370]: Peaked
+                      - generic [ref=f212e371]:
+                        - heading "Speed" [level=6] [ref=f212e372]:
+                          - text: Speed
+                          - img [ref=f212e375]
+                        - list [ref=f212e377]:
+                          - listitem [ref=f212e378]:
+                            - generic [ref=f212e379]: Exponential
+                          - listitem [ref=f212e380]:
+                            - generic [ref=f212e381]: Constant
+                          - listitem [ref=f212e382]:
+                            - generic [ref=f212e383]: Stationary
+                      - generic [ref=f212e384]:
+                        - heading "Seasonality" [level=6] [ref=f212e385]:
+                          - text: Seasonality
+                          - img [ref=f212e388]
+                        - list [ref=f212e390]:
+                          - listitem [ref=f212e391]:
+                            - generic [ref=f212e392]: High
+                          - listitem [ref=f212e393]:
+                            - generic [ref=f212e394]: Medium
+                          - listitem [ref=f212e395]:
+                            - generic [ref=f212e396]: Low
+                      - generic [ref=f212e397]:
+                        - heading "Volatility" [level=6] [ref=f212e398]:
+                          - text: Volatility
+                          - img [ref=f212e401]
+                        - list [ref=f212e403]:
+                          - listitem [ref=f212e404]:
+                            - generic [ref=f212e405]: High
+                          - listitem [ref=f212e406]:
+                            - generic [ref=f212e407]: Average
+                          - listitem [ref=f212e408]:
+                            - generic [ref=f212e409]: Low
+                      - generic [ref=f212e410]:
+                        - heading "Sentiment" [level=6] [ref=f212e411]:
+                          - text: Sentiment
+                          - img [ref=f212e414]
+                        - list [ref=f212e416]:
+                          - listitem [ref=f212e417]:
+                            - generic [ref=f212e418]: Positive
+                          - listitem [ref=f212e419]:
+                            - generic [ref=f212e420]: Neutral
+                          - listitem [ref=f212e421]:
+                            - generic [ref=f212e422]: Negative
+                      - generic [ref=f212e423]:
+                        - heading "Forecast" [level=6] [ref=f212e424]:
+                          - text: Forecast
+                          - img [ref=f212e427]
+                        - list [ref=f212e429]:
+                          - listitem [ref=f212e430]:
+                            - generic [ref=f212e431]: Growing
+                          - listitem [ref=f212e432]:
+                            - generic [ref=f212e433]: Stationary
+                          - listitem [ref=f212e434]:
+                            - generic [ref=f212e435]: Declining
+                  - generic [ref=f212e436]:
+                    - generic [ref=f212e437]: Categories
+                    - generic [ref=f212e439]:
+                      - link "Fashion" [ref=f212e440] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/fashion-topics
+                      - link "Jewelry" [ref=f212e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/jewelry-topics
+                  - generic [ref=f212e442]:
+                    - generic [ref=f212e443]: Related Topics
+                    - link "Hey harper +292% 49.5K" [ref=f212e447] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hey-harper
+                      - generic [ref=f212e448]:
+                        - generic [ref=f212e449]: Hey harper
+                        - generic [ref=f212e454]:
+                          - generic [ref=f212e456]: +292%
+                          - generic [ref=f212e458]: 49.5K
+                    - link "Bracelet stack +567% 27.1K" [ref=f212e462] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bracelet-stack-v2aPjKTK
+                      - generic [ref=f212e463]:
+                        - generic [ref=f212e464]: Bracelet stack
+                        - generic [ref=f212e469]:
+                          - generic [ref=f212e471]: +567%
+                          - generic [ref=f212e473]: 27.1K
+                    - link "Dumbbell bracelet +2000% 1.9K" [ref=f212e477] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dumbbell-bracelet
+                      - generic [ref=f212e478]:
+                        - generic [ref=f212e479]: Dumbbell bracelet
+                        - generic [ref=f212e484]:
+                          - generic [ref=f212e486]: +2000%
+                          - generic [ref=f212e488]: 1.9K
+                    - link "Amethyst bracelet +153% 18.1K" [ref=f212e492] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/amethyst-bracelet-hTJE4itz
+                      - generic [ref=f212e493]:
+                        - generic [ref=f212e494]: Amethyst bracelet
+                        - generic [ref=f212e499]:
+                          - generic [ref=f212e501]: +153%
+                          - generic [ref=f212e503]: 18.1K
+                    - link "Skeleton bracelet +146% 880" [ref=f212e507] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/skeleton-bracelet
+                      - generic [ref=f212e508]:
+                        - generic [ref=f212e509]: Skeleton bracelet
+                        - generic [ref=f212e514]:
+                          - generic [ref=f212e516]: +146%
+                          - generic [ref=f212e518]: "880"
+                  - generic [ref=f212e520]:
+                    - generic [ref=f212e522]:
+                      - img [ref=f212e524]
+                      - generic [ref=f212e529]: Related Trends
+                    - generic [ref=f212e532]:
+                      - generic [ref=f212e533]:
+                        - link "anti tarnish bracelet +49%" [ref=f212e534] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet&geo=ALL
+                          - generic [ref=f212e535]:
+                            - generic [ref=f212e536]: anti tarnish bracelet
+                            - generic [ref=f212e544]: +49%
+                        - link "anti tarnish bracelet wholesale +40%" [ref=f212e545] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20wholesale&geo=ALL
+                          - generic [ref=f212e546]:
+                            - generic [ref=f212e547]: anti tarnish bracelet wholesale
+                            - generic [ref=f212e555]: +40%
+                        - link "anti tarnish bracelet flipkart +67%" [ref=f212e556] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20flipkart&geo=ALL
+                          - generic [ref=f212e557]:
+                            - generic [ref=f212e558]: anti tarnish bracelet flipkart
+                            - generic [ref=f212e566]: +67%
+                        - link "anti tarnish bracelet amazon +1900%" [ref=f212e567] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20amazon&geo=ALL
+                          - generic [ref=f212e568]:
+                            - generic [ref=f212e569]: anti tarnish bracelet amazon
+                            - generic [ref=f212e577]: +1900%
+                        - link "anti tarnish bracelet for women +81%" [ref=f212e578] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20for%20women&geo=ALL
+                          - generic [ref=f212e579]:
+                            - generic [ref=f212e580]: anti tarnish bracelet for women
+                            - generic [ref=f212e588]: +81%
+                        - link "anti tarnish bracelet review +900%" [ref=f212e589] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20review&geo=ALL
+                          - generic [ref=f212e590]:
+                            - generic [ref=f212e591]: anti tarnish bracelet review
+                            - generic [ref=f212e599]: +900%
+                        - link "anti tarnish bracelet stack +22%" [ref=f212e600] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20stack&geo=ALL
+                          - generic [ref=f212e601]:
+                            - generic [ref=f212e602]: anti tarnish bracelet stack
+                            - generic [ref=f212e610]: +22%
+                        - link "anti tarnish bracelet for men +125%" [ref=f212e611] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20for%20men&geo=ALL
+                          - generic [ref=f212e612]:
+                            - generic [ref=f212e613]: anti tarnish bracelet for men
+                            - generic [ref=f212e621]: +125%
+                        - link "anti tarnish bracelet myntra +150%" [ref=f212e622] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20myntra&geo=ALL
+                          - generic [ref=f212e623]:
+                            - generic [ref=f212e624]: anti tarnish bracelet myntra
+                            - generic [ref=f212e632]: +150%
+                        - link "non tarnish bracelet gold +33%" [ref=f212e633] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=non%20tarnish%20bracelet%20gold&geo=ALL
+                          - generic [ref=f212e634]:
+                            - generic [ref=f212e635]: non tarnish bracelet gold
+                            - generic [ref=f212e643]: +33%
+                        - link "anti tarnish bracelet haul +900%" [ref=f212e644] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20haul&geo=ALL
+                          - generic [ref=f212e645]:
+                            - generic [ref=f212e646]: anti tarnish bracelet haul
+                            - generic [ref=f212e654]: +900%
+                        - link "anti tarnish hand bracelet +67%" [ref=f212e655] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20hand%20bracelet&geo=ALL
+                          - generic [ref=f212e656]:
+                            - generic [ref=f212e657]: anti tarnish hand bracelet
+                            - generic [ref=f212e665]: +67%
+                        - link "anti tarnish gold bangles +53%" [ref=f212e666] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20gold%20bangles&geo=ALL
+                          - generic [ref=f212e667]:
+                            - generic [ref=f212e668]: anti tarnish gold bangles
+                            - generic [ref=f212e676]: +53%
+                        - link "anti tarnish bracelet from meesho +900%" [ref=f212e677] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anti%20tarnish%20bracelet%20from%20meesho&geo=ALL
+                          - generic [ref=f212e678]:
+                            - generic [ref=f212e679]: anti tarnish bracelet from meesho
+                            - generic [ref=f212e687]: +900%
+                      - generic [ref=f212e688]:
+                        - generic [ref=f212e689]: Page 1 of 3
+                        - generic [ref=f212e690] [cursor=pointer]:
+                          - generic [ref=f212e691]: Next
+                          - img [ref=f212e692]
+              - contentinfo [ref=f212e694]:
+                - paragraph [ref=f212e695]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f211e39]:
+          - list "유용한 링크" [ref=f211e41]:
+            - listitem [ref=f211e42]:
+              - link "쿠키 설정" [ref=f211e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f211e44]:
+              - link "법률 정보" [ref=f211e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f211e46]:
+              - link "문의하기" [ref=f211e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f211e48] [cursor=pointer]
+        - contentinfo [ref=f211e53]:
+          - generic [ref=f211e54]:
+            - generic [ref=f211e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f211e56]
+              - paragraph [ref=f211e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f211e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f211e59]:
+              - generic [ref=f211e60]:
+                - paragraph [ref=f211e61]: Semrush
+                - list [ref=f211e62]:
+                  - listitem [ref=f211e63]:
+                    - link "Semrush One" [ref=f211e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f211e65]:
+                    - link "기능" [ref=f211e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f211e67]:
+                    - link "가격" [ref=f211e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f211e69]:
+                    - link "Semrush 비교" [ref=f211e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f211e71]:
+                    - link "성공사례" [ref=f211e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f211e73]:
+                    - link "통계 자료 및 수치" [ref=f211e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f211e75]:
+                    - link "제휴 프로그램" [ref=f211e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f211e77]:
+                - paragraph [ref=f211e78]: 추가 도구
+                - list [ref=f211e79]:
+                  - listitem [ref=f211e80]:
+                    - link "엔터프라이즈 SEO" [ref=f211e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f211e82]:
+                    - link "엔터프라이즈 AIO" [ref=f211e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f211e84]:
+                    - link "엔터프라이즈 SI" [ref=f211e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f211e86]:
+                    - link "Insights24" [ref=f211e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f211e88]:
+                    - link "Mfour" [ref=f211e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f211e90]:
+                    - link "App Center" [ref=f211e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f211e92]:
+                    - link "상위 웹사이트" [ref=f211e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f211e94]:
+                    - link "무료 도구" [ref=f211e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f211e96]:
+                    - link "Sensor" [ref=f211e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f211e98]:
+                - paragraph [ref=f211e99]: 회사
+                - list [ref=f211e100]:
+                  - listitem [ref=f211e101]:
+                    - link "회사 정보" [ref=f211e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f211e103]:
+                    - link "뉴스" [ref=f211e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f211e105]:
+                    - link "지원 가능 직무" [ref=f211e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f211e107]:
+                    - link "파트너" [ref=f211e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f211e109]:
+                    - link "Semrush Select" [ref=f211e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f211e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f211e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f211e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f211e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f211e115]:
+                    - link "문의하기" [ref=f211e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f211e117]:
+                - generic [ref=f211e118]:
+                  - paragraph [ref=f211e119]: 지원
+                  - list [ref=f211e120]:
+                    - listitem [ref=f211e121]:
+                      - link "지식 베이스" [ref=f211e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f211e123]:
+                      - link "아카데미" [ref=f211e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f211e125]:
+                      - link "Semrush API" [ref=f211e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f211e127]:
+                  - paragraph [ref=f211e128]: 업계 뉴스
+                  - list [ref=f211e129]:
+                    - listitem [ref=f211e130]:
+                      - link "Semrush 블로그" [ref=f211e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f211e132]:
+                      - link "웨비나" [ref=f211e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f211e134]:
+                      - link "앰배서더 프로그램" [ref=f211e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f211e136]:
+              - list [ref=f211e137]:
+                - listitem [ref=f211e138]:
+                  - link "Semrush linkedin" [ref=f211e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f211e140]:
+                  - link "Semrush instagram" [ref=f211e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f211e142]:
+                  - link "Semrush tiktok" [ref=f211e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f211e144]:
+                  - link "Semrush youtube" [ref=f211e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f211e146]:
+                  - link "Semrush facebook" [ref=f211e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f211e148]:
+                  - link "Semrush twitter" [ref=f211e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f211e150]:
+                - link "Adobe" [ref=f211e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f211e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f211e154]:
+              - listitem [ref=f211e155]:
+                - link "개인정보처리방침" [ref=f211e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f211e157]:
+                - link "서비스 약관" [ref=f211e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f211e159]:
+                - link "쿠키 설정" [ref=f211e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f211e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f211e164]:
+    
+  - button "Open Intercom Messenger" [ref=f211e165] [cursor=pointer]:
+    - img [ref=f211e167]
+    - generic:
+      - img

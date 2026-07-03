@@ -1,0 +1,813 @@
+- generic [active] [ref=f264e1]:
+  - generic [ref=f264e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f264e4]
+    - generic [ref=f264e5]:
+      - main [ref=f264e6]:
+        - generic [ref=f264e8]:
+          - generic [ref=f264e10]:
+            - generic [ref=f264e11]:
+              - link "Go to Semrush home" [ref=f264e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f264e13]
+              - navigation [ref=f264e15]:
+                - link "My apps" [ref=f264e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f264e18]: My apps
+                - link "Store" [ref=f264e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f264e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f264e22]:
+              - link "Exploding Topics" [ref=f264e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f264e25]: Exploding Topics
+            - generic [ref=f264e26]:
+              - link "User manual" [ref=f264e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f264e28]:
+                  - img
+                  - generic [ref=f264e29]: User manual
+              - button "Send feedback" [ref=f264e30] [cursor=pointer]:
+                - generic [ref=f264e31]:
+                  - img
+                  - generic [ref=f264e32]: Send feedback
+              - button "Open the app settings menu" [ref=f264e33] [cursor=pointer]:
+                - img [ref=f264e35]
+          - iframe [ref=f264e38]:
+            - generic [ref=f265e81]:
+              - generic [ref=f265e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f265e83]:
+                  - link [ref=f265e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f265e85]
+                  - link "Dashboard" [ref=f265e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f265e105]
+                    - generic [ref=f265e109]: Dashboard
+                  - link "Trend Tracking" [ref=f265e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f265e112]
+                    - generic [ref=f265e120]: Trend Tracking
+                  - link "Trends Database" [ref=f265e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f265e123]
+                    - generic [ref=f265e128]: Trends Database
+                    - img [ref=f265e129]
+                  - link "TikTok Insights BETA" [ref=f265e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f265e133]
+                    - generic [ref=f265e137]: TikTok Insights
+                    - generic [ref=f265e138]: BETA
+                  - link "Trend Analysis" [ref=f265e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f265e141]
+                    - generic [ref=f265e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f265e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f265e148]
+                    - generic [ref=f265e151]: Trending Startups
+                  - link "Trending Products" [ref=f265e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f265e154]
+                    - generic [ref=f265e161]: Trending Products
+                  - link "Meta Trends" [ref=f265e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f265e164]
+                    - generic [ref=f265e168]: Meta Trends
+                  - link "Reports Library" [ref=f265e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f265e171]
+                    - generic [ref=f265e178]: Reports Library
+                  - link "API Access" [ref=f265e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f265e181]
+                    - generic [ref=f265e185]: API Access
+              - generic [ref=f265e186]:
+                - generic [ref=f265e187]:
+                  - link "Database" [ref=f265e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f265e189]: /
+                  - generic [ref=f265e190]: Food & Beverage
+                - generic [ref=f265e191]:
+                  - generic [ref=f265e192]: Food & Beverage Topics
+                  - button "Export Trend Data to CSV" [ref=f265e194] [cursor=pointer]:
+                    - img [ref=f265e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f265e199]:
+                  - generic [ref=f265e200]:
+                    - generic [ref=f265e201]: Sort By
+                    - generic [ref=f265e206] [cursor=pointer]:
+                      - generic [ref=f265e207]: Lowest Volume
+                      - img [ref=f265e208]
+                  - generic [ref=f265e210]:
+                    - generic [ref=f265e211]: Timeframe
+                    - generic [ref=f265e216] [cursor=pointer]:
+                      - generic [ref=f265e217]: 5 years
+                      - img [ref=f265e218]
+                  - generic [ref=f265e220]:
+                    - generic [ref=f265e221]: Growth
+                    - generic [ref=f265e226] [cursor=pointer]:
+                      - generic [ref=f265e227]: regular
+                      - img [ref=f265e228]
+                  - generic [ref=f265e230]:
+                    - generic [ref=f265e231]: Type
+                    - generic [ref=f265e236] [cursor=pointer]:
+                      - generic [ref=f265e237]: non-brands
+                      - img [ref=f265e238]
+                  - generic [ref=f265e240]:
+                    - generic [ref=f265e241]: Volatility
+                    - generic [ref=f265e246] [cursor=pointer]:
+                      - generic [ref=f265e247]: Volatile + Stable
+                      - img [ref=f265e248]
+                - generic [ref=f265e251]:
+                  - link "Sugar Dilemma 0-100 Volume +47% Growth The Sugar Dilemma refers to the complex issues surrounding sugar consumption, including its addictive nature, health impacts, and the challenges of reducing sugar intake. It also encompasses the conflicting dietary principles and cultural responses to sugar consumption, making it a multifaceted issue that affects public health policies and individual dietary choices. This dilemma primarily concerns health-conscious individuals, policymakers, and healthcare professionals who are focused on addressing the negative health outcomes associated with high sugar consumption. Track Topic" [ref=f265e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sugar-dilemma
+                    - link "Sugar Dilemma 0-100 Volume +47% Growth The Sugar Dilemma refers to the complex issues surrounding sugar consumption, including its addictive nature, health impacts, and the challenges of reducing sugar intake. It also encompasses the conflicting dietary principles and cultural responses to sugar consumption, making it a multifaceted issue that affects public health policies and individual dietary choices. This dilemma primarily concerns health-conscious individuals, policymakers, and healthcare professionals who are focused on addressing the negative health outcomes associated with high sugar consumption. Track Topic" [ref=f265e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sugar-dilemma
+                      - generic [ref=f265e255]:
+                        - generic [ref=f265e256]:
+                          - generic [ref=f265e258]: Sugar Dilemma
+                          - generic [ref=f265e261]:
+                            - generic [ref=f265e262]:
+                              - generic [ref=f265e263]: 0-100
+                              - generic [ref=f265e264]: Volume
+                            - generic [ref=f265e265]:
+                              - generic [ref=f265e266]: +47%
+                              - generic [ref=f265e267]: Growth
+                        - generic [ref=f265e271]:
+                          - generic [ref=f265e272]: The Sugar Dilemma refers to the complex issues surrounding sugar consumption, including its addictive nature, health impacts, and the challenges of reducing sugar intake. It also encompasses the conflicting dietary principles and cultural responses to sugar consumption, making it a multifaceted issue that affects public health policies and individual dietary choices. This dilemma primarily concerns health-conscious individuals, policymakers, and healthcare professionals who are focused on addressing the negative health outcomes associated with high sugar consumption.
+                          - generic [ref=f265e276]: Track Topic
+                  - link "Specialty drip coffee maker 20 Volume +1100% Growth High-quality coffee machines certified by the Specialty Coffee Association, designed to brew coffee with precision and consistency. These machines often feature smart technology, including WiFi and voice-to-brew capabilities, and come in various models with different carafe options. Specialty drip coffee makers are ideal for coffee enthusiasts who seek a premium brewing experience and advanced technological features. Track Topic" [ref=f265e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/specialty-drip-coffee-maker
+                    - link "Specialty drip coffee maker 20 Volume +1100% Growth High-quality coffee machines certified by the Specialty Coffee Association, designed to brew coffee with precision and consistency. These machines often feature smart technology, including WiFi and voice-to-brew capabilities, and come in various models with different carafe options. Specialty drip coffee makers are ideal for coffee enthusiasts who seek a premium brewing experience and advanced technological features. Track Topic" [ref=f265e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/specialty-drip-coffee-maker
+                      - generic [ref=f265e280]:
+                        - generic [ref=f265e281]:
+                          - generic [ref=f265e283]: Specialty drip coffee maker
+                          - generic [ref=f265e286]:
+                            - generic [ref=f265e287]:
+                              - generic [ref=f265e288]: "20"
+                              - generic [ref=f265e289]: Volume
+                            - generic [ref=f265e290]:
+                              - generic [ref=f265e291]: +1100%
+                              - generic [ref=f265e292]: Growth
+                        - generic [ref=f265e296]:
+                          - generic [ref=f265e297]: High-quality coffee machines certified by the Specialty Coffee Association, designed to brew coffee with precision and consistency. These machines often feature smart technology, including WiFi and voice-to-brew capabilities, and come in various models with different carafe options. Specialty drip coffee makers are ideal for coffee enthusiasts who seek a premium brewing experience and advanced technological features.
+                          - generic [ref=f265e301]: Track Topic
+                  - link "Contactless restaurant 40 Volume +583% Growth A dining establishment where guests can view the menu, place orders, and make payments without closely interacting with a server or touching shared public surfaces. This form of dining gained popularity during the COVID-19 pandemic as a way to minimize physical contact and enhance safety, often utilizing QR codes, mobile apps, and other digital solutions to streamline the dining experience. Contactless restaurants primarily benefit health-conscious diners and those seeking a more efficient and hygienic dining experience. Track Topic" [ref=f265e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/contactless-restaurant
+                    - link "Contactless restaurant 40 Volume +583% Growth A dining establishment where guests can view the menu, place orders, and make payments without closely interacting with a server or touching shared public surfaces. This form of dining gained popularity during the COVID-19 pandemic as a way to minimize physical contact and enhance safety, often utilizing QR codes, mobile apps, and other digital solutions to streamline the dining experience. Contactless restaurants primarily benefit health-conscious diners and those seeking a more efficient and hygienic dining experience. Track Topic" [ref=f265e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/contactless-restaurant
+                      - generic [ref=f265e305]:
+                        - generic [ref=f265e306]:
+                          - generic [ref=f265e308]: Contactless restaurant
+                          - generic [ref=f265e311]:
+                            - generic [ref=f265e312]:
+                              - generic [ref=f265e313]: "40"
+                              - generic [ref=f265e314]: Volume
+                            - generic [ref=f265e315]:
+                              - generic [ref=f265e316]: +583%
+                              - generic [ref=f265e317]: Growth
+                        - generic [ref=f265e321]:
+                          - generic [ref=f265e322]: A dining establishment where guests can view the menu, place orders, and make payments without closely interacting with a server or touching shared public surfaces. This form of dining gained popularity during the COVID-19 pandemic as a way to minimize physical contact and enhance safety, often utilizing QR codes, mobile apps, and other digital solutions to streamline the dining experience. Contactless restaurants primarily benefit health-conscious diners and those seeking a more efficient and hygienic dining experience.
+                          - generic [ref=f265e326]: Track Topic
+                  - link "Pear ketchup 40 Volume +3200% Growth Condiment made from pears, often used as an alternative to tomato or BBQ sauce. It includes ingredients like Anjou pears, clarified butter or vegetable oil, sweet onion, and clear apple juice, providing a unique flavor profile that differentiates it from traditional ketchups. Pear ketchup is particularly appealing to individuals following dietary or health-conscious approaches, as mentioned in Sue Dengate's 'Fed Up' book. Track Topic" [ref=f265e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pear-ketchup
+                    - link "Pear ketchup 40 Volume +3200% Growth Condiment made from pears, often used as an alternative to tomato or BBQ sauce. It includes ingredients like Anjou pears, clarified butter or vegetable oil, sweet onion, and clear apple juice, providing a unique flavor profile that differentiates it from traditional ketchups. Pear ketchup is particularly appealing to individuals following dietary or health-conscious approaches, as mentioned in Sue Dengate's 'Fed Up' book. Track Topic" [ref=f265e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pear-ketchup
+                      - generic [ref=f265e330]:
+                        - generic [ref=f265e331]:
+                          - generic [ref=f265e333]: Pear ketchup
+                          - generic [ref=f265e336]:
+                            - generic [ref=f265e337]:
+                              - generic [ref=f265e338]: "40"
+                              - generic [ref=f265e339]: Volume
+                            - generic [ref=f265e340]:
+                              - generic [ref=f265e341]: +3200%
+                              - generic [ref=f265e342]: Growth
+                        - generic [ref=f265e346]:
+                          - generic [ref=f265e347]: Condiment made from pears, often used as an alternative to tomato or BBQ sauce. It includes ingredients like Anjou pears, clarified butter or vegetable oil, sweet onion, and clear apple juice, providing a unique flavor profile that differentiates it from traditional ketchups. Pear ketchup is particularly appealing to individuals following dietary or health-conscious approaches, as mentioned in Sue Dengate's 'Fed Up' book.
+                          - generic [ref=f265e351]: Track Topic
+                  - link "Sea moss serum 40 Volume +2400% Growth Skincare product derived from sea moss, a type of red algae, known for its rich nutrient profile. Sea moss serum hydrates the skin, improves elasticity, reduces fine lines and wrinkles, and has anti-inflammatory and antioxidant properties that protect the skin from damage and soothe irritation. It is particularly beneficial for individuals seeking to enhance their skin health and address issues like dryness, aging, and inflammation. Track Topic" [ref=f265e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sea-moss-serum
+                    - link "Sea moss serum 40 Volume +2400% Growth Skincare product derived from sea moss, a type of red algae, known for its rich nutrient profile. Sea moss serum hydrates the skin, improves elasticity, reduces fine lines and wrinkles, and has anti-inflammatory and antioxidant properties that protect the skin from damage and soothe irritation. It is particularly beneficial for individuals seeking to enhance their skin health and address issues like dryness, aging, and inflammation. Track Topic" [ref=f265e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sea-moss-serum
+                      - generic [ref=f265e355]:
+                        - generic [ref=f265e356]:
+                          - generic [ref=f265e358]: Sea moss serum
+                          - generic [ref=f265e361]:
+                            - generic [ref=f265e362]:
+                              - generic [ref=f265e363]: "40"
+                              - generic [ref=f265e364]: Volume
+                            - generic [ref=f265e365]:
+                              - generic [ref=f265e366]: +2400%
+                              - generic [ref=f265e367]: Growth
+                        - generic [ref=f265e371]:
+                          - generic [ref=f265e372]: Skincare product derived from sea moss, a type of red algae, known for its rich nutrient profile. Sea moss serum hydrates the skin, improves elasticity, reduces fine lines and wrinkles, and has anti-inflammatory and antioxidant properties that protect the skin from damage and soothe irritation. It is particularly beneficial for individuals seeking to enhance their skin health and address issues like dryness, aging, and inflammation.
+                          - generic [ref=f265e376]: Track Topic
+                  - link "Alltime 50 Volume +35% Growth Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions. Track Topic" [ref=f265e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/alltime
+                    - link "Alltime 50 Volume +35% Growth Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions. Track Topic" [ref=f265e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/alltime
+                      - generic [ref=f265e380]:
+                        - generic [ref=f265e381]:
+                          - generic [ref=f265e383]: Alltime
+                          - generic [ref=f265e386]:
+                            - generic [ref=f265e387]:
+                              - generic [ref=f265e388]: "50"
+                              - generic [ref=f265e389]: Volume
+                            - generic [ref=f265e390]:
+                              - generic [ref=f265e391]: +35%
+                              - generic [ref=f265e392]: Growth
+                        - generic [ref=f265e396]:
+                          - generic [ref=f265e397]: Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions.
+                          - generic [ref=f265e401]: Track Topic
+                  - link "Cherry ketchup 70 Volume +60% Growth Condiment made primarily from sweet cherries, apple cider vinegar, honey, brown sugar, freshly grated ginger, salt, and other spices. This ketchup offers a unique alternative to traditional tomato ketchup, providing a sweet and tangy flavor that enhances dishes such as grilled meats, sandwiches, and serves as a dipping sauce. It is particularly appealing to culinary enthusiasts and individuals looking to experiment with new flavors in their cooking. Track Topic" [ref=f265e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cherry-ketchup
+                    - link "Cherry ketchup 70 Volume +60% Growth Condiment made primarily from sweet cherries, apple cider vinegar, honey, brown sugar, freshly grated ginger, salt, and other spices. This ketchup offers a unique alternative to traditional tomato ketchup, providing a sweet and tangy flavor that enhances dishes such as grilled meats, sandwiches, and serves as a dipping sauce. It is particularly appealing to culinary enthusiasts and individuals looking to experiment with new flavors in their cooking. Track Topic" [ref=f265e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cherry-ketchup
+                      - generic [ref=f265e405]:
+                        - generic [ref=f265e406]:
+                          - generic [ref=f265e408]: Cherry ketchup
+                          - generic [ref=f265e411]:
+                            - generic [ref=f265e412]:
+                              - generic [ref=f265e413]: "70"
+                              - generic [ref=f265e414]: Volume
+                            - generic [ref=f265e415]:
+                              - generic [ref=f265e416]: +60%
+                              - generic [ref=f265e417]: Growth
+                        - generic [ref=f265e421]:
+                          - generic [ref=f265e422]: Condiment made primarily from sweet cherries, apple cider vinegar, honey, brown sugar, freshly grated ginger, salt, and other spices. This ketchup offers a unique alternative to traditional tomato ketchup, providing a sweet and tangy flavor that enhances dishes such as grilled meats, sandwiches, and serves as a dipping sauce. It is particularly appealing to culinary enthusiasts and individuals looking to experiment with new flavors in their cooking.
+                          - generic [ref=f265e426]: Track Topic
+                  - link "Peach ketchup 70 Volume +11% Growth Condiment made from peaches, tomatoes, cider vinegar, lemon juice, and other seasonings. It offers a sweeter and fruitier flavor profile compared to traditional tomato ketchup, making it a unique addition to various dishes. Peach ketchup is ideal for individuals looking to add a sweet and tangy twist to their meals. Track Topic" [ref=f265e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/peach-ketchup
+                    - link "Peach ketchup 70 Volume +11% Growth Condiment made from peaches, tomatoes, cider vinegar, lemon juice, and other seasonings. It offers a sweeter and fruitier flavor profile compared to traditional tomato ketchup, making it a unique addition to various dishes. Peach ketchup is ideal for individuals looking to add a sweet and tangy twist to their meals. Track Topic" [ref=f265e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/peach-ketchup
+                      - generic [ref=f265e430]:
+                        - generic [ref=f265e431]:
+                          - generic [ref=f265e433]: Peach ketchup
+                          - generic [ref=f265e436]:
+                            - generic [ref=f265e437]:
+                              - generic [ref=f265e438]: "70"
+                              - generic [ref=f265e439]: Volume
+                            - generic [ref=f265e440]:
+                              - generic [ref=f265e441]: +11%
+                              - generic [ref=f265e442]: Growth
+                        - generic [ref=f265e446]:
+                          - generic [ref=f265e447]: Condiment made from peaches, tomatoes, cider vinegar, lemon juice, and other seasonings. It offers a sweeter and fruitier flavor profile compared to traditional tomato ketchup, making it a unique addition to various dishes. Peach ketchup is ideal for individuals looking to add a sweet and tangy twist to their meals.
+                          - generic [ref=f265e451]: Track Topic
+                  - link "True oysters 90 Volume +3900% Growth Marine bivalve mollusks belonging to the family Ostreidae, known for their irregularly shaped shells. True oysters are ecologically significant for their role in water filtration and economically valuable as a food source. They are primarily targeted by the seafood industry and environmental conservationists. Track Topic" [ref=f265e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/true-oysters
+                    - link "True oysters 90 Volume +3900% Growth Marine bivalve mollusks belonging to the family Ostreidae, known for their irregularly shaped shells. True oysters are ecologically significant for their role in water filtration and economically valuable as a food source. They are primarily targeted by the seafood industry and environmental conservationists. Track Topic" [ref=f265e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/true-oysters
+                      - generic [ref=f265e455]:
+                        - generic [ref=f265e456]:
+                          - generic [ref=f265e458]: True oysters
+                          - generic [ref=f265e461]:
+                            - generic [ref=f265e462]:
+                              - generic [ref=f265e463]: "90"
+                              - generic [ref=f265e464]: Volume
+                            - generic [ref=f265e465]:
+                              - generic [ref=f265e466]: +3900%
+                              - generic [ref=f265e467]: Growth
+                        - generic [ref=f265e471]:
+                          - generic [ref=f265e472]: Marine bivalve mollusks belonging to the family Ostreidae, known for their irregularly shaped shells. True oysters are ecologically significant for their role in water filtration and economically valuable as a food source. They are primarily targeted by the seafood industry and environmental conservationists.
+                          - generic [ref=f265e476]: Track Topic
+                  - link "Wellness beverages 140 Volume +1000% Growth Drinks developed for individuals concerned about their general health and wellness. These beverages often feature low-calorie formulations, sometimes using natural sweeteners like stevia, and are frequently fortified with various vitamins and other beneficial ingredients. They are designed to support overall health and well-being, making them popular among health-conscious consumers seeking nutritious and functional drink options. Track Topic" [ref=f265e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wellness-beverages
+                    - link "Wellness beverages 140 Volume +1000% Growth Drinks developed for individuals concerned about their general health and wellness. These beverages often feature low-calorie formulations, sometimes using natural sweeteners like stevia, and are frequently fortified with various vitamins and other beneficial ingredients. They are designed to support overall health and well-being, making them popular among health-conscious consumers seeking nutritious and functional drink options. Track Topic" [ref=f265e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wellness-beverages
+                      - generic [ref=f265e480]:
+                        - generic [ref=f265e481]:
+                          - generic [ref=f265e483]: Wellness beverages
+                          - generic [ref=f265e486]:
+                            - generic [ref=f265e487]:
+                              - generic [ref=f265e488]: "140"
+                              - generic [ref=f265e489]: Volume
+                            - generic [ref=f265e490]:
+                              - generic [ref=f265e491]: +1000%
+                              - generic [ref=f265e492]: Growth
+                        - generic [ref=f265e496]:
+                          - generic [ref=f265e497]: Drinks developed for individuals concerned about their general health and wellness. These beverages often feature low-calorie formulations, sometimes using natural sweeteners like stevia, and are frequently fortified with various vitamins and other beneficial ingredients. They are designed to support overall health and well-being, making them popular among health-conscious consumers seeking nutritious and functional drink options.
+                          - generic [ref=f265e501]: Track Topic
+                  - link "Beet root with maca 170 Volume +3500% Growth This combination is often used in dietary supplements for its potential benefits on energy levels, circulation, and overall vitality. Beet root is recognized for its ability to improve blood flow and lower blood pressure, while maca root is valued for enhancing energy and balancing hormones. These supplements are typically targeted at individuals seeking natural ways to boost energy and improve cardiovascular health. Track Topic" [ref=f265e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beet-root-with-maca-aKsoJXka
+                    - link "Beet root with maca 170 Volume +3500% Growth This combination is often used in dietary supplements for its potential benefits on energy levels, circulation, and overall vitality. Beet root is recognized for its ability to improve blood flow and lower blood pressure, while maca root is valued for enhancing energy and balancing hormones. These supplements are typically targeted at individuals seeking natural ways to boost energy and improve cardiovascular health. Track Topic" [ref=f265e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beet-root-with-maca-aKsoJXka
+                      - generic [ref=f265e505]:
+                        - generic [ref=f265e506]:
+                          - generic [ref=f265e508]: Beet root with maca
+                          - generic [ref=f265e511]:
+                            - generic [ref=f265e512]:
+                              - generic [ref=f265e513]: "170"
+                              - generic [ref=f265e514]: Volume
+                            - generic [ref=f265e515]:
+                              - generic [ref=f265e516]: +3500%
+                              - generic [ref=f265e517]: Growth
+                        - generic [ref=f265e521]:
+                          - generic [ref=f265e522]: This combination is often used in dietary supplements for its potential benefits on energy levels, circulation, and overall vitality. Beet root is recognized for its ability to improve blood flow and lower blood pressure, while maca root is valued for enhancing energy and balancing hormones. These supplements are typically targeted at individuals seeking natural ways to boost energy and improve cardiovascular health.
+                          - generic [ref=f265e526]: Track Topic
+                  - link "Lychee liquor 180 Volume +42% Growth A sweet distilled spirit flavored with lychee fruits, known for its distinctive tropical taste. Lychee liqueur is commonly used in cocktails, desserts, and various culinary applications, offering a unique and exotic flavor profile that sets it apart from other fruit liqueurs. This liqueur primarily appeals to mixologists, bartenders, and culinary enthusiasts looking to add a tropical twist to their creations. Track Topic" [ref=f265e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lychee-liquor
+                    - link "Lychee liquor 180 Volume +42% Growth A sweet distilled spirit flavored with lychee fruits, known for its distinctive tropical taste. Lychee liqueur is commonly used in cocktails, desserts, and various culinary applications, offering a unique and exotic flavor profile that sets it apart from other fruit liqueurs. This liqueur primarily appeals to mixologists, bartenders, and culinary enthusiasts looking to add a tropical twist to their creations. Track Topic" [ref=f265e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lychee-liquor
+                      - generic [ref=f265e530]:
+                        - generic [ref=f265e531]:
+                          - generic [ref=f265e533]: Lychee liquor
+                          - generic [ref=f265e536]:
+                            - generic [ref=f265e537]:
+                              - generic [ref=f265e538]: "180"
+                              - generic [ref=f265e539]: Volume
+                            - generic [ref=f265e540]:
+                              - generic [ref=f265e541]: +42%
+                              - generic [ref=f265e542]: Growth
+                        - generic [ref=f265e546]:
+                          - generic [ref=f265e547]: A sweet distilled spirit flavored with lychee fruits, known for its distinctive tropical taste. Lychee liqueur is commonly used in cocktails, desserts, and various culinary applications, offering a unique and exotic flavor profile that sets it apart from other fruit liqueurs. This liqueur primarily appeals to mixologists, bartenders, and culinary enthusiasts looking to add a tropical twist to their creations.
+                          - generic [ref=f265e551]: Track Topic
+                  - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f265e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                    - link "Can colander 210 Volume +243% Growth A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes. Track Topic" [ref=f265e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/can-colander
+                      - generic [ref=f265e555]:
+                        - generic [ref=f265e556]:
+                          - generic [ref=f265e558]: Can colander
+                          - generic [ref=f265e561]:
+                            - generic [ref=f265e562]:
+                              - generic [ref=f265e563]: "210"
+                              - generic [ref=f265e564]: Volume
+                            - generic [ref=f265e565]:
+                              - generic [ref=f265e566]: +243%
+                              - generic [ref=f265e567]: Growth
+                        - generic [ref=f265e571]:
+                          - generic [ref=f265e572]: A kitchen tool designed to strain liquids from canned foods. It is a small, handheld device that fits over the opening of a can, allowing the liquid to be drained while retaining the solid contents, making it convenient for quick and efficient food preparation. This tool is particularly useful for home cooks and individuals who frequently use canned foods in their recipes.
+                          - generic [ref=f265e576]: Track Topic
+                  - link "Air fryer tongs 260 Volume +300% Growth Specialized kitchen tools designed for handling hot dishes from air fryers, microwaves, and ovens. These tongs are typically made from heat-resistant materials like stainless steel and silicone, often featuring locking mechanisms for easy storage and available in various sizes such as 9-inch and 12-inch. They are particularly useful for home cooks and culinary enthusiasts who frequently use air fryers and need a safe and efficient way to handle hot food items. Track Topic" [ref=f265e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/air-fryer-tongs
+                    - link "Air fryer tongs 260 Volume +300% Growth Specialized kitchen tools designed for handling hot dishes from air fryers, microwaves, and ovens. These tongs are typically made from heat-resistant materials like stainless steel and silicone, often featuring locking mechanisms for easy storage and available in various sizes such as 9-inch and 12-inch. They are particularly useful for home cooks and culinary enthusiasts who frequently use air fryers and need a safe and efficient way to handle hot food items. Track Topic" [ref=f265e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/air-fryer-tongs
+                      - generic [ref=f265e580]:
+                        - generic [ref=f265e581]:
+                          - generic [ref=f265e583]: Air fryer tongs
+                          - generic [ref=f265e586]:
+                            - generic [ref=f265e587]:
+                              - generic [ref=f265e588]: "260"
+                              - generic [ref=f265e589]: Volume
+                            - generic [ref=f265e590]:
+                              - generic [ref=f265e591]: +300%
+                              - generic [ref=f265e592]: Growth
+                        - generic [ref=f265e596]:
+                          - generic [ref=f265e597]: Specialized kitchen tools designed for handling hot dishes from air fryers, microwaves, and ovens. These tongs are typically made from heat-resistant materials like stainless steel and silicone, often featuring locking mechanisms for easy storage and available in various sizes such as 9-inch and 12-inch. They are particularly useful for home cooks and culinary enthusiasts who frequently use air fryers and need a safe and efficient way to handle hot food items.
+                          - generic [ref=f265e601]: Track Topic
+                  - link "Healthy indulgence 260 Volume +4200% Growth Healthy indulgence is a trend where traditionally unhealthy treats are reformulated to include positive nutritional elements. This trend allows consumers to enjoy indulgent foods while maintaining a healthier diet by incorporating ingredients like vegetables, lentils, seeds, protein, and low sodium or prebiotic components. It primarily appeals to health-conscious individuals who seek to balance their desire for tasty snacks with their nutritional goals. Track Topic" [ref=f265e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/healthy-indulgence
+                    - link "Healthy indulgence 260 Volume +4200% Growth Healthy indulgence is a trend where traditionally unhealthy treats are reformulated to include positive nutritional elements. This trend allows consumers to enjoy indulgent foods while maintaining a healthier diet by incorporating ingredients like vegetables, lentils, seeds, protein, and low sodium or prebiotic components. It primarily appeals to health-conscious individuals who seek to balance their desire for tasty snacks with their nutritional goals. Track Topic" [ref=f265e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/healthy-indulgence
+                      - generic [ref=f265e605]:
+                        - generic [ref=f265e606]:
+                          - generic [ref=f265e608]: Healthy indulgence
+                          - generic [ref=f265e611]:
+                            - generic [ref=f265e612]:
+                              - generic [ref=f265e613]: "260"
+                              - generic [ref=f265e614]: Volume
+                            - generic [ref=f265e615]:
+                              - generic [ref=f265e616]: +4200%
+                              - generic [ref=f265e617]: Growth
+                        - generic [ref=f265e621]:
+                          - generic [ref=f265e622]: Healthy indulgence is a trend where traditionally unhealthy treats are reformulated to include positive nutritional elements. This trend allows consumers to enjoy indulgent foods while maintaining a healthier diet by incorporating ingredients like vegetables, lentils, seeds, protein, and low sodium or prebiotic components. It primarily appeals to health-conscious individuals who seek to balance their desire for tasty snacks with their nutritional goals.
+                          - generic [ref=f265e626]: Track Topic
+                  - link "Plant based lamb 260 Volume +2900% Growth Meat alternative made from plant ingredients designed to mimic the taste, texture, and nutritional profile of traditional lamb. Companies like Black Sheep Foods produce these products using a combination of plant proteins, fats, and other ingredients, offering a sustainable and health-conscious option. This product is targeted at vegetarians, vegans, and environmentally conscious consumers seeking alternatives to animal-based meat. Track Topic" [ref=f265e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plant-based-lamb
+                    - link "Plant based lamb 260 Volume +2900% Growth Meat alternative made from plant ingredients designed to mimic the taste, texture, and nutritional profile of traditional lamb. Companies like Black Sheep Foods produce these products using a combination of plant proteins, fats, and other ingredients, offering a sustainable and health-conscious option. This product is targeted at vegetarians, vegans, and environmentally conscious consumers seeking alternatives to animal-based meat. Track Topic" [ref=f265e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plant-based-lamb
+                      - generic [ref=f265e630]:
+                        - generic [ref=f265e631]:
+                          - generic [ref=f265e633]: Plant based lamb
+                          - generic [ref=f265e636]:
+                            - generic [ref=f265e637]:
+                              - generic [ref=f265e638]: "260"
+                              - generic [ref=f265e639]: Volume
+                            - generic [ref=f265e640]:
+                              - generic [ref=f265e641]: +2900%
+                              - generic [ref=f265e642]: Growth
+                        - generic [ref=f265e646]:
+                          - generic [ref=f265e647]: Meat alternative made from plant ingredients designed to mimic the taste, texture, and nutritional profile of traditional lamb. Companies like Black Sheep Foods produce these products using a combination of plant proteins, fats, and other ingredients, offering a sustainable and health-conscious option. This product is targeted at vegetarians, vegans, and environmentally conscious consumers seeking alternatives to animal-based meat.
+                          - generic [ref=f265e651]: Track Topic
+                  - link "Sustainable pet food 260 Volume +3700% Growth Sustainable pet food aims to provide essential nutrition to pets using alternative protein sources like fish, insects, and organ meats, thereby reducing environmental impact and resource consumption. This type of pet food differentiates itself by focusing on eco-friendly ingredients and production methods, which help to lower the carbon footprint associated with traditional pet food manufacturing. Sustainable pet food is particularly beneficial for environmentally conscious pet owners who seek to minimize their ecological impact while ensuring their pets receive high-quality nutrition. Track Topic" [ref=f265e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sustainable-pet-food
+                    - link "Sustainable pet food 260 Volume +3700% Growth Sustainable pet food aims to provide essential nutrition to pets using alternative protein sources like fish, insects, and organ meats, thereby reducing environmental impact and resource consumption. This type of pet food differentiates itself by focusing on eco-friendly ingredients and production methods, which help to lower the carbon footprint associated with traditional pet food manufacturing. Sustainable pet food is particularly beneficial for environmentally conscious pet owners who seek to minimize their ecological impact while ensuring their pets receive high-quality nutrition. Track Topic" [ref=f265e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sustainable-pet-food
+                      - generic [ref=f265e655]:
+                        - generic [ref=f265e656]:
+                          - generic [ref=f265e658]: Sustainable pet food
+                          - generic [ref=f265e661]:
+                            - generic [ref=f265e662]:
+                              - generic [ref=f265e663]: "260"
+                              - generic [ref=f265e664]: Volume
+                            - generic [ref=f265e665]:
+                              - generic [ref=f265e666]: +3700%
+                              - generic [ref=f265e667]: Growth
+                        - generic [ref=f265e671]:
+                          - generic [ref=f265e672]: Sustainable pet food aims to provide essential nutrition to pets using alternative protein sources like fish, insects, and organ meats, thereby reducing environmental impact and resource consumption. This type of pet food differentiates itself by focusing on eco-friendly ingredients and production methods, which help to lower the carbon footprint associated with traditional pet food manufacturing. Sustainable pet food is particularly beneficial for environmentally conscious pet owners who seek to minimize their ecological impact while ensuring their pets receive high-quality nutrition.
+                          - generic [ref=f265e676]: Track Topic
+                  - link "Air fryer grill pan 320 Volume +150% Growth An air fryer grill pan is an accessory designed to enhance the cooking capabilities of air fryers by allowing for grilling, crisping, and cooking with minimal oil. These grill pans are compatible with various air fryer brands, feature non-stick surfaces, and are often dishwasher safe, providing convenience and versatility in cooking. They are particularly beneficial for health-conscious individuals looking to prepare grilled foods with reduced oil usage. Track Topic" [ref=f265e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/air-fryer-grill-pan
+                    - link "Air fryer grill pan 320 Volume +150% Growth An air fryer grill pan is an accessory designed to enhance the cooking capabilities of air fryers by allowing for grilling, crisping, and cooking with minimal oil. These grill pans are compatible with various air fryer brands, feature non-stick surfaces, and are often dishwasher safe, providing convenience and versatility in cooking. They are particularly beneficial for health-conscious individuals looking to prepare grilled foods with reduced oil usage. Track Topic" [ref=f265e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/air-fryer-grill-pan
+                      - generic [ref=f265e680]:
+                        - generic [ref=f265e681]:
+                          - generic [ref=f265e683]: Air fryer grill pan
+                          - generic [ref=f265e686]:
+                            - generic [ref=f265e687]:
+                              - generic [ref=f265e688]: "320"
+                              - generic [ref=f265e689]: Volume
+                            - generic [ref=f265e690]:
+                              - generic [ref=f265e691]: +150%
+                              - generic [ref=f265e692]: Growth
+                        - generic [ref=f265e696]:
+                          - generic [ref=f265e697]: An air fryer grill pan is an accessory designed to enhance the cooking capabilities of air fryers by allowing for grilling, crisping, and cooking with minimal oil. These grill pans are compatible with various air fryer brands, feature non-stick surfaces, and are often dishwasher safe, providing convenience and versatility in cooking. They are particularly beneficial for health-conscious individuals looking to prepare grilled foods with reduced oil usage.
+                          - generic [ref=f265e701]: Track Topic
+                  - link "Fungi protein 320 Volume +111% Growth Fungi protein is a nutrient-rich protein source derived from fungi, known for being high in protein, rich in amino acids, low in fat, and almost cholesterol-free. It serves as a promising supplement for both animal and plant proteins, with its flavor and quality largely influenced by the selection of strains and the fermentation process. This protein source is particularly beneficial for individuals seeking alternative protein options that are nutritious and low in fat, including vegetarians, vegans, and those looking to reduce cholesterol intake. Track Topic" [ref=f265e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fungi-protein
+                    - link "Fungi protein 320 Volume +111% Growth Fungi protein is a nutrient-rich protein source derived from fungi, known for being high in protein, rich in amino acids, low in fat, and almost cholesterol-free. It serves as a promising supplement for both animal and plant proteins, with its flavor and quality largely influenced by the selection of strains and the fermentation process. This protein source is particularly beneficial for individuals seeking alternative protein options that are nutritious and low in fat, including vegetarians, vegans, and those looking to reduce cholesterol intake. Track Topic" [ref=f265e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fungi-protein
+                      - generic [ref=f265e705]:
+                        - generic [ref=f265e706]:
+                          - generic [ref=f265e708]: Fungi protein
+                          - generic [ref=f265e711]:
+                            - generic [ref=f265e712]:
+                              - generic [ref=f265e713]: "320"
+                              - generic [ref=f265e714]: Volume
+                            - generic [ref=f265e715]:
+                              - generic [ref=f265e716]: +111%
+                              - generic [ref=f265e717]: Growth
+                        - generic [ref=f265e721]:
+                          - generic [ref=f265e722]: Fungi protein is a nutrient-rich protein source derived from fungi, known for being high in protein, rich in amino acids, low in fat, and almost cholesterol-free. It serves as a promising supplement for both animal and plant proteins, with its flavor and quality largely influenced by the selection of strains and the fermentation process. This protein source is particularly beneficial for individuals seeking alternative protein options that are nutritious and low in fat, including vegetarians, vegans, and those looking to reduce cholesterol intake.
+                          - generic [ref=f265e726]: Track Topic
+                  - link "Human grade pet food 380 Volume +3600% Growth Human grade pet food refers to pet food made from ingredients that are edible for humans and meets federal manufacturing and packaging regulations. This type of pet food is produced under the same standards as human food, ensuring higher quality and safety compared to traditional pet food. It is primarily targeted at pet owners who are concerned about the quality and safety of their pets' diet and are willing to invest in premium food options. Track Topic" [ref=f265e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/human-grade-pet-food
+                    - link "Human grade pet food 380 Volume +3600% Growth Human grade pet food refers to pet food made from ingredients that are edible for humans and meets federal manufacturing and packaging regulations. This type of pet food is produced under the same standards as human food, ensuring higher quality and safety compared to traditional pet food. It is primarily targeted at pet owners who are concerned about the quality and safety of their pets' diet and are willing to invest in premium food options. Track Topic" [ref=f265e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/human-grade-pet-food
+                      - generic [ref=f265e730]:
+                        - generic [ref=f265e731]:
+                          - generic [ref=f265e733]: Human grade pet food
+                          - generic [ref=f265e736]:
+                            - generic [ref=f265e737]:
+                              - generic [ref=f265e738]: "380"
+                              - generic [ref=f265e739]: Volume
+                            - generic [ref=f265e740]:
+                              - generic [ref=f265e741]: +3600%
+                              - generic [ref=f265e742]: Growth
+                        - generic [ref=f265e746]:
+                          - generic [ref=f265e747]: Human grade pet food refers to pet food made from ingredients that are edible for humans and meets federal manufacturing and packaging regulations. This type of pet food is produced under the same standards as human food, ensuring higher quality and safety compared to traditional pet food. It is primarily targeted at pet owners who are concerned about the quality and safety of their pets' diet and are willing to invest in premium food options.
+                          - generic [ref=f265e751]: Track Topic
+                  - link "High noon cocktail 390 Volume +733% Growth High Noon is a brand of hard seltzer known for its easy drinking and great tasting qualities. It offers a variety of flavors and is marketed as a refreshing alcoholic beverage suitable for socializing and celebrating. The target demographic includes adults looking for a convenient and enjoyable drink option for casual and social occasions. Track Topic" [ref=f265e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/high-noon-cocktail
+                    - link "High noon cocktail 390 Volume +733% Growth High Noon is a brand of hard seltzer known for its easy drinking and great tasting qualities. It offers a variety of flavors and is marketed as a refreshing alcoholic beverage suitable for socializing and celebrating. The target demographic includes adults looking for a convenient and enjoyable drink option for casual and social occasions. Track Topic" [ref=f265e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/high-noon-cocktail
+                      - generic [ref=f265e755]:
+                        - generic [ref=f265e756]:
+                          - generic [ref=f265e758]: High noon cocktail
+                          - generic [ref=f265e761]:
+                            - generic [ref=f265e762]:
+                              - generic [ref=f265e763]: "390"
+                              - generic [ref=f265e764]: Volume
+                            - generic [ref=f265e765]:
+                              - generic [ref=f265e766]: +733%
+                              - generic [ref=f265e767]: Growth
+                        - generic [ref=f265e771]:
+                          - generic [ref=f265e772]: High Noon is a brand of hard seltzer known for its easy drinking and great tasting qualities. It offers a variety of flavors and is marketed as a refreshing alcoholic beverage suitable for socializing and celebrating. The target demographic includes adults looking for a convenient and enjoyable drink option for casual and social occasions.
+                          - generic [ref=f265e776]: Track Topic
+                  - link "Crescent 9 seltzer 480 Volume +5100% Growth This is a THC-infused beverage designed to offer both uplifting and relaxing effects. It is available in varying potencies, catering to different consumer preferences for intensity. The product is targeted at adults seeking a recreational or relaxing experience through a convenient and consumable form. Track Topic" [ref=f265e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crescent-9-seltzer-jri67X8r
+                    - link "Crescent 9 seltzer 480 Volume +5100% Growth This is a THC-infused beverage designed to offer both uplifting and relaxing effects. It is available in varying potencies, catering to different consumer preferences for intensity. The product is targeted at adults seeking a recreational or relaxing experience through a convenient and consumable form. Track Topic" [ref=f265e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crescent-9-seltzer-jri67X8r
+                      - generic [ref=f265e780]:
+                        - generic [ref=f265e781]:
+                          - generic [ref=f265e783]: Crescent 9 seltzer
+                          - generic [ref=f265e786]:
+                            - generic [ref=f265e787]:
+                              - generic [ref=f265e788]: "480"
+                              - generic [ref=f265e789]: Volume
+                            - generic [ref=f265e790]:
+                              - generic [ref=f265e791]: +5100%
+                              - generic [ref=f265e792]: Growth
+                        - generic [ref=f265e796]:
+                          - generic [ref=f265e797]: This is a THC-infused beverage designed to offer both uplifting and relaxing effects. It is available in varying potencies, catering to different consumer preferences for intensity. The product is targeted at adults seeking a recreational or relaxing experience through a convenient and consumable form.
+                          - generic [ref=f265e801]: Track Topic
+                  - link "Cultivated chicken 590 Volume +3500% Growth Cultivated chicken, also known as lab-grown or cultured chicken, is a type of meat produced by cultivating animal cells directly. This method involves growing animal cells in a controlled environment, providing a sustainable and ethical alternative to traditional livestock farming by reducing environmental impact and animal suffering. It primarily targets environmentally conscious consumers and those concerned with animal welfare. Track Topic" [ref=f265e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cultivated-chicken
+                    - link "Cultivated chicken 590 Volume +3500% Growth Cultivated chicken, also known as lab-grown or cultured chicken, is a type of meat produced by cultivating animal cells directly. This method involves growing animal cells in a controlled environment, providing a sustainable and ethical alternative to traditional livestock farming by reducing environmental impact and animal suffering. It primarily targets environmentally conscious consumers and those concerned with animal welfare. Track Topic" [ref=f265e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cultivated-chicken
+                      - generic [ref=f265e805]:
+                        - generic [ref=f265e806]:
+                          - generic [ref=f265e808]: Cultivated chicken
+                          - generic [ref=f265e811]:
+                            - generic [ref=f265e812]:
+                              - generic [ref=f265e813]: "590"
+                              - generic [ref=f265e814]: Volume
+                            - generic [ref=f265e815]:
+                              - generic [ref=f265e816]: +3500%
+                              - generic [ref=f265e817]: Growth
+                        - generic [ref=f265e821]:
+                          - generic [ref=f265e822]: Cultivated chicken, also known as lab-grown or cultured chicken, is a type of meat produced by cultivating animal cells directly. This method involves growing animal cells in a controlled environment, providing a sustainable and ethical alternative to traditional livestock farming by reducing environmental impact and animal suffering. It primarily targets environmentally conscious consumers and those concerned with animal welfare.
+                          - generic [ref=f265e826]: Track Topic
+                  - link "Maple caramel 590 Volume +112% Growth A decadent treat made with maple syrup, resulting in a silky caramel sauce. Maple caramel can be used to top a variety of foods, such as oatmeal, pancakes, and carrot cake, adding a rich and sweet flavor. This product is particularly appealing to individuals who enjoy gourmet toppings and are looking to enhance their desserts and breakfast dishes with a unique twist. Track Topic" [ref=f265e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/maple-caramel
+                    - link "Maple caramel 590 Volume +112% Growth A decadent treat made with maple syrup, resulting in a silky caramel sauce. Maple caramel can be used to top a variety of foods, such as oatmeal, pancakes, and carrot cake, adding a rich and sweet flavor. This product is particularly appealing to individuals who enjoy gourmet toppings and are looking to enhance their desserts and breakfast dishes with a unique twist. Track Topic" [ref=f265e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/maple-caramel
+                      - generic [ref=f265e830]:
+                        - generic [ref=f265e831]:
+                          - generic [ref=f265e833]: Maple caramel
+                          - generic [ref=f265e836]:
+                            - generic [ref=f265e837]:
+                              - generic [ref=f265e838]: "590"
+                              - generic [ref=f265e839]: Volume
+                            - generic [ref=f265e840]:
+                              - generic [ref=f265e841]: +112%
+                              - generic [ref=f265e842]: Growth
+                        - generic [ref=f265e846]:
+                          - generic [ref=f265e847]: A decadent treat made with maple syrup, resulting in a silky caramel sauce. Maple caramel can be used to top a variety of foods, such as oatmeal, pancakes, and carrot cake, adding a rich and sweet flavor. This product is particularly appealing to individuals who enjoy gourmet toppings and are looking to enhance their desserts and breakfast dishes with a unique twist.
+                          - generic [ref=f265e851]: Track Topic
+                  - link "Ritual rum 590 Volume +64% Growth Non-alcoholic rum alternative designed to mimic the flavor and experience of traditional rum without the alcohol content. It provides a similar taste profile to rum, allowing consumers to enjoy cocktails and beverages without the effects of alcohol, making it a suitable option for those seeking a sober lifestyle or reducing alcohol intake. This product is targeted at individuals who enjoy the taste of rum but prefer non-alcoholic options for health, personal, or lifestyle reasons. Track Topic" [ref=f265e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ritual-rum-BztaPC23
+                    - link "Ritual rum 590 Volume +64% Growth Non-alcoholic rum alternative designed to mimic the flavor and experience of traditional rum without the alcohol content. It provides a similar taste profile to rum, allowing consumers to enjoy cocktails and beverages without the effects of alcohol, making it a suitable option for those seeking a sober lifestyle or reducing alcohol intake. This product is targeted at individuals who enjoy the taste of rum but prefer non-alcoholic options for health, personal, or lifestyle reasons. Track Topic" [ref=f265e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ritual-rum-BztaPC23
+                      - generic [ref=f265e855]:
+                        - generic [ref=f265e856]:
+                          - generic [ref=f265e858]: Ritual rum
+                          - generic [ref=f265e861]:
+                            - generic [ref=f265e862]:
+                              - generic [ref=f265e863]: "590"
+                              - generic [ref=f265e864]: Volume
+                            - generic [ref=f265e865]:
+                              - generic [ref=f265e866]: +64%
+                              - generic [ref=f265e867]: Growth
+                        - generic [ref=f265e871]:
+                          - generic [ref=f265e872]: Non-alcoholic rum alternative designed to mimic the flavor and experience of traditional rum without the alcohol content. It provides a similar taste profile to rum, allowing consumers to enjoy cocktails and beverages without the effects of alcohol, making it a suitable option for those seeking a sober lifestyle or reducing alcohol intake. This product is targeted at individuals who enjoy the taste of rum but prefer non-alcoholic options for health, personal, or lifestyle reasons.
+                          - generic [ref=f265e876]: Track Topic
+                  - link "Clarified cocktail 720 Volume +460% Growth Drinks that have undergone a clarification process to remove solids and impurities, resulting in a clear and smooth beverage. This process enhances the flavors and provides a unique texture, distinguishing clarified cocktails from traditional mixed drinks. They are typically enjoyed by cocktail enthusiasts and those seeking a refined drinking experience. Track Topic" [ref=f265e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clarified-cocktail-gA7QNJsJ
+                    - link "Clarified cocktail 720 Volume +460% Growth Drinks that have undergone a clarification process to remove solids and impurities, resulting in a clear and smooth beverage. This process enhances the flavors and provides a unique texture, distinguishing clarified cocktails from traditional mixed drinks. They are typically enjoyed by cocktail enthusiasts and those seeking a refined drinking experience. Track Topic" [ref=f265e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clarified-cocktail-gA7QNJsJ
+                      - generic [ref=f265e880]:
+                        - generic [ref=f265e881]:
+                          - generic [ref=f265e883]: Clarified cocktail
+                          - generic [ref=f265e886]:
+                            - generic [ref=f265e887]:
+                              - generic [ref=f265e888]: "720"
+                              - generic [ref=f265e889]: Volume
+                            - generic [ref=f265e890]:
+                              - generic [ref=f265e891]: +460%
+                              - generic [ref=f265e892]: Growth
+                        - generic [ref=f265e896]:
+                          - generic [ref=f265e897]: Drinks that have undergone a clarification process to remove solids and impurities, resulting in a clear and smooth beverage. This process enhances the flavors and provides a unique texture, distinguishing clarified cocktails from traditional mixed drinks. They are typically enjoyed by cocktail enthusiasts and those seeking a refined drinking experience.
+                          - generic [ref=f265e901]: Track Topic
+                  - link "Temperature flask 720 Volume +81% Growth An insulating storage vessel designed to maintain the temperature of its contents for an extended period. It achieves this by using a vacuum layer to minimize heat transfer, keeping liquids hot or cold for longer durations compared to the surrounding environment. This product is particularly useful for individuals who need to keep beverages at a consistent temperature, such as travelers, outdoor enthusiasts, and office workers. Track Topic" [ref=f265e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/temperature-flask
+                    - link "Temperature flask 720 Volume +81% Growth An insulating storage vessel designed to maintain the temperature of its contents for an extended period. It achieves this by using a vacuum layer to minimize heat transfer, keeping liquids hot or cold for longer durations compared to the surrounding environment. This product is particularly useful for individuals who need to keep beverages at a consistent temperature, such as travelers, outdoor enthusiasts, and office workers. Track Topic" [ref=f265e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/temperature-flask
+                      - generic [ref=f265e905]:
+                        - generic [ref=f265e906]:
+                          - generic [ref=f265e908]: Temperature flask
+                          - generic [ref=f265e911]:
+                            - generic [ref=f265e912]:
+                              - generic [ref=f265e913]: "720"
+                              - generic [ref=f265e914]: Volume
+                            - generic [ref=f265e915]:
+                              - generic [ref=f265e916]: +81%
+                              - generic [ref=f265e917]: Growth
+                        - generic [ref=f265e921]:
+                          - generic [ref=f265e922]: An insulating storage vessel designed to maintain the temperature of its contents for an extended period. It achieves this by using a vacuum layer to minimize heat transfer, keeping liquids hot or cold for longer durations compared to the surrounding environment. This product is particularly useful for individuals who need to keep beverages at a consistent temperature, such as travelers, outdoor enthusiasts, and office workers.
+                          - generic [ref=f265e926]: Track Topic
+                  - link "Infuser machine 880 Volume +67% Growth The Breville Infuser is a semi-automatic espresso machine designed for home use, featuring precise temperature control and pre-infusion technology for even extraction of coffee grounds. It stands out with its thermocoil heating system, PID temperature control, volumetric control, and steam wand, offering a balance of features and ease of use at a mid-range price. This machine is ideal for home baristas seeking a reliable and affordable option for making high-quality espresso and milk-based beverages. Track Topic" [ref=f265e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/infuser-machine
+                    - link "Infuser machine 880 Volume +67% Growth The Breville Infuser is a semi-automatic espresso machine designed for home use, featuring precise temperature control and pre-infusion technology for even extraction of coffee grounds. It stands out with its thermocoil heating system, PID temperature control, volumetric control, and steam wand, offering a balance of features and ease of use at a mid-range price. This machine is ideal for home baristas seeking a reliable and affordable option for making high-quality espresso and milk-based beverages. Track Topic" [ref=f265e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/infuser-machine
+                      - generic [ref=f265e930]:
+                        - generic [ref=f265e931]:
+                          - generic [ref=f265e933]: Infuser machine
+                          - generic [ref=f265e936]:
+                            - generic [ref=f265e937]:
+                              - generic [ref=f265e938]: "880"
+                              - generic [ref=f265e939]: Volume
+                            - generic [ref=f265e940]:
+                              - generic [ref=f265e941]: +67%
+                              - generic [ref=f265e942]: Growth
+                        - generic [ref=f265e946]:
+                          - generic [ref=f265e947]: The Breville Infuser is a semi-automatic espresso machine designed for home use, featuring precise temperature control and pre-infusion technology for even extraction of coffee grounds. It stands out with its thermocoil heating system, PID temperature control, volumetric control, and steam wand, offering a balance of features and ease of use at a mid-range price. This machine is ideal for home baristas seeking a reliable and affordable option for making high-quality espresso and milk-based beverages.
+                          - generic [ref=f265e951]: Track Topic
+                  - link "Maca root gummies 880 Volume +2700% Growth Dietary supplements made from the Maca plant, known for their potential to enhance energy levels, improve mood, and support hormonal balance. These gummies offer a convenient and palatable way to consume Maca, differentiating themselves from traditional powder or capsule forms by providing ease of use and taste appeal. They are primarily targeted at individuals seeking natural supplements to boost energy and improve overall well-being. Track Topic" [ref=f265e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/maca-root-gummies-YyZH7nbF
+                    - link "Maca root gummies 880 Volume +2700% Growth Dietary supplements made from the Maca plant, known for their potential to enhance energy levels, improve mood, and support hormonal balance. These gummies offer a convenient and palatable way to consume Maca, differentiating themselves from traditional powder or capsule forms by providing ease of use and taste appeal. They are primarily targeted at individuals seeking natural supplements to boost energy and improve overall well-being. Track Topic" [ref=f265e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/maca-root-gummies-YyZH7nbF
+                      - generic [ref=f265e955]:
+                        - generic [ref=f265e956]:
+                          - generic [ref=f265e958]: Maca root gummies
+                          - generic [ref=f265e961]:
+                            - generic [ref=f265e962]:
+                              - generic [ref=f265e963]: "880"
+                              - generic [ref=f265e964]: Volume
+                            - generic [ref=f265e965]:
+                              - generic [ref=f265e966]: +2700%
+                              - generic [ref=f265e967]: Growth
+                        - generic [ref=f265e971]:
+                          - generic [ref=f265e972]: Dietary supplements made from the Maca plant, known for their potential to enhance energy levels, improve mood, and support hormonal balance. These gummies offer a convenient and palatable way to consume Maca, differentiating themselves from traditional powder or capsule forms by providing ease of use and taste appeal. They are primarily targeted at individuals seeking natural supplements to boost energy and improve overall well-being.
+                          - generic [ref=f265e976]: Track Topic
+                  - link "Psilocybin edibles 880 Volume +27% Growth Psilocybin edibles are food products infused with psilocybin, a psychoactive compound found in certain mushrooms, commonly known as 'magic mushrooms.' These edibles, which can take the form of chocolates, gummies, and other confectioneries, are used to induce altered states of consciousness, euphoria, and hallucinations. They are primarily targeted at individuals seeking recreational experiences or exploring potential therapeutic benefits for conditions like depression and anxiety. Track Topic" [ref=f265e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/psilocybin-edibles
+                    - link "Psilocybin edibles 880 Volume +27% Growth Psilocybin edibles are food products infused with psilocybin, a psychoactive compound found in certain mushrooms, commonly known as 'magic mushrooms.' These edibles, which can take the form of chocolates, gummies, and other confectioneries, are used to induce altered states of consciousness, euphoria, and hallucinations. They are primarily targeted at individuals seeking recreational experiences or exploring potential therapeutic benefits for conditions like depression and anxiety. Track Topic" [ref=f265e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/psilocybin-edibles
+                      - generic [ref=f265e980]:
+                        - generic [ref=f265e981]:
+                          - generic [ref=f265e983]: Psilocybin edibles
+                          - generic [ref=f265e986]:
+                            - generic [ref=f265e987]:
+                              - generic [ref=f265e988]: "880"
+                              - generic [ref=f265e989]: Volume
+                            - generic [ref=f265e990]:
+                              - generic [ref=f265e991]: +27%
+                              - generic [ref=f265e992]: Growth
+                        - generic [ref=f265e996]:
+                          - generic [ref=f265e997]: Psilocybin edibles are food products infused with psilocybin, a psychoactive compound found in certain mushrooms, commonly known as 'magic mushrooms.' These edibles, which can take the form of chocolates, gummies, and other confectioneries, are used to induce altered states of consciousness, euphoria, and hallucinations. They are primarily targeted at individuals seeking recreational experiences or exploring potential therapeutic benefits for conditions like depression and anxiety.
+                          - generic [ref=f265e1001]: Track Topic
+                - generic [ref=f265e1003]:
+                  - generic [ref=f265e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f265e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/food-beverage-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f265e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/food-beverage-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f265e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/food-beverage-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f265e1008]
+              - contentinfo [ref=f265e1010]:
+                - paragraph [ref=f265e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f264e39]:
+          - list "유용한 링크" [ref=f264e41]:
+            - listitem [ref=f264e42]:
+              - link "쿠키 설정" [ref=f264e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f264e44]:
+              - link "법률 정보" [ref=f264e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f264e46]:
+              - link "문의하기" [ref=f264e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f264e48] [cursor=pointer]
+        - contentinfo [ref=f264e53]:
+          - generic [ref=f264e54]:
+            - generic [ref=f264e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f264e56]
+              - paragraph [ref=f264e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f264e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f264e59]:
+              - generic [ref=f264e60]:
+                - paragraph [ref=f264e61]: Semrush
+                - list [ref=f264e62]:
+                  - listitem [ref=f264e63]:
+                    - link "Semrush One" [ref=f264e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f264e65]:
+                    - link "기능" [ref=f264e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f264e67]:
+                    - link "가격" [ref=f264e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f264e69]:
+                    - link "Semrush 비교" [ref=f264e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f264e71]:
+                    - link "성공사례" [ref=f264e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f264e73]:
+                    - link "통계 자료 및 수치" [ref=f264e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f264e75]:
+                    - link "제휴 프로그램" [ref=f264e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f264e77]:
+                - paragraph [ref=f264e78]: 추가 도구
+                - list [ref=f264e79]:
+                  - listitem [ref=f264e80]:
+                    - link "엔터프라이즈 SEO" [ref=f264e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e82]:
+                    - link "엔터프라이즈 AIO" [ref=f264e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f264e84]:
+                    - link "엔터프라이즈 SI" [ref=f264e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f264e86]:
+                    - link "Insights24" [ref=f264e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e88]:
+                    - link "Mfour" [ref=f264e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e90]:
+                    - link "App Center" [ref=f264e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e92]:
+                    - link "상위 웹사이트" [ref=f264e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e94]:
+                    - link "무료 도구" [ref=f264e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f264e96]:
+                    - link "Sensor" [ref=f264e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f264e98]:
+                - paragraph [ref=f264e99]: 회사
+                - list [ref=f264e100]:
+                  - listitem [ref=f264e101]:
+                    - link "회사 정보" [ref=f264e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f264e103]:
+                    - link "뉴스" [ref=f264e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f264e105]:
+                    - link "지원 가능 직무" [ref=f264e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f264e107]:
+                    - link "파트너" [ref=f264e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f264e109]:
+                    - link "Semrush Select" [ref=f264e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f264e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f264e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f264e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f264e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f264e115]:
+                    - link "문의하기" [ref=f264e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f264e117]:
+                - generic [ref=f264e118]:
+                  - paragraph [ref=f264e119]: 지원
+                  - list [ref=f264e120]:
+                    - listitem [ref=f264e121]:
+                      - link "지식 베이스" [ref=f264e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f264e123]:
+                      - link "아카데미" [ref=f264e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f264e125]:
+                      - link "Semrush API" [ref=f264e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f264e127]:
+                  - paragraph [ref=f264e128]: 업계 뉴스
+                  - list [ref=f264e129]:
+                    - listitem [ref=f264e130]:
+                      - link "Semrush 블로그" [ref=f264e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f264e132]:
+                      - link "웨비나" [ref=f264e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f264e134]:
+                      - link "앰배서더 프로그램" [ref=f264e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f264e136]:
+              - list [ref=f264e137]:
+                - listitem [ref=f264e138]:
+                  - link "Semrush linkedin" [ref=f264e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f264e140]:
+                  - link "Semrush instagram" [ref=f264e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f264e142]:
+                  - link "Semrush tiktok" [ref=f264e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f264e144]:
+                  - link "Semrush youtube" [ref=f264e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f264e146]:
+                  - link "Semrush facebook" [ref=f264e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f264e148]:
+                  - link "Semrush twitter" [ref=f264e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f264e150]:
+                - link "Adobe" [ref=f264e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f264e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f264e154]:
+              - listitem [ref=f264e155]:
+                - link "개인정보처리방침" [ref=f264e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f264e157]:
+                - link "서비스 약관" [ref=f264e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f264e159]:
+                - link "쿠키 설정" [ref=f264e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f264e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f264e164]:
+    
+  - button "Open Intercom Messenger" [ref=f264e165] [cursor=pointer]:
+    - img [ref=f264e167]
+    - generic:
+      - img

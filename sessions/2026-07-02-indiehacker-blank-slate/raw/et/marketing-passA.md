@@ -1,0 +1,813 @@
+- generic [active] [ref=f540e1]:
+  - generic [ref=f540e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f540e4]
+    - generic [ref=f540e5]:
+      - main [ref=f540e6]:
+        - generic [ref=f540e8]:
+          - generic [ref=f540e10]:
+            - generic [ref=f540e11]:
+              - link "Go to Semrush home" [ref=f540e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f540e13]
+              - navigation [ref=f540e15]:
+                - link "My apps" [ref=f540e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f540e18]: My apps
+                - link "Store" [ref=f540e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f540e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f540e22]:
+              - link "Exploding Topics" [ref=f540e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f540e25]: Exploding Topics
+            - generic [ref=f540e26]:
+              - link "User manual" [ref=f540e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f540e28]:
+                  - img
+                  - generic [ref=f540e29]: User manual
+              - button "Send feedback" [ref=f540e30] [cursor=pointer]:
+                - generic [ref=f540e31]:
+                  - img
+                  - generic [ref=f540e32]: Send feedback
+              - button "Open the app settings menu" [ref=f540e33] [cursor=pointer]:
+                - img [ref=f540e35]
+          - iframe [ref=f540e38]:
+            - generic [ref=f541e81]:
+              - generic [ref=f541e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f541e83]:
+                  - link [ref=f541e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f541e85]
+                  - link "Dashboard" [ref=f541e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f541e105]
+                    - generic [ref=f541e109]: Dashboard
+                  - link "Trend Tracking" [ref=f541e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f541e112]
+                    - generic [ref=f541e120]: Trend Tracking
+                  - link "Trends Database" [ref=f541e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f541e123]
+                    - generic [ref=f541e128]: Trends Database
+                    - img [ref=f541e129]
+                  - link "TikTok Insights BETA" [ref=f541e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f541e133]
+                    - generic [ref=f541e137]: TikTok Insights
+                    - generic [ref=f541e138]: BETA
+                  - link "Trend Analysis" [ref=f541e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f541e141]
+                    - generic [ref=f541e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f541e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f541e148]
+                    - generic [ref=f541e151]: Trending Startups
+                  - link "Trending Products" [ref=f541e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f541e154]
+                    - generic [ref=f541e161]: Trending Products
+                  - link "Meta Trends" [ref=f541e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f541e164]
+                    - generic [ref=f541e168]: Meta Trends
+                  - link "Reports Library" [ref=f541e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f541e171]
+                    - generic [ref=f541e178]: Reports Library
+                  - link "API Access" [ref=f541e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f541e181]
+                    - generic [ref=f541e185]: API Access
+              - generic [ref=f541e186]:
+                - generic [ref=f541e187]:
+                  - link "Database" [ref=f541e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f541e189]: /
+                  - generic [ref=f541e190]: Marketing
+                - generic [ref=f541e191]:
+                  - generic [ref=f541e192]: Marketing Topics
+                  - button "Export Trend Data to CSV" [ref=f541e194] [cursor=pointer]:
+                    - img [ref=f541e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f541e199]:
+                  - generic [ref=f541e200]:
+                    - generic [ref=f541e201]: Sort By
+                    - generic [ref=f541e206] [cursor=pointer]:
+                      - generic [ref=f541e207]: Highest Volume
+                      - img [ref=f541e208]
+                  - generic [ref=f541e210]:
+                    - generic [ref=f541e211]: Timeframe
+                    - generic [ref=f541e216] [cursor=pointer]:
+                      - generic [ref=f541e217]: 5 years
+                      - img [ref=f541e218]
+                  - generic [ref=f541e220]:
+                    - generic [ref=f541e221]: Growth
+                    - generic [ref=f541e226] [cursor=pointer]:
+                      - generic [ref=f541e227]: exploding
+                      - img [ref=f541e228]
+                  - generic [ref=f541e230]:
+                    - generic [ref=f541e231]: Type
+                    - generic [ref=f541e236] [cursor=pointer]:
+                      - generic [ref=f541e237]: brands
+                      - img [ref=f541e238]
+                  - generic [ref=f541e240]:
+                    - generic [ref=f541e241]: Volatility
+                    - generic [ref=f541e246] [cursor=pointer]:
+                      - generic [ref=f541e247]: Volatile + Stable
+                      - img [ref=f541e248]
+                - generic [ref=f541e251]:
+                  - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f541e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                    - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f541e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                      - generic [ref=f541e255]:
+                        - generic [ref=f541e256]:
+                          - generic [ref=f541e258]: Jellycat
+                          - generic [ref=f541e261]:
+                            - generic [ref=f541e262]:
+                              - generic [ref=f541e263]: 6.12M
+                              - generic [ref=f541e264]: Volume
+                            - generic [ref=f541e265]:
+                              - generic [ref=f541e266]: +1150%
+                              - generic [ref=f541e267]: Growth
+                        - generic [ref=f541e271]:
+                          - generic [ref=f541e272]: London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys.
+                          - generic [ref=f541e276]: Track Topic
+                  - link "ClickUp 1.83M Volume +222% Growth All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution. Track Topic" [ref=f541e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clickup-1
+                    - link "ClickUp 1.83M Volume +222% Growth All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution. Track Topic" [ref=f541e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clickup-1
+                      - generic [ref=f541e280]:
+                        - generic [ref=f541e281]:
+                          - generic [ref=f541e283]: ClickUp
+                          - generic [ref=f541e286]:
+                            - generic [ref=f541e287]:
+                              - generic [ref=f541e288]: 1.83M
+                              - generic [ref=f541e289]: Volume
+                            - generic [ref=f541e290]:
+                              - generic [ref=f541e291]: +222%
+                              - generic [ref=f541e292]: Growth
+                        - generic [ref=f541e296]:
+                          - generic [ref=f541e297]: All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution.
+                          - generic [ref=f541e301]: Track Topic
+                  - link "Substack 1.83M Volume +1183% Growth Online platform that provides publishing, payment, analytics, and design infrastructure to support subscription newsletters. It allows writers and creators to send digital newsletters directly to their subscribers and monetize their content through paid subscriptions, differentiating itself by offering a straightforward way to build a direct relationship with the audience. Substack is popular among journalists, writers, and independent creators seeking to bypass traditional media outlets. Track Topic" [ref=f541e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/substack
+                    - link "Substack 1.83M Volume +1183% Growth Online platform that provides publishing, payment, analytics, and design infrastructure to support subscription newsletters. It allows writers and creators to send digital newsletters directly to their subscribers and monetize their content through paid subscriptions, differentiating itself by offering a straightforward way to build a direct relationship with the audience. Substack is popular among journalists, writers, and independent creators seeking to bypass traditional media outlets. Track Topic" [ref=f541e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/substack
+                      - generic [ref=f541e305]:
+                        - generic [ref=f541e306]:
+                          - generic [ref=f541e308]: Substack
+                          - generic [ref=f541e311]:
+                            - generic [ref=f541e312]:
+                              - generic [ref=f541e313]: 1.83M
+                              - generic [ref=f541e314]: Volume
+                            - generic [ref=f541e315]:
+                              - generic [ref=f541e316]: +1183%
+                              - generic [ref=f541e317]: Growth
+                        - generic [ref=f541e321]:
+                          - generic [ref=f541e322]: Online platform that provides publishing, payment, analytics, and design infrastructure to support subscription newsletters. It allows writers and creators to send digital newsletters directly to their subscribers and monetize their content through paid subscriptions, differentiating itself by offering a straightforward way to build a direct relationship with the audience. Substack is popular among journalists, writers, and independent creators seeking to bypass traditional media outlets.
+                          - generic [ref=f541e326]: Track Topic
+                  - link "Clipchamp 1.22M Volume +822% Growth Online video editing tool developed by the Australian company Clipchamp Pty Ltd, now owned by Microsoft. It allows users to import, edit, and export audiovisual material directly in an Internet browser window, offering both free and premium features. Clipchamp is suitable for content creators, marketers, and individuals seeking an accessible and versatile video editing solution. Track Topic" [ref=f541e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clipchamp
+                    - link "Clipchamp 1.22M Volume +822% Growth Online video editing tool developed by the Australian company Clipchamp Pty Ltd, now owned by Microsoft. It allows users to import, edit, and export audiovisual material directly in an Internet browser window, offering both free and premium features. Clipchamp is suitable for content creators, marketers, and individuals seeking an accessible and versatile video editing solution. Track Topic" [ref=f541e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clipchamp
+                      - generic [ref=f541e330]:
+                        - generic [ref=f541e331]:
+                          - generic [ref=f541e333]: Clipchamp
+                          - generic [ref=f541e336]:
+                            - generic [ref=f541e337]:
+                              - generic [ref=f541e338]: 1.22M
+                              - generic [ref=f541e339]: Volume
+                            - generic [ref=f541e340]:
+                              - generic [ref=f541e341]: +822%
+                              - generic [ref=f541e342]: Growth
+                        - generic [ref=f541e346]:
+                          - generic [ref=f541e347]: Online video editing tool developed by the Australian company Clipchamp Pty Ltd, now owned by Microsoft. It allows users to import, edit, and export audiovisual material directly in an Internet browser window, offering both free and premium features. Clipchamp is suitable for content creators, marketers, and individuals seeking an accessible and versatile video editing solution.
+                          - generic [ref=f541e351]: Track Topic
+                  - link "PhotoRoom 1.22M Volume +1517% Growth PhotoRoom is an all-in-one app designed to edit, design, and optimize visual content, particularly useful for business purposes. It allows users to remove or erase backgrounds from photos, use templates, and create their own content directly from their phone, differentiating itself with its user-friendly interface and comprehensive editing tools. PhotoRoom is primarily targeted at small business owners, marketers, and content creators who need efficient and professional visual content editing capabilities. Track Topic" [ref=f541e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/photoroom
+                    - link "PhotoRoom 1.22M Volume +1517% Growth PhotoRoom is an all-in-one app designed to edit, design, and optimize visual content, particularly useful for business purposes. It allows users to remove or erase backgrounds from photos, use templates, and create their own content directly from their phone, differentiating itself with its user-friendly interface and comprehensive editing tools. PhotoRoom is primarily targeted at small business owners, marketers, and content creators who need efficient and professional visual content editing capabilities. Track Topic" [ref=f541e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/photoroom
+                      - generic [ref=f541e355]:
+                        - generic [ref=f541e356]:
+                          - generic [ref=f541e358]: PhotoRoom
+                          - generic [ref=f541e361]:
+                            - generic [ref=f541e362]:
+                              - generic [ref=f541e363]: 1.22M
+                              - generic [ref=f541e364]: Volume
+                            - generic [ref=f541e365]:
+                              - generic [ref=f541e366]: +1517%
+                              - generic [ref=f541e367]: Growth
+                        - generic [ref=f541e371]:
+                          - generic [ref=f541e372]: PhotoRoom is an all-in-one app designed to edit, design, and optimize visual content, particularly useful for business purposes. It allows users to remove or erase backgrounds from photos, use templates, and create their own content directly from their phone, differentiating itself with its user-friendly interface and comprehensive editing tools. PhotoRoom is primarily targeted at small business owners, marketers, and content creators who need efficient and professional visual content editing capabilities.
+                          - generic [ref=f541e376]: Track Topic
+                  - link "Sender 1M Volume +100% Growth Email marketing application that offers tools for managing contact lists, creating personalized campaigns, and analyzing campaign results. Sender differentiates itself with a user-friendly drag-and-drop editor and comprehensive analytics to optimize email marketing efforts. The platform is targeted at businesses and marketers looking to enhance their email marketing strategies and improve engagement with their audience. Track Topic" [ref=f541e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sender
+                    - link "Sender 1M Volume +100% Growth Email marketing application that offers tools for managing contact lists, creating personalized campaigns, and analyzing campaign results. Sender differentiates itself with a user-friendly drag-and-drop editor and comprehensive analytics to optimize email marketing efforts. The platform is targeted at businesses and marketers looking to enhance their email marketing strategies and improve engagement with their audience. Track Topic" [ref=f541e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sender
+                      - generic [ref=f541e380]:
+                        - generic [ref=f541e381]:
+                          - generic [ref=f541e383]: Sender
+                          - generic [ref=f541e386]:
+                            - generic [ref=f541e387]:
+                              - generic [ref=f541e388]: 1M
+                              - generic [ref=f541e389]: Volume
+                            - generic [ref=f541e390]:
+                              - generic [ref=f541e391]: +100%
+                              - generic [ref=f541e392]: Growth
+                        - generic [ref=f541e396]:
+                          - generic [ref=f541e397]: Email marketing application that offers tools for managing contact lists, creating personalized campaigns, and analyzing campaign results. Sender differentiates itself with a user-friendly drag-and-drop editor and comprehensive analytics to optimize email marketing efforts. The platform is targeted at businesses and marketers looking to enhance their email marketing strategies and improve engagement with their audience.
+                          - generic [ref=f541e401]: Track Topic
+                  - link "ManyChat 823K Volume +560% Growth ManyChat is a chatbot platform designed to help businesses automate their communication through Facebook Messenger, SMS, and email. It provides tools for creating interactive chatbots without coding, allowing businesses to engage with customers, generate leads, and provide support. ManyChat is primarily targeted at small to medium-sized businesses looking to enhance their customer communication and marketing efforts through automated chat interactions. Track Topic" [ref=f541e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/manychat-1
+                    - link "ManyChat 823K Volume +560% Growth ManyChat is a chatbot platform designed to help businesses automate their communication through Facebook Messenger, SMS, and email. It provides tools for creating interactive chatbots without coding, allowing businesses to engage with customers, generate leads, and provide support. ManyChat is primarily targeted at small to medium-sized businesses looking to enhance their customer communication and marketing efforts through automated chat interactions. Track Topic" [ref=f541e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/manychat-1
+                      - generic [ref=f541e405]:
+                        - generic [ref=f541e406]:
+                          - generic [ref=f541e408]: ManyChat
+                          - generic [ref=f541e411]:
+                            - generic [ref=f541e412]:
+                              - generic [ref=f541e413]: 823K
+                              - generic [ref=f541e414]: Volume
+                            - generic [ref=f541e415]:
+                              - generic [ref=f541e416]: +560%
+                              - generic [ref=f541e417]: Growth
+                        - generic [ref=f541e421]:
+                          - generic [ref=f541e422]: ManyChat is a chatbot platform designed to help businesses automate their communication through Facebook Messenger, SMS, and email. It provides tools for creating interactive chatbots without coding, allowing businesses to engage with customers, generate leads, and provide support. ManyChat is primarily targeted at small to medium-sized businesses looking to enhance their customer communication and marketing efforts through automated chat interactions.
+                          - generic [ref=f541e426]: Track Topic
+                  - link "Semrush 823K Volume +283% Growth Digital marketing software that assists companies in executing various digital marketing strategies such as SEO, PPC advertising, social media marketing, and content marketing campaigns. It offers tools for analyzing a domain's online visibility, growth trends, and market presence, distinguishing itself with comprehensive analytics and competitive research capabilities. Semrush is primarily targeted at digital marketers, SEO specialists, and businesses looking to enhance their online marketing efforts and improve their digital presence. Track Topic" [ref=f541e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/semrush-1
+                    - link "Semrush 823K Volume +283% Growth Digital marketing software that assists companies in executing various digital marketing strategies such as SEO, PPC advertising, social media marketing, and content marketing campaigns. It offers tools for analyzing a domain's online visibility, growth trends, and market presence, distinguishing itself with comprehensive analytics and competitive research capabilities. Semrush is primarily targeted at digital marketers, SEO specialists, and businesses looking to enhance their online marketing efforts and improve their digital presence. Track Topic" [ref=f541e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/semrush-1
+                      - generic [ref=f541e430]:
+                        - generic [ref=f541e431]:
+                          - generic [ref=f541e433]: Semrush
+                          - generic [ref=f541e436]:
+                            - generic [ref=f541e437]:
+                              - generic [ref=f541e438]: 823K
+                              - generic [ref=f541e439]: Volume
+                            - generic [ref=f541e440]:
+                              - generic [ref=f541e441]: +283%
+                              - generic [ref=f541e442]: Growth
+                        - generic [ref=f541e446]:
+                          - generic [ref=f541e447]: Digital marketing software that assists companies in executing various digital marketing strategies such as SEO, PPC advertising, social media marketing, and content marketing campaigns. It offers tools for analyzing a domain's online visibility, growth trends, and market presence, distinguishing itself with comprehensive analytics and competitive research capabilities. Semrush is primarily targeted at digital marketers, SEO specialists, and businesses looking to enhance their online marketing efforts and improve their digital presence.
+                          - generic [ref=f541e451]: Track Topic
+                  - link "Convertio 550K Volume +156% Growth Online tool that allows users to convert files between more than 309 different formats, including documents, images, spreadsheets, ebooks, archives, presentations, audio, and video formats. It also offers OCR (Optical Character Recognition) capabilities to convert scanned documents into editable formats such as Word, PDF, Excel, and Text, providing a versatile solution for various file conversion needs. Convertio is particularly useful for individuals and businesses requiring frequent and diverse file format conversions without the need for software downloads. Track Topic" [ref=f541e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/convertio
+                    - link "Convertio 550K Volume +156% Growth Online tool that allows users to convert files between more than 309 different formats, including documents, images, spreadsheets, ebooks, archives, presentations, audio, and video formats. It also offers OCR (Optical Character Recognition) capabilities to convert scanned documents into editable formats such as Word, PDF, Excel, and Text, providing a versatile solution for various file conversion needs. Convertio is particularly useful for individuals and businesses requiring frequent and diverse file format conversions without the need for software downloads. Track Topic" [ref=f541e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/convertio
+                      - generic [ref=f541e455]:
+                        - generic [ref=f541e456]:
+                          - generic [ref=f541e458]: Convertio
+                          - generic [ref=f541e461]:
+                            - generic [ref=f541e462]:
+                              - generic [ref=f541e463]: 550K
+                              - generic [ref=f541e464]: Volume
+                            - generic [ref=f541e465]:
+                              - generic [ref=f541e466]: +156%
+                              - generic [ref=f541e467]: Growth
+                        - generic [ref=f541e471]:
+                          - generic [ref=f541e472]: Online tool that allows users to convert files between more than 309 different formats, including documents, images, spreadsheets, ebooks, archives, presentations, audio, and video formats. It also offers OCR (Optical Character Recognition) capabilities to convert scanned documents into editable formats such as Word, PDF, Excel, and Text, providing a versatile solution for various file conversion needs. Convertio is particularly useful for individuals and businesses requiring frequent and diverse file format conversions without the need for software downloads.
+                          - generic [ref=f541e476]: Track Topic
+                  - link "ko-fi 550K Volume +285% Growth Online platform that enables creators to receive financial support from their audience through donations. Ko-fi allows users to set up profiles to showcase their work and offers features such as membership tiers, commissions, and a shop for selling digital and physical products, differentiating itself by providing a simple and direct way for fans to support creators. The platform is primarily used by artists, writers, podcasters, and other content creators seeking to monetize their work. Track Topic" [ref=f541e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ko-fi-1
+                    - link "ko-fi 550K Volume +285% Growth Online platform that enables creators to receive financial support from their audience through donations. Ko-fi allows users to set up profiles to showcase their work and offers features such as membership tiers, commissions, and a shop for selling digital and physical products, differentiating itself by providing a simple and direct way for fans to support creators. The platform is primarily used by artists, writers, podcasters, and other content creators seeking to monetize their work. Track Topic" [ref=f541e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ko-fi-1
+                      - generic [ref=f541e480]:
+                        - generic [ref=f541e481]:
+                          - generic [ref=f541e483]: ko-fi
+                          - generic [ref=f541e486]:
+                            - generic [ref=f541e487]:
+                              - generic [ref=f541e488]: 550K
+                              - generic [ref=f541e489]: Volume
+                            - generic [ref=f541e490]:
+                              - generic [ref=f541e491]: +285%
+                              - generic [ref=f541e492]: Growth
+                        - generic [ref=f541e496]:
+                          - generic [ref=f541e497]: Online platform that enables creators to receive financial support from their audience through donations. Ko-fi allows users to set up profiles to showcase their work and offers features such as membership tiers, commissions, and a shop for selling digital and physical products, differentiating itself by providing a simple and direct way for fans to support creators. The platform is primarily used by artists, writers, podcasters, and other content creators seeking to monetize their work.
+                          - generic [ref=f541e501]: Track Topic
+                  - link "Gohighlevel 450K Volume +5100% Growth An all-in-one marketing platform designed to help businesses and marketing agencies streamline their operations and achieve their marketing goals. It offers a wide range of features, including marketing automation, CRM, sales funnel builder, landing page builder, appointment scheduling, reputation management, analytics, and integrations, differentiating itself by providing comprehensive tools within a single platform. The platform primarily targets businesses and marketing agencies seeking to enhance their marketing efforts and operational efficiency. Track Topic" [ref=f541e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gohighlevel
+                    - link "Gohighlevel 450K Volume +5100% Growth An all-in-one marketing platform designed to help businesses and marketing agencies streamline their operations and achieve their marketing goals. It offers a wide range of features, including marketing automation, CRM, sales funnel builder, landing page builder, appointment scheduling, reputation management, analytics, and integrations, differentiating itself by providing comprehensive tools within a single platform. The platform primarily targets businesses and marketing agencies seeking to enhance their marketing efforts and operational efficiency. Track Topic" [ref=f541e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gohighlevel
+                      - generic [ref=f541e505]:
+                        - generic [ref=f541e506]:
+                          - generic [ref=f541e508]: Gohighlevel
+                          - generic [ref=f541e511]:
+                            - generic [ref=f541e512]:
+                              - generic [ref=f541e513]: 450K
+                              - generic [ref=f541e514]: Volume
+                            - generic [ref=f541e515]:
+                              - generic [ref=f541e516]: +5100%
+                              - generic [ref=f541e517]: Growth
+                        - generic [ref=f541e521]:
+                          - generic [ref=f541e522]: An all-in-one marketing platform designed to help businesses and marketing agencies streamline their operations and achieve their marketing goals. It offers a wide range of features, including marketing automation, CRM, sales funnel builder, landing page builder, appointment scheduling, reputation management, analytics, and integrations, differentiating itself by providing comprehensive tools within a single platform. The platform primarily targets businesses and marketing agencies seeking to enhance their marketing efforts and operational efficiency.
+                          - generic [ref=f541e526]: Track Topic
+                  - link "LoyalFans 450K Volume +438% Growth Online platform that allows content creators to share exclusive content with their fans and followers for a fee. It provides various tools and features for creators to monetize their content through subscriptions, pay-per-view content, and direct messaging, differentiating itself by offering a user-friendly interface and multiple revenue streams. LoyalFans primarily targets content creators looking to monetize their work and fans seeking exclusive, personalized content. Track Topic" [ref=f541e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/loyalfans
+                    - link "LoyalFans 450K Volume +438% Growth Online platform that allows content creators to share exclusive content with their fans and followers for a fee. It provides various tools and features for creators to monetize their content through subscriptions, pay-per-view content, and direct messaging, differentiating itself by offering a user-friendly interface and multiple revenue streams. LoyalFans primarily targets content creators looking to monetize their work and fans seeking exclusive, personalized content. Track Topic" [ref=f541e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/loyalfans
+                      - generic [ref=f541e530]:
+                        - generic [ref=f541e531]:
+                          - generic [ref=f541e533]: LoyalFans
+                          - generic [ref=f541e536]:
+                            - generic [ref=f541e537]:
+                              - generic [ref=f541e538]: 450K
+                              - generic [ref=f541e539]: Volume
+                            - generic [ref=f541e540]:
+                              - generic [ref=f541e541]: +438%
+                              - generic [ref=f541e542]: Growth
+                        - generic [ref=f541e546]:
+                          - generic [ref=f541e547]: Online platform that allows content creators to share exclusive content with their fans and followers for a fee. It provides various tools and features for creators to monetize their content through subscriptions, pay-per-view content, and direct messaging, differentiating itself by offering a user-friendly interface and multiple revenue streams. LoyalFans primarily targets content creators looking to monetize their work and fans seeking exclusive, personalized content.
+                          - generic [ref=f541e551]: Track Topic
+                  - link "vidIQ 450K Volume +287% Growth YouTube video optimization tool designed to help YouTube channel professionals, communication experts, and video creators optimize their content. It provides insights and recommendations on keywords, tags, descriptions, ads, and endorsements to improve video performance and visibility on YouTube. The primary users of this tool are YouTube content creators and marketers looking to enhance their video reach and engagement. Track Topic" [ref=f541e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vidiq
+                    - link "vidIQ 450K Volume +287% Growth YouTube video optimization tool designed to help YouTube channel professionals, communication experts, and video creators optimize their content. It provides insights and recommendations on keywords, tags, descriptions, ads, and endorsements to improve video performance and visibility on YouTube. The primary users of this tool are YouTube content creators and marketers looking to enhance their video reach and engagement. Track Topic" [ref=f541e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vidiq
+                      - generic [ref=f541e555]:
+                        - generic [ref=f541e556]:
+                          - generic [ref=f541e558]: vidIQ
+                          - generic [ref=f541e561]:
+                            - generic [ref=f541e562]:
+                              - generic [ref=f541e563]: 450K
+                              - generic [ref=f541e564]: Volume
+                            - generic [ref=f541e565]:
+                              - generic [ref=f541e566]: +287%
+                              - generic [ref=f541e567]: Growth
+                        - generic [ref=f541e571]:
+                          - generic [ref=f541e572]: YouTube video optimization tool designed to help YouTube channel professionals, communication experts, and video creators optimize their content. It provides insights and recommendations on keywords, tags, descriptions, ads, and endorsements to improve video performance and visibility on YouTube. The primary users of this tool are YouTube content creators and marketers looking to enhance their video reach and engagement.
+                          - generic [ref=f541e576]: Track Topic
+                  - link "Metricool 368K Volume +1038% Growth Digital marketing tool designed to help users analyze, manage, and monitor the success of their digital content across various platforms. It offers features such as social media management, analytics, content planning, competitor analysis, reporting, and ad management, differentiating itself with a user-friendly interface and comprehensive insights. Metricool is primarily targeted at businesses and individuals looking to enhance their online presence and optimize their digital marketing strategies. Track Topic" [ref=f541e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/metricool
+                    - link "Metricool 368K Volume +1038% Growth Digital marketing tool designed to help users analyze, manage, and monitor the success of their digital content across various platforms. It offers features such as social media management, analytics, content planning, competitor analysis, reporting, and ad management, differentiating itself with a user-friendly interface and comprehensive insights. Metricool is primarily targeted at businesses and individuals looking to enhance their online presence and optimize their digital marketing strategies. Track Topic" [ref=f541e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/metricool
+                      - generic [ref=f541e580]:
+                        - generic [ref=f541e581]:
+                          - generic [ref=f541e583]: Metricool
+                          - generic [ref=f541e586]:
+                            - generic [ref=f541e587]:
+                              - generic [ref=f541e588]: 368K
+                              - generic [ref=f541e589]: Volume
+                            - generic [ref=f541e590]:
+                              - generic [ref=f541e591]: +1038%
+                              - generic [ref=f541e592]: Growth
+                        - generic [ref=f541e596]:
+                          - generic [ref=f541e597]: Digital marketing tool designed to help users analyze, manage, and monitor the success of their digital content across various platforms. It offers features such as social media management, analytics, content planning, competitor analysis, reporting, and ad management, differentiating itself with a user-friendly interface and comprehensive insights. Metricool is primarily targeted at businesses and individuals looking to enhance their online presence and optimize their digital marketing strategies.
+                          - generic [ref=f541e601]: Track Topic
+                  - link "Xiaohongshu 368K Volume +2150% Growth Chinese social media and e-commerce platform that combines user-generated content, product reviews, and an online marketplace. It allows users to share lifestyle content, including fashion, beauty, travel, and food, and purchase products directly through the app, distinguishing itself with its strong influence on consumer behavior. Xiaohongshu is particularly popular among young Chinese consumers. Track Topic" [ref=f541e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/xiaohongshu
+                    - link "Xiaohongshu 368K Volume +2150% Growth Chinese social media and e-commerce platform that combines user-generated content, product reviews, and an online marketplace. It allows users to share lifestyle content, including fashion, beauty, travel, and food, and purchase products directly through the app, distinguishing itself with its strong influence on consumer behavior. Xiaohongshu is particularly popular among young Chinese consumers. Track Topic" [ref=f541e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/xiaohongshu
+                      - generic [ref=f541e605]:
+                        - generic [ref=f541e606]:
+                          - generic [ref=f541e608]: Xiaohongshu
+                          - generic [ref=f541e611]:
+                            - generic [ref=f541e612]:
+                              - generic [ref=f541e613]: 368K
+                              - generic [ref=f541e614]: Volume
+                            - generic [ref=f541e615]:
+                              - generic [ref=f541e616]: +2150%
+                              - generic [ref=f541e617]: Growth
+                        - generic [ref=f541e621]:
+                          - generic [ref=f541e622]: Chinese social media and e-commerce platform that combines user-generated content, product reviews, and an online marketplace. It allows users to share lifestyle content, including fashion, beauty, travel, and food, and purchase products directly through the app, distinguishing itself with its strong influence on consumer behavior. Xiaohongshu is particularly popular among young Chinese consumers.
+                          - generic [ref=f541e626]: Track Topic
+                  - link "Invideo 301K Volume +538% Growth Cloud-based video creation suite designed to help businesses, agencies, content teams, and freelancers create stunning videos for various purposes and platforms. It features a drag-and-drop video editor with an intuitive and user-friendly interface, making it accessible for users of all skill levels. Invideo is particularly beneficial for marketers, social media managers, and content creators looking to produce high-quality video content efficiently. Track Topic" [ref=f541e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/invideo
+                    - link "Invideo 301K Volume +538% Growth Cloud-based video creation suite designed to help businesses, agencies, content teams, and freelancers create stunning videos for various purposes and platforms. It features a drag-and-drop video editor with an intuitive and user-friendly interface, making it accessible for users of all skill levels. Invideo is particularly beneficial for marketers, social media managers, and content creators looking to produce high-quality video content efficiently. Track Topic" [ref=f541e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/invideo
+                      - generic [ref=f541e630]:
+                        - generic [ref=f541e631]:
+                          - generic [ref=f541e633]: Invideo
+                          - generic [ref=f541e636]:
+                            - generic [ref=f541e637]:
+                              - generic [ref=f541e638]: 301K
+                              - generic [ref=f541e639]: Volume
+                            - generic [ref=f541e640]:
+                              - generic [ref=f541e641]: +538%
+                              - generic [ref=f541e642]: Growth
+                        - generic [ref=f541e646]:
+                          - generic [ref=f541e647]: Cloud-based video creation suite designed to help businesses, agencies, content teams, and freelancers create stunning videos for various purposes and platforms. It features a drag-and-drop video editor with an intuitive and user-friendly interface, making it accessible for users of all skill levels. Invideo is particularly beneficial for marketers, social media managers, and content creators looking to produce high-quality video content efficiently.
+                          - generic [ref=f541e651]: Track Topic
+                  - link "Klaviyo 301K Volume +636% Growth Marketing automation platform designed to assist businesses with eCommerce SMS and email marketing. It enables businesses to acquire, retain, and grow their customer base by automating the process of sending marketing emails and SMS messages, offering tools and playbooks for enhanced control and ownership over marketing efforts. Klaviyo primarily targets eCommerce businesses and creators looking to optimize their marketing strategies and improve customer engagement. Track Topic" [ref=f541e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/klaviyo
+                    - link "Klaviyo 301K Volume +636% Growth Marketing automation platform designed to assist businesses with eCommerce SMS and email marketing. It enables businesses to acquire, retain, and grow their customer base by automating the process of sending marketing emails and SMS messages, offering tools and playbooks for enhanced control and ownership over marketing efforts. Klaviyo primarily targets eCommerce businesses and creators looking to optimize their marketing strategies and improve customer engagement. Track Topic" [ref=f541e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/klaviyo
+                      - generic [ref=f541e655]:
+                        - generic [ref=f541e656]:
+                          - generic [ref=f541e658]: Klaviyo
+                          - generic [ref=f541e661]:
+                            - generic [ref=f541e662]:
+                              - generic [ref=f541e663]: 301K
+                              - generic [ref=f541e664]: Volume
+                            - generic [ref=f541e665]:
+                              - generic [ref=f541e666]: +636%
+                              - generic [ref=f541e667]: Growth
+                        - generic [ref=f541e671]:
+                          - generic [ref=f541e672]: Marketing automation platform designed to assist businesses with eCommerce SMS and email marketing. It enables businesses to acquire, retain, and grow their customer base by automating the process of sending marketing emails and SMS messages, offering tools and playbooks for enhanced control and ownership over marketing efforts. Klaviyo primarily targets eCommerce businesses and creators looking to optimize their marketing strategies and improve customer engagement.
+                          - generic [ref=f541e676]: Track Topic
+                  - link "Pinduoduo 301K Volume +350% Growth Pinduoduo is a Chinese e-commerce platform founded in 2015 that offers a unique group-buying model. It allows users to team up with others to purchase products at significantly lower prices, combining social commerce with traditional online shopping. Pinduoduo primarily targets price-sensitive consumers looking for affordable products and enjoys a large user base in China due to its engaging and cost-saving shopping experience. Track Topic" [ref=f541e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pinduoduo
+                    - link "Pinduoduo 301K Volume +350% Growth Pinduoduo is a Chinese e-commerce platform founded in 2015 that offers a unique group-buying model. It allows users to team up with others to purchase products at significantly lower prices, combining social commerce with traditional online shopping. Pinduoduo primarily targets price-sensitive consumers looking for affordable products and enjoys a large user base in China due to its engaging and cost-saving shopping experience. Track Topic" [ref=f541e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pinduoduo
+                      - generic [ref=f541e680]:
+                        - generic [ref=f541e681]:
+                          - generic [ref=f541e683]: Pinduoduo
+                          - generic [ref=f541e686]:
+                            - generic [ref=f541e687]:
+                              - generic [ref=f541e688]: 301K
+                              - generic [ref=f541e689]: Volume
+                            - generic [ref=f541e690]:
+                              - generic [ref=f541e691]: +350%
+                              - generic [ref=f541e692]: Growth
+                        - generic [ref=f541e696]:
+                          - generic [ref=f541e697]: Pinduoduo is a Chinese e-commerce platform founded in 2015 that offers a unique group-buying model. It allows users to team up with others to purchase products at significantly lower prices, combining social commerce with traditional online shopping. Pinduoduo primarily targets price-sensitive consumers looking for affordable products and enjoys a large user base in China due to its engaging and cost-saving shopping experience.
+                          - generic [ref=f541e701]: Track Topic
+                  - link "Partiful 246K Volume +99X+ Growth Event planning platform designed to make organizing social events quick and easy. It allows users to create engaging event pages, invite guests through any platform, and coordinate via features like Text Blasts and automatic reminders, differentiating itself with its user-friendly interface and comprehensive event management tools. Partiful is targeted at individuals and groups looking to streamline the process of planning and managing social events, from casual gatherings to larger celebrations. Track Topic" [ref=f541e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/partiful
+                    - link "Partiful 246K Volume +99X+ Growth Event planning platform designed to make organizing social events quick and easy. It allows users to create engaging event pages, invite guests through any platform, and coordinate via features like Text Blasts and automatic reminders, differentiating itself with its user-friendly interface and comprehensive event management tools. Partiful is targeted at individuals and groups looking to streamline the process of planning and managing social events, from casual gatherings to larger celebrations. Track Topic" [ref=f541e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/partiful
+                      - generic [ref=f541e705]:
+                        - generic [ref=f541e706]:
+                          - generic [ref=f541e708]: Partiful
+                          - generic [ref=f541e711]:
+                            - generic [ref=f541e712]:
+                              - generic [ref=f541e713]: 246K
+                              - generic [ref=f541e714]: Volume
+                            - generic [ref=f541e715]:
+                              - generic [ref=f541e716]: +99X+
+                              - generic [ref=f541e717]: Growth
+                        - generic [ref=f541e721]:
+                          - generic [ref=f541e722]: Event planning platform designed to make organizing social events quick and easy. It allows users to create engaging event pages, invite guests through any platform, and coordinate via features like Text Blasts and automatic reminders, differentiating itself with its user-friendly interface and comprehensive event management tools. Partiful is targeted at individuals and groups looking to streamline the process of planning and managing social events, from casual gatherings to larger celebrations.
+                          - generic [ref=f541e726]: Track Topic
+                  - link "mailerlite 246K Volume +825% Growth Email marketing service provider offering tools for creating and sending targeted email campaigns. MailerLite differentiates itself with an AI-powered drag-and-drop editor and support for transactional emails, enhancing user experience and efficiency. The service is aimed at businesses and marketers looking to optimize their email marketing strategies. Track Topic" [ref=f541e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mailerlite
+                    - link "mailerlite 246K Volume +825% Growth Email marketing service provider offering tools for creating and sending targeted email campaigns. MailerLite differentiates itself with an AI-powered drag-and-drop editor and support for transactional emails, enhancing user experience and efficiency. The service is aimed at businesses and marketers looking to optimize their email marketing strategies. Track Topic" [ref=f541e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mailerlite
+                      - generic [ref=f541e730]:
+                        - generic [ref=f541e731]:
+                          - generic [ref=f541e733]: mailerlite
+                          - generic [ref=f541e736]:
+                            - generic [ref=f541e737]:
+                              - generic [ref=f541e738]: 246K
+                              - generic [ref=f541e739]: Volume
+                            - generic [ref=f541e740]:
+                              - generic [ref=f541e741]: +825%
+                              - generic [ref=f541e742]: Growth
+                        - generic [ref=f541e746]:
+                          - generic [ref=f541e747]: Email marketing service provider offering tools for creating and sending targeted email campaigns. MailerLite differentiates itself with an AI-powered drag-and-drop editor and support for transactional emails, enhancing user experience and efficiency. The service is aimed at businesses and marketers looking to optimize their email marketing strategies.
+                          - generic [ref=f541e751]: Track Topic
+                  - link "soundon 246K Volume +1417% Growth Music marketing and distribution platform founded in 2021 by TikTok. It allows users to upload music directly to TikTok to earn royalties while retaining their copyright on the music, and supports distribution to other major music services like Spotify, Apple Music, YouTube Music, and Pandora. SoundOn is targeted at independent artists and musicians seeking to promote their music and earn royalties while maintaining control over their work. Track Topic" [ref=f541e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/soundon
+                    - link "soundon 246K Volume +1417% Growth Music marketing and distribution platform founded in 2021 by TikTok. It allows users to upload music directly to TikTok to earn royalties while retaining their copyright on the music, and supports distribution to other major music services like Spotify, Apple Music, YouTube Music, and Pandora. SoundOn is targeted at independent artists and musicians seeking to promote their music and earn royalties while maintaining control over their work. Track Topic" [ref=f541e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/soundon
+                      - generic [ref=f541e755]:
+                        - generic [ref=f541e756]:
+                          - generic [ref=f541e758]: soundon
+                          - generic [ref=f541e761]:
+                            - generic [ref=f541e762]:
+                              - generic [ref=f541e763]: 246K
+                              - generic [ref=f541e764]: Volume
+                            - generic [ref=f541e765]:
+                              - generic [ref=f541e766]: +1417%
+                              - generic [ref=f541e767]: Growth
+                        - generic [ref=f541e771]:
+                          - generic [ref=f541e772]: Music marketing and distribution platform founded in 2021 by TikTok. It allows users to upload music directly to TikTok to earn royalties while retaining their copyright on the music, and supports distribution to other major music services like Spotify, Apple Music, YouTube Music, and Pandora. SoundOn is targeted at independent artists and musicians seeking to promote their music and earn royalties while maintaining control over their work.
+                          - generic [ref=f541e776]: Track Topic
+                  - link "Cando 201K Volume +100% Growth Centralized online resource offering hard-to-find products, services, and information for people with mobility disabilities. Cando aims to inspire independence and improve daily living by providing specialized resources that are often difficult to locate, setting it apart from general marketplaces. The primary beneficiaries are individuals with mobility disabilities and their support services seeking tailored solutions to enhance their quality of life. Track Topic" [ref=f541e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cando
+                    - link "Cando 201K Volume +100% Growth Centralized online resource offering hard-to-find products, services, and information for people with mobility disabilities. Cando aims to inspire independence and improve daily living by providing specialized resources that are often difficult to locate, setting it apart from general marketplaces. The primary beneficiaries are individuals with mobility disabilities and their support services seeking tailored solutions to enhance their quality of life. Track Topic" [ref=f541e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cando
+                      - generic [ref=f541e780]:
+                        - generic [ref=f541e781]:
+                          - generic [ref=f541e783]: Cando
+                          - generic [ref=f541e786]:
+                            - generic [ref=f541e787]:
+                              - generic [ref=f541e788]: 201K
+                              - generic [ref=f541e789]: Volume
+                            - generic [ref=f541e790]:
+                              - generic [ref=f541e791]: +100%
+                              - generic [ref=f541e792]: Growth
+                        - generic [ref=f541e796]:
+                          - generic [ref=f541e797]: Centralized online resource offering hard-to-find products, services, and information for people with mobility disabilities. Cando aims to inspire independence and improve daily living by providing specialized resources that are often difficult to locate, setting it apart from general marketplaces. The primary beneficiaries are individuals with mobility disabilities and their support services seeking tailored solutions to enhance their quality of life.
+                          - generic [ref=f541e801]: Track Topic
+                  - link "Frame.io 201K Volume +590% Growth Video review and collaboration platform that enables users to share media, collect feedback, manage reviews, and deliver finished work faster. Frame.io distinguishes itself by providing a streamlined workflow for video editors, enhancing collaboration and efficiency in the video production process. The platform is primarily targeted at video editors, production teams, and creative professionals seeking to improve their project management and review processes. Track Topic" [ref=f541e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/frameio
+                    - link "Frame.io 201K Volume +590% Growth Video review and collaboration platform that enables users to share media, collect feedback, manage reviews, and deliver finished work faster. Frame.io distinguishes itself by providing a streamlined workflow for video editors, enhancing collaboration and efficiency in the video production process. The platform is primarily targeted at video editors, production teams, and creative professionals seeking to improve their project management and review processes. Track Topic" [ref=f541e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/frameio
+                      - generic [ref=f541e805]:
+                        - generic [ref=f541e806]:
+                          - generic [ref=f541e808]: Frame.io
+                          - generic [ref=f541e811]:
+                            - generic [ref=f541e812]:
+                              - generic [ref=f541e813]: 201K
+                              - generic [ref=f541e814]: Volume
+                            - generic [ref=f541e815]:
+                              - generic [ref=f541e816]: +590%
+                              - generic [ref=f541e817]: Growth
+                        - generic [ref=f541e821]:
+                          - generic [ref=f541e822]: Video review and collaboration platform that enables users to share media, collect feedback, manage reviews, and deliver finished work faster. Frame.io distinguishes itself by providing a streamlined workflow for video editors, enhancing collaboration and efficiency in the video production process. The platform is primarily targeted at video editors, production teams, and creative professionals seeking to improve their project management and review processes.
+                          - generic [ref=f541e826]: Track Topic
+                  - link "Product Hunt 201K Volume +875% Growth Platform where users can share and discover new products, including tech innovations, apps, and hardware projects. It is community-driven, allowing users to upvote and comment on products, helping to highlight the most interesting and innovative ones, thus providing visibility to emerging products and startups. Product Hunt primarily targets tech enthusiasts, early adopters, and entrepreneurs looking to stay updated on the latest product trends and innovations. Track Topic" [ref=f541e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/product-hunt
+                    - link "Product Hunt 201K Volume +875% Growth Platform where users can share and discover new products, including tech innovations, apps, and hardware projects. It is community-driven, allowing users to upvote and comment on products, helping to highlight the most interesting and innovative ones, thus providing visibility to emerging products and startups. Product Hunt primarily targets tech enthusiasts, early adopters, and entrepreneurs looking to stay updated on the latest product trends and innovations. Track Topic" [ref=f541e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/product-hunt
+                      - generic [ref=f541e830]:
+                        - generic [ref=f541e831]:
+                          - generic [ref=f541e833]: Product Hunt
+                          - generic [ref=f541e836]:
+                            - generic [ref=f541e837]:
+                              - generic [ref=f541e838]: 201K
+                              - generic [ref=f541e839]: Volume
+                            - generic [ref=f541e840]:
+                              - generic [ref=f541e841]: +875%
+                              - generic [ref=f541e842]: Growth
+                        - generic [ref=f541e846]:
+                          - generic [ref=f541e847]: Platform where users can share and discover new products, including tech innovations, apps, and hardware projects. It is community-driven, allowing users to upvote and comment on products, helping to highlight the most interesting and innovative ones, thus providing visibility to emerging products and startups. Product Hunt primarily targets tech enthusiasts, early adopters, and entrepreneurs looking to stay updated on the latest product trends and innovations.
+                          - generic [ref=f541e851]: Track Topic
+                  - link "Statista 201K Volume +289% Growth Statista is a leading provider of market and consumer data, offering statistics, reports, and insights across a wide range of industries and topics. The platform distinguishes itself by providing reliable data and tools for data visualization and analysis, making it easier for users to interpret and utilize the information. Statista is widely used by businesses, researchers, and policymakers for decision-making and analysis. Track Topic" [ref=f541e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/statista
+                    - link "Statista 201K Volume +289% Growth Statista is a leading provider of market and consumer data, offering statistics, reports, and insights across a wide range of industries and topics. The platform distinguishes itself by providing reliable data and tools for data visualization and analysis, making it easier for users to interpret and utilize the information. Statista is widely used by businesses, researchers, and policymakers for decision-making and analysis. Track Topic" [ref=f541e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/statista
+                      - generic [ref=f541e855]:
+                        - generic [ref=f541e856]:
+                          - generic [ref=f541e858]: Statista
+                          - generic [ref=f541e861]:
+                            - generic [ref=f541e862]:
+                              - generic [ref=f541e863]: 201K
+                              - generic [ref=f541e864]: Volume
+                            - generic [ref=f541e865]:
+                              - generic [ref=f541e866]: +289%
+                              - generic [ref=f541e867]: Growth
+                        - generic [ref=f541e871]:
+                          - generic [ref=f541e872]: Statista is a leading provider of market and consumer data, offering statistics, reports, and insights across a wide range of industries and topics. The platform distinguishes itself by providing reliable data and tools for data visualization and analysis, making it easier for users to interpret and utilize the information. Statista is widely used by businesses, researchers, and policymakers for decision-making and analysis.
+                          - generic [ref=f541e876]: Track Topic
+                  - link "Vagaro 201K Volume +189% Growth Software-as-a-service business management platform and online marketplace based in Dublin, California, serving the wellness industry. It offers services such as appointment booking, calendaring, client management, marketing, reporting, payroll, inventory management, and payment acceptance solutions, differentiating itself with a comprehensive suite of tools for business operations. The platform is primarily targeted at wellness industry professionals, including salons, spas, and fitness centers, seeking to streamline their business processes and enhance client engagement. Track Topic" [ref=f541e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vagaro
+                    - link "Vagaro 201K Volume +189% Growth Software-as-a-service business management platform and online marketplace based in Dublin, California, serving the wellness industry. It offers services such as appointment booking, calendaring, client management, marketing, reporting, payroll, inventory management, and payment acceptance solutions, differentiating itself with a comprehensive suite of tools for business operations. The platform is primarily targeted at wellness industry professionals, including salons, spas, and fitness centers, seeking to streamline their business processes and enhance client engagement. Track Topic" [ref=f541e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vagaro
+                      - generic [ref=f541e880]:
+                        - generic [ref=f541e881]:
+                          - generic [ref=f541e883]: Vagaro
+                          - generic [ref=f541e886]:
+                            - generic [ref=f541e887]:
+                              - generic [ref=f541e888]: 201K
+                              - generic [ref=f541e889]: Volume
+                            - generic [ref=f541e890]:
+                              - generic [ref=f541e891]: +189%
+                              - generic [ref=f541e892]: Growth
+                        - generic [ref=f541e896]:
+                          - generic [ref=f541e897]: Software-as-a-service business management platform and online marketplace based in Dublin, California, serving the wellness industry. It offers services such as appointment booking, calendaring, client management, marketing, reporting, payroll, inventory management, and payment acceptance solutions, differentiating itself with a comprehensive suite of tools for business operations. The platform is primarily targeted at wellness industry professionals, including salons, spas, and fitness centers, seeking to streamline their business processes and enhance client engagement.
+                          - generic [ref=f541e901]: Track Topic
+                  - link "lusha 201K Volume +353% Growth Platform for B2B sales and marketing professionals to find accurate contact and company information. It offers tools for lead generation, data enrichment, and sales prospecting, with a database that includes millions of business profiles and contact details, enhancing sales and marketing efforts. The platform is known for its user-friendly interface and integration capabilities with various CRM systems, targeting sales and marketing professionals seeking to improve their outreach and data accuracy. Track Topic" [ref=f541e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lusha
+                    - link "lusha 201K Volume +353% Growth Platform for B2B sales and marketing professionals to find accurate contact and company information. It offers tools for lead generation, data enrichment, and sales prospecting, with a database that includes millions of business profiles and contact details, enhancing sales and marketing efforts. The platform is known for its user-friendly interface and integration capabilities with various CRM systems, targeting sales and marketing professionals seeking to improve their outreach and data accuracy. Track Topic" [ref=f541e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lusha
+                      - generic [ref=f541e905]:
+                        - generic [ref=f541e906]:
+                          - generic [ref=f541e908]: lusha
+                          - generic [ref=f541e911]:
+                            - generic [ref=f541e912]:
+                              - generic [ref=f541e913]: 201K
+                              - generic [ref=f541e914]: Volume
+                            - generic [ref=f541e915]:
+                              - generic [ref=f541e916]: +353%
+                              - generic [ref=f541e917]: Growth
+                        - generic [ref=f541e921]:
+                          - generic [ref=f541e922]: Platform for B2B sales and marketing professionals to find accurate contact and company information. It offers tools for lead generation, data enrichment, and sales prospecting, with a database that includes millions of business profiles and contact details, enhancing sales and marketing efforts. The platform is known for its user-friendly interface and integration capabilities with various CRM systems, targeting sales and marketing professionals seeking to improve their outreach and data accuracy.
+                          - generic [ref=f541e926]: Track Topic
+                  - link "mdpi 201K Volume +420% Growth MDPI is a publisher of open-access scientific journals, founded in 1996 in Basel, Switzerland. It publishes over 390 peer-reviewed, open access journals and is one of the largest publishers in the world in terms of journal article output, dedicated to fostering open scientific exchange across all disciplines. MDPI primarily serves researchers, academics, and institutions seeking accessible and widely disseminated scientific knowledge. Track Topic" [ref=f541e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mdpi
+                    - link "mdpi 201K Volume +420% Growth MDPI is a publisher of open-access scientific journals, founded in 1996 in Basel, Switzerland. It publishes over 390 peer-reviewed, open access journals and is one of the largest publishers in the world in terms of journal article output, dedicated to fostering open scientific exchange across all disciplines. MDPI primarily serves researchers, academics, and institutions seeking accessible and widely disseminated scientific knowledge. Track Topic" [ref=f541e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mdpi
+                      - generic [ref=f541e930]:
+                        - generic [ref=f541e931]:
+                          - generic [ref=f541e933]: mdpi
+                          - generic [ref=f541e936]:
+                            - generic [ref=f541e937]:
+                              - generic [ref=f541e938]: 201K
+                              - generic [ref=f541e939]: Volume
+                            - generic [ref=f541e940]:
+                              - generic [ref=f541e941]: +420%
+                              - generic [ref=f541e942]: Growth
+                        - generic [ref=f541e946]:
+                          - generic [ref=f541e947]: MDPI is a publisher of open-access scientific journals, founded in 1996 in Basel, Switzerland. It publishes over 390 peer-reviewed, open access journals and is one of the largest publishers in the world in terms of journal article output, dedicated to fostering open scientific exchange across all disciplines. MDPI primarily serves researchers, academics, and institutions seeking accessible and widely disseminated scientific knowledge.
+                          - generic [ref=f541e951]: Track Topic
+                  - link "rocketreach 201K Volume +469% Growth Company that provides verified contact details for a vast database of professionals across a variety of fields, allowing businesses to phone or email decision-makers directly. Track Topic" [ref=f541e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rocketreach
+                    - link "rocketreach 201K Volume +469% Growth Company that provides verified contact details for a vast database of professionals across a variety of fields, allowing businesses to phone or email decision-makers directly. Track Topic" [ref=f541e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rocketreach
+                      - generic [ref=f541e955]:
+                        - generic [ref=f541e956]:
+                          - generic [ref=f541e958]: rocketreach
+                          - generic [ref=f541e961]:
+                            - generic [ref=f541e962]:
+                              - generic [ref=f541e963]: 201K
+                              - generic [ref=f541e964]: Volume
+                            - generic [ref=f541e965]:
+                              - generic [ref=f541e966]: +469%
+                              - generic [ref=f541e967]: Growth
+                        - generic [ref=f541e971]:
+                          - generic [ref=f541e972]: Company that provides verified contact details for a vast database of professionals across a variety of fields, allowing businesses to phone or email decision-makers directly.
+                          - generic [ref=f541e976]: Track Topic
+                  - link "Beacons.ai 165K Volume +500% Growth A company founded in 2019 that offers a comprehensive platform for creators to manage and monetize their online presence. The platform includes features such as a 'link in bio' tool, a media kit builder, an online store, and email marketing tools, differentiating itself by providing an all-in-one solution for digital content creators. Beacons.ai primarily targets creators on Instagram and other social media platforms who seek to streamline their online activities and enhance their revenue opportunities. Track Topic" [ref=f541e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beaconsai
+                    - link "Beacons.ai 165K Volume +500% Growth A company founded in 2019 that offers a comprehensive platform for creators to manage and monetize their online presence. The platform includes features such as a 'link in bio' tool, a media kit builder, an online store, and email marketing tools, differentiating itself by providing an all-in-one solution for digital content creators. Beacons.ai primarily targets creators on Instagram and other social media platforms who seek to streamline their online activities and enhance their revenue opportunities. Track Topic" [ref=f541e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beaconsai
+                      - generic [ref=f541e980]:
+                        - generic [ref=f541e981]:
+                          - generic [ref=f541e983]: Beacons.ai
+                          - generic [ref=f541e986]:
+                            - generic [ref=f541e987]:
+                              - generic [ref=f541e988]: 165K
+                              - generic [ref=f541e989]: Volume
+                            - generic [ref=f541e990]:
+                              - generic [ref=f541e991]: +500%
+                              - generic [ref=f541e992]: Growth
+                        - generic [ref=f541e996]:
+                          - generic [ref=f541e997]: A company founded in 2019 that offers a comprehensive platform for creators to manage and monetize their online presence. The platform includes features such as a 'link in bio' tool, a media kit builder, an online store, and email marketing tools, differentiating itself by providing an all-in-one solution for digital content creators. Beacons.ai primarily targets creators on Instagram and other social media platforms who seek to streamline their online activities and enhance their revenue opportunities.
+                          - generic [ref=f541e1001]: Track Topic
+                - generic [ref=f541e1003]:
+                  - generic [ref=f541e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f541e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f541e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f541e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/marketing-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f541e1008]
+              - contentinfo [ref=f541e1010]:
+                - paragraph [ref=f541e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f540e39]:
+          - list "유용한 링크" [ref=f540e41]:
+            - listitem [ref=f540e42]:
+              - link "쿠키 설정" [ref=f540e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f540e44]:
+              - link "법률 정보" [ref=f540e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f540e46]:
+              - link "문의하기" [ref=f540e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f540e48] [cursor=pointer]
+        - contentinfo [ref=f540e53]:
+          - generic [ref=f540e54]:
+            - generic [ref=f540e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f540e56]
+              - paragraph [ref=f540e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f540e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f540e59]:
+              - generic [ref=f540e60]:
+                - paragraph [ref=f540e61]: Semrush
+                - list [ref=f540e62]:
+                  - listitem [ref=f540e63]:
+                    - link "Semrush One" [ref=f540e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f540e65]:
+                    - link "기능" [ref=f540e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f540e67]:
+                    - link "가격" [ref=f540e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f540e69]:
+                    - link "Semrush 비교" [ref=f540e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f540e71]:
+                    - link "성공사례" [ref=f540e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f540e73]:
+                    - link "통계 자료 및 수치" [ref=f540e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f540e75]:
+                    - link "제휴 프로그램" [ref=f540e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f540e77]:
+                - paragraph [ref=f540e78]: 추가 도구
+                - list [ref=f540e79]:
+                  - listitem [ref=f540e80]:
+                    - link "엔터프라이즈 SEO" [ref=f540e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f540e82]:
+                    - link "엔터프라이즈 AIO" [ref=f540e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f540e84]:
+                    - link "엔터프라이즈 SI" [ref=f540e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f540e86]:
+                    - link "Insights24" [ref=f540e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f540e88]:
+                    - link "Mfour" [ref=f540e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f540e90]:
+                    - link "App Center" [ref=f540e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f540e92]:
+                    - link "상위 웹사이트" [ref=f540e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f540e94]:
+                    - link "무료 도구" [ref=f540e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f540e96]:
+                    - link "Sensor" [ref=f540e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f540e98]:
+                - paragraph [ref=f540e99]: 회사
+                - list [ref=f540e100]:
+                  - listitem [ref=f540e101]:
+                    - link "회사 정보" [ref=f540e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f540e103]:
+                    - link "뉴스" [ref=f540e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f540e105]:
+                    - link "지원 가능 직무" [ref=f540e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f540e107]:
+                    - link "파트너" [ref=f540e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f540e109]:
+                    - link "Semrush Select" [ref=f540e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f540e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f540e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f540e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f540e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f540e115]:
+                    - link "문의하기" [ref=f540e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f540e117]:
+                - generic [ref=f540e118]:
+                  - paragraph [ref=f540e119]: 지원
+                  - list [ref=f540e120]:
+                    - listitem [ref=f540e121]:
+                      - link "지식 베이스" [ref=f540e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f540e123]:
+                      - link "아카데미" [ref=f540e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f540e125]:
+                      - link "Semrush API" [ref=f540e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f540e127]:
+                  - paragraph [ref=f540e128]: 업계 뉴스
+                  - list [ref=f540e129]:
+                    - listitem [ref=f540e130]:
+                      - link "Semrush 블로그" [ref=f540e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f540e132]:
+                      - link "웨비나" [ref=f540e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f540e134]:
+                      - link "앰배서더 프로그램" [ref=f540e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f540e136]:
+              - list [ref=f540e137]:
+                - listitem [ref=f540e138]:
+                  - link "Semrush linkedin" [ref=f540e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f540e140]:
+                  - link "Semrush instagram" [ref=f540e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f540e142]:
+                  - link "Semrush tiktok" [ref=f540e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f540e144]:
+                  - link "Semrush youtube" [ref=f540e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f540e146]:
+                  - link "Semrush facebook" [ref=f540e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f540e148]:
+                  - link "Semrush twitter" [ref=f540e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f540e150]:
+                - link "Adobe" [ref=f540e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f540e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f540e154]:
+              - listitem [ref=f540e155]:
+                - link "개인정보처리방침" [ref=f540e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f540e157]:
+                - link "서비스 약관" [ref=f540e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f540e159]:
+                - link "쿠키 설정" [ref=f540e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f540e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f540e164]:
+    
+  - button "Open Intercom Messenger" [ref=f540e165] [cursor=pointer]:
+    - img [ref=f540e167]
+    - generic:
+      - img

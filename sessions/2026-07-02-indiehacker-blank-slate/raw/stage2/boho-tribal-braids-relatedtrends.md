@@ -1,0 +1,461 @@
+- generic [active] [ref=f187e1]:
+  - generic [ref=f187e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f187e4]
+    - generic [ref=f187e5]:
+      - main [ref=f187e6]:
+        - generic [ref=f187e8]:
+          - generic [ref=f187e10]:
+            - generic [ref=f187e11]:
+              - link "Go to Semrush home" [ref=f187e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f187e13]
+              - navigation [ref=f187e15]:
+                - link "My apps" [ref=f187e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f187e18]: My apps
+                - link "Store" [ref=f187e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f187e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f187e22]:
+              - link "Exploding Topics" [ref=f187e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f187e25]: Exploding Topics
+            - generic [ref=f187e26]:
+              - link "User manual" [ref=f187e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f187e28]:
+                  - img
+                  - generic [ref=f187e29]: User manual
+              - button "Send feedback" [ref=f187e30] [cursor=pointer]:
+                - generic [ref=f187e31]:
+                  - img
+                  - generic [ref=f187e32]: Send feedback
+              - button "Open the app settings menu" [ref=f187e33] [cursor=pointer]:
+                - img [ref=f187e35]
+          - iframe [ref=f187e38]:
+            - generic [ref=f188e81]:
+              - generic [ref=f188e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f188e83]:
+                  - link [ref=f188e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f188e85]
+                  - link "Dashboard" [ref=f188e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f188e105]
+                    - generic [ref=f188e109]: Dashboard
+                  - link "Trend Tracking" [ref=f188e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f188e112]
+                    - generic [ref=f188e120]: Trend Tracking
+                  - link "Trends Database" [ref=f188e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f188e123]
+                    - generic [ref=f188e128]: Trends Database
+                    - img [ref=f188e129]
+                  - link "TikTok Insights BETA" [ref=f188e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f188e133]
+                    - generic [ref=f188e137]: TikTok Insights
+                    - generic [ref=f188e138]: BETA
+                  - link "Trend Analysis" [ref=f188e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f188e141]
+                    - generic [ref=f188e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f188e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f188e148]
+                    - generic [ref=f188e151]: Trending Startups
+                  - link "Trending Products" [ref=f188e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f188e154]
+                    - generic [ref=f188e161]: Trending Products
+                  - link "Meta Trends" [ref=f188e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f188e164]
+                    - generic [ref=f188e168]: Meta Trends
+                  - link "Reports Library" [ref=f188e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f188e171]
+                    - generic [ref=f188e178]: Reports Library
+                  - link "API Access" [ref=f188e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f188e181]
+                    - generic [ref=f188e185]: API Access
+              - generic [ref=f188e187]:
+                - generic [ref=f188e189]:
+                  - heading "Boho tribal braids" [level=1] [ref=f188e191]
+                  - generic [ref=f188e192]:
+                    - button "Export To CSV" [ref=f188e194] [cursor=pointer]:
+                      - img [ref=f188e195]
+                      - text: Export To CSV
+                    - generic [ref=f188e201] [cursor=pointer]: Track Topic
+                - generic [ref=f188e202]:
+                  - generic [ref=f188e205]:
+                    - generic [ref=f188e206]:
+                      - button "5 years" [ref=f188e209] [cursor=pointer]:
+                        - generic [ref=f188e210]: 5 years
+                        - img [ref=f188e211]
+                      - generic [ref=f188e214]:
+                        - generic [ref=f188e215] [cursor=pointer]:
+                          - paragraph [ref=f188e216]:
+                            - img [ref=f188e217]
+                          - paragraph [ref=f188e219]: Forecast
+                          - generic [ref=f188e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f188e224]
+                    - generic [ref=f188e228]:
+                      - generic [ref=f188e229]:
+                        - generic [ref=f188e230]: "590"
+                        - generic [ref=f188e231]:
+                          - text: Volume
+                          - img [ref=f188e232]
+                      - generic [ref=f188e234]:
+                        - generic [ref=f188e235]: +5600%
+                        - generic [ref=f188e236]:
+                          - text: Growth
+                          - img [ref=f188e237]
+                  - generic [ref=f188e243]:
+                    - generic [ref=f188e244]:
+                      - text: About the Topic
+                      - img [ref=f188e247]
+                    - paragraph [ref=f188e251]: Boho tribal braids are a hairstyle that combines elements of bohemian and tribal aesthetics, featuring a mix of different braid styles and often incorporating accessories like beads and shells. This hairstyle is known for its free-spirited and natural appearance, offering a versatile and unique look that can be styled in various ways. Boho tribal braids primarily appeal to individuals seeking a distinctive and culturally inspired hairstyle that emphasizes creativity and individuality.
+                  - generic [ref=f188e252]:
+                    - generic [ref=f188e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f188e254]
+                    - generic [ref=f188e257]:
+                      - img [ref=f188e260]
+                      - img [ref=f188e267]
+                      - img [ref=f188e274]
+                      - img [ref=f188e281]
+                      - img [ref=f188e289]
+                      - img [ref=f188e296]
+                      - img [ref=f188e303]
+                      - img [ref=f188e310]
+                    - generic [ref=f188e315]:
+                      - button [ref=f188e316] [cursor=pointer]:
+                        - img [ref=f188e317]
+                      - generic [ref=f188e321]:
+                        - generic:
+                          - img [ref=f188e324]
+                          - img [ref=f188e328]
+                          - img [ref=f188e331]
+                          - img [ref=f188e334]
+                          - img [ref=f188e338]
+                          - img [ref=f188e342]
+                          - img [ref=f188e345]
+                          - img [ref=f188e349]
+                  - generic [ref=f188e351]:
+                    - generic [ref=f188e352]: Key Indicators
+                    - generic [ref=f188e354]:
+                      - generic [ref=f188e355]:
+                        - heading "Growth" [level=6] [ref=f188e356]:
+                          - text: Growth
+                          - img [ref=f188e359]
+                        - list [ref=f188e361]:
+                          - listitem [ref=f188e362]:
+                            - generic [ref=f188e363]: Exploding
+                          - listitem [ref=f188e364]:
+                            - generic [ref=f188e365]: Regular
+                          - listitem [ref=f188e366]:
+                            - generic [ref=f188e367]: Peaked
+                      - generic [ref=f188e368]:
+                        - heading "Speed" [level=6] [ref=f188e369]:
+                          - text: Speed
+                          - img [ref=f188e372]
+                        - list [ref=f188e374]:
+                          - listitem [ref=f188e375]:
+                            - generic [ref=f188e376]: Exponential
+                          - listitem [ref=f188e377]:
+                            - generic [ref=f188e378]: Constant
+                          - listitem [ref=f188e379]:
+                            - generic [ref=f188e380]: Stationary
+                      - generic [ref=f188e381]:
+                        - heading "Seasonality" [level=6] [ref=f188e382]:
+                          - text: Seasonality
+                          - img [ref=f188e385]
+                        - list [ref=f188e387]:
+                          - listitem [ref=f188e388]:
+                            - generic [ref=f188e389]: High
+                          - listitem [ref=f188e390]:
+                            - generic [ref=f188e391]: Medium
+                          - listitem [ref=f188e392]:
+                            - generic [ref=f188e393]: Low
+                      - generic [ref=f188e394]:
+                        - heading "Volatility" [level=6] [ref=f188e395]:
+                          - text: Volatility
+                          - img [ref=f188e398]
+                        - list [ref=f188e400]:
+                          - listitem [ref=f188e401]:
+                            - generic [ref=f188e402]: High
+                          - listitem [ref=f188e403]:
+                            - generic [ref=f188e404]: Average
+                          - listitem [ref=f188e405]:
+                            - generic [ref=f188e406]: Low
+                      - generic [ref=f188e407]:
+                        - heading "Sentiment" [level=6] [ref=f188e408]:
+                          - text: Sentiment
+                          - img [ref=f188e411]
+                        - list [ref=f188e413]:
+                          - listitem [ref=f188e414]:
+                            - generic [ref=f188e415]: Positive
+                          - listitem [ref=f188e416]:
+                            - generic [ref=f188e417]: Neutral
+                          - listitem [ref=f188e418]:
+                            - generic [ref=f188e419]: Negative
+                      - generic [ref=f188e420]:
+                        - heading "Forecast" [level=6] [ref=f188e421]:
+                          - text: Forecast
+                          - img [ref=f188e424]
+                        - list [ref=f188e426]:
+                          - listitem [ref=f188e427]:
+                            - generic [ref=f188e428]: Growing
+                          - listitem [ref=f188e429]:
+                            - generic [ref=f188e430]: Stationary
+                          - listitem [ref=f188e431]:
+                            - generic [ref=f188e432]: Declining
+                  - generic [ref=f188e433]:
+                    - generic [ref=f188e435]:
+                      - img [ref=f188e437]
+                      - generic [ref=f188e442]: Related Trends
+                    - generic [ref=f188e445]:
+                      - generic [ref=f188e446]:
+                        - link "lemonade tribal boho braids +33%" [ref=f188e447] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=lemonade%20tribal%20boho%20braids&geo=ALL
+                          - generic [ref=f188e448]:
+                            - generic [ref=f188e449]: lemonade tribal boho braids
+                            - generic [ref=f188e457]: +33%
+                        - link "boho feed in cornrows +22%" [ref=f188e458] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=boho%20feed%20in%20cornrows&geo=ALL
+                          - generic [ref=f188e459]:
+                            - generic [ref=f188e460]: boho feed in cornrows
+                            - generic [ref=f188e468]: +22%
+                        - link "boho braids for women +55%" [ref=f188e469] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=boho%20braids%20for%20women&geo=ALL
+                          - generic [ref=f188e470]:
+                            - generic [ref=f188e471]: boho braids for women
+                            - generic [ref=f188e479]: +55%
+                        - link "difference between braids and locs +40%" [ref=f188e480] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=difference%20between%20braids%20and%20locs&geo=ALL
+                          - generic [ref=f188e481]:
+                            - generic [ref=f188e482]: difference between braids and locs
+                            - generic [ref=f188e490]: +40%
+                        - link "tribal braids with boho +86%" [ref=f188e491] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=tribal%20braids%20with%20boho&geo=ALL
+                          - generic [ref=f188e492]:
+                            - generic [ref=f188e493]: tribal braids with boho
+                            - generic [ref=f188e501]: +86%
+                        - link "tribal braids with boho hair +2900%" [ref=f188e502] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=tribal%20braids%20with%20boho%20hair&geo=ALL
+                          - generic [ref=f188e503]:
+                            - generic [ref=f188e504]: tribal braids with boho hair
+                            - generic [ref=f188e512]: +2900%
+                        - link "2 boho feed in braids +39%" [ref=f188e513] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=2%20boho%20feed%20in%20braids&geo=ALL
+                          - generic [ref=f188e514]:
+                            - generic [ref=f188e515]: 2 boho feed in braids
+                            - generic [ref=f188e523]: +39%
+                        - link "bohemian feed in braids ponytail +23%" [ref=f188e524] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=bohemian%20feed%20in%20braids%20ponytail&geo=ALL
+                          - generic [ref=f188e525]:
+                            - generic [ref=f188e526]: bohemian feed in braids ponytail
+                            - generic [ref=f188e534]: +23%
+                        - link "boho knotless fulani braids +33%" [ref=f188e535] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=boho%20knotless%20fulani%20braids&geo=ALL
+                          - generic [ref=f188e536]:
+                            - generic [ref=f188e537]: boho knotless fulani braids
+                            - generic [ref=f188e545]: +33%
+                        - link "short boho braids tutorial +100%" [ref=f188e546] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=short%20boho%20braids%20tutorial&geo=ALL
+                          - generic [ref=f188e547]:
+                            - generic [ref=f188e548]: short boho braids tutorial
+                            - generic [ref=f188e556]: +100%
+                        - link "fulani braids with boho +49%" [ref=f188e557] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=fulani%20braids%20with%20boho&geo=ALL
+                          - generic [ref=f188e558]:
+                            - generic [ref=f188e559]: fulani braids with boho
+                            - generic [ref=f188e567]: +49%
+                        - link "tribal fulani braids with curls +50%" [ref=f188e568] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=tribal%20fulani%20braids%20with%20curls&geo=ALL
+                          - generic [ref=f188e569]:
+                            - generic [ref=f188e570]: tribal fulani braids with curls
+                            - generic [ref=f188e578]: +50%
+                        - link "boho knotless braids tutorial +40%" [ref=f188e579] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=boho%20knotless%20braids%20tutorial&geo=ALL
+                          - generic [ref=f188e580]:
+                            - generic [ref=f188e581]: boho knotless braids tutorial
+                            - generic [ref=f188e589]: +40%
+                      - generic [ref=f188e591]: Page 1 of 1
+              - contentinfo [ref=f188e592]:
+                - paragraph [ref=f188e593]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f187e39]:
+          - list "유용한 링크" [ref=f187e41]:
+            - listitem [ref=f187e42]:
+              - link "쿠키 설정" [ref=f187e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f187e44]:
+              - link "법률 정보" [ref=f187e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f187e46]:
+              - link "문의하기" [ref=f187e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f187e48] [cursor=pointer]
+        - contentinfo [ref=f187e53]:
+          - generic [ref=f187e54]:
+            - generic [ref=f187e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f187e56]
+              - paragraph [ref=f187e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f187e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f187e59]:
+              - generic [ref=f187e60]:
+                - paragraph [ref=f187e61]: Semrush
+                - list [ref=f187e62]:
+                  - listitem [ref=f187e63]:
+                    - link "Semrush One" [ref=f187e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f187e65]:
+                    - link "기능" [ref=f187e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f187e67]:
+                    - link "가격" [ref=f187e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f187e69]:
+                    - link "Semrush 비교" [ref=f187e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f187e71]:
+                    - link "성공사례" [ref=f187e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f187e73]:
+                    - link "통계 자료 및 수치" [ref=f187e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f187e75]:
+                    - link "제휴 프로그램" [ref=f187e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f187e77]:
+                - paragraph [ref=f187e78]: 추가 도구
+                - list [ref=f187e79]:
+                  - listitem [ref=f187e80]:
+                    - link "엔터프라이즈 SEO" [ref=f187e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e82]:
+                    - link "엔터프라이즈 AIO" [ref=f187e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f187e84]:
+                    - link "엔터프라이즈 SI" [ref=f187e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f187e86]:
+                    - link "Insights24" [ref=f187e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e88]:
+                    - link "Mfour" [ref=f187e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e90]:
+                    - link "App Center" [ref=f187e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e92]:
+                    - link "상위 웹사이트" [ref=f187e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e94]:
+                    - link "무료 도구" [ref=f187e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e96]:
+                    - link "Sensor" [ref=f187e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f187e98]:
+                - paragraph [ref=f187e99]: 회사
+                - list [ref=f187e100]:
+                  - listitem [ref=f187e101]:
+                    - link "회사 정보" [ref=f187e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f187e103]:
+                    - link "뉴스" [ref=f187e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f187e105]:
+                    - link "지원 가능 직무" [ref=f187e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f187e107]:
+                    - link "파트너" [ref=f187e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f187e109]:
+                    - link "Semrush Select" [ref=f187e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f187e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f187e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f187e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f187e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f187e115]:
+                    - link "문의하기" [ref=f187e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f187e117]:
+                - generic [ref=f187e118]:
+                  - paragraph [ref=f187e119]: 지원
+                  - list [ref=f187e120]:
+                    - listitem [ref=f187e121]:
+                      - link "지식 베이스" [ref=f187e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f187e123]:
+                      - link "아카데미" [ref=f187e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f187e125]:
+                      - link "Semrush API" [ref=f187e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f187e127]:
+                  - paragraph [ref=f187e128]: 업계 뉴스
+                  - list [ref=f187e129]:
+                    - listitem [ref=f187e130]:
+                      - link "Semrush 블로그" [ref=f187e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f187e132]:
+                      - link "웨비나" [ref=f187e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f187e134]:
+                      - link "앰배서더 프로그램" [ref=f187e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f187e136]:
+              - list [ref=f187e137]:
+                - listitem [ref=f187e138]:
+                  - link "Semrush linkedin" [ref=f187e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f187e140]:
+                  - link "Semrush instagram" [ref=f187e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f187e142]:
+                  - link "Semrush tiktok" [ref=f187e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f187e144]:
+                  - link "Semrush youtube" [ref=f187e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f187e146]:
+                  - link "Semrush facebook" [ref=f187e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f187e148]:
+                  - link "Semrush twitter" [ref=f187e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f187e150]:
+                - link "Adobe" [ref=f187e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f187e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f187e154]:
+              - listitem [ref=f187e155]:
+                - link "개인정보처리방침" [ref=f187e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f187e157]:
+                - link "서비스 약관" [ref=f187e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f187e159]:
+                - link "쿠키 설정" [ref=f187e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f187e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f187e164]:
+    
+  - button "Open Intercom Messenger" [ref=f187e165] [cursor=pointer]:
+    - img [ref=f187e167]
+    - generic:
+      - img

@@ -1,0 +1,813 @@
+- generic [active] [ref=f358e1]:
+  - generic [ref=f358e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f358e4]
+    - generic [ref=f358e5]:
+      - main [ref=f358e6]:
+        - generic [ref=f358e8]:
+          - generic [ref=f358e10]:
+            - generic [ref=f358e11]:
+              - link "Go to Semrush home" [ref=f358e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f358e13]
+              - navigation [ref=f358e15]:
+                - link "My apps" [ref=f358e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f358e18]: My apps
+                - link "Store" [ref=f358e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f358e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f358e22]:
+              - link "Exploding Topics" [ref=f358e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f358e25]: Exploding Topics
+            - generic [ref=f358e26]:
+              - link "User manual" [ref=f358e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f358e28]:
+                  - img
+                  - generic [ref=f358e29]: User manual
+              - button "Send feedback" [ref=f358e30] [cursor=pointer]:
+                - generic [ref=f358e31]:
+                  - img
+                  - generic [ref=f358e32]: Send feedback
+              - button "Open the app settings menu" [ref=f358e33] [cursor=pointer]:
+                - img [ref=f358e35]
+          - iframe [ref=f358e38]:
+            - generic [ref=f359e81]:
+              - generic [ref=f359e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f359e83]:
+                  - link [ref=f359e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f359e85]
+                  - link "Dashboard" [ref=f359e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f359e105]
+                    - generic [ref=f359e109]: Dashboard
+                  - link "Trend Tracking" [ref=f359e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f359e112]
+                    - generic [ref=f359e120]: Trend Tracking
+                  - link "Trends Database" [ref=f359e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f359e123]
+                    - generic [ref=f359e128]: Trends Database
+                    - img [ref=f359e129]
+                  - link "TikTok Insights BETA" [ref=f359e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f359e133]
+                    - generic [ref=f359e137]: TikTok Insights
+                    - generic [ref=f359e138]: BETA
+                  - link "Trend Analysis" [ref=f359e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f359e141]
+                    - generic [ref=f359e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f359e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f359e148]
+                    - generic [ref=f359e151]: Trending Startups
+                  - link "Trending Products" [ref=f359e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f359e154]
+                    - generic [ref=f359e161]: Trending Products
+                  - link "Meta Trends" [ref=f359e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f359e164]
+                    - generic [ref=f359e168]: Meta Trends
+                  - link "Reports Library" [ref=f359e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f359e171]
+                    - generic [ref=f359e178]: Reports Library
+                  - link "API Access" [ref=f359e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f359e181]
+                    - generic [ref=f359e185]: API Access
+              - generic [ref=f359e186]:
+                - generic [ref=f359e187]:
+                  - link "Database" [ref=f359e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f359e189]: /
+                  - generic [ref=f359e190]: Supply Chain & Logistics
+                - generic [ref=f359e191]:
+                  - generic [ref=f359e192]: Supply Chain & Logistics Topics
+                  - button "Export Trend Data to CSV" [ref=f359e194] [cursor=pointer]:
+                    - img [ref=f359e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f359e199]:
+                  - generic [ref=f359e200]:
+                    - generic [ref=f359e201]: Sort By
+                    - generic [ref=f359e206] [cursor=pointer]:
+                      - generic [ref=f359e207]: Growth
+                      - img [ref=f359e208]
+                  - generic [ref=f359e210]:
+                    - generic [ref=f359e211]: Timeframe
+                    - generic [ref=f359e216] [cursor=pointer]:
+                      - generic [ref=f359e217]: 5 years
+                      - img [ref=f359e218]
+                  - generic [ref=f359e220]:
+                    - generic [ref=f359e221]: Growth
+                    - generic [ref=f359e226] [cursor=pointer]:
+                      - generic [ref=f359e227]: all
+                      - img [ref=f359e228]
+                  - generic [ref=f359e230]:
+                    - generic [ref=f359e231]: Type
+                    - generic [ref=f359e236] [cursor=pointer]:
+                      - generic [ref=f359e237]: brands + non-brands
+                      - img [ref=f359e238]
+                  - generic [ref=f359e240]:
+                    - generic [ref=f359e241]: Volatility
+                    - generic [ref=f359e246] [cursor=pointer]:
+                      - generic [ref=f359e247]: Volatile + Stable
+                      - img [ref=f359e248]
+                - generic [ref=f359e251]:
+                  - link "Grubtech 1.9K Volume +9800% Growth A company that focuses on streamlining restaurant operations within the food service industry. It provides a dashboard for managing orders, payments, and operations, integrating with various sales channels, POS systems, and third-party applications, which differentiates it from competitors by offering a comprehensive solution for operational efficiency. The primary target demographic includes restaurant owners and managers seeking to optimize their operational workflows and enhance customer service. Track Topic" [ref=f359e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grubtech
+                    - link "Grubtech 1.9K Volume +9800% Growth A company that focuses on streamlining restaurant operations within the food service industry. It provides a dashboard for managing orders, payments, and operations, integrating with various sales channels, POS systems, and third-party applications, which differentiates it from competitors by offering a comprehensive solution for operational efficiency. The primary target demographic includes restaurant owners and managers seeking to optimize their operational workflows and enhance customer service. Track Topic" [ref=f359e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grubtech
+                      - generic [ref=f359e255]:
+                        - generic [ref=f359e256]:
+                          - generic [ref=f359e258]: Grubtech
+                          - generic [ref=f359e261]:
+                            - generic [ref=f359e262]:
+                              - generic [ref=f359e263]: 1.9K
+                              - generic [ref=f359e264]: Volume
+                            - generic [ref=f359e265]:
+                              - generic [ref=f359e266]: +9800%
+                              - generic [ref=f359e267]: Growth
+                        - generic [ref=f359e271]:
+                          - generic [ref=f359e272]: A company that focuses on streamlining restaurant operations within the food service industry. It provides a dashboard for managing orders, payments, and operations, integrating with various sales channels, POS systems, and third-party applications, which differentiates it from competitors by offering a comprehensive solution for operational efficiency. The primary target demographic includes restaurant owners and managers seeking to optimize their operational workflows and enhance customer service.
+                          - generic [ref=f359e276]: Track Topic
+                  - link "Enterprise ai agents 1.6K Volume +9000% Growth AI-powered tools designed for business applications, such as research and coding, are known as enterprise AI agents. These agents are distinguished by their ability to automate complex tasks, enhance productivity, and provide data-driven insights, with new companies like Sierra and Sakana entering the market to meet growing demand. They primarily benefit businesses seeking to leverage artificial intelligence for operational efficiency and innovation. Track Topic" [ref=f359e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-ai-agents-cyaJ6AgC
+                    - link "Enterprise ai agents 1.6K Volume +9000% Growth AI-powered tools designed for business applications, such as research and coding, are known as enterprise AI agents. These agents are distinguished by their ability to automate complex tasks, enhance productivity, and provide data-driven insights, with new companies like Sierra and Sakana entering the market to meet growing demand. They primarily benefit businesses seeking to leverage artificial intelligence for operational efficiency and innovation. Track Topic" [ref=f359e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-ai-agents-cyaJ6AgC
+                      - generic [ref=f359e280]:
+                        - generic [ref=f359e281]:
+                          - generic [ref=f359e283]: Enterprise ai agents
+                          - generic [ref=f359e286]:
+                            - generic [ref=f359e287]:
+                              - generic [ref=f359e288]: 1.6K
+                              - generic [ref=f359e289]: Volume
+                            - generic [ref=f359e290]:
+                              - generic [ref=f359e291]: +9000%
+                              - generic [ref=f359e292]: Growth
+                        - generic [ref=f359e296]:
+                          - generic [ref=f359e297]: AI-powered tools designed for business applications, such as research and coding, are known as enterprise AI agents. These agents are distinguished by their ability to automate complex tasks, enhance productivity, and provide data-driven insights, with new companies like Sierra and Sakana entering the market to meet growing demand. They primarily benefit businesses seeking to leverage artificial intelligence for operational efficiency and innovation.
+                          - generic [ref=f359e301]: Track Topic
+                  - link "Critical minerals 18.1K Volume +8200% Growth Essential components in high-tech products, renewable energy systems, and defense applications, critical minerals are vital due to their unique properties and functionalities. They are distinguished by their supply risks, often influenced by geopolitical tensions and limited availability, with examples including lithium, cobalt, and rare earth elements. Industries reliant on advanced technology and sustainable energy solutions, as well as national defense sectors, are the primary beneficiaries of these minerals. Track Topic" [ref=f359e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/critical-minerals-AK7AduHg
+                    - link "Critical minerals 18.1K Volume +8200% Growth Essential components in high-tech products, renewable energy systems, and defense applications, critical minerals are vital due to their unique properties and functionalities. They are distinguished by their supply risks, often influenced by geopolitical tensions and limited availability, with examples including lithium, cobalt, and rare earth elements. Industries reliant on advanced technology and sustainable energy solutions, as well as national defense sectors, are the primary beneficiaries of these minerals. Track Topic" [ref=f359e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/critical-minerals-AK7AduHg
+                      - generic [ref=f359e305]:
+                        - generic [ref=f359e306]:
+                          - generic [ref=f359e308]: Critical minerals
+                          - generic [ref=f359e311]:
+                            - generic [ref=f359e312]:
+                              - generic [ref=f359e313]: 18.1K
+                              - generic [ref=f359e314]: Volume
+                            - generic [ref=f359e315]:
+                              - generic [ref=f359e316]: +8200%
+                              - generic [ref=f359e317]: Growth
+                        - generic [ref=f359e321]:
+                          - generic [ref=f359e322]: Essential components in high-tech products, renewable energy systems, and defense applications, critical minerals are vital due to their unique properties and functionalities. They are distinguished by their supply risks, often influenced by geopolitical tensions and limited availability, with examples including lithium, cobalt, and rare earth elements. Industries reliant on advanced technology and sustainable energy solutions, as well as national defense sectors, are the primary beneficiaries of these minerals.
+                          - generic [ref=f359e326]: Track Topic
+                  - link "GoodVision 2.9K Volume +7900% Growth Software company located in Prague, Czechia, specializing in combining AI and big data analytics to create intelligent solutions for adaptive traffic control and urban planning. GoodVision differentiates itself by offering advanced analytics and real-time data processing to optimize traffic flow and improve urban infrastructure planning. The primary target demographic includes city planners, traffic management authorities, and urban developers seeking innovative solutions for efficient traffic and urban management. Track Topic" [ref=f359e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/goodvision
+                    - link "GoodVision 2.9K Volume +7900% Growth Software company located in Prague, Czechia, specializing in combining AI and big data analytics to create intelligent solutions for adaptive traffic control and urban planning. GoodVision differentiates itself by offering advanced analytics and real-time data processing to optimize traffic flow and improve urban infrastructure planning. The primary target demographic includes city planners, traffic management authorities, and urban developers seeking innovative solutions for efficient traffic and urban management. Track Topic" [ref=f359e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/goodvision
+                      - generic [ref=f359e330]:
+                        - generic [ref=f359e331]:
+                          - generic [ref=f359e333]: GoodVision
+                          - generic [ref=f359e336]:
+                            - generic [ref=f359e337]:
+                              - generic [ref=f359e338]: 2.9K
+                              - generic [ref=f359e339]: Volume
+                            - generic [ref=f359e340]:
+                              - generic [ref=f359e341]: +7900%
+                              - generic [ref=f359e342]: Growth
+                        - generic [ref=f359e346]:
+                          - generic [ref=f359e347]: Software company located in Prague, Czechia, specializing in combining AI and big data analytics to create intelligent solutions for adaptive traffic control and urban planning. GoodVision differentiates itself by offering advanced analytics and real-time data processing to optimize traffic flow and improve urban infrastructure planning. The primary target demographic includes city planners, traffic management authorities, and urban developers seeking innovative solutions for efficient traffic and urban management.
+                          - generic [ref=f359e351]: Track Topic
+                  - link "asseti 880 Volume +7900% Growth This business tool provides real-time data to assist businesses in optimizing their portfolio and managing their assets. It's designed to streamline operations, improve decision-making, and enhance asset performance. The platform is known for its user-friendly interface and robust features. Track Topic" [ref=f359e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/asseti
+                    - link "asseti 880 Volume +7900% Growth This business tool provides real-time data to assist businesses in optimizing their portfolio and managing their assets. It's designed to streamline operations, improve decision-making, and enhance asset performance. The platform is known for its user-friendly interface and robust features. Track Topic" [ref=f359e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/asseti
+                      - generic [ref=f359e355]:
+                        - generic [ref=f359e356]:
+                          - generic [ref=f359e358]: asseti
+                          - generic [ref=f359e361]:
+                            - generic [ref=f359e362]:
+                              - generic [ref=f359e363]: "880"
+                              - generic [ref=f359e364]: Volume
+                            - generic [ref=f359e365]:
+                              - generic [ref=f359e366]: +7900%
+                              - generic [ref=f359e367]: Growth
+                        - generic [ref=f359e371]:
+                          - generic [ref=f359e372]: This business tool provides real-time data to assist businesses in optimizing their portfolio and managing their assets. It's designed to streamline operations, improve decision-making, and enhance asset performance. The platform is known for its user-friendly interface and robust features.
+                          - generic [ref=f359e376]: Track Topic
+                  - link "Cairnspring Mills 1.9K Volume +7600% Growth Flour mill located in Burlington, WA, specializing in stone-milling locally grown grain to produce craft flours. Cairnspring Mills focuses on natural nutrition and flavor, supporting local farms and offering a unique product compared to mass-produced flours. The mill primarily serves local bakers, chefs, and home cooks who value high-quality, artisanal flour. Track Topic" [ref=f359e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cairnspring-mills
+                    - link "Cairnspring Mills 1.9K Volume +7600% Growth Flour mill located in Burlington, WA, specializing in stone-milling locally grown grain to produce craft flours. Cairnspring Mills focuses on natural nutrition and flavor, supporting local farms and offering a unique product compared to mass-produced flours. The mill primarily serves local bakers, chefs, and home cooks who value high-quality, artisanal flour. Track Topic" [ref=f359e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cairnspring-mills
+                      - generic [ref=f359e380]:
+                        - generic [ref=f359e381]:
+                          - generic [ref=f359e383]: Cairnspring Mills
+                          - generic [ref=f359e386]:
+                            - generic [ref=f359e387]:
+                              - generic [ref=f359e388]: 1.9K
+                              - generic [ref=f359e389]: Volume
+                            - generic [ref=f359e390]:
+                              - generic [ref=f359e391]: +7600%
+                              - generic [ref=f359e392]: Growth
+                        - generic [ref=f359e396]:
+                          - generic [ref=f359e397]: Flour mill located in Burlington, WA, specializing in stone-milling locally grown grain to produce craft flours. Cairnspring Mills focuses on natural nutrition and flavor, supporting local farms and offering a unique product compared to mass-produced flours. The mill primarily serves local bakers, chefs, and home cooks who value high-quality, artisanal flour.
+                          - generic [ref=f359e401]: Track Topic
+                  - link "Air Premia 90.5K Volume +7300% Growth South Korean airline that focuses on both international and domestic services, with a particular emphasis on long-haul routes. Air Premia differentiates itself by offering a hybrid service model that combines low-cost carrier pricing with full-service amenities, aiming to provide a comfortable and affordable travel experience. The airline primarily targets budget-conscious travelers and business passengers seeking cost-effective yet comfortable long-haul flight options. Track Topic" [ref=f359e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/air-premia
+                    - link "Air Premia 90.5K Volume +7300% Growth South Korean airline that focuses on both international and domestic services, with a particular emphasis on long-haul routes. Air Premia differentiates itself by offering a hybrid service model that combines low-cost carrier pricing with full-service amenities, aiming to provide a comfortable and affordable travel experience. The airline primarily targets budget-conscious travelers and business passengers seeking cost-effective yet comfortable long-haul flight options. Track Topic" [ref=f359e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/air-premia
+                      - generic [ref=f359e405]:
+                        - generic [ref=f359e406]:
+                          - generic [ref=f359e408]: Air Premia
+                          - generic [ref=f359e411]:
+                            - generic [ref=f359e412]:
+                              - generic [ref=f359e413]: 90.5K
+                              - generic [ref=f359e414]: Volume
+                            - generic [ref=f359e415]:
+                              - generic [ref=f359e416]: +7300%
+                              - generic [ref=f359e417]: Growth
+                        - generic [ref=f359e421]:
+                          - generic [ref=f359e422]: South Korean airline that focuses on both international and domestic services, with a particular emphasis on long-haul routes. Air Premia differentiates itself by offering a hybrid service model that combines low-cost carrier pricing with full-service amenities, aiming to provide a comfortable and affordable travel experience. The airline primarily targets budget-conscious travelers and business passengers seeking cost-effective yet comfortable long-haul flight options.
+                          - generic [ref=f359e426]: Track Topic
+                  - link "Efabless 880 Volume +7000% Growth Community-powered semiconductor company that enables non-hardware experts to create electronics for intelligent, connected products. The company offers a unique process where users can rapidly, cost-effectively, and easily create electronics using community-developed building blocks and open design patterns, known as templates, which improve integration, power utilization, and IP protection. Efabless primarily targets innovators, startups, and small businesses looking to develop custom electronics without extensive hardware expertise. Track Topic" [ref=f359e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/efabless
+                    - link "Efabless 880 Volume +7000% Growth Community-powered semiconductor company that enables non-hardware experts to create electronics for intelligent, connected products. The company offers a unique process where users can rapidly, cost-effectively, and easily create electronics using community-developed building blocks and open design patterns, known as templates, which improve integration, power utilization, and IP protection. Efabless primarily targets innovators, startups, and small businesses looking to develop custom electronics without extensive hardware expertise. Track Topic" [ref=f359e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/efabless
+                      - generic [ref=f359e430]:
+                        - generic [ref=f359e431]:
+                          - generic [ref=f359e433]: Efabless
+                          - generic [ref=f359e436]:
+                            - generic [ref=f359e437]:
+                              - generic [ref=f359e438]: "880"
+                              - generic [ref=f359e439]: Volume
+                            - generic [ref=f359e440]:
+                              - generic [ref=f359e441]: +7000%
+                              - generic [ref=f359e442]: Growth
+                        - generic [ref=f359e446]:
+                          - generic [ref=f359e447]: Community-powered semiconductor company that enables non-hardware experts to create electronics for intelligent, connected products. The company offers a unique process where users can rapidly, cost-effectively, and easily create electronics using community-developed building blocks and open design patterns, known as templates, which improve integration, power utilization, and IP protection. Efabless primarily targets innovators, startups, and small businesses looking to develop custom electronics without extensive hardware expertise.
+                          - generic [ref=f359e451]: Track Topic
+                  - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f359e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                    - link "Global capability center 8.1K Volume +7000% Growth Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions. Track Topic" [ref=f359e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/global-capability-center
+                      - generic [ref=f359e455]:
+                        - generic [ref=f359e456]:
+                          - generic [ref=f359e458]: Global capability center
+                          - generic [ref=f359e461]:
+                            - generic [ref=f359e462]:
+                              - generic [ref=f359e463]: 8.1K
+                              - generic [ref=f359e464]: Volume
+                            - generic [ref=f359e465]:
+                              - generic [ref=f359e466]: +7000%
+                              - generic [ref=f359e467]: Growth
+                        - generic [ref=f359e471]:
+                          - generic [ref=f359e472]: Specialized units within organizations that focus on experimentation, technological advancements, and process optimization. These centers serve as hubs that bridge global knowledge with local insights, drive continuous improvement, and develop future-ready solutions, thereby enhancing operational efficiency and innovation capabilities. Global Capability Centers primarily benefit large multinational corporations seeking to optimize their processes and drive innovation across various regions.
+                          - generic [ref=f359e476]: Track Topic
+                  - link "Arx robotics 9.9K Volume +6800% Growth The company specializes in creating autonomous mobile robotics and a digitalization platform aimed at modernizing legacy fleets in Europe. It differentiates itself by focusing on the integration of advanced robotics with existing systems to enhance operational efficiency and reduce costs. The primary target demographic includes industries and businesses in Europe seeking to upgrade their fleet operations with cutting-edge robotic technology. Track Topic" [ref=f359e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arx-robotics-Bsh6Nz57
+                    - link "Arx robotics 9.9K Volume +6800% Growth The company specializes in creating autonomous mobile robotics and a digitalization platform aimed at modernizing legacy fleets in Europe. It differentiates itself by focusing on the integration of advanced robotics with existing systems to enhance operational efficiency and reduce costs. The primary target demographic includes industries and businesses in Europe seeking to upgrade their fleet operations with cutting-edge robotic technology. Track Topic" [ref=f359e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arx-robotics-Bsh6Nz57
+                      - generic [ref=f359e480]:
+                        - generic [ref=f359e481]:
+                          - generic [ref=f359e483]: Arx robotics
+                          - generic [ref=f359e486]:
+                            - generic [ref=f359e487]:
+                              - generic [ref=f359e488]: 9.9K
+                              - generic [ref=f359e489]: Volume
+                            - generic [ref=f359e490]:
+                              - generic [ref=f359e491]: +6800%
+                              - generic [ref=f359e492]: Growth
+                        - generic [ref=f359e496]:
+                          - generic [ref=f359e497]: The company specializes in creating autonomous mobile robotics and a digitalization platform aimed at modernizing legacy fleets in Europe. It differentiates itself by focusing on the integration of advanced robotics with existing systems to enhance operational efficiency and reduce costs. The primary target demographic includes industries and businesses in Europe seeking to upgrade their fleet operations with cutting-edge robotic technology.
+                          - generic [ref=f359e501]: Track Topic
+                  - link "Phoenix tailings 6.6K Volume +6600% Growth This company focuses on the extraction of valuable metals from mining waste, aiming to enhance sustainable mining practices. Phoenix Tailings differentiates itself by utilizing innovative methods to recover heavy and light rare earth metals, contributing to environmental sustainability and resource efficiency. Their services primarily benefit industries reliant on rare earth metals, including technology and manufacturing sectors, as well as environmental advocates seeking sustainable solutions. Track Topic" [ref=f359e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/phoenix-tailings-eNZ6wdLT
+                    - link "Phoenix tailings 6.6K Volume +6600% Growth This company focuses on the extraction of valuable metals from mining waste, aiming to enhance sustainable mining practices. Phoenix Tailings differentiates itself by utilizing innovative methods to recover heavy and light rare earth metals, contributing to environmental sustainability and resource efficiency. Their services primarily benefit industries reliant on rare earth metals, including technology and manufacturing sectors, as well as environmental advocates seeking sustainable solutions. Track Topic" [ref=f359e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/phoenix-tailings-eNZ6wdLT
+                      - generic [ref=f359e505]:
+                        - generic [ref=f359e506]:
+                          - generic [ref=f359e508]: Phoenix tailings
+                          - generic [ref=f359e511]:
+                            - generic [ref=f359e512]:
+                              - generic [ref=f359e513]: 6.6K
+                              - generic [ref=f359e514]: Volume
+                            - generic [ref=f359e515]:
+                              - generic [ref=f359e516]: +6600%
+                              - generic [ref=f359e517]: Growth
+                        - generic [ref=f359e521]:
+                          - generic [ref=f359e522]: This company focuses on the extraction of valuable metals from mining waste, aiming to enhance sustainable mining practices. Phoenix Tailings differentiates itself by utilizing innovative methods to recover heavy and light rare earth metals, contributing to environmental sustainability and resource efficiency. Their services primarily benefit industries reliant on rare earth metals, including technology and manufacturing sectors, as well as environmental advocates seeking sustainable solutions.
+                          - generic [ref=f359e526]: Track Topic
+                  - link "Enterprise Knowledge Graph 480 Volume +6100% Growth A system that organizes and connects all the data relevant to an organization into a cohesive, artificial data brain. This system consolidates, standardizes, and reconciles siloed information to create organizational knowledge, enhancing decision-making, maximizing data reuse, and improving data precision, meaning, and flexibility. It is primarily beneficial for organizations seeking to augment their decision-making processes through a unified and comprehensive view of their data. Track Topic" [ref=f359e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-knowledge-graph
+                    - link "Enterprise Knowledge Graph 480 Volume +6100% Growth A system that organizes and connects all the data relevant to an organization into a cohesive, artificial data brain. This system consolidates, standardizes, and reconciles siloed information to create organizational knowledge, enhancing decision-making, maximizing data reuse, and improving data precision, meaning, and flexibility. It is primarily beneficial for organizations seeking to augment their decision-making processes through a unified and comprehensive view of their data. Track Topic" [ref=f359e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-knowledge-graph
+                      - generic [ref=f359e530]:
+                        - generic [ref=f359e531]:
+                          - generic [ref=f359e533]: Enterprise Knowledge Graph
+                          - generic [ref=f359e536]:
+                            - generic [ref=f359e537]:
+                              - generic [ref=f359e538]: "480"
+                              - generic [ref=f359e539]: Volume
+                            - generic [ref=f359e540]:
+                              - generic [ref=f359e541]: +6100%
+                              - generic [ref=f359e542]: Growth
+                        - generic [ref=f359e546]:
+                          - generic [ref=f359e547]: A system that organizes and connects all the data relevant to an organization into a cohesive, artificial data brain. This system consolidates, standardizes, and reconciles siloed information to create organizational knowledge, enhancing decision-making, maximizing data reuse, and improving data precision, meaning, and flexibility. It is primarily beneficial for organizations seeking to augment their decision-making processes through a unified and comprehensive view of their data.
+                          - generic [ref=f359e551]: Track Topic
+                  - link "Montana renewables 590 Volume +6000% Growth A significant player in the renewable energy sector, this company specializes in the production of renewable diesel. With a production capacity of 15,000 barrels per day as of 2023, it plays a crucial role in supplying clean diesel to the North American market, distinguishing itself through its substantial contribution to sustainable energy solutions. The primary beneficiaries of its operations are industries and consumers seeking environmentally friendly fuel alternatives. Track Topic" [ref=f359e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/montana-renewables-L5Ws6MDd
+                    - link "Montana renewables 590 Volume +6000% Growth A significant player in the renewable energy sector, this company specializes in the production of renewable diesel. With a production capacity of 15,000 barrels per day as of 2023, it plays a crucial role in supplying clean diesel to the North American market, distinguishing itself through its substantial contribution to sustainable energy solutions. The primary beneficiaries of its operations are industries and consumers seeking environmentally friendly fuel alternatives. Track Topic" [ref=f359e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/montana-renewables-L5Ws6MDd
+                      - generic [ref=f359e555]:
+                        - generic [ref=f359e556]:
+                          - generic [ref=f359e558]: Montana renewables
+                          - generic [ref=f359e561]:
+                            - generic [ref=f359e562]:
+                              - generic [ref=f359e563]: "590"
+                              - generic [ref=f359e564]: Volume
+                            - generic [ref=f359e565]:
+                              - generic [ref=f359e566]: +6000%
+                              - generic [ref=f359e567]: Growth
+                        - generic [ref=f359e571]:
+                          - generic [ref=f359e572]: A significant player in the renewable energy sector, this company specializes in the production of renewable diesel. With a production capacity of 15,000 barrels per day as of 2023, it plays a crucial role in supplying clean diesel to the North American market, distinguishing itself through its substantial contribution to sustainable energy solutions. The primary beneficiaries of its operations are industries and consumers seeking environmentally friendly fuel alternatives.
+                          - generic [ref=f359e576]: Track Topic
+                  - link "Windracers 3.6K Volume +5900% Growth Company specializing in unmanned aerial vehicles designed for logistics and delivery purposes. It is distinguished by its drones that can carry large payloads over long distances, offering a unique solution in the logistics sector. The primary beneficiaries of Windracers' technology are businesses and organizations seeking efficient and reliable delivery solutions, particularly in remote or hard-to-reach areas. Track Topic" [ref=f359e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/windracers-s6ffMFwH
+                    - link "Windracers 3.6K Volume +5900% Growth Company specializing in unmanned aerial vehicles designed for logistics and delivery purposes. It is distinguished by its drones that can carry large payloads over long distances, offering a unique solution in the logistics sector. The primary beneficiaries of Windracers' technology are businesses and organizations seeking efficient and reliable delivery solutions, particularly in remote or hard-to-reach areas. Track Topic" [ref=f359e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/windracers-s6ffMFwH
+                      - generic [ref=f359e580]:
+                        - generic [ref=f359e581]:
+                          - generic [ref=f359e583]: Windracers
+                          - generic [ref=f359e586]:
+                            - generic [ref=f359e587]:
+                              - generic [ref=f359e588]: 3.6K
+                              - generic [ref=f359e589]: Volume
+                            - generic [ref=f359e590]:
+                              - generic [ref=f359e591]: +5900%
+                              - generic [ref=f359e592]: Growth
+                        - generic [ref=f359e596]:
+                          - generic [ref=f359e597]: Company specializing in unmanned aerial vehicles designed for logistics and delivery purposes. It is distinguished by its drones that can carry large payloads over long distances, offering a unique solution in the logistics sector. The primary beneficiaries of Windracers' technology are businesses and organizations seeking efficient and reliable delivery solutions, particularly in remote or hard-to-reach areas.
+                          - generic [ref=f359e601]: Track Topic
+                  - link "Unbox robotics 4.4K Volume +5600% Growth Unbox Robotics is a company that specializes in enhancing intralogistics operations through advanced robotic solutions. Their unique vertical robotic parcel sortation and consolidation system, powered by Swarm Intelligence, aims to address global supply chain challenges by improving efficiency and accuracy in parcel handling. The primary beneficiaries of Unbox Robotics' innovations are organizations involved in logistics and supply chain management seeking to optimize their operations. Track Topic" [ref=f359e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/unbox-robotics
+                    - link "Unbox robotics 4.4K Volume +5600% Growth Unbox Robotics is a company that specializes in enhancing intralogistics operations through advanced robotic solutions. Their unique vertical robotic parcel sortation and consolidation system, powered by Swarm Intelligence, aims to address global supply chain challenges by improving efficiency and accuracy in parcel handling. The primary beneficiaries of Unbox Robotics' innovations are organizations involved in logistics and supply chain management seeking to optimize their operations. Track Topic" [ref=f359e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unbox-robotics
+                      - generic [ref=f359e605]:
+                        - generic [ref=f359e606]:
+                          - generic [ref=f359e608]: Unbox robotics
+                          - generic [ref=f359e611]:
+                            - generic [ref=f359e612]:
+                              - generic [ref=f359e613]: 4.4K
+                              - generic [ref=f359e614]: Volume
+                            - generic [ref=f359e615]:
+                              - generic [ref=f359e616]: +5600%
+                              - generic [ref=f359e617]: Growth
+                        - generic [ref=f359e621]:
+                          - generic [ref=f359e622]: Unbox Robotics is a company that specializes in enhancing intralogistics operations through advanced robotic solutions. Their unique vertical robotic parcel sortation and consolidation system, powered by Swarm Intelligence, aims to address global supply chain challenges by improving efficiency and accuracy in parcel handling. The primary beneficiaries of Unbox Robotics' innovations are organizations involved in logistics and supply chain management seeking to optimize their operations.
+                          - generic [ref=f359e626]: Track Topic
+                  - link "Mach industries 40.5K Volume +5500% Growth Mach Industries encompasses various companies, including a machine shop, an aerospace company, and a logistics service, each operating in distinct sectors. The machine shop in Houston, TX, specializes in precision machining, the aerospace company in Huntington Beach, CA, focuses on aerospace innovations, and the logistics service in Austin, TX, provides comprehensive logistics solutions. These companies cater to industries requiring specialized manufacturing, aerospace advancements, and efficient logistics management, respectively. Track Topic" [ref=f359e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mach-industries-Qa8wDeDu
+                    - link "Mach industries 40.5K Volume +5500% Growth Mach Industries encompasses various companies, including a machine shop, an aerospace company, and a logistics service, each operating in distinct sectors. The machine shop in Houston, TX, specializes in precision machining, the aerospace company in Huntington Beach, CA, focuses on aerospace innovations, and the logistics service in Austin, TX, provides comprehensive logistics solutions. These companies cater to industries requiring specialized manufacturing, aerospace advancements, and efficient logistics management, respectively. Track Topic" [ref=f359e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mach-industries-Qa8wDeDu
+                      - generic [ref=f359e630]:
+                        - generic [ref=f359e631]:
+                          - generic [ref=f359e633]: Mach industries
+                          - generic [ref=f359e636]:
+                            - generic [ref=f359e637]:
+                              - generic [ref=f359e638]: 40.5K
+                              - generic [ref=f359e639]: Volume
+                            - generic [ref=f359e640]:
+                              - generic [ref=f359e641]: +5500%
+                              - generic [ref=f359e642]: Growth
+                        - generic [ref=f359e646]:
+                          - generic [ref=f359e647]: Mach Industries encompasses various companies, including a machine shop, an aerospace company, and a logistics service, each operating in distinct sectors. The machine shop in Houston, TX, specializes in precision machining, the aerospace company in Huntington Beach, CA, focuses on aerospace innovations, and the logistics service in Austin, TX, provides comprehensive logistics solutions. These companies cater to industries requiring specialized manufacturing, aerospace advancements, and efficient logistics management, respectively.
+                          - generic [ref=f359e651]: Track Topic
+                  - link "Enterprise ai 9.9K Volume +5400% Growth Enterprise AI leverages artificial intelligence, machine learning, natural language processing, and predictive analytics to drive business goals and decisions across various industries. It provides value by automating complex processes, enhancing decision-making, and improving operational efficiency, differentiating itself through its ability to handle large-scale data and deliver actionable insights. The primary beneficiaries of Enterprise AI are large organizations and enterprises across sectors such as finance, manufacturing, retail, technology, and the public sector. Track Topic" [ref=f359e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-ai
+                    - link "Enterprise ai 9.9K Volume +5400% Growth Enterprise AI leverages artificial intelligence, machine learning, natural language processing, and predictive analytics to drive business goals and decisions across various industries. It provides value by automating complex processes, enhancing decision-making, and improving operational efficiency, differentiating itself through its ability to handle large-scale data and deliver actionable insights. The primary beneficiaries of Enterprise AI are large organizations and enterprises across sectors such as finance, manufacturing, retail, technology, and the public sector. Track Topic" [ref=f359e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-ai
+                      - generic [ref=f359e655]:
+                        - generic [ref=f359e656]:
+                          - generic [ref=f359e658]: Enterprise ai
+                          - generic [ref=f359e661]:
+                            - generic [ref=f359e662]:
+                              - generic [ref=f359e663]: 9.9K
+                              - generic [ref=f359e664]: Volume
+                            - generic [ref=f359e665]:
+                              - generic [ref=f359e666]: +5400%
+                              - generic [ref=f359e667]: Growth
+                        - generic [ref=f359e671]:
+                          - generic [ref=f359e672]: Enterprise AI leverages artificial intelligence, machine learning, natural language processing, and predictive analytics to drive business goals and decisions across various industries. It provides value by automating complex processes, enhancing decision-making, and improving operational efficiency, differentiating itself through its ability to handle large-scale data and deliver actionable insights. The primary beneficiaries of Enterprise AI are large organizations and enterprises across sectors such as finance, manufacturing, retail, technology, and the public sector.
+                          - generic [ref=f359e676]: Track Topic
+                  - link "Goodbuy Gear 33.1K Volume +5200% Growth Online children's consignment store created by parents for parents, offering a managed marketplace for buying and selling quality-used baby and kid products. Goodbuy Gear differentiates itself by providing a safe and sustainable platform, ensuring the quality and safety of items through a managed process. The service primarily targets parents looking for affordable, high-quality children's items while promoting sustainability. Track Topic" [ref=f359e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/goodbuy-gear
+                    - link "Goodbuy Gear 33.1K Volume +5200% Growth Online children's consignment store created by parents for parents, offering a managed marketplace for buying and selling quality-used baby and kid products. Goodbuy Gear differentiates itself by providing a safe and sustainable platform, ensuring the quality and safety of items through a managed process. The service primarily targets parents looking for affordable, high-quality children's items while promoting sustainability. Track Topic" [ref=f359e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/goodbuy-gear
+                      - generic [ref=f359e680]:
+                        - generic [ref=f359e681]:
+                          - generic [ref=f359e683]: Goodbuy Gear
+                          - generic [ref=f359e686]:
+                            - generic [ref=f359e687]:
+                              - generic [ref=f359e688]: 33.1K
+                              - generic [ref=f359e689]: Volume
+                            - generic [ref=f359e690]:
+                              - generic [ref=f359e691]: +5200%
+                              - generic [ref=f359e692]: Growth
+                        - generic [ref=f359e696]:
+                          - generic [ref=f359e697]: Online children's consignment store created by parents for parents, offering a managed marketplace for buying and selling quality-used baby and kid products. Goodbuy Gear differentiates itself by providing a safe and sustainable platform, ensuring the quality and safety of items through a managed process. The service primarily targets parents looking for affordable, high-quality children's items while promoting sustainability.
+                          - generic [ref=f359e701]: Track Topic
+                  - link "Carbon accounting software 1K Volume +5100% Growth Software designed to help organizations measure, manage, and report their greenhouse gas emissions and carbon footprints. It is crucial for complying with environmental regulations, enhancing consumer trust, and promoting sustainability, often including features for data collection, emissions calculation, and reporting. This software is primarily targeted at businesses and organizations committed to reducing their environmental impact and adhering to regulatory requirements. Track Topic" [ref=f359e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/carbon-accounting-software
+                    - link "Carbon accounting software 1K Volume +5100% Growth Software designed to help organizations measure, manage, and report their greenhouse gas emissions and carbon footprints. It is crucial for complying with environmental regulations, enhancing consumer trust, and promoting sustainability, often including features for data collection, emissions calculation, and reporting. This software is primarily targeted at businesses and organizations committed to reducing their environmental impact and adhering to regulatory requirements. Track Topic" [ref=f359e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/carbon-accounting-software
+                      - generic [ref=f359e705]:
+                        - generic [ref=f359e706]:
+                          - generic [ref=f359e708]: Carbon accounting software
+                          - generic [ref=f359e711]:
+                            - generic [ref=f359e712]:
+                              - generic [ref=f359e713]: 1K
+                              - generic [ref=f359e714]: Volume
+                            - generic [ref=f359e715]:
+                              - generic [ref=f359e716]: +5100%
+                              - generic [ref=f359e717]: Growth
+                        - generic [ref=f359e721]:
+                          - generic [ref=f359e722]: Software designed to help organizations measure, manage, and report their greenhouse gas emissions and carbon footprints. It is crucial for complying with environmental regulations, enhancing consumer trust, and promoting sustainability, often including features for data collection, emissions calculation, and reporting. This software is primarily targeted at businesses and organizations committed to reducing their environmental impact and adhering to regulatory requirements.
+                          - generic [ref=f359e726]: Track Topic
+                  - link "Novisto 1.9K Volume +5100% Growth All-in-one sustainability management platform designed to help companies streamline data collection, improve data quality, benchmark performance, and communicate more effectively with both internal and external stakeholders. Novisto differentiates itself by offering comprehensive tools for sustainability reporting, data management, and performance benchmarking, which are essential for companies aiming to meet regulatory requirements and enhance their sustainability initiatives. The platform is primarily targeted at businesses and organizations seeking to improve their sustainability practices and reporting capabilities. Track Topic" [ref=f359e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/novisto
+                    - link "Novisto 1.9K Volume +5100% Growth All-in-one sustainability management platform designed to help companies streamline data collection, improve data quality, benchmark performance, and communicate more effectively with both internal and external stakeholders. Novisto differentiates itself by offering comprehensive tools for sustainability reporting, data management, and performance benchmarking, which are essential for companies aiming to meet regulatory requirements and enhance their sustainability initiatives. The platform is primarily targeted at businesses and organizations seeking to improve their sustainability practices and reporting capabilities. Track Topic" [ref=f359e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/novisto
+                      - generic [ref=f359e730]:
+                        - generic [ref=f359e731]:
+                          - generic [ref=f359e733]: Novisto
+                          - generic [ref=f359e736]:
+                            - generic [ref=f359e737]:
+                              - generic [ref=f359e738]: 1.9K
+                              - generic [ref=f359e739]: Volume
+                            - generic [ref=f359e740]:
+                              - generic [ref=f359e741]: +5100%
+                              - generic [ref=f359e742]: Growth
+                        - generic [ref=f359e746]:
+                          - generic [ref=f359e747]: All-in-one sustainability management platform designed to help companies streamline data collection, improve data quality, benchmark performance, and communicate more effectively with both internal and external stakeholders. Novisto differentiates itself by offering comprehensive tools for sustainability reporting, data management, and performance benchmarking, which are essential for companies aiming to meet regulatory requirements and enhance their sustainability initiatives. The platform is primarily targeted at businesses and organizations seeking to improve their sustainability practices and reporting capabilities.
+                          - generic [ref=f359e751]: Track Topic
+                  - link "Nzero 880 Volume +5100% Growth Climate accountability company that provides advanced sustainability technology to help organizations measure, report, and reduce their carbon emissions. Nzero differentiates itself by offering accurate, actionable, 24/7 data to bring emissions into focus and assist organizations in achieving their net zero carbon goals. The primary target demographic includes businesses and organizations committed to sustainability and reducing their carbon footprint. Track Topic" [ref=f359e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nzero
+                    - link "Nzero 880 Volume +5100% Growth Climate accountability company that provides advanced sustainability technology to help organizations measure, report, and reduce their carbon emissions. Nzero differentiates itself by offering accurate, actionable, 24/7 data to bring emissions into focus and assist organizations in achieving their net zero carbon goals. The primary target demographic includes businesses and organizations committed to sustainability and reducing their carbon footprint. Track Topic" [ref=f359e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nzero
+                      - generic [ref=f359e755]:
+                        - generic [ref=f359e756]:
+                          - generic [ref=f359e758]: Nzero
+                          - generic [ref=f359e761]:
+                            - generic [ref=f359e762]:
+                              - generic [ref=f359e763]: "880"
+                              - generic [ref=f359e764]: Volume
+                            - generic [ref=f359e765]:
+                              - generic [ref=f359e766]: +5100%
+                              - generic [ref=f359e767]: Growth
+                        - generic [ref=f359e771]:
+                          - generic [ref=f359e772]: Climate accountability company that provides advanced sustainability technology to help organizations measure, report, and reduce their carbon emissions. Nzero differentiates itself by offering accurate, actionable, 24/7 data to bring emissions into focus and assist organizations in achieving their net zero carbon goals. The primary target demographic includes businesses and organizations committed to sustainability and reducing their carbon footprint.
+                          - generic [ref=f359e776]: Track Topic
+                  - link "Spendflo 2.4K Volume +5000% Growth Spendflo is a company that assists fast-growing businesses in procuring, managing, and saving on their SaaS (Software as a Service) expenditures. It differentiates itself by offering a guaranteed return on investment (ROI) and aims to empower modern finance leaders by reinventing the way businesses buy and manage SaaS. Spendflo primarily targets finance leaders and businesses looking to optimize their SaaS spending and improve financial efficiency. Track Topic" [ref=f359e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spendflo
+                    - link "Spendflo 2.4K Volume +5000% Growth Spendflo is a company that assists fast-growing businesses in procuring, managing, and saving on their SaaS (Software as a Service) expenditures. It differentiates itself by offering a guaranteed return on investment (ROI) and aims to empower modern finance leaders by reinventing the way businesses buy and manage SaaS. Spendflo primarily targets finance leaders and businesses looking to optimize their SaaS spending and improve financial efficiency. Track Topic" [ref=f359e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spendflo
+                      - generic [ref=f359e780]:
+                        - generic [ref=f359e781]:
+                          - generic [ref=f359e783]: Spendflo
+                          - generic [ref=f359e786]:
+                            - generic [ref=f359e787]:
+                              - generic [ref=f359e788]: 2.4K
+                              - generic [ref=f359e789]: Volume
+                            - generic [ref=f359e790]:
+                              - generic [ref=f359e791]: +5000%
+                              - generic [ref=f359e792]: Growth
+                        - generic [ref=f359e796]:
+                          - generic [ref=f359e797]: Spendflo is a company that assists fast-growing businesses in procuring, managing, and saving on their SaaS (Software as a Service) expenditures. It differentiates itself by offering a guaranteed return on investment (ROI) and aims to empower modern finance leaders by reinventing the way businesses buy and manage SaaS. Spendflo primarily targets finance leaders and businesses looking to optimize their SaaS spending and improve financial efficiency.
+                          - generic [ref=f359e801]: Track Topic
+                  - link "Ai analytics 4.4K Volume +4900% Growth AI analytics involves the use of artificial intelligence techniques and algorithms to automate data analysis processes, interpret data, and generate insights. By leveraging machine learning, natural language processing, and other AI technologies, it enhances the efficiency and effectiveness of data analysis. This approach is beneficial for industries such as business intelligence, healthcare, finance, and marketing, aiming to improve decision-making and operational efficiency. Track Topic" [ref=f359e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-analytics
+                    - link "Ai analytics 4.4K Volume +4900% Growth AI analytics involves the use of artificial intelligence techniques and algorithms to automate data analysis processes, interpret data, and generate insights. By leveraging machine learning, natural language processing, and other AI technologies, it enhances the efficiency and effectiveness of data analysis. This approach is beneficial for industries such as business intelligence, healthcare, finance, and marketing, aiming to improve decision-making and operational efficiency. Track Topic" [ref=f359e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-analytics
+                      - generic [ref=f359e805]:
+                        - generic [ref=f359e806]:
+                          - generic [ref=f359e808]: Ai analytics
+                          - generic [ref=f359e811]:
+                            - generic [ref=f359e812]:
+                              - generic [ref=f359e813]: 4.4K
+                              - generic [ref=f359e814]: Volume
+                            - generic [ref=f359e815]:
+                              - generic [ref=f359e816]: +4900%
+                              - generic [ref=f359e817]: Growth
+                        - generic [ref=f359e821]:
+                          - generic [ref=f359e822]: AI analytics involves the use of artificial intelligence techniques and algorithms to automate data analysis processes, interpret data, and generate insights. By leveraging machine learning, natural language processing, and other AI technologies, it enhances the efficiency and effectiveness of data analysis. This approach is beneficial for industries such as business intelligence, healthcare, finance, and marketing, aiming to improve decision-making and operational efficiency.
+                          - generic [ref=f359e826]: Track Topic
+                  - link "Radius recycling 27.1K Volume +4900% Growth A company engaged in steel manufacturing and scrap metal recycling, previously known as Schnitzer Steel Industries, Inc., and headquartered in Portland, Oregon. It is recognized for its commitment to sustainable recycling practices, which differentiates it from competitors in the industry. The company primarily serves industries and businesses seeking environmentally responsible recycling solutions and steel products. Track Topic" [ref=f359e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/radius-recycling-QwivBpFe
+                    - link "Radius recycling 27.1K Volume +4900% Growth A company engaged in steel manufacturing and scrap metal recycling, previously known as Schnitzer Steel Industries, Inc., and headquartered in Portland, Oregon. It is recognized for its commitment to sustainable recycling practices, which differentiates it from competitors in the industry. The company primarily serves industries and businesses seeking environmentally responsible recycling solutions and steel products. Track Topic" [ref=f359e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/radius-recycling-QwivBpFe
+                      - generic [ref=f359e830]:
+                        - generic [ref=f359e831]:
+                          - generic [ref=f359e833]: Radius recycling
+                          - generic [ref=f359e836]:
+                            - generic [ref=f359e837]:
+                              - generic [ref=f359e838]: 27.1K
+                              - generic [ref=f359e839]: Volume
+                            - generic [ref=f359e840]:
+                              - generic [ref=f359e841]: +4900%
+                              - generic [ref=f359e842]: Growth
+                        - generic [ref=f359e846]:
+                          - generic [ref=f359e847]: A company engaged in steel manufacturing and scrap metal recycling, previously known as Schnitzer Steel Industries, Inc., and headquartered in Portland, Oregon. It is recognized for its commitment to sustainable recycling practices, which differentiates it from competitors in the industry. The company primarily serves industries and businesses seeking environmentally responsible recycling solutions and steel products.
+                          - generic [ref=f359e851]: Track Topic
+                  - link "Cloudeagle 880 Volume +4800% Growth Software company that integrates SaaS management and procurement services into a single intelligent platform. The platform offers visibility into applications, login and feature-level usage data, customizable workflows, a renewal calendar, and automated license provisioning and deprovisioning, aiming to save customers 10-30% on software spend through skilled negotiators and platform intelligence. Cloudeagle primarily targets businesses looking to optimize their software expenditures and streamline SaaS management processes. Track Topic" [ref=f359e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloudeagle
+                    - link "Cloudeagle 880 Volume +4800% Growth Software company that integrates SaaS management and procurement services into a single intelligent platform. The platform offers visibility into applications, login and feature-level usage data, customizable workflows, a renewal calendar, and automated license provisioning and deprovisioning, aiming to save customers 10-30% on software spend through skilled negotiators and platform intelligence. Cloudeagle primarily targets businesses looking to optimize their software expenditures and streamline SaaS management processes. Track Topic" [ref=f359e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloudeagle
+                      - generic [ref=f359e855]:
+                        - generic [ref=f359e856]:
+                          - generic [ref=f359e858]: Cloudeagle
+                          - generic [ref=f359e861]:
+                            - generic [ref=f359e862]:
+                              - generic [ref=f359e863]: "880"
+                              - generic [ref=f359e864]: Volume
+                            - generic [ref=f359e865]:
+                              - generic [ref=f359e866]: +4800%
+                              - generic [ref=f359e867]: Growth
+                        - generic [ref=f359e871]:
+                          - generic [ref=f359e872]: Software company that integrates SaaS management and procurement services into a single intelligent platform. The platform offers visibility into applications, login and feature-level usage data, customizable workflows, a renewal calendar, and automated license provisioning and deprovisioning, aiming to save customers 10-30% on software spend through skilled negotiators and platform intelligence. Cloudeagle primarily targets businesses looking to optimize their software expenditures and streamline SaaS management processes.
+                          - generic [ref=f359e876]: Track Topic
+                  - link "Construction job costing software 50 Volume +4800% Growth Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency. Track Topic" [ref=f359e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/construction-job-costing-software
+                    - link "Construction job costing software 50 Volume +4800% Growth Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency. Track Topic" [ref=f359e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/construction-job-costing-software
+                      - generic [ref=f359e880]:
+                        - generic [ref=f359e881]:
+                          - generic [ref=f359e883]: Construction job costing software
+                          - generic [ref=f359e886]:
+                            - generic [ref=f359e887]:
+                              - generic [ref=f359e888]: "50"
+                              - generic [ref=f359e889]: Volume
+                            - generic [ref=f359e890]:
+                              - generic [ref=f359e891]: +4800%
+                              - generic [ref=f359e892]: Growth
+                        - generic [ref=f359e896]:
+                          - generic [ref=f359e897]: Software designed to help construction companies manage and track project costs, including labor, materials, equipment, and subcontractor expenses. It offers features like cost tracking, budgeting, reporting, integration with other systems, time management, change order management, and invoicing, differentiating itself by providing comprehensive financial oversight and project management capabilities. This software is primarily targeted at construction firms seeking to enhance their financial management and operational efficiency.
+                          - generic [ref=f359e901]: Track Topic
+                  - link "Supply Chain Digital Twin 320 Volume +4800% Growth A detailed simulation model of an actual supply chain that uses real-time data and snapshots to forecast supply chain dynamics. This technology allows analysts to understand the behavior of the supply chain, predict abnormal situations, and develop action plans accordingly, providing a comprehensive view of supply chain operations. Supply Chain Digital Twins are particularly beneficial for supply chain managers and analysts seeking to optimize efficiency, reduce risks, and improve decision-making processes. Track Topic" [ref=f359e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/supply-chain-digital-twin
+                    - link "Supply Chain Digital Twin 320 Volume +4800% Growth A detailed simulation model of an actual supply chain that uses real-time data and snapshots to forecast supply chain dynamics. This technology allows analysts to understand the behavior of the supply chain, predict abnormal situations, and develop action plans accordingly, providing a comprehensive view of supply chain operations. Supply Chain Digital Twins are particularly beneficial for supply chain managers and analysts seeking to optimize efficiency, reduce risks, and improve decision-making processes. Track Topic" [ref=f359e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/supply-chain-digital-twin
+                      - generic [ref=f359e905]:
+                        - generic [ref=f359e906]:
+                          - generic [ref=f359e908]: Supply Chain Digital Twin
+                          - generic [ref=f359e911]:
+                            - generic [ref=f359e912]:
+                              - generic [ref=f359e913]: "320"
+                              - generic [ref=f359e914]: Volume
+                            - generic [ref=f359e915]:
+                              - generic [ref=f359e916]: +4800%
+                              - generic [ref=f359e917]: Growth
+                        - generic [ref=f359e921]:
+                          - generic [ref=f359e922]: A detailed simulation model of an actual supply chain that uses real-time data and snapshots to forecast supply chain dynamics. This technology allows analysts to understand the behavior of the supply chain, predict abnormal situations, and develop action plans accordingly, providing a comprehensive view of supply chain operations. Supply Chain Digital Twins are particularly beneficial for supply chain managers and analysts seeking to optimize efficiency, reduce risks, and improve decision-making processes.
+                          - generic [ref=f359e926]: Track Topic
+                  - link "Uniuni 246K Volume +4600% Growth Logistics service company based in Richmond, British Columbia, Canada, specializing in last-mile delivery. Uniuni enhances the delivery landscape in Canada by partnering with several international logistics companies and handling tens of thousands of parcels daily, ensuring safe delivery from businesses to customers' doors. The company primarily serves e-commerce businesses and consumers looking for reliable and efficient parcel delivery services. Track Topic" [ref=f359e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/uniuni
+                    - link "Uniuni 246K Volume +4600% Growth Logistics service company based in Richmond, British Columbia, Canada, specializing in last-mile delivery. Uniuni enhances the delivery landscape in Canada by partnering with several international logistics companies and handling tens of thousands of parcels daily, ensuring safe delivery from businesses to customers' doors. The company primarily serves e-commerce businesses and consumers looking for reliable and efficient parcel delivery services. Track Topic" [ref=f359e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/uniuni
+                      - generic [ref=f359e930]:
+                        - generic [ref=f359e931]:
+                          - generic [ref=f359e933]: Uniuni
+                          - generic [ref=f359e936]:
+                            - generic [ref=f359e937]:
+                              - generic [ref=f359e938]: 246K
+                              - generic [ref=f359e939]: Volume
+                            - generic [ref=f359e940]:
+                              - generic [ref=f359e941]: +4600%
+                              - generic [ref=f359e942]: Growth
+                        - generic [ref=f359e946]:
+                          - generic [ref=f359e947]: Logistics service company based in Richmond, British Columbia, Canada, specializing in last-mile delivery. Uniuni enhances the delivery landscape in Canada by partnering with several international logistics companies and handling tens of thousands of parcels daily, ensuring safe delivery from businesses to customers' doors. The company primarily serves e-commerce businesses and consumers looking for reliable and efficient parcel delivery services.
+                          - generic [ref=f359e951]: Track Topic
+                  - link "Voyage Foods 1.6K Volume +4400% Growth A company that combines analytical chemistry, sensory, flavor science, and data analytics to innovate with natural materials. Voyage Foods differentiates itself by developing unique food products such as nut-free spreads, cocoa-free chocolate, and bean-free coffee, leveraging the expertise of talented food scientists and CPG experts. The company's offerings are particularly beneficial for individuals with food allergies or dietary restrictions seeking alternative food options. Track Topic" [ref=f359e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/voyage-foods
+                    - link "Voyage Foods 1.6K Volume +4400% Growth A company that combines analytical chemistry, sensory, flavor science, and data analytics to innovate with natural materials. Voyage Foods differentiates itself by developing unique food products such as nut-free spreads, cocoa-free chocolate, and bean-free coffee, leveraging the expertise of talented food scientists and CPG experts. The company's offerings are particularly beneficial for individuals with food allergies or dietary restrictions seeking alternative food options. Track Topic" [ref=f359e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/voyage-foods
+                      - generic [ref=f359e955]:
+                        - generic [ref=f359e956]:
+                          - generic [ref=f359e958]: Voyage Foods
+                          - generic [ref=f359e961]:
+                            - generic [ref=f359e962]:
+                              - generic [ref=f359e963]: 1.6K
+                              - generic [ref=f359e964]: Volume
+                            - generic [ref=f359e965]:
+                              - generic [ref=f359e966]: +4400%
+                              - generic [ref=f359e967]: Growth
+                        - generic [ref=f359e971]:
+                          - generic [ref=f359e972]: A company that combines analytical chemistry, sensory, flavor science, and data analytics to innovate with natural materials. Voyage Foods differentiates itself by developing unique food products such as nut-free spreads, cocoa-free chocolate, and bean-free coffee, leveraging the expertise of talented food scientists and CPG experts. The company's offerings are particularly beneficial for individuals with food allergies or dietary restrictions seeking alternative food options.
+                          - generic [ref=f359e976]: Track Topic
+                  - link "Agricultural marketplace 8.1K Volume +4300% Growth The agricultural marketplace involves the economic activities associated with the production, trade, and valuation of agricultural products. It includes the gross production and trade values of various crops such as cereals, fruits, vegetables, and oil crops, as well as livestock products, providing a comprehensive overview of the agricultural sector's economic impact. This marketplace is essential for farmers, traders, and policymakers who are engaged in the agricultural industry and its related economic activities. Track Topic" [ref=f359e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/agricultural-marketplace
+                    - link "Agricultural marketplace 8.1K Volume +4300% Growth The agricultural marketplace involves the economic activities associated with the production, trade, and valuation of agricultural products. It includes the gross production and trade values of various crops such as cereals, fruits, vegetables, and oil crops, as well as livestock products, providing a comprehensive overview of the agricultural sector's economic impact. This marketplace is essential for farmers, traders, and policymakers who are engaged in the agricultural industry and its related economic activities. Track Topic" [ref=f359e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/agricultural-marketplace
+                      - generic [ref=f359e980]:
+                        - generic [ref=f359e981]:
+                          - generic [ref=f359e983]: Agricultural marketplace
+                          - generic [ref=f359e986]:
+                            - generic [ref=f359e987]:
+                              - generic [ref=f359e988]: 8.1K
+                              - generic [ref=f359e989]: Volume
+                            - generic [ref=f359e990]:
+                              - generic [ref=f359e991]: +4300%
+                              - generic [ref=f359e992]: Growth
+                        - generic [ref=f359e996]:
+                          - generic [ref=f359e997]: The agricultural marketplace involves the economic activities associated with the production, trade, and valuation of agricultural products. It includes the gross production and trade values of various crops such as cereals, fruits, vegetables, and oil crops, as well as livestock products, providing a comprehensive overview of the agricultural sector's economic impact. This marketplace is essential for farmers, traders, and policymakers who are engaged in the agricultural industry and its related economic activities.
+                          - generic [ref=f359e1001]: Track Topic
+                - generic [ref=f359e1003]:
+                  - generic [ref=f359e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f359e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-topics-by-growth?page=2
+                  - link "3" [ref=f359e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-topics-by-growth?page=3
+                  - link [ref=f359e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-topics-by-growth?page=2
+                    - img [ref=f359e1008]
+              - contentinfo [ref=f359e1010]:
+                - paragraph [ref=f359e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f358e39]:
+          - list "유용한 링크" [ref=f358e41]:
+            - listitem [ref=f358e42]:
+              - link "쿠키 설정" [ref=f358e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f358e44]:
+              - link "법률 정보" [ref=f358e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f358e46]:
+              - link "문의하기" [ref=f358e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f358e48] [cursor=pointer]
+        - contentinfo [ref=f358e53]:
+          - generic [ref=f358e54]:
+            - generic [ref=f358e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f358e56]
+              - paragraph [ref=f358e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f358e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f358e59]:
+              - generic [ref=f358e60]:
+                - paragraph [ref=f358e61]: Semrush
+                - list [ref=f358e62]:
+                  - listitem [ref=f358e63]:
+                    - link "Semrush One" [ref=f358e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f358e65]:
+                    - link "기능" [ref=f358e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f358e67]:
+                    - link "가격" [ref=f358e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f358e69]:
+                    - link "Semrush 비교" [ref=f358e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f358e71]:
+                    - link "성공사례" [ref=f358e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f358e73]:
+                    - link "통계 자료 및 수치" [ref=f358e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f358e75]:
+                    - link "제휴 프로그램" [ref=f358e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f358e77]:
+                - paragraph [ref=f358e78]: 추가 도구
+                - list [ref=f358e79]:
+                  - listitem [ref=f358e80]:
+                    - link "엔터프라이즈 SEO" [ref=f358e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f358e82]:
+                    - link "엔터프라이즈 AIO" [ref=f358e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f358e84]:
+                    - link "엔터프라이즈 SI" [ref=f358e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f358e86]:
+                    - link "Insights24" [ref=f358e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f358e88]:
+                    - link "Mfour" [ref=f358e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f358e90]:
+                    - link "App Center" [ref=f358e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f358e92]:
+                    - link "상위 웹사이트" [ref=f358e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f358e94]:
+                    - link "무료 도구" [ref=f358e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f358e96]:
+                    - link "Sensor" [ref=f358e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f358e98]:
+                - paragraph [ref=f358e99]: 회사
+                - list [ref=f358e100]:
+                  - listitem [ref=f358e101]:
+                    - link "회사 정보" [ref=f358e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f358e103]:
+                    - link "뉴스" [ref=f358e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f358e105]:
+                    - link "지원 가능 직무" [ref=f358e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f358e107]:
+                    - link "파트너" [ref=f358e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f358e109]:
+                    - link "Semrush Select" [ref=f358e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f358e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f358e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f358e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f358e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f358e115]:
+                    - link "문의하기" [ref=f358e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f358e117]:
+                - generic [ref=f358e118]:
+                  - paragraph [ref=f358e119]: 지원
+                  - list [ref=f358e120]:
+                    - listitem [ref=f358e121]:
+                      - link "지식 베이스" [ref=f358e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f358e123]:
+                      - link "아카데미" [ref=f358e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f358e125]:
+                      - link "Semrush API" [ref=f358e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f358e127]:
+                  - paragraph [ref=f358e128]: 업계 뉴스
+                  - list [ref=f358e129]:
+                    - listitem [ref=f358e130]:
+                      - link "Semrush 블로그" [ref=f358e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f358e132]:
+                      - link "웨비나" [ref=f358e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f358e134]:
+                      - link "앰배서더 프로그램" [ref=f358e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f358e136]:
+              - list [ref=f358e137]:
+                - listitem [ref=f358e138]:
+                  - link "Semrush linkedin" [ref=f358e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f358e140]:
+                  - link "Semrush instagram" [ref=f358e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f358e142]:
+                  - link "Semrush tiktok" [ref=f358e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f358e144]:
+                  - link "Semrush youtube" [ref=f358e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f358e146]:
+                  - link "Semrush facebook" [ref=f358e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f358e148]:
+                  - link "Semrush twitter" [ref=f358e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f358e150]:
+                - link "Adobe" [ref=f358e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f358e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f358e154]:
+              - listitem [ref=f358e155]:
+                - link "개인정보처리방침" [ref=f358e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f358e157]:
+                - link "서비스 약관" [ref=f358e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f358e159]:
+                - link "쿠키 설정" [ref=f358e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f358e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f358e164]:
+    
+  - button "Open Intercom Messenger" [ref=f358e165] [cursor=pointer]:
+    - img [ref=f358e167]
+    - generic:
+      - img

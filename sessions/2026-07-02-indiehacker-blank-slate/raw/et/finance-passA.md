@@ -1,0 +1,813 @@
+- generic [active] [ref=f220e1]:
+  - generic [ref=f220e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f220e4]
+    - generic [ref=f220e5]:
+      - main [ref=f220e6]:
+        - generic [ref=f220e8]:
+          - generic [ref=f220e10]:
+            - generic [ref=f220e11]:
+              - link "Go to Semrush home" [ref=f220e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f220e13]
+              - navigation [ref=f220e15]:
+                - link "My apps" [ref=f220e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f220e18]: My apps
+                - link "Store" [ref=f220e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f220e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f220e22]:
+              - link "Exploding Topics" [ref=f220e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f220e25]: Exploding Topics
+            - generic [ref=f220e26]:
+              - link "User manual" [ref=f220e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f220e28]:
+                  - img
+                  - generic [ref=f220e29]: User manual
+              - button "Send feedback" [ref=f220e30] [cursor=pointer]:
+                - generic [ref=f220e31]:
+                  - img
+                  - generic [ref=f220e32]: Send feedback
+              - button "Open the app settings menu" [ref=f220e33] [cursor=pointer]:
+                - img [ref=f220e35]
+          - iframe [ref=f220e38]:
+            - generic [ref=f221e81]:
+              - generic [ref=f221e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f221e83]:
+                  - link [ref=f221e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f221e85]
+                  - link "Dashboard" [ref=f221e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f221e105]
+                    - generic [ref=f221e109]: Dashboard
+                  - link "Trend Tracking" [ref=f221e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f221e112]
+                    - generic [ref=f221e120]: Trend Tracking
+                  - link "Trends Database" [ref=f221e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f221e123]
+                    - generic [ref=f221e128]: Trends Database
+                    - img [ref=f221e129]
+                  - link "TikTok Insights BETA" [ref=f221e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f221e133]
+                    - generic [ref=f221e137]: TikTok Insights
+                    - generic [ref=f221e138]: BETA
+                  - link "Trend Analysis" [ref=f221e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f221e141]
+                    - generic [ref=f221e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f221e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f221e148]
+                    - generic [ref=f221e151]: Trending Startups
+                  - link "Trending Products" [ref=f221e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f221e154]
+                    - generic [ref=f221e161]: Trending Products
+                  - link "Meta Trends" [ref=f221e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f221e164]
+                    - generic [ref=f221e168]: Meta Trends
+                  - link "Reports Library" [ref=f221e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f221e171]
+                    - generic [ref=f221e178]: Reports Library
+                  - link "API Access" [ref=f221e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f221e181]
+                    - generic [ref=f221e185]: API Access
+              - generic [ref=f221e186]:
+                - generic [ref=f221e187]:
+                  - link "Database" [ref=f221e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f221e189]: /
+                  - generic [ref=f221e190]: Finance
+                - generic [ref=f221e191]:
+                  - generic [ref=f221e192]: Finance Topics
+                  - button "Export Trend Data to CSV" [ref=f221e194] [cursor=pointer]:
+                    - img [ref=f221e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f221e199]:
+                  - generic [ref=f221e200]:
+                    - generic [ref=f221e201]: Sort By
+                    - generic [ref=f221e206] [cursor=pointer]:
+                      - generic [ref=f221e207]: Highest Volume
+                      - img [ref=f221e208]
+                  - generic [ref=f221e210]:
+                    - generic [ref=f221e211]: Timeframe
+                    - generic [ref=f221e216] [cursor=pointer]:
+                      - generic [ref=f221e217]: 5 years
+                      - img [ref=f221e218]
+                  - generic [ref=f221e220]:
+                    - generic [ref=f221e221]: Growth
+                    - generic [ref=f221e226] [cursor=pointer]:
+                      - generic [ref=f221e227]: exploding
+                      - img [ref=f221e228]
+                  - generic [ref=f221e230]:
+                    - generic [ref=f221e231]: Type
+                    - generic [ref=f221e236] [cursor=pointer]:
+                      - generic [ref=f221e237]: brands
+                      - img [ref=f221e238]
+                  - generic [ref=f221e240]:
+                    - generic [ref=f221e241]: Volatility
+                    - generic [ref=f221e246] [cursor=pointer]:
+                      - generic [ref=f221e247]: Volatile + Stable
+                      - img [ref=f221e248]
+                - generic [ref=f221e251]:
+                  - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f221e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stake
+                    - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f221e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stake
+                      - generic [ref=f221e255]:
+                        - generic [ref=f221e256]:
+                          - generic [ref=f221e258]: Stake
+                          - generic [ref=f221e261]:
+                            - generic [ref=f221e262]:
+                              - generic [ref=f221e263]: 7.48M
+                              - generic [ref=f221e264]: Volume
+                            - generic [ref=f221e265]:
+                              - generic [ref=f221e266]: +208%
+                              - generic [ref=f221e267]: Growth
+                        - generic [ref=f221e271]:
+                          - generic [ref=f221e272]: Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios.
+                          - generic [ref=f221e276]: Track Topic
+                  - link "Revolut 2.74M Volume +333% Growth Financial technology company offering a range of banking services through a mobile app, including currency exchange, peer-to-peer payments, and budgeting tools. It differentiates itself by providing a more efficient and cost-effective alternative to traditional banking, with features like real-time spending notifications and fee-free global spending. The primary target demographic includes tech-savvy individuals and frequent travelers seeking convenient and affordable financial services. Track Topic" [ref=f221e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/revolut
+                    - link "Revolut 2.74M Volume +333% Growth Financial technology company offering a range of banking services through a mobile app, including currency exchange, peer-to-peer payments, and budgeting tools. It differentiates itself by providing a more efficient and cost-effective alternative to traditional banking, with features like real-time spending notifications and fee-free global spending. The primary target demographic includes tech-savvy individuals and frequent travelers seeking convenient and affordable financial services. Track Topic" [ref=f221e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/revolut
+                      - generic [ref=f221e280]:
+                        - generic [ref=f221e281]:
+                          - generic [ref=f221e283]: Revolut
+                          - generic [ref=f221e286]:
+                            - generic [ref=f221e287]:
+                              - generic [ref=f221e288]: 2.74M
+                              - generic [ref=f221e289]: Volume
+                            - generic [ref=f221e290]:
+                              - generic [ref=f221e291]: +333%
+                              - generic [ref=f221e292]: Growth
+                        - generic [ref=f221e296]:
+                          - generic [ref=f221e297]: Financial technology company offering a range of banking services through a mobile app, including currency exchange, peer-to-peer payments, and budgeting tools. It differentiates itself by providing a more efficient and cost-effective alternative to traditional banking, with features like real-time spending notifications and fee-free global spending. The primary target demographic includes tech-savvy individuals and frequent travelers seeking convenient and affordable financial services.
+                          - generic [ref=f221e301]: Track Topic
+                  - link "Stripe, Inc. 2.74M Volume +171% Growth Technology company that builds economic infrastructure for the internet, enabling businesses to accept payments and manage their operations online. Stripe differentiates itself by offering a comprehensive suite of payment APIs that support various online business models, including subscription services, on-demand marketplaces, e-commerce stores, and crowdfunding platforms. The primary users of Stripe's services are businesses of all sizes, from startups to large public companies, seeking efficient and scalable payment processing solutions. Track Topic" [ref=f221e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stripe-inc
+                    - link "Stripe, Inc. 2.74M Volume +171% Growth Technology company that builds economic infrastructure for the internet, enabling businesses to accept payments and manage their operations online. Stripe differentiates itself by offering a comprehensive suite of payment APIs that support various online business models, including subscription services, on-demand marketplaces, e-commerce stores, and crowdfunding platforms. The primary users of Stripe's services are businesses of all sizes, from startups to large public companies, seeking efficient and scalable payment processing solutions. Track Topic" [ref=f221e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stripe-inc
+                      - generic [ref=f221e305]:
+                        - generic [ref=f221e306]:
+                          - generic [ref=f221e308]: Stripe, Inc.
+                          - generic [ref=f221e311]:
+                            - generic [ref=f221e312]:
+                              - generic [ref=f221e313]: 2.74M
+                              - generic [ref=f221e314]: Volume
+                            - generic [ref=f221e315]:
+                              - generic [ref=f221e316]: +171%
+                              - generic [ref=f221e317]: Growth
+                        - generic [ref=f221e321]:
+                          - generic [ref=f221e322]: Technology company that builds economic infrastructure for the internet, enabling businesses to accept payments and manage their operations online. Stripe differentiates itself by offering a comprehensive suite of payment APIs that support various online business models, including subscription services, on-demand marketplaces, e-commerce stores, and crowdfunding platforms. The primary users of Stripe's services are businesses of all sizes, from startups to large public companies, seeking efficient and scalable payment processing solutions.
+                          - generic [ref=f221e326]: Track Topic
+                  - link "Trade Republic 1M Volume +975% Growth Financial technology company based in Germany that holds a banking license and is supervised by the Bundesbank and BaFin. The company aims to democratize access to capital markets by offering low-fee investment services, banking services, and interest on cash balances, differentiating itself with features like unlimited free ATM withdrawals worldwide. Trade Republic primarily targets individuals looking for accessible and cost-effective ways to invest and manage their finances. Track Topic" [ref=f221e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/trade-republic
+                    - link "Trade Republic 1M Volume +975% Growth Financial technology company based in Germany that holds a banking license and is supervised by the Bundesbank and BaFin. The company aims to democratize access to capital markets by offering low-fee investment services, banking services, and interest on cash balances, differentiating itself with features like unlimited free ATM withdrawals worldwide. Trade Republic primarily targets individuals looking for accessible and cost-effective ways to invest and manage their finances. Track Topic" [ref=f221e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/trade-republic
+                      - generic [ref=f221e330]:
+                        - generic [ref=f221e331]:
+                          - generic [ref=f221e333]: Trade Republic
+                          - generic [ref=f221e336]:
+                            - generic [ref=f221e337]:
+                              - generic [ref=f221e338]: 1M
+                              - generic [ref=f221e339]: Volume
+                            - generic [ref=f221e340]:
+                              - generic [ref=f221e341]: +975%
+                              - generic [ref=f221e342]: Growth
+                        - generic [ref=f221e346]:
+                          - generic [ref=f221e347]: Financial technology company based in Germany that holds a banking license and is supervised by the Bundesbank and BaFin. The company aims to democratize access to capital markets by offering low-fee investment services, banking services, and interest on cash balances, differentiating itself with features like unlimited free ATM withdrawals worldwide. Trade Republic primarily targets individuals looking for accessible and cost-effective ways to invest and manage their finances.
+                          - generic [ref=f221e351]: Track Topic
+                  - link "Wealthsimple 1M Volume +300% Growth Canadian online investment management service offering automated investing, savings accounts, commission-free trading, cryptocurrency trading, and tax filing services. It aims to make investing accessible and straightforward for everyone, with a focus on low fees and user-friendly interfaces, differentiating itself through its comprehensive range of financial services and ease of use. Wealthsimple primarily targets individuals seeking a simplified, low-cost approach to managing their investments and financial activities. Track Topic" [ref=f221e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wealthsimple
+                    - link "Wealthsimple 1M Volume +300% Growth Canadian online investment management service offering automated investing, savings accounts, commission-free trading, cryptocurrency trading, and tax filing services. It aims to make investing accessible and straightforward for everyone, with a focus on low fees and user-friendly interfaces, differentiating itself through its comprehensive range of financial services and ease of use. Wealthsimple primarily targets individuals seeking a simplified, low-cost approach to managing their investments and financial activities. Track Topic" [ref=f221e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wealthsimple
+                      - generic [ref=f221e355]:
+                        - generic [ref=f221e356]:
+                          - generic [ref=f221e358]: Wealthsimple
+                          - generic [ref=f221e361]:
+                            - generic [ref=f221e362]:
+                              - generic [ref=f221e363]: 1M
+                              - generic [ref=f221e364]: Volume
+                            - generic [ref=f221e365]:
+                              - generic [ref=f221e366]: +300%
+                              - generic [ref=f221e367]: Growth
+                        - generic [ref=f221e371]:
+                          - generic [ref=f221e372]: Canadian online investment management service offering automated investing, savings accounts, commission-free trading, cryptocurrency trading, and tax filing services. It aims to make investing accessible and straightforward for everyone, with a focus on low fees and user-friendly interfaces, differentiating itself through its comprehensive range of financial services and ease of use. Wealthsimple primarily targets individuals seeking a simplified, low-cost approach to managing their investments and financial activities.
+                          - generic [ref=f221e376]: Track Topic
+                  - link "Zelle 1M Volume +56% Growth Payment service that enables users to transfer money directly from their banking app using an email address or U.S. mobile phone number. It offers a convenient and fast way to send money to friends, family, or trusted individuals with a U.S. bank account, differentiating itself by integrating directly with many major banks' mobile apps. Zelle is primarily targeted at individuals seeking a quick and secure method for peer-to-peer money transfers within the United States. Track Topic" [ref=f221e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zelle-1
+                    - link "Zelle 1M Volume +56% Growth Payment service that enables users to transfer money directly from their banking app using an email address or U.S. mobile phone number. It offers a convenient and fast way to send money to friends, family, or trusted individuals with a U.S. bank account, differentiating itself by integrating directly with many major banks' mobile apps. Zelle is primarily targeted at individuals seeking a quick and secure method for peer-to-peer money transfers within the United States. Track Topic" [ref=f221e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zelle-1
+                      - generic [ref=f221e380]:
+                        - generic [ref=f221e381]:
+                          - generic [ref=f221e383]: Zelle
+                          - generic [ref=f221e386]:
+                            - generic [ref=f221e387]:
+                              - generic [ref=f221e388]: 1M
+                              - generic [ref=f221e389]: Volume
+                            - generic [ref=f221e390]:
+                              - generic [ref=f221e391]: +56%
+                              - generic [ref=f221e392]: Growth
+                        - generic [ref=f221e396]:
+                          - generic [ref=f221e397]: Payment service that enables users to transfer money directly from their banking app using an email address or U.S. mobile phone number. It offers a convenient and fast way to send money to friends, family, or trusted individuals with a U.S. bank account, differentiating itself by integrating directly with many major banks' mobile apps. Zelle is primarily targeted at individuals seeking a quick and secure method for peer-to-peer money transfers within the United States.
+                          - generic [ref=f221e401]: Track Topic
+                  - link "Rippling 673K Volume +586% Growth Company that provides a platform for managing human resources (HR), information technology (IT), and finance operations. It offers a unified system that helps businesses automate and streamline various administrative tasks such as payroll, benefits, employee onboarding, and device management, differentiating itself by integrating with a wide range of third-party applications. The platform is primarily targeted at businesses looking to manage their workforce and IT infrastructure from a single interface. Track Topic" [ref=f221e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rippling-1
+                    - link "Rippling 673K Volume +586% Growth Company that provides a platform for managing human resources (HR), information technology (IT), and finance operations. It offers a unified system that helps businesses automate and streamline various administrative tasks such as payroll, benefits, employee onboarding, and device management, differentiating itself by integrating with a wide range of third-party applications. The platform is primarily targeted at businesses looking to manage their workforce and IT infrastructure from a single interface. Track Topic" [ref=f221e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rippling-1
+                      - generic [ref=f221e405]:
+                        - generic [ref=f221e406]:
+                          - generic [ref=f221e408]: Rippling
+                          - generic [ref=f221e411]:
+                            - generic [ref=f221e412]:
+                              - generic [ref=f221e413]: 673K
+                              - generic [ref=f221e414]: Volume
+                            - generic [ref=f221e415]:
+                              - generic [ref=f221e416]: +586%
+                              - generic [ref=f221e417]: Growth
+                        - generic [ref=f221e421]:
+                          - generic [ref=f221e422]: Company that provides a platform for managing human resources (HR), information technology (IT), and finance operations. It offers a unified system that helps businesses automate and streamline various administrative tasks such as payroll, benefits, employee onboarding, and device management, differentiating itself by integrating with a wide range of third-party applications. The platform is primarily targeted at businesses looking to manage their workforce and IT infrastructure from a single interface.
+                          - generic [ref=f221e426]: Track Topic
+                  - link "Lemonade 550K Volume +47% Growth Lemonade is a popular beverage made from lemon juice, water, and sugar, known for its refreshing taste and high vitamin C content. It is often enjoyed as a cooling drink during hot weather and can be found in various forms, including homemade, store-bought, and flavored variations. Lemonade is widely consumed by people of all ages seeking a refreshing and hydrating beverage. Track Topic" [ref=f221e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lemonade-1
+                    - link "Lemonade 550K Volume +47% Growth Lemonade is a popular beverage made from lemon juice, water, and sugar, known for its refreshing taste and high vitamin C content. It is often enjoyed as a cooling drink during hot weather and can be found in various forms, including homemade, store-bought, and flavored variations. Lemonade is widely consumed by people of all ages seeking a refreshing and hydrating beverage. Track Topic" [ref=f221e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lemonade-1
+                      - generic [ref=f221e430]:
+                        - generic [ref=f221e431]:
+                          - generic [ref=f221e433]: Lemonade
+                          - generic [ref=f221e436]:
+                            - generic [ref=f221e437]:
+                              - generic [ref=f221e438]: 550K
+                              - generic [ref=f221e439]: Volume
+                            - generic [ref=f221e440]:
+                              - generic [ref=f221e441]: +47%
+                              - generic [ref=f221e442]: Growth
+                        - generic [ref=f221e446]:
+                          - generic [ref=f221e447]: Lemonade is a popular beverage made from lemon juice, water, and sugar, known for its refreshing taste and high vitamin C content. It is often enjoyed as a cooling drink during hot weather and can be found in various forms, including homemade, store-bought, and flavored variations. Lemonade is widely consumed by people of all ages seeking a refreshing and hydrating beverage.
+                          - generic [ref=f221e451]: Track Topic
+                  - link "upi 550K Volume +96% Growth Unified Payments Interface (UPI) is a real-time payment system developed by the National Payments Corporation of India (NPCI) that facilitates inter-bank transactions. It allows users to link multiple bank accounts to a single mobile application, enabling seamless fund routing, merchant payments, and peer-to-peer collect requests. UPI is primarily targeted at individuals and businesses in India seeking a convenient and secure method for instant money transfers and payments. Track Topic" [ref=f221e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/upi
+                    - link "upi 550K Volume +96% Growth Unified Payments Interface (UPI) is a real-time payment system developed by the National Payments Corporation of India (NPCI) that facilitates inter-bank transactions. It allows users to link multiple bank accounts to a single mobile application, enabling seamless fund routing, merchant payments, and peer-to-peer collect requests. UPI is primarily targeted at individuals and businesses in India seeking a convenient and secure method for instant money transfers and payments. Track Topic" [ref=f221e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/upi
+                      - generic [ref=f221e455]:
+                        - generic [ref=f221e456]:
+                          - generic [ref=f221e458]: upi
+                          - generic [ref=f221e461]:
+                            - generic [ref=f221e462]:
+                              - generic [ref=f221e463]: 550K
+                              - generic [ref=f221e464]: Volume
+                            - generic [ref=f221e465]:
+                              - generic [ref=f221e466]: +96%
+                              - generic [ref=f221e467]: Growth
+                        - generic [ref=f221e471]:
+                          - generic [ref=f221e472]: Unified Payments Interface (UPI) is a real-time payment system developed by the National Payments Corporation of India (NPCI) that facilitates inter-bank transactions. It allows users to link multiple bank accounts to a single mobile application, enabling seamless fund routing, merchant payments, and peer-to-peer collect requests. UPI is primarily targeted at individuals and businesses in India seeking a convenient and secure method for instant money transfers and payments.
+                          - generic [ref=f221e476]: Track Topic
+                  - link "Qonto 450K Volume +221% Growth Qonto is a financial technology company that provides online banking services for small and medium-sized businesses and freelancers. It differentiates itself by offering a user-friendly platform with features such as expense management, invoicing, and multi-user access, aiming to simplify financial operations for its clients. Qonto primarily targets entrepreneurs, startups, and SMEs in France, Germany, Italy, and Spain. Track Topic" [ref=f221e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/qonto
+                    - link "Qonto 450K Volume +221% Growth Qonto is a financial technology company that provides online banking services for small and medium-sized businesses and freelancers. It differentiates itself by offering a user-friendly platform with features such as expense management, invoicing, and multi-user access, aiming to simplify financial operations for its clients. Qonto primarily targets entrepreneurs, startups, and SMEs in France, Germany, Italy, and Spain. Track Topic" [ref=f221e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/qonto
+                      - generic [ref=f221e480]:
+                        - generic [ref=f221e481]:
+                          - generic [ref=f221e483]: Qonto
+                          - generic [ref=f221e486]:
+                            - generic [ref=f221e487]:
+                              - generic [ref=f221e488]: 450K
+                              - generic [ref=f221e489]: Volume
+                            - generic [ref=f221e490]:
+                              - generic [ref=f221e491]: +221%
+                              - generic [ref=f221e492]: Growth
+                        - generic [ref=f221e496]:
+                          - generic [ref=f221e497]: Qonto is a financial technology company that provides online banking services for small and medium-sized businesses and freelancers. It differentiates itself by offering a user-friendly platform with features such as expense management, invoicing, and multi-user access, aiming to simplify financial operations for its clients. Qonto primarily targets entrepreneurs, startups, and SMEs in France, Germany, Italy, and Spain.
+                          - generic [ref=f221e501]: Track Topic
+                  - link "tradovate 450K Volume +2400% Growth Modern, cloud-based futures trading platform registered as a futures commission merchant with the NFA. It offers unlimited, commission-free trading for a flat price, eliminating per-trade commissions, platform licensing fees, order routing fees, and mobile app fees, making it a cost-effective and efficient trading solution. Tradovate primarily targets active futures traders seeking to minimize trading costs and maximize efficiency. Track Topic" [ref=f221e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tradovate
+                    - link "tradovate 450K Volume +2400% Growth Modern, cloud-based futures trading platform registered as a futures commission merchant with the NFA. It offers unlimited, commission-free trading for a flat price, eliminating per-trade commissions, platform licensing fees, order routing fees, and mobile app fees, making it a cost-effective and efficient trading solution. Tradovate primarily targets active futures traders seeking to minimize trading costs and maximize efficiency. Track Topic" [ref=f221e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tradovate
+                      - generic [ref=f221e505]:
+                        - generic [ref=f221e506]:
+                          - generic [ref=f221e508]: tradovate
+                          - generic [ref=f221e511]:
+                            - generic [ref=f221e512]:
+                              - generic [ref=f221e513]: 450K
+                              - generic [ref=f221e514]: Volume
+                            - generic [ref=f221e515]:
+                              - generic [ref=f221e516]: +2400%
+                              - generic [ref=f221e517]: Growth
+                        - generic [ref=f221e521]:
+                          - generic [ref=f221e522]: Modern, cloud-based futures trading platform registered as a futures commission merchant with the NFA. It offers unlimited, commission-free trading for a flat price, eliminating per-trade commissions, platform licensing fees, order routing fees, and mobile app fees, making it a cost-effective and efficient trading solution. Tradovate primarily targets active futures traders seeking to minimize trading costs and maximize efficiency.
+                          - generic [ref=f221e526]: Track Topic
+                  - link "Hugo Insurance 368K Volume +7300% Growth Insurance company focused on making car insurance accessible to a wide range of customers. Hugo Insurance differentiates itself by offering budget-friendly options for full coverage and emphasizing quick and easy access to proof of insurance. The target demographic includes individuals seeking affordable and convenient car insurance solutions. Track Topic" [ref=f221e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hugo-insurance
+                    - link "Hugo Insurance 368K Volume +7300% Growth Insurance company focused on making car insurance accessible to a wide range of customers. Hugo Insurance differentiates itself by offering budget-friendly options for full coverage and emphasizing quick and easy access to proof of insurance. The target demographic includes individuals seeking affordable and convenient car insurance solutions. Track Topic" [ref=f221e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hugo-insurance
+                      - generic [ref=f221e530]:
+                        - generic [ref=f221e531]:
+                          - generic [ref=f221e533]: Hugo Insurance
+                          - generic [ref=f221e536]:
+                            - generic [ref=f221e537]:
+                              - generic [ref=f221e538]: 368K
+                              - generic [ref=f221e539]: Volume
+                            - generic [ref=f221e540]:
+                              - generic [ref=f221e541]: +7300%
+                              - generic [ref=f221e542]: Growth
+                        - generic [ref=f221e546]:
+                          - generic [ref=f221e547]: Insurance company focused on making car insurance accessible to a wide range of customers. Hugo Insurance differentiates itself by offering budget-friendly options for full coverage and emphasizing quick and easy access to proof of insurance. The target demographic includes individuals seeking affordable and convenient car insurance solutions.
+                          - generic [ref=f221e551]: Track Topic
+                  - link "monday.com 301K Volume +250% Growth Cloud-based work operating system (Work OS) platform designed to help teams and organizations manage their work, projects, and workflows more efficiently. It offers a range of features including task management, project tracking, collaboration tools, and integrations with other software applications, differentiating itself with its user-friendly interface and customizable workflows. The platform is primarily targeted at businesses and teams of all sizes seeking to enhance productivity and streamline their project management processes. Track Topic" [ref=f221e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mondaycom
+                    - link "monday.com 301K Volume +250% Growth Cloud-based work operating system (Work OS) platform designed to help teams and organizations manage their work, projects, and workflows more efficiently. It offers a range of features including task management, project tracking, collaboration tools, and integrations with other software applications, differentiating itself with its user-friendly interface and customizable workflows. The platform is primarily targeted at businesses and teams of all sizes seeking to enhance productivity and streamline their project management processes. Track Topic" [ref=f221e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mondaycom
+                      - generic [ref=f221e555]:
+                        - generic [ref=f221e556]:
+                          - generic [ref=f221e558]: monday.com
+                          - generic [ref=f221e561]:
+                            - generic [ref=f221e562]:
+                              - generic [ref=f221e563]: 301K
+                              - generic [ref=f221e564]: Volume
+                            - generic [ref=f221e565]:
+                              - generic [ref=f221e566]: +250%
+                              - generic [ref=f221e567]: Growth
+                        - generic [ref=f221e571]:
+                          - generic [ref=f221e572]: Cloud-based work operating system (Work OS) platform designed to help teams and organizations manage their work, projects, and workflows more efficiently. It offers a range of features including task management, project tracking, collaboration tools, and integrations with other software applications, differentiating itself with its user-friendly interface and customizable workflows. The platform is primarily targeted at businesses and teams of all sizes seeking to enhance productivity and streamline their project management processes.
+                          - generic [ref=f221e576]: Track Topic
+                  - link "Paymenow 246K Volume +1567% Growth Paymenow is a South African fintech platform offering Earned Wage Access (EWA) and financial wellness tools to employees through employer partnerships. It differentiates itself by providing early access to earned wages without interest, integrating financial education, savings features, and wellness support, all at no cost to employers. Paymenow primarily serves low- to middle-income workers in Africa, aiming to reduce reliance on high-interest loans and improve financial stability Track Topic" [ref=f221e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/paymenow-85PFYbeG
+                    - link "Paymenow 246K Volume +1567% Growth Paymenow is a South African fintech platform offering Earned Wage Access (EWA) and financial wellness tools to employees through employer partnerships. It differentiates itself by providing early access to earned wages without interest, integrating financial education, savings features, and wellness support, all at no cost to employers. Paymenow primarily serves low- to middle-income workers in Africa, aiming to reduce reliance on high-interest loans and improve financial stability Track Topic" [ref=f221e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/paymenow-85PFYbeG
+                      - generic [ref=f221e580]:
+                        - generic [ref=f221e581]:
+                          - generic [ref=f221e583]: Paymenow
+                          - generic [ref=f221e586]:
+                            - generic [ref=f221e587]:
+                              - generic [ref=f221e588]: 246K
+                              - generic [ref=f221e589]: Volume
+                            - generic [ref=f221e590]:
+                              - generic [ref=f221e591]: +1567%
+                              - generic [ref=f221e592]: Growth
+                        - generic [ref=f221e596]:
+                          - generic [ref=f221e597]: Paymenow is a South African fintech platform offering Earned Wage Access (EWA) and financial wellness tools to employees through employer partnerships. It differentiates itself by providing early access to earned wages without interest, integrating financial education, savings features, and wellness support, all at no cost to employers. Paymenow primarily serves low- to middle-income workers in Africa, aiming to reduce reliance on high-interest loans and improve financial stability
+                          - generic [ref=f221e601]: Track Topic
+                  - link "Rocket Money 246K Volume +525% Growth Budgeting and finance management app designed to help users track their expenses and manage their finances. The free version provides basic budgeting functions such as expense tracking, while the paid version offers advanced features like custom budget categories, automated savings, and tracking of credit reports and net worth. Rocket Money is particularly useful for individuals seeking better control over their financial management. Track Topic" [ref=f221e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rocket-money
+                    - link "Rocket Money 246K Volume +525% Growth Budgeting and finance management app designed to help users track their expenses and manage their finances. The free version provides basic budgeting functions such as expense tracking, while the paid version offers advanced features like custom budget categories, automated savings, and tracking of credit reports and net worth. Rocket Money is particularly useful for individuals seeking better control over their financial management. Track Topic" [ref=f221e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rocket-money
+                      - generic [ref=f221e605]:
+                        - generic [ref=f221e606]:
+                          - generic [ref=f221e608]: Rocket Money
+                          - generic [ref=f221e611]:
+                            - generic [ref=f221e612]:
+                              - generic [ref=f221e613]: 246K
+                              - generic [ref=f221e614]: Volume
+                            - generic [ref=f221e615]:
+                              - generic [ref=f221e616]: +525%
+                              - generic [ref=f221e617]: Growth
+                        - generic [ref=f221e621]:
+                          - generic [ref=f221e622]: Budgeting and finance management app designed to help users track their expenses and manage their finances. The free version provides basic budgeting functions such as expense tracking, while the paid version offers advanced features like custom budget categories, automated savings, and tracking of credit reports and net worth. Rocket Money is particularly useful for individuals seeking better control over their financial management.
+                          - generic [ref=f221e626]: Track Topic
+                  - link "msci 246K Volume +282% Growth Investment research firm providing stock indexes, portfolio risk and performance analytics, and governance tools. MSCI differentiates itself by offering comprehensive and globally recognized indexes and analytics that help institutional investors and hedge funds make informed investment decisions. The primary users of MSCI's services are institutional investors, hedge funds, and asset managers seeking reliable data and insights for their investment strategies. Track Topic" [ref=f221e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/msci
+                    - link "msci 246K Volume +282% Growth Investment research firm providing stock indexes, portfolio risk and performance analytics, and governance tools. MSCI differentiates itself by offering comprehensive and globally recognized indexes and analytics that help institutional investors and hedge funds make informed investment decisions. The primary users of MSCI's services are institutional investors, hedge funds, and asset managers seeking reliable data and insights for their investment strategies. Track Topic" [ref=f221e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/msci
+                      - generic [ref=f221e630]:
+                        - generic [ref=f221e631]:
+                          - generic [ref=f221e633]: msci
+                          - generic [ref=f221e636]:
+                            - generic [ref=f221e637]:
+                              - generic [ref=f221e638]: 246K
+                              - generic [ref=f221e639]: Volume
+                            - generic [ref=f221e640]:
+                              - generic [ref=f221e641]: +282%
+                              - generic [ref=f221e642]: Growth
+                        - generic [ref=f221e646]:
+                          - generic [ref=f221e647]: Investment research firm providing stock indexes, portfolio risk and performance analytics, and governance tools. MSCI differentiates itself by offering comprehensive and globally recognized indexes and analytics that help institutional investors and hedge funds make informed investment decisions. The primary users of MSCI's services are institutional investors, hedge funds, and asset managers seeking reliable data and insights for their investment strategies.
+                          - generic [ref=f221e651]: Track Topic
+                  - link "ryzen 246K Volume +94% Growth Brand of central processing units (CPUs) and accelerated processing units (APUs) designed and marketed by Advanced Micro Devices (AMD). Known for their high performance, multi-core capabilities, and competitive pricing, Ryzen processors offer a strong alternative to Intel's offerings in the CPU market. They are primarily targeted at gamers, content creators, and professionals seeking powerful and cost-effective computing solutions. Track Topic" [ref=f221e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ryzen
+                    - link "ryzen 246K Volume +94% Growth Brand of central processing units (CPUs) and accelerated processing units (APUs) designed and marketed by Advanced Micro Devices (AMD). Known for their high performance, multi-core capabilities, and competitive pricing, Ryzen processors offer a strong alternative to Intel's offerings in the CPU market. They are primarily targeted at gamers, content creators, and professionals seeking powerful and cost-effective computing solutions. Track Topic" [ref=f221e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ryzen
+                      - generic [ref=f221e655]:
+                        - generic [ref=f221e656]:
+                          - generic [ref=f221e658]: ryzen
+                          - generic [ref=f221e661]:
+                            - generic [ref=f221e662]:
+                              - generic [ref=f221e663]: 246K
+                              - generic [ref=f221e664]: Volume
+                            - generic [ref=f221e665]:
+                              - generic [ref=f221e666]: +94%
+                              - generic [ref=f221e667]: Growth
+                        - generic [ref=f221e671]:
+                          - generic [ref=f221e672]: Brand of central processing units (CPUs) and accelerated processing units (APUs) designed and marketed by Advanced Micro Devices (AMD). Known for their high performance, multi-core capabilities, and competitive pricing, Ryzen processors offer a strong alternative to Intel's offerings in the CPU market. They are primarily targeted at gamers, content creators, and professionals seeking powerful and cost-effective computing solutions.
+                          - generic [ref=f221e676]: Track Topic
+                  - link "Airwallex 201K Volume +1300% Growth Multinational financial technology company offering a range of financial services and software as a service (SaaS). Founded in 2015 in Melbourne, Australia, it provides digital payment solutions for both personal and business purposes, including accepting payments, moving money, and simplifying financial operations. Airwallex primarily targets businesses and individuals seeking efficient and streamlined financial services on a global scale. Track Topic" [ref=f221e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/airwallex
+                    - link "Airwallex 201K Volume +1300% Growth Multinational financial technology company offering a range of financial services and software as a service (SaaS). Founded in 2015 in Melbourne, Australia, it provides digital payment solutions for both personal and business purposes, including accepting payments, moving money, and simplifying financial operations. Airwallex primarily targets businesses and individuals seeking efficient and streamlined financial services on a global scale. Track Topic" [ref=f221e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/airwallex
+                      - generic [ref=f221e680]:
+                        - generic [ref=f221e681]:
+                          - generic [ref=f221e683]: Airwallex
+                          - generic [ref=f221e686]:
+                            - generic [ref=f221e687]:
+                              - generic [ref=f221e688]: 201K
+                              - generic [ref=f221e689]: Volume
+                            - generic [ref=f221e690]:
+                              - generic [ref=f221e691]: +1300%
+                              - generic [ref=f221e692]: Growth
+                        - generic [ref=f221e696]:
+                          - generic [ref=f221e697]: Multinational financial technology company offering a range of financial services and software as a service (SaaS). Founded in 2015 in Melbourne, Australia, it provides digital payment solutions for both personal and business purposes, including accepting payments, moving money, and simplifying financial operations. Airwallex primarily targets businesses and individuals seeking efficient and streamlined financial services on a global scale.
+                          - generic [ref=f221e701]: Track Topic
+                  - link "Betterment 201K Volume +112% Growth Financial advisory company that provides digital investment, retirement, and cash management services. It offers a high-yield cash account with no fees, up to $2 million in FDIC insurance through its program banks, and unlimited withdrawals, differentiating itself by offering a comprehensive suite of financial tools and services. Betterment primarily targets individuals seeking efficient and automated financial management solutions for their savings and investments. Track Topic" [ref=f221e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/betterment-1
+                    - link "Betterment 201K Volume +112% Growth Financial advisory company that provides digital investment, retirement, and cash management services. It offers a high-yield cash account with no fees, up to $2 million in FDIC insurance through its program banks, and unlimited withdrawals, differentiating itself by offering a comprehensive suite of financial tools and services. Betterment primarily targets individuals seeking efficient and automated financial management solutions for their savings and investments. Track Topic" [ref=f221e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/betterment-1
+                      - generic [ref=f221e705]:
+                        - generic [ref=f221e706]:
+                          - generic [ref=f221e708]: Betterment
+                          - generic [ref=f221e711]:
+                            - generic [ref=f221e712]:
+                              - generic [ref=f221e713]: 201K
+                              - generic [ref=f221e714]: Volume
+                            - generic [ref=f221e715]:
+                              - generic [ref=f221e716]: +112%
+                              - generic [ref=f221e717]: Growth
+                        - generic [ref=f221e721]:
+                          - generic [ref=f221e722]: Financial advisory company that provides digital investment, retirement, and cash management services. It offers a high-yield cash account with no fees, up to $2 million in FDIC insurance through its program banks, and unlimited withdrawals, differentiating itself by offering a comprehensive suite of financial tools and services. Betterment primarily targets individuals seeking efficient and automated financial management solutions for their savings and investments.
+                          - generic [ref=f221e726]: Track Topic
+                  - link "FamPay 201K Volume +335% Growth Payment platform designed for teenagers, enabling them to make online and offline payments using a specialized card. It offers a secure and convenient way for parents to send money to their kids, helping teenagers manage their finances responsibly. FamPay primarily targets teenagers and their parents, aiming to provide financial independence and education to young users. Track Topic" [ref=f221e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fampay
+                    - link "FamPay 201K Volume +335% Growth Payment platform designed for teenagers, enabling them to make online and offline payments using a specialized card. It offers a secure and convenient way for parents to send money to their kids, helping teenagers manage their finances responsibly. FamPay primarily targets teenagers and their parents, aiming to provide financial independence and education to young users. Track Topic" [ref=f221e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fampay
+                      - generic [ref=f221e730]:
+                        - generic [ref=f221e731]:
+                          - generic [ref=f221e733]: FamPay
+                          - generic [ref=f221e736]:
+                            - generic [ref=f221e737]:
+                              - generic [ref=f221e738]: 201K
+                              - generic [ref=f221e739]: Volume
+                            - generic [ref=f221e740]:
+                              - generic [ref=f221e741]: +335%
+                              - generic [ref=f221e742]: Growth
+                        - generic [ref=f221e746]:
+                          - generic [ref=f221e747]: Payment platform designed for teenagers, enabling them to make online and offline payments using a specialized card. It offers a secure and convenient way for parents to send money to their kids, helping teenagers manage their finances responsibly. FamPay primarily targets teenagers and their parents, aiming to provide financial independence and education to young users.
+                          - generic [ref=f221e751]: Track Topic
+                  - link "Adyen 165K Volume +263% Growth A leading financial technology company that provides comprehensive payment solutions. Adyen differentiates itself by offering a unified platform that supports various payment methods and currencies, ensuring seamless transactions for businesses worldwide. The company's services are primarily targeted at large enterprises and online merchants seeking efficient and scalable payment processing solutions. Track Topic" [ref=f221e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/adyen
+                    - link "Adyen 165K Volume +263% Growth A leading financial technology company that provides comprehensive payment solutions. Adyen differentiates itself by offering a unified platform that supports various payment methods and currencies, ensuring seamless transactions for businesses worldwide. The company's services are primarily targeted at large enterprises and online merchants seeking efficient and scalable payment processing solutions. Track Topic" [ref=f221e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/adyen
+                      - generic [ref=f221e755]:
+                        - generic [ref=f221e756]:
+                          - generic [ref=f221e758]: Adyen
+                          - generic [ref=f221e761]:
+                            - generic [ref=f221e762]:
+                              - generic [ref=f221e763]: 165K
+                              - generic [ref=f221e764]: Volume
+                            - generic [ref=f221e765]:
+                              - generic [ref=f221e766]: +263%
+                              - generic [ref=f221e767]: Growth
+                        - generic [ref=f221e771]:
+                          - generic [ref=f221e772]: A leading financial technology company that provides comprehensive payment solutions. Adyen differentiates itself by offering a unified platform that supports various payment methods and currencies, ensuring seamless transactions for businesses worldwide. The company's services are primarily targeted at large enterprises and online merchants seeking efficient and scalable payment processing solutions.
+                          - generic [ref=f221e776]: Track Topic
+                  - link "Moniepoint 165K Volume +800% Growth Moniepoint is a Nigerian fintech company that offers an all-in-one financial ecosystem, providing businesses and individuals with services such as payments, banking, credit, and business management tools. Founded in 2015 by Tosin Eniolorunda and Felix Ike, Moniepoint has become Nigeria's largest merchant acquirer, processing over $17 billion monthly and powering most of the country's Point of Sale (POS) transactions. The company primarily serves small and medium-sized enterprises (SMEs) and individual consumers in Nigeria and aims to expand its reach across Africa. Track Topic" [ref=f221e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/moniepoint
+                    - link "Moniepoint 165K Volume +800% Growth Moniepoint is a Nigerian fintech company that offers an all-in-one financial ecosystem, providing businesses and individuals with services such as payments, banking, credit, and business management tools. Founded in 2015 by Tosin Eniolorunda and Felix Ike, Moniepoint has become Nigeria's largest merchant acquirer, processing over $17 billion monthly and powering most of the country's Point of Sale (POS) transactions. The company primarily serves small and medium-sized enterprises (SMEs) and individual consumers in Nigeria and aims to expand its reach across Africa. Track Topic" [ref=f221e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/moniepoint
+                      - generic [ref=f221e780]:
+                        - generic [ref=f221e781]:
+                          - generic [ref=f221e783]: Moniepoint
+                          - generic [ref=f221e786]:
+                            - generic [ref=f221e787]:
+                              - generic [ref=f221e788]: 165K
+                              - generic [ref=f221e789]: Volume
+                            - generic [ref=f221e790]:
+                              - generic [ref=f221e791]: +800%
+                              - generic [ref=f221e792]: Growth
+                        - generic [ref=f221e796]:
+                          - generic [ref=f221e797]: Moniepoint is a Nigerian fintech company that offers an all-in-one financial ecosystem, providing businesses and individuals with services such as payments, banking, credit, and business management tools. Founded in 2015 by Tosin Eniolorunda and Felix Ike, Moniepoint has become Nigeria's largest merchant acquirer, processing over $17 billion monthly and powering most of the country's Point of Sale (POS) transactions. The company primarily serves small and medium-sized enterprises (SMEs) and individual consumers in Nigeria and aims to expand its reach across Africa.
+                          - generic [ref=f221e801]: Track Topic
+                  - link "Pledge 165K Volume +72% Growth A solemn promise or commitment, often used in various contexts such as the Pledge of Allegiance in the United States, which is a vow of loyalty to the nation. The term can also refer to a brand of cleaning products known for its furniture polish and surface cleaners, providing effective cleaning solutions for households. The target demographic varies depending on the context, ranging from citizens participating in national pledges to consumers seeking reliable cleaning products. Track Topic" [ref=f221e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pledge
+                    - link "Pledge 165K Volume +72% Growth A solemn promise or commitment, often used in various contexts such as the Pledge of Allegiance in the United States, which is a vow of loyalty to the nation. The term can also refer to a brand of cleaning products known for its furniture polish and surface cleaners, providing effective cleaning solutions for households. The target demographic varies depending on the context, ranging from citizens participating in national pledges to consumers seeking reliable cleaning products. Track Topic" [ref=f221e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pledge
+                      - generic [ref=f221e805]:
+                        - generic [ref=f221e806]:
+                          - generic [ref=f221e808]: Pledge
+                          - generic [ref=f221e811]:
+                            - generic [ref=f221e812]:
+                              - generic [ref=f221e813]: 165K
+                              - generic [ref=f221e814]: Volume
+                            - generic [ref=f221e815]:
+                              - generic [ref=f221e816]: +72%
+                              - generic [ref=f221e817]: Growth
+                        - generic [ref=f221e821]:
+                          - generic [ref=f221e822]: A solemn promise or commitment, often used in various contexts such as the Pledge of Allegiance in the United States, which is a vow of loyalty to the nation. The term can also refer to a brand of cleaning products known for its furniture polish and surface cleaners, providing effective cleaning solutions for households. The target demographic varies depending on the context, ranging from citizens participating in national pledges to consumers seeking reliable cleaning products.
+                          - generic [ref=f221e826]: Track Topic
+                  - link "blip 165K Volume +119% Growth Software application designed for time tracking, allowing users to clock in and out, and keeping accurate records of hours, breaks, and overtime for various work routines. Blip differentiates itself by providing a user-friendly interface and robust reporting features that help businesses manage employee time efficiently and ensure compliance with labor regulations. The primary users of Blip are businesses and organizations seeking to streamline their time management processes and improve workforce productivity. Track Topic" [ref=f221e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blip
+                    - link "blip 165K Volume +119% Growth Software application designed for time tracking, allowing users to clock in and out, and keeping accurate records of hours, breaks, and overtime for various work routines. Blip differentiates itself by providing a user-friendly interface and robust reporting features that help businesses manage employee time efficiently and ensure compliance with labor regulations. The primary users of Blip are businesses and organizations seeking to streamline their time management processes and improve workforce productivity. Track Topic" [ref=f221e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blip
+                      - generic [ref=f221e830]:
+                        - generic [ref=f221e831]:
+                          - generic [ref=f221e833]: blip
+                          - generic [ref=f221e836]:
+                            - generic [ref=f221e837]:
+                              - generic [ref=f221e838]: 165K
+                              - generic [ref=f221e839]: Volume
+                            - generic [ref=f221e840]:
+                              - generic [ref=f221e841]: +119%
+                              - generic [ref=f221e842]: Growth
+                        - generic [ref=f221e846]:
+                          - generic [ref=f221e847]: Software application designed for time tracking, allowing users to clock in and out, and keeping accurate records of hours, breaks, and overtime for various work routines. Blip differentiates itself by providing a user-friendly interface and robust reporting features that help businesses manage employee time efficiently and ensure compliance with labor regulations. The primary users of Blip are businesses and organizations seeking to streamline their time management processes and improve workforce productivity.
+                          - generic [ref=f221e851]: Track Topic
+                  - link "InfinitePay 135K Volume +240% Growth Financial technology company that specializes in connecting consumers, products, and services within a unified platform. InfinitePay offers solutions such as free business accounts, payment terminals with low transaction fees, and billing management tools, aiming to simplify and streamline financial transactions for users. The primary target demographic includes small to medium-sized businesses seeking efficient and cost-effective payment processing solutions. Track Topic" [ref=f221e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/infinitepay
+                    - link "InfinitePay 135K Volume +240% Growth Financial technology company that specializes in connecting consumers, products, and services within a unified platform. InfinitePay offers solutions such as free business accounts, payment terminals with low transaction fees, and billing management tools, aiming to simplify and streamline financial transactions for users. The primary target demographic includes small to medium-sized businesses seeking efficient and cost-effective payment processing solutions. Track Topic" [ref=f221e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/infinitepay
+                      - generic [ref=f221e855]:
+                        - generic [ref=f221e856]:
+                          - generic [ref=f221e858]: InfinitePay
+                          - generic [ref=f221e861]:
+                            - generic [ref=f221e862]:
+                              - generic [ref=f221e863]: 135K
+                              - generic [ref=f221e864]: Volume
+                            - generic [ref=f221e865]:
+                              - generic [ref=f221e866]: +240%
+                              - generic [ref=f221e867]: Growth
+                        - generic [ref=f221e871]:
+                          - generic [ref=f221e872]: Financial technology company that specializes in connecting consumers, products, and services within a unified platform. InfinitePay offers solutions such as free business accounts, payment terminals with low transaction fees, and billing management tools, aiming to simplify and streamline financial transactions for users. The primary target demographic includes small to medium-sized businesses seeking efficient and cost-effective payment processing solutions.
+                          - generic [ref=f221e876]: Track Topic
+                  - link "Moneybox 135K Volume +200% Growth A company that develops mobile software for consumer finance and asset management. Moneybox's applications enable users to open and manage investment accounts, offering features such as round-up savings and diversified investment options, which differentiate it from competitors by simplifying the investment process for everyday users. The primary target demographic for Moneybox includes individuals in the United Kingdom who are looking to start investing and manage their finances more effectively through a user-friendly mobile platform. Track Topic" [ref=f221e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/moneybox
+                    - link "Moneybox 135K Volume +200% Growth A company that develops mobile software for consumer finance and asset management. Moneybox's applications enable users to open and manage investment accounts, offering features such as round-up savings and diversified investment options, which differentiate it from competitors by simplifying the investment process for everyday users. The primary target demographic for Moneybox includes individuals in the United Kingdom who are looking to start investing and manage their finances more effectively through a user-friendly mobile platform. Track Topic" [ref=f221e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/moneybox
+                      - generic [ref=f221e880]:
+                        - generic [ref=f221e881]:
+                          - generic [ref=f221e883]: Moneybox
+                          - generic [ref=f221e886]:
+                            - generic [ref=f221e887]:
+                              - generic [ref=f221e888]: 135K
+                              - generic [ref=f221e889]: Volume
+                            - generic [ref=f221e890]:
+                              - generic [ref=f221e891]: +200%
+                              - generic [ref=f221e892]: Growth
+                        - generic [ref=f221e896]:
+                          - generic [ref=f221e897]: A company that develops mobile software for consumer finance and asset management. Moneybox's applications enable users to open and manage investment accounts, offering features such as round-up savings and diversified investment options, which differentiate it from competitors by simplifying the investment process for everyday users. The primary target demographic for Moneybox includes individuals in the United Kingdom who are looking to start investing and manage their finances more effectively through a user-friendly mobile platform.
+                          - generic [ref=f221e901]: Track Topic
+                  - link "Trupanion 135K Volume +82% Growth Company that provides medical insurance for pets, primarily dogs and cats. Founded in 2000, it offers comprehensive pet insurance plans covering various medical expenses, including surgeries, hospital stays, medications, and diagnostic tests, aiming to help pet owners manage high veterinary costs. Trupanion's services are targeted at pet owners seeking financial assistance for their pets' medical care. Track Topic" [ref=f221e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/trupanion
+                    - link "Trupanion 135K Volume +82% Growth Company that provides medical insurance for pets, primarily dogs and cats. Founded in 2000, it offers comprehensive pet insurance plans covering various medical expenses, including surgeries, hospital stays, medications, and diagnostic tests, aiming to help pet owners manage high veterinary costs. Trupanion's services are targeted at pet owners seeking financial assistance for their pets' medical care. Track Topic" [ref=f221e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/trupanion
+                      - generic [ref=f221e905]:
+                        - generic [ref=f221e906]:
+                          - generic [ref=f221e908]: Trupanion
+                          - generic [ref=f221e911]:
+                            - generic [ref=f221e912]:
+                              - generic [ref=f221e913]: 135K
+                              - generic [ref=f221e914]: Volume
+                            - generic [ref=f221e915]:
+                              - generic [ref=f221e916]: +82%
+                              - generic [ref=f221e917]: Growth
+                        - generic [ref=f221e921]:
+                          - generic [ref=f221e922]: Company that provides medical insurance for pets, primarily dogs and cats. Founded in 2000, it offers comprehensive pet insurance plans covering various medical expenses, including surgeries, hospital stays, medications, and diagnostic tests, aiming to help pet owners manage high veterinary costs. Trupanion's services are targeted at pet owners seeking financial assistance for their pets' medical care.
+                          - generic [ref=f221e926]: Track Topic
+                  - link "Invesco 110K Volume +127% Growth Global investment management company that provides a wide range of investment services. Invesco offers equity, fixed income, separate accounts, exchange-traded funds (ETFs), collective funds, and balanced mutual funds, distinguishing itself with a diverse portfolio of investment solutions. The company serves customers worldwide, catering to individuals and institutions seeking to meet various financial goals. Track Topic" [ref=f221e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/invesco
+                    - link "Invesco 110K Volume +127% Growth Global investment management company that provides a wide range of investment services. Invesco offers equity, fixed income, separate accounts, exchange-traded funds (ETFs), collective funds, and balanced mutual funds, distinguishing itself with a diverse portfolio of investment solutions. The company serves customers worldwide, catering to individuals and institutions seeking to meet various financial goals. Track Topic" [ref=f221e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/invesco
+                      - generic [ref=f221e930]:
+                        - generic [ref=f221e931]:
+                          - generic [ref=f221e933]: Invesco
+                          - generic [ref=f221e936]:
+                            - generic [ref=f221e937]:
+                              - generic [ref=f221e938]: 110K
+                              - generic [ref=f221e939]: Volume
+                            - generic [ref=f221e940]:
+                              - generic [ref=f221e941]: +127%
+                              - generic [ref=f221e942]: Growth
+                        - generic [ref=f221e946]:
+                          - generic [ref=f221e947]: Global investment management company that provides a wide range of investment services. Invesco offers equity, fixed income, separate accounts, exchange-traded funds (ETFs), collective funds, and balanced mutual funds, distinguishing itself with a diverse portfolio of investment solutions. The company serves customers worldwide, catering to individuals and institutions seeking to meet various financial goals.
+                          - generic [ref=f221e951]: Track Topic
+                  - link "Next Insurance 110K Volume +467% Growth Insurance provider offering flexible and instant coverage tailored for small businesses and self-employed individuals. It differentiates itself by providing various types of business insurance, including general liability, professional liability, commercial auto, and workers' compensation, through an easy-to-use digital platform. The primary target demographic includes small business owners and self-employed professionals seeking quick and customizable insurance solutions. Track Topic" [ref=f221e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/next-insurance
+                    - link "Next Insurance 110K Volume +467% Growth Insurance provider offering flexible and instant coverage tailored for small businesses and self-employed individuals. It differentiates itself by providing various types of business insurance, including general liability, professional liability, commercial auto, and workers' compensation, through an easy-to-use digital platform. The primary target demographic includes small business owners and self-employed professionals seeking quick and customizable insurance solutions. Track Topic" [ref=f221e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/next-insurance
+                      - generic [ref=f221e955]:
+                        - generic [ref=f221e956]:
+                          - generic [ref=f221e958]: Next Insurance
+                          - generic [ref=f221e961]:
+                            - generic [ref=f221e962]:
+                              - generic [ref=f221e963]: 110K
+                              - generic [ref=f221e964]: Volume
+                            - generic [ref=f221e965]:
+                              - generic [ref=f221e966]: +467%
+                              - generic [ref=f221e967]: Growth
+                        - generic [ref=f221e971]:
+                          - generic [ref=f221e972]: Insurance provider offering flexible and instant coverage tailored for small businesses and self-employed individuals. It differentiates itself by providing various types of business insurance, including general liability, professional liability, commercial auto, and workers' compensation, through an easy-to-use digital platform. The primary target demographic includes small business owners and self-employed professionals seeking quick and customizable insurance solutions.
+                          - generic [ref=f221e976]: Track Topic
+                  - link "Payactiv 110K Volume +400% Growth Financial wellness platform that provides employees with on-demand access to their earned but unpaid wages. Payactiv differentiates itself by offering a comprehensive suite of financial services, including savings tools, bill payment options, and financial counseling, which help improve employee financial health and reduce financial stress. The platform primarily targets businesses looking to enhance employee satisfaction and retention by offering financial wellness benefits. Track Topic" [ref=f221e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/payactiv
+                    - link "Payactiv 110K Volume +400% Growth Financial wellness platform that provides employees with on-demand access to their earned but unpaid wages. Payactiv differentiates itself by offering a comprehensive suite of financial services, including savings tools, bill payment options, and financial counseling, which help improve employee financial health and reduce financial stress. The platform primarily targets businesses looking to enhance employee satisfaction and retention by offering financial wellness benefits. Track Topic" [ref=f221e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/payactiv
+                      - generic [ref=f221e980]:
+                        - generic [ref=f221e981]:
+                          - generic [ref=f221e983]: Payactiv
+                          - generic [ref=f221e986]:
+                            - generic [ref=f221e987]:
+                              - generic [ref=f221e988]: 110K
+                              - generic [ref=f221e989]: Volume
+                            - generic [ref=f221e990]:
+                              - generic [ref=f221e991]: +400%
+                              - generic [ref=f221e992]: Growth
+                        - generic [ref=f221e996]:
+                          - generic [ref=f221e997]: Financial wellness platform that provides employees with on-demand access to their earned but unpaid wages. Payactiv differentiates itself by offering a comprehensive suite of financial services, including savings tools, bill payment options, and financial counseling, which help improve employee financial health and reduce financial stress. The platform primarily targets businesses looking to enhance employee satisfaction and retention by offering financial wellness benefits.
+                          - generic [ref=f221e1001]: Track Topic
+                - generic [ref=f221e1003]:
+                  - generic [ref=f221e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f221e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/finance-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f221e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/finance-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f221e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/finance-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f221e1008]
+              - contentinfo [ref=f221e1010]:
+                - paragraph [ref=f221e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f220e39]:
+          - list "유용한 링크" [ref=f220e41]:
+            - listitem [ref=f220e42]:
+              - link "쿠키 설정" [ref=f220e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f220e44]:
+              - link "법률 정보" [ref=f220e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f220e46]:
+              - link "문의하기" [ref=f220e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f220e48] [cursor=pointer]
+        - contentinfo [ref=f220e53]:
+          - generic [ref=f220e54]:
+            - generic [ref=f220e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f220e56]
+              - paragraph [ref=f220e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f220e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f220e59]:
+              - generic [ref=f220e60]:
+                - paragraph [ref=f220e61]: Semrush
+                - list [ref=f220e62]:
+                  - listitem [ref=f220e63]:
+                    - link "Semrush One" [ref=f220e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f220e65]:
+                    - link "기능" [ref=f220e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f220e67]:
+                    - link "가격" [ref=f220e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f220e69]:
+                    - link "Semrush 비교" [ref=f220e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f220e71]:
+                    - link "성공사례" [ref=f220e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f220e73]:
+                    - link "통계 자료 및 수치" [ref=f220e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f220e75]:
+                    - link "제휴 프로그램" [ref=f220e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f220e77]:
+                - paragraph [ref=f220e78]: 추가 도구
+                - list [ref=f220e79]:
+                  - listitem [ref=f220e80]:
+                    - link "엔터프라이즈 SEO" [ref=f220e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e82]:
+                    - link "엔터프라이즈 AIO" [ref=f220e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f220e84]:
+                    - link "엔터프라이즈 SI" [ref=f220e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f220e86]:
+                    - link "Insights24" [ref=f220e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e88]:
+                    - link "Mfour" [ref=f220e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e90]:
+                    - link "App Center" [ref=f220e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e92]:
+                    - link "상위 웹사이트" [ref=f220e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e94]:
+                    - link "무료 도구" [ref=f220e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f220e96]:
+                    - link "Sensor" [ref=f220e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f220e98]:
+                - paragraph [ref=f220e99]: 회사
+                - list [ref=f220e100]:
+                  - listitem [ref=f220e101]:
+                    - link "회사 정보" [ref=f220e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f220e103]:
+                    - link "뉴스" [ref=f220e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f220e105]:
+                    - link "지원 가능 직무" [ref=f220e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f220e107]:
+                    - link "파트너" [ref=f220e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f220e109]:
+                    - link "Semrush Select" [ref=f220e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f220e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f220e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f220e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f220e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f220e115]:
+                    - link "문의하기" [ref=f220e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f220e117]:
+                - generic [ref=f220e118]:
+                  - paragraph [ref=f220e119]: 지원
+                  - list [ref=f220e120]:
+                    - listitem [ref=f220e121]:
+                      - link "지식 베이스" [ref=f220e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f220e123]:
+                      - link "아카데미" [ref=f220e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f220e125]:
+                      - link "Semrush API" [ref=f220e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f220e127]:
+                  - paragraph [ref=f220e128]: 업계 뉴스
+                  - list [ref=f220e129]:
+                    - listitem [ref=f220e130]:
+                      - link "Semrush 블로그" [ref=f220e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f220e132]:
+                      - link "웨비나" [ref=f220e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f220e134]:
+                      - link "앰배서더 프로그램" [ref=f220e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f220e136]:
+              - list [ref=f220e137]:
+                - listitem [ref=f220e138]:
+                  - link "Semrush linkedin" [ref=f220e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f220e140]:
+                  - link "Semrush instagram" [ref=f220e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f220e142]:
+                  - link "Semrush tiktok" [ref=f220e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f220e144]:
+                  - link "Semrush youtube" [ref=f220e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f220e146]:
+                  - link "Semrush facebook" [ref=f220e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f220e148]:
+                  - link "Semrush twitter" [ref=f220e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f220e150]:
+                - link "Adobe" [ref=f220e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f220e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f220e154]:
+              - listitem [ref=f220e155]:
+                - link "개인정보처리방침" [ref=f220e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f220e157]:
+                - link "서비스 약관" [ref=f220e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f220e159]:
+                - link "쿠키 설정" [ref=f220e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f220e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f220e164]:
+    
+  - button "Open Intercom Messenger" [ref=f220e165] [cursor=pointer]:
+    - img [ref=f220e167]
+    - generic:
+      - img

@@ -1,0 +1,811 @@
+- generic [active] [ref=f631e1]:
+  - generic [ref=f631e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f631e4]
+    - generic [ref=f631e5]:
+      - main [ref=f631e6]:
+        - generic [ref=f631e8]:
+          - generic [ref=f631e10]:
+            - generic [ref=f631e11]:
+              - link "Go to Semrush home" [ref=f631e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f631e13]
+              - navigation [ref=f631e15]:
+                - link "My apps" [ref=f631e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f631e18]: My apps
+                - link "Store" [ref=f631e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f631e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f631e22]:
+              - link "Exploding Topics" [ref=f631e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f631e25]: Exploding Topics
+            - generic [ref=f631e26]:
+              - link "User manual" [ref=f631e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f631e28]:
+                  - img
+                  - generic [ref=f631e29]: User manual
+              - button "Send feedback" [ref=f631e30] [cursor=pointer]:
+                - generic [ref=f631e31]:
+                  - img
+                  - generic [ref=f631e32]: Send feedback
+              - button "Open the app settings menu" [ref=f631e33] [cursor=pointer]:
+                - img [ref=f631e35]
+          - iframe [ref=f631e38]:
+            - generic [ref=f632e81]:
+              - generic [ref=f632e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f632e83]:
+                  - link [ref=f632e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f632e85]
+                  - link "Dashboard" [ref=f632e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f632e105]
+                    - generic [ref=f632e109]: Dashboard
+                  - link "Trend Tracking" [ref=f632e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f632e112]
+                    - generic [ref=f632e120]: Trend Tracking
+                  - link "Trends Database" [ref=f632e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f632e123]
+                    - generic [ref=f632e128]: Trends Database
+                    - img [ref=f632e129]
+                  - link "TikTok Insights BETA" [ref=f632e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f632e133]
+                    - generic [ref=f632e137]: TikTok Insights
+                    - generic [ref=f632e138]: BETA
+                  - link "Trend Analysis" [ref=f632e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f632e141]
+                    - generic [ref=f632e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f632e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f632e148]
+                    - generic [ref=f632e151]: Trending Startups
+                  - link "Trending Products" [ref=f632e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f632e154]
+                    - generic [ref=f632e161]: Trending Products
+                  - link "Meta Trends" [ref=f632e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f632e164]
+                    - generic [ref=f632e168]: Meta Trends
+                  - link "Reports Library" [ref=f632e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f632e171]
+                    - generic [ref=f632e178]: Reports Library
+                  - link "API Access" [ref=f632e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f632e181]
+                    - generic [ref=f632e185]: API Access
+              - generic [ref=f632e186]:
+                - generic [ref=f632e187]:
+                  - link "Database" [ref=f632e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f632e189]: /
+                  - generic [ref=f632e190]: Legal
+                - generic [ref=f632e191]:
+                  - generic [ref=f632e192]: Legal Topics
+                  - button "Export Trend Data to CSV" [ref=f632e194] [cursor=pointer]:
+                    - img [ref=f632e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f632e199]:
+                  - generic [ref=f632e200]:
+                    - generic [ref=f632e201]: Sort By
+                    - generic [ref=f632e206] [cursor=pointer]:
+                      - generic [ref=f632e207]: Highest Volume
+                      - img [ref=f632e208]
+                  - generic [ref=f632e210]:
+                    - generic [ref=f632e211]: Timeframe
+                    - generic [ref=f632e216] [cursor=pointer]:
+                      - generic [ref=f632e217]: 5 years
+                      - img [ref=f632e218]
+                  - generic [ref=f632e220]:
+                    - generic [ref=f632e221]: Growth
+                    - generic [ref=f632e226] [cursor=pointer]:
+                      - generic [ref=f632e227]: exploding
+                      - img [ref=f632e228]
+                  - generic [ref=f632e230]:
+                    - generic [ref=f632e231]: Type
+                    - generic [ref=f632e236] [cursor=pointer]:
+                      - generic [ref=f632e237]: brands
+                      - img [ref=f632e238]
+                  - generic [ref=f632e240]:
+                    - generic [ref=f632e241]: Volatility
+                    - generic [ref=f632e246] [cursor=pointer]:
+                      - generic [ref=f632e247]: Volatile + Stable
+                      - img [ref=f632e248]
+                - generic [ref=f632e251]:
+                  - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f632e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stake
+                    - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f632e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stake
+                      - generic [ref=f632e255]:
+                        - generic [ref=f632e256]:
+                          - generic [ref=f632e258]: Stake
+                          - generic [ref=f632e261]:
+                            - generic [ref=f632e262]:
+                              - generic [ref=f632e263]: 7.48M
+                              - generic [ref=f632e264]: Volume
+                            - generic [ref=f632e265]:
+                              - generic [ref=f632e266]: +208%
+                              - generic [ref=f632e267]: Growth
+                        - generic [ref=f632e271]:
+                          - generic [ref=f632e272]: Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios.
+                          - generic [ref=f632e276]: Track Topic
+                  - link "Legora 165K Volume +4400% Growth AI-powered workspace designed to enhance collaboration between legal professionals and machine intelligence. Legora offers tools that streamline legal processes and improve efficiency, distinguishing itself by integrating advanced AI capabilities tailored for the legal industry. It primarily serves lawyers and legal firms seeking to optimize their workflow and leverage technology for better legal practice management. Track Topic" [ref=f632e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/legora-7NmPhwY5
+                    - link "Legora 165K Volume +4400% Growth AI-powered workspace designed to enhance collaboration between legal professionals and machine intelligence. Legora offers tools that streamline legal processes and improve efficiency, distinguishing itself by integrating advanced AI capabilities tailored for the legal industry. It primarily serves lawyers and legal firms seeking to optimize their workflow and leverage technology for better legal practice management. Track Topic" [ref=f632e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/legora-7NmPhwY5
+                      - generic [ref=f632e280]:
+                        - generic [ref=f632e281]:
+                          - generic [ref=f632e283]: Legora
+                          - generic [ref=f632e286]:
+                            - generic [ref=f632e287]:
+                              - generic [ref=f632e288]: 165K
+                              - generic [ref=f632e289]: Volume
+                            - generic [ref=f632e290]:
+                              - generic [ref=f632e291]: +4400%
+                              - generic [ref=f632e292]: Growth
+                        - generic [ref=f632e296]:
+                          - generic [ref=f632e297]: AI-powered workspace designed to enhance collaboration between legal professionals and machine intelligence. Legora offers tools that streamline legal processes and improve efficiency, distinguishing itself by integrating advanced AI capabilities tailored for the legal industry. It primarily serves lawyers and legal firms seeking to optimize their workflow and leverage technology for better legal practice management.
+                          - generic [ref=f632e301]: Track Topic
+                  - link "Pledge 165K Volume +72% Growth A solemn promise or commitment, often used in various contexts such as the Pledge of Allegiance in the United States, which is a vow of loyalty to the nation. The term can also refer to a brand of cleaning products known for its furniture polish and surface cleaners, providing effective cleaning solutions for households. The target demographic varies depending on the context, ranging from citizens participating in national pledges to consumers seeking reliable cleaning products. Track Topic" [ref=f632e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pledge
+                    - link "Pledge 165K Volume +72% Growth A solemn promise or commitment, often used in various contexts such as the Pledge of Allegiance in the United States, which is a vow of loyalty to the nation. The term can also refer to a brand of cleaning products known for its furniture polish and surface cleaners, providing effective cleaning solutions for households. The target demographic varies depending on the context, ranging from citizens participating in national pledges to consumers seeking reliable cleaning products. Track Topic" [ref=f632e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pledge
+                      - generic [ref=f632e305]:
+                        - generic [ref=f632e306]:
+                          - generic [ref=f632e308]: Pledge
+                          - generic [ref=f632e311]:
+                            - generic [ref=f632e312]:
+                              - generic [ref=f632e313]: 165K
+                              - generic [ref=f632e314]: Volume
+                            - generic [ref=f632e315]:
+                              - generic [ref=f632e316]: +72%
+                              - generic [ref=f632e317]: Growth
+                        - generic [ref=f632e321]:
+                          - generic [ref=f632e322]: A solemn promise or commitment, often used in various contexts such as the Pledge of Allegiance in the United States, which is a vow of loyalty to the nation. The term can also refer to a brand of cleaning products known for its furniture polish and surface cleaners, providing effective cleaning solutions for households. The target demographic varies depending on the context, ranging from citizens participating in national pledges to consumers seeking reliable cleaning products.
+                          - generic [ref=f632e326]: Track Topic
+                  - link "Yousign 110K Volume +184% Growth A company founded in 2013 by Luc Pallavidino and Antoine Louiset, headquartered in Caen and Paris, France, that provides electronic signature services. Yousign differentiates itself by offering a user-friendly platform that ensures secure and legally binding digital signatures, facilitating agreements for businesses worldwide. The primary target demographic includes businesses of all sizes seeking efficient and secure solutions for document signing and management. Track Topic" [ref=f632e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yousign
+                    - link "Yousign 110K Volume +184% Growth A company founded in 2013 by Luc Pallavidino and Antoine Louiset, headquartered in Caen and Paris, France, that provides electronic signature services. Yousign differentiates itself by offering a user-friendly platform that ensures secure and legally binding digital signatures, facilitating agreements for businesses worldwide. The primary target demographic includes businesses of all sizes seeking efficient and secure solutions for document signing and management. Track Topic" [ref=f632e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yousign
+                      - generic [ref=f632e330]:
+                        - generic [ref=f632e331]:
+                          - generic [ref=f632e333]: Yousign
+                          - generic [ref=f632e336]:
+                            - generic [ref=f632e337]:
+                              - generic [ref=f632e338]: 110K
+                              - generic [ref=f632e339]: Volume
+                            - generic [ref=f632e340]:
+                              - generic [ref=f632e341]: +184%
+                              - generic [ref=f632e342]: Growth
+                        - generic [ref=f632e346]:
+                          - generic [ref=f632e347]: A company founded in 2013 by Luc Pallavidino and Antoine Louiset, headquartered in Caen and Paris, France, that provides electronic signature services. Yousign differentiates itself by offering a user-friendly platform that ensures secure and legally binding digital signatures, facilitating agreements for businesses worldwide. The primary target demographic includes businesses of all sizes seeking efficient and secure solutions for document signing and management.
+                          - generic [ref=f632e351]: Track Topic
+                  - link "Zeffy 110K Volume +99X+ Growth Company providing a fee-free platform tailored for nonprofits, eliminating platform and credit card fees. Zeffy differentiates itself by offering a cost-effective solution for nonprofit organizations to manage donations and fundraising without incurring additional charges. The platform primarily benefits nonprofit organizations seeking to maximize their fundraising efforts without the burden of extra fees. Track Topic" [ref=f632e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zeffy-JA4SbddA
+                    - link "Zeffy 110K Volume +99X+ Growth Company providing a fee-free platform tailored for nonprofits, eliminating platform and credit card fees. Zeffy differentiates itself by offering a cost-effective solution for nonprofit organizations to manage donations and fundraising without incurring additional charges. The platform primarily benefits nonprofit organizations seeking to maximize their fundraising efforts without the burden of extra fees. Track Topic" [ref=f632e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zeffy-JA4SbddA
+                      - generic [ref=f632e355]:
+                        - generic [ref=f632e356]:
+                          - generic [ref=f632e358]: Zeffy
+                          - generic [ref=f632e361]:
+                            - generic [ref=f632e362]:
+                              - generic [ref=f632e363]: 110K
+                              - generic [ref=f632e364]: Volume
+                            - generic [ref=f632e365]:
+                              - generic [ref=f632e366]: +99X+
+                              - generic [ref=f632e367]: Growth
+                        - generic [ref=f632e371]:
+                          - generic [ref=f632e372]: Company providing a fee-free platform tailored for nonprofits, eliminating platform and credit card fees. Zeffy differentiates itself by offering a cost-effective solution for nonprofit organizations to manage donations and fundraising without incurring additional charges. The platform primarily benefits nonprofit organizations seeking to maximize their fundraising efforts without the burden of extra fees.
+                          - generic [ref=f632e376]: Track Topic
+                  - link "LegalPlace 74K Volume +300% Growth Legal services company based in Paris, France, assisting individuals and businesses with various legal and administrative tasks. They offer services such as creating companies, drafting contracts, and managing vehicle sales, designed to be simple, quick, and efficient. LegalPlace primarily serves individuals and businesses seeking streamlined legal solutions. Track Topic" [ref=f632e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/legalplace
+                    - link "LegalPlace 74K Volume +300% Growth Legal services company based in Paris, France, assisting individuals and businesses with various legal and administrative tasks. They offer services such as creating companies, drafting contracts, and managing vehicle sales, designed to be simple, quick, and efficient. LegalPlace primarily serves individuals and businesses seeking streamlined legal solutions. Track Topic" [ref=f632e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/legalplace
+                      - generic [ref=f632e380]:
+                        - generic [ref=f632e381]:
+                          - generic [ref=f632e383]: LegalPlace
+                          - generic [ref=f632e386]:
+                            - generic [ref=f632e387]:
+                              - generic [ref=f632e388]: 74K
+                              - generic [ref=f632e389]: Volume
+                            - generic [ref=f632e390]:
+                              - generic [ref=f632e391]: +300%
+                              - generic [ref=f632e392]: Growth
+                        - generic [ref=f632e396]:
+                          - generic [ref=f632e397]: Legal services company based in Paris, France, assisting individuals and businesses with various legal and administrative tasks. They offer services such as creating companies, drafting contracts, and managing vehicle sales, designed to be simple, quick, and efficient. LegalPlace primarily serves individuals and businesses seeking streamlined legal solutions.
+                          - generic [ref=f632e401]: Track Topic
+                  - link "Trust & Will 74K Volume +488% Growth Online service offering legal forms and information for estate planning, including wills, trusts, and guardianships. It differentiates itself by providing a user-friendly platform that simplifies the process of creating essential legal documents without the need for a lawyer. The service is primarily targeted at individuals and families seeking an accessible and affordable way to manage their estate planning needs. Track Topic" [ref=f632e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/trust-and-will-1
+                    - link "Trust & Will 74K Volume +488% Growth Online service offering legal forms and information for estate planning, including wills, trusts, and guardianships. It differentiates itself by providing a user-friendly platform that simplifies the process of creating essential legal documents without the need for a lawyer. The service is primarily targeted at individuals and families seeking an accessible and affordable way to manage their estate planning needs. Track Topic" [ref=f632e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/trust-and-will-1
+                      - generic [ref=f632e405]:
+                        - generic [ref=f632e406]:
+                          - generic [ref=f632e408]: Trust & Will
+                          - generic [ref=f632e411]:
+                            - generic [ref=f632e412]:
+                              - generic [ref=f632e413]: 74K
+                              - generic [ref=f632e414]: Volume
+                            - generic [ref=f632e415]:
+                              - generic [ref=f632e416]: +488%
+                              - generic [ref=f632e417]: Growth
+                        - generic [ref=f632e421]:
+                          - generic [ref=f632e422]: Online service offering legal forms and information for estate planning, including wills, trusts, and guardianships. It differentiates itself by providing a user-friendly platform that simplifies the process of creating essential legal documents without the need for a lawyer. The service is primarily targeted at individuals and families seeking an accessible and affordable way to manage their estate planning needs.
+                          - generic [ref=f632e426]: Track Topic
+                  - link "Zenbusiness 60.5K Volume +175% Growth Zenbusiness is a platform that provides tools, services, and expert support to help individuals start, run, and grow their businesses. It acts as an operating system for small business success, offering services such as liability protection, money management, and online business establishment, all in one place. Zenbusiness primarily targets entrepreneurs and small business owners seeking comprehensive support to streamline their business operations and ensure compliance with legal requirements. Track Topic" [ref=f632e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zenbusiness
+                    - link "Zenbusiness 60.5K Volume +175% Growth Zenbusiness is a platform that provides tools, services, and expert support to help individuals start, run, and grow their businesses. It acts as an operating system for small business success, offering services such as liability protection, money management, and online business establishment, all in one place. Zenbusiness primarily targets entrepreneurs and small business owners seeking comprehensive support to streamline their business operations and ensure compliance with legal requirements. Track Topic" [ref=f632e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zenbusiness
+                      - generic [ref=f632e430]:
+                        - generic [ref=f632e431]:
+                          - generic [ref=f632e433]: Zenbusiness
+                          - generic [ref=f632e436]:
+                            - generic [ref=f632e437]:
+                              - generic [ref=f632e438]: 60.5K
+                              - generic [ref=f632e439]: Volume
+                            - generic [ref=f632e440]:
+                              - generic [ref=f632e441]: +175%
+                              - generic [ref=f632e442]: Growth
+                        - generic [ref=f632e446]:
+                          - generic [ref=f632e447]: Zenbusiness is a platform that provides tools, services, and expert support to help individuals start, run, and grow their businesses. It acts as an operating system for small business success, offering services such as liability protection, money management, and online business establishment, all in one place. Zenbusiness primarily targets entrepreneurs and small business owners seeking comprehensive support to streamline their business operations and ensure compliance with legal requirements.
+                          - generic [ref=f632e451]: Track Topic
+                  - link "EY-Parthenon 49.5K Volume +688% Growth A global strategy consulting firm that was originally established as The Parthenon Group LLC in 1991 by former Bain & Company directors William 'Bill' Achtmeyer and John C. Rutherford. The firm merged with EY (Ernst & Young) in 2014, forming EY-Parthenon, and it helps clients develop actionable and impactful strategies to manage complex challenges and transform their organizations. EY-Parthenon primarily serves businesses and organizations seeking strategic guidance to navigate industry dynamics and competitive landscapes. Track Topic" [ref=f632e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ey-parthenon
+                    - link "EY-Parthenon 49.5K Volume +688% Growth A global strategy consulting firm that was originally established as The Parthenon Group LLC in 1991 by former Bain & Company directors William 'Bill' Achtmeyer and John C. Rutherford. The firm merged with EY (Ernst & Young) in 2014, forming EY-Parthenon, and it helps clients develop actionable and impactful strategies to manage complex challenges and transform their organizations. EY-Parthenon primarily serves businesses and organizations seeking strategic guidance to navigate industry dynamics and competitive landscapes. Track Topic" [ref=f632e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ey-parthenon
+                      - generic [ref=f632e455]:
+                        - generic [ref=f632e456]:
+                          - generic [ref=f632e458]: EY-Parthenon
+                          - generic [ref=f632e461]:
+                            - generic [ref=f632e462]:
+                              - generic [ref=f632e463]: 49.5K
+                              - generic [ref=f632e464]: Volume
+                            - generic [ref=f632e465]:
+                              - generic [ref=f632e466]: +688%
+                              - generic [ref=f632e467]: Growth
+                        - generic [ref=f632e471]:
+                          - generic [ref=f632e472]: A global strategy consulting firm that was originally established as The Parthenon Group LLC in 1991 by former Bain & Company directors William 'Bill' Achtmeyer and John C. Rutherford. The firm merged with EY (Ernst & Young) in 2014, forming EY-Parthenon, and it helps clients develop actionable and impactful strategies to manage complex challenges and transform their organizations. EY-Parthenon primarily serves businesses and organizations seeking strategic guidance to navigate industry dynamics and competitive landscapes.
+                          - generic [ref=f632e476]: Track Topic
+                  - link "Proven 49.5K Volume +235% Growth Hiring tool designed for small businesses, allowing employers to manage the hiring process on the go through native apps for iOS and Android. Proven differentiates itself by enabling employers to review resumes, respond to candidates, and post new jobs directly from their smartphones, providing a convenient and efficient hiring solution. The tool is primarily targeted at small business owners and hiring managers seeking a mobile-friendly platform to streamline their recruitment processes. Track Topic" [ref=f632e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/proven
+                    - link "Proven 49.5K Volume +235% Growth Hiring tool designed for small businesses, allowing employers to manage the hiring process on the go through native apps for iOS and Android. Proven differentiates itself by enabling employers to review resumes, respond to candidates, and post new jobs directly from their smartphones, providing a convenient and efficient hiring solution. The tool is primarily targeted at small business owners and hiring managers seeking a mobile-friendly platform to streamline their recruitment processes. Track Topic" [ref=f632e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/proven
+                      - generic [ref=f632e480]:
+                        - generic [ref=f632e481]:
+                          - generic [ref=f632e483]: Proven
+                          - generic [ref=f632e486]:
+                            - generic [ref=f632e487]:
+                              - generic [ref=f632e488]: 49.5K
+                              - generic [ref=f632e489]: Volume
+                            - generic [ref=f632e490]:
+                              - generic [ref=f632e491]: +235%
+                              - generic [ref=f632e492]: Growth
+                        - generic [ref=f632e496]:
+                          - generic [ref=f632e497]: Hiring tool designed for small businesses, allowing employers to manage the hiring process on the go through native apps for iOS and Android. Proven differentiates itself by enabling employers to review resumes, respond to candidates, and post new jobs directly from their smartphones, providing a convenient and efficient hiring solution. The tool is primarily targeted at small business owners and hiring managers seeking a mobile-friendly platform to streamline their recruitment processes.
+                          - generic [ref=f632e501]: Track Topic
+                  - link "Luminance 40.5K Volume +116% Growth Luminance is a UK-based legal technology company that provides artificial intelligence solutions for contract analysis, negotiation, and eDiscovery. Its proprietary Legal-Grade™ AI platform, developed by experts from the University of Cambridge, utilizes a 'mixture of experts' approach to automate and enhance various aspects of legal document processing, distinguishing itself by its ability to understand documents conceptually and operate across multiple languages . Luminance primarily serves law firms and corporate legal departments seeking to improve efficiency and accuracy in legal workflows Track Topic" [ref=f632e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/luminance
+                    - link "Luminance 40.5K Volume +116% Growth Luminance is a UK-based legal technology company that provides artificial intelligence solutions for contract analysis, negotiation, and eDiscovery. Its proprietary Legal-Grade™ AI platform, developed by experts from the University of Cambridge, utilizes a 'mixture of experts' approach to automate and enhance various aspects of legal document processing, distinguishing itself by its ability to understand documents conceptually and operate across multiple languages . Luminance primarily serves law firms and corporate legal departments seeking to improve efficiency and accuracy in legal workflows Track Topic" [ref=f632e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/luminance
+                      - generic [ref=f632e505]:
+                        - generic [ref=f632e506]:
+                          - generic [ref=f632e508]: Luminance
+                          - generic [ref=f632e511]:
+                            - generic [ref=f632e512]:
+                              - generic [ref=f632e513]: 40.5K
+                              - generic [ref=f632e514]: Volume
+                            - generic [ref=f632e515]:
+                              - generic [ref=f632e516]: +116%
+                              - generic [ref=f632e517]: Growth
+                        - generic [ref=f632e521]:
+                          - generic [ref=f632e522]: Luminance is a UK-based legal technology company that provides artificial intelligence solutions for contract analysis, negotiation, and eDiscovery. Its proprietary Legal-Grade™ AI platform, developed by experts from the University of Cambridge, utilizes a 'mixture of experts' approach to automate and enhance various aspects of legal document processing, distinguishing itself by its ability to understand documents conceptually and operate across multiple languages . Luminance primarily serves law firms and corporate legal departments seeking to improve efficiency and accuracy in legal workflows
+                          - generic [ref=f632e526]: Track Topic
+                  - link "Filevine 33.1K Volume +400% Growth Cloud-based case management software tailored for the legal industry, offering features such as timekeeping, billing, payments, legal drafting, and calendaring. Filevine differentiates itself by providing a comprehensive suite of tools designed to enhance law firm efficiency and streamline legal workflows. The software is primarily targeted at law firms and legal professionals seeking to improve their operational efficiency and case management processes. Track Topic" [ref=f632e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/filevine
+                    - link "Filevine 33.1K Volume +400% Growth Cloud-based case management software tailored for the legal industry, offering features such as timekeeping, billing, payments, legal drafting, and calendaring. Filevine differentiates itself by providing a comprehensive suite of tools designed to enhance law firm efficiency and streamline legal workflows. The software is primarily targeted at law firms and legal professionals seeking to improve their operational efficiency and case management processes. Track Topic" [ref=f632e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/filevine
+                      - generic [ref=f632e530]:
+                        - generic [ref=f632e531]:
+                          - generic [ref=f632e533]: Filevine
+                          - generic [ref=f632e536]:
+                            - generic [ref=f632e537]:
+                              - generic [ref=f632e538]: 33.1K
+                              - generic [ref=f632e539]: Volume
+                            - generic [ref=f632e540]:
+                              - generic [ref=f632e541]: +400%
+                              - generic [ref=f632e542]: Growth
+                        - generic [ref=f632e546]:
+                          - generic [ref=f632e547]: Cloud-based case management software tailored for the legal industry, offering features such as timekeeping, billing, payments, legal drafting, and calendaring. Filevine differentiates itself by providing a comprehensive suite of tools designed to enhance law firm efficiency and streamline legal workflows. The software is primarily targeted at law firms and legal professionals seeking to improve their operational efficiency and case management processes.
+                          - generic [ref=f632e551]: Track Topic
+                  - link "Credgenics 27.1K Volume +1114% Growth Debt resolution and technology-enabled collections platform based in Noida, India, designed to improve collections efficiency for financial institutions. Credgenics differentiates itself by using technology, automation intelligence, and optimal legal routes to expedite the recovery of bad loans, increase recovery rates, and reduce collection costs. The platform primarily serves banks, non-banking financial companies (NBFCs), and digital lending firms seeking to enhance their collections processes and manage non-performing assets (NPA). Track Topic" [ref=f632e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/credgenics
+                    - link "Credgenics 27.1K Volume +1114% Growth Debt resolution and technology-enabled collections platform based in Noida, India, designed to improve collections efficiency for financial institutions. Credgenics differentiates itself by using technology, automation intelligence, and optimal legal routes to expedite the recovery of bad loans, increase recovery rates, and reduce collection costs. The platform primarily serves banks, non-banking financial companies (NBFCs), and digital lending firms seeking to enhance their collections processes and manage non-performing assets (NPA). Track Topic" [ref=f632e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/credgenics
+                      - generic [ref=f632e555]:
+                        - generic [ref=f632e556]:
+                          - generic [ref=f632e558]: Credgenics
+                          - generic [ref=f632e561]:
+                            - generic [ref=f632e562]:
+                              - generic [ref=f632e563]: 27.1K
+                              - generic [ref=f632e564]: Volume
+                            - generic [ref=f632e565]:
+                              - generic [ref=f632e566]: +1114%
+                              - generic [ref=f632e567]: Growth
+                        - generic [ref=f632e571]:
+                          - generic [ref=f632e572]: Debt resolution and technology-enabled collections platform based in Noida, India, designed to improve collections efficiency for financial institutions. Credgenics differentiates itself by using technology, automation intelligence, and optimal legal routes to expedite the recovery of bad loans, increase recovery rates, and reduce collection costs. The platform primarily serves banks, non-banking financial companies (NBFCs), and digital lending firms seeking to enhance their collections processes and manage non-performing assets (NPA).
+                          - generic [ref=f632e576]: Track Topic
+                  - link "Sprinto 22.2K Volume +400% Growth Compliance automation software provider that assists businesses in achieving and maintaining compliance with standards such as SOC 2, ISO 27001, and GDPR. Sprinto's platform automates audit preparation and compliance management, offering a streamlined solution for tech-driven businesses to ensure regulatory adherence efficiently. The primary target demographic includes technology companies seeking to simplify and automate their compliance processes. Track Topic" [ref=f632e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sprinto-Jbr7kec5
+                    - link "Sprinto 22.2K Volume +400% Growth Compliance automation software provider that assists businesses in achieving and maintaining compliance with standards such as SOC 2, ISO 27001, and GDPR. Sprinto's platform automates audit preparation and compliance management, offering a streamlined solution for tech-driven businesses to ensure regulatory adherence efficiently. The primary target demographic includes technology companies seeking to simplify and automate their compliance processes. Track Topic" [ref=f632e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sprinto-Jbr7kec5
+                      - generic [ref=f632e580]:
+                        - generic [ref=f632e581]:
+                          - generic [ref=f632e583]: Sprinto
+                          - generic [ref=f632e586]:
+                            - generic [ref=f632e587]:
+                              - generic [ref=f632e588]: 22.2K
+                              - generic [ref=f632e589]: Volume
+                            - generic [ref=f632e590]:
+                              - generic [ref=f632e591]: +400%
+                              - generic [ref=f632e592]: Growth
+                        - generic [ref=f632e596]:
+                          - generic [ref=f632e597]: Compliance automation software provider that assists businesses in achieving and maintaining compliance with standards such as SOC 2, ISO 27001, and GDPR. Sprinto's platform automates audit preparation and compliance management, offering a streamlined solution for tech-driven businesses to ensure regulatory adherence efficiently. The primary target demographic includes technology companies seeking to simplify and automate their compliance processes.
+                          - generic [ref=f632e601]: Track Topic
+                  - link "draftable 22.2K Volume +172% Growth Software company that offers tools for comparing documents, identifying changes, deletions, and additions. Draftable supports Word, PDF, PowerPoint, and Excel documents, and is designed to be fast, easy to use, and secure, differentiating itself with its comprehensive document comparison capabilities. The primary users of Draftable are businesses and professionals who need to efficiently manage and review document changes. Track Topic" [ref=f632e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/draftable
+                    - link "draftable 22.2K Volume +172% Growth Software company that offers tools for comparing documents, identifying changes, deletions, and additions. Draftable supports Word, PDF, PowerPoint, and Excel documents, and is designed to be fast, easy to use, and secure, differentiating itself with its comprehensive document comparison capabilities. The primary users of Draftable are businesses and professionals who need to efficiently manage and review document changes. Track Topic" [ref=f632e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/draftable
+                      - generic [ref=f632e605]:
+                        - generic [ref=f632e606]:
+                          - generic [ref=f632e608]: draftable
+                          - generic [ref=f632e611]:
+                            - generic [ref=f632e612]:
+                              - generic [ref=f632e613]: 22.2K
+                              - generic [ref=f632e614]: Volume
+                            - generic [ref=f632e615]:
+                              - generic [ref=f632e616]: +172%
+                              - generic [ref=f632e617]: Growth
+                        - generic [ref=f632e621]:
+                          - generic [ref=f632e622]: Software company that offers tools for comparing documents, identifying changes, deletions, and additions. Draftable supports Word, PDF, PowerPoint, and Excel documents, and is designed to be fast, easy to use, and secure, differentiating itself with its comprehensive document comparison capabilities. The primary users of Draftable are businesses and professionals who need to efficiently manage and review document changes.
+                          - generic [ref=f632e626]: Track Topic
+                  - link "Septeo 18.1K Volume +2600% Growth Company that provides software solutions for rental and transaction management. Septeo specializes in offering digital tools tailored to the needs of the real estate industry, enhancing efficiency and compliance in property management and transactions. The primary target demographic includes real estate professionals and agencies in France seeking advanced software solutions to streamline their operations. Track Topic" [ref=f632e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/septeo
+                    - link "Septeo 18.1K Volume +2600% Growth Company that provides software solutions for rental and transaction management. Septeo specializes in offering digital tools tailored to the needs of the real estate industry, enhancing efficiency and compliance in property management and transactions. The primary target demographic includes real estate professionals and agencies in France seeking advanced software solutions to streamline their operations. Track Topic" [ref=f632e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/septeo
+                      - generic [ref=f632e630]:
+                        - generic [ref=f632e631]:
+                          - generic [ref=f632e633]: Septeo
+                          - generic [ref=f632e636]:
+                            - generic [ref=f632e637]:
+                              - generic [ref=f632e638]: 18.1K
+                              - generic [ref=f632e639]: Volume
+                            - generic [ref=f632e640]:
+                              - generic [ref=f632e641]: +2600%
+                              - generic [ref=f632e642]: Growth
+                        - generic [ref=f632e646]:
+                          - generic [ref=f632e647]: Company that provides software solutions for rental and transaction management. Septeo specializes in offering digital tools tailored to the needs of the real estate industry, enhancing efficiency and compliance in property management and transactions. The primary target demographic includes real estate professionals and agencies in France seeking advanced software solutions to streamline their operations.
+                          - generic [ref=f632e651]: Track Topic
+                  - link "Sourcewell 18.1K Volume +950% Growth Self-funded government organization based in Staples, Minnesota, partnering with education, government, and nonprofit entities to enhance student and community success. It offers a cooperative purchasing program that manages solicitation and contracts for its members, providing efficient and cost-effective solutions. The primary beneficiaries are government, education, and nonprofit organizations seeking streamlined procurement processes. Track Topic" [ref=f632e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sourcewell
+                    - link "Sourcewell 18.1K Volume +950% Growth Self-funded government organization based in Staples, Minnesota, partnering with education, government, and nonprofit entities to enhance student and community success. It offers a cooperative purchasing program that manages solicitation and contracts for its members, providing efficient and cost-effective solutions. The primary beneficiaries are government, education, and nonprofit organizations seeking streamlined procurement processes. Track Topic" [ref=f632e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sourcewell
+                      - generic [ref=f632e655]:
+                        - generic [ref=f632e656]:
+                          - generic [ref=f632e658]: Sourcewell
+                          - generic [ref=f632e661]:
+                            - generic [ref=f632e662]:
+                              - generic [ref=f632e663]: 18.1K
+                              - generic [ref=f632e664]: Volume
+                            - generic [ref=f632e665]:
+                              - generic [ref=f632e666]: +950%
+                              - generic [ref=f632e667]: Growth
+                        - generic [ref=f632e671]:
+                          - generic [ref=f632e672]: Self-funded government organization based in Staples, Minnesota, partnering with education, government, and nonprofit entities to enhance student and community success. It offers a cooperative purchasing program that manages solicitation and contracts for its members, providing efficient and cost-effective solutions. The primary beneficiaries are government, education, and nonprofit organizations seeking streamlined procurement processes.
+                          - generic [ref=f632e676]: Track Topic
+                  - link "Veriff 18.1K Volume +686% Growth Veriff is a global identity verification company founded in 2015 and headquartered in Tallinn, Estonia. It offers an AI-powered platform that assists businesses in fraud prevention and compliance by verifying user identities across more than 230 countries and territories. Veriff primarily serves sectors such as financial services, fintech, crypto, gaming, and mobility, aiming to enhance trust and security in digital interactions. Track Topic" [ref=f632e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/veriff-fmh6Y6wx
+                    - link "Veriff 18.1K Volume +686% Growth Veriff is a global identity verification company founded in 2015 and headquartered in Tallinn, Estonia. It offers an AI-powered platform that assists businesses in fraud prevention and compliance by verifying user identities across more than 230 countries and territories. Veriff primarily serves sectors such as financial services, fintech, crypto, gaming, and mobility, aiming to enhance trust and security in digital interactions. Track Topic" [ref=f632e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/veriff-fmh6Y6wx
+                      - generic [ref=f632e680]:
+                        - generic [ref=f632e681]:
+                          - generic [ref=f632e683]: Veriff
+                          - generic [ref=f632e686]:
+                            - generic [ref=f632e687]:
+                              - generic [ref=f632e688]: 18.1K
+                              - generic [ref=f632e689]: Volume
+                            - generic [ref=f632e690]:
+                              - generic [ref=f632e691]: +686%
+                              - generic [ref=f632e692]: Growth
+                        - generic [ref=f632e696]:
+                          - generic [ref=f632e697]: Veriff is a global identity verification company founded in 2015 and headquartered in Tallinn, Estonia. It offers an AI-powered platform that assists businesses in fraud prevention and compliance by verifying user identities across more than 230 countries and territories. Veriff primarily serves sectors such as financial services, fintech, crypto, gaming, and mobility, aiming to enhance trust and security in digital interactions.
+                          - generic [ref=f632e701]: Track Topic
+                  - link "Dealcloud 14.8K Volume +132% Growth Comprehensive deal and relationship management platform designed to capture, unify, and apply the collective intelligence that flows through a firm. It offers features such as deal management, relationship management, pipeline tracking, and data analytics, helping firms streamline their workflows, improve collaboration, and make data-driven decisions. DealCloud is primarily used by financial services firms, including investment banks, private equity firms, and other capital markets participants. Track Topic" [ref=f632e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dealcloud
+                    - link "Dealcloud 14.8K Volume +132% Growth Comprehensive deal and relationship management platform designed to capture, unify, and apply the collective intelligence that flows through a firm. It offers features such as deal management, relationship management, pipeline tracking, and data analytics, helping firms streamline their workflows, improve collaboration, and make data-driven decisions. DealCloud is primarily used by financial services firms, including investment banks, private equity firms, and other capital markets participants. Track Topic" [ref=f632e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dealcloud
+                      - generic [ref=f632e705]:
+                        - generic [ref=f632e706]:
+                          - generic [ref=f632e708]: Dealcloud
+                          - generic [ref=f632e711]:
+                            - generic [ref=f632e712]:
+                              - generic [ref=f632e713]: 14.8K
+                              - generic [ref=f632e714]: Volume
+                            - generic [ref=f632e715]:
+                              - generic [ref=f632e716]: +132%
+                              - generic [ref=f632e717]: Growth
+                        - generic [ref=f632e721]:
+                          - generic [ref=f632e722]: Comprehensive deal and relationship management platform designed to capture, unify, and apply the collective intelligence that flows through a firm. It offers features such as deal management, relationship management, pipeline tracking, and data analytics, helping firms streamline their workflows, improve collaboration, and make data-driven decisions. DealCloud is primarily used by financial services firms, including investment banks, private equity firms, and other capital markets participants.
+                          - generic [ref=f632e726]: Track Topic
+                  - link "Upsolve 14.8K Volume +467% Growth Nonprofit online web application that assists low-income Americans in filing for Chapter 7 bankruptcy independently. Founded in 2016, it offers free tools for disputing debt, negotiating debt, and filing for bankruptcy, distinguishing itself by providing accessible legal assistance to those who cannot afford traditional legal services. Upsolve primarily benefits low-income individuals seeking to eliminate debt and achieve financial stability. Track Topic" [ref=f632e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/upsolve
+                    - link "Upsolve 14.8K Volume +467% Growth Nonprofit online web application that assists low-income Americans in filing for Chapter 7 bankruptcy independently. Founded in 2016, it offers free tools for disputing debt, negotiating debt, and filing for bankruptcy, distinguishing itself by providing accessible legal assistance to those who cannot afford traditional legal services. Upsolve primarily benefits low-income individuals seeking to eliminate debt and achieve financial stability. Track Topic" [ref=f632e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/upsolve
+                      - generic [ref=f632e730]:
+                        - generic [ref=f632e731]:
+                          - generic [ref=f632e733]: Upsolve
+                          - generic [ref=f632e736]:
+                            - generic [ref=f632e737]:
+                              - generic [ref=f632e738]: 14.8K
+                              - generic [ref=f632e739]: Volume
+                            - generic [ref=f632e740]:
+                              - generic [ref=f632e741]: +467%
+                              - generic [ref=f632e742]: Growth
+                        - generic [ref=f632e746]:
+                          - generic [ref=f632e747]: Nonprofit online web application that assists low-income Americans in filing for Chapter 7 bankruptcy independently. Founded in 2016, it offers free tools for disputing debt, negotiating debt, and filing for bankruptcy, distinguishing itself by providing accessible legal assistance to those who cannot afford traditional legal services. Upsolve primarily benefits low-income individuals seeking to eliminate debt and achieve financial stability.
+                          - generic [ref=f632e751]: Track Topic
+                  - link "ComplyAdvantage 12.1K Volume +950% Growth AI-based fraud and anti-money laundering risk detection platform that serves banks, insurance companies, and the cryptocurrency industry. It helps organizations manage compliance and risk by providing real-time insights and data-driven solutions, differentiating itself with advanced machine learning algorithms and comprehensive data coverage. The platform is primarily targeted at financial institutions and businesses in need of robust compliance and risk management tools. Track Topic" [ref=f632e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/complyadvantage
+                    - link "ComplyAdvantage 12.1K Volume +950% Growth AI-based fraud and anti-money laundering risk detection platform that serves banks, insurance companies, and the cryptocurrency industry. It helps organizations manage compliance and risk by providing real-time insights and data-driven solutions, differentiating itself with advanced machine learning algorithms and comprehensive data coverage. The platform is primarily targeted at financial institutions and businesses in need of robust compliance and risk management tools. Track Topic" [ref=f632e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/complyadvantage
+                      - generic [ref=f632e755]:
+                        - generic [ref=f632e756]:
+                          - generic [ref=f632e758]: ComplyAdvantage
+                          - generic [ref=f632e761]:
+                            - generic [ref=f632e762]:
+                              - generic [ref=f632e763]: 12.1K
+                              - generic [ref=f632e764]: Volume
+                            - generic [ref=f632e765]:
+                              - generic [ref=f632e766]: +950%
+                              - generic [ref=f632e767]: Growth
+                        - generic [ref=f632e771]:
+                          - generic [ref=f632e772]: AI-based fraud and anti-money laundering risk detection platform that serves banks, insurance companies, and the cryptocurrency industry. It helps organizations manage compliance and risk by providing real-time insights and data-driven solutions, differentiating itself with advanced machine learning algorithms and comprehensive data coverage. The platform is primarily targeted at financial institutions and businesses in need of robust compliance and risk management tools.
+                          - generic [ref=f632e776]: Track Topic
+                  - link "Everlaw 12.1K Volume +543% Growth Software company founded in 2010, focused on creating software for the legal profession. Everlaw differentiates itself by emphasizing a diverse team and long-term growth, providing advanced tools for legal professionals to manage and analyze legal documents efficiently. The primary target demographic includes legal professionals, law firms, and corporate legal departments seeking innovative solutions for document review and case management. Track Topic" [ref=f632e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/everlaw
+                    - link "Everlaw 12.1K Volume +543% Growth Software company founded in 2010, focused on creating software for the legal profession. Everlaw differentiates itself by emphasizing a diverse team and long-term growth, providing advanced tools for legal professionals to manage and analyze legal documents efficiently. The primary target demographic includes legal professionals, law firms, and corporate legal departments seeking innovative solutions for document review and case management. Track Topic" [ref=f632e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/everlaw
+                      - generic [ref=f632e780]:
+                        - generic [ref=f632e781]:
+                          - generic [ref=f632e783]: Everlaw
+                          - generic [ref=f632e786]:
+                            - generic [ref=f632e787]:
+                              - generic [ref=f632e788]: 12.1K
+                              - generic [ref=f632e789]: Volume
+                            - generic [ref=f632e790]:
+                              - generic [ref=f632e791]: +543%
+                              - generic [ref=f632e792]: Growth
+                        - generic [ref=f632e796]:
+                          - generic [ref=f632e797]: Software company founded in 2010, focused on creating software for the legal profession. Everlaw differentiates itself by emphasizing a diverse team and long-term growth, providing advanced tools for legal professionals to manage and analyze legal documents efficiently. The primary target demographic includes legal professionals, law firms, and corporate legal departments seeking innovative solutions for document review and case management.
+                          - generic [ref=f632e801]: Track Topic
+                  - link "Summize 12.1K Volume +600% Growth Contract Lifecycle Management solution designed for forward-thinking in-house legal and commercial teams. Summize streamlines the contract management process by integrating with existing tools and providing real-time insights, which differentiates it from traditional contract management systems. The primary users of Summize are in-house legal and commercial teams looking to enhance efficiency and reduce the complexity of contract management. Track Topic" [ref=f632e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/summize
+                    - link "Summize 12.1K Volume +600% Growth Contract Lifecycle Management solution designed for forward-thinking in-house legal and commercial teams. Summize streamlines the contract management process by integrating with existing tools and providing real-time insights, which differentiates it from traditional contract management systems. The primary users of Summize are in-house legal and commercial teams looking to enhance efficiency and reduce the complexity of contract management. Track Topic" [ref=f632e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/summize
+                      - generic [ref=f632e805]:
+                        - generic [ref=f632e806]:
+                          - generic [ref=f632e808]: Summize
+                          - generic [ref=f632e811]:
+                            - generic [ref=f632e812]:
+                              - generic [ref=f632e813]: 12.1K
+                              - generic [ref=f632e814]: Volume
+                            - generic [ref=f632e815]:
+                              - generic [ref=f632e816]: +600%
+                              - generic [ref=f632e817]: Growth
+                        - generic [ref=f632e821]:
+                          - generic [ref=f632e822]: Contract Lifecycle Management solution designed for forward-thinking in-house legal and commercial teams. Summize streamlines the contract management process by integrating with existing tools and providing real-time insights, which differentiates it from traditional contract management systems. The primary users of Summize are in-house legal and commercial teams looking to enhance efficiency and reduce the complexity of contract management.
+                          - generic [ref=f632e826]: Track Topic
+                  - link "verifiable 12.1K Volume +850% Growth Verifiable credentials are digital, tamper-evident, and cryptographically secure credentials used for identification purposes, such as digital IDs, birth certificates, and educational certificates. These credentials provide a secure and efficient way to verify personal information, reducing the risk of fraud and enhancing trust in digital transactions. Verifiable credentials are particularly beneficial for organizations and individuals requiring secure and reliable identity verification, such as educational institutions, employers, and government agencies. Track Topic" [ref=f632e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/verifiable
+                    - link "verifiable 12.1K Volume +850% Growth Verifiable credentials are digital, tamper-evident, and cryptographically secure credentials used for identification purposes, such as digital IDs, birth certificates, and educational certificates. These credentials provide a secure and efficient way to verify personal information, reducing the risk of fraud and enhancing trust in digital transactions. Verifiable credentials are particularly beneficial for organizations and individuals requiring secure and reliable identity verification, such as educational institutions, employers, and government agencies. Track Topic" [ref=f632e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/verifiable
+                      - generic [ref=f632e830]:
+                        - generic [ref=f632e831]:
+                          - generic [ref=f632e833]: verifiable
+                          - generic [ref=f632e836]:
+                            - generic [ref=f632e837]:
+                              - generic [ref=f632e838]: 12.1K
+                              - generic [ref=f632e839]: Volume
+                            - generic [ref=f632e840]:
+                              - generic [ref=f632e841]: +850%
+                              - generic [ref=f632e842]: Growth
+                        - generic [ref=f632e846]:
+                          - generic [ref=f632e847]: Verifiable credentials are digital, tamper-evident, and cryptographically secure credentials used for identification purposes, such as digital IDs, birth certificates, and educational certificates. These credentials provide a secure and efficient way to verify personal information, reducing the risk of fraud and enhancing trust in digital transactions. Verifiable credentials are particularly beneficial for organizations and individuals requiring secure and reliable identity verification, such as educational institutions, employers, and government agencies.
+                          - generic [ref=f632e851]: Track Topic
+                  - link "Lawpath 9.9K Volume +121% Growth Legal software platform in Australia that provides online and transparent legal solutions for businesses and individuals. Lawpath differentiates itself by offering a comprehensive suite of legal services, including document creation, legal advice, and business registration, primarily aimed at small businesses. The platform is particularly beneficial for small business owners and entrepreneurs seeking accessible and cost-effective legal support. Track Topic" [ref=f632e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lawpath
+                    - link "Lawpath 9.9K Volume +121% Growth Legal software platform in Australia that provides online and transparent legal solutions for businesses and individuals. Lawpath differentiates itself by offering a comprehensive suite of legal services, including document creation, legal advice, and business registration, primarily aimed at small businesses. The platform is particularly beneficial for small business owners and entrepreneurs seeking accessible and cost-effective legal support. Track Topic" [ref=f632e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lawpath
+                      - generic [ref=f632e855]:
+                        - generic [ref=f632e856]:
+                          - generic [ref=f632e858]: Lawpath
+                          - generic [ref=f632e861]:
+                            - generic [ref=f632e862]:
+                              - generic [ref=f632e863]: 9.9K
+                              - generic [ref=f632e864]: Volume
+                            - generic [ref=f632e865]:
+                              - generic [ref=f632e866]: +121%
+                              - generic [ref=f632e867]: Growth
+                        - generic [ref=f632e871]:
+                          - generic [ref=f632e872]: Legal software platform in Australia that provides online and transparent legal solutions for businesses and individuals. Lawpath differentiates itself by offering a comprehensive suite of legal services, including document creation, legal advice, and business registration, primarily aimed at small businesses. The platform is particularly beneficial for small business owners and entrepreneurs seeking accessible and cost-effective legal support.
+                          - generic [ref=f632e876]: Track Topic
+                  - link "Unicourt 6.6K Volume +231% Growth LegalTech company providing real-time court data through an API-first suite. It offers a user-friendly interface and a comprehensive database, enabling users to search and find structured data easily, and supports importing and exporting files, reports, and other data to and from various software applications. UniCourt primarily serves legal professionals, researchers, and businesses seeking enhanced legal research and analytics capabilities. Track Topic" [ref=f632e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/unicourt
+                    - link "Unicourt 6.6K Volume +231% Growth LegalTech company providing real-time court data through an API-first suite. It offers a user-friendly interface and a comprehensive database, enabling users to search and find structured data easily, and supports importing and exporting files, reports, and other data to and from various software applications. UniCourt primarily serves legal professionals, researchers, and businesses seeking enhanced legal research and analytics capabilities. Track Topic" [ref=f632e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unicourt
+                      - generic [ref=f632e880]:
+                        - generic [ref=f632e881]:
+                          - generic [ref=f632e883]: Unicourt
+                          - generic [ref=f632e886]:
+                            - generic [ref=f632e887]:
+                              - generic [ref=f632e888]: 6.6K
+                              - generic [ref=f632e889]: Volume
+                            - generic [ref=f632e890]:
+                              - generic [ref=f632e891]: +231%
+                              - generic [ref=f632e892]: Growth
+                        - generic [ref=f632e896]:
+                          - generic [ref=f632e897]: LegalTech company providing real-time court data through an API-first suite. It offers a user-friendly interface and a comprehensive database, enabling users to search and find structured data easily, and supports importing and exporting files, reports, and other data to and from various software applications. UniCourt primarily serves legal professionals, researchers, and businesses seeking enhanced legal research and analytics capabilities.
+                          - generic [ref=f632e901]: Track Topic
+                  - link "Legal pigeon 5.4K Volume +411% Growth Platform designed to assist lawyers in finding substitute attorneys for court hearings, providing a streamlined process for legal professionals. Legal Pigeon offers features such as document sharing and post-hearing reports, which enhance communication and efficiency in legal proceedings. This platform is particularly beneficial for lawyers and law firms seeking reliable and efficient solutions for managing court appearances and related tasks. Track Topic" [ref=f632e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/legal-pigeon
+                    - link "Legal pigeon 5.4K Volume +411% Growth Platform designed to assist lawyers in finding substitute attorneys for court hearings, providing a streamlined process for legal professionals. Legal Pigeon offers features such as document sharing and post-hearing reports, which enhance communication and efficiency in legal proceedings. This platform is particularly beneficial for lawyers and law firms seeking reliable and efficient solutions for managing court appearances and related tasks. Track Topic" [ref=f632e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/legal-pigeon
+                      - generic [ref=f632e905]:
+                        - generic [ref=f632e906]:
+                          - generic [ref=f632e908]: Legal pigeon
+                          - generic [ref=f632e911]:
+                            - generic [ref=f632e912]:
+                              - generic [ref=f632e913]: 5.4K
+                              - generic [ref=f632e914]: Volume
+                            - generic [ref=f632e915]:
+                              - generic [ref=f632e916]: +411%
+                              - generic [ref=f632e917]: Growth
+                        - generic [ref=f632e921]:
+                          - generic [ref=f632e922]: Platform designed to assist lawyers in finding substitute attorneys for court hearings, providing a streamlined process for legal professionals. Legal Pigeon offers features such as document sharing and post-hearing reports, which enhance communication and efficiency in legal proceedings. This platform is particularly beneficial for lawyers and law firms seeking reliable and efficient solutions for managing court appearances and related tasks.
+                          - generic [ref=f632e926]: Track Topic
+                  - link "Robin ai 5.4K Volume +8300% Growth Company specializing in legal technology, particularly in the area of Mergers and Acquisitions (M&A). Robin AI differentiates itself by automating and enhancing the process of creating and managing M&A contracts, and has launched a product called GenAI Due Diligence Reports, which uses generative AI to streamline the due diligence process. The primary target demographic includes legal professionals and firms involved in M&A activities seeking to improve efficiency and accuracy in their workflows. Track Topic" [ref=f632e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/robin-ai
+                    - link "Robin ai 5.4K Volume +8300% Growth Company specializing in legal technology, particularly in the area of Mergers and Acquisitions (M&A). Robin AI differentiates itself by automating and enhancing the process of creating and managing M&A contracts, and has launched a product called GenAI Due Diligence Reports, which uses generative AI to streamline the due diligence process. The primary target demographic includes legal professionals and firms involved in M&A activities seeking to improve efficiency and accuracy in their workflows. Track Topic" [ref=f632e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/robin-ai
+                      - generic [ref=f632e930]:
+                        - generic [ref=f632e931]:
+                          - generic [ref=f632e933]: Robin ai
+                          - generic [ref=f632e936]:
+                            - generic [ref=f632e937]:
+                              - generic [ref=f632e938]: 5.4K
+                              - generic [ref=f632e939]: Volume
+                            - generic [ref=f632e940]:
+                              - generic [ref=f632e941]: +8300%
+                              - generic [ref=f632e942]: Growth
+                        - generic [ref=f632e946]:
+                          - generic [ref=f632e947]: Company specializing in legal technology, particularly in the area of Mergers and Acquisitions (M&A). Robin AI differentiates itself by automating and enhancing the process of creating and managing M&A contracts, and has launched a product called GenAI Due Diligence Reports, which uses generative AI to streamline the due diligence process. The primary target demographic includes legal professionals and firms involved in M&A activities seeking to improve efficiency and accuracy in their workflows.
+                          - generic [ref=f632e951]: Track Topic
+                  - link "ymyl 5.4K Volume +427% Growth YMYL stands for 'Your Money or Your Life,' referring to web pages or content that can significantly impact a person's future happiness, health, financial stability, or safety. Google holds YMYL content to higher standards of quality and trustworthiness to ensure that users receive accurate and reliable information. This type of content is particularly relevant to individuals seeking information on critical topics such as health, finance, and safety. Track Topic" [ref=f632e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ymyl
+                    - link "ymyl 5.4K Volume +427% Growth YMYL stands for 'Your Money or Your Life,' referring to web pages or content that can significantly impact a person's future happiness, health, financial stability, or safety. Google holds YMYL content to higher standards of quality and trustworthiness to ensure that users receive accurate and reliable information. This type of content is particularly relevant to individuals seeking information on critical topics such as health, finance, and safety. Track Topic" [ref=f632e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ymyl
+                      - generic [ref=f632e955]:
+                        - generic [ref=f632e956]:
+                          - generic [ref=f632e958]: ymyl
+                          - generic [ref=f632e961]:
+                            - generic [ref=f632e962]:
+                              - generic [ref=f632e963]: 5.4K
+                              - generic [ref=f632e964]: Volume
+                            - generic [ref=f632e965]:
+                              - generic [ref=f632e966]: +427%
+                              - generic [ref=f632e967]: Growth
+                        - generic [ref=f632e971]:
+                          - generic [ref=f632e972]: YMYL stands for 'Your Money or Your Life,' referring to web pages or content that can significantly impact a person's future happiness, health, financial stability, or safety. Google holds YMYL content to higher standards of quality and trustworthiness to ensure that users receive accurate and reliable information. This type of content is particularly relevant to individuals seeking information on critical topics such as health, finance, and safety.
+                          - generic [ref=f632e976]: Track Topic
+                  - link "Cloudlex 4.4K Volume +729% Growth A software company based in New York that specializes in providing cloud-based legal software designed exclusively for plaintiff personal injury law firms. Their platform helps law firms manage and grow their practice by offering tools for case management, from intake through closure and beyond, featuring an intuitive interface, 24/7 access, and an infrastructure-free setup, making it secure and cost-effective. The primary users of this software are plaintiff personal injury law firms seeking efficient and comprehensive case management solutions. Track Topic" [ref=f632e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloudlex
+                    - link "Cloudlex 4.4K Volume +729% Growth A software company based in New York that specializes in providing cloud-based legal software designed exclusively for plaintiff personal injury law firms. Their platform helps law firms manage and grow their practice by offering tools for case management, from intake through closure and beyond, featuring an intuitive interface, 24/7 access, and an infrastructure-free setup, making it secure and cost-effective. The primary users of this software are plaintiff personal injury law firms seeking efficient and comprehensive case management solutions. Track Topic" [ref=f632e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloudlex
+                      - generic [ref=f632e980]:
+                        - generic [ref=f632e981]:
+                          - generic [ref=f632e983]: Cloudlex
+                          - generic [ref=f632e986]:
+                            - generic [ref=f632e987]:
+                              - generic [ref=f632e988]: 4.4K
+                              - generic [ref=f632e989]: Volume
+                            - generic [ref=f632e990]:
+                              - generic [ref=f632e991]: +729%
+                              - generic [ref=f632e992]: Growth
+                        - generic [ref=f632e996]:
+                          - generic [ref=f632e997]: A software company based in New York that specializes in providing cloud-based legal software designed exclusively for plaintiff personal injury law firms. Their platform helps law firms manage and grow their practice by offering tools for case management, from intake through closure and beyond, featuring an intuitive interface, 24/7 access, and an infrastructure-free setup, making it secure and cost-effective. The primary users of this software are plaintiff personal injury law firms seeking efficient and comprehensive case management solutions.
+                          - generic [ref=f632e1001]: Track Topic
+                - generic [ref=f632e1003]:
+                  - generic [ref=f632e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f632e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/legal-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link [ref=f632e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/legal-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f632e1007]
+              - contentinfo [ref=f632e1009]:
+                - paragraph [ref=f632e1010]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f631e39]:
+          - list "유용한 링크" [ref=f631e41]:
+            - listitem [ref=f631e42]:
+              - link "쿠키 설정" [ref=f631e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f631e44]:
+              - link "법률 정보" [ref=f631e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f631e46]:
+              - link "문의하기" [ref=f631e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f631e48] [cursor=pointer]
+        - contentinfo [ref=f631e53]:
+          - generic [ref=f631e54]:
+            - generic [ref=f631e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f631e56]
+              - paragraph [ref=f631e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f631e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f631e59]:
+              - generic [ref=f631e60]:
+                - paragraph [ref=f631e61]: Semrush
+                - list [ref=f631e62]:
+                  - listitem [ref=f631e63]:
+                    - link "Semrush One" [ref=f631e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f631e65]:
+                    - link "기능" [ref=f631e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f631e67]:
+                    - link "가격" [ref=f631e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f631e69]:
+                    - link "Semrush 비교" [ref=f631e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f631e71]:
+                    - link "성공사례" [ref=f631e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f631e73]:
+                    - link "통계 자료 및 수치" [ref=f631e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f631e75]:
+                    - link "제휴 프로그램" [ref=f631e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f631e77]:
+                - paragraph [ref=f631e78]: 추가 도구
+                - list [ref=f631e79]:
+                  - listitem [ref=f631e80]:
+                    - link "엔터프라이즈 SEO" [ref=f631e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f631e82]:
+                    - link "엔터프라이즈 AIO" [ref=f631e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f631e84]:
+                    - link "엔터프라이즈 SI" [ref=f631e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f631e86]:
+                    - link "Insights24" [ref=f631e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f631e88]:
+                    - link "Mfour" [ref=f631e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f631e90]:
+                    - link "App Center" [ref=f631e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f631e92]:
+                    - link "상위 웹사이트" [ref=f631e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f631e94]:
+                    - link "무료 도구" [ref=f631e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f631e96]:
+                    - link "Sensor" [ref=f631e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f631e98]:
+                - paragraph [ref=f631e99]: 회사
+                - list [ref=f631e100]:
+                  - listitem [ref=f631e101]:
+                    - link "회사 정보" [ref=f631e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f631e103]:
+                    - link "뉴스" [ref=f631e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f631e105]:
+                    - link "지원 가능 직무" [ref=f631e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f631e107]:
+                    - link "파트너" [ref=f631e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f631e109]:
+                    - link "Semrush Select" [ref=f631e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f631e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f631e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f631e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f631e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f631e115]:
+                    - link "문의하기" [ref=f631e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f631e117]:
+                - generic [ref=f631e118]:
+                  - paragraph [ref=f631e119]: 지원
+                  - list [ref=f631e120]:
+                    - listitem [ref=f631e121]:
+                      - link "지식 베이스" [ref=f631e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f631e123]:
+                      - link "아카데미" [ref=f631e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f631e125]:
+                      - link "Semrush API" [ref=f631e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f631e127]:
+                  - paragraph [ref=f631e128]: 업계 뉴스
+                  - list [ref=f631e129]:
+                    - listitem [ref=f631e130]:
+                      - link "Semrush 블로그" [ref=f631e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f631e132]:
+                      - link "웨비나" [ref=f631e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f631e134]:
+                      - link "앰배서더 프로그램" [ref=f631e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f631e136]:
+              - list [ref=f631e137]:
+                - listitem [ref=f631e138]:
+                  - link "Semrush linkedin" [ref=f631e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f631e140]:
+                  - link "Semrush instagram" [ref=f631e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f631e142]:
+                  - link "Semrush tiktok" [ref=f631e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f631e144]:
+                  - link "Semrush youtube" [ref=f631e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f631e146]:
+                  - link "Semrush facebook" [ref=f631e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f631e148]:
+                  - link "Semrush twitter" [ref=f631e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f631e150]:
+                - link "Adobe" [ref=f631e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f631e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f631e154]:
+              - listitem [ref=f631e155]:
+                - link "개인정보처리방침" [ref=f631e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f631e157]:
+                - link "서비스 약관" [ref=f631e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f631e159]:
+                - link "쿠키 설정" [ref=f631e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f631e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f631e164]:
+    
+  - button "Open Intercom Messenger" [ref=f631e165] [cursor=pointer]:
+    - img [ref=f631e167]
+    - generic:
+      - img

@@ -1,0 +1,1067 @@
+- generic [active] [ref=f761e1]:
+  - generic [ref=f761e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f761e4]
+    - generic [ref=f761e5]:
+      - main [ref=f761e6]:
+        - generic [ref=f761e8]:
+          - generic [ref=f761e10]:
+            - generic [ref=f761e11]:
+              - link "Go to Semrush home" [ref=f761e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f761e13]
+              - navigation [ref=f761e15]:
+                - link "My apps" [ref=f761e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f761e18]: My apps
+                - link "Store" [ref=f761e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f761e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f761e22]:
+              - link "Exploding Topics" [ref=f761e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f761e25]: Exploding Topics
+            - generic [ref=f761e26]:
+              - link "User manual" [ref=f761e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f761e28]:
+                  - img
+                  - generic [ref=f761e29]: User manual
+              - button "Send feedback" [ref=f761e30] [cursor=pointer]:
+                - generic [ref=f761e31]:
+                  - img
+                  - generic [ref=f761e32]: Send feedback
+              - button "Open the app settings menu" [ref=f761e33] [cursor=pointer]:
+                - img [ref=f761e35]
+          - iframe [ref=f761e38]:
+            - generic [ref=f762e81]:
+              - generic [ref=f762e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f762e83]:
+                  - link [ref=f762e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f762e85]
+                  - link "Dashboard" [ref=f762e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f762e105]
+                    - generic [ref=f762e109]: Dashboard
+                  - link "Trend Tracking" [ref=f762e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f762e112]
+                    - generic [ref=f762e120]: Trend Tracking
+                  - link "Trends Database" [ref=f762e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f762e123]
+                    - generic [ref=f762e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f762e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f762e131]
+                    - generic [ref=f762e135]: TikTok Insights
+                    - generic [ref=f762e136]: BETA
+                  - link "Trend Analysis" [ref=f762e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f762e139]
+                    - generic [ref=f762e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f762e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f762e146]
+                    - generic [ref=f762e149]: Trending Startups
+                    - img [ref=f762e150]
+                  - link "Trending Products" [ref=f762e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f762e154]
+                    - generic [ref=f762e161]: Trending Products
+                  - link "Meta Trends" [ref=f762e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f762e164]
+                    - generic [ref=f762e168]: Meta Trends
+                  - link "Reports Library" [ref=f762e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f762e171]
+                    - generic [ref=f762e178]: Reports Library
+                  - link "API Access" [ref=f762e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f762e181]
+                    - generic [ref=f762e185]: API Access
+              - generic [ref=f762e186]:
+                - generic [ref=f762e187]:
+                  - text: Trending Startups
+                  - button "Export Startups to CSV" [ref=f762e189] [cursor=pointer]:
+                    - img [ref=f762e190]
+                    - text: Export Startups to CSV
+                - generic [ref=f762e196]:
+                  - generic [ref=f762e197]:
+                    - generic [ref=f762e198]: TIMEFRAME
+                    - generic [ref=f762e200] [cursor=pointer]:
+                      - generic [ref=f762e201]: 5 years
+                      - img [ref=f762e202]
+                  - generic [ref=f762e204]:
+                    - generic [ref=f762e205]: category
+                    - generic [ref=f762e207] [cursor=pointer]:
+                      - generic [ref=f762e208]: All
+                      - img [ref=f762e209]
+                  - generic [ref=f762e211]:
+                    - generic [ref=f762e212]: Growth
+                    - generic [ref=f762e214] [cursor=pointer]:
+                      - generic [ref=f762e215]: all
+                      - img [ref=f762e216]
+                  - generic [ref=f762e218]:
+                    - generic [ref=f762e219]: Volume
+                    - generic [ref=f762e221] [cursor=pointer]:
+                      - generic [ref=f762e222]: all
+                      - img [ref=f762e223]
+                  - generic [ref=f762e225]:
+                    - generic [ref=f762e226]: TOTAL FUNDING
+                    - generic [ref=f762e228] [cursor=pointer]:
+                      - generic [ref=f762e229]: all
+                      - img [ref=f762e230]
+                  - generic [ref=f762e232]:
+                    - generic [ref=f762e233]: LATEST ROUND
+                    - generic [ref=f762e235] [cursor=pointer]:
+                      - generic [ref=f762e236]: bootstrapped
+                      - img [ref=f762e237]
+                  - generic [ref=f762e239]:
+                    - generic [ref=f762e240]: NO. EMPLOYEES
+                    - generic [ref=f762e242] [cursor=pointer]:
+                      - generic [ref=f762e243]: all
+                      - img [ref=f762e244]
+                  - generic [ref=f762e246]:
+                    - generic [ref=f762e247]: LOCATION
+                    - generic [ref=f762e249] [cursor=pointer]:
+                      - generic [ref=f762e250]: all
+                      - img [ref=f762e251]
+                - generic [ref=f762e253]:
+                  - table [ref=f762e254] [cursor=pointer]:
+                    - rowgroup [ref=f762e255]:
+                      - row "Company Name Growth Volume Total Funding Latest Round No. Employees Categories" [ref=f762e256]:
+                        - columnheader "Company Name" [ref=f762e257]:
+                          - generic [ref=f762e258]:
+                            - generic [ref=f762e260]: Company Name
+                            - img [ref=f762e262]
+                        - columnheader "Growth" [ref=f762e264]:
+                          - generic [ref=f762e265]:
+                            - generic [ref=f762e267]: Growth
+                            - img [ref=f762e270]
+                            - img [ref=f762e273]
+                        - columnheader "Volume" [ref=f762e275]:
+                          - generic [ref=f762e276]:
+                            - generic [ref=f762e278]: Volume
+                            - img [ref=f762e281]
+                            - img [ref=f762e284]
+                        - columnheader "Total Funding" [ref=f762e286]:
+                          - generic [ref=f762e287]:
+                            - generic [ref=f762e289]: Total Funding
+                            - img [ref=f762e291]
+                        - columnheader "Latest Round" [ref=f762e293]:
+                          - generic [ref=f762e294]:
+                            - generic [ref=f762e296]: Latest Round
+                            - img [ref=f762e298]
+                        - columnheader "No. Employees" [ref=f762e300]:
+                          - generic [ref=f762e301]:
+                            - generic [ref=f762e303]: No. Employees
+                            - img [ref=f762e305]
+                        - columnheader "Categories" [ref=f762e307]
+                    - rowgroup [ref=f762e308]:
+                      - row "Growthspace Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions. +6600% 1K $44M Bootstrapped 1-10 Business Technology Health & Wellness" [ref=f762e309]:
+                        - cell "Growthspace Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions." [ref=f762e310]:
+                          - generic [ref=f762e311]:
+                            - img [ref=f762e313]
+                            - generic [ref=f762e314]:
+                              - generic [ref=f762e315]: Growthspace
+                              - generic [ref=f762e316]: Software company that provides a platform for organizations to assess skill gaps and automate the execution and measurement of development programs. Growthspace differentiates itself by utilizing a network of over 2,800 global experts to deliver personalized learning experiences and measurable outcomes. The platform is primarily targeted at businesses and HR professionals seeking to enhance employee development and performance through data-driven solutions.
+                        - cell "+6600%" [ref=f762e317]:
+                          - generic [ref=f762e319]: +6600%
+                        - cell "1K" [ref=f762e322]:
+                          - generic [ref=f762e323]: 1K
+                        - cell "$44M" [ref=f762e324]:
+                          - generic [ref=f762e325]: $44M
+                        - cell "Bootstrapped" [ref=f762e326]:
+                          - generic [ref=f762e327]: Bootstrapped
+                        - cell "1-10" [ref=f762e328]:
+                          - generic [ref=f762e329]: 1-10
+                        - cell "Business Technology Health & Wellness" [ref=f762e330]:
+                          - generic [ref=f762e331]:
+                            - text: Business
+                            - text: Technology
+                            - text: Health & Wellness
+                          - link [ref=f762e332]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/growthspace
+                      - row "Pelsee Brand offering various dash cameras and rearview mirror cameras for vehicles, featuring advanced driving assistance systems, high-resolution recording, and night vision capabilities. Pelsee differentiates itself by integrating cutting-edge technology to enhance driving safety and provide clear, reliable footage in various lighting conditions. The products are primarily targeted at vehicle owners seeking enhanced security and monitoring features for their cars. +6600% 0-100 Bootstrapped Bootstrapped 1-10 Technology Industry Artificial Intelligence" [ref=f762e333]:
+                        - cell "Pelsee Brand offering various dash cameras and rearview mirror cameras for vehicles, featuring advanced driving assistance systems, high-resolution recording, and night vision capabilities. Pelsee differentiates itself by integrating cutting-edge technology to enhance driving safety and provide clear, reliable footage in various lighting conditions. The products are primarily targeted at vehicle owners seeking enhanced security and monitoring features for their cars." [ref=f762e334]:
+                          - generic [ref=f762e335]:
+                            - img [ref=f762e337]
+                            - generic [ref=f762e338]:
+                              - generic [ref=f762e339]: Pelsee
+                              - generic [ref=f762e340]: Brand offering various dash cameras and rearview mirror cameras for vehicles, featuring advanced driving assistance systems, high-resolution recording, and night vision capabilities. Pelsee differentiates itself by integrating cutting-edge technology to enhance driving safety and provide clear, reliable footage in various lighting conditions. The products are primarily targeted at vehicle owners seeking enhanced security and monitoring features for their cars.
+                        - cell "+6600%" [ref=f762e341]:
+                          - generic [ref=f762e343]: +6600%
+                        - cell "0-100" [ref=f762e346]:
+                          - generic [ref=f762e347]: 0-100
+                        - cell "Bootstrapped" [ref=f762e348]:
+                          - generic [ref=f762e349]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e350]:
+                          - generic [ref=f762e351]: Bootstrapped
+                        - cell "1-10" [ref=f762e352]:
+                          - generic [ref=f762e353]: 1-10
+                        - cell "Technology Industry Artificial Intelligence" [ref=f762e354]:
+                          - generic [ref=f762e355]:
+                            - text: Technology
+                            - text: Industry
+                            - text: Artificial Intelligence
+                          - link [ref=f762e356]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/pelsee
+                      - row "Wolfbox Brand offering advanced dash cams and smart rearview mirrors for vehicles, featuring high-resolution cameras, touch screens, and additional functionalities like night vision and parking monitoring. Wolfbox differentiates itself by integrating multiple features into a single device, enhancing both safety and convenience for drivers. The primary target demographic includes vehicle owners seeking enhanced security and advanced monitoring capabilities for their cars. +6500% 49.5K Bootstrapped Bootstrapped 101-250 Business Technology Retail" [ref=f762e357]:
+                        - cell "Wolfbox Brand offering advanced dash cams and smart rearview mirrors for vehicles, featuring high-resolution cameras, touch screens, and additional functionalities like night vision and parking monitoring. Wolfbox differentiates itself by integrating multiple features into a single device, enhancing both safety and convenience for drivers. The primary target demographic includes vehicle owners seeking enhanced security and advanced monitoring capabilities for their cars." [ref=f762e358]:
+                          - generic [ref=f762e359]:
+                            - img [ref=f762e361]
+                            - generic [ref=f762e362]:
+                              - generic [ref=f762e363]: Wolfbox
+                              - generic [ref=f762e364]: Brand offering advanced dash cams and smart rearview mirrors for vehicles, featuring high-resolution cameras, touch screens, and additional functionalities like night vision and parking monitoring. Wolfbox differentiates itself by integrating multiple features into a single device, enhancing both safety and convenience for drivers. The primary target demographic includes vehicle owners seeking enhanced security and advanced monitoring capabilities for their cars.
+                        - cell "+6500%" [ref=f762e365]:
+                          - generic [ref=f762e367]: +6500%
+                        - cell "49.5K" [ref=f762e370]:
+                          - generic [ref=f762e371]: 49.5K
+                        - cell "Bootstrapped" [ref=f762e372]:
+                          - generic [ref=f762e373]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e374]:
+                          - generic [ref=f762e375]: Bootstrapped
+                        - cell "101-250" [ref=f762e376]:
+                          - generic [ref=f762e377]: 101-250
+                        - cell "Business Technology Retail" [ref=f762e378]:
+                          - generic [ref=f762e379]:
+                            - text: Business
+                            - text: Technology
+                            - text: Retail
+                          - link [ref=f762e380]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/wolfbox
+                      - row "Invited clubs Invited clubs, formerly known as ClubCorp Holdings, Inc., is a company that manages private golf and country clubs. The rebranding to 'Invited' was intended to convey a message of inclusivity, indicating that all are welcome at their facilities, differentiating it from competitors by emphasizing a welcoming atmosphere. The company primarily serves golf enthusiasts, fitness seekers, and individuals looking for exclusive social and recreational experiences. +6500% 12.1K $173.2M Bootstrapped 10001+ Business Lifestyle & Culture Travel" [ref=f762e381]:
+                        - cell "Invited clubs Invited clubs, formerly known as ClubCorp Holdings, Inc., is a company that manages private golf and country clubs. The rebranding to 'Invited' was intended to convey a message of inclusivity, indicating that all are welcome at their facilities, differentiating it from competitors by emphasizing a welcoming atmosphere. The company primarily serves golf enthusiasts, fitness seekers, and individuals looking for exclusive social and recreational experiences." [ref=f762e382]:
+                          - generic [ref=f762e383]:
+                            - img [ref=f762e385]
+                            - generic [ref=f762e386]:
+                              - generic [ref=f762e387]: Invited clubs
+                              - generic [ref=f762e388]: Invited clubs, formerly known as ClubCorp Holdings, Inc., is a company that manages private golf and country clubs. The rebranding to 'Invited' was intended to convey a message of inclusivity, indicating that all are welcome at their facilities, differentiating it from competitors by emphasizing a welcoming atmosphere. The company primarily serves golf enthusiasts, fitness seekers, and individuals looking for exclusive social and recreational experiences.
+                        - cell "+6500%" [ref=f762e389]:
+                          - generic [ref=f762e391]: +6500%
+                        - cell "12.1K" [ref=f762e394]:
+                          - generic [ref=f762e395]: 12.1K
+                        - cell "$173.2M" [ref=f762e396]:
+                          - generic [ref=f762e397]: $173.2M
+                        - cell "Bootstrapped" [ref=f762e398]:
+                          - generic [ref=f762e399]: Bootstrapped
+                        - cell "10001+" [ref=f762e400]:
+                          - generic [ref=f762e401]: 10001+
+                        - cell "Business Lifestyle & Culture Travel" [ref=f762e402]:
+                          - generic [ref=f762e403]:
+                            - text: Business
+                            - text: Lifestyle & Culture
+                            - text: Travel
+                          - link [ref=f762e404]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/invited-clubs
+                      - row "Gruns Daily greens gummies designed to support gut health, immune function, brain and memory support, and overall wellness. These gummies are formulated with a variety of vitamins, minerals, and nutrient-dense ingredients, including organic spirulina and chlorella, to provide comprehensive health benefits. Gruns are targeted at individuals seeking a convenient and tasty way to enhance their daily nutrient intake and overall well-being. +6500% 246K Undisclosed Bootstrapped 11-50 Vitamins & Supplements Nutrition Health & Wellness" [ref=f762e405]:
+                        - cell "Gruns Daily greens gummies designed to support gut health, immune function, brain and memory support, and overall wellness. These gummies are formulated with a variety of vitamins, minerals, and nutrient-dense ingredients, including organic spirulina and chlorella, to provide comprehensive health benefits. Gruns are targeted at individuals seeking a convenient and tasty way to enhance their daily nutrient intake and overall well-being." [ref=f762e406]:
+                          - generic [ref=f762e407]:
+                            - img [ref=f762e409]
+                            - generic [ref=f762e410]:
+                              - generic [ref=f762e411]: Gruns
+                              - generic [ref=f762e412]: Daily greens gummies designed to support gut health, immune function, brain and memory support, and overall wellness. These gummies are formulated with a variety of vitamins, minerals, and nutrient-dense ingredients, including organic spirulina and chlorella, to provide comprehensive health benefits. Gruns are targeted at individuals seeking a convenient and tasty way to enhance their daily nutrient intake and overall well-being.
+                        - cell "+6500%" [ref=f762e413]:
+                          - generic [ref=f762e415]: +6500%
+                        - cell "246K" [ref=f762e418]:
+                          - generic [ref=f762e419]: 246K
+                        - cell "Undisclosed" [ref=f762e420]:
+                          - generic [ref=f762e421]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e422]:
+                          - generic [ref=f762e423]: Bootstrapped
+                        - cell "11-50" [ref=f762e424]:
+                          - generic [ref=f762e425]: 11-50
+                        - cell "Vitamins & Supplements Nutrition Health & Wellness" [ref=f762e426]:
+                          - generic [ref=f762e427]:
+                            - text: Vitamins & Supplements
+                            - text: Nutrition
+                            - text: Health & Wellness
+                          - link [ref=f762e428]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/gruns
+                      - row "Skintific Skincare brand led by renowned dermatologist Dr. Elena Martinez, focusing on addressing diverse skin concerns with scientific precision and sustainability. Skintific differentiates itself by utilizing advanced technologies such as LED light therapy to reduce and prevent wrinkles, offering effective and innovative skincare solutions. The brand primarily targets individuals seeking scientifically-backed skincare products to address aging and other skin concerns. +6500% 246K Bootstrapped Bootstrapped 11-50 Beauty Health & Wellness Skincare" [ref=f762e429]:
+                        - cell "Skintific Skincare brand led by renowned dermatologist Dr. Elena Martinez, focusing on addressing diverse skin concerns with scientific precision and sustainability. Skintific differentiates itself by utilizing advanced technologies such as LED light therapy to reduce and prevent wrinkles, offering effective and innovative skincare solutions. The brand primarily targets individuals seeking scientifically-backed skincare products to address aging and other skin concerns." [ref=f762e430]:
+                          - generic [ref=f762e431]:
+                            - img [ref=f762e433]
+                            - generic [ref=f762e434]:
+                              - generic [ref=f762e435]: Skintific
+                              - generic [ref=f762e436]: Skincare brand led by renowned dermatologist Dr. Elena Martinez, focusing on addressing diverse skin concerns with scientific precision and sustainability. Skintific differentiates itself by utilizing advanced technologies such as LED light therapy to reduce and prevent wrinkles, offering effective and innovative skincare solutions. The brand primarily targets individuals seeking scientifically-backed skincare products to address aging and other skin concerns.
+                        - cell "+6500%" [ref=f762e437]:
+                          - generic [ref=f762e439]: +6500%
+                        - cell "246K" [ref=f762e442]:
+                          - generic [ref=f762e443]: 246K
+                        - cell "Bootstrapped" [ref=f762e444]:
+                          - generic [ref=f762e445]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e446]:
+                          - generic [ref=f762e447]: Bootstrapped
+                        - cell "11-50" [ref=f762e448]:
+                          - generic [ref=f762e449]: 11-50
+                        - cell "Beauty Health & Wellness Skincare" [ref=f762e450]:
+                          - generic [ref=f762e451]:
+                            - text: Beauty
+                            - text: Health & Wellness
+                            - text: Skincare
+                          - link [ref=f762e452]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/skintific
+                      - row "Gatherall Company that offers wildlife adventure tours, allowing participants to experience puffins, whales, icebergs, and coastal scenery. Gatherall provides an entertaining, educational, and engaging experience, differentiating itself with knowledgeable guides and a focus on environmental sustainability. The tours are primarily targeted at nature enthusiasts, families, and tourists seeking an immersive wildlife experience. +6500% 590 Undisclosed Bootstrapped 11-50 Business Fashion Retail" [ref=f762e453]:
+                        - cell "Gatherall Company that offers wildlife adventure tours, allowing participants to experience puffins, whales, icebergs, and coastal scenery. Gatherall provides an entertaining, educational, and engaging experience, differentiating itself with knowledgeable guides and a focus on environmental sustainability. The tours are primarily targeted at nature enthusiasts, families, and tourists seeking an immersive wildlife experience." [ref=f762e454]:
+                          - generic [ref=f762e455]:
+                            - img [ref=f762e457]
+                            - generic [ref=f762e458]:
+                              - generic [ref=f762e459]: Gatherall
+                              - generic [ref=f762e460]: Company that offers wildlife adventure tours, allowing participants to experience puffins, whales, icebergs, and coastal scenery. Gatherall provides an entertaining, educational, and engaging experience, differentiating itself with knowledgeable guides and a focus on environmental sustainability. The tours are primarily targeted at nature enthusiasts, families, and tourists seeking an immersive wildlife experience.
+                        - cell "+6500%" [ref=f762e461]:
+                          - generic [ref=f762e463]: +6500%
+                        - cell "590" [ref=f762e466]:
+                          - generic [ref=f762e467]: "590"
+                        - cell "Undisclosed" [ref=f762e468]:
+                          - generic [ref=f762e469]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e470]:
+                          - generic [ref=f762e471]: Bootstrapped
+                        - cell "11-50" [ref=f762e472]:
+                          - generic [ref=f762e473]: 11-50
+                        - cell "Business Fashion Retail" [ref=f762e474]:
+                          - generic [ref=f762e475]:
+                            - text: Business
+                            - text: Fashion
+                            - text: Retail
+                          - link [ref=f762e476]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/gatherall
+                      - row "TalkPal AI-powered language tutor designed to help users learn languages efficiently through interactive methods. It offers a range of engaging topics for conversation, enabling users to practice and improve their language skills in a practical context. TalkPal is ideal for language learners seeking a dynamic and personalized learning experience. +6500% 40.5K Bootstrapped Bootstrapped 1-10 Business Technology Lifestyle & Culture" [ref=f762e477]:
+                        - cell "TalkPal AI-powered language tutor designed to help users learn languages efficiently through interactive methods. It offers a range of engaging topics for conversation, enabling users to practice and improve their language skills in a practical context. TalkPal is ideal for language learners seeking a dynamic and personalized learning experience." [ref=f762e478]:
+                          - generic [ref=f762e479]:
+                            - img [ref=f762e481]
+                            - generic [ref=f762e482]:
+                              - generic [ref=f762e483]: TalkPal
+                              - generic [ref=f762e484]: AI-powered language tutor designed to help users learn languages efficiently through interactive methods. It offers a range of engaging topics for conversation, enabling users to practice and improve their language skills in a practical context. TalkPal is ideal for language learners seeking a dynamic and personalized learning experience.
+                        - cell "+6500%" [ref=f762e485]:
+                          - generic [ref=f762e487]: +6500%
+                        - cell "40.5K" [ref=f762e490]:
+                          - generic [ref=f762e491]: 40.5K
+                        - cell "Bootstrapped" [ref=f762e492]:
+                          - generic [ref=f762e493]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e494]:
+                          - generic [ref=f762e495]: Bootstrapped
+                        - cell "1-10" [ref=f762e496]:
+                          - generic [ref=f762e497]: 1-10
+                        - cell "Business Technology Lifestyle & Culture" [ref=f762e498]:
+                          - generic [ref=f762e499]:
+                            - text: Business
+                            - text: Technology
+                            - text: Lifestyle & Culture
+                          - link [ref=f762e500]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/talkpal
+                      - row "monetag Monetag is an ad tech platform designed to help publishers monetize their web traffic through a variety of ad formats. It provides solutions like pop-under, display ads, and native ads, integrating advanced targeting and optimization features to maximize revenue for users. Monetag is primarily aimed at web publishers and content creators seeking efficient monetization methods for their online traffic. +6400% 60.5K Undisclosed Bootstrapped 201-500 Technology Software Marketing" [ref=f762e501]:
+                        - cell "monetag Monetag is an ad tech platform designed to help publishers monetize their web traffic through a variety of ad formats. It provides solutions like pop-under, display ads, and native ads, integrating advanced targeting and optimization features to maximize revenue for users. Monetag is primarily aimed at web publishers and content creators seeking efficient monetization methods for their online traffic." [ref=f762e502]:
+                          - generic [ref=f762e503]:
+                            - img [ref=f762e505]
+                            - generic [ref=f762e506]:
+                              - generic [ref=f762e507]: monetag
+                              - generic [ref=f762e508]: Monetag is an ad tech platform designed to help publishers monetize their web traffic through a variety of ad formats. It provides solutions like pop-under, display ads, and native ads, integrating advanced targeting and optimization features to maximize revenue for users. Monetag is primarily aimed at web publishers and content creators seeking efficient monetization methods for their online traffic.
+                        - cell "+6400%" [ref=f762e509]:
+                          - generic [ref=f762e511]: +6400%
+                        - cell "60.5K" [ref=f762e514]:
+                          - generic [ref=f762e515]: 60.5K
+                        - cell "Undisclosed" [ref=f762e516]:
+                          - generic [ref=f762e517]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e518]:
+                          - generic [ref=f762e519]: Bootstrapped
+                        - cell "201-500" [ref=f762e520]:
+                          - generic [ref=f762e521]: 201-500
+                        - cell "Technology Software Marketing" [ref=f762e522]:
+                          - generic [ref=f762e523]:
+                            - text: Technology
+                            - text: Software
+                            - text: Marketing
+                          - link [ref=f762e524]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/monetag
+                      - row "Maya Esim Service that provides international travel eSIM plans, offering unlimited high-speed data in over 200 countries without the need for a physical SIM card. Maya eSIM differentiates itself by eliminating the need for physical SIM cards, making it convenient for travelers to stay connected globally with ease. This service is particularly beneficial for frequent international travelers who require reliable and seamless mobile data connectivity across multiple countries. +6400% 40.5K Undisclosed Bootstrapped 1-10 Business Technology Telecommunication" [ref=f762e525]:
+                        - cell "Maya Esim Service that provides international travel eSIM plans, offering unlimited high-speed data in over 200 countries without the need for a physical SIM card. Maya eSIM differentiates itself by eliminating the need for physical SIM cards, making it convenient for travelers to stay connected globally with ease. This service is particularly beneficial for frequent international travelers who require reliable and seamless mobile data connectivity across multiple countries." [ref=f762e526]:
+                          - generic [ref=f762e527]:
+                            - img [ref=f762e529]
+                            - generic [ref=f762e530]:
+                              - generic [ref=f762e531]: Maya Esim
+                              - generic [ref=f762e532]: Service that provides international travel eSIM plans, offering unlimited high-speed data in over 200 countries without the need for a physical SIM card. Maya eSIM differentiates itself by eliminating the need for physical SIM cards, making it convenient for travelers to stay connected globally with ease. This service is particularly beneficial for frequent international travelers who require reliable and seamless mobile data connectivity across multiple countries.
+                        - cell "+6400%" [ref=f762e533]:
+                          - generic [ref=f762e535]: +6400%
+                        - cell "40.5K" [ref=f762e538]:
+                          - generic [ref=f762e539]: 40.5K
+                        - cell "Undisclosed" [ref=f762e540]:
+                          - generic [ref=f762e541]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e542]:
+                          - generic [ref=f762e543]: Bootstrapped
+                        - cell "1-10" [ref=f762e544]:
+                          - generic [ref=f762e545]: 1-10
+                        - cell "Business Technology Telecommunication" [ref=f762e546]:
+                          - generic [ref=f762e547]:
+                            - text: Business
+                            - text: Technology
+                            - text: Telecommunication
+                          - link [ref=f762e548]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/maya-esim-1
+                      - row "GrowthMentor Startup mentorship platform that offers founders unlimited access to a network of over 700 world-class mentors through a single flat-rate subscription. GrowthMentor differentiates itself by providing a diverse range of mentors with expertise in various fields, enabling personalized guidance and support for startup growth and development. The platform primarily targets startup founders and entrepreneurs seeking expert advice and mentorship to navigate the challenges of building and scaling their businesses. +6300% 2.9K Bootstrapped Bootstrapped 251-500 Business Technology Lifestyle & Culture" [ref=f762e549]:
+                        - cell "GrowthMentor Startup mentorship platform that offers founders unlimited access to a network of over 700 world-class mentors through a single flat-rate subscription. GrowthMentor differentiates itself by providing a diverse range of mentors with expertise in various fields, enabling personalized guidance and support for startup growth and development. The platform primarily targets startup founders and entrepreneurs seeking expert advice and mentorship to navigate the challenges of building and scaling their businesses." [ref=f762e550]:
+                          - generic [ref=f762e551]:
+                            - img [ref=f762e553]
+                            - generic [ref=f762e554]:
+                              - generic [ref=f762e555]: GrowthMentor
+                              - generic [ref=f762e556]: Startup mentorship platform that offers founders unlimited access to a network of over 700 world-class mentors through a single flat-rate subscription. GrowthMentor differentiates itself by providing a diverse range of mentors with expertise in various fields, enabling personalized guidance and support for startup growth and development. The platform primarily targets startup founders and entrepreneurs seeking expert advice and mentorship to navigate the challenges of building and scaling their businesses.
+                        - cell "+6300%" [ref=f762e557]:
+                          - generic [ref=f762e559]: +6300%
+                        - cell "2.9K" [ref=f762e562]:
+                          - generic [ref=f762e563]: 2.9K
+                        - cell "Bootstrapped" [ref=f762e564]:
+                          - generic [ref=f762e565]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e566]:
+                          - generic [ref=f762e567]: Bootstrapped
+                        - cell "251-500" [ref=f762e568]:
+                          - generic [ref=f762e569]: 251-500
+                        - cell "Business Technology Lifestyle & Culture" [ref=f762e570]:
+                          - generic [ref=f762e571]:
+                            - text: Business
+                            - text: Technology
+                            - text: Lifestyle & Culture
+                          - link [ref=f762e572]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/growthmentor
+                      - row "YandexGPT Neural network-based API developed by Yandex that generates text content including product descriptions, articles, news stories, newsletters, and blog posts. YandexGPT differentiates itself by leveraging advanced machine learning algorithms to produce high-quality, contextually relevant content based on user-provided instructions. This API is primarily targeted at businesses, content creators, and developers seeking to automate and enhance their content generation processes. +6300% 12.1K Undisclosed Bootstrapped 101-250 Technology Artificial Intelligence Business" [ref=f762e573]:
+                        - cell "YandexGPT Neural network-based API developed by Yandex that generates text content including product descriptions, articles, news stories, newsletters, and blog posts. YandexGPT differentiates itself by leveraging advanced machine learning algorithms to produce high-quality, contextually relevant content based on user-provided instructions. This API is primarily targeted at businesses, content creators, and developers seeking to automate and enhance their content generation processes." [ref=f762e574]:
+                          - generic [ref=f762e575]:
+                            - img [ref=f762e577]
+                            - generic [ref=f762e578]:
+                              - generic [ref=f762e579]: YandexGPT
+                              - generic [ref=f762e580]: Neural network-based API developed by Yandex that generates text content including product descriptions, articles, news stories, newsletters, and blog posts. YandexGPT differentiates itself by leveraging advanced machine learning algorithms to produce high-quality, contextually relevant content based on user-provided instructions. This API is primarily targeted at businesses, content creators, and developers seeking to automate and enhance their content generation processes.
+                        - cell "+6300%" [ref=f762e581]:
+                          - generic [ref=f762e583]: +6300%
+                        - cell "12.1K" [ref=f762e586]:
+                          - generic [ref=f762e587]: 12.1K
+                        - cell "Undisclosed" [ref=f762e588]:
+                          - generic [ref=f762e589]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e590]:
+                          - generic [ref=f762e591]: Bootstrapped
+                        - cell "101-250" [ref=f762e592]:
+                          - generic [ref=f762e593]: 101-250
+                        - cell "Technology Artificial Intelligence Business" [ref=f762e594]:
+                          - generic [ref=f762e595]:
+                            - text: Technology
+                            - text: Artificial Intelligence
+                            - text: Business
+                          - link [ref=f762e596]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/yandexgpt
+                      - row "Gratsi wine Wine brand offering a range of sugar-free, low-carb wines including red, white, and rosé varieties. Gratsi wine is suitable for keto diets and has received positive customer reviews, differentiating itself by catering to health-conscious consumers. The target demographic includes individuals following low-carb or keto diets and those seeking healthier wine options. +6300% 22.2K $2.8M Bootstrapped 1-10 Food & Beverage Alcohol Beverages" [ref=f762e597]:
+                        - cell "Gratsi wine Wine brand offering a range of sugar-free, low-carb wines including red, white, and rosé varieties. Gratsi wine is suitable for keto diets and has received positive customer reviews, differentiating itself by catering to health-conscious consumers. The target demographic includes individuals following low-carb or keto diets and those seeking healthier wine options." [ref=f762e598]:
+                          - generic [ref=f762e599]:
+                            - img [ref=f762e601]
+                            - generic [ref=f762e602]:
+                              - generic [ref=f762e603]: Gratsi wine
+                              - generic [ref=f762e604]: Wine brand offering a range of sugar-free, low-carb wines including red, white, and rosé varieties. Gratsi wine is suitable for keto diets and has received positive customer reviews, differentiating itself by catering to health-conscious consumers. The target demographic includes individuals following low-carb or keto diets and those seeking healthier wine options.
+                        - cell "+6300%" [ref=f762e605]:
+                          - generic [ref=f762e607]: +6300%
+                        - cell "22.2K" [ref=f762e610]:
+                          - generic [ref=f762e611]: 22.2K
+                        - cell "$2.8M" [ref=f762e612]:
+                          - generic [ref=f762e613]: $2.8M
+                        - cell "Bootstrapped" [ref=f762e614]:
+                          - generic [ref=f762e615]: Bootstrapped
+                        - cell "1-10" [ref=f762e616]:
+                          - generic [ref=f762e617]: 1-10
+                        - cell "Food & Beverage Alcohol Beverages" [ref=f762e618]:
+                          - generic [ref=f762e619]:
+                            - text: Food & Beverage
+                            - text: Alcohol
+                            - text: Beverages
+                          - link [ref=f762e620]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/gratsi-wine
+                      - row "Vueform Open-source form framework for Vue.js designed to streamline the process of building forms. Vueform is known for its ease of use, extensibility, and support for Tailwind CSS, making it a versatile tool for developers. It is particularly beneficial for Vue.js developers looking to create forms quickly and efficiently. +6300% 1.3K Bootstrapped Bootstrapped 1-10 Technology Software Programming" [ref=f762e621]:
+                        - cell "Vueform Open-source form framework for Vue.js designed to streamline the process of building forms. Vueform is known for its ease of use, extensibility, and support for Tailwind CSS, making it a versatile tool for developers. It is particularly beneficial for Vue.js developers looking to create forms quickly and efficiently." [ref=f762e622]:
+                          - generic [ref=f762e623]:
+                            - img [ref=f762e625]
+                            - generic [ref=f762e626]:
+                              - generic [ref=f762e627]: Vueform
+                              - generic [ref=f762e628]: Open-source form framework for Vue.js designed to streamline the process of building forms. Vueform is known for its ease of use, extensibility, and support for Tailwind CSS, making it a versatile tool for developers. It is particularly beneficial for Vue.js developers looking to create forms quickly and efficiently.
+                        - cell "+6300%" [ref=f762e629]:
+                          - generic [ref=f762e631]: +6300%
+                        - cell "1.3K" [ref=f762e634]:
+                          - generic [ref=f762e635]: 1.3K
+                        - cell "Bootstrapped" [ref=f762e636]:
+                          - generic [ref=f762e637]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e638]:
+                          - generic [ref=f762e639]: Bootstrapped
+                        - cell "1-10" [ref=f762e640]:
+                          - generic [ref=f762e641]: 1-10
+                        - cell "Technology Software Programming" [ref=f762e642]:
+                          - generic [ref=f762e643]:
+                            - text: Technology
+                            - text: Software
+                            - text: Programming
+                          - link [ref=f762e644]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/vueform
+                      - row "Keploy AI-based test case and stubs/mocks generator for end-to-end testing, designed to achieve 90% test coverage in minutes with its open-source tool. The platform differentiates itself by automating the generation of test cases and mocks, significantly reducing the time and effort required for comprehensive testing. Keploy is particularly beneficial for software developers and QA engineers seeking to enhance their testing efficiency and coverage. +6300% 1.9K Bootstrapped Bootstrapped 11-50 Business Technology Artificial Intelligence" [ref=f762e645]:
+                        - cell "Keploy AI-based test case and stubs/mocks generator for end-to-end testing, designed to achieve 90% test coverage in minutes with its open-source tool. The platform differentiates itself by automating the generation of test cases and mocks, significantly reducing the time and effort required for comprehensive testing. Keploy is particularly beneficial for software developers and QA engineers seeking to enhance their testing efficiency and coverage." [ref=f762e646]:
+                          - generic [ref=f762e647]:
+                            - img [ref=f762e649]
+                            - generic [ref=f762e650]:
+                              - generic [ref=f762e651]: Keploy
+                              - generic [ref=f762e652]: AI-based test case and stubs/mocks generator for end-to-end testing, designed to achieve 90% test coverage in minutes with its open-source tool. The platform differentiates itself by automating the generation of test cases and mocks, significantly reducing the time and effort required for comprehensive testing. Keploy is particularly beneficial for software developers and QA engineers seeking to enhance their testing efficiency and coverage.
+                        - cell "+6300%" [ref=f762e653]:
+                          - generic [ref=f762e655]: +6300%
+                        - cell "1.9K" [ref=f762e658]:
+                          - generic [ref=f762e659]: 1.9K
+                        - cell "Bootstrapped" [ref=f762e660]:
+                          - generic [ref=f762e661]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e662]:
+                          - generic [ref=f762e663]: Bootstrapped
+                        - cell "11-50" [ref=f762e664]:
+                          - generic [ref=f762e665]: 11-50
+                        - cell "Business Technology Artificial Intelligence" [ref=f762e666]:
+                          - generic [ref=f762e667]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f762e668]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/keploy
+                      - row "Klap app AI-powered tool that enables users to create TikToks, Shorts, and Reels from their YouTube videos with a single click. The app simplifies the content creation process by automating video editing and formatting, making it easier for users to repurpose their existing content for different social media platforms. This tool is particularly useful for content creators and social media managers looking to maximize their reach and engagement across multiple platforms. +6200% 6.6K Undisclosed Bootstrapped 1-10 Business Technology Entertainment" [ref=f762e669]:
+                        - cell "Klap app AI-powered tool that enables users to create TikToks, Shorts, and Reels from their YouTube videos with a single click. The app simplifies the content creation process by automating video editing and formatting, making it easier for users to repurpose their existing content for different social media platforms. This tool is particularly useful for content creators and social media managers looking to maximize their reach and engagement across multiple platforms." [ref=f762e670]:
+                          - generic [ref=f762e671]:
+                            - img [ref=f762e673]
+                            - generic [ref=f762e674]:
+                              - generic [ref=f762e675]: Klap app
+                              - generic [ref=f762e676]: AI-powered tool that enables users to create TikToks, Shorts, and Reels from their YouTube videos with a single click. The app simplifies the content creation process by automating video editing and formatting, making it easier for users to repurpose their existing content for different social media platforms. This tool is particularly useful for content creators and social media managers looking to maximize their reach and engagement across multiple platforms.
+                        - cell "+6200%" [ref=f762e677]:
+                          - generic [ref=f762e679]: +6200%
+                        - cell "6.6K" [ref=f762e682]:
+                          - generic [ref=f762e683]: 6.6K
+                        - cell "Undisclosed" [ref=f762e684]:
+                          - generic [ref=f762e685]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e686]:
+                          - generic [ref=f762e687]: Bootstrapped
+                        - cell "1-10" [ref=f762e688]:
+                          - generic [ref=f762e689]: 1-10
+                        - cell "Business Technology Entertainment" [ref=f762e690]:
+                          - generic [ref=f762e691]:
+                            - text: Business
+                            - text: Technology
+                            - text: Entertainment
+                          - link [ref=f762e692]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/klap-app
+                      - row "Castmagic Tool that transforms long-form audio into various ready-to-use content assets. It offers features such as transcription, summarization, extraction of notes and highlights, and content repurposing, aiming to significantly reduce the time and effort required to produce content from audio recordings. Castmagic is particularly useful for content creators, podcasters, and professionals who need to efficiently convert audio into written and summarized formats. +6200% 5.4K Bootstrapped Bootstrapped 1-10 Business Technology Productivity" [ref=f762e693]:
+                        - cell "Castmagic Tool that transforms long-form audio into various ready-to-use content assets. It offers features such as transcription, summarization, extraction of notes and highlights, and content repurposing, aiming to significantly reduce the time and effort required to produce content from audio recordings. Castmagic is particularly useful for content creators, podcasters, and professionals who need to efficiently convert audio into written and summarized formats." [ref=f762e694]:
+                          - generic [ref=f762e695]:
+                            - img [ref=f762e697]
+                            - generic [ref=f762e698]:
+                              - generic [ref=f762e699]: Castmagic
+                              - generic [ref=f762e700]: Tool that transforms long-form audio into various ready-to-use content assets. It offers features such as transcription, summarization, extraction of notes and highlights, and content repurposing, aiming to significantly reduce the time and effort required to produce content from audio recordings. Castmagic is particularly useful for content creators, podcasters, and professionals who need to efficiently convert audio into written and summarized formats.
+                        - cell "+6200%" [ref=f762e701]:
+                          - generic [ref=f762e703]: +6200%
+                        - cell "5.4K" [ref=f762e706]:
+                          - generic [ref=f762e707]: 5.4K
+                        - cell "Bootstrapped" [ref=f762e708]:
+                          - generic [ref=f762e709]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e710]:
+                          - generic [ref=f762e711]: Bootstrapped
+                        - cell "1-10" [ref=f762e712]:
+                          - generic [ref=f762e713]: 1-10
+                        - cell "Business Technology Productivity" [ref=f762e714]:
+                          - generic [ref=f762e715]:
+                            - text: Business
+                            - text: Technology
+                            - text: Productivity
+                          - link [ref=f762e716]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/castmagic
+                      - row "Dripify Advanced LinkedIn automation platform designed for marketers and sales teams, facilitating effective prospecting, lead generation, and business development. It differentiates itself by offering features such as automated outreach, personalized messaging, and analytics to optimize LinkedIn campaigns and improve engagement rates. Dripify is primarily targeted at sales professionals, marketers, and business development teams looking to enhance their LinkedIn strategies and increase lead conversion rates. +6200% 33.1K Bootstrapped Bootstrapped 1-10 Business Technology Software" [ref=f762e717]:
+                        - cell "Dripify Advanced LinkedIn automation platform designed for marketers and sales teams, facilitating effective prospecting, lead generation, and business development. It differentiates itself by offering features such as automated outreach, personalized messaging, and analytics to optimize LinkedIn campaigns and improve engagement rates. Dripify is primarily targeted at sales professionals, marketers, and business development teams looking to enhance their LinkedIn strategies and increase lead conversion rates." [ref=f762e718]:
+                          - generic [ref=f762e719]:
+                            - img [ref=f762e721]
+                            - generic [ref=f762e722]:
+                              - generic [ref=f762e723]: Dripify
+                              - generic [ref=f762e724]: Advanced LinkedIn automation platform designed for marketers and sales teams, facilitating effective prospecting, lead generation, and business development. It differentiates itself by offering features such as automated outreach, personalized messaging, and analytics to optimize LinkedIn campaigns and improve engagement rates. Dripify is primarily targeted at sales professionals, marketers, and business development teams looking to enhance their LinkedIn strategies and increase lead conversion rates.
+                        - cell "+6200%" [ref=f762e725]:
+                          - generic [ref=f762e727]: +6200%
+                        - cell "33.1K" [ref=f762e730]:
+                          - generic [ref=f762e731]: 33.1K
+                        - cell "Bootstrapped" [ref=f762e732]:
+                          - generic [ref=f762e733]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e734]:
+                          - generic [ref=f762e735]: Bootstrapped
+                        - cell "1-10" [ref=f762e736]:
+                          - generic [ref=f762e737]: 1-10
+                        - cell "Business Technology Software" [ref=f762e738]:
+                          - generic [ref=f762e739]:
+                            - text: Business
+                            - text: Technology
+                            - text: Software
+                          - link [ref=f762e740]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/dripify
+                      - row "Shokz A company founded in 2011 in New York, specializing in bone conduction technology. It focuses on enhancing user experience and advancing bone conduction technology, with innovations like PremiumPitch+ and LeakSlayer, and holds over 200 patents globally. The target demographic includes athletes, outdoor enthusiasts, and individuals seeking an alternative to traditional headphones. +6100% 450K $654.9K Bootstrapped 1001-5000 Business Technology Ecommerce" [ref=f762e741]:
+                        - cell "Shokz A company founded in 2011 in New York, specializing in bone conduction technology. It focuses on enhancing user experience and advancing bone conduction technology, with innovations like PremiumPitch+ and LeakSlayer, and holds over 200 patents globally. The target demographic includes athletes, outdoor enthusiasts, and individuals seeking an alternative to traditional headphones." [ref=f762e742]:
+                          - generic [ref=f762e743]:
+                            - img [ref=f762e745]
+                            - generic [ref=f762e746]:
+                              - generic [ref=f762e747]: Shokz
+                              - generic [ref=f762e748]: A company founded in 2011 in New York, specializing in bone conduction technology. It focuses on enhancing user experience and advancing bone conduction technology, with innovations like PremiumPitch+ and LeakSlayer, and holds over 200 patents globally. The target demographic includes athletes, outdoor enthusiasts, and individuals seeking an alternative to traditional headphones.
+                        - cell "+6100%" [ref=f762e749]:
+                          - generic [ref=f762e751]: +6100%
+                        - cell "450K" [ref=f762e754]:
+                          - generic [ref=f762e755]: 450K
+                        - cell "$654.9K" [ref=f762e756]:
+                          - generic [ref=f762e757]: $654.9K
+                        - cell "Bootstrapped" [ref=f762e758]:
+                          - generic [ref=f762e759]: Bootstrapped
+                        - cell "1001-5000" [ref=f762e760]:
+                          - generic [ref=f762e761]: 1001-5000
+                        - cell "Business Technology Ecommerce" [ref=f762e762]:
+                          - generic [ref=f762e763]:
+                            - text: Business
+                            - text: Technology
+                            - text: Ecommerce
+                          - link [ref=f762e764]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/shokz
+                      - row "Gling ai AI content creation tool designed specifically for YouTubers, helping to transform raw videos into captivating content effortlessly. Gling AI differentiates itself by offering automated editing features that streamline the video production process, saving time and enhancing the quality of the final product. This tool is particularly beneficial for YouTubers and content creators looking to optimize their workflow and produce high-quality videos with minimal effort. +6100% 12.1K Bootstrapped Bootstrapped 1-10 Business Technology Entertainment" [ref=f762e765]:
+                        - cell "Gling ai AI content creation tool designed specifically for YouTubers, helping to transform raw videos into captivating content effortlessly. Gling AI differentiates itself by offering automated editing features that streamline the video production process, saving time and enhancing the quality of the final product. This tool is particularly beneficial for YouTubers and content creators looking to optimize their workflow and produce high-quality videos with minimal effort." [ref=f762e766]:
+                          - generic [ref=f762e767]:
+                            - img [ref=f762e769]
+                            - generic [ref=f762e770]:
+                              - generic [ref=f762e771]: Gling ai
+                              - generic [ref=f762e772]: AI content creation tool designed specifically for YouTubers, helping to transform raw videos into captivating content effortlessly. Gling AI differentiates itself by offering automated editing features that streamline the video production process, saving time and enhancing the quality of the final product. This tool is particularly beneficial for YouTubers and content creators looking to optimize their workflow and produce high-quality videos with minimal effort.
+                        - cell "+6100%" [ref=f762e773]:
+                          - generic [ref=f762e775]: +6100%
+                        - cell "12.1K" [ref=f762e778]:
+                          - generic [ref=f762e779]: 12.1K
+                        - cell "Bootstrapped" [ref=f762e780]:
+                          - generic [ref=f762e781]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e782]:
+                          - generic [ref=f762e783]: Bootstrapped
+                        - cell "1-10" [ref=f762e784]:
+                          - generic [ref=f762e785]: 1-10
+                        - cell "Business Technology Entertainment" [ref=f762e786]:
+                          - generic [ref=f762e787]:
+                            - text: Business
+                            - text: Technology
+                            - text: Entertainment
+                          - link [ref=f762e788]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/gling-ai
+                      - row "DocuClipper OCR software designed for financial documents, known for its high accuracy and ease of use. DocuClipper differentiates itself by automatically converting PDF bank statements into Excel, CSV, and QBO formats without requiring manual parsing templates, making it highly efficient for financial data processing. The software is particularly beneficial for financial professionals seeking to streamline document conversion and data extraction tasks. +6000% 6.6K Undisclosed Bootstrapped 1-10 Business Technology Finance" [ref=f762e789]:
+                        - cell "DocuClipper OCR software designed for financial documents, known for its high accuracy and ease of use. DocuClipper differentiates itself by automatically converting PDF bank statements into Excel, CSV, and QBO formats without requiring manual parsing templates, making it highly efficient for financial data processing. The software is particularly beneficial for financial professionals seeking to streamline document conversion and data extraction tasks." [ref=f762e790]:
+                          - generic [ref=f762e791]:
+                            - img [ref=f762e793]
+                            - generic [ref=f762e794]:
+                              - generic [ref=f762e795]: DocuClipper
+                              - generic [ref=f762e796]: OCR software designed for financial documents, known for its high accuracy and ease of use. DocuClipper differentiates itself by automatically converting PDF bank statements into Excel, CSV, and QBO formats without requiring manual parsing templates, making it highly efficient for financial data processing. The software is particularly beneficial for financial professionals seeking to streamline document conversion and data extraction tasks.
+                        - cell "+6000%" [ref=f762e797]:
+                          - generic [ref=f762e799]: +6000%
+                        - cell "6.6K" [ref=f762e802]:
+                          - generic [ref=f762e803]: 6.6K
+                        - cell "Undisclosed" [ref=f762e804]:
+                          - generic [ref=f762e805]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e806]:
+                          - generic [ref=f762e807]: Bootstrapped
+                        - cell "1-10" [ref=f762e808]:
+                          - generic [ref=f762e809]: 1-10
+                        - cell "Business Technology Finance" [ref=f762e810]:
+                          - generic [ref=f762e811]:
+                            - text: Business
+                            - text: Technology
+                            - text: Finance
+                          - link [ref=f762e812]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/docuclipper
+                      - row "No code api A No Code API is a type of API development tool that allows users to create and configure APIs without writing any code. It uses graphical interfaces to define API operations, making API development accessible to non-developers. This approach simplifies the process of interacting with APIs, eliminating the need for setting up servers and infrastructures, and is ideal for those who want to experiment with or utilize APIs without deep technical knowledge. +6000% 140 Bootstrapped Bootstrapped 1-10 Technology Software Programming" [ref=f762e813]:
+                        - cell "No code api A No Code API is a type of API development tool that allows users to create and configure APIs without writing any code. It uses graphical interfaces to define API operations, making API development accessible to non-developers. This approach simplifies the process of interacting with APIs, eliminating the need for setting up servers and infrastructures, and is ideal for those who want to experiment with or utilize APIs without deep technical knowledge." [ref=f762e814]:
+                          - generic [ref=f762e815]:
+                            - img [ref=f762e817]
+                            - generic [ref=f762e818]:
+                              - generic [ref=f762e819]: No code api
+                              - generic [ref=f762e820]: A No Code API is a type of API development tool that allows users to create and configure APIs without writing any code. It uses graphical interfaces to define API operations, making API development accessible to non-developers. This approach simplifies the process of interacting with APIs, eliminating the need for setting up servers and infrastructures, and is ideal for those who want to experiment with or utilize APIs without deep technical knowledge.
+                        - cell "+6000%" [ref=f762e821]:
+                          - generic [ref=f762e823]: +6000%
+                        - cell "140" [ref=f762e826]:
+                          - generic [ref=f762e827]: "140"
+                        - cell "Bootstrapped" [ref=f762e828]:
+                          - generic [ref=f762e829]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e830]:
+                          - generic [ref=f762e831]: Bootstrapped
+                        - cell "1-10" [ref=f762e832]:
+                          - generic [ref=f762e833]: 1-10
+                        - cell "Technology Software Programming" [ref=f762e834]:
+                          - generic [ref=f762e835]:
+                            - text: Technology
+                            - text: Software
+                            - text: Programming
+                          - link [ref=f762e836]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/no-code-api
+                      - row "Languatalk Online platform providing personalized language coaching through a combination of human tutors and AI technology. It differentiates itself by offering flexible learning options, including one-on-one sessions with 5-star rated tutors and AI-assisted practice, to enhance language fluency. The platform is designed for language learners seeking tailored instruction and the convenience of integrating AI tools into their study routine. +5900% 9.9K Undisclosed Bootstrapped 1-10 Business Technology Artificial Intelligence" [ref=f762e837]:
+                        - cell "Languatalk Online platform providing personalized language coaching through a combination of human tutors and AI technology. It differentiates itself by offering flexible learning options, including one-on-one sessions with 5-star rated tutors and AI-assisted practice, to enhance language fluency. The platform is designed for language learners seeking tailored instruction and the convenience of integrating AI tools into their study routine." [ref=f762e838]:
+                          - generic [ref=f762e839]:
+                            - img [ref=f762e841]
+                            - generic [ref=f762e842]:
+                              - generic [ref=f762e843]: Languatalk
+                              - generic [ref=f762e844]: Online platform providing personalized language coaching through a combination of human tutors and AI technology. It differentiates itself by offering flexible learning options, including one-on-one sessions with 5-star rated tutors and AI-assisted practice, to enhance language fluency. The platform is designed for language learners seeking tailored instruction and the convenience of integrating AI tools into their study routine.
+                        - cell "+5900%" [ref=f762e845]:
+                          - generic [ref=f762e847]: +5900%
+                        - cell "9.9K" [ref=f762e850]:
+                          - generic [ref=f762e851]: 9.9K
+                        - cell "Undisclosed" [ref=f762e852]:
+                          - generic [ref=f762e853]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e854]:
+                          - generic [ref=f762e855]: Bootstrapped
+                        - cell "1-10" [ref=f762e856]:
+                          - generic [ref=f762e857]: 1-10
+                        - cell "Business Technology Artificial Intelligence" [ref=f762e858]:
+                          - generic [ref=f762e859]:
+                            - text: Business
+                            - text: Technology
+                            - text: Artificial Intelligence
+                          - link [ref=f762e860]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/languatalk-tREChftK
+                      - row "Joyous ketamine Service providing a proprietary low-dose ketamine treatment protocol aimed at addressing depression and anxiety. It differentiates itself by offering an affordable and accessible approach to mental health treatment through ketamine, which is known for its rapid-acting antidepressant effects. The service primarily targets individuals seeking alternative treatments for depression and anxiety, particularly those who may not have responded to traditional therapies. +5900% 3.6K Undisclosed Bootstrapped 1-10 Health & Wellness Pharma Healthcare" [ref=f762e861]:
+                        - cell "Joyous ketamine Service providing a proprietary low-dose ketamine treatment protocol aimed at addressing depression and anxiety. It differentiates itself by offering an affordable and accessible approach to mental health treatment through ketamine, which is known for its rapid-acting antidepressant effects. The service primarily targets individuals seeking alternative treatments for depression and anxiety, particularly those who may not have responded to traditional therapies." [ref=f762e862]:
+                          - generic [ref=f762e863]:
+                            - img [ref=f762e865]
+                            - generic [ref=f762e866]:
+                              - generic [ref=f762e867]: Joyous ketamine
+                              - generic [ref=f762e868]: Service providing a proprietary low-dose ketamine treatment protocol aimed at addressing depression and anxiety. It differentiates itself by offering an affordable and accessible approach to mental health treatment through ketamine, which is known for its rapid-acting antidepressant effects. The service primarily targets individuals seeking alternative treatments for depression and anxiety, particularly those who may not have responded to traditional therapies.
+                        - cell "+5900%" [ref=f762e869]:
+                          - generic [ref=f762e871]: +5900%
+                        - cell "3.6K" [ref=f762e874]:
+                          - generic [ref=f762e875]: 3.6K
+                        - cell "Undisclosed" [ref=f762e876]:
+                          - generic [ref=f762e877]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e878]:
+                          - generic [ref=f762e879]: Bootstrapped
+                        - cell "1-10" [ref=f762e880]:
+                          - generic [ref=f762e881]: 1-10
+                        - cell "Health & Wellness Pharma Healthcare" [ref=f762e882]:
+                          - generic [ref=f762e883]:
+                            - text: Health & Wellness
+                            - text: Pharma
+                            - text: Healthcare
+                          - link [ref=f762e884]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/joyous-ketamine-v96DRDyi
+                      - row "MacroFactor Nutrition and diet tracking application designed to offer data-driven insights for managing nutrition and fitness goals. It emphasizes flexibility and evidence-based practices, distinguishing itself by providing personalized recommendations and adaptive calorie targets based on user progress. The app is primarily targeted at individuals seeking to improve their dietary habits and achieve fitness objectives through a structured yet adaptable approach. +5900% 33.1K Undisclosed Bootstrapped 11-50 Company Health & Wellness Fitness & Exercise" [ref=f762e885]:
+                        - cell "MacroFactor Nutrition and diet tracking application designed to offer data-driven insights for managing nutrition and fitness goals. It emphasizes flexibility and evidence-based practices, distinguishing itself by providing personalized recommendations and adaptive calorie targets based on user progress. The app is primarily targeted at individuals seeking to improve their dietary habits and achieve fitness objectives through a structured yet adaptable approach." [ref=f762e886]:
+                          - generic [ref=f762e887]:
+                            - img [ref=f762e889]
+                            - generic [ref=f762e890]:
+                              - generic [ref=f762e891]: MacroFactor
+                              - generic [ref=f762e892]: Nutrition and diet tracking application designed to offer data-driven insights for managing nutrition and fitness goals. It emphasizes flexibility and evidence-based practices, distinguishing itself by providing personalized recommendations and adaptive calorie targets based on user progress. The app is primarily targeted at individuals seeking to improve their dietary habits and achieve fitness objectives through a structured yet adaptable approach.
+                        - cell "+5900%" [ref=f762e893]:
+                          - generic [ref=f762e895]: +5900%
+                        - cell "33.1K" [ref=f762e898]:
+                          - generic [ref=f762e899]: 33.1K
+                        - cell "Undisclosed" [ref=f762e900]:
+                          - generic [ref=f762e901]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e902]:
+                          - generic [ref=f762e903]: Bootstrapped
+                        - cell "11-50" [ref=f762e904]:
+                          - generic [ref=f762e905]: 11-50
+                        - cell "Company Health & Wellness Fitness & Exercise" [ref=f762e906]:
+                          - generic [ref=f762e907]:
+                            - text: Company
+                            - text: Health & Wellness
+                            - text: Fitness & Exercise
+                          - link [ref=f762e908]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/macrofactor
+                      - row "Krispcall Cloud-based telephony company that provides toll-free, local, mobile, and national phone numbers in over 100 countries. Krispcall offers a suite of advanced features and CRM integrations, aiming to enhance communication and telephony services for businesses, differentiating itself with its extensive global reach and feature-rich platform. The service is primarily targeted at businesses seeking comprehensive and scalable telephony solutions to improve their communication infrastructure. +5900% 9.9K Undisclosed Bootstrapped 101-250 Telecommunication Business Productivity" [ref=f762e909]:
+                        - cell "Krispcall Cloud-based telephony company that provides toll-free, local, mobile, and national phone numbers in over 100 countries. Krispcall offers a suite of advanced features and CRM integrations, aiming to enhance communication and telephony services for businesses, differentiating itself with its extensive global reach and feature-rich platform. The service is primarily targeted at businesses seeking comprehensive and scalable telephony solutions to improve their communication infrastructure." [ref=f762e910]:
+                          - generic [ref=f762e911]:
+                            - img [ref=f762e913]
+                            - generic [ref=f762e914]:
+                              - generic [ref=f762e915]: Krispcall
+                              - generic [ref=f762e916]: Cloud-based telephony company that provides toll-free, local, mobile, and national phone numbers in over 100 countries. Krispcall offers a suite of advanced features and CRM integrations, aiming to enhance communication and telephony services for businesses, differentiating itself with its extensive global reach and feature-rich platform. The service is primarily targeted at businesses seeking comprehensive and scalable telephony solutions to improve their communication infrastructure.
+                        - cell "+5900%" [ref=f762e917]:
+                          - generic [ref=f762e919]: +5900%
+                        - cell "9.9K" [ref=f762e922]:
+                          - generic [ref=f762e923]: 9.9K
+                        - cell "Undisclosed" [ref=f762e924]:
+                          - generic [ref=f762e925]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e926]:
+                          - generic [ref=f762e927]: Bootstrapped
+                        - cell "101-250" [ref=f762e928]:
+                          - generic [ref=f762e929]: 101-250
+                        - cell "Telecommunication Business Productivity" [ref=f762e930]:
+                          - generic [ref=f762e931]:
+                            - text: Telecommunication
+                            - text: Business
+                            - text: Productivity
+                          - link [ref=f762e932]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/krispcall
+                      - row "Qrfy SaaS platform that provides customizable QR code generation and advanced tracking features to facilitate the transition from offline to online interactions. Qrfy differentiates itself by offering a user-friendly interface and robust analytics tools, enabling businesses to create and monitor QR codes effectively. The platform is primarily targeted at businesses looking to enhance their marketing strategies and improve customer engagement through digital means. +5900% 60.5K Undisclosed Bootstrapped 11-50 Startup Software Technology" [ref=f762e933]:
+                        - cell "Qrfy SaaS platform that provides customizable QR code generation and advanced tracking features to facilitate the transition from offline to online interactions. Qrfy differentiates itself by offering a user-friendly interface and robust analytics tools, enabling businesses to create and monitor QR codes effectively. The platform is primarily targeted at businesses looking to enhance their marketing strategies and improve customer engagement through digital means." [ref=f762e934]:
+                          - generic [ref=f762e935]:
+                            - img [ref=f762e937]
+                            - generic [ref=f762e938]:
+                              - generic [ref=f762e939]: Qrfy
+                              - generic [ref=f762e940]: SaaS platform that provides customizable QR code generation and advanced tracking features to facilitate the transition from offline to online interactions. Qrfy differentiates itself by offering a user-friendly interface and robust analytics tools, enabling businesses to create and monitor QR codes effectively. The platform is primarily targeted at businesses looking to enhance their marketing strategies and improve customer engagement through digital means.
+                        - cell "+5900%" [ref=f762e941]:
+                          - generic [ref=f762e943]: +5900%
+                        - cell "60.5K" [ref=f762e946]:
+                          - generic [ref=f762e947]: 60.5K
+                        - cell "Undisclosed" [ref=f762e948]:
+                          - generic [ref=f762e949]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e950]:
+                          - generic [ref=f762e951]: Bootstrapped
+                        - cell "11-50" [ref=f762e952]:
+                          - generic [ref=f762e953]: 11-50
+                        - cell "Startup Software Technology" [ref=f762e954]:
+                          - generic [ref=f762e955]:
+                            - text: Startup
+                            - text: Software
+                            - text: Technology
+                          - link [ref=f762e956]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/qrfy
+                      - row "Revenued Financial services company founded in 2017 that leverages advanced online technology and underwriting to provide flexible terms and fast response times for small businesses. Revenued differentiates itself by offering quick and adaptable financial solutions tailored to the needs of small business owners, utilizing cutting-edge technology to streamline the process. The primary target demographic for Revenued includes small business owners seeking efficient and flexible financial services to support their business operations. +5900% 2.9K Undisclosed Bootstrapped 1-10 Business Finance Banking" [ref=f762e957]:
+                        - cell "Revenued Financial services company founded in 2017 that leverages advanced online technology and underwriting to provide flexible terms and fast response times for small businesses. Revenued differentiates itself by offering quick and adaptable financial solutions tailored to the needs of small business owners, utilizing cutting-edge technology to streamline the process. The primary target demographic for Revenued includes small business owners seeking efficient and flexible financial services to support their business operations." [ref=f762e958]:
+                          - generic [ref=f762e959]:
+                            - img [ref=f762e961]
+                            - generic [ref=f762e962]:
+                              - generic [ref=f762e963]: Revenued
+                              - generic [ref=f762e964]: Financial services company founded in 2017 that leverages advanced online technology and underwriting to provide flexible terms and fast response times for small businesses. Revenued differentiates itself by offering quick and adaptable financial solutions tailored to the needs of small business owners, utilizing cutting-edge technology to streamline the process. The primary target demographic for Revenued includes small business owners seeking efficient and flexible financial services to support their business operations.
+                        - cell "+5900%" [ref=f762e965]:
+                          - generic [ref=f762e967]: +5900%
+                        - cell "2.9K" [ref=f762e970]:
+                          - generic [ref=f762e971]: 2.9K
+                        - cell "Undisclosed" [ref=f762e972]:
+                          - generic [ref=f762e973]: Undisclosed
+                        - cell "Bootstrapped" [ref=f762e974]:
+                          - generic [ref=f762e975]: Bootstrapped
+                        - cell "1-10" [ref=f762e976]:
+                          - generic [ref=f762e977]: 1-10
+                        - cell "Business Finance Banking" [ref=f762e978]:
+                          - generic [ref=f762e979]:
+                            - text: Business
+                            - text: Finance
+                            - text: Banking
+                          - link [ref=f762e980]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/revenued
+                      - row "Instantly AI Tool designed to assist businesses in identifying potential leads, improving email deliverability, managing email campaigns, consolidating conversations, simplifying customer relationship management, and making data-driven decisions. It boasts a large deliverability network to keep emails out of spam, differentiating it from competitors by ensuring higher email engagement rates. Instantly AI is primarily targeted at businesses and marketers looking to optimize their email marketing strategies and enhance customer relationship management. +5900% 40.5K Bootstrapped Bootstrapped 11-50 Artificial Intelligence Automation Marketing" [ref=f762e981]:
+                        - cell "Instantly AI Tool designed to assist businesses in identifying potential leads, improving email deliverability, managing email campaigns, consolidating conversations, simplifying customer relationship management, and making data-driven decisions. It boasts a large deliverability network to keep emails out of spam, differentiating it from competitors by ensuring higher email engagement rates. Instantly AI is primarily targeted at businesses and marketers looking to optimize their email marketing strategies and enhance customer relationship management." [ref=f762e982]:
+                          - generic [ref=f762e983]:
+                            - img [ref=f762e985]
+                            - generic [ref=f762e986]:
+                              - generic [ref=f762e987]: Instantly AI
+                              - generic [ref=f762e988]: Tool designed to assist businesses in identifying potential leads, improving email deliverability, managing email campaigns, consolidating conversations, simplifying customer relationship management, and making data-driven decisions. It boasts a large deliverability network to keep emails out of spam, differentiating it from competitors by ensuring higher email engagement rates. Instantly AI is primarily targeted at businesses and marketers looking to optimize their email marketing strategies and enhance customer relationship management.
+                        - cell "+5900%" [ref=f762e989]:
+                          - generic [ref=f762e991]: +5900%
+                        - cell "40.5K" [ref=f762e994]:
+                          - generic [ref=f762e995]: 40.5K
+                        - cell "Bootstrapped" [ref=f762e996]:
+                          - generic [ref=f762e997]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e998]:
+                          - generic [ref=f762e999]: Bootstrapped
+                        - cell "11-50" [ref=f762e1000]:
+                          - generic [ref=f762e1001]: 11-50
+                        - cell "Artificial Intelligence Automation Marketing" [ref=f762e1002]:
+                          - generic [ref=f762e1003]:
+                            - text: Artificial Intelligence
+                            - text: Automation
+                            - text: Marketing
+                          - link [ref=f762e1004]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/instantly-ai
+                      - row "airgradient Open-source air quality monitoring system that measures environmental parameters such as PM2.5, CO2, temperature, and humidity. It is highly customizable and can send data to any server, including platforms like Home Assistant, offering a cost-effective and accurate solution compared to more expensive alternatives. This system is suitable for both personal and professional use, providing valuable insights into air quality for better health and environmental awareness. +5800% 4.4K Bootstrapped Bootstrapped 11-50 Technology Home Industry" [ref=f762e1005]:
+                        - cell "airgradient Open-source air quality monitoring system that measures environmental parameters such as PM2.5, CO2, temperature, and humidity. It is highly customizable and can send data to any server, including platforms like Home Assistant, offering a cost-effective and accurate solution compared to more expensive alternatives. This system is suitable for both personal and professional use, providing valuable insights into air quality for better health and environmental awareness." [ref=f762e1006]:
+                          - generic [ref=f762e1007]:
+                            - img [ref=f762e1009]
+                            - generic [ref=f762e1010]:
+                              - generic [ref=f762e1011]: airgradient
+                              - generic [ref=f762e1012]: Open-source air quality monitoring system that measures environmental parameters such as PM2.5, CO2, temperature, and humidity. It is highly customizable and can send data to any server, including platforms like Home Assistant, offering a cost-effective and accurate solution compared to more expensive alternatives. This system is suitable for both personal and professional use, providing valuable insights into air quality for better health and environmental awareness.
+                        - cell "+5800%" [ref=f762e1013]:
+                          - generic [ref=f762e1015]: +5800%
+                        - cell "4.4K" [ref=f762e1018]:
+                          - generic [ref=f762e1019]: 4.4K
+                        - cell "Bootstrapped" [ref=f762e1020]:
+                          - generic [ref=f762e1021]: Bootstrapped
+                        - cell "Bootstrapped" [ref=f762e1022]:
+                          - generic [ref=f762e1023]: Bootstrapped
+                        - cell "11-50" [ref=f762e1024]:
+                          - generic [ref=f762e1025]: 11-50
+                        - cell "Technology Home Industry" [ref=f762e1026]:
+                          - generic [ref=f762e1027]:
+                            - text: Technology
+                            - text: Home
+                            - text: Industry
+                          - link [ref=f762e1028]:
+                            - /url: https://semrush.com/app/exploding-topics/startup/airgradient
+                  - generic [ref=f762e1029]:
+                    - link "Previous" [ref=f762e1030] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-bootstrapped?page=2
+                      - generic [ref=f762e1031]:
+                        - img [ref=f762e1032]
+                        - generic [ref=f762e1034]: Previous
+                    - generic [ref=f762e1035]: Page 3 of 50
+                    - link "Next" [ref=f762e1036] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/pro/trending-startups-bootstrapped?page=4
+                      - generic [ref=f762e1037]:
+                        - generic [ref=f762e1038]: Next
+                        - img [ref=f762e1039]
+              - contentinfo [ref=f762e1041]:
+                - paragraph [ref=f762e1042]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f761e39]:
+          - list "유용한 링크" [ref=f761e41]:
+            - listitem [ref=f761e42]:
+              - link "쿠키 설정" [ref=f761e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f761e44]:
+              - link "법률 정보" [ref=f761e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f761e46]:
+              - link "문의하기" [ref=f761e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f761e48] [cursor=pointer]
+        - contentinfo [ref=f761e53]:
+          - generic [ref=f761e54]:
+            - generic [ref=f761e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f761e56]
+              - paragraph [ref=f761e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f761e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f761e59]:
+              - generic [ref=f761e60]:
+                - paragraph [ref=f761e61]: Semrush
+                - list [ref=f761e62]:
+                  - listitem [ref=f761e63]:
+                    - link "Semrush One" [ref=f761e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f761e65]:
+                    - link "기능" [ref=f761e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f761e67]:
+                    - link "가격" [ref=f761e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f761e69]:
+                    - link "Semrush 비교" [ref=f761e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f761e71]:
+                    - link "성공사례" [ref=f761e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f761e73]:
+                    - link "통계 자료 및 수치" [ref=f761e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f761e75]:
+                    - link "제휴 프로그램" [ref=f761e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f761e77]:
+                - paragraph [ref=f761e78]: 추가 도구
+                - list [ref=f761e79]:
+                  - listitem [ref=f761e80]:
+                    - link "엔터프라이즈 SEO" [ref=f761e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f761e82]:
+                    - link "엔터프라이즈 AIO" [ref=f761e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f761e84]:
+                    - link "엔터프라이즈 SI" [ref=f761e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f761e86]:
+                    - link "Insights24" [ref=f761e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f761e88]:
+                    - link "Mfour" [ref=f761e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f761e90]:
+                    - link "App Center" [ref=f761e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f761e92]:
+                    - link "상위 웹사이트" [ref=f761e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f761e94]:
+                    - link "무료 도구" [ref=f761e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f761e96]:
+                    - link "Sensor" [ref=f761e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f761e98]:
+                - paragraph [ref=f761e99]: 회사
+                - list [ref=f761e100]:
+                  - listitem [ref=f761e101]:
+                    - link "회사 정보" [ref=f761e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f761e103]:
+                    - link "뉴스" [ref=f761e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f761e105]:
+                    - link "지원 가능 직무" [ref=f761e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f761e107]:
+                    - link "파트너" [ref=f761e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f761e109]:
+                    - link "Semrush Select" [ref=f761e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f761e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f761e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f761e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f761e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f761e115]:
+                    - link "문의하기" [ref=f761e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f761e117]:
+                - generic [ref=f761e118]:
+                  - paragraph [ref=f761e119]: 지원
+                  - list [ref=f761e120]:
+                    - listitem [ref=f761e121]:
+                      - link "지식 베이스" [ref=f761e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f761e123]:
+                      - link "아카데미" [ref=f761e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f761e125]:
+                      - link "Semrush API" [ref=f761e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f761e127]:
+                  - paragraph [ref=f761e128]: 업계 뉴스
+                  - list [ref=f761e129]:
+                    - listitem [ref=f761e130]:
+                      - link "Semrush 블로그" [ref=f761e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f761e132]:
+                      - link "웨비나" [ref=f761e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f761e134]:
+                      - link "앰배서더 프로그램" [ref=f761e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f761e136]:
+              - list [ref=f761e137]:
+                - listitem [ref=f761e138]:
+                  - link "Semrush linkedin" [ref=f761e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f761e140]:
+                  - link "Semrush instagram" [ref=f761e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f761e142]:
+                  - link "Semrush tiktok" [ref=f761e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f761e144]:
+                  - link "Semrush youtube" [ref=f761e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f761e146]:
+                  - link "Semrush facebook" [ref=f761e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f761e148]:
+                  - link "Semrush twitter" [ref=f761e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f761e150]:
+                - link "Adobe" [ref=f761e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f761e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f761e154]:
+              - listitem [ref=f761e155]:
+                - link "개인정보처리방침" [ref=f761e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f761e157]:
+                - link "서비스 약관" [ref=f761e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f761e159]:
+                - link "쿠키 설정" [ref=f761e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f761e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f761e164]:
+    
+  - button "Open Intercom Messenger" [ref=f761e165] [cursor=pointer]:
+    - img [ref=f761e167]
+    - generic:
+      - img

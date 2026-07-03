@@ -1,0 +1,813 @@
+- generic [active] [ref=f488e1]:
+  - generic [ref=f488e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f488e4]
+    - generic [ref=f488e5]:
+      - main [ref=f488e6]:
+        - generic [ref=f488e8]:
+          - generic [ref=f488e10]:
+            - generic [ref=f488e11]:
+              - link "Go to Semrush home" [ref=f488e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f488e13]
+              - navigation [ref=f488e15]:
+                - link "My apps" [ref=f488e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f488e18]: My apps
+                - link "Store" [ref=f488e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f488e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f488e22]:
+              - link "Exploding Topics" [ref=f488e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f488e25]: Exploding Topics
+            - generic [ref=f488e26]:
+              - link "User manual" [ref=f488e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f488e28]:
+                  - img
+                  - generic [ref=f488e29]: User manual
+              - button "Send feedback" [ref=f488e30] [cursor=pointer]:
+                - generic [ref=f488e31]:
+                  - img
+                  - generic [ref=f488e32]: Send feedback
+              - button "Open the app settings menu" [ref=f488e33] [cursor=pointer]:
+                - img [ref=f488e35]
+          - iframe [ref=f488e38]:
+            - generic [ref=f489e81]:
+              - generic [ref=f489e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f489e83]:
+                  - link [ref=f489e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f489e85]
+                  - link "Dashboard" [ref=f489e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f489e105]
+                    - generic [ref=f489e109]: Dashboard
+                  - link "Trend Tracking" [ref=f489e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f489e112]
+                    - generic [ref=f489e120]: Trend Tracking
+                  - link "Trends Database" [ref=f489e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f489e123]
+                    - generic [ref=f489e128]: Trends Database
+                    - img [ref=f489e129]
+                  - link "TikTok Insights BETA" [ref=f489e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f489e133]
+                    - generic [ref=f489e137]: TikTok Insights
+                    - generic [ref=f489e138]: BETA
+                  - link "Trend Analysis" [ref=f489e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f489e141]
+                    - generic [ref=f489e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f489e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f489e148]
+                    - generic [ref=f489e151]: Trending Startups
+                  - link "Trending Products" [ref=f489e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f489e154]
+                    - generic [ref=f489e161]: Trending Products
+                  - link "Meta Trends" [ref=f489e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f489e164]
+                    - generic [ref=f489e168]: Meta Trends
+                  - link "Reports Library" [ref=f489e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f489e171]
+                    - generic [ref=f489e178]: Reports Library
+                  - link "API Access" [ref=f489e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f489e181]
+                    - generic [ref=f489e185]: API Access
+              - generic [ref=f489e186]:
+                - generic [ref=f489e187]:
+                  - link "Database" [ref=f489e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f489e189]: /
+                  - generic [ref=f489e190]: Productivity
+                - generic [ref=f489e191]:
+                  - generic [ref=f489e192]: Productivity Topics
+                  - button "Export Trend Data to CSV" [ref=f489e194] [cursor=pointer]:
+                    - img [ref=f489e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f489e199]:
+                  - generic [ref=f489e200]:
+                    - generic [ref=f489e201]: Sort By
+                    - generic [ref=f489e206] [cursor=pointer]:
+                      - generic [ref=f489e207]: Highest Volume
+                      - img [ref=f489e208]
+                  - generic [ref=f489e210]:
+                    - generic [ref=f489e211]: Timeframe
+                    - generic [ref=f489e216] [cursor=pointer]:
+                      - generic [ref=f489e217]: 5 years
+                      - img [ref=f489e218]
+                  - generic [ref=f489e220]:
+                    - generic [ref=f489e221]: Growth
+                    - generic [ref=f489e226] [cursor=pointer]:
+                      - generic [ref=f489e227]: exploding
+                      - img [ref=f489e228]
+                  - generic [ref=f489e230]:
+                    - generic [ref=f489e231]: Type
+                    - generic [ref=f489e236] [cursor=pointer]:
+                      - generic [ref=f489e237]: brands
+                      - img [ref=f489e238]
+                  - generic [ref=f489e240]:
+                    - generic [ref=f489e241]: Volatility
+                    - generic [ref=f489e246] [cursor=pointer]:
+                      - generic [ref=f489e247]: Volatile + Stable
+                      - img [ref=f489e248]
+                - generic [ref=f489e251]:
+                  - link "govee 7.48M Volume +386% Growth Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions. Track Topic" [ref=f489e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/govee
+                    - link "govee 7.48M Volume +386% Growth Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions. Track Topic" [ref=f489e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/govee
+                      - generic [ref=f489e255]:
+                        - generic [ref=f489e256]:
+                          - generic [ref=f489e258]: govee
+                          - generic [ref=f489e261]:
+                            - generic [ref=f489e262]:
+                              - generic [ref=f489e263]: 7.48M
+                              - generic [ref=f489e264]: Volume
+                            - generic [ref=f489e265]:
+                              - generic [ref=f489e266]: +386%
+                              - generic [ref=f489e267]: Growth
+                        - generic [ref=f489e271]:
+                          - generic [ref=f489e272]: Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions.
+                          - generic [ref=f489e276]: Track Topic
+                  - link "Softr 5M Volume +1867% Growth No-code platform enabling users to build web applications quickly and easily using pre-built functional blocks like Lists, Charts, Forms, Tables, Calendar, and Maps. It offers a drag-and-drop interface that allows users to create apps in minutes without requiring developers, making it accessible for non-technical users. Softr is ideal for entrepreneurs, small businesses, and individuals looking to create web applications without coding expertise. Track Topic" [ref=f489e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/softr
+                    - link "Softr 5M Volume +1867% Growth No-code platform enabling users to build web applications quickly and easily using pre-built functional blocks like Lists, Charts, Forms, Tables, Calendar, and Maps. It offers a drag-and-drop interface that allows users to create apps in minutes without requiring developers, making it accessible for non-technical users. Softr is ideal for entrepreneurs, small businesses, and individuals looking to create web applications without coding expertise. Track Topic" [ref=f489e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/softr
+                      - generic [ref=f489e280]:
+                        - generic [ref=f489e281]:
+                          - generic [ref=f489e283]: Softr
+                          - generic [ref=f489e286]:
+                            - generic [ref=f489e287]:
+                              - generic [ref=f489e288]: 5M
+                              - generic [ref=f489e289]: Volume
+                            - generic [ref=f489e290]:
+                              - generic [ref=f489e291]: +1867%
+                              - generic [ref=f489e292]: Growth
+                        - generic [ref=f489e296]:
+                          - generic [ref=f489e297]: No-code platform enabling users to build web applications quickly and easily using pre-built functional blocks like Lists, Charts, Forms, Tables, Calendar, and Maps. It offers a drag-and-drop interface that allows users to create apps in minutes without requiring developers, making it accessible for non-technical users. Softr is ideal for entrepreneurs, small businesses, and individuals looking to create web applications without coding expertise.
+                          - generic [ref=f489e301]: Track Topic
+                  - link "Protonmail 4.09M Volume +22% Growth Email service that provides end-to-end encryption to ensure the privacy and security of user communications. ProtonMail differentiates itself with its zero access architecture, meaning even the service itself cannot read user emails, and it operates under Swiss privacy laws, which offer strong data protection. The service is ideal for individuals and organizations seeking a secure and private email solution, including those concerned with data privacy and security. Track Topic" [ref=f489e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/protonmail-1
+                    - link "Protonmail 4.09M Volume +22% Growth Email service that provides end-to-end encryption to ensure the privacy and security of user communications. ProtonMail differentiates itself with its zero access architecture, meaning even the service itself cannot read user emails, and it operates under Swiss privacy laws, which offer strong data protection. The service is ideal for individuals and organizations seeking a secure and private email solution, including those concerned with data privacy and security. Track Topic" [ref=f489e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/protonmail-1
+                      - generic [ref=f489e305]:
+                        - generic [ref=f489e306]:
+                          - generic [ref=f489e308]: Protonmail
+                          - generic [ref=f489e311]:
+                            - generic [ref=f489e312]:
+                              - generic [ref=f489e313]: 4.09M
+                              - generic [ref=f489e314]: Volume
+                            - generic [ref=f489e315]:
+                              - generic [ref=f489e316]: +22%
+                              - generic [ref=f489e317]: Growth
+                        - generic [ref=f489e321]:
+                          - generic [ref=f489e322]: Email service that provides end-to-end encryption to ensure the privacy and security of user communications. ProtonMail differentiates itself with its zero access architecture, meaning even the service itself cannot read user emails, and it operates under Swiss privacy laws, which offer strong data protection. The service is ideal for individuals and organizations seeking a secure and private email solution, including those concerned with data privacy and security.
+                          - generic [ref=f489e326]: Track Topic
+                  - link "Cloudflare 3.35M Volume +900% Growth Technology company that provides a suite of services aimed at enhancing the security, performance, and reliability of internet properties. Cloudflare differentiates itself through its comprehensive offerings, including content delivery network (CDN) services, DDoS mitigation, internet security, and distributed domain name server (DNS) services, which collectively improve internet performance and security. The company's services are primarily targeted at businesses and organizations seeking robust internet infrastructure solutions to protect and optimize their online presence. Track Topic" [ref=f489e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloudflare-1
+                    - link "Cloudflare 3.35M Volume +900% Growth Technology company that provides a suite of services aimed at enhancing the security, performance, and reliability of internet properties. Cloudflare differentiates itself through its comprehensive offerings, including content delivery network (CDN) services, DDoS mitigation, internet security, and distributed domain name server (DNS) services, which collectively improve internet performance and security. The company's services are primarily targeted at businesses and organizations seeking robust internet infrastructure solutions to protect and optimize their online presence. Track Topic" [ref=f489e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloudflare-1
+                      - generic [ref=f489e330]:
+                        - generic [ref=f489e331]:
+                          - generic [ref=f489e333]: Cloudflare
+                          - generic [ref=f489e336]:
+                            - generic [ref=f489e337]:
+                              - generic [ref=f489e338]: 3.35M
+                              - generic [ref=f489e339]: Volume
+                            - generic [ref=f489e340]:
+                              - generic [ref=f489e341]: +900%
+                              - generic [ref=f489e342]: Growth
+                        - generic [ref=f489e346]:
+                          - generic [ref=f489e347]: Technology company that provides a suite of services aimed at enhancing the security, performance, and reliability of internet properties. Cloudflare differentiates itself through its comprehensive offerings, including content delivery network (CDN) services, DDoS mitigation, internet security, and distributed domain name server (DNS) services, which collectively improve internet performance and security. The company's services are primarily targeted at businesses and organizations seeking robust internet infrastructure solutions to protect and optimize their online presence.
+                          - generic [ref=f489e351]: Track Topic
+                  - link "Rocket Lawyer 3.35M Volume +79% Growth Rocket Lawyer is an online legal technology company that offers legal documents, contracts, and access to licensed attorneys for individuals and businesses. It provides a subscription-based service that allows users to create customizable legal forms, get legal advice, and have documents reviewed, distinguishing itself through a user-friendly platform and on-demand legal support. Rocket Lawyer primarily serves small business owners, individuals seeking affordable legal solutions, and professionals needing quick access to legal documentation and advice. Track Topic" [ref=f489e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rocket-lawyer
+                    - link "Rocket Lawyer 3.35M Volume +79% Growth Rocket Lawyer is an online legal technology company that offers legal documents, contracts, and access to licensed attorneys for individuals and businesses. It provides a subscription-based service that allows users to create customizable legal forms, get legal advice, and have documents reviewed, distinguishing itself through a user-friendly platform and on-demand legal support. Rocket Lawyer primarily serves small business owners, individuals seeking affordable legal solutions, and professionals needing quick access to legal documentation and advice. Track Topic" [ref=f489e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rocket-lawyer
+                      - generic [ref=f489e355]:
+                        - generic [ref=f489e356]:
+                          - generic [ref=f489e358]: Rocket Lawyer
+                          - generic [ref=f489e361]:
+                            - generic [ref=f489e362]:
+                              - generic [ref=f489e363]: 3.35M
+                              - generic [ref=f489e364]: Volume
+                            - generic [ref=f489e365]:
+                              - generic [ref=f489e366]: +79%
+                              - generic [ref=f489e367]: Growth
+                        - generic [ref=f489e371]:
+                          - generic [ref=f489e372]: Rocket Lawyer is an online legal technology company that offers legal documents, contracts, and access to licensed attorneys for individuals and businesses. It provides a subscription-based service that allows users to create customizable legal forms, get legal advice, and have documents reviewed, distinguishing itself through a user-friendly platform and on-demand legal support. Rocket Lawyer primarily serves small business owners, individuals seeking affordable legal solutions, and professionals needing quick access to legal documentation and advice.
+                          - generic [ref=f489e376]: Track Topic
+                  - link "Revolut 2.74M Volume +333% Growth Financial technology company offering a range of banking services through a mobile app, including currency exchange, peer-to-peer payments, and budgeting tools. It differentiates itself by providing a more efficient and cost-effective alternative to traditional banking, with features like real-time spending notifications and fee-free global spending. The primary target demographic includes tech-savvy individuals and frequent travelers seeking convenient and affordable financial services. Track Topic" [ref=f489e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/revolut
+                    - link "Revolut 2.74M Volume +333% Growth Financial technology company offering a range of banking services through a mobile app, including currency exchange, peer-to-peer payments, and budgeting tools. It differentiates itself by providing a more efficient and cost-effective alternative to traditional banking, with features like real-time spending notifications and fee-free global spending. The primary target demographic includes tech-savvy individuals and frequent travelers seeking convenient and affordable financial services. Track Topic" [ref=f489e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/revolut
+                      - generic [ref=f489e380]:
+                        - generic [ref=f489e381]:
+                          - generic [ref=f489e383]: Revolut
+                          - generic [ref=f489e386]:
+                            - generic [ref=f489e387]:
+                              - generic [ref=f489e388]: 2.74M
+                              - generic [ref=f489e389]: Volume
+                            - generic [ref=f489e390]:
+                              - generic [ref=f489e391]: +333%
+                              - generic [ref=f489e392]: Growth
+                        - generic [ref=f489e396]:
+                          - generic [ref=f489e397]: Financial technology company offering a range of banking services through a mobile app, including currency exchange, peer-to-peer payments, and budgeting tools. It differentiates itself by providing a more efficient and cost-effective alternative to traditional banking, with features like real-time spending notifications and fee-free global spending. The primary target demographic includes tech-savvy individuals and frequent travelers seeking convenient and affordable financial services.
+                          - generic [ref=f489e401]: Track Topic
+                  - link "Stripe, Inc. 2.74M Volume +171% Growth Technology company that builds economic infrastructure for the internet, enabling businesses to accept payments and manage their operations online. Stripe differentiates itself by offering a comprehensive suite of payment APIs that support various online business models, including subscription services, on-demand marketplaces, e-commerce stores, and crowdfunding platforms. The primary users of Stripe's services are businesses of all sizes, from startups to large public companies, seeking efficient and scalable payment processing solutions. Track Topic" [ref=f489e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stripe-inc
+                    - link "Stripe, Inc. 2.74M Volume +171% Growth Technology company that builds economic infrastructure for the internet, enabling businesses to accept payments and manage their operations online. Stripe differentiates itself by offering a comprehensive suite of payment APIs that support various online business models, including subscription services, on-demand marketplaces, e-commerce stores, and crowdfunding platforms. The primary users of Stripe's services are businesses of all sizes, from startups to large public companies, seeking efficient and scalable payment processing solutions. Track Topic" [ref=f489e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stripe-inc
+                      - generic [ref=f489e405]:
+                        - generic [ref=f489e406]:
+                          - generic [ref=f489e408]: Stripe, Inc.
+                          - generic [ref=f489e411]:
+                            - generic [ref=f489e412]:
+                              - generic [ref=f489e413]: 2.74M
+                              - generic [ref=f489e414]: Volume
+                            - generic [ref=f489e415]:
+                              - generic [ref=f489e416]: +171%
+                              - generic [ref=f489e417]: Growth
+                        - generic [ref=f489e421]:
+                          - generic [ref=f489e422]: Technology company that builds economic infrastructure for the internet, enabling businesses to accept payments and manage their operations online. Stripe differentiates itself by offering a comprehensive suite of payment APIs that support various online business models, including subscription services, on-demand marketplaces, e-commerce stores, and crowdfunding platforms. The primary users of Stripe's services are businesses of all sizes, from startups to large public companies, seeking efficient and scalable payment processing solutions.
+                          - generic [ref=f489e426]: Track Topic
+                  - link "Vercel 2.74M Volume +3750% Growth Cloud platform designed for hosting static sites and serverless functions, enabling developers to deploy websites and web applications instantly. Known for its ease of use, performance, and integration with front-end frameworks like Next.js, Vercel offers features such as automatic deployments, serverless functions, and a global edge network for fast load times. It primarily targets developers and businesses seeking efficient, scalable, and low-maintenance hosting solutions for their web projects. Track Topic" [ref=f489e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vercel
+                    - link "Vercel 2.74M Volume +3750% Growth Cloud platform designed for hosting static sites and serverless functions, enabling developers to deploy websites and web applications instantly. Known for its ease of use, performance, and integration with front-end frameworks like Next.js, Vercel offers features such as automatic deployments, serverless functions, and a global edge network for fast load times. It primarily targets developers and businesses seeking efficient, scalable, and low-maintenance hosting solutions for their web projects. Track Topic" [ref=f489e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vercel
+                      - generic [ref=f489e430]:
+                        - generic [ref=f489e431]:
+                          - generic [ref=f489e433]: Vercel
+                          - generic [ref=f489e436]:
+                            - generic [ref=f489e437]:
+                              - generic [ref=f489e438]: 2.74M
+                              - generic [ref=f489e439]: Volume
+                            - generic [ref=f489e440]:
+                              - generic [ref=f489e441]: +3750%
+                              - generic [ref=f489e442]: Growth
+                        - generic [ref=f489e446]:
+                          - generic [ref=f489e447]: Cloud platform designed for hosting static sites and serverless functions, enabling developers to deploy websites and web applications instantly. Known for its ease of use, performance, and integration with front-end frameworks like Next.js, Vercel offers features such as automatic deployments, serverless functions, and a global edge network for fast load times. It primarily targets developers and businesses seeking efficient, scalable, and low-maintenance hosting solutions for their web projects.
+                          - generic [ref=f489e451]: Track Topic
+                  - link "Bandlab 2.24M Volume +422% Growth BandLab is a cloud-based digital audio workstation (DAW) and social music platform that enables users to create, collaborate, and share music online. Founded in 2015 by BandLab Technologies, it offers a suite of tools including a multi-track Studio, over 330 virtual MIDI instruments, and a vast library of royalty-free loops and samples, facilitating the entire music production process from ideation to distribution. BandLab caters to musicians, producers, and music enthusiasts of all skill levels seeking an accessible and integrated platform for music creation and community engagement. Track Topic" [ref=f489e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bandlab-LS8X9jMf
+                    - link "Bandlab 2.24M Volume +422% Growth BandLab is a cloud-based digital audio workstation (DAW) and social music platform that enables users to create, collaborate, and share music online. Founded in 2015 by BandLab Technologies, it offers a suite of tools including a multi-track Studio, over 330 virtual MIDI instruments, and a vast library of royalty-free loops and samples, facilitating the entire music production process from ideation to distribution. BandLab caters to musicians, producers, and music enthusiasts of all skill levels seeking an accessible and integrated platform for music creation and community engagement. Track Topic" [ref=f489e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bandlab-LS8X9jMf
+                      - generic [ref=f489e455]:
+                        - generic [ref=f489e456]:
+                          - generic [ref=f489e458]: Bandlab
+                          - generic [ref=f489e461]:
+                            - generic [ref=f489e462]:
+                              - generic [ref=f489e463]: 2.24M
+                              - generic [ref=f489e464]: Volume
+                            - generic [ref=f489e465]:
+                              - generic [ref=f489e466]: +422%
+                              - generic [ref=f489e467]: Growth
+                        - generic [ref=f489e471]:
+                          - generic [ref=f489e472]: BandLab is a cloud-based digital audio workstation (DAW) and social music platform that enables users to create, collaborate, and share music online. Founded in 2015 by BandLab Technologies, it offers a suite of tools including a multi-track Studio, over 330 virtual MIDI instruments, and a vast library of royalty-free loops and samples, facilitating the entire music production process from ideation to distribution. BandLab caters to musicians, producers, and music enthusiasts of all skill levels seeking an accessible and integrated platform for music creation and community engagement.
+                          - generic [ref=f489e476]: Track Topic
+                  - link "Netlify 2.24M Volume +1000% Growth Platform that automates the deployment of static websites and web applications. It offers services such as continuous deployment from Git, serverless functions, and a global CDN to ensure fast and reliable delivery of web content, distinguishing itself with ease of use and powerful features. Netlify is popular among developers looking for streamlined web development workflows and efficient content delivery. Track Topic" [ref=f489e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/netlify
+                    - link "Netlify 2.24M Volume +1000% Growth Platform that automates the deployment of static websites and web applications. It offers services such as continuous deployment from Git, serverless functions, and a global CDN to ensure fast and reliable delivery of web content, distinguishing itself with ease of use and powerful features. Netlify is popular among developers looking for streamlined web development workflows and efficient content delivery. Track Topic" [ref=f489e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/netlify
+                      - generic [ref=f489e480]:
+                        - generic [ref=f489e481]:
+                          - generic [ref=f489e483]: Netlify
+                          - generic [ref=f489e486]:
+                            - generic [ref=f489e487]:
+                              - generic [ref=f489e488]: 2.24M
+                              - generic [ref=f489e489]: Volume
+                            - generic [ref=f489e490]:
+                              - generic [ref=f489e491]: +1000%
+                              - generic [ref=f489e492]: Growth
+                        - generic [ref=f489e496]:
+                          - generic [ref=f489e497]: Platform that automates the deployment of static websites and web applications. It offers services such as continuous deployment from Git, serverless functions, and a global CDN to ensure fast and reliable delivery of web content, distinguishing itself with ease of use and powerful features. Netlify is popular among developers looking for streamlined web development workflows and efficient content delivery.
+                          - generic [ref=f489e501]: Track Topic
+                  - link "Obsidian 2.24M Volume +192% Growth Obsidian is a knowledge management and note-taking application designed for individuals and teams who require a highly customizable and interconnected workspace. It differentiates itself from other note-taking tools by offering a local-first, markdown-based environment with powerful backlinking and graph visualization features, enabling users to create a structured web of ideas. Obsidian is primarily used by researchers, writers, and knowledge workers who need a flexible, non-linear approach to organizing and retrieving information. Track Topic" [ref=f489e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/obsidian
+                    - link "Obsidian 2.24M Volume +192% Growth Obsidian is a knowledge management and note-taking application designed for individuals and teams who require a highly customizable and interconnected workspace. It differentiates itself from other note-taking tools by offering a local-first, markdown-based environment with powerful backlinking and graph visualization features, enabling users to create a structured web of ideas. Obsidian is primarily used by researchers, writers, and knowledge workers who need a flexible, non-linear approach to organizing and retrieving information. Track Topic" [ref=f489e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/obsidian
+                      - generic [ref=f489e505]:
+                        - generic [ref=f489e506]:
+                          - generic [ref=f489e508]: Obsidian
+                          - generic [ref=f489e511]:
+                            - generic [ref=f489e512]:
+                              - generic [ref=f489e513]: 2.24M
+                              - generic [ref=f489e514]: Volume
+                            - generic [ref=f489e515]:
+                              - generic [ref=f489e516]: +192%
+                              - generic [ref=f489e517]: Growth
+                        - generic [ref=f489e521]:
+                          - generic [ref=f489e522]: Obsidian is a knowledge management and note-taking application designed for individuals and teams who require a highly customizable and interconnected workspace. It differentiates itself from other note-taking tools by offering a local-first, markdown-based environment with powerful backlinking and graph visualization features, enabling users to create a structured web of ideas. Obsidian is primarily used by researchers, writers, and knowledge workers who need a flexible, non-linear approach to organizing and retrieving information.
+                          - generic [ref=f489e526]: Track Topic
+                  - link "ClickUp 1.83M Volume +222% Growth All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution. Track Topic" [ref=f489e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clickup-1
+                    - link "ClickUp 1.83M Volume +222% Growth All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution. Track Topic" [ref=f489e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clickup-1
+                      - generic [ref=f489e530]:
+                        - generic [ref=f489e531]:
+                          - generic [ref=f489e533]: ClickUp
+                          - generic [ref=f489e536]:
+                            - generic [ref=f489e537]:
+                              - generic [ref=f489e538]: 1.83M
+                              - generic [ref=f489e539]: Volume
+                            - generic [ref=f489e540]:
+                              - generic [ref=f489e541]: +222%
+                              - generic [ref=f489e542]: Growth
+                        - generic [ref=f489e546]:
+                          - generic [ref=f489e547]: All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution.
+                          - generic [ref=f489e551]: Track Topic
+                  - link "Matific 1.83M Volume +520% Growth Collection of interactive math games and activities designed for students in grades K-6. It aims to help children build a conceptual understanding of various foundational math skills through engaging and educational content available on the website, tablet, or Chrome app. Matific is primarily targeted at young students and educators seeking to enhance math learning through interactive and fun methods. Track Topic" [ref=f489e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/matific
+                    - link "Matific 1.83M Volume +520% Growth Collection of interactive math games and activities designed for students in grades K-6. It aims to help children build a conceptual understanding of various foundational math skills through engaging and educational content available on the website, tablet, or Chrome app. Matific is primarily targeted at young students and educators seeking to enhance math learning through interactive and fun methods. Track Topic" [ref=f489e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/matific
+                      - generic [ref=f489e555]:
+                        - generic [ref=f489e556]:
+                          - generic [ref=f489e558]: Matific
+                          - generic [ref=f489e561]:
+                            - generic [ref=f489e562]:
+                              - generic [ref=f489e563]: 1.83M
+                              - generic [ref=f489e564]: Volume
+                            - generic [ref=f489e565]:
+                              - generic [ref=f489e566]: +520%
+                              - generic [ref=f489e567]: Growth
+                        - generic [ref=f489e571]:
+                          - generic [ref=f489e572]: Collection of interactive math games and activities designed for students in grades K-6. It aims to help children build a conceptual understanding of various foundational math skills through engaging and educational content available on the website, tablet, or Chrome app. Matific is primarily targeted at young students and educators seeking to enhance math learning through interactive and fun methods.
+                          - generic [ref=f489e576]: Track Topic
+                  - link "Substack 1.83M Volume +1183% Growth Online platform that provides publishing, payment, analytics, and design infrastructure to support subscription newsletters. It allows writers and creators to send digital newsletters directly to their subscribers and monetize their content through paid subscriptions, differentiating itself by offering a straightforward way to build a direct relationship with the audience. Substack is popular among journalists, writers, and independent creators seeking to bypass traditional media outlets. Track Topic" [ref=f489e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/substack
+                    - link "Substack 1.83M Volume +1183% Growth Online platform that provides publishing, payment, analytics, and design infrastructure to support subscription newsletters. It allows writers and creators to send digital newsletters directly to their subscribers and monetize their content through paid subscriptions, differentiating itself by offering a straightforward way to build a direct relationship with the audience. Substack is popular among journalists, writers, and independent creators seeking to bypass traditional media outlets. Track Topic" [ref=f489e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/substack
+                      - generic [ref=f489e580]:
+                        - generic [ref=f489e581]:
+                          - generic [ref=f489e583]: Substack
+                          - generic [ref=f489e586]:
+                            - generic [ref=f489e587]:
+                              - generic [ref=f489e588]: 1.83M
+                              - generic [ref=f489e589]: Volume
+                            - generic [ref=f489e590]:
+                              - generic [ref=f489e591]: +1183%
+                              - generic [ref=f489e592]: Growth
+                        - generic [ref=f489e596]:
+                          - generic [ref=f489e597]: Online platform that provides publishing, payment, analytics, and design infrastructure to support subscription newsletters. It allows writers and creators to send digital newsletters directly to their subscribers and monetize their content through paid subscriptions, differentiating itself by offering a straightforward way to build a direct relationship with the audience. Substack is popular among journalists, writers, and independent creators seeking to bypass traditional media outlets.
+                          - generic [ref=f489e601]: Track Topic
+                  - link "Airalo 1.22M Volume +7300% Growth Airalo is a digital marketplace that offers eSIMs (electronic SIM cards) for travelers, providing an alternative to traditional SIM cards. It differentiates itself by offering over 200 eSIM options globally, allowing users to avoid high roaming charges and stay connected affordably while traveling. Airalo primarily targets international travelers seeking cost-effective and convenient mobile connectivity solutions. Track Topic" [ref=f489e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/airalo
+                    - link "Airalo 1.22M Volume +7300% Growth Airalo is a digital marketplace that offers eSIMs (electronic SIM cards) for travelers, providing an alternative to traditional SIM cards. It differentiates itself by offering over 200 eSIM options globally, allowing users to avoid high roaming charges and stay connected affordably while traveling. Airalo primarily targets international travelers seeking cost-effective and convenient mobile connectivity solutions. Track Topic" [ref=f489e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/airalo
+                      - generic [ref=f489e605]:
+                        - generic [ref=f489e606]:
+                          - generic [ref=f489e608]: Airalo
+                          - generic [ref=f489e611]:
+                            - generic [ref=f489e612]:
+                              - generic [ref=f489e613]: 1.22M
+                              - generic [ref=f489e614]: Volume
+                            - generic [ref=f489e615]:
+                              - generic [ref=f489e616]: +7300%
+                              - generic [ref=f489e617]: Growth
+                        - generic [ref=f489e621]:
+                          - generic [ref=f489e622]: Airalo is a digital marketplace that offers eSIMs (electronic SIM cards) for travelers, providing an alternative to traditional SIM cards. It differentiates itself by offering over 200 eSIM options globally, allowing users to avoid high roaming charges and stay connected affordably while traveling. Airalo primarily targets international travelers seeking cost-effective and convenient mobile connectivity solutions.
+                          - generic [ref=f489e626]: Track Topic
+                  - link "Clipchamp 1.22M Volume +822% Growth Online video editing tool developed by the Australian company Clipchamp Pty Ltd, now owned by Microsoft. It allows users to import, edit, and export audiovisual material directly in an Internet browser window, offering both free and premium features. Clipchamp is suitable for content creators, marketers, and individuals seeking an accessible and versatile video editing solution. Track Topic" [ref=f489e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clipchamp
+                    - link "Clipchamp 1.22M Volume +822% Growth Online video editing tool developed by the Australian company Clipchamp Pty Ltd, now owned by Microsoft. It allows users to import, edit, and export audiovisual material directly in an Internet browser window, offering both free and premium features. Clipchamp is suitable for content creators, marketers, and individuals seeking an accessible and versatile video editing solution. Track Topic" [ref=f489e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clipchamp
+                      - generic [ref=f489e630]:
+                        - generic [ref=f489e631]:
+                          - generic [ref=f489e633]: Clipchamp
+                          - generic [ref=f489e636]:
+                            - generic [ref=f489e637]:
+                              - generic [ref=f489e638]: 1.22M
+                              - generic [ref=f489e639]: Volume
+                            - generic [ref=f489e640]:
+                              - generic [ref=f489e641]: +822%
+                              - generic [ref=f489e642]: Growth
+                        - generic [ref=f489e646]:
+                          - generic [ref=f489e647]: Online video editing tool developed by the Australian company Clipchamp Pty Ltd, now owned by Microsoft. It allows users to import, edit, and export audiovisual material directly in an Internet browser window, offering both free and premium features. Clipchamp is suitable for content creators, marketers, and individuals seeking an accessible and versatile video editing solution.
+                          - generic [ref=f489e651]: Track Topic
+                  - link "PhotoRoom 1.22M Volume +1517% Growth PhotoRoom is an all-in-one app designed to edit, design, and optimize visual content, particularly useful for business purposes. It allows users to remove or erase backgrounds from photos, use templates, and create their own content directly from their phone, differentiating itself with its user-friendly interface and comprehensive editing tools. PhotoRoom is primarily targeted at small business owners, marketers, and content creators who need efficient and professional visual content editing capabilities. Track Topic" [ref=f489e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/photoroom
+                    - link "PhotoRoom 1.22M Volume +1517% Growth PhotoRoom is an all-in-one app designed to edit, design, and optimize visual content, particularly useful for business purposes. It allows users to remove or erase backgrounds from photos, use templates, and create their own content directly from their phone, differentiating itself with its user-friendly interface and comprehensive editing tools. PhotoRoom is primarily targeted at small business owners, marketers, and content creators who need efficient and professional visual content editing capabilities. Track Topic" [ref=f489e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/photoroom
+                      - generic [ref=f489e655]:
+                        - generic [ref=f489e656]:
+                          - generic [ref=f489e658]: PhotoRoom
+                          - generic [ref=f489e661]:
+                            - generic [ref=f489e662]:
+                              - generic [ref=f489e663]: 1.22M
+                              - generic [ref=f489e664]: Volume
+                            - generic [ref=f489e665]:
+                              - generic [ref=f489e666]: +1517%
+                              - generic [ref=f489e667]: Growth
+                        - generic [ref=f489e671]:
+                          - generic [ref=f489e672]: PhotoRoom is an all-in-one app designed to edit, design, and optimize visual content, particularly useful for business purposes. It allows users to remove or erase backgrounds from photos, use templates, and create their own content directly from their phone, differentiating itself with its user-friendly interface and comprehensive editing tools. PhotoRoom is primarily targeted at small business owners, marketers, and content creators who need efficient and professional visual content editing capabilities.
+                          - generic [ref=f489e676]: Track Topic
+                  - link "Preply 1.22M Volume +394% Growth Online platform that connects students with independent tutors via video chat. Founded in 2012 in Ukraine, Preply offers a wide range of subjects and languages, differentiating itself with personalized learning plans and a global network of tutors. The platform primarily targets students and professionals seeking flexible, one-on-one tutoring sessions to enhance their skills and knowledge. Track Topic" [ref=f489e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/preply
+                    - link "Preply 1.22M Volume +394% Growth Online platform that connects students with independent tutors via video chat. Founded in 2012 in Ukraine, Preply offers a wide range of subjects and languages, differentiating itself with personalized learning plans and a global network of tutors. The platform primarily targets students and professionals seeking flexible, one-on-one tutoring sessions to enhance their skills and knowledge. Track Topic" [ref=f489e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/preply
+                      - generic [ref=f489e680]:
+                        - generic [ref=f489e681]:
+                          - generic [ref=f489e683]: Preply
+                          - generic [ref=f489e686]:
+                            - generic [ref=f489e687]:
+                              - generic [ref=f489e688]: 1.22M
+                              - generic [ref=f489e689]: Volume
+                            - generic [ref=f489e690]:
+                              - generic [ref=f489e691]: +394%
+                              - generic [ref=f489e692]: Growth
+                        - generic [ref=f489e696]:
+                          - generic [ref=f489e697]: Online platform that connects students with independent tutors via video chat. Founded in 2012 in Ukraine, Preply offers a wide range of subjects and languages, differentiating itself with personalized learning plans and a global network of tutors. The platform primarily targets students and professionals seeking flexible, one-on-one tutoring sessions to enhance their skills and knowledge.
+                          - generic [ref=f489e701]: Track Topic
+                  - link "odoo 1.22M Volume +356% Growth Open-source suite of business applications that covers various business needs such as CRM, e-commerce, accounting, inventory, point of sale, and project management. It is designed to be highly modular, allowing businesses to start with a few modules and add more as their needs grow, known for its flexibility and user-friendly interface. Odoo primarily targets small to medium-sized enterprises looking for an integrated and customizable business management solution. Track Topic" [ref=f489e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/odoo
+                    - link "odoo 1.22M Volume +356% Growth Open-source suite of business applications that covers various business needs such as CRM, e-commerce, accounting, inventory, point of sale, and project management. It is designed to be highly modular, allowing businesses to start with a few modules and add more as their needs grow, known for its flexibility and user-friendly interface. Odoo primarily targets small to medium-sized enterprises looking for an integrated and customizable business management solution. Track Topic" [ref=f489e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/odoo
+                      - generic [ref=f489e705]:
+                        - generic [ref=f489e706]:
+                          - generic [ref=f489e708]: odoo
+                          - generic [ref=f489e711]:
+                            - generic [ref=f489e712]:
+                              - generic [ref=f489e713]: 1.22M
+                              - generic [ref=f489e714]: Volume
+                            - generic [ref=f489e715]:
+                              - generic [ref=f489e716]: +356%
+                              - generic [ref=f489e717]: Growth
+                        - generic [ref=f489e721]:
+                          - generic [ref=f489e722]: Open-source suite of business applications that covers various business needs such as CRM, e-commerce, accounting, inventory, point of sale, and project management. It is designed to be highly modular, allowing businesses to start with a few modules and add more as their needs grow, known for its flexibility and user-friendly interface. Odoo primarily targets small to medium-sized enterprises looking for an integrated and customizable business management solution.
+                          - generic [ref=f489e726]: Track Topic
+                  - link "Sender 1M Volume +100% Growth Email marketing application that offers tools for managing contact lists, creating personalized campaigns, and analyzing campaign results. Sender differentiates itself with a user-friendly drag-and-drop editor and comprehensive analytics to optimize email marketing efforts. The platform is targeted at businesses and marketers looking to enhance their email marketing strategies and improve engagement with their audience. Track Topic" [ref=f489e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sender
+                    - link "Sender 1M Volume +100% Growth Email marketing application that offers tools for managing contact lists, creating personalized campaigns, and analyzing campaign results. Sender differentiates itself with a user-friendly drag-and-drop editor and comprehensive analytics to optimize email marketing efforts. The platform is targeted at businesses and marketers looking to enhance their email marketing strategies and improve engagement with their audience. Track Topic" [ref=f489e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sender
+                      - generic [ref=f489e730]:
+                        - generic [ref=f489e731]:
+                          - generic [ref=f489e733]: Sender
+                          - generic [ref=f489e736]:
+                            - generic [ref=f489e737]:
+                              - generic [ref=f489e738]: 1M
+                              - generic [ref=f489e739]: Volume
+                            - generic [ref=f489e740]:
+                              - generic [ref=f489e741]: +100%
+                              - generic [ref=f489e742]: Growth
+                        - generic [ref=f489e746]:
+                          - generic [ref=f489e747]: Email marketing application that offers tools for managing contact lists, creating personalized campaigns, and analyzing campaign results. Sender differentiates itself with a user-friendly drag-and-drop editor and comprehensive analytics to optimize email marketing efforts. The platform is targeted at businesses and marketers looking to enhance their email marketing strategies and improve engagement with their audience.
+                          - generic [ref=f489e751]: Track Topic
+                  - link "Toddle 1M Volume +380% Growth Collaboration platform designed for teaching teams, aimed at enhancing the educational experience for K-12 educators. Toddle supports teachers in delivering meaningful and personalized learning experiences by providing tools for planning, assessment, and collaboration. It primarily benefits K-12 educators seeking to improve their teaching methods and student engagement. Track Topic" [ref=f489e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/toddle
+                    - link "Toddle 1M Volume +380% Growth Collaboration platform designed for teaching teams, aimed at enhancing the educational experience for K-12 educators. Toddle supports teachers in delivering meaningful and personalized learning experiences by providing tools for planning, assessment, and collaboration. It primarily benefits K-12 educators seeking to improve their teaching methods and student engagement. Track Topic" [ref=f489e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/toddle
+                      - generic [ref=f489e755]:
+                        - generic [ref=f489e756]:
+                          - generic [ref=f489e758]: Toddle
+                          - generic [ref=f489e761]:
+                            - generic [ref=f489e762]:
+                              - generic [ref=f489e763]: 1M
+                              - generic [ref=f489e764]: Volume
+                            - generic [ref=f489e765]:
+                              - generic [ref=f489e766]: +380%
+                              - generic [ref=f489e767]: Growth
+                        - generic [ref=f489e771]:
+                          - generic [ref=f489e772]: Collaboration platform designed for teaching teams, aimed at enhancing the educational experience for K-12 educators. Toddle supports teachers in delivering meaningful and personalized learning experiences by providing tools for planning, assessment, and collaboration. It primarily benefits K-12 educators seeking to improve their teaching methods and student engagement.
+                          - generic [ref=f489e776]: Track Topic
+                  - link "Zelle 1M Volume +56% Growth Payment service that enables users to transfer money directly from their banking app using an email address or U.S. mobile phone number. It offers a convenient and fast way to send money to friends, family, or trusted individuals with a U.S. bank account, differentiating itself by integrating directly with many major banks' mobile apps. Zelle is primarily targeted at individuals seeking a quick and secure method for peer-to-peer money transfers within the United States. Track Topic" [ref=f489e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zelle-1
+                    - link "Zelle 1M Volume +56% Growth Payment service that enables users to transfer money directly from their banking app using an email address or U.S. mobile phone number. It offers a convenient and fast way to send money to friends, family, or trusted individuals with a U.S. bank account, differentiating itself by integrating directly with many major banks' mobile apps. Zelle is primarily targeted at individuals seeking a quick and secure method for peer-to-peer money transfers within the United States. Track Topic" [ref=f489e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zelle-1
+                      - generic [ref=f489e780]:
+                        - generic [ref=f489e781]:
+                          - generic [ref=f489e783]: Zelle
+                          - generic [ref=f489e786]:
+                            - generic [ref=f489e787]:
+                              - generic [ref=f489e788]: 1M
+                              - generic [ref=f489e789]: Volume
+                            - generic [ref=f489e790]:
+                              - generic [ref=f489e791]: +56%
+                              - generic [ref=f489e792]: Growth
+                        - generic [ref=f489e796]:
+                          - generic [ref=f489e797]: Payment service that enables users to transfer money directly from their banking app using an email address or U.S. mobile phone number. It offers a convenient and fast way to send money to friends, family, or trusted individuals with a U.S. bank account, differentiating itself by integrating directly with many major banks' mobile apps. Zelle is primarily targeted at individuals seeking a quick and secure method for peer-to-peer money transfers within the United States.
+                          - generic [ref=f489e801]: Track Topic
+                  - link "tailscale 1M Volume +7200% Growth Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups. Track Topic" [ref=f489e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tailscale
+                    - link "tailscale 1M Volume +7200% Growth Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups. Track Topic" [ref=f489e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tailscale
+                      - generic [ref=f489e805]:
+                        - generic [ref=f489e806]:
+                          - generic [ref=f489e808]: tailscale
+                          - generic [ref=f489e811]:
+                            - generic [ref=f489e812]:
+                              - generic [ref=f489e813]: 1M
+                              - generic [ref=f489e814]: Volume
+                            - generic [ref=f489e815]:
+                              - generic [ref=f489e816]: +7200%
+                              - generic [ref=f489e817]: Growth
+                        - generic [ref=f489e821]:
+                          - generic [ref=f489e822]: Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups.
+                          - generic [ref=f489e826]: Track Topic
+                  - link "Gumroad 823K Volume +293% Growth Online platform that enables creators to sell products directly to consumers. It is especially favored by independent artists, writers, musicians, and other creators for selling digital products like e-books, music, software, and courses, offering a user-friendly interface for storefront creation, sales management, and payment processing. Gumroad is ideal for creators seeking a simple and accessible way to monetize their digital content without needing extensive technical skills. Track Topic" [ref=f489e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gumroad-1
+                    - link "Gumroad 823K Volume +293% Growth Online platform that enables creators to sell products directly to consumers. It is especially favored by independent artists, writers, musicians, and other creators for selling digital products like e-books, music, software, and courses, offering a user-friendly interface for storefront creation, sales management, and payment processing. Gumroad is ideal for creators seeking a simple and accessible way to monetize their digital content without needing extensive technical skills. Track Topic" [ref=f489e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gumroad-1
+                      - generic [ref=f489e830]:
+                        - generic [ref=f489e831]:
+                          - generic [ref=f489e833]: Gumroad
+                          - generic [ref=f489e836]:
+                            - generic [ref=f489e837]:
+                              - generic [ref=f489e838]: 823K
+                              - generic [ref=f489e839]: Volume
+                            - generic [ref=f489e840]:
+                              - generic [ref=f489e841]: +293%
+                              - generic [ref=f489e842]: Growth
+                        - generic [ref=f489e846]:
+                          - generic [ref=f489e847]: Online platform that enables creators to sell products directly to consumers. It is especially favored by independent artists, writers, musicians, and other creators for selling digital products like e-books, music, software, and courses, offering a user-friendly interface for storefront creation, sales management, and payment processing. Gumroad is ideal for creators seeking a simple and accessible way to monetize their digital content without needing extensive technical skills.
+                          - generic [ref=f489e851]: Track Topic
+                  - link "Semrush 823K Volume +283% Growth Digital marketing software that assists companies in executing various digital marketing strategies such as SEO, PPC advertising, social media marketing, and content marketing campaigns. It offers tools for analyzing a domain's online visibility, growth trends, and market presence, distinguishing itself with comprehensive analytics and competitive research capabilities. Semrush is primarily targeted at digital marketers, SEO specialists, and businesses looking to enhance their online marketing efforts and improve their digital presence. Track Topic" [ref=f489e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/semrush-1
+                    - link "Semrush 823K Volume +283% Growth Digital marketing software that assists companies in executing various digital marketing strategies such as SEO, PPC advertising, social media marketing, and content marketing campaigns. It offers tools for analyzing a domain's online visibility, growth trends, and market presence, distinguishing itself with comprehensive analytics and competitive research capabilities. Semrush is primarily targeted at digital marketers, SEO specialists, and businesses looking to enhance their online marketing efforts and improve their digital presence. Track Topic" [ref=f489e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/semrush-1
+                      - generic [ref=f489e855]:
+                        - generic [ref=f489e856]:
+                          - generic [ref=f489e858]: Semrush
+                          - generic [ref=f489e861]:
+                            - generic [ref=f489e862]:
+                              - generic [ref=f489e863]: 823K
+                              - generic [ref=f489e864]: Volume
+                            - generic [ref=f489e865]:
+                              - generic [ref=f489e866]: +283%
+                              - generic [ref=f489e867]: Growth
+                        - generic [ref=f489e871]:
+                          - generic [ref=f489e872]: Digital marketing software that assists companies in executing various digital marketing strategies such as SEO, PPC advertising, social media marketing, and content marketing campaigns. It offers tools for analyzing a domain's online visibility, growth trends, and market presence, distinguishing itself with comprehensive analytics and competitive research capabilities. Semrush is primarily targeted at digital marketers, SEO specialists, and businesses looking to enhance their online marketing efforts and improve their digital presence.
+                          - generic [ref=f489e876]: Track Topic
+                  - link "Terabox 823K Volume +1140% Growth Free cloud storage service that offers 1 TB (1024 GB) of secure cloud storage. It allows users to back up documents, share files, and store videos, providing a convenient way to transfer files across all devices and share them with family and friends. This service is particularly beneficial for individuals and small businesses needing substantial storage space without incurring costs. Track Topic" [ref=f489e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/terabox
+                    - link "Terabox 823K Volume +1140% Growth Free cloud storage service that offers 1 TB (1024 GB) of secure cloud storage. It allows users to back up documents, share files, and store videos, providing a convenient way to transfer files across all devices and share them with family and friends. This service is particularly beneficial for individuals and small businesses needing substantial storage space without incurring costs. Track Topic" [ref=f489e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/terabox
+                      - generic [ref=f489e880]:
+                        - generic [ref=f489e881]:
+                          - generic [ref=f489e883]: Terabox
+                          - generic [ref=f489e886]:
+                            - generic [ref=f489e887]:
+                              - generic [ref=f489e888]: 823K
+                              - generic [ref=f489e889]: Volume
+                            - generic [ref=f489e890]:
+                              - generic [ref=f489e891]: +1140%
+                              - generic [ref=f489e892]: Growth
+                        - generic [ref=f489e896]:
+                          - generic [ref=f489e897]: Free cloud storage service that offers 1 TB (1024 GB) of secure cloud storage. It allows users to back up documents, share files, and store videos, providing a convenient way to transfer files across all devices and share them with family and friends. This service is particularly beneficial for individuals and small businesses needing substantial storage space without incurring costs.
+                          - generic [ref=f489e901]: Track Topic
+                  - link "Dagster 673K Volume +1767% Growth Data orchestrator designed to manage the complexity of data pipelines, ensuring they are reliable, maintainable, and scalable. It provides a framework for defining, scheduling, and monitoring data workflows, and integrates with various data processing tools and platforms, offering a comprehensive solution for data engineering tasks. Dagster is particularly beneficial for data engineers and organizations looking to streamline and optimize their data pipeline management processes. Track Topic" [ref=f489e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dagster
+                    - link "Dagster 673K Volume +1767% Growth Data orchestrator designed to manage the complexity of data pipelines, ensuring they are reliable, maintainable, and scalable. It provides a framework for defining, scheduling, and monitoring data workflows, and integrates with various data processing tools and platforms, offering a comprehensive solution for data engineering tasks. Dagster is particularly beneficial for data engineers and organizations looking to streamline and optimize their data pipeline management processes. Track Topic" [ref=f489e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dagster
+                      - generic [ref=f489e905]:
+                        - generic [ref=f489e906]:
+                          - generic [ref=f489e908]: Dagster
+                          - generic [ref=f489e911]:
+                            - generic [ref=f489e912]:
+                              - generic [ref=f489e913]: 673K
+                              - generic [ref=f489e914]: Volume
+                            - generic [ref=f489e915]:
+                              - generic [ref=f489e916]: +1767%
+                              - generic [ref=f489e917]: Growth
+                        - generic [ref=f489e921]:
+                          - generic [ref=f489e922]: Data orchestrator designed to manage the complexity of data pipelines, ensuring they are reliable, maintainable, and scalable. It provides a framework for defining, scheduling, and monitoring data workflows, and integrates with various data processing tools and platforms, offering a comprehensive solution for data engineering tasks. Dagster is particularly beneficial for data engineers and organizations looking to streamline and optimize their data pipeline management processes.
+                          - generic [ref=f489e926]: Track Topic
+                  - link "Lalamove 673K Volume +20% Growth Lalamove is a delivery and logistics company that operates primarily in Asia and parts of Latin America. It offers on-demand, same-day, and scheduled delivery services for businesses and individuals, differentiating itself with a user-friendly app and a wide range of vehicle options. Lalamove primarily targets small to medium-sized businesses and individuals needing efficient and flexible delivery solutions. Track Topic" [ref=f489e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lalamove
+                    - link "Lalamove 673K Volume +20% Growth Lalamove is a delivery and logistics company that operates primarily in Asia and parts of Latin America. It offers on-demand, same-day, and scheduled delivery services for businesses and individuals, differentiating itself with a user-friendly app and a wide range of vehicle options. Lalamove primarily targets small to medium-sized businesses and individuals needing efficient and flexible delivery solutions. Track Topic" [ref=f489e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lalamove
+                      - generic [ref=f489e930]:
+                        - generic [ref=f489e931]:
+                          - generic [ref=f489e933]: Lalamove
+                          - generic [ref=f489e936]:
+                            - generic [ref=f489e937]:
+                              - generic [ref=f489e938]: 673K
+                              - generic [ref=f489e939]: Volume
+                            - generic [ref=f489e940]:
+                              - generic [ref=f489e941]: +20%
+                              - generic [ref=f489e942]: Growth
+                        - generic [ref=f489e946]:
+                          - generic [ref=f489e947]: Lalamove is a delivery and logistics company that operates primarily in Asia and parts of Latin America. It offers on-demand, same-day, and scheduled delivery services for businesses and individuals, differentiating itself with a user-friendly app and a wide range of vehicle options. Lalamove primarily targets small to medium-sized businesses and individuals needing efficient and flexible delivery solutions.
+                          - generic [ref=f489e951]: Track Topic
+                  - link "Rippling 673K Volume +586% Growth Company that provides a platform for managing human resources (HR), information technology (IT), and finance operations. It offers a unified system that helps businesses automate and streamline various administrative tasks such as payroll, benefits, employee onboarding, and device management, differentiating itself by integrating with a wide range of third-party applications. The platform is primarily targeted at businesses looking to manage their workforce and IT infrastructure from a single interface. Track Topic" [ref=f489e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rippling-1
+                    - link "Rippling 673K Volume +586% Growth Company that provides a platform for managing human resources (HR), information technology (IT), and finance operations. It offers a unified system that helps businesses automate and streamline various administrative tasks such as payroll, benefits, employee onboarding, and device management, differentiating itself by integrating with a wide range of third-party applications. The platform is primarily targeted at businesses looking to manage their workforce and IT infrastructure from a single interface. Track Topic" [ref=f489e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rippling-1
+                      - generic [ref=f489e955]:
+                        - generic [ref=f489e956]:
+                          - generic [ref=f489e958]: Rippling
+                          - generic [ref=f489e961]:
+                            - generic [ref=f489e962]:
+                              - generic [ref=f489e963]: 673K
+                              - generic [ref=f489e964]: Volume
+                            - generic [ref=f489e965]:
+                              - generic [ref=f489e966]: +586%
+                              - generic [ref=f489e967]: Growth
+                        - generic [ref=f489e971]:
+                          - generic [ref=f489e972]: Company that provides a platform for managing human resources (HR), information technology (IT), and finance operations. It offers a unified system that helps businesses automate and streamline various administrative tasks such as payroll, benefits, employee onboarding, and device management, differentiating itself by integrating with a wide range of third-party applications. The platform is primarily targeted at businesses looking to manage their workforce and IT infrastructure from a single interface.
+                          - generic [ref=f489e976]: Track Topic
+                  - link "Shiprocket 673K Volume +80% Growth Logistics and shipping platform that provides end-to-end solutions for eCommerce businesses, including order management, shipping, and tracking services. Shiprocket differentiates itself by offering a wide range of courier partners, automated shipping solutions, and real-time tracking, which streamline the logistics process for online retailers. The platform primarily targets SMEs, D2C retailers, and social commerce retailers looking to optimize their shipping operations and improve customer satisfaction. Track Topic" [ref=f489e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shiprocket
+                    - link "Shiprocket 673K Volume +80% Growth Logistics and shipping platform that provides end-to-end solutions for eCommerce businesses, including order management, shipping, and tracking services. Shiprocket differentiates itself by offering a wide range of courier partners, automated shipping solutions, and real-time tracking, which streamline the logistics process for online retailers. The platform primarily targets SMEs, D2C retailers, and social commerce retailers looking to optimize their shipping operations and improve customer satisfaction. Track Topic" [ref=f489e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shiprocket
+                      - generic [ref=f489e980]:
+                        - generic [ref=f489e981]:
+                          - generic [ref=f489e983]: Shiprocket
+                          - generic [ref=f489e986]:
+                            - generic [ref=f489e987]:
+                              - generic [ref=f489e988]: 673K
+                              - generic [ref=f489e989]: Volume
+                            - generic [ref=f489e990]:
+                              - generic [ref=f489e991]: +80%
+                              - generic [ref=f489e992]: Growth
+                        - generic [ref=f489e996]:
+                          - generic [ref=f489e997]: Logistics and shipping platform that provides end-to-end solutions for eCommerce businesses, including order management, shipping, and tracking services. Shiprocket differentiates itself by offering a wide range of courier partners, automated shipping solutions, and real-time tracking, which streamline the logistics process for online retailers. The platform primarily targets SMEs, D2C retailers, and social commerce retailers looking to optimize their shipping operations and improve customer satisfaction.
+                          - generic [ref=f489e1001]: Track Topic
+                - generic [ref=f489e1003]:
+                  - generic [ref=f489e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f489e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f489e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f489e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/productivity-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f489e1008]
+              - contentinfo [ref=f489e1010]:
+                - paragraph [ref=f489e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f488e39]:
+          - list "유용한 링크" [ref=f488e41]:
+            - listitem [ref=f488e42]:
+              - link "쿠키 설정" [ref=f488e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f488e44]:
+              - link "법률 정보" [ref=f488e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f488e46]:
+              - link "문의하기" [ref=f488e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f488e48] [cursor=pointer]
+        - contentinfo [ref=f488e53]:
+          - generic [ref=f488e54]:
+            - generic [ref=f488e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f488e56]
+              - paragraph [ref=f488e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f488e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f488e59]:
+              - generic [ref=f488e60]:
+                - paragraph [ref=f488e61]: Semrush
+                - list [ref=f488e62]:
+                  - listitem [ref=f488e63]:
+                    - link "Semrush One" [ref=f488e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f488e65]:
+                    - link "기능" [ref=f488e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f488e67]:
+                    - link "가격" [ref=f488e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f488e69]:
+                    - link "Semrush 비교" [ref=f488e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f488e71]:
+                    - link "성공사례" [ref=f488e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f488e73]:
+                    - link "통계 자료 및 수치" [ref=f488e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f488e75]:
+                    - link "제휴 프로그램" [ref=f488e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f488e77]:
+                - paragraph [ref=f488e78]: 추가 도구
+                - list [ref=f488e79]:
+                  - listitem [ref=f488e80]:
+                    - link "엔터프라이즈 SEO" [ref=f488e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f488e82]:
+                    - link "엔터프라이즈 AIO" [ref=f488e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f488e84]:
+                    - link "엔터프라이즈 SI" [ref=f488e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f488e86]:
+                    - link "Insights24" [ref=f488e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f488e88]:
+                    - link "Mfour" [ref=f488e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f488e90]:
+                    - link "App Center" [ref=f488e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f488e92]:
+                    - link "상위 웹사이트" [ref=f488e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f488e94]:
+                    - link "무료 도구" [ref=f488e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f488e96]:
+                    - link "Sensor" [ref=f488e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f488e98]:
+                - paragraph [ref=f488e99]: 회사
+                - list [ref=f488e100]:
+                  - listitem [ref=f488e101]:
+                    - link "회사 정보" [ref=f488e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f488e103]:
+                    - link "뉴스" [ref=f488e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f488e105]:
+                    - link "지원 가능 직무" [ref=f488e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f488e107]:
+                    - link "파트너" [ref=f488e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f488e109]:
+                    - link "Semrush Select" [ref=f488e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f488e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f488e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f488e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f488e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f488e115]:
+                    - link "문의하기" [ref=f488e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f488e117]:
+                - generic [ref=f488e118]:
+                  - paragraph [ref=f488e119]: 지원
+                  - list [ref=f488e120]:
+                    - listitem [ref=f488e121]:
+                      - link "지식 베이스" [ref=f488e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f488e123]:
+                      - link "아카데미" [ref=f488e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f488e125]:
+                      - link "Semrush API" [ref=f488e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f488e127]:
+                  - paragraph [ref=f488e128]: 업계 뉴스
+                  - list [ref=f488e129]:
+                    - listitem [ref=f488e130]:
+                      - link "Semrush 블로그" [ref=f488e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f488e132]:
+                      - link "웨비나" [ref=f488e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f488e134]:
+                      - link "앰배서더 프로그램" [ref=f488e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f488e136]:
+              - list [ref=f488e137]:
+                - listitem [ref=f488e138]:
+                  - link "Semrush linkedin" [ref=f488e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f488e140]:
+                  - link "Semrush instagram" [ref=f488e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f488e142]:
+                  - link "Semrush tiktok" [ref=f488e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f488e144]:
+                  - link "Semrush youtube" [ref=f488e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f488e146]:
+                  - link "Semrush facebook" [ref=f488e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f488e148]:
+                  - link "Semrush twitter" [ref=f488e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f488e150]:
+                - link "Adobe" [ref=f488e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f488e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f488e154]:
+              - listitem [ref=f488e155]:
+                - link "개인정보처리방침" [ref=f488e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f488e157]:
+                - link "서비스 약관" [ref=f488e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f488e159]:
+                - link "쿠키 설정" [ref=f488e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f488e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f488e164]:
+    
+  - button "Open Intercom Messenger" [ref=f488e165] [cursor=pointer]:
+    - img [ref=f488e167]
+    - generic:
+      - img

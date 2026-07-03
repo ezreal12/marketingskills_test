@@ -1,0 +1,511 @@
+- generic [active] [ref=f33e1]:
+  - generic [ref=f33e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f33e4]
+    - generic [ref=f33e5]:
+      - main [ref=f33e6]:
+        - generic [ref=f33e8]:
+          - generic [ref=f33e10]:
+            - generic [ref=f33e11]:
+              - link "Go to Semrush home" [ref=f33e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f33e13]
+              - navigation [ref=f33e15]:
+                - link "My apps" [ref=f33e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f33e18]: My apps
+                - link "Store" [ref=f33e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f33e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f33e22]:
+              - link "Exploding Topics" [ref=f33e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f33e25]: Exploding Topics
+            - generic [ref=f33e26]:
+              - link "User manual" [ref=f33e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f33e28]:
+                  - img
+                  - generic [ref=f33e29]: User manual
+              - button "Send feedback" [ref=f33e30] [cursor=pointer]:
+                - generic [ref=f33e31]:
+                  - img
+                  - generic [ref=f33e32]: Send feedback
+              - button "Open the app settings menu" [ref=f33e33] [cursor=pointer]:
+                - img [ref=f33e35]
+          - iframe [ref=f33e38]:
+            - generic [ref=f34e81]:
+              - generic [ref=f34e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f34e83]:
+                  - link [ref=f34e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f34e85]
+                  - link "Dashboard" [ref=f34e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f34e105]
+                    - generic [ref=f34e109]: Dashboard
+                  - link "Trend Tracking" [ref=f34e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f34e112]
+                    - generic [ref=f34e120]: Trend Tracking
+                  - link "Trends Database" [ref=f34e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f34e123]
+                    - generic [ref=f34e128]: Trends Database
+                    - img [ref=f34e129]
+                  - link "TikTok Insights BETA" [ref=f34e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f34e133]
+                    - generic [ref=f34e137]: TikTok Insights
+                    - generic [ref=f34e138]: BETA
+                  - link "Trend Analysis" [ref=f34e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f34e141]
+                    - generic [ref=f34e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f34e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f34e148]
+                    - generic [ref=f34e151]: Trending Startups
+                  - link "Trending Products" [ref=f34e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f34e154]
+                    - generic [ref=f34e161]: Trending Products
+                  - link "Meta Trends" [ref=f34e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f34e164]
+                    - generic [ref=f34e168]: Meta Trends
+                  - link "Reports Library" [ref=f34e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f34e171]
+                    - generic [ref=f34e178]: Reports Library
+                  - link "API Access" [ref=f34e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f34e181]
+                    - generic [ref=f34e185]: API Access
+              - generic [ref=f34e187]:
+                - generic [ref=f34e189]:
+                  - heading "Pistachio body butter" [level=1] [ref=f34e191]
+                  - generic [ref=f34e192]:
+                    - button "Export To CSV" [ref=f34e194] [cursor=pointer]:
+                      - img [ref=f34e195]
+                      - text: Export To CSV
+                    - link "Product Details" [ref=f34e199] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/product/pistachio-body-butter-yBzYbnvS
+                      - generic [ref=f34e200]: Product Details
+                    - generic [ref=f34e204] [cursor=pointer]: Track Topic
+                - generic [ref=f34e205]:
+                  - generic [ref=f34e208]:
+                    - generic [ref=f34e209]:
+                      - button "5 years" [ref=f34e212] [cursor=pointer]:
+                        - generic [ref=f34e213]: 5 years
+                        - img [ref=f34e214]
+                      - generic [ref=f34e217]:
+                        - generic [ref=f34e218] [cursor=pointer]:
+                          - paragraph [ref=f34e219]:
+                            - img [ref=f34e220]
+                          - paragraph [ref=f34e222]: Forecast
+                          - generic [ref=f34e223]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f34e227]
+                    - generic [ref=f34e231]:
+                      - generic [ref=f34e232]:
+                        - generic [ref=f34e233]: "390"
+                        - generic [ref=f34e234]:
+                          - text: Volume
+                          - img [ref=f34e235]
+                      - generic [ref=f34e237]:
+                        - generic [ref=f34e238]: +6100%
+                        - generic [ref=f34e239]:
+                          - text: Growth
+                          - img [ref=f34e240]
+                  - generic [ref=f34e246]:
+                    - generic [ref=f34e247]:
+                      - text: About the Topic
+                      - img [ref=f34e250]
+                    - paragraph [ref=f34e254]: Skincare product designed to moisturize and nourish the skin, often incorporating pistachio oil or extract known for its hydrating properties and rich nutrient content. This body butter is distinguished by its creamy texture and nutty, sweet scent, providing a luxurious feel while softening and smoothing dry or rough skin areas. It is particularly favored by individuals seeking intensive hydration and a pleasant aromatic experience for their skincare routine.
+                  - generic [ref=f34e255]:
+                    - generic [ref=f34e256]:
+                      - text: Channel Breakdown
+                      - img [ref=f34e257]
+                    - generic [ref=f34e260]:
+                      - img [ref=f34e263]
+                      - img [ref=f34e270]
+                      - img [ref=f34e277]
+                      - img [ref=f34e284]
+                      - img [ref=f34e292]
+                      - img [ref=f34e299]
+                      - img [ref=f34e306]
+                      - img [ref=f34e314]
+                    - generic [ref=f34e319]:
+                      - button [ref=f34e320] [cursor=pointer]:
+                        - img [ref=f34e321]
+                      - generic [ref=f34e325]:
+                        - generic:
+                          - img [ref=f34e328]
+                          - img [ref=f34e332]
+                          - img [ref=f34e335]
+                          - img [ref=f34e338]
+                          - img [ref=f34e342]
+                          - img [ref=f34e346]
+                          - img [ref=f34e349]
+                          - img [ref=f34e353]
+                  - generic [ref=f34e355]:
+                    - generic [ref=f34e356]: Key Indicators
+                    - generic [ref=f34e358]:
+                      - generic [ref=f34e359]:
+                        - heading "Growth" [level=6] [ref=f34e360]:
+                          - text: Growth
+                          - img [ref=f34e363]
+                        - list [ref=f34e365]:
+                          - listitem [ref=f34e366]:
+                            - generic [ref=f34e367]: Exploding
+                          - listitem [ref=f34e368]:
+                            - generic [ref=f34e369]: Regular
+                          - listitem [ref=f34e370]:
+                            - generic [ref=f34e371]: Peaked
+                      - generic [ref=f34e372]:
+                        - heading "Speed" [level=6] [ref=f34e373]:
+                          - text: Speed
+                          - img [ref=f34e376]
+                        - list [ref=f34e378]:
+                          - listitem [ref=f34e379]:
+                            - generic [ref=f34e380]: Exponential
+                          - listitem [ref=f34e381]:
+                            - generic [ref=f34e382]: Constant
+                          - listitem [ref=f34e383]:
+                            - generic [ref=f34e384]: Stationary
+                      - generic [ref=f34e385]:
+                        - heading "Seasonality" [level=6] [ref=f34e386]:
+                          - text: Seasonality
+                          - img [ref=f34e389]
+                        - list [ref=f34e391]:
+                          - listitem [ref=f34e392]:
+                            - generic [ref=f34e393]: High
+                          - listitem [ref=f34e394]:
+                            - generic [ref=f34e395]: Medium
+                          - listitem [ref=f34e396]:
+                            - generic [ref=f34e397]: Low
+                      - generic [ref=f34e398]:
+                        - heading "Volatility" [level=6] [ref=f34e399]:
+                          - text: Volatility
+                          - img [ref=f34e402]
+                        - list [ref=f34e404]:
+                          - listitem [ref=f34e405]:
+                            - generic [ref=f34e406]: High
+                          - listitem [ref=f34e407]:
+                            - generic [ref=f34e408]: Average
+                          - listitem [ref=f34e409]:
+                            - generic [ref=f34e410]: Low
+                      - generic [ref=f34e411]:
+                        - heading "Sentiment" [level=6] [ref=f34e412]:
+                          - text: Sentiment
+                          - img [ref=f34e415]
+                        - list [ref=f34e417]:
+                          - listitem [ref=f34e418]:
+                            - generic [ref=f34e419]: Positive
+                          - listitem [ref=f34e420]:
+                            - generic [ref=f34e421]: Neutral
+                          - listitem [ref=f34e422]:
+                            - generic [ref=f34e423]: Negative
+                      - generic [ref=f34e424]:
+                        - heading "Forecast" [level=6] [ref=f34e425]:
+                          - text: Forecast
+                          - img [ref=f34e428]
+                        - list [ref=f34e430]:
+                          - listitem [ref=f34e431]:
+                            - generic [ref=f34e432]: Growing
+                          - listitem [ref=f34e433]:
+                            - generic [ref=f34e434]: Stationary
+                          - listitem [ref=f34e435]:
+                            - generic [ref=f34e436]: Declining
+                  - generic [ref=f34e437]:
+                    - generic [ref=f34e438]: Categories
+                    - generic [ref=f34e440]:
+                      - link "Beauty" [ref=f34e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/beauty-topics
+                      - link "Health & Wellness" [ref=f34e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/health-topics
+                      - link "luxury" [ref=f34e443] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/luxury-topics
+                      - link "Skincare" [ref=f34e444] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/skincare-topics
+                      - link "Personal Care" [ref=f34e445] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/personal-care-topics
+                      - link "Fragrances" [ref=f34e446] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/fragrances-topics
+                  - generic [ref=f34e447]:
+                    - generic [ref=f34e448]: Related Topics
+                    - link "Body butter +257% 74K" [ref=f34e452] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/body-butter-1-ec7CJ6S9
+                      - generic [ref=f34e453]:
+                        - generic [ref=f34e454]: Body butter
+                        - generic [ref=f34e459]:
+                          - generic [ref=f34e461]: +257%
+                          - generic [ref=f34e463]: 74K
+                    - link "Solid Body Butter +1600% 140" [ref=f34e467] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/solid-body-butter
+                      - generic [ref=f34e468]:
+                        - generic [ref=f34e469]: Solid Body Butter
+                        - generic [ref=f34e474]:
+                          - generic [ref=f34e476]: +1600%
+                          - generic [ref=f34e478]: "140"
+                    - link "Whipped body butter +131% 8.1K" [ref=f34e482] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/whipped-body-butter
+                      - generic [ref=f34e483]:
+                        - generic [ref=f34e484]: Whipped body butter
+                        - generic [ref=f34e489]:
+                          - generic [ref=f34e491]: +131%
+                          - generic [ref=f34e493]: 8.1K
+                    - link "Body glow cream +275% 1K" [ref=f34e497] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/body-glow-cream
+                      - generic [ref=f34e498]:
+                        - generic [ref=f34e499]: Body glow cream
+                        - generic [ref=f34e504]:
+                          - generic [ref=f34e506]: +275%
+                          - generic [ref=f34e508]: 1K
+                    - link "Murumuru Butter +20% 5.4K" [ref=f34e512] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/murumuru-butter
+                      - generic [ref=f34e513]:
+                        - generic [ref=f34e514]: Murumuru Butter
+                        - generic [ref=f34e519]:
+                          - generic [ref=f34e521]: +20%
+                          - generic [ref=f34e523]: 5.4K
+                  - generic [ref=f34e525]:
+                    - generic [ref=f34e527]:
+                      - img [ref=f34e529]
+                      - generic [ref=f34e534]: Related Trends
+                    - generic [ref=f34e537]:
+                      - generic [ref=f34e538]:
+                        - link "pistachio butter vs peanut butter +22%" [ref=f34e539] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=pistachio%20butter%20vs%20peanut%20butter&geo=ALL
+                          - generic [ref=f34e540]:
+                            - generic [ref=f34e541]: pistachio butter vs peanut butter
+                            - generic [ref=f34e549]: +22%
+                        - link "what is pistachio butter +23%" [ref=f34e550] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=what%20is%20pistachio%20butter&geo=ALL
+                          - generic [ref=f34e551]:
+                            - generic [ref=f34e552]: what is pistachio butter
+                            - generic [ref=f34e560]: +23%
+                        - link "is pistachio butter healthy +24%" [ref=f34e561] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=is%20pistachio%20butter%20healthy&geo=ALL
+                          - generic [ref=f34e562]:
+                            - generic [ref=f34e563]: is pistachio butter healthy
+                            - generic [ref=f34e571]: +24%
+                        - link "pistachio body wash +83%" [ref=f34e572] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=pistachio%20body%20wash&geo=ALL
+                          - generic [ref=f34e573]:
+                            - generic [ref=f34e574]: pistachio body wash
+                            - generic [ref=f34e582]: +83%
+                        - link "brazilian sol body butter pistachio and caramel +6900%" [ref=f34e583] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=brazilian%20sol%20body%20butter%20pistachio%20and%20caramel&geo=ALL
+                          - generic [ref=f34e584]:
+                            - generic [ref=f34e585]: brazilian sol body butter pistachio and caramel
+                            - generic [ref=f34e593]: +6900%
+                        - link "is pistachio butter good for you +22%" [ref=f34e594] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=is%20pistachio%20butter%20good%20for%20you&geo=ALL
+                          - generic [ref=f34e595]:
+                            - generic [ref=f34e596]: is pistachio butter good for you
+                            - generic [ref=f34e604]: +22%
+                        - link "pistachio butter nutrition +22%" [ref=f34e605] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=pistachio%20butter%20nutrition&geo=ALL
+                          - generic [ref=f34e606]:
+                            - generic [ref=f34e607]: pistachio butter nutrition
+                            - generic [ref=f34e615]: +22%
+                        - link "pistachio body care +33%" [ref=f34e616] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=pistachio%20body%20care&geo=ALL
+                          - generic [ref=f34e617]:
+                            - generic [ref=f34e618]: pistachio body care
+                            - generic [ref=f34e626]: +33%
+                        - link "pistachio body mist +86%" [ref=f34e627] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=pistachio%20body%20mist&geo=ALL
+                          - generic [ref=f34e628]:
+                            - generic [ref=f34e629]: pistachio body mist
+                            - generic [ref=f34e637]: +86%
+                        - link "pistachio cream body spray +100%" [ref=f34e638] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=pistachio%20cream%20body%20spray&geo=ALL
+                          - generic [ref=f34e639]:
+                            - generic [ref=f34e640]: pistachio cream body spray
+                            - generic [ref=f34e648]: +100%
+                        - link "pink sky pistachio body butter +900%" [ref=f34e649] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=pink%20sky%20pistachio%20body%20butter&geo=ALL
+                          - generic [ref=f34e650]:
+                            - generic [ref=f34e651]: pink sky pistachio body butter
+                            - generic [ref=f34e659]: +900%
+                        - link "pistachio cream body wash +2900%" [ref=f34e660] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=pistachio%20cream%20body%20wash&geo=ALL
+                          - generic [ref=f34e661]:
+                            - generic [ref=f34e662]: pistachio cream body wash
+                            - generic [ref=f34e670]: +2900%
+                      - generic [ref=f34e672]: Page 1 of 1
+              - contentinfo [ref=f34e673]:
+                - paragraph [ref=f34e674]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f33e39]:
+          - list "유용한 링크" [ref=f33e41]:
+            - listitem [ref=f33e42]:
+              - link "쿠키 설정" [ref=f33e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f33e44]:
+              - link "법률 정보" [ref=f33e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f33e46]:
+              - link "문의하기" [ref=f33e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f33e48] [cursor=pointer]
+        - contentinfo [ref=f33e53]:
+          - generic [ref=f33e54]:
+            - generic [ref=f33e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f33e56]
+              - paragraph [ref=f33e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f33e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f33e59]:
+              - generic [ref=f33e60]:
+                - paragraph [ref=f33e61]: Semrush
+                - list [ref=f33e62]:
+                  - listitem [ref=f33e63]:
+                    - link "Semrush One" [ref=f33e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f33e65]:
+                    - link "기능" [ref=f33e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f33e67]:
+                    - link "가격" [ref=f33e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f33e69]:
+                    - link "Semrush 비교" [ref=f33e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f33e71]:
+                    - link "성공사례" [ref=f33e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f33e73]:
+                    - link "통계 자료 및 수치" [ref=f33e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f33e75]:
+                    - link "제휴 프로그램" [ref=f33e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f33e77]:
+                - paragraph [ref=f33e78]: 추가 도구
+                - list [ref=f33e79]:
+                  - listitem [ref=f33e80]:
+                    - link "엔터프라이즈 SEO" [ref=f33e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f33e82]:
+                    - link "엔터프라이즈 AIO" [ref=f33e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f33e84]:
+                    - link "엔터프라이즈 SI" [ref=f33e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f33e86]:
+                    - link "Insights24" [ref=f33e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f33e88]:
+                    - link "Mfour" [ref=f33e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f33e90]:
+                    - link "App Center" [ref=f33e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f33e92]:
+                    - link "상위 웹사이트" [ref=f33e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f33e94]:
+                    - link "무료 도구" [ref=f33e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f33e96]:
+                    - link "Sensor" [ref=f33e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f33e98]:
+                - paragraph [ref=f33e99]: 회사
+                - list [ref=f33e100]:
+                  - listitem [ref=f33e101]:
+                    - link "회사 정보" [ref=f33e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f33e103]:
+                    - link "뉴스" [ref=f33e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f33e105]:
+                    - link "지원 가능 직무" [ref=f33e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f33e107]:
+                    - link "파트너" [ref=f33e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f33e109]:
+                    - link "Semrush Select" [ref=f33e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f33e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f33e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f33e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f33e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f33e115]:
+                    - link "문의하기" [ref=f33e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f33e117]:
+                - generic [ref=f33e118]:
+                  - paragraph [ref=f33e119]: 지원
+                  - list [ref=f33e120]:
+                    - listitem [ref=f33e121]:
+                      - link "지식 베이스" [ref=f33e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f33e123]:
+                      - link "아카데미" [ref=f33e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f33e125]:
+                      - link "Semrush API" [ref=f33e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f33e127]:
+                  - paragraph [ref=f33e128]: 업계 뉴스
+                  - list [ref=f33e129]:
+                    - listitem [ref=f33e130]:
+                      - link "Semrush 블로그" [ref=f33e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f33e132]:
+                      - link "웨비나" [ref=f33e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f33e134]:
+                      - link "앰배서더 프로그램" [ref=f33e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f33e136]:
+              - list [ref=f33e137]:
+                - listitem [ref=f33e138]:
+                  - link "Semrush linkedin" [ref=f33e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f33e140]:
+                  - link "Semrush instagram" [ref=f33e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f33e142]:
+                  - link "Semrush tiktok" [ref=f33e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f33e144]:
+                  - link "Semrush youtube" [ref=f33e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f33e146]:
+                  - link "Semrush facebook" [ref=f33e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f33e148]:
+                  - link "Semrush twitter" [ref=f33e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f33e150]:
+                - link "Adobe" [ref=f33e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f33e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f33e154]:
+              - listitem [ref=f33e155]:
+                - link "개인정보처리방침" [ref=f33e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f33e157]:
+                - link "서비스 약관" [ref=f33e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f33e159]:
+                - link "쿠키 설정" [ref=f33e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f33e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f33e164]:
+    
+  - button "Open Intercom Messenger" [ref=f33e165] [cursor=pointer]:
+    - img [ref=f33e167]
+    - generic:
+      - img

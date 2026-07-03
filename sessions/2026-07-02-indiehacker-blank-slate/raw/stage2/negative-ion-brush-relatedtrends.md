@@ -1,0 +1,517 @@
+- generic [active] [ref=f55e1]:
+  - generic [ref=f55e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f55e4]
+    - generic [ref=f55e5]:
+      - main [ref=f55e6]:
+        - generic [ref=f55e8]:
+          - generic [ref=f55e10]:
+            - generic [ref=f55e11]:
+              - link "Go to Semrush home" [ref=f55e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f55e13]
+              - navigation [ref=f55e15]:
+                - link "My apps" [ref=f55e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f55e18]: My apps
+                - link "Store" [ref=f55e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f55e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f55e22]:
+              - link "Exploding Topics" [ref=f55e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f55e25]: Exploding Topics
+            - generic [ref=f55e26]:
+              - link "User manual" [ref=f55e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f55e28]:
+                  - img
+                  - generic [ref=f55e29]: User manual
+              - button "Send feedback" [ref=f55e30] [cursor=pointer]:
+                - generic [ref=f55e31]:
+                  - img
+                  - generic [ref=f55e32]: Send feedback
+              - button "Open the app settings menu" [ref=f55e33] [cursor=pointer]:
+                - img [ref=f55e35]
+          - iframe [ref=f55e38]:
+            - generic [ref=f56e81]:
+              - generic [ref=f56e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f56e83]:
+                  - link [ref=f56e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f56e85]
+                  - link "Dashboard" [ref=f56e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f56e105]
+                    - generic [ref=f56e109]: Dashboard
+                  - link "Trend Tracking" [ref=f56e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f56e112]
+                    - generic [ref=f56e120]: Trend Tracking
+                  - link "Trends Database" [ref=f56e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f56e123]
+                    - generic [ref=f56e128]: Trends Database
+                    - img [ref=f56e129]
+                  - link "TikTok Insights BETA" [ref=f56e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f56e133]
+                    - generic [ref=f56e137]: TikTok Insights
+                    - generic [ref=f56e138]: BETA
+                  - link "Trend Analysis" [ref=f56e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f56e141]
+                    - generic [ref=f56e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f56e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f56e148]
+                    - generic [ref=f56e151]: Trending Startups
+                  - link "Trending Products" [ref=f56e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f56e154]
+                    - generic [ref=f56e161]: Trending Products
+                  - link "Meta Trends" [ref=f56e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f56e164]
+                    - generic [ref=f56e168]: Meta Trends
+                  - link "Reports Library" [ref=f56e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f56e171]
+                    - generic [ref=f56e178]: Reports Library
+                  - link "API Access" [ref=f56e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f56e181]
+                    - generic [ref=f56e185]: API Access
+              - generic [ref=f56e187]:
+                - generic [ref=f56e189]:
+                  - heading "Negative ion brush" [level=1] [ref=f56e191]
+                  - generic [ref=f56e192]:
+                    - button "Export To CSV" [ref=f56e194] [cursor=pointer]:
+                      - img [ref=f56e195]
+                      - text: Export To CSV
+                    - link "Product Details" [ref=f56e199] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/product/negative-ion-brush
+                      - generic [ref=f56e200]: Product Details
+                    - generic [ref=f56e204] [cursor=pointer]: Track Topic
+                - generic [ref=f56e205]:
+                  - generic [ref=f56e208]:
+                    - generic [ref=f56e209]:
+                      - button "5 years" [ref=f56e212] [cursor=pointer]:
+                        - generic [ref=f56e213]: 5 years
+                        - img [ref=f56e214]
+                      - generic [ref=f56e217]:
+                        - generic [ref=f56e218] [cursor=pointer]:
+                          - paragraph [ref=f56e219]:
+                            - img [ref=f56e220]
+                          - paragraph [ref=f56e222]: Forecast
+                          - generic [ref=f56e223]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f56e227]
+                    - generic [ref=f56e231]:
+                      - generic [ref=f56e232]:
+                        - generic [ref=f56e233]: "110"
+                        - generic [ref=f56e234]:
+                          - text: Volume
+                          - img [ref=f56e235]
+                      - generic [ref=f56e237]:
+                        - generic [ref=f56e238]: +5500%
+                        - generic [ref=f56e239]:
+                          - text: Growth
+                          - img [ref=f56e240]
+                  - generic [ref=f56e246]:
+                    - generic [ref=f56e247]:
+                      - text: About the Topic
+                      - img [ref=f56e250]
+                    - paragraph [ref=f56e254]: A negative ion brush is a hair care tool designed to reduce frizz and enhance shine by emitting negatively charged ions that neutralize the positively charged ions often found in dry, damaged hair. This brush works by sealing the hair cuticle, which helps to retain moisture, reduce static, and promote a smoother appearance. It is primarily targeted at individuals with frizzy, dry, or static-prone hair seeking to improve hair texture and manageability.
+                  - generic [ref=f56e255]:
+                    - generic [ref=f56e256]:
+                      - text: Channel Breakdown
+                      - img [ref=f56e257]
+                    - generic [ref=f56e260]:
+                      - img [ref=f56e263]
+                      - img [ref=f56e270]
+                      - img [ref=f56e277]
+                      - img [ref=f56e284]
+                      - img [ref=f56e292]
+                      - img [ref=f56e300]
+                      - img [ref=f56e307]
+                      - img [ref=f56e314]
+                    - generic [ref=f56e319]:
+                      - button [ref=f56e320] [cursor=pointer]:
+                        - img [ref=f56e321]
+                      - generic [ref=f56e325]:
+                        - generic:
+                          - img [ref=f56e328]
+                          - img [ref=f56e332]
+                          - img [ref=f56e335]
+                          - img [ref=f56e338]
+                          - img [ref=f56e342]
+                          - img [ref=f56e346]
+                          - img [ref=f56e349]
+                          - img [ref=f56e353]
+                  - generic [ref=f56e355]:
+                    - generic [ref=f56e356]: Key Indicators
+                    - generic [ref=f56e358]:
+                      - generic [ref=f56e359]:
+                        - heading "Growth" [level=6] [ref=f56e360]:
+                          - text: Growth
+                          - img [ref=f56e363]
+                        - list [ref=f56e365]:
+                          - listitem [ref=f56e366]:
+                            - generic [ref=f56e367]: Exploding
+                          - listitem [ref=f56e368]:
+                            - generic [ref=f56e369]: Regular
+                          - listitem [ref=f56e370]:
+                            - generic [ref=f56e371]: Peaked
+                      - generic [ref=f56e372]:
+                        - heading "Speed" [level=6] [ref=f56e373]:
+                          - text: Speed
+                          - img [ref=f56e376]
+                        - list [ref=f56e378]:
+                          - listitem [ref=f56e379]:
+                            - generic [ref=f56e380]: Exponential
+                          - listitem [ref=f56e381]:
+                            - generic [ref=f56e382]: Constant
+                          - listitem [ref=f56e383]:
+                            - generic [ref=f56e384]: Stationary
+                      - generic [ref=f56e385]:
+                        - heading "Seasonality" [level=6] [ref=f56e386]:
+                          - text: Seasonality
+                          - img [ref=f56e389]
+                        - list [ref=f56e391]:
+                          - listitem [ref=f56e392]:
+                            - generic [ref=f56e393]: High
+                          - listitem [ref=f56e394]:
+                            - generic [ref=f56e395]: Medium
+                          - listitem [ref=f56e396]:
+                            - generic [ref=f56e397]: Low
+                      - generic [ref=f56e398]:
+                        - heading "Volatility" [level=6] [ref=f56e399]:
+                          - text: Volatility
+                          - img [ref=f56e402]
+                        - list [ref=f56e404]:
+                          - listitem [ref=f56e405]:
+                            - generic [ref=f56e406]: High
+                          - listitem [ref=f56e407]:
+                            - generic [ref=f56e408]: Average
+                          - listitem [ref=f56e409]:
+                            - generic [ref=f56e410]: Low
+                      - generic [ref=f56e411]:
+                        - heading "Sentiment" [level=6] [ref=f56e412]:
+                          - text: Sentiment
+                          - img [ref=f56e415]
+                        - list [ref=f56e417]:
+                          - listitem [ref=f56e418]:
+                            - generic [ref=f56e419]: Positive
+                          - listitem [ref=f56e420]:
+                            - generic [ref=f56e421]: Neutral
+                          - listitem [ref=f56e422]:
+                            - generic [ref=f56e423]: Negative
+                      - generic [ref=f56e424]:
+                        - heading "Forecast" [level=6] [ref=f56e425]:
+                          - text: Forecast
+                          - img [ref=f56e428]
+                        - list [ref=f56e430]:
+                          - listitem [ref=f56e431]:
+                            - generic [ref=f56e432]: Growing
+                          - listitem [ref=f56e433]:
+                            - generic [ref=f56e434]: Stationary
+                          - listitem [ref=f56e435]:
+                            - generic [ref=f56e436]: Declining
+                  - generic [ref=f56e437]:
+                    - generic [ref=f56e438]: Categories
+                    - generic [ref=f56e440]:
+                      - link "Beauty" [ref=f56e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/beauty-topics
+                      - link "Hair Care" [ref=f56e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/haircare-topics
+                  - generic [ref=f56e443]:
+                    - generic [ref=f56e444]: Related Topics
+                    - link "Blowout brush +213% 18.1K" [ref=f56e448] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blowout-brush-9kNJzZre
+                      - generic [ref=f56e449]:
+                        - generic [ref=f56e450]: Blowout brush
+                        - generic [ref=f56e455]:
+                          - generic [ref=f56e457]: +213%
+                          - generic [ref=f56e459]: 18.1K
+                    - link "Ionic Thermal Brush +4700% 1K" [ref=f56e463] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ionic-thermal-brush
+                      - generic [ref=f56e464]:
+                        - generic [ref=f56e465]: Ionic Thermal Brush
+                        - generic [ref=f56e470]:
+                          - generic [ref=f56e472]: +4700%
+                          - generic [ref=f56e474]: 1K
+                    - link "Round brush +218% 49.5K" [ref=f56e478] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/round-brush-NfAKfCLi
+                      - generic [ref=f56e479]:
+                        - generic [ref=f56e480]: Round brush
+                        - generic [ref=f56e485]:
+                          - generic [ref=f56e487]: +218%
+                          - generic [ref=f56e489]: 49.5K
+                    - link "Dry brush +165% 110K" [ref=f56e493] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dry-brush
+                      - generic [ref=f56e494]:
+                        - generic [ref=f56e495]: Dry brush
+                        - generic [ref=f56e500]:
+                          - generic [ref=f56e502]: +165%
+                          - generic [ref=f56e504]: 110K
+                    - link "Scalp brush +163% 18.1K" [ref=f56e508] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/scalp-brush
+                      - generic [ref=f56e509]:
+                        - generic [ref=f56e510]: Scalp brush
+                        - generic [ref=f56e515]:
+                          - generic [ref=f56e517]: +163%
+                          - generic [ref=f56e519]: 18.1K
+                  - generic [ref=f56e521]:
+                    - generic [ref=f56e523]:
+                      - img [ref=f56e525]
+                      - generic [ref=f56e530]: Related Trends
+                    - generic [ref=f56e533]:
+                      - generic [ref=f56e534]:
+                        - link "negative ion comb japan +900%" [ref=f56e535] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=negative%20ion%20comb%20japan&geo=ALL
+                          - generic [ref=f56e536]:
+                            - generic [ref=f56e537]: negative ion comb japan
+                            - generic [ref=f56e545]: +900%
+                        - link "negative ion hair brush miniso +900%" [ref=f56e546] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=negative%20ion%20hair%20brush%20miniso&geo=ALL
+                          - generic [ref=f56e547]:
+                            - generic [ref=f56e548]: negative ion hair brush miniso
+                            - generic [ref=f56e556]: +900%
+                        - link "negative ion hot brush +100%" [ref=f56e557] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=negative%20ion%20hot%20brush&geo=ALL
+                          - generic [ref=f56e558]:
+                            - generic [ref=f56e559]: negative ion hot brush
+                            - generic [ref=f56e567]: +100%
+                        - link "negative ion hair brush japan +900%" [ref=f56e568] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=negative%20ion%20hair%20brush%20japan&geo=ALL
+                          - generic [ref=f56e569]:
+                            - generic [ref=f56e570]: negative ion hair brush japan
+                            - generic [ref=f56e578]: +900%
+                        - link "ionic hair brush disadvantages +80%" [ref=f56e579] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ionic%20hair%20brush%20disadvantages&geo=ALL
+                          - generic [ref=f56e580]:
+                            - generic [ref=f56e581]: ionic hair brush disadvantages
+                            - generic [ref=f56e589]: +80%
+                        - link "negative ion hair +91%" [ref=f56e590] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=negative%20ion%20hair&geo=ALL
+                          - generic [ref=f56e591]:
+                            - generic [ref=f56e592]: negative ion hair
+                            - generic [ref=f56e600]: +91%
+                        - link "negative ion curling brush +900%" [ref=f56e601] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=negative%20ion%20curling%20brush&geo=ALL
+                          - generic [ref=f56e602]:
+                            - generic [ref=f56e603]: negative ion curling brush
+                            - generic [ref=f56e611]: +900%
+                        - link "wavy talk negative ion thermal brush +143%" [ref=f56e612] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=wavy%20talk%20negative%20ion%20thermal%20brush&geo=ALL
+                          - generic [ref=f56e613]:
+                            - generic [ref=f56e614]: wavy talk negative ion thermal brush
+                            - generic [ref=f56e622]: +143%
+                        - link "ionic hot air brush +133%" [ref=f56e623] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ionic%20hot%20air%20brush&geo=ALL
+                          - generic [ref=f56e624]:
+                            - generic [ref=f56e625]: ionic hot air brush
+                            - generic [ref=f56e633]: +133%
+                        - link "what is an ionic brush +50%" [ref=f56e634] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=what%20is%20an%20ionic%20brush&geo=ALL
+                          - generic [ref=f56e635]:
+                            - generic [ref=f56e636]: what is an ionic brush
+                            - generic [ref=f56e644]: +50%
+                        - link "negative ion blow dryer brush +2900%" [ref=f56e645] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=negative%20ion%20blow%20dryer%20brush&geo=ALL
+                          - generic [ref=f56e646]:
+                            - generic [ref=f56e647]: negative ion blow dryer brush
+                            - generic [ref=f56e655]: +2900%
+                        - link "ionic electric hair brush +50%" [ref=f56e656] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=ionic%20electric%20hair%20brush&geo=ALL
+                          - generic [ref=f56e657]:
+                            - generic [ref=f56e658]: ionic electric hair brush
+                            - generic [ref=f56e666]: +50%
+                        - link "negative ion air ionizer +100%" [ref=f56e667] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=negative%20ion%20air%20ionizer&geo=ALL
+                          - generic [ref=f56e668]:
+                            - generic [ref=f56e669]: negative ion air ionizer
+                            - generic [ref=f56e677]: +100%
+                        - link "3 in 1 negative ion brush +900%" [ref=f56e678] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=3%20in%201%20negative%20ion%20brush&geo=ALL
+                          - generic [ref=f56e679]:
+                            - generic [ref=f56e680]: 3 in 1 negative ion brush
+                            - generic [ref=f56e688]: +900%
+                      - generic [ref=f56e689]:
+                        - generic [ref=f56e690]: Page 1 of 2
+                        - generic [ref=f56e691] [cursor=pointer]:
+                          - generic [ref=f56e692]: Next
+                          - img [ref=f56e693]
+              - contentinfo [ref=f56e695]:
+                - paragraph [ref=f56e696]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f55e39]:
+          - list "유용한 링크" [ref=f55e41]:
+            - listitem [ref=f55e42]:
+              - link "쿠키 설정" [ref=f55e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f55e44]:
+              - link "법률 정보" [ref=f55e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f55e46]:
+              - link "문의하기" [ref=f55e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f55e48] [cursor=pointer]
+        - contentinfo [ref=f55e53]:
+          - generic [ref=f55e54]:
+            - generic [ref=f55e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f55e56]
+              - paragraph [ref=f55e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f55e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f55e59]:
+              - generic [ref=f55e60]:
+                - paragraph [ref=f55e61]: Semrush
+                - list [ref=f55e62]:
+                  - listitem [ref=f55e63]:
+                    - link "Semrush One" [ref=f55e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f55e65]:
+                    - link "기능" [ref=f55e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f55e67]:
+                    - link "가격" [ref=f55e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f55e69]:
+                    - link "Semrush 비교" [ref=f55e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f55e71]:
+                    - link "성공사례" [ref=f55e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f55e73]:
+                    - link "통계 자료 및 수치" [ref=f55e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f55e75]:
+                    - link "제휴 프로그램" [ref=f55e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f55e77]:
+                - paragraph [ref=f55e78]: 추가 도구
+                - list [ref=f55e79]:
+                  - listitem [ref=f55e80]:
+                    - link "엔터프라이즈 SEO" [ref=f55e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e82]:
+                    - link "엔터프라이즈 AIO" [ref=f55e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f55e84]:
+                    - link "엔터프라이즈 SI" [ref=f55e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f55e86]:
+                    - link "Insights24" [ref=f55e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e88]:
+                    - link "Mfour" [ref=f55e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e90]:
+                    - link "App Center" [ref=f55e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e92]:
+                    - link "상위 웹사이트" [ref=f55e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e94]:
+                    - link "무료 도구" [ref=f55e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f55e96]:
+                    - link "Sensor" [ref=f55e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f55e98]:
+                - paragraph [ref=f55e99]: 회사
+                - list [ref=f55e100]:
+                  - listitem [ref=f55e101]:
+                    - link "회사 정보" [ref=f55e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f55e103]:
+                    - link "뉴스" [ref=f55e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f55e105]:
+                    - link "지원 가능 직무" [ref=f55e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f55e107]:
+                    - link "파트너" [ref=f55e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f55e109]:
+                    - link "Semrush Select" [ref=f55e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f55e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f55e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f55e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f55e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f55e115]:
+                    - link "문의하기" [ref=f55e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f55e117]:
+                - generic [ref=f55e118]:
+                  - paragraph [ref=f55e119]: 지원
+                  - list [ref=f55e120]:
+                    - listitem [ref=f55e121]:
+                      - link "지식 베이스" [ref=f55e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f55e123]:
+                      - link "아카데미" [ref=f55e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f55e125]:
+                      - link "Semrush API" [ref=f55e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f55e127]:
+                  - paragraph [ref=f55e128]: 업계 뉴스
+                  - list [ref=f55e129]:
+                    - listitem [ref=f55e130]:
+                      - link "Semrush 블로그" [ref=f55e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f55e132]:
+                      - link "웨비나" [ref=f55e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f55e134]:
+                      - link "앰배서더 프로그램" [ref=f55e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f55e136]:
+              - list [ref=f55e137]:
+                - listitem [ref=f55e138]:
+                  - link "Semrush linkedin" [ref=f55e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f55e140]:
+                  - link "Semrush instagram" [ref=f55e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f55e142]:
+                  - link "Semrush tiktok" [ref=f55e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f55e144]:
+                  - link "Semrush youtube" [ref=f55e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f55e146]:
+                  - link "Semrush facebook" [ref=f55e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f55e148]:
+                  - link "Semrush twitter" [ref=f55e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f55e150]:
+                - link "Adobe" [ref=f55e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f55e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f55e154]:
+              - listitem [ref=f55e155]:
+                - link "개인정보처리방침" [ref=f55e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f55e157]:
+                - link "서비스 약관" [ref=f55e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f55e159]:
+                - link "쿠키 설정" [ref=f55e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f55e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f55e164]:
+    
+  - button "Open Intercom Messenger" [ref=f55e165] [cursor=pointer]:
+    - img [ref=f55e167]
+    - generic:
+      - img

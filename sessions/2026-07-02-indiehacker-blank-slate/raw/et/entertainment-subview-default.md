@@ -1,0 +1,811 @@
+- generic [ref=f165e1]:
+  - generic [ref=f165e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f165e4]
+    - generic [ref=f165e5]:
+      - main [ref=f165e6]:
+        - generic [ref=f165e8]:
+          - generic [ref=f165e10]:
+            - generic [ref=f165e11]:
+              - link "Go to Semrush home" [ref=f165e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f165e13]
+              - navigation [ref=f165e15]:
+                - link "My apps" [ref=f165e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f165e18]: My apps
+                - link "Store" [ref=f165e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f165e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f165e22]:
+              - link "Exploding Topics" [ref=f165e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f165e25]: Exploding Topics
+            - generic [ref=f165e26]:
+              - link "User manual" [ref=f165e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f165e28]:
+                  - img
+                  - generic [ref=f165e29]: User manual
+              - button "Send feedback" [ref=f165e30] [cursor=pointer]:
+                - generic [ref=f165e31]:
+                  - img
+                  - generic [ref=f165e32]: Send feedback
+              - button "Open the app settings menu" [ref=f165e33] [cursor=pointer]:
+                - img [ref=f165e35]
+          - iframe [active] [ref=f165e38]:
+            - generic [ref=f166e358]:
+              - generic [ref=f166e359]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f166e360]:
+                  - link [ref=f166e361] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f166e362]
+                  - link "Dashboard" [ref=f166e380] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f166e382]
+                    - generic [ref=f166e386]: Dashboard
+                  - link "Trend Tracking" [ref=f166e387] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f166e389]
+                    - generic [ref=f166e397]: Trend Tracking
+                  - link "Trends Database" [ref=f166e398] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f166e400]
+                    - generic [ref=f166e405]: Trends Database
+                    - img [ref=f166e406]
+                  - link "TikTok Insights BETA" [ref=f166e408] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f166e410]
+                    - generic [ref=f166e414]: TikTok Insights
+                    - generic [ref=f166e415]: BETA
+                  - link "Trend Analysis" [ref=f166e416] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f166e418]
+                    - generic [ref=f166e422]: Trend Analysis
+                  - link "Trending Startups" [ref=f166e423] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f166e425]
+                    - generic [ref=f166e428]: Trending Startups
+                  - link "Trending Products" [ref=f166e429] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f166e431]
+                    - generic [ref=f166e438]: Trending Products
+                  - link "Meta Trends" [ref=f166e439] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f166e441]
+                    - generic [ref=f166e445]: Meta Trends
+                  - link "Reports Library" [ref=f166e446] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f166e448]
+                    - generic [ref=f166e455]: Reports Library
+                  - link "API Access" [ref=f166e456] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f166e458]
+                    - generic [ref=f166e462]: API Access
+              - generic [ref=f166e463]:
+                - generic [ref=f166e464]:
+                  - link "Database" [ref=f166e465] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f166e466]: /
+                  - generic [ref=f166e467]: Entertainment
+                - generic [ref=f166e468]:
+                  - generic [ref=f166e469]: Entertainment Topics
+                  - button "Export Trend Data to CSV" [ref=f166e471] [cursor=pointer]:
+                    - img [ref=f166e472]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f166e476]:
+                  - generic [ref=f166e477]:
+                    - generic [ref=f166e478]: Sort By
+                    - generic [ref=f166e483] [cursor=pointer]:
+                      - generic [ref=f166e484]: Growth
+                      - img [ref=f166e485]
+                  - generic [ref=f166e487]:
+                    - generic [ref=f166e488]: Timeframe
+                    - generic [ref=f166e493] [cursor=pointer]:
+                      - generic [ref=f166e494]: 5 years
+                      - img [ref=f166e495]
+                  - generic [ref=f166e497]:
+                    - generic [ref=f166e498]: Growth
+                    - generic [ref=f166e503] [cursor=pointer]:
+                      - generic [ref=f166e504]: all
+                      - img [ref=f166e505]
+                  - generic [ref=f166e507]:
+                    - generic [ref=f166e508]: Type
+                    - generic [ref=f166e513] [cursor=pointer]:
+                      - generic [ref=f166e514]: brands + non-brands
+                      - img [ref=f166e515]
+                  - generic [ref=f166e517]:
+                    - generic [ref=f166e518]: Volatility
+                    - generic [ref=f166e523] [cursor=pointer]:
+                      - generic [ref=f166e524]: Volatile + Stable
+                      - img [ref=f166e525]
+                - generic [ref=f166e528]:
+                  - link "5.4 Earphones 0-100 Volume +99X+ Growth 5.4 earphones are wireless audio devices that connect via Bluetooth 5.4 technology, offering improved sound transmission and reduced latency compared to earlier versions. They are distinguished by enhanced energy efficiency, stable connectivity, and advanced features such as low-latency audio, making them suitable for both casual listening and gaming. These earphones are primarily targeted at tech-savvy consumers, mobile users, and gamers seeking reliable wireless audio performance with extended battery life. Track Topic" [ref=f166e530] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/54-earphones
+                    - link "5.4 Earphones 0-100 Volume +99X+ Growth 5.4 earphones are wireless audio devices that connect via Bluetooth 5.4 technology, offering improved sound transmission and reduced latency compared to earlier versions. They are distinguished by enhanced energy efficiency, stable connectivity, and advanced features such as low-latency audio, making them suitable for both casual listening and gaming. These earphones are primarily targeted at tech-savvy consumers, mobile users, and gamers seeking reliable wireless audio performance with extended battery life. Track Topic" [ref=f166e531]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/54-earphones
+                      - generic [ref=f166e532]:
+                        - generic [ref=f166e533]:
+                          - generic [ref=f166e535]: 5.4 Earphones
+                          - generic [ref=f166e538]:
+                            - generic [ref=f166e539]:
+                              - generic [ref=f166e540]: 0-100
+                              - generic [ref=f166e541]: Volume
+                            - generic [ref=f166e542]:
+                              - generic [ref=f166e543]: +99X+
+                              - generic [ref=f166e544]: Growth
+                        - generic [ref=f166e548]:
+                          - generic [ref=f166e549]: 5.4 earphones are wireless audio devices that connect via Bluetooth 5.4 technology, offering improved sound transmission and reduced latency compared to earlier versions. They are distinguished by enhanced energy efficiency, stable connectivity, and advanced features such as low-latency audio, making them suitable for both casual listening and gaming. These earphones are primarily targeted at tech-savvy consumers, mobile users, and gamers seeking reliable wireless audio performance with extended battery life.
+                          - generic [ref=f166e553]: Track Topic
+                  - link "AI Lighting 2.4K Volume +99X+ Growth AI lighting refers to smart lighting systems that use artificial intelligence to adapt illumination based on user behavior, environmental conditions, and time of day. These systems can automatically adjust brightness, color temperature, and activation schedules, and may integrate with voice assistants or other smart home platforms. AI lighting is primarily aimed at homeowners, businesses, and facility managers seeking energy efficiency, enhanced ambiance, and personalized lighting experiences. Track Topic" [ref=f166e555] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-lighting
+                    - link "AI Lighting 2.4K Volume +99X+ Growth AI lighting refers to smart lighting systems that use artificial intelligence to adapt illumination based on user behavior, environmental conditions, and time of day. These systems can automatically adjust brightness, color temperature, and activation schedules, and may integrate with voice assistants or other smart home platforms. AI lighting is primarily aimed at homeowners, businesses, and facility managers seeking energy efficiency, enhanced ambiance, and personalized lighting experiences. Track Topic" [ref=f166e556]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-lighting
+                      - generic [ref=f166e557]:
+                        - generic [ref=f166e558]:
+                          - generic [ref=f166e560]: AI Lighting
+                          - generic [ref=f166e563]:
+                            - generic [ref=f166e564]:
+                              - generic [ref=f166e565]: 2.4K
+                              - generic [ref=f166e566]: Volume
+                            - generic [ref=f166e567]:
+                              - generic [ref=f166e568]: +99X+
+                              - generic [ref=f166e569]: Growth
+                        - generic [ref=f166e573]:
+                          - generic [ref=f166e574]: AI lighting refers to smart lighting systems that use artificial intelligence to adapt illumination based on user behavior, environmental conditions, and time of day. These systems can automatically adjust brightness, color temperature, and activation schedules, and may integrate with voice assistants or other smart home platforms. AI lighting is primarily aimed at homeowners, businesses, and facility managers seeking energy efficiency, enhanced ambiance, and personalized lighting experiences.
+                          - generic [ref=f166e578]: Track Topic
+                  - link "GazeTV 880 Volume +99X+ Growth Social networking and entertainment platform leveraging Web 3.0 and blockchain technologies. It aims to create a community-owned and socially conscious environment that empowers content creators and incentivizes users through token-based rewards. GazeTV primarily targets content creators and users interested in decentralized platforms and blockchain-based incentives. Track Topic" [ref=f166e580] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gazetv
+                    - link "GazeTV 880 Volume +99X+ Growth Social networking and entertainment platform leveraging Web 3.0 and blockchain technologies. It aims to create a community-owned and socially conscious environment that empowers content creators and incentivizes users through token-based rewards. GazeTV primarily targets content creators and users interested in decentralized platforms and blockchain-based incentives. Track Topic" [ref=f166e581]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gazetv
+                      - generic [ref=f166e582]:
+                        - generic [ref=f166e583]:
+                          - generic [ref=f166e585]: GazeTV
+                          - generic [ref=f166e588]:
+                            - generic [ref=f166e589]:
+                              - generic [ref=f166e590]: "880"
+                              - generic [ref=f166e591]: Volume
+                            - generic [ref=f166e592]:
+                              - generic [ref=f166e593]: +99X+
+                              - generic [ref=f166e594]: Growth
+                        - generic [ref=f166e598]:
+                          - generic [ref=f166e599]: Social networking and entertainment platform leveraging Web 3.0 and blockchain technologies. It aims to create a community-owned and socially conscious environment that empowers content creators and incentivizes users through token-based rewards. GazeTV primarily targets content creators and users interested in decentralized platforms and blockchain-based incentives.
+                          - generic [ref=f166e603]: Track Topic
+                  - link "Lovescape 60.5K Volume +99X+ Growth AI-based platform that generates photorealistic, uncensored adult content, offering users full control and privacy over the content they create. It differentiates itself by providing a high level of customization and privacy, allowing users to tailor content to their preferences while ensuring discretion. The platform primarily targets adults seeking personalized adult content with an emphasis on privacy and user control. Track Topic" [ref=f166e605] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lovescape
+                    - link "Lovescape 60.5K Volume +99X+ Growth AI-based platform that generates photorealistic, uncensored adult content, offering users full control and privacy over the content they create. It differentiates itself by providing a high level of customization and privacy, allowing users to tailor content to their preferences while ensuring discretion. The platform primarily targets adults seeking personalized adult content with an emphasis on privacy and user control. Track Topic" [ref=f166e606]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lovescape
+                      - generic [ref=f166e607]:
+                        - generic [ref=f166e608]:
+                          - generic [ref=f166e610]: Lovescape
+                          - generic [ref=f166e613]:
+                            - generic [ref=f166e614]:
+                              - generic [ref=f166e615]: 60.5K
+                              - generic [ref=f166e616]: Volume
+                            - generic [ref=f166e617]:
+                              - generic [ref=f166e618]: +99X+
+                              - generic [ref=f166e619]: Growth
+                        - generic [ref=f166e623]:
+                          - generic [ref=f166e624]: AI-based platform that generates photorealistic, uncensored adult content, offering users full control and privacy over the content they create. It differentiates itself by providing a high level of customization and privacy, allowing users to tailor content to their preferences while ensuring discretion. The platform primarily targets adults seeking personalized adult content with an emphasis on privacy and user control.
+                          - generic [ref=f166e628]: Track Topic
+                  - link "Over-the-top media service 0-100 Volume +99X+ Growth Service that delivers film and TV content via the internet, bypassing traditional cable or satellite pay-TV services. These platforms, such as Netflix, Hulu, and Amazon Prime Video, offer a wide range of content accessible on various devices through subscription-based models, providing convenience and flexibility to users. Over-the-top media services primarily target consumers seeking on-demand entertainment options without the constraints of traditional TV service contracts. Track Topic" [ref=f166e630] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/over-the-top-media-service
+                    - link "Over-the-top media service 0-100 Volume +99X+ Growth Service that delivers film and TV content via the internet, bypassing traditional cable or satellite pay-TV services. These platforms, such as Netflix, Hulu, and Amazon Prime Video, offer a wide range of content accessible on various devices through subscription-based models, providing convenience and flexibility to users. Over-the-top media services primarily target consumers seeking on-demand entertainment options without the constraints of traditional TV service contracts. Track Topic" [ref=f166e631]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/over-the-top-media-service
+                      - generic [ref=f166e632]:
+                        - generic [ref=f166e633]:
+                          - generic [ref=f166e635]: Over-the-top media service
+                          - generic [ref=f166e638]:
+                            - generic [ref=f166e639]:
+                              - generic [ref=f166e640]: 0-100
+                              - generic [ref=f166e641]: Volume
+                            - generic [ref=f166e642]:
+                              - generic [ref=f166e643]: +99X+
+                              - generic [ref=f166e644]: Growth
+                        - generic [ref=f166e648]:
+                          - generic [ref=f166e649]: Service that delivers film and TV content via the internet, bypassing traditional cable or satellite pay-TV services. These platforms, such as Netflix, Hulu, and Amazon Prime Video, offer a wide range of content accessible on various devices through subscription-based models, providing convenience and flexibility to users. Over-the-top media services primarily target consumers seeking on-demand entertainment options without the constraints of traditional TV service contracts.
+                          - generic [ref=f166e653]: Track Topic
+                  - link "Polymarket betting 27.1K Volume +99X+ Growth Decentralized prediction market platform operating on the Ethereum blockchain, allowing users to wager on the outcomes of real-world events using cryptocurrency. It differentiates itself by leveraging blockchain technology to provide a transparent and secure environment for betting, with a focus on diverse event categories and user-generated markets. The platform primarily targets cryptocurrency enthusiasts and individuals interested in speculative betting on global events. Track Topic" [ref=f166e655] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/polymarket-betting-v82p57WF
+                    - link "Polymarket betting 27.1K Volume +99X+ Growth Decentralized prediction market platform operating on the Ethereum blockchain, allowing users to wager on the outcomes of real-world events using cryptocurrency. It differentiates itself by leveraging blockchain technology to provide a transparent and secure environment for betting, with a focus on diverse event categories and user-generated markets. The platform primarily targets cryptocurrency enthusiasts and individuals interested in speculative betting on global events. Track Topic" [ref=f166e656]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/polymarket-betting-v82p57WF
+                      - generic [ref=f166e657]:
+                        - generic [ref=f166e658]:
+                          - generic [ref=f166e660]: Polymarket betting
+                          - generic [ref=f166e663]:
+                            - generic [ref=f166e664]:
+                              - generic [ref=f166e665]: 27.1K
+                              - generic [ref=f166e666]: Volume
+                            - generic [ref=f166e667]:
+                              - generic [ref=f166e668]: +99X+
+                              - generic [ref=f166e669]: Growth
+                        - generic [ref=f166e673]:
+                          - generic [ref=f166e674]: Decentralized prediction market platform operating on the Ethereum blockchain, allowing users to wager on the outcomes of real-world events using cryptocurrency. It differentiates itself by leveraging blockchain technology to provide a transparent and secure environment for betting, with a focus on diverse event categories and user-generated markets. The platform primarily targets cryptocurrency enthusiasts and individuals interested in speculative betting on global events.
+                          - generic [ref=f166e678]: Track Topic
+                  - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f166e680] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                    - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f166e681]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                      - generic [ref=f166e682]:
+                        - generic [ref=f166e683]:
+                          - generic [ref=f166e685]: Spicychat
+                          - generic [ref=f166e688]:
+                            - generic [ref=f166e689]:
+                              - generic [ref=f166e690]: 3.35M
+                              - generic [ref=f166e691]: Volume
+                            - generic [ref=f166e692]:
+                              - generic [ref=f166e693]: +99X+
+                              - generic [ref=f166e694]: Growth
+                        - generic [ref=f166e698]:
+                          - generic [ref=f166e699]: Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions.
+                          - generic [ref=f166e703]: Track Topic
+                  - link "Symfonium 14.8K Volume +99X+ Growth Modern music player app for Android that integrates with multiple media providers, offering features like offline mode and high-quality sound. Symfonium differentiates itself by providing seamless integration with various media sources, allowing users to enjoy a unified music experience with enhanced audio quality and offline accessibility. The app is targeted at Android users who seek a versatile and high-quality music player that supports multiple media sources and offline listening. Track Topic" [ref=f166e705] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/symfonium-oGiY6RJA
+                    - link "Symfonium 14.8K Volume +99X+ Growth Modern music player app for Android that integrates with multiple media providers, offering features like offline mode and high-quality sound. Symfonium differentiates itself by providing seamless integration with various media sources, allowing users to enjoy a unified music experience with enhanced audio quality and offline accessibility. The app is targeted at Android users who seek a versatile and high-quality music player that supports multiple media sources and offline listening. Track Topic" [ref=f166e706]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/symfonium-oGiY6RJA
+                      - generic [ref=f166e707]:
+                        - generic [ref=f166e708]:
+                          - generic [ref=f166e710]: Symfonium
+                          - generic [ref=f166e713]:
+                            - generic [ref=f166e714]:
+                              - generic [ref=f166e715]: 14.8K
+                              - generic [ref=f166e716]: Volume
+                            - generic [ref=f166e717]:
+                              - generic [ref=f166e718]: +99X+
+                              - generic [ref=f166e719]: Growth
+                        - generic [ref=f166e723]:
+                          - generic [ref=f166e724]: Modern music player app for Android that integrates with multiple media providers, offering features like offline mode and high-quality sound. Symfonium differentiates itself by providing seamless integration with various media sources, allowing users to enjoy a unified music experience with enhanced audio quality and offline accessibility. The app is targeted at Android users who seek a versatile and high-quality music player that supports multiple media sources and offline listening.
+                          - generic [ref=f166e728]: Track Topic
+                  - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f166e730] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                    - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f166e731]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                      - generic [ref=f166e732]:
+                        - generic [ref=f166e733]:
+                          - generic [ref=f166e735]: Ttsmaker
+                          - generic [ref=f166e738]:
+                            - generic [ref=f166e739]:
+                              - generic [ref=f166e740]: 246K
+                              - generic [ref=f166e741]: Volume
+                            - generic [ref=f166e742]:
+                              - generic [ref=f166e743]: +99X+
+                              - generic [ref=f166e744]: Growth
+                        - generic [ref=f166e748]:
+                          - generic [ref=f166e749]: Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service.
+                          - generic [ref=f166e753]: Track Topic
+                  - link "Xpanceo 2.4K Volume +9500% Growth Track Topic" [ref=f166e755] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/xpanceo-sGBdJfNw
+                    - link "Xpanceo 2.4K Volume +9500% Growth Track Topic" [ref=f166e756]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/xpanceo-sGBdJfNw
+                      - generic [ref=f166e757]:
+                        - generic [ref=f166e758]:
+                          - generic [ref=f166e760]: Xpanceo
+                          - generic [ref=f166e763]:
+                            - generic [ref=f166e764]:
+                              - generic [ref=f166e765]: 2.4K
+                              - generic [ref=f166e766]: Volume
+                            - generic [ref=f166e767]:
+                              - generic [ref=f166e768]: +9500%
+                              - generic [ref=f166e769]: Growth
+                        - generic [ref=f166e778]: Track Topic
+                  - link "Udio ai 90.5K Volume +9400% Growth Platform that enables users to discover, create, and share music using artificial intelligence technology. Udio AI stands out by allowing the creation of AI-generated music in seconds, providing a unique tool for both amateur and professional musicians to explore new musical possibilities. The platform is targeted at music enthusiasts, creators, and professionals looking to experiment with AI-driven music production and expand their creative horizons. Track Topic" [ref=f166e780] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/udio-ai-kShmtBYx
+                    - link "Udio ai 90.5K Volume +9400% Growth Platform that enables users to discover, create, and share music using artificial intelligence technology. Udio AI stands out by allowing the creation of AI-generated music in seconds, providing a unique tool for both amateur and professional musicians to explore new musical possibilities. The platform is targeted at music enthusiasts, creators, and professionals looking to experiment with AI-driven music production and expand their creative horizons. Track Topic" [ref=f166e781]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/udio-ai-kShmtBYx
+                      - generic [ref=f166e782]:
+                        - generic [ref=f166e783]:
+                          - generic [ref=f166e785]: Udio ai
+                          - generic [ref=f166e788]:
+                            - generic [ref=f166e789]:
+                              - generic [ref=f166e790]: 90.5K
+                              - generic [ref=f166e791]: Volume
+                            - generic [ref=f166e792]:
+                              - generic [ref=f166e793]: +9400%
+                              - generic [ref=f166e794]: Growth
+                        - generic [ref=f166e798]:
+                          - generic [ref=f166e799]: Platform that enables users to discover, create, and share music using artificial intelligence technology. Udio AI stands out by allowing the creation of AI-generated music in seconds, providing a unique tool for both amateur and professional musicians to explore new musical possibilities. The platform is targeted at music enthusiasts, creators, and professionals looking to experiment with AI-driven music production and expand their creative horizons.
+                          - generic [ref=f166e803]: Track Topic
+                  - link "ai toy 4.4K Volume +9000% Growth An AI toy is an interactive play device that uses artificial intelligence to respond to children’s actions, speech, or behavior with adaptive feedback. It distinguishes itself by incorporating features such as voice recognition, learning capabilities, and personalized interactions, creating a more engaging and educational experience compared to traditional toys. AI toys are primarily targeted at children, parents, and educators seeking playful yet developmental tools that combine entertainment with learning. Track Topic" [ref=f166e805] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-toy
+                    - link "ai toy 4.4K Volume +9000% Growth An AI toy is an interactive play device that uses artificial intelligence to respond to children’s actions, speech, or behavior with adaptive feedback. It distinguishes itself by incorporating features such as voice recognition, learning capabilities, and personalized interactions, creating a more engaging and educational experience compared to traditional toys. AI toys are primarily targeted at children, parents, and educators seeking playful yet developmental tools that combine entertainment with learning. Track Topic" [ref=f166e806]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-toy
+                      - generic [ref=f166e807]:
+                        - generic [ref=f166e808]:
+                          - generic [ref=f166e810]: ai toy
+                          - generic [ref=f166e813]:
+                            - generic [ref=f166e814]:
+                              - generic [ref=f166e815]: 4.4K
+                              - generic [ref=f166e816]: Volume
+                            - generic [ref=f166e817]:
+                              - generic [ref=f166e818]: +9000%
+                              - generic [ref=f166e819]: Growth
+                        - generic [ref=f166e823]:
+                          - generic [ref=f166e824]: An AI toy is an interactive play device that uses artificial intelligence to respond to children’s actions, speech, or behavior with adaptive feedback. It distinguishes itself by incorporating features such as voice recognition, learning capabilities, and personalized interactions, creating a more engaging and educational experience compared to traditional toys. AI toys are primarily targeted at children, parents, and educators seeking playful yet developmental tools that combine entertainment with learning.
+                          - generic [ref=f166e828]: Track Topic
+                  - link "Adaptive anc 720 Volume +8900% Growth Adaptive ANC (Adaptive Active Noise Cancellation) is an audio technology that dynamically adjusts noise cancellation levels in real time based on the user’s environment and fit of the headphones. It distinguishes itself from standard ANC by continuously optimizing sound performance, ensuring effective noise reduction without compromising audio quality or comfort. Adaptive ANC is primarily targeted at consumers using headphones or earbuds in varying environments, such as commuters, frequent travelers, and professionals seeking immersive listening experiences. Track Topic" [ref=f166e830] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/adaptive-anc
+                    - link "Adaptive anc 720 Volume +8900% Growth Adaptive ANC (Adaptive Active Noise Cancellation) is an audio technology that dynamically adjusts noise cancellation levels in real time based on the user’s environment and fit of the headphones. It distinguishes itself from standard ANC by continuously optimizing sound performance, ensuring effective noise reduction without compromising audio quality or comfort. Adaptive ANC is primarily targeted at consumers using headphones or earbuds in varying environments, such as commuters, frequent travelers, and professionals seeking immersive listening experiences. Track Topic" [ref=f166e831]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/adaptive-anc
+                      - generic [ref=f166e832]:
+                        - generic [ref=f166e833]:
+                          - generic [ref=f166e835]: Adaptive anc
+                          - generic [ref=f166e838]:
+                            - generic [ref=f166e839]:
+                              - generic [ref=f166e840]: "720"
+                              - generic [ref=f166e841]: Volume
+                            - generic [ref=f166e842]:
+                              - generic [ref=f166e843]: +8900%
+                              - generic [ref=f166e844]: Growth
+                        - generic [ref=f166e848]:
+                          - generic [ref=f166e849]: Adaptive ANC (Adaptive Active Noise Cancellation) is an audio technology that dynamically adjusts noise cancellation levels in real time based on the user’s environment and fit of the headphones. It distinguishes itself from standard ANC by continuously optimizing sound performance, ensuring effective noise reduction without compromising audio quality or comfort. Adaptive ANC is primarily targeted at consumers using headphones or earbuds in varying environments, such as commuters, frequent travelers, and professionals seeking immersive listening experiences.
+                          - generic [ref=f166e853]: Track Topic
+                  - link "Draftea 22.2K Volume +8900% Growth A daily fantasy sports (DFS) platform catering to the Spanish-speaking market, allowing users to create their own dream teams and compete for monetary prizes. Draftea differentiates itself by focusing on the Spanish-speaking audience and providing a localized experience tailored to their preferences. The platform primarily targets sports enthusiasts and fantasy sports players looking for a competitive and engaging way to enjoy their favorite sports. Track Topic" [ref=f166e855] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/draftea
+                    - link "Draftea 22.2K Volume +8900% Growth A daily fantasy sports (DFS) platform catering to the Spanish-speaking market, allowing users to create their own dream teams and compete for monetary prizes. Draftea differentiates itself by focusing on the Spanish-speaking audience and providing a localized experience tailored to their preferences. The platform primarily targets sports enthusiasts and fantasy sports players looking for a competitive and engaging way to enjoy their favorite sports. Track Topic" [ref=f166e856]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/draftea
+                      - generic [ref=f166e857]:
+                        - generic [ref=f166e858]:
+                          - generic [ref=f166e860]: Draftea
+                          - generic [ref=f166e863]:
+                            - generic [ref=f166e864]:
+                              - generic [ref=f166e865]: 22.2K
+                              - generic [ref=f166e866]: Volume
+                            - generic [ref=f166e867]:
+                              - generic [ref=f166e868]: +8900%
+                              - generic [ref=f166e869]: Growth
+                        - generic [ref=f166e873]:
+                          - generic [ref=f166e874]: A daily fantasy sports (DFS) platform catering to the Spanish-speaking market, allowing users to create their own dream teams and compete for monetary prizes. Draftea differentiates itself by focusing on the Spanish-speaking audience and providing a localized experience tailored to their preferences. The platform primarily targets sports enthusiasts and fantasy sports players looking for a competitive and engaging way to enjoy their favorite sports.
+                          - generic [ref=f166e878]: Track Topic
+                  - link "Ai companion 40.5K Volume +8300% Growth Digital entities designed to interact with humans in a conversational manner. They can take the form of chatbots, virtual assistants, or more advanced AI systems that simulate human-like interactions, providing companionship, assisting with tasks, and offering customer support. These companions are used by individuals seeking interaction, businesses for customer service, and anyone in need of assistance with digital tasks. Track Topic" [ref=f166e880] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-companion
+                    - link "Ai companion 40.5K Volume +8300% Growth Digital entities designed to interact with humans in a conversational manner. They can take the form of chatbots, virtual assistants, or more advanced AI systems that simulate human-like interactions, providing companionship, assisting with tasks, and offering customer support. These companions are used by individuals seeking interaction, businesses for customer service, and anyone in need of assistance with digital tasks. Track Topic" [ref=f166e881]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-companion
+                      - generic [ref=f166e882]:
+                        - generic [ref=f166e883]:
+                          - generic [ref=f166e885]: Ai companion
+                          - generic [ref=f166e888]:
+                            - generic [ref=f166e889]:
+                              - generic [ref=f166e890]: 40.5K
+                              - generic [ref=f166e891]: Volume
+                            - generic [ref=f166e892]:
+                              - generic [ref=f166e893]: +8300%
+                              - generic [ref=f166e894]: Growth
+                        - generic [ref=f166e898]:
+                          - generic [ref=f166e899]: Digital entities designed to interact with humans in a conversational manner. They can take the form of chatbots, virtual assistants, or more advanced AI systems that simulate human-like interactions, providing companionship, assisting with tasks, and offering customer support. These companions are used by individuals seeking interaction, businesses for customer service, and anyone in need of assistance with digital tasks.
+                          - generic [ref=f166e903]: Track Topic
+                  - link "toolost 22.2K Volume +8200% Growth Music distribution service that assists artists in distributing their music to over 450 platforms. Toolost differentiates itself by offering extensive reach across major streaming services such as Spotify, Apple Music, Tidal, Google Play, TikTok, Deezer, and Amazon, providing artists with a broad audience base. This service is particularly beneficial for independent musicians and artists seeking to maximize their music's exposure and accessibility across multiple digital platforms. Track Topic" [ref=f166e905] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/toolost
+                    - link "toolost 22.2K Volume +8200% Growth Music distribution service that assists artists in distributing their music to over 450 platforms. Toolost differentiates itself by offering extensive reach across major streaming services such as Spotify, Apple Music, Tidal, Google Play, TikTok, Deezer, and Amazon, providing artists with a broad audience base. This service is particularly beneficial for independent musicians and artists seeking to maximize their music's exposure and accessibility across multiple digital platforms. Track Topic" [ref=f166e906]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/toolost
+                      - generic [ref=f166e907]:
+                        - generic [ref=f166e908]:
+                          - generic [ref=f166e910]: toolost
+                          - generic [ref=f166e913]:
+                            - generic [ref=f166e914]:
+                              - generic [ref=f166e915]: 22.2K
+                              - generic [ref=f166e916]: Volume
+                            - generic [ref=f166e917]:
+                              - generic [ref=f166e918]: +8200%
+                              - generic [ref=f166e919]: Growth
+                        - generic [ref=f166e923]:
+                          - generic [ref=f166e924]: Music distribution service that assists artists in distributing their music to over 450 platforms. Toolost differentiates itself by offering extensive reach across major streaming services such as Spotify, Apple Music, Tidal, Google Play, TikTok, Deezer, and Amazon, providing artists with a broad audience base. This service is particularly beneficial for independent musicians and artists seeking to maximize their music's exposure and accessibility across multiple digital platforms.
+                          - generic [ref=f166e928]: Track Topic
+                  - link "Sportzino 450K Volume +7900% Growth Platform offering social sports picks and sweepstake casino games, providing a gaming experience for users. Sportzino differentiates itself by combining social interaction with gaming, allowing users to engage in sports predictions and casino-style games in a community setting. The platform primarily targets sports enthusiasts and casual gamers interested in social gaming experiences and sweepstakes. Track Topic" [ref=f166e930] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sportzino-ExpefkMB
+                    - link "Sportzino 450K Volume +7900% Growth Platform offering social sports picks and sweepstake casino games, providing a gaming experience for users. Sportzino differentiates itself by combining social interaction with gaming, allowing users to engage in sports predictions and casino-style games in a community setting. The platform primarily targets sports enthusiasts and casual gamers interested in social gaming experiences and sweepstakes. Track Topic" [ref=f166e931]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sportzino-ExpefkMB
+                      - generic [ref=f166e932]:
+                        - generic [ref=f166e933]:
+                          - generic [ref=f166e935]: Sportzino
+                          - generic [ref=f166e938]:
+                            - generic [ref=f166e939]:
+                              - generic [ref=f166e940]: 450K
+                              - generic [ref=f166e941]: Volume
+                            - generic [ref=f166e942]:
+                              - generic [ref=f166e943]: +7900%
+                              - generic [ref=f166e944]: Growth
+                        - generic [ref=f166e948]:
+                          - generic [ref=f166e949]: Platform offering social sports picks and sweepstake casino games, providing a gaming experience for users. Sportzino differentiates itself by combining social interaction with gaming, allowing users to engage in sports predictions and casino-style games in a community setting. The platform primarily targets sports enthusiasts and casual gamers interested in social gaming experiences and sweepstakes.
+                          - generic [ref=f166e953]: Track Topic
+                  - link "AI earbuds 2.9K Volume +7800% Growth AI earbuds are wireless audio devices integrated with artificial intelligence features to enhance user interaction, audio performance, and contextual responsiveness. These earbuds often include real-time language translation, adaptive noise cancellation, voice assistant capabilities, and personalized sound optimization based on user behavior and environment. They are primarily designed for tech-savvy consumers, frequent travelers, and professionals seeking advanced functionality in compact, wearable audio technology. Track Topic" [ref=f166e955] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-earbuds
+                    - link "AI earbuds 2.9K Volume +7800% Growth AI earbuds are wireless audio devices integrated with artificial intelligence features to enhance user interaction, audio performance, and contextual responsiveness. These earbuds often include real-time language translation, adaptive noise cancellation, voice assistant capabilities, and personalized sound optimization based on user behavior and environment. They are primarily designed for tech-savvy consumers, frequent travelers, and professionals seeking advanced functionality in compact, wearable audio technology. Track Topic" [ref=f166e956]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-earbuds
+                      - generic [ref=f166e957]:
+                        - generic [ref=f166e958]:
+                          - generic [ref=f166e960]: AI earbuds
+                          - generic [ref=f166e963]:
+                            - generic [ref=f166e964]:
+                              - generic [ref=f166e965]: 2.9K
+                              - generic [ref=f166e966]: Volume
+                            - generic [ref=f166e967]:
+                              - generic [ref=f166e968]: +7800%
+                              - generic [ref=f166e969]: Growth
+                        - generic [ref=f166e973]:
+                          - generic [ref=f166e974]: AI earbuds are wireless audio devices integrated with artificial intelligence features to enhance user interaction, audio performance, and contextual responsiveness. These earbuds often include real-time language translation, adaptive noise cancellation, voice assistant capabilities, and personalized sound optimization based on user behavior and environment. They are primarily designed for tech-savvy consumers, frequent travelers, and professionals seeking advanced functionality in compact, wearable audio technology.
+                          - generic [ref=f166e978]: Track Topic
+                  - link "Suno ai 5M Volume +7700% Growth Generative artificial intelligence music creation program designed to generate realistic songs that combine vocals and instrumentation, or are purely instrumental. Developed by Suno, Inc, it aims to make music creation accessible to everyone, distinguishing itself with its user-friendly interface and advanced AI capabilities. Suno AI primarily targets musicians, composers, and hobbyists looking to create high-quality music with minimal effort. Track Topic" [ref=f166e980] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/suno-ai
+                    - link "Suno ai 5M Volume +7700% Growth Generative artificial intelligence music creation program designed to generate realistic songs that combine vocals and instrumentation, or are purely instrumental. Developed by Suno, Inc, it aims to make music creation accessible to everyone, distinguishing itself with its user-friendly interface and advanced AI capabilities. Suno AI primarily targets musicians, composers, and hobbyists looking to create high-quality music with minimal effort. Track Topic" [ref=f166e981]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/suno-ai
+                      - generic [ref=f166e982]:
+                        - generic [ref=f166e983]:
+                          - generic [ref=f166e985]: Suno ai
+                          - generic [ref=f166e988]:
+                            - generic [ref=f166e989]:
+                              - generic [ref=f166e990]: 5M
+                              - generic [ref=f166e991]: Volume
+                            - generic [ref=f166e992]:
+                              - generic [ref=f166e993]: +7700%
+                              - generic [ref=f166e994]: Growth
+                        - generic [ref=f166e998]:
+                          - generic [ref=f166e999]: Generative artificial intelligence music creation program designed to generate realistic songs that combine vocals and instrumentation, or are purely instrumental. Developed by Suno, Inc, it aims to make music creation accessible to everyone, distinguishing itself with its user-friendly interface and advanced AI capabilities. Suno AI primarily targets musicians, composers, and hobbyists looking to create high-quality music with minimal effort.
+                          - generic [ref=f166e1003]: Track Topic
+                  - link "Courtsite 40.5K Volume +7500% Growth Courtsite is a software company based in Shah Alam, Malaysia, specializing in an online badminton booking platform. The platform allows users to search for and book badminton sport facilities, providing a convenient and efficient way to secure court time. Courtsite primarily targets badminton enthusiasts and sports facility managers looking for a streamlined booking process. Track Topic" [ref=f166e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/courtsite
+                    - link "Courtsite 40.5K Volume +7500% Growth Courtsite is a software company based in Shah Alam, Malaysia, specializing in an online badminton booking platform. The platform allows users to search for and book badminton sport facilities, providing a convenient and efficient way to secure court time. Courtsite primarily targets badminton enthusiasts and sports facility managers looking for a streamlined booking process. Track Topic" [ref=f166e1006]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/courtsite
+                      - generic [ref=f166e1007]:
+                        - generic [ref=f166e1008]:
+                          - generic [ref=f166e1010]: Courtsite
+                          - generic [ref=f166e1013]:
+                            - generic [ref=f166e1014]:
+                              - generic [ref=f166e1015]: 40.5K
+                              - generic [ref=f166e1016]: Volume
+                            - generic [ref=f166e1017]:
+                              - generic [ref=f166e1018]: +7500%
+                              - generic [ref=f166e1019]: Growth
+                        - generic [ref=f166e1023]:
+                          - generic [ref=f166e1024]: Courtsite is a software company based in Shah Alam, Malaysia, specializing in an online badminton booking platform. The platform allows users to search for and book badminton sport facilities, providing a convenient and efficient way to secure court time. Courtsite primarily targets badminton enthusiasts and sports facility managers looking for a streamlined booking process.
+                          - generic [ref=f166e1028]: Track Topic
+                  - link "wqxga 12.1K Volume +7500% Growth WQXGA (Wide Quad Extended Graphics Array) is a display resolution standard with a pixel dimension of 2560 × 1600, offering a 16:10 aspect ratio. It provides a higher pixel density and larger vertical workspace compared to more common 16:9 resolutions, resulting in sharper image quality and improved multitasking capabilities. WQXGA is primarily used by professionals in fields such as graphic design, video editing, and engineering who require high-resolution displays for detailed visual work. Track Topic" [ref=f166e1030] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wqxga
+                    - link "wqxga 12.1K Volume +7500% Growth WQXGA (Wide Quad Extended Graphics Array) is a display resolution standard with a pixel dimension of 2560 × 1600, offering a 16:10 aspect ratio. It provides a higher pixel density and larger vertical workspace compared to more common 16:9 resolutions, resulting in sharper image quality and improved multitasking capabilities. WQXGA is primarily used by professionals in fields such as graphic design, video editing, and engineering who require high-resolution displays for detailed visual work. Track Topic" [ref=f166e1031]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wqxga
+                      - generic [ref=f166e1032]:
+                        - generic [ref=f166e1033]:
+                          - generic [ref=f166e1035]: wqxga
+                          - generic [ref=f166e1038]:
+                            - generic [ref=f166e1039]:
+                              - generic [ref=f166e1040]: 12.1K
+                              - generic [ref=f166e1041]: Volume
+                            - generic [ref=f166e1042]:
+                              - generic [ref=f166e1043]: +7500%
+                              - generic [ref=f166e1044]: Growth
+                        - generic [ref=f166e1048]:
+                          - generic [ref=f166e1049]: WQXGA (Wide Quad Extended Graphics Array) is a display resolution standard with a pixel dimension of 2560 × 1600, offering a 16:10 aspect ratio. It provides a higher pixel density and larger vertical workspace compared to more common 16:9 resolutions, resulting in sharper image quality and improved multitasking capabilities. WQXGA is primarily used by professionals in fields such as graphic design, video editing, and engineering who require high-resolution displays for detailed visual work.
+                          - generic [ref=f166e1053]: Track Topic
+                  - link "Ugc creator 135K Volume +7400% Growth An individual who takes photographs and produces videos for brands and businesses. The content they create is used to sell a product or service and is commonly found across the internet, particularly on platforms like Instagram and TikTok. UGC creators help brands by providing authentic and relatable content that resonates with consumers. Track Topic" [ref=f166e1055] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ugc-creator
+                    - link "Ugc creator 135K Volume +7400% Growth An individual who takes photographs and produces videos for brands and businesses. The content they create is used to sell a product or service and is commonly found across the internet, particularly on platforms like Instagram and TikTok. UGC creators help brands by providing authentic and relatable content that resonates with consumers. Track Topic" [ref=f166e1056]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ugc-creator
+                      - generic [ref=f166e1057]:
+                        - generic [ref=f166e1058]:
+                          - generic [ref=f166e1060]: Ugc creator
+                          - generic [ref=f166e1063]:
+                            - generic [ref=f166e1064]:
+                              - generic [ref=f166e1065]: 135K
+                              - generic [ref=f166e1066]: Volume
+                            - generic [ref=f166e1067]:
+                              - generic [ref=f166e1068]: +7400%
+                              - generic [ref=f166e1069]: Growth
+                        - generic [ref=f166e1073]:
+                          - generic [ref=f166e1074]: An individual who takes photographs and produces videos for brands and businesses. The content they create is used to sell a product or service and is commonly found across the internet, particularly on platforms like Instagram and TikTok. UGC creators help brands by providing authentic and relatable content that resonates with consumers.
+                          - generic [ref=f166e1078]: Track Topic
+                  - link "Channel ai 33.1K Volume +7100% Growth Platform offering AI-driven tools for companionship, image creation, and video generation, aimed at enhancing content creation. It provides unique capabilities for developing characters and media content through artificial intelligence, setting it apart from traditional content creation tools. The platform is primarily targeted at content creators seeking innovative ways to produce engaging and dynamic media content. Track Topic" [ref=f166e1080] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/channel-ai
+                    - link "Channel ai 33.1K Volume +7100% Growth Platform offering AI-driven tools for companionship, image creation, and video generation, aimed at enhancing content creation. It provides unique capabilities for developing characters and media content through artificial intelligence, setting it apart from traditional content creation tools. The platform is primarily targeted at content creators seeking innovative ways to produce engaging and dynamic media content. Track Topic" [ref=f166e1081]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/channel-ai
+                      - generic [ref=f166e1082]:
+                        - generic [ref=f166e1083]:
+                          - generic [ref=f166e1085]: Channel ai
+                          - generic [ref=f166e1088]:
+                            - generic [ref=f166e1089]:
+                              - generic [ref=f166e1090]: 33.1K
+                              - generic [ref=f166e1091]: Volume
+                            - generic [ref=f166e1092]:
+                              - generic [ref=f166e1093]: +7100%
+                              - generic [ref=f166e1094]: Growth
+                        - generic [ref=f166e1098]:
+                          - generic [ref=f166e1099]: Platform offering AI-driven tools for companionship, image creation, and video generation, aimed at enhancing content creation. It provides unique capabilities for developing characters and media content through artificial intelligence, setting it apart from traditional content creation tools. The platform is primarily targeted at content creators seeking innovative ways to produce engaging and dynamic media content.
+                          - generic [ref=f166e1103]: Track Topic
+                  - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f166e1105] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                    - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f166e1106]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                      - generic [ref=f166e1107]:
+                        - generic [ref=f166e1108]:
+                          - generic [ref=f166e1110]: Team ai
+                          - generic [ref=f166e1113]:
+                            - generic [ref=f166e1114]:
+                              - generic [ref=f166e1115]: 3.6K
+                              - generic [ref=f166e1116]: Volume
+                            - generic [ref=f166e1117]:
+                              - generic [ref=f166e1118]: +7000%
+                              - generic [ref=f166e1119]: Growth
+                        - generic [ref=f166e1123]:
+                          - generic [ref=f166e1124]: Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities.
+                          - generic [ref=f166e1128]: Track Topic
+                  - link "Oqhair 8.1K Volume +6900% Growth A business specializing in the sale of human hair bundles and lace front wigs, providing customers with options for hair styling and customization. It differentiates itself by offering free worldwide shipping, coupons, and a 30-day return policy, enhancing customer convenience and satisfaction. The target demographic includes individuals seeking high-quality hair extensions and wigs for personal use or professional styling purposes. Track Topic" [ref=f166e1130] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/oqhair
+                    - link "Oqhair 8.1K Volume +6900% Growth A business specializing in the sale of human hair bundles and lace front wigs, providing customers with options for hair styling and customization. It differentiates itself by offering free worldwide shipping, coupons, and a 30-day return policy, enhancing customer convenience and satisfaction. The target demographic includes individuals seeking high-quality hair extensions and wigs for personal use or professional styling purposes. Track Topic" [ref=f166e1131]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/oqhair
+                      - generic [ref=f166e1132]:
+                        - generic [ref=f166e1133]:
+                          - generic [ref=f166e1135]: Oqhair
+                          - generic [ref=f166e1138]:
+                            - generic [ref=f166e1139]:
+                              - generic [ref=f166e1140]: 8.1K
+                              - generic [ref=f166e1141]: Volume
+                            - generic [ref=f166e1142]:
+                              - generic [ref=f166e1143]: +6900%
+                              - generic [ref=f166e1144]: Growth
+                        - generic [ref=f166e1148]:
+                          - generic [ref=f166e1149]: A business specializing in the sale of human hair bundles and lace front wigs, providing customers with options for hair styling and customization. It differentiates itself by offering free worldwide shipping, coupons, and a 30-day return policy, enhancing customer convenience and satisfaction. The target demographic includes individuals seeking high-quality hair extensions and wigs for personal use or professional styling purposes.
+                          - generic [ref=f166e1153]: Track Topic
+                  - link "Holbrook pickleball 3.6K Volume +6800% Growth The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport. Track Topic" [ref=f166e1155] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/holbrook-pickleball
+                    - link "Holbrook pickleball 3.6K Volume +6800% Growth The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport. Track Topic" [ref=f166e1156]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/holbrook-pickleball
+                      - generic [ref=f166e1157]:
+                        - generic [ref=f166e1158]:
+                          - generic [ref=f166e1160]: Holbrook pickleball
+                          - generic [ref=f166e1163]:
+                            - generic [ref=f166e1164]:
+                              - generic [ref=f166e1165]: 3.6K
+                              - generic [ref=f166e1166]: Volume
+                            - generic [ref=f166e1167]:
+                              - generic [ref=f166e1168]: +6800%
+                              - generic [ref=f166e1169]: Growth
+                        - generic [ref=f166e1173]:
+                          - generic [ref=f166e1174]: The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport.
+                          - generic [ref=f166e1178]: Track Topic
+                  - link "Portable wireless touchscreen 10 Volume +6800% Growth A portable wireless touchscreen is a compact, mobile display device that operates without the need for physical connections, allowing users to interact with digital content via touch gestures. It connects wirelessly to other devices such as laptops, smartphones, or tablets, providing an additional or secondary screen for increased productivity and flexibility in various settings. This product is ideal for professionals, students, and travelers who need a versatile, easy-to-carry display solution for presentations, creative work, or on-the-go computing. Track Topic" [ref=f166e1180] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/portable-wireless-touchscreen
+                    - link "Portable wireless touchscreen 10 Volume +6800% Growth A portable wireless touchscreen is a compact, mobile display device that operates without the need for physical connections, allowing users to interact with digital content via touch gestures. It connects wirelessly to other devices such as laptops, smartphones, or tablets, providing an additional or secondary screen for increased productivity and flexibility in various settings. This product is ideal for professionals, students, and travelers who need a versatile, easy-to-carry display solution for presentations, creative work, or on-the-go computing. Track Topic" [ref=f166e1181]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/portable-wireless-touchscreen
+                      - generic [ref=f166e1182]:
+                        - generic [ref=f166e1183]:
+                          - generic [ref=f166e1185]: Portable wireless touchscreen
+                          - generic [ref=f166e1188]:
+                            - generic [ref=f166e1189]:
+                              - generic [ref=f166e1190]: "10"
+                              - generic [ref=f166e1191]: Volume
+                            - generic [ref=f166e1192]:
+                              - generic [ref=f166e1193]: +6800%
+                              - generic [ref=f166e1194]: Growth
+                        - generic [ref=f166e1198]:
+                          - generic [ref=f166e1199]: A portable wireless touchscreen is a compact, mobile display device that operates without the need for physical connections, allowing users to interact with digital content via touch gestures. It connects wirelessly to other devices such as laptops, smartphones, or tablets, providing an additional or secondary screen for increased productivity and flexibility in various settings. This product is ideal for professionals, students, and travelers who need a versatile, easy-to-carry display solution for presentations, creative work, or on-the-go computing.
+                          - generic [ref=f166e1203]: Track Topic
+                  - link "360 Wireless Earbuds 0-100 Volume +6700% Growth 360 wireless earbuds are audio devices designed to provide immersive, multidirectional sound through wireless connectivity. They often feature spatial audio technology, noise cancellation, and ergonomic design to enhance the listening experience with a sense of surround sound. These earbuds are primarily targeted at audiophiles, gamers, and general consumers seeking high-quality, portable, and immersive audio experiences. Track Topic" [ref=f166e1205] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/360-wireless-earbuds
+                    - link "360 Wireless Earbuds 0-100 Volume +6700% Growth 360 wireless earbuds are audio devices designed to provide immersive, multidirectional sound through wireless connectivity. They often feature spatial audio technology, noise cancellation, and ergonomic design to enhance the listening experience with a sense of surround sound. These earbuds are primarily targeted at audiophiles, gamers, and general consumers seeking high-quality, portable, and immersive audio experiences. Track Topic" [ref=f166e1206]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/360-wireless-earbuds
+                      - generic [ref=f166e1207]:
+                        - generic [ref=f166e1208]:
+                          - generic [ref=f166e1210]: 360 Wireless Earbuds
+                          - generic [ref=f166e1213]:
+                            - generic [ref=f166e1214]:
+                              - generic [ref=f166e1215]: 0-100
+                              - generic [ref=f166e1216]: Volume
+                            - generic [ref=f166e1217]:
+                              - generic [ref=f166e1218]: +6700%
+                              - generic [ref=f166e1219]: Growth
+                        - generic [ref=f166e1223]:
+                          - generic [ref=f166e1224]: 360 wireless earbuds are audio devices designed to provide immersive, multidirectional sound through wireless connectivity. They often feature spatial audio technology, noise cancellation, and ergonomic design to enhance the listening experience with a sense of surround sound. These earbuds are primarily targeted at audiophiles, gamers, and general consumers seeking high-quality, portable, and immersive audio experiences.
+                          - generic [ref=f166e1228]: Track Topic
+                  - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f166e1230] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/owala
+                    - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f166e1231]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/owala
+                      - generic [ref=f166e1232]:
+                        - generic [ref=f166e1233]:
+                          - generic [ref=f166e1235]: Owala
+                          - generic [ref=f166e1238]:
+                            - generic [ref=f166e1239]:
+                              - generic [ref=f166e1240]: 2.24M
+                              - generic [ref=f166e1241]: Volume
+                            - generic [ref=f166e1242]:
+                              - generic [ref=f166e1243]: +6600%
+                              - generic [ref=f166e1244]: Growth
+                        - generic [ref=f166e1248]:
+                          - generic [ref=f166e1249]: Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use.
+                          - generic [ref=f166e1253]: Track Topic
+                  - link "Sunroom app 590 Volume +6500% Growth The Sunroom app is a platform that allows users to download and browse content for free, see private content, and chat with their favorite creators. It emphasizes user engagement through features like 'Liking' posts to help users get noticed by creators, differentiating itself by fostering a more interactive and personalized experience. The app primarily targets individuals who are interested in exclusive content and direct interaction with content creators. Track Topic" [ref=f166e1255] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sunroom-app
+                    - link "Sunroom app 590 Volume +6500% Growth The Sunroom app is a platform that allows users to download and browse content for free, see private content, and chat with their favorite creators. It emphasizes user engagement through features like 'Liking' posts to help users get noticed by creators, differentiating itself by fostering a more interactive and personalized experience. The app primarily targets individuals who are interested in exclusive content and direct interaction with content creators. Track Topic" [ref=f166e1256]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sunroom-app
+                      - generic [ref=f166e1257]:
+                        - generic [ref=f166e1258]:
+                          - generic [ref=f166e1260]: Sunroom app
+                          - generic [ref=f166e1263]:
+                            - generic [ref=f166e1264]:
+                              - generic [ref=f166e1265]: "590"
+                              - generic [ref=f166e1266]: Volume
+                            - generic [ref=f166e1267]:
+                              - generic [ref=f166e1268]: +6500%
+                              - generic [ref=f166e1269]: Growth
+                        - generic [ref=f166e1273]:
+                          - generic [ref=f166e1274]: The Sunroom app is a platform that allows users to download and browse content for free, see private content, and chat with their favorite creators. It emphasizes user engagement through features like 'Liking' posts to help users get noticed by creators, differentiating itself by fostering a more interactive and personalized experience. The app primarily targets individuals who are interested in exclusive content and direct interaction with content creators.
+                          - generic [ref=f166e1278]: Track Topic
+                - generic [ref=f166e1280]:
+                  - generic [ref=f166e1281] [cursor=pointer]: "1"
+                  - link "2" [ref=f166e1282] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-topics-by-growth?page=2
+                  - link "3" [ref=f166e1283] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-topics-by-growth?page=3
+                  - link [ref=f166e1284] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-topics-by-growth?page=2
+                    - img [ref=f166e1285]
+              - contentinfo [ref=f166e1287]:
+                - paragraph [ref=f166e1288]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f165e39]:
+          - list "유용한 링크" [ref=f165e41]:
+            - listitem [ref=f165e42]:
+              - link "쿠키 설정" [ref=f165e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f165e44]:
+              - link "법률 정보" [ref=f165e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f165e46]:
+              - link "문의하기" [ref=f165e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f165e48] [cursor=pointer]
+        - contentinfo [ref=f165e53]:
+          - generic [ref=f165e54]:
+            - generic [ref=f165e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f165e56]
+              - paragraph [ref=f165e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f165e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f165e59]:
+              - generic [ref=f165e60]:
+                - paragraph [ref=f165e61]: Semrush
+                - list [ref=f165e62]:
+                  - listitem [ref=f165e63]:
+                    - link "Semrush One" [ref=f165e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f165e65]:
+                    - link "기능" [ref=f165e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f165e67]:
+                    - link "가격" [ref=f165e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f165e69]:
+                    - link "Semrush 비교" [ref=f165e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f165e71]:
+                    - link "성공사례" [ref=f165e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f165e73]:
+                    - link "통계 자료 및 수치" [ref=f165e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f165e75]:
+                    - link "제휴 프로그램" [ref=f165e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f165e77]:
+                - paragraph [ref=f165e78]: 추가 도구
+                - list [ref=f165e79]:
+                  - listitem [ref=f165e80]:
+                    - link "엔터프라이즈 SEO" [ref=f165e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e82]:
+                    - link "엔터프라이즈 AIO" [ref=f165e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f165e84]:
+                    - link "엔터프라이즈 SI" [ref=f165e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f165e86]:
+                    - link "Insights24" [ref=f165e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e88]:
+                    - link "Mfour" [ref=f165e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e90]:
+                    - link "App Center" [ref=f165e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e92]:
+                    - link "상위 웹사이트" [ref=f165e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e94]:
+                    - link "무료 도구" [ref=f165e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f165e96]:
+                    - link "Sensor" [ref=f165e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f165e98]:
+                - paragraph [ref=f165e99]: 회사
+                - list [ref=f165e100]:
+                  - listitem [ref=f165e101]:
+                    - link "회사 정보" [ref=f165e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f165e103]:
+                    - link "뉴스" [ref=f165e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f165e105]:
+                    - link "지원 가능 직무" [ref=f165e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f165e107]:
+                    - link "파트너" [ref=f165e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f165e109]:
+                    - link "Semrush Select" [ref=f165e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f165e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f165e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f165e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f165e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f165e115]:
+                    - link "문의하기" [ref=f165e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f165e117]:
+                - generic [ref=f165e118]:
+                  - paragraph [ref=f165e119]: 지원
+                  - list [ref=f165e120]:
+                    - listitem [ref=f165e121]:
+                      - link "지식 베이스" [ref=f165e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f165e123]:
+                      - link "아카데미" [ref=f165e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f165e125]:
+                      - link "Semrush API" [ref=f165e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f165e127]:
+                  - paragraph [ref=f165e128]: 업계 뉴스
+                  - list [ref=f165e129]:
+                    - listitem [ref=f165e130]:
+                      - link "Semrush 블로그" [ref=f165e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f165e132]:
+                      - link "웨비나" [ref=f165e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f165e134]:
+                      - link "앰배서더 프로그램" [ref=f165e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f165e136]:
+              - list [ref=f165e137]:
+                - listitem [ref=f165e138]:
+                  - link "Semrush linkedin" [ref=f165e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f165e140]:
+                  - link "Semrush instagram" [ref=f165e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f165e142]:
+                  - link "Semrush tiktok" [ref=f165e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f165e144]:
+                  - link "Semrush youtube" [ref=f165e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f165e146]:
+                  - link "Semrush facebook" [ref=f165e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f165e148]:
+                  - link "Semrush twitter" [ref=f165e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f165e150]:
+                - link "Adobe" [ref=f165e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f165e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f165e154]:
+              - listitem [ref=f165e155]:
+                - link "개인정보처리방침" [ref=f165e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f165e157]:
+                - link "서비스 약관" [ref=f165e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f165e159]:
+                - link "쿠키 설정" [ref=f165e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f165e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f165e164]:
+    
+  - button "Open Intercom Messenger" [ref=f165e165] [cursor=pointer]:
+    - img [ref=f165e167]
+    - generic:
+      - img

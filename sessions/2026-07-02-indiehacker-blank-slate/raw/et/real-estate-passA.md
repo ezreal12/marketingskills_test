@@ -1,0 +1,811 @@
+- generic [active] [ref=f657e1]:
+  - generic [ref=f657e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f657e4]
+    - generic [ref=f657e5]:
+      - main [ref=f657e6]:
+        - generic [ref=f657e8]:
+          - generic [ref=f657e10]:
+            - generic [ref=f657e11]:
+              - link "Go to Semrush home" [ref=f657e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f657e13]
+              - navigation [ref=f657e15]:
+                - link "My apps" [ref=f657e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f657e18]: My apps
+                - link "Store" [ref=f657e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f657e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f657e22]:
+              - link "Exploding Topics" [ref=f657e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f657e25]: Exploding Topics
+            - generic [ref=f657e26]:
+              - link "User manual" [ref=f657e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f657e28]:
+                  - img
+                  - generic [ref=f657e29]: User manual
+              - button "Send feedback" [ref=f657e30] [cursor=pointer]:
+                - generic [ref=f657e31]:
+                  - img
+                  - generic [ref=f657e32]: Send feedback
+              - button "Open the app settings menu" [ref=f657e33] [cursor=pointer]:
+                - img [ref=f657e35]
+          - iframe [ref=f657e38]:
+            - generic [ref=f658e81]:
+              - generic [ref=f658e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f658e83]:
+                  - link [ref=f658e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f658e85]
+                  - link "Dashboard" [ref=f658e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f658e105]
+                    - generic [ref=f658e109]: Dashboard
+                  - link "Trend Tracking" [ref=f658e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f658e112]
+                    - generic [ref=f658e120]: Trend Tracking
+                  - link "Trends Database" [ref=f658e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f658e123]
+                    - generic [ref=f658e128]: Trends Database
+                    - img [ref=f658e129]
+                  - link "TikTok Insights BETA" [ref=f658e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f658e133]
+                    - generic [ref=f658e137]: TikTok Insights
+                    - generic [ref=f658e138]: BETA
+                  - link "Trend Analysis" [ref=f658e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f658e141]
+                    - generic [ref=f658e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f658e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f658e148]
+                    - generic [ref=f658e151]: Trending Startups
+                  - link "Trending Products" [ref=f658e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f658e154]
+                    - generic [ref=f658e161]: Trending Products
+                  - link "Meta Trends" [ref=f658e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f658e164]
+                    - generic [ref=f658e168]: Meta Trends
+                  - link "Reports Library" [ref=f658e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f658e171]
+                    - generic [ref=f658e178]: Reports Library
+                  - link "API Access" [ref=f658e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f658e181]
+                    - generic [ref=f658e185]: API Access
+              - generic [ref=f658e186]:
+                - generic [ref=f658e187]:
+                  - link "Database" [ref=f658e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f658e189]: /
+                  - generic [ref=f658e190]: Real Estate
+                - generic [ref=f658e191]:
+                  - generic [ref=f658e192]: Real Estate Topics
+                  - button "Export Trend Data to CSV" [ref=f658e194] [cursor=pointer]:
+                    - img [ref=f658e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f658e199]:
+                  - generic [ref=f658e200]:
+                    - generic [ref=f658e201]: Sort By
+                    - generic [ref=f658e206] [cursor=pointer]:
+                      - generic [ref=f658e207]: Highest Volume
+                      - img [ref=f658e208]
+                  - generic [ref=f658e210]:
+                    - generic [ref=f658e211]: Timeframe
+                    - generic [ref=f658e216] [cursor=pointer]:
+                      - generic [ref=f658e217]: 5 years
+                      - img [ref=f658e218]
+                  - generic [ref=f658e220]:
+                    - generic [ref=f658e221]: Growth
+                    - generic [ref=f658e226] [cursor=pointer]:
+                      - generic [ref=f658e227]: exploding
+                      - img [ref=f658e228]
+                  - generic [ref=f658e230]:
+                    - generic [ref=f658e231]: Type
+                    - generic [ref=f658e236] [cursor=pointer]:
+                      - generic [ref=f658e237]: brands
+                      - img [ref=f658e238]
+                  - generic [ref=f658e240]:
+                    - generic [ref=f658e241]: Volatility
+                    - generic [ref=f658e246] [cursor=pointer]:
+                      - generic [ref=f658e247]: Volatile + Stable
+                      - img [ref=f658e248]
+                - generic [ref=f658e251]:
+                  - link "Lemonade 550K Volume +47% Growth Lemonade is a popular beverage made from lemon juice, water, and sugar, known for its refreshing taste and high vitamin C content. It is often enjoyed as a cooling drink during hot weather and can be found in various forms, including homemade, store-bought, and flavored variations. Lemonade is widely consumed by people of all ages seeking a refreshing and hydrating beverage. Track Topic" [ref=f658e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lemonade-1
+                    - link "Lemonade 550K Volume +47% Growth Lemonade is a popular beverage made from lemon juice, water, and sugar, known for its refreshing taste and high vitamin C content. It is often enjoyed as a cooling drink during hot weather and can be found in various forms, including homemade, store-bought, and flavored variations. Lemonade is widely consumed by people of all ages seeking a refreshing and hydrating beverage. Track Topic" [ref=f658e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lemonade-1
+                      - generic [ref=f658e255]:
+                        - generic [ref=f658e256]:
+                          - generic [ref=f658e258]: Lemonade
+                          - generic [ref=f658e261]:
+                            - generic [ref=f658e262]:
+                              - generic [ref=f658e263]: 550K
+                              - generic [ref=f658e264]: Volume
+                            - generic [ref=f658e265]:
+                              - generic [ref=f658e266]: +47%
+                              - generic [ref=f658e267]: Growth
+                        - generic [ref=f658e271]:
+                          - generic [ref=f658e272]: Lemonade is a popular beverage made from lemon juice, water, and sugar, known for its refreshing taste and high vitamin C content. It is often enjoyed as a cooling drink during hot weather and can be found in various forms, including homemade, store-bought, and flavored variations. Lemonade is widely consumed by people of all ages seeking a refreshing and hydrating beverage.
+                          - generic [ref=f658e276]: Track Topic
+                  - link "Planner 5D 550K Volume +222% Growth Planner 5D is an online design tool that enables users to create and visualize interior and architectural designs in 2D and 3D formats. It offers a user-friendly interface with features like drag-and-drop editing, a vast catalog of furniture and decor, and the ability to render photorealistic images of designs, making it suitable for both professionals and non-designers. Planner 5D is aimed at homeowners, DIY enthusiasts, and design professionals seeking an accessible and customizable platform for planning and visualizing living spaces. Track Topic" [ref=f658e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/planner-5d
+                    - link "Planner 5D 550K Volume +222% Growth Planner 5D is an online design tool that enables users to create and visualize interior and architectural designs in 2D and 3D formats. It offers a user-friendly interface with features like drag-and-drop editing, a vast catalog of furniture and decor, and the ability to render photorealistic images of designs, making it suitable for both professionals and non-designers. Planner 5D is aimed at homeowners, DIY enthusiasts, and design professionals seeking an accessible and customizable platform for planning and visualizing living spaces. Track Topic" [ref=f658e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/planner-5d
+                      - generic [ref=f658e280]:
+                        - generic [ref=f658e281]:
+                          - generic [ref=f658e283]: Planner 5D
+                          - generic [ref=f658e286]:
+                            - generic [ref=f658e287]:
+                              - generic [ref=f658e288]: 550K
+                              - generic [ref=f658e289]: Volume
+                            - generic [ref=f658e290]:
+                              - generic [ref=f658e291]: +222%
+                              - generic [ref=f658e292]: Growth
+                        - generic [ref=f658e296]:
+                          - generic [ref=f658e297]: Planner 5D is an online design tool that enables users to create and visualize interior and architectural designs in 2D and 3D formats. It offers a user-friendly interface with features like drag-and-drop editing, a vast catalog of furniture and decor, and the ability to render photorealistic images of designs, making it suitable for both professionals and non-designers. Planner 5D is aimed at homeowners, DIY enthusiasts, and design professionals seeking an accessible and customizable platform for planning and visualizing living spaces.
+                          - generic [ref=f658e301]: Track Topic
+                  - link "AppFolio 135K Volume +267% Growth Property management software company that offers solutions to help property managers become more organized, efficient, and profitable. Established in 2006, the company provides a platform that automates various property management tasks, differentiating itself by catering specifically to small and medium-sized businesses. The software is particularly beneficial for property managers seeking to streamline operations and enhance business growth. Track Topic" [ref=f658e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/appfolio
+                    - link "AppFolio 135K Volume +267% Growth Property management software company that offers solutions to help property managers become more organized, efficient, and profitable. Established in 2006, the company provides a platform that automates various property management tasks, differentiating itself by catering specifically to small and medium-sized businesses. The software is particularly beneficial for property managers seeking to streamline operations and enhance business growth. Track Topic" [ref=f658e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/appfolio
+                      - generic [ref=f658e305]:
+                        - generic [ref=f658e306]:
+                          - generic [ref=f658e308]: AppFolio
+                          - generic [ref=f658e311]:
+                            - generic [ref=f658e312]:
+                              - generic [ref=f658e313]: 135K
+                              - generic [ref=f658e314]: Volume
+                            - generic [ref=f658e315]:
+                              - generic [ref=f658e316]: +267%
+                              - generic [ref=f658e317]: Growth
+                        - generic [ref=f658e321]:
+                          - generic [ref=f658e322]: Property management software company that offers solutions to help property managers become more organized, efficient, and profitable. Established in 2006, the company provides a platform that automates various property management tasks, differentiating itself by catering specifically to small and medium-sized businesses. The software is particularly beneficial for property managers seeking to streamline operations and enhance business growth.
+                          - generic [ref=f658e326]: Track Topic
+                  - link "Yousign 110K Volume +184% Growth A company founded in 2013 by Luc Pallavidino and Antoine Louiset, headquartered in Caen and Paris, France, that provides electronic signature services. Yousign differentiates itself by offering a user-friendly platform that ensures secure and legally binding digital signatures, facilitating agreements for businesses worldwide. The primary target demographic includes businesses of all sizes seeking efficient and secure solutions for document signing and management. Track Topic" [ref=f658e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yousign
+                    - link "Yousign 110K Volume +184% Growth A company founded in 2013 by Luc Pallavidino and Antoine Louiset, headquartered in Caen and Paris, France, that provides electronic signature services. Yousign differentiates itself by offering a user-friendly platform that ensures secure and legally binding digital signatures, facilitating agreements for businesses worldwide. The primary target demographic includes businesses of all sizes seeking efficient and secure solutions for document signing and management. Track Topic" [ref=f658e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yousign
+                      - generic [ref=f658e330]:
+                        - generic [ref=f658e331]:
+                          - generic [ref=f658e333]: Yousign
+                          - generic [ref=f658e336]:
+                            - generic [ref=f658e337]:
+                              - generic [ref=f658e338]: 110K
+                              - generic [ref=f658e339]: Volume
+                            - generic [ref=f658e340]:
+                              - generic [ref=f658e341]: +184%
+                              - generic [ref=f658e342]: Growth
+                        - generic [ref=f658e346]:
+                          - generic [ref=f658e347]: A company founded in 2013 by Luc Pallavidino and Antoine Louiset, headquartered in Caen and Paris, France, that provides electronic signature services. Yousign differentiates itself by offering a user-friendly platform that ensures secure and legally binding digital signatures, facilitating agreements for businesses worldwide. The primary target demographic includes businesses of all sizes seeking efficient and secure solutions for document signing and management.
+                          - generic [ref=f658e351]: Track Topic
+                  - link "TurboTenant 90.5K Volume +137% Growth Property management platform designed to streamline the rental process for landlords. It offers features such as rental marketing, online rental applications, tenant screening, renters insurance, tenant management and communication, and landlord forms and education, differentiating itself by providing a comprehensive, free-to-use solution. TurboTenant primarily targets landlords and property managers seeking to simplify and enhance their rental management operations. Track Topic" [ref=f658e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/turbotenant
+                    - link "TurboTenant 90.5K Volume +137% Growth Property management platform designed to streamline the rental process for landlords. It offers features such as rental marketing, online rental applications, tenant screening, renters insurance, tenant management and communication, and landlord forms and education, differentiating itself by providing a comprehensive, free-to-use solution. TurboTenant primarily targets landlords and property managers seeking to simplify and enhance their rental management operations. Track Topic" [ref=f658e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/turbotenant
+                      - generic [ref=f658e355]:
+                        - generic [ref=f658e356]:
+                          - generic [ref=f658e358]: TurboTenant
+                          - generic [ref=f658e361]:
+                            - generic [ref=f658e362]:
+                              - generic [ref=f658e363]: 90.5K
+                              - generic [ref=f658e364]: Volume
+                            - generic [ref=f658e365]:
+                              - generic [ref=f658e366]: +137%
+                              - generic [ref=f658e367]: Growth
+                        - generic [ref=f658e371]:
+                          - generic [ref=f658e372]: Property management platform designed to streamline the rental process for landlords. It offers features such as rental marketing, online rental applications, tenant screening, renters insurance, tenant management and communication, and landlord forms and education, differentiating itself by providing a comprehensive, free-to-use solution. TurboTenant primarily targets landlords and property managers seeking to simplify and enhance their rental management operations.
+                          - generic [ref=f658e376]: Track Topic
+                  - link "Blueground 74K Volume +200% Growth Global proptech company specializing in offering fully furnished and serviced apartments for medium to long-term stays. It differentiates itself by providing high-quality accommodations with flexible lease terms in multiple cities worldwide, catering to those who need a comfortable and convenient living space without the hassle of setting up a home from scratch. The primary target demographic includes business professionals, expatriates, and travelers seeking turnkey homes in sought-after neighborhoods. Track Topic" [ref=f658e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blueground
+                    - link "Blueground 74K Volume +200% Growth Global proptech company specializing in offering fully furnished and serviced apartments for medium to long-term stays. It differentiates itself by providing high-quality accommodations with flexible lease terms in multiple cities worldwide, catering to those who need a comfortable and convenient living space without the hassle of setting up a home from scratch. The primary target demographic includes business professionals, expatriates, and travelers seeking turnkey homes in sought-after neighborhoods. Track Topic" [ref=f658e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blueground
+                      - generic [ref=f658e380]:
+                        - generic [ref=f658e381]:
+                          - generic [ref=f658e383]: Blueground
+                          - generic [ref=f658e386]:
+                            - generic [ref=f658e387]:
+                              - generic [ref=f658e388]: 74K
+                              - generic [ref=f658e389]: Volume
+                            - generic [ref=f658e390]:
+                              - generic [ref=f658e391]: +200%
+                              - generic [ref=f658e392]: Growth
+                        - generic [ref=f658e396]:
+                          - generic [ref=f658e397]: Global proptech company specializing in offering fully furnished and serviced apartments for medium to long-term stays. It differentiates itself by providing high-quality accommodations with flexible lease terms in multiple cities worldwide, catering to those who need a comfortable and convenient living space without the hassle of setting up a home from scratch. The primary target demographic includes business professionals, expatriates, and travelers seeking turnkey homes in sought-after neighborhoods.
+                          - generic [ref=f658e401]: Track Topic
+                  - link "The Social Hub 74K Volume +1967% Growth Hybrid hospitality concept offering a range of accommodations such as hotel rooms, extended stay options, and student rooms. The Social Hub differentiates itself by providing co-working spaces, meeting and event facilities, a community kitchen, restaurants, bars, gyms, and a schedule of curated events, creating a versatile and community-focused environment. It primarily targets students, business travelers, and digital nomads seeking flexible and community-oriented living and working spaces in Europe. Track Topic" [ref=f658e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-social-hub
+                    - link "The Social Hub 74K Volume +1967% Growth Hybrid hospitality concept offering a range of accommodations such as hotel rooms, extended stay options, and student rooms. The Social Hub differentiates itself by providing co-working spaces, meeting and event facilities, a community kitchen, restaurants, bars, gyms, and a schedule of curated events, creating a versatile and community-focused environment. It primarily targets students, business travelers, and digital nomads seeking flexible and community-oriented living and working spaces in Europe. Track Topic" [ref=f658e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-social-hub
+                      - generic [ref=f658e405]:
+                        - generic [ref=f658e406]:
+                          - generic [ref=f658e408]: The Social Hub
+                          - generic [ref=f658e411]:
+                            - generic [ref=f658e412]:
+                              - generic [ref=f658e413]: 74K
+                              - generic [ref=f658e414]: Volume
+                            - generic [ref=f658e415]:
+                              - generic [ref=f658e416]: +1967%
+                              - generic [ref=f658e417]: Growth
+                        - generic [ref=f658e421]:
+                          - generic [ref=f658e422]: Hybrid hospitality concept offering a range of accommodations such as hotel rooms, extended stay options, and student rooms. The Social Hub differentiates itself by providing co-working spaces, meeting and event facilities, a community kitchen, restaurants, bars, gyms, and a schedule of curated events, creating a versatile and community-focused environment. It primarily targets students, business travelers, and digital nomads seeking flexible and community-oriented living and working spaces in Europe.
+                          - generic [ref=f658e426]: Track Topic
+                  - link "Flock safety 60.5K Volume +1300% Growth An American company specializing in automated license plate recognition (ALPR), video surveillance, and gunfire locator systems. Founded in 2017, it aims to provide reliable evidence to help solve crimes by leveraging advanced surveillance technologies. The primary beneficiaries of Flock Safety's solutions are law enforcement agencies and communities seeking to enhance public safety and crime-solving capabilities. Track Topic" [ref=f658e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/flock-safety
+                    - link "Flock safety 60.5K Volume +1300% Growth An American company specializing in automated license plate recognition (ALPR), video surveillance, and gunfire locator systems. Founded in 2017, it aims to provide reliable evidence to help solve crimes by leveraging advanced surveillance technologies. The primary beneficiaries of Flock Safety's solutions are law enforcement agencies and communities seeking to enhance public safety and crime-solving capabilities. Track Topic" [ref=f658e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/flock-safety
+                      - generic [ref=f658e430]:
+                        - generic [ref=f658e431]:
+                          - generic [ref=f658e433]: Flock safety
+                          - generic [ref=f658e436]:
+                            - generic [ref=f658e437]:
+                              - generic [ref=f658e438]: 60.5K
+                              - generic [ref=f658e439]: Volume
+                            - generic [ref=f658e440]:
+                              - generic [ref=f658e441]: +1300%
+                              - generic [ref=f658e442]: Growth
+                        - generic [ref=f658e446]:
+                          - generic [ref=f658e447]: An American company specializing in automated license plate recognition (ALPR), video surveillance, and gunfire locator systems. Founded in 2017, it aims to provide reliable evidence to help solve crimes by leveraging advanced surveillance technologies. The primary beneficiaries of Flock Safety's solutions are law enforcement agencies and communities seeking to enhance public safety and crime-solving capabilities.
+                          - generic [ref=f658e451]: Track Topic
+                  - link "GoodLeap 49.5K Volume +305% Growth Technology company that provides financing and software products for sustainable solutions. GoodLeap offers financing for solar panels, batteries, energy-efficient HVAC systems, heat pumps, roofing, windows, and other energy-efficient home improvements, differentiating itself by focusing on sustainability and energy efficiency. The primary target demographic includes homeowners and businesses seeking to invest in energy-efficient and sustainable home improvements. Track Topic" [ref=f658e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/goodleap
+                    - link "GoodLeap 49.5K Volume +305% Growth Technology company that provides financing and software products for sustainable solutions. GoodLeap offers financing for solar panels, batteries, energy-efficient HVAC systems, heat pumps, roofing, windows, and other energy-efficient home improvements, differentiating itself by focusing on sustainability and energy efficiency. The primary target demographic includes homeowners and businesses seeking to invest in energy-efficient and sustainable home improvements. Track Topic" [ref=f658e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/goodleap
+                      - generic [ref=f658e455]:
+                        - generic [ref=f658e456]:
+                          - generic [ref=f658e458]: GoodLeap
+                          - generic [ref=f658e461]:
+                            - generic [ref=f658e462]:
+                              - generic [ref=f658e463]: 49.5K
+                              - generic [ref=f658e464]: Volume
+                            - generic [ref=f658e465]:
+                              - generic [ref=f658e466]: +305%
+                              - generic [ref=f658e467]: Growth
+                        - generic [ref=f658e471]:
+                          - generic [ref=f658e472]: Technology company that provides financing and software products for sustainable solutions. GoodLeap offers financing for solar panels, batteries, energy-efficient HVAC systems, heat pumps, roofing, windows, and other energy-efficient home improvements, differentiating itself by focusing on sustainability and energy efficiency. The primary target demographic includes homeowners and businesses seeking to invest in energy-efficient and sustainable home improvements.
+                          - generic [ref=f658e476]: Track Topic
+                  - link "Lodgify 49.5K Volume +509% Growth Comprehensive vacation rental software platform designed to help property owners and managers streamline the management and marketing of their rental properties. It offers key features such as a website builder, channel manager, booking system, property management tools, marketing tools, and analytics and reporting, differentiating itself by providing an all-in-one solution for rental management. Lodgify primarily targets vacation rental property owners and managers seeking to optimize their operations and increase bookings through a unified platform. Track Topic" [ref=f658e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lodgify
+                    - link "Lodgify 49.5K Volume +509% Growth Comprehensive vacation rental software platform designed to help property owners and managers streamline the management and marketing of their rental properties. It offers key features such as a website builder, channel manager, booking system, property management tools, marketing tools, and analytics and reporting, differentiating itself by providing an all-in-one solution for rental management. Lodgify primarily targets vacation rental property owners and managers seeking to optimize their operations and increase bookings through a unified platform. Track Topic" [ref=f658e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lodgify
+                      - generic [ref=f658e480]:
+                        - generic [ref=f658e481]:
+                          - generic [ref=f658e483]: Lodgify
+                          - generic [ref=f658e486]:
+                            - generic [ref=f658e487]:
+                              - generic [ref=f658e488]: 49.5K
+                              - generic [ref=f658e489]: Volume
+                            - generic [ref=f658e490]:
+                              - generic [ref=f658e491]: +509%
+                              - generic [ref=f658e492]: Growth
+                        - generic [ref=f658e496]:
+                          - generic [ref=f658e497]: Comprehensive vacation rental software platform designed to help property owners and managers streamline the management and marketing of their rental properties. It offers key features such as a website builder, channel manager, booking system, property management tools, marketing tools, and analytics and reporting, differentiating itself by providing an all-in-one solution for rental management. Lodgify primarily targets vacation rental property owners and managers seeking to optimize their operations and increase bookings through a unified platform.
+                          - generic [ref=f658e501]: Track Topic
+                  - link "Smoobu 40.5K Volume +218% Growth Vacation rental management software that provides a comprehensive suite of tools for property owners and managers. Smoobu offers features such as a Channel Manager, Property Management System (PMS), Booking Engine, Website creation, Communications tools, Online Check-in, and a Guest Guide, making it easy to synchronize room rates and manage reservations efficiently. The software is particularly beneficial for vacation rental owners and managers seeking a user-friendly and efficient solution to streamline their operations. Track Topic" [ref=f658e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smoobu
+                    - link "Smoobu 40.5K Volume +218% Growth Vacation rental management software that provides a comprehensive suite of tools for property owners and managers. Smoobu offers features such as a Channel Manager, Property Management System (PMS), Booking Engine, Website creation, Communications tools, Online Check-in, and a Guest Guide, making it easy to synchronize room rates and manage reservations efficiently. The software is particularly beneficial for vacation rental owners and managers seeking a user-friendly and efficient solution to streamline their operations. Track Topic" [ref=f658e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smoobu
+                      - generic [ref=f658e505]:
+                        - generic [ref=f658e506]:
+                          - generic [ref=f658e508]: Smoobu
+                          - generic [ref=f658e511]:
+                            - generic [ref=f658e512]:
+                              - generic [ref=f658e513]: 40.5K
+                              - generic [ref=f658e514]: Volume
+                            - generic [ref=f658e515]:
+                              - generic [ref=f658e516]: +218%
+                              - generic [ref=f658e517]: Growth
+                        - generic [ref=f658e521]:
+                          - generic [ref=f658e522]: Vacation rental management software that provides a comprehensive suite of tools for property owners and managers. Smoobu offers features such as a Channel Manager, Property Management System (PMS), Booking Engine, Website creation, Communications tools, Online Check-in, and a Guest Guide, making it easy to synchronize room rates and manage reservations efficiently. The software is particularly beneficial for vacation rental owners and managers seeking a user-friendly and efficient solution to streamline their operations.
+                          - generic [ref=f658e526]: Track Topic
+                  - link "DoorLoop 33.1K Volume +800% Growth Rental property management software designed for landlords and property managers to streamline various property management tasks. It offers features such as property listing, tenant screening, rent collection, maintenance tracking, and accounting management, differentiating itself with a comprehensive suite of tools. The software is targeted at landlords and property managers handling residential, commercial, student housing, and affordable housing properties. Track Topic" [ref=f658e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/doorloop
+                    - link "DoorLoop 33.1K Volume +800% Growth Rental property management software designed for landlords and property managers to streamline various property management tasks. It offers features such as property listing, tenant screening, rent collection, maintenance tracking, and accounting management, differentiating itself with a comprehensive suite of tools. The software is targeted at landlords and property managers handling residential, commercial, student housing, and affordable housing properties. Track Topic" [ref=f658e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/doorloop
+                      - generic [ref=f658e530]:
+                        - generic [ref=f658e531]:
+                          - generic [ref=f658e533]: DoorLoop
+                          - generic [ref=f658e536]:
+                            - generic [ref=f658e537]:
+                              - generic [ref=f658e538]: 33.1K
+                              - generic [ref=f658e539]: Volume
+                            - generic [ref=f658e540]:
+                              - generic [ref=f658e541]: +800%
+                              - generic [ref=f658e542]: Growth
+                        - generic [ref=f658e546]:
+                          - generic [ref=f658e547]: Rental property management software designed for landlords and property managers to streamline various property management tasks. It offers features such as property listing, tenant screening, rent collection, maintenance tracking, and accounting management, differentiating itself with a comprehensive suite of tools. The software is targeted at landlords and property managers handling residential, commercial, student housing, and affordable housing properties.
+                          - generic [ref=f658e551]: Track Topic
+                  - link "Hostaway 33.1K Volume +2567% Growth A company that provides property management software for vacation rental businesses. Their platform offers a range of tools to help property managers and owners automate and streamline their operations, including channel management, booking management, guest communication, and analytics. Hostaway is particularly beneficial for property managers and owners who need to manage multiple listings and reservations efficiently. Track Topic" [ref=f658e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hostaway
+                    - link "Hostaway 33.1K Volume +2567% Growth A company that provides property management software for vacation rental businesses. Their platform offers a range of tools to help property managers and owners automate and streamline their operations, including channel management, booking management, guest communication, and analytics. Hostaway is particularly beneficial for property managers and owners who need to manage multiple listings and reservations efficiently. Track Topic" [ref=f658e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hostaway
+                      - generic [ref=f658e555]:
+                        - generic [ref=f658e556]:
+                          - generic [ref=f658e558]: Hostaway
+                          - generic [ref=f658e561]:
+                            - generic [ref=f658e562]:
+                              - generic [ref=f658e563]: 33.1K
+                              - generic [ref=f658e564]: Volume
+                            - generic [ref=f658e565]:
+                              - generic [ref=f658e566]: +2567%
+                              - generic [ref=f658e567]: Growth
+                        - generic [ref=f658e571]:
+                          - generic [ref=f658e572]: A company that provides property management software for vacation rental businesses. Their platform offers a range of tools to help property managers and owners automate and streamline their operations, including channel management, booking management, guest communication, and analytics. Hostaway is particularly beneficial for property managers and owners who need to manage multiple listings and reservations efficiently.
+                          - generic [ref=f658e576]: Track Topic
+                  - link "Kin Insurance 33.1K Volume +136% Growth A company that provides homeowners insurance with a focus on simplicity and affordability. Kin Insurance differentiates itself by offering customer-centric service and the ability to obtain quotes both online and via phone, which has garnered positive customer reviews. The primary target demographic includes homeowners seeking straightforward and cost-effective insurance solutions. Track Topic" [ref=f658e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kin-insurance
+                    - link "Kin Insurance 33.1K Volume +136% Growth A company that provides homeowners insurance with a focus on simplicity and affordability. Kin Insurance differentiates itself by offering customer-centric service and the ability to obtain quotes both online and via phone, which has garnered positive customer reviews. The primary target demographic includes homeowners seeking straightforward and cost-effective insurance solutions. Track Topic" [ref=f658e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kin-insurance
+                      - generic [ref=f658e580]:
+                        - generic [ref=f658e581]:
+                          - generic [ref=f658e583]: Kin Insurance
+                          - generic [ref=f658e586]:
+                            - generic [ref=f658e587]:
+                              - generic [ref=f658e588]: 33.1K
+                              - generic [ref=f658e589]: Volume
+                            - generic [ref=f658e590]:
+                              - generic [ref=f658e591]: +136%
+                              - generic [ref=f658e592]: Growth
+                        - generic [ref=f658e596]:
+                          - generic [ref=f658e597]: A company that provides homeowners insurance with a focus on simplicity and affordability. Kin Insurance differentiates itself by offering customer-centric service and the ability to obtain quotes both online and via phone, which has garnered positive customer reviews. The primary target demographic includes homeowners seeking straightforward and cost-effective insurance solutions.
+                          - generic [ref=f658e601]: Track Topic
+                  - link "RentSpree 33.1K Volume +242% Growth Software company based in Los Angeles, California, that provides a platform to automate the tenant rental application process. The platform offers features such as online rental applications and tenant screening reports at no cost to the user, aiming to simplify rental needs including applications, tenant screening, and rent payment. RentSpree primarily targets landlords, property managers, and real estate agents seeking to streamline their rental processes. Track Topic" [ref=f658e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rentspree
+                    - link "RentSpree 33.1K Volume +242% Growth Software company based in Los Angeles, California, that provides a platform to automate the tenant rental application process. The platform offers features such as online rental applications and tenant screening reports at no cost to the user, aiming to simplify rental needs including applications, tenant screening, and rent payment. RentSpree primarily targets landlords, property managers, and real estate agents seeking to streamline their rental processes. Track Topic" [ref=f658e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rentspree
+                      - generic [ref=f658e605]:
+                        - generic [ref=f658e606]:
+                          - generic [ref=f658e608]: RentSpree
+                          - generic [ref=f658e611]:
+                            - generic [ref=f658e612]:
+                              - generic [ref=f658e613]: 33.1K
+                              - generic [ref=f658e614]: Volume
+                            - generic [ref=f658e615]:
+                              - generic [ref=f658e616]: +242%
+                              - generic [ref=f658e617]: Growth
+                        - generic [ref=f658e621]:
+                          - generic [ref=f658e622]: Software company based in Los Angeles, California, that provides a platform to automate the tenant rental application process. The platform offers features such as online rental applications and tenant screening reports at no cost to the user, aiming to simplify rental needs including applications, tenant screening, and rent payment. RentSpree primarily targets landlords, property managers, and real estate agents seeking to streamline their rental processes.
+                          - generic [ref=f658e626]: Track Topic
+                  - link "behome 33.1K Volume +165% Growth Company that offers a collection of eco-friendly home and lifestyle products, featuring handcrafted goods from around the world. Behome differentiates itself by focusing on sustainability and unique, artisanal items that promote environmental responsibility and global craftsmanship. The target demographic includes environmentally conscious consumers and those seeking unique, handcrafted home decor and lifestyle products. Track Topic" [ref=f658e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/behome
+                    - link "behome 33.1K Volume +165% Growth Company that offers a collection of eco-friendly home and lifestyle products, featuring handcrafted goods from around the world. Behome differentiates itself by focusing on sustainability and unique, artisanal items that promote environmental responsibility and global craftsmanship. The target demographic includes environmentally conscious consumers and those seeking unique, handcrafted home decor and lifestyle products. Track Topic" [ref=f658e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/behome
+                      - generic [ref=f658e630]:
+                        - generic [ref=f658e631]:
+                          - generic [ref=f658e633]: behome
+                          - generic [ref=f658e636]:
+                            - generic [ref=f658e637]:
+                              - generic [ref=f658e638]: 33.1K
+                              - generic [ref=f658e639]: Volume
+                            - generic [ref=f658e640]:
+                              - generic [ref=f658e641]: +165%
+                              - generic [ref=f658e642]: Growth
+                        - generic [ref=f658e646]:
+                          - generic [ref=f658e647]: Company that offers a collection of eco-friendly home and lifestyle products, featuring handcrafted goods from around the world. Behome differentiates itself by focusing on sustainability and unique, artisanal items that promote environmental responsibility and global craftsmanship. The target demographic includes environmentally conscious consumers and those seeking unique, handcrafted home decor and lifestyle products.
+                          - generic [ref=f658e651]: Track Topic
+                  - link "Chupps 22.2K Volume +163% Growth Chupp's Auction Company specializes in conducting auctions and real estate transactions, providing a platform for buying and selling various items and properties. It differentiates itself by offering a wide range of auction services, including estate sales, farm equipment auctions, and real estate auctions, ensuring a comprehensive solution for clients looking to liquidate assets. The primary target demographic includes individuals and businesses seeking professional auction services for estate liquidation, property sales, and asset management. Track Topic" [ref=f658e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/chupps
+                    - link "Chupps 22.2K Volume +163% Growth Chupp's Auction Company specializes in conducting auctions and real estate transactions, providing a platform for buying and selling various items and properties. It differentiates itself by offering a wide range of auction services, including estate sales, farm equipment auctions, and real estate auctions, ensuring a comprehensive solution for clients looking to liquidate assets. The primary target demographic includes individuals and businesses seeking professional auction services for estate liquidation, property sales, and asset management. Track Topic" [ref=f658e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/chupps
+                      - generic [ref=f658e655]:
+                        - generic [ref=f658e656]:
+                          - generic [ref=f658e658]: Chupps
+                          - generic [ref=f658e661]:
+                            - generic [ref=f658e662]:
+                              - generic [ref=f658e663]: 22.2K
+                              - generic [ref=f658e664]: Volume
+                            - generic [ref=f658e665]:
+                              - generic [ref=f658e666]: +163%
+                              - generic [ref=f658e667]: Growth
+                        - generic [ref=f658e671]:
+                          - generic [ref=f658e672]: Chupp's Auction Company specializes in conducting auctions and real estate transactions, providing a platform for buying and selling various items and properties. It differentiates itself by offering a wide range of auction services, including estate sales, farm equipment auctions, and real estate auctions, ensuring a comprehensive solution for clients looking to liquidate assets. The primary target demographic includes individuals and businesses seeking professional auction services for estate liquidation, property sales, and asset management.
+                          - generic [ref=f658e676]: Track Topic
+                  - link "Innago 22.2K Volume +320% Growth Property management software designed to assist small to mid-sized landlords in managing their rental properties efficiently. The software offers features such as tenant screening, lease signing, rent collection, work order management, financial organization, and tenant communication, distinguishing itself by providing a streamlined and user-friendly interface without unnecessary complexities. Innago primarily targets small to mid-sized landlords seeking an effective and straightforward property management solution. Track Topic" [ref=f658e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/innago
+                    - link "Innago 22.2K Volume +320% Growth Property management software designed to assist small to mid-sized landlords in managing their rental properties efficiently. The software offers features such as tenant screening, lease signing, rent collection, work order management, financial organization, and tenant communication, distinguishing itself by providing a streamlined and user-friendly interface without unnecessary complexities. Innago primarily targets small to mid-sized landlords seeking an effective and straightforward property management solution. Track Topic" [ref=f658e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/innago
+                      - generic [ref=f658e680]:
+                        - generic [ref=f658e681]:
+                          - generic [ref=f658e683]: Innago
+                          - generic [ref=f658e686]:
+                            - generic [ref=f658e687]:
+                              - generic [ref=f658e688]: 22.2K
+                              - generic [ref=f658e689]: Volume
+                            - generic [ref=f658e690]:
+                              - generic [ref=f658e691]: +320%
+                              - generic [ref=f658e692]: Growth
+                        - generic [ref=f658e696]:
+                          - generic [ref=f658e697]: Property management software designed to assist small to mid-sized landlords in managing their rental properties efficiently. The software offers features such as tenant screening, lease signing, rent collection, work order management, financial organization, and tenant communication, distinguishing itself by providing a streamlined and user-friendly interface without unnecessary complexities. Innago primarily targets small to mid-sized landlords seeking an effective and straightforward property management solution.
+                          - generic [ref=f658e701]: Track Topic
+                  - link "Proptech 22.2K Volume +187% Growth The application of information technology and platform economics to the real estate industry. It encompasses a wide range of digital tools and technologies used to improve the efficiency, transparency, and overall experience of buying, selling, renting, and managing properties, including online payment and booking systems, property management software, and virtual tours. Proptech primarily benefits real estate professionals, property managers, and consumers looking for streamlined and efficient real estate transactions and operations. Track Topic" [ref=f658e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/proptech
+                    - link "Proptech 22.2K Volume +187% Growth The application of information technology and platform economics to the real estate industry. It encompasses a wide range of digital tools and technologies used to improve the efficiency, transparency, and overall experience of buying, selling, renting, and managing properties, including online payment and booking systems, property management software, and virtual tours. Proptech primarily benefits real estate professionals, property managers, and consumers looking for streamlined and efficient real estate transactions and operations. Track Topic" [ref=f658e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/proptech
+                      - generic [ref=f658e705]:
+                        - generic [ref=f658e706]:
+                          - generic [ref=f658e708]: Proptech
+                          - generic [ref=f658e711]:
+                            - generic [ref=f658e712]:
+                              - generic [ref=f658e713]: 22.2K
+                              - generic [ref=f658e714]: Volume
+                            - generic [ref=f658e715]:
+                              - generic [ref=f658e716]: +187%
+                              - generic [ref=f658e717]: Growth
+                        - generic [ref=f658e721]:
+                          - generic [ref=f658e722]: The application of information technology and platform economics to the real estate industry. It encompasses a wide range of digital tools and technologies used to improve the efficiency, transparency, and overall experience of buying, selling, renting, and managing properties, including online payment and booking systems, property management software, and virtual tours. Proptech primarily benefits real estate professionals, property managers, and consumers looking for streamlined and efficient real estate transactions and operations.
+                          - generic [ref=f658e726]: Track Topic
+                  - link "co-living 22.2K Volume +418% Growth Coliving.com operates a coliving marketplace that helps connect hosts and tenants. The platform charges a commission to hosts when a tenant is successfully placed through it, typically ranging from 5-10% of the lease value depending on its length. Coliving.com is privately held, but the specific details about its registration location are not readily available from the sources reviewed. For further details, checking directly on their official website or contacting their support might be necessary. Track Topic" [ref=f658e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/co-living
+                    - link "co-living 22.2K Volume +418% Growth Coliving.com operates a coliving marketplace that helps connect hosts and tenants. The platform charges a commission to hosts when a tenant is successfully placed through it, typically ranging from 5-10% of the lease value depending on its length. Coliving.com is privately held, but the specific details about its registration location are not readily available from the sources reviewed. For further details, checking directly on their official website or contacting their support might be necessary. Track Topic" [ref=f658e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/co-living
+                      - generic [ref=f658e730]:
+                        - generic [ref=f658e731]:
+                          - generic [ref=f658e733]: co-living
+                          - generic [ref=f658e736]:
+                            - generic [ref=f658e737]:
+                              - generic [ref=f658e738]: 22.2K
+                              - generic [ref=f658e739]: Volume
+                            - generic [ref=f658e740]:
+                              - generic [ref=f658e741]: +418%
+                              - generic [ref=f658e742]: Growth
+                        - generic [ref=f658e746]:
+                          - generic [ref=f658e747]: Coliving.com operates a coliving marketplace that helps connect hosts and tenants. The platform charges a commission to hosts when a tenant is successfully placed through it, typically ranging from 5-10% of the lease value depending on its length. Coliving.com is privately held, but the specific details about its registration location are not readily available from the sources reviewed. For further details, checking directly on their official website or contacting their support might be necessary.
+                          - generic [ref=f658e751]: Track Topic
+                  - link "Amenitiz 18.1K Volume +329% Growth Software company based in Barcelona, Spain, focused on providing technology solutions for hoteliers. The company offers an all-in-one platform that simplifies the processes of attracting guests, managing bookings, and enhancing guest experiences, thereby helping property owners grow and manage their vacation properties efficiently. Amenitiz primarily targets hotel owners and property managers seeking to improve their operational efficiency and profitability through technology. Track Topic" [ref=f658e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/amenitiz
+                    - link "Amenitiz 18.1K Volume +329% Growth Software company based in Barcelona, Spain, focused on providing technology solutions for hoteliers. The company offers an all-in-one platform that simplifies the processes of attracting guests, managing bookings, and enhancing guest experiences, thereby helping property owners grow and manage their vacation properties efficiently. Amenitiz primarily targets hotel owners and property managers seeking to improve their operational efficiency and profitability through technology. Track Topic" [ref=f658e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/amenitiz
+                      - generic [ref=f658e755]:
+                        - generic [ref=f658e756]:
+                          - generic [ref=f658e758]: Amenitiz
+                          - generic [ref=f658e761]:
+                            - generic [ref=f658e762]:
+                              - generic [ref=f658e763]: 18.1K
+                              - generic [ref=f658e764]: Volume
+                            - generic [ref=f658e765]:
+                              - generic [ref=f658e766]: +329%
+                              - generic [ref=f658e767]: Growth
+                        - generic [ref=f658e771]:
+                          - generic [ref=f658e772]: Software company based in Barcelona, Spain, focused on providing technology solutions for hoteliers. The company offers an all-in-one platform that simplifies the processes of attracting guests, managing bookings, and enhancing guest experiences, thereby helping property owners grow and manage their vacation properties efficiently. Amenitiz primarily targets hotel owners and property managers seeking to improve their operational efficiency and profitability through technology.
+                          - generic [ref=f658e776]: Track Topic
+                  - link "DAMAC Properties 18.1K Volume +120% Growth An Emirati property development company based in Dubai, United Arab Emirates, founded in 1982 by Hussain Sajwani. The company specializes in developing luxury properties, including apartments and villas, and is known for its high-end real estate projects. DAMAC Properties primarily targets affluent individuals and investors seeking premium real estate in Dubai and the UAE. Track Topic" [ref=f658e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/damac-properties
+                    - link "DAMAC Properties 18.1K Volume +120% Growth An Emirati property development company based in Dubai, United Arab Emirates, founded in 1982 by Hussain Sajwani. The company specializes in developing luxury properties, including apartments and villas, and is known for its high-end real estate projects. DAMAC Properties primarily targets affluent individuals and investors seeking premium real estate in Dubai and the UAE. Track Topic" [ref=f658e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/damac-properties
+                      - generic [ref=f658e780]:
+                        - generic [ref=f658e781]:
+                          - generic [ref=f658e783]: DAMAC Properties
+                          - generic [ref=f658e786]:
+                            - generic [ref=f658e787]:
+                              - generic [ref=f658e788]: 18.1K
+                              - generic [ref=f658e789]: Volume
+                            - generic [ref=f658e790]:
+                              - generic [ref=f658e791]: +120%
+                              - generic [ref=f658e792]: Growth
+                        - generic [ref=f658e796]:
+                          - generic [ref=f658e797]: An Emirati property development company based in Dubai, United Arab Emirates, founded in 1982 by Hussain Sajwani. The company specializes in developing luxury properties, including apartments and villas, and is known for its high-end real estate projects. DAMAC Properties primarily targets affluent individuals and investors seeking premium real estate in Dubai and the UAE.
+                          - generic [ref=f658e801]: Track Topic
+                  - link "Figure lending 18.1K Volume +613% Growth Financial technology company offering various lending products, including home equity lines of credit (HELOCs), mortgage refinancing, and personal loans. It operates primarily online, utilizing advanced technology and data analytics to streamline the application process and provide efficient, transparent services. The company's services are targeted at homeowners and individuals seeking accessible and efficient lending solutions. Track Topic" [ref=f658e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/figure-lending
+                    - link "Figure lending 18.1K Volume +613% Growth Financial technology company offering various lending products, including home equity lines of credit (HELOCs), mortgage refinancing, and personal loans. It operates primarily online, utilizing advanced technology and data analytics to streamline the application process and provide efficient, transparent services. The company's services are targeted at homeowners and individuals seeking accessible and efficient lending solutions. Track Topic" [ref=f658e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/figure-lending
+                      - generic [ref=f658e805]:
+                        - generic [ref=f658e806]:
+                          - generic [ref=f658e808]: Figure lending
+                          - generic [ref=f658e811]:
+                            - generic [ref=f658e812]:
+                              - generic [ref=f658e813]: 18.1K
+                              - generic [ref=f658e814]: Volume
+                            - generic [ref=f658e815]:
+                              - generic [ref=f658e816]: +613%
+                              - generic [ref=f658e817]: Growth
+                        - generic [ref=f658e821]:
+                          - generic [ref=f658e822]: Financial technology company offering various lending products, including home equity lines of credit (HELOCs), mortgage refinancing, and personal loans. It operates primarily online, utilizing advanced technology and data analytics to streamline the application process and provide efficient, transparent services. The company's services are targeted at homeowners and individuals seeking accessible and efficient lending solutions.
+                          - generic [ref=f658e826]: Track Topic
+                  - link "Greenix 18.1K Volume +75% Growth Residential pest control services provider based in Utah, US, founded in 2011 by Brent Draper and Matthew Flanders. Greenix Pest Control differentiates itself by offering eco-friendly and comprehensive pest management solutions, focusing on the safety and well-being of its clients and the environment. The primary target demographic includes homeowners seeking reliable and environmentally conscious pest control services. Track Topic" [ref=f658e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/greenix
+                    - link "Greenix 18.1K Volume +75% Growth Residential pest control services provider based in Utah, US, founded in 2011 by Brent Draper and Matthew Flanders. Greenix Pest Control differentiates itself by offering eco-friendly and comprehensive pest management solutions, focusing on the safety and well-being of its clients and the environment. The primary target demographic includes homeowners seeking reliable and environmentally conscious pest control services. Track Topic" [ref=f658e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/greenix
+                      - generic [ref=f658e830]:
+                        - generic [ref=f658e831]:
+                          - generic [ref=f658e833]: Greenix
+                          - generic [ref=f658e836]:
+                            - generic [ref=f658e837]:
+                              - generic [ref=f658e838]: 18.1K
+                              - generic [ref=f658e839]: Volume
+                            - generic [ref=f658e840]:
+                              - generic [ref=f658e841]: +75%
+                              - generic [ref=f658e842]: Growth
+                        - generic [ref=f658e846]:
+                          - generic [ref=f658e847]: Residential pest control services provider based in Utah, US, founded in 2011 by Brent Draper and Matthew Flanders. Greenix Pest Control differentiates itself by offering eco-friendly and comprehensive pest management solutions, focusing on the safety and well-being of its clients and the environment. The primary target demographic includes homeowners seeking reliable and environmentally conscious pest control services.
+                          - generic [ref=f658e851]: Track Topic
+                  - link "OwnerRez 18.1K Volume +325% Growth Software platform designed for property managers to handle booking and maintenance management, payment scheduling and collection, and generate insightful reports. It allows property managers to manage all their properties through a single dashboard, offering features like automated communication, channel management, and integration with various listing sites. OwnerRez is primarily targeted at property managers and vacation rental owners seeking a comprehensive solution to streamline their operations and improve efficiency. Track Topic" [ref=f658e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ownerrez
+                    - link "OwnerRez 18.1K Volume +325% Growth Software platform designed for property managers to handle booking and maintenance management, payment scheduling and collection, and generate insightful reports. It allows property managers to manage all their properties through a single dashboard, offering features like automated communication, channel management, and integration with various listing sites. OwnerRez is primarily targeted at property managers and vacation rental owners seeking a comprehensive solution to streamline their operations and improve efficiency. Track Topic" [ref=f658e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ownerrez
+                      - generic [ref=f658e855]:
+                        - generic [ref=f658e856]:
+                          - generic [ref=f658e858]: OwnerRez
+                          - generic [ref=f658e861]:
+                            - generic [ref=f658e862]:
+                              - generic [ref=f658e863]: 18.1K
+                              - generic [ref=f658e864]: Volume
+                            - generic [ref=f658e865]:
+                              - generic [ref=f658e866]: +325%
+                              - generic [ref=f658e867]: Growth
+                        - generic [ref=f658e871]:
+                          - generic [ref=f658e872]: Software platform designed for property managers to handle booking and maintenance management, payment scheduling and collection, and generate insightful reports. It allows property managers to manage all their properties through a single dashboard, offering features like automated communication, channel management, and integration with various listing sites. OwnerRez is primarily targeted at property managers and vacation rental owners seeking a comprehensive solution to streamline their operations and improve efficiency.
+                          - generic [ref=f658e876]: Track Topic
+                  - link "Rentredi 18.1K Volume +438% Growth All-in-one property management software designed for landlords, offering a mobile app with features for managing properties, motivating on-time rental payments, and providing credit boosting options for tenants. Rentredi differentiates itself by integrating multiple functionalities into a single platform, simplifying the property management process for landlords. The software primarily targets landlords and property managers seeking efficient and comprehensive tools to streamline their property management tasks. Track Topic" [ref=f658e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rentredi
+                    - link "Rentredi 18.1K Volume +438% Growth All-in-one property management software designed for landlords, offering a mobile app with features for managing properties, motivating on-time rental payments, and providing credit boosting options for tenants. Rentredi differentiates itself by integrating multiple functionalities into a single platform, simplifying the property management process for landlords. The software primarily targets landlords and property managers seeking efficient and comprehensive tools to streamline their property management tasks. Track Topic" [ref=f658e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rentredi
+                      - generic [ref=f658e880]:
+                        - generic [ref=f658e881]:
+                          - generic [ref=f658e883]: Rentredi
+                          - generic [ref=f658e886]:
+                            - generic [ref=f658e887]:
+                              - generic [ref=f658e888]: 18.1K
+                              - generic [ref=f658e889]: Volume
+                            - generic [ref=f658e890]:
+                              - generic [ref=f658e891]: +438%
+                              - generic [ref=f658e892]: Growth
+                        - generic [ref=f658e896]:
+                          - generic [ref=f658e897]: All-in-one property management software designed for landlords, offering a mobile app with features for managing properties, motivating on-time rental payments, and providing credit boosting options for tenants. Rentredi differentiates itself by integrating multiple functionalities into a single platform, simplifying the property management process for landlords. The software primarily targets landlords and property managers seeking efficient and comprehensive tools to streamline their property management tasks.
+                          - generic [ref=f658e901]: Track Topic
+                  - link "Truework 18.1K Volume +241% Growth Software company that offers a platform for verifying income and employment for applicants, aiding in faster loan closures. Truework differentiates itself by providing transparency and control over the sharing of sensitive employee data, with access to over 35 million U.S. employees. The platform is primarily targeted at financial institutions and employers seeking secure and efficient verification processes. Track Topic" [ref=f658e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/truework
+                    - link "Truework 18.1K Volume +241% Growth Software company that offers a platform for verifying income and employment for applicants, aiding in faster loan closures. Truework differentiates itself by providing transparency and control over the sharing of sensitive employee data, with access to over 35 million U.S. employees. The platform is primarily targeted at financial institutions and employers seeking secure and efficient verification processes. Track Topic" [ref=f658e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/truework
+                      - generic [ref=f658e905]:
+                        - generic [ref=f658e906]:
+                          - generic [ref=f658e908]: Truework
+                          - generic [ref=f658e911]:
+                            - generic [ref=f658e912]:
+                              - generic [ref=f658e913]: 18.1K
+                              - generic [ref=f658e914]: Volume
+                            - generic [ref=f658e915]:
+                              - generic [ref=f658e916]: +241%
+                              - generic [ref=f658e917]: Growth
+                        - generic [ref=f658e921]:
+                          - generic [ref=f658e922]: Software company that offers a platform for verifying income and employment for applicants, aiding in faster loan closures. Truework differentiates itself by providing transparency and control over the sharing of sensitive employee data, with access to over 35 million U.S. employees. The platform is primarily targeted at financial institutions and employers seeking secure and efficient verification processes.
+                          - generic [ref=f658e926]: Track Topic
+                  - link "Dealcloud 14.8K Volume +132% Growth Comprehensive deal and relationship management platform designed to capture, unify, and apply the collective intelligence that flows through a firm. It offers features such as deal management, relationship management, pipeline tracking, and data analytics, helping firms streamline their workflows, improve collaboration, and make data-driven decisions. DealCloud is primarily used by financial services firms, including investment banks, private equity firms, and other capital markets participants. Track Topic" [ref=f658e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dealcloud
+                    - link "Dealcloud 14.8K Volume +132% Growth Comprehensive deal and relationship management platform designed to capture, unify, and apply the collective intelligence that flows through a firm. It offers features such as deal management, relationship management, pipeline tracking, and data analytics, helping firms streamline their workflows, improve collaboration, and make data-driven decisions. DealCloud is primarily used by financial services firms, including investment banks, private equity firms, and other capital markets participants. Track Topic" [ref=f658e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dealcloud
+                      - generic [ref=f658e930]:
+                        - generic [ref=f658e931]:
+                          - generic [ref=f658e933]: Dealcloud
+                          - generic [ref=f658e936]:
+                            - generic [ref=f658e937]:
+                              - generic [ref=f658e938]: 14.8K
+                              - generic [ref=f658e939]: Volume
+                            - generic [ref=f658e940]:
+                              - generic [ref=f658e941]: +132%
+                              - generic [ref=f658e942]: Growth
+                        - generic [ref=f658e946]:
+                          - generic [ref=f658e947]: Comprehensive deal and relationship management platform designed to capture, unify, and apply the collective intelligence that flows through a firm. It offers features such as deal management, relationship management, pipeline tracking, and data analytics, helping firms streamline their workflows, improve collaboration, and make data-driven decisions. DealCloud is primarily used by financial services firms, including investment banks, private equity firms, and other capital markets participants.
+                          - generic [ref=f658e951]: Track Topic
+                  - link "Huspy 14.8K Volume +1417% Growth Proptech company that simplifies the home financing process by offering an easy-to-use platform for obtaining mortgages. Huspy differentiates itself by reimagining the home buying process to make it more celebratory and buyer-friendly, focusing on user experience and efficiency. The platform primarily targets homebuyers looking for a streamlined and stress-free mortgage application process. Track Topic" [ref=f658e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/huspy
+                    - link "Huspy 14.8K Volume +1417% Growth Proptech company that simplifies the home financing process by offering an easy-to-use platform for obtaining mortgages. Huspy differentiates itself by reimagining the home buying process to make it more celebratory and buyer-friendly, focusing on user experience and efficiency. The platform primarily targets homebuyers looking for a streamlined and stress-free mortgage application process. Track Topic" [ref=f658e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/huspy
+                      - generic [ref=f658e955]:
+                        - generic [ref=f658e956]:
+                          - generic [ref=f658e958]: Huspy
+                          - generic [ref=f658e961]:
+                            - generic [ref=f658e962]:
+                              - generic [ref=f658e963]: 14.8K
+                              - generic [ref=f658e964]: Volume
+                            - generic [ref=f658e965]:
+                              - generic [ref=f658e966]: +1417%
+                              - generic [ref=f658e967]: Growth
+                        - generic [ref=f658e971]:
+                          - generic [ref=f658e972]: Proptech company that simplifies the home financing process by offering an easy-to-use platform for obtaining mortgages. Huspy differentiates itself by reimagining the home buying process to make it more celebratory and buyer-friendly, focusing on user experience and efficiency. The platform primarily targets homebuyers looking for a streamlined and stress-free mortgage application process.
+                          - generic [ref=f658e976]: Track Topic
+                  - link "Habyt 12.1K Volume +638% Growth Flexible housing solution offering private and shared apartments in over 25 cities globally. Habyt differentiates itself by providing fully furnished, ready-to-move-in living spaces with flexible lease terms, catering to the needs of modern urban dwellers. It primarily targets young professionals, digital nomads, and expatriates seeking convenient and flexible living arrangements. Track Topic" [ref=f658e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/habyt
+                    - link "Habyt 12.1K Volume +638% Growth Flexible housing solution offering private and shared apartments in over 25 cities globally. Habyt differentiates itself by providing fully furnished, ready-to-move-in living spaces with flexible lease terms, catering to the needs of modern urban dwellers. It primarily targets young professionals, digital nomads, and expatriates seeking convenient and flexible living arrangements. Track Topic" [ref=f658e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/habyt
+                      - generic [ref=f658e980]:
+                        - generic [ref=f658e981]:
+                          - generic [ref=f658e983]: Habyt
+                          - generic [ref=f658e986]:
+                            - generic [ref=f658e987]:
+                              - generic [ref=f658e988]: 12.1K
+                              - generic [ref=f658e989]: Volume
+                            - generic [ref=f658e990]:
+                              - generic [ref=f658e991]: +638%
+                              - generic [ref=f658e992]: Growth
+                        - generic [ref=f658e996]:
+                          - generic [ref=f658e997]: Flexible housing solution offering private and shared apartments in over 25 cities globally. Habyt differentiates itself by providing fully furnished, ready-to-move-in living spaces with flexible lease terms, catering to the needs of modern urban dwellers. It primarily targets young professionals, digital nomads, and expatriates seeking convenient and flexible living arrangements.
+                          - generic [ref=f658e1001]: Track Topic
+                - generic [ref=f658e1003]:
+                  - generic [ref=f658e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f658e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/real-estate-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link [ref=f658e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/real-estate-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f658e1007]
+              - contentinfo [ref=f658e1009]:
+                - paragraph [ref=f658e1010]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f657e39]:
+          - list "유용한 링크" [ref=f657e41]:
+            - listitem [ref=f657e42]:
+              - link "쿠키 설정" [ref=f657e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f657e44]:
+              - link "법률 정보" [ref=f657e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f657e46]:
+              - link "문의하기" [ref=f657e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f657e48] [cursor=pointer]
+        - contentinfo [ref=f657e53]:
+          - generic [ref=f657e54]:
+            - generic [ref=f657e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f657e56]
+              - paragraph [ref=f657e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f657e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f657e59]:
+              - generic [ref=f657e60]:
+                - paragraph [ref=f657e61]: Semrush
+                - list [ref=f657e62]:
+                  - listitem [ref=f657e63]:
+                    - link "Semrush One" [ref=f657e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f657e65]:
+                    - link "기능" [ref=f657e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f657e67]:
+                    - link "가격" [ref=f657e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f657e69]:
+                    - link "Semrush 비교" [ref=f657e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f657e71]:
+                    - link "성공사례" [ref=f657e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f657e73]:
+                    - link "통계 자료 및 수치" [ref=f657e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f657e75]:
+                    - link "제휴 프로그램" [ref=f657e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f657e77]:
+                - paragraph [ref=f657e78]: 추가 도구
+                - list [ref=f657e79]:
+                  - listitem [ref=f657e80]:
+                    - link "엔터프라이즈 SEO" [ref=f657e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f657e82]:
+                    - link "엔터프라이즈 AIO" [ref=f657e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f657e84]:
+                    - link "엔터프라이즈 SI" [ref=f657e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f657e86]:
+                    - link "Insights24" [ref=f657e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f657e88]:
+                    - link "Mfour" [ref=f657e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f657e90]:
+                    - link "App Center" [ref=f657e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f657e92]:
+                    - link "상위 웹사이트" [ref=f657e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f657e94]:
+                    - link "무료 도구" [ref=f657e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f657e96]:
+                    - link "Sensor" [ref=f657e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f657e98]:
+                - paragraph [ref=f657e99]: 회사
+                - list [ref=f657e100]:
+                  - listitem [ref=f657e101]:
+                    - link "회사 정보" [ref=f657e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f657e103]:
+                    - link "뉴스" [ref=f657e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f657e105]:
+                    - link "지원 가능 직무" [ref=f657e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f657e107]:
+                    - link "파트너" [ref=f657e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f657e109]:
+                    - link "Semrush Select" [ref=f657e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f657e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f657e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f657e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f657e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f657e115]:
+                    - link "문의하기" [ref=f657e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f657e117]:
+                - generic [ref=f657e118]:
+                  - paragraph [ref=f657e119]: 지원
+                  - list [ref=f657e120]:
+                    - listitem [ref=f657e121]:
+                      - link "지식 베이스" [ref=f657e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f657e123]:
+                      - link "아카데미" [ref=f657e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f657e125]:
+                      - link "Semrush API" [ref=f657e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f657e127]:
+                  - paragraph [ref=f657e128]: 업계 뉴스
+                  - list [ref=f657e129]:
+                    - listitem [ref=f657e130]:
+                      - link "Semrush 블로그" [ref=f657e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f657e132]:
+                      - link "웨비나" [ref=f657e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f657e134]:
+                      - link "앰배서더 프로그램" [ref=f657e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f657e136]:
+              - list [ref=f657e137]:
+                - listitem [ref=f657e138]:
+                  - link "Semrush linkedin" [ref=f657e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f657e140]:
+                  - link "Semrush instagram" [ref=f657e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f657e142]:
+                  - link "Semrush tiktok" [ref=f657e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f657e144]:
+                  - link "Semrush youtube" [ref=f657e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f657e146]:
+                  - link "Semrush facebook" [ref=f657e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f657e148]:
+                  - link "Semrush twitter" [ref=f657e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f657e150]:
+                - link "Adobe" [ref=f657e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f657e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f657e154]:
+              - listitem [ref=f657e155]:
+                - link "개인정보처리방침" [ref=f657e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f657e157]:
+                - link "서비스 약관" [ref=f657e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f657e159]:
+                - link "쿠키 설정" [ref=f657e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f657e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f657e164]:
+    
+  - button "Open Intercom Messenger" [ref=f657e165] [cursor=pointer]:
+    - img [ref=f657e167]
+    - generic:
+      - img

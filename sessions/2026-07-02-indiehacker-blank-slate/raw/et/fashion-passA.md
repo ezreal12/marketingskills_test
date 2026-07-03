@@ -1,0 +1,813 @@
+- generic [active] [ref=f187e1]:
+  - generic [ref=f187e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f187e4]
+    - generic [ref=f187e5]:
+      - main [ref=f187e6]:
+        - generic [ref=f187e8]:
+          - generic [ref=f187e10]:
+            - generic [ref=f187e11]:
+              - link "Go to Semrush home" [ref=f187e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f187e13]
+              - navigation [ref=f187e15]:
+                - link "My apps" [ref=f187e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f187e18]: My apps
+                - link "Store" [ref=f187e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f187e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f187e22]:
+              - link "Exploding Topics" [ref=f187e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f187e25]: Exploding Topics
+            - generic [ref=f187e26]:
+              - link "User manual" [ref=f187e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f187e28]:
+                  - img
+                  - generic [ref=f187e29]: User manual
+              - button "Send feedback" [ref=f187e30] [cursor=pointer]:
+                - generic [ref=f187e31]:
+                  - img
+                  - generic [ref=f187e32]: Send feedback
+              - button "Open the app settings menu" [ref=f187e33] [cursor=pointer]:
+                - img [ref=f187e35]
+          - iframe [ref=f187e38]:
+            - generic [ref=f188e81]:
+              - generic [ref=f188e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f188e83]:
+                  - link [ref=f188e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f188e85]
+                  - link "Dashboard" [ref=f188e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f188e105]
+                    - generic [ref=f188e109]: Dashboard
+                  - link "Trend Tracking" [ref=f188e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f188e112]
+                    - generic [ref=f188e120]: Trend Tracking
+                  - link "Trends Database" [ref=f188e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f188e123]
+                    - generic [ref=f188e128]: Trends Database
+                    - img [ref=f188e129]
+                  - link "TikTok Insights BETA" [ref=f188e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f188e133]
+                    - generic [ref=f188e137]: TikTok Insights
+                    - generic [ref=f188e138]: BETA
+                  - link "Trend Analysis" [ref=f188e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f188e141]
+                    - generic [ref=f188e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f188e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f188e148]
+                    - generic [ref=f188e151]: Trending Startups
+                  - link "Trending Products" [ref=f188e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f188e154]
+                    - generic [ref=f188e161]: Trending Products
+                  - link "Meta Trends" [ref=f188e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f188e164]
+                    - generic [ref=f188e168]: Meta Trends
+                  - link "Reports Library" [ref=f188e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f188e171]
+                    - generic [ref=f188e178]: Reports Library
+                  - link "API Access" [ref=f188e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f188e181]
+                    - generic [ref=f188e185]: API Access
+              - generic [ref=f188e186]:
+                - generic [ref=f188e187]:
+                  - link "Database" [ref=f188e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f188e189]: /
+                  - generic [ref=f188e190]: Fashion
+                - generic [ref=f188e191]:
+                  - generic [ref=f188e192]: Fashion Topics
+                  - button "Export Trend Data to CSV" [ref=f188e194] [cursor=pointer]:
+                    - img [ref=f188e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f188e199]:
+                  - generic [ref=f188e200]:
+                    - generic [ref=f188e201]: Sort By
+                    - generic [ref=f188e206] [cursor=pointer]:
+                      - generic [ref=f188e207]: Highest Volume
+                      - img [ref=f188e208]
+                  - generic [ref=f188e210]:
+                    - generic [ref=f188e211]: Timeframe
+                    - generic [ref=f188e216] [cursor=pointer]:
+                      - generic [ref=f188e217]: 5 years
+                      - img [ref=f188e218]
+                  - generic [ref=f188e220]:
+                    - generic [ref=f188e221]: Growth
+                    - generic [ref=f188e226] [cursor=pointer]:
+                      - generic [ref=f188e227]: exploding
+                      - img [ref=f188e228]
+                  - generic [ref=f188e230]:
+                    - generic [ref=f188e231]: Type
+                    - generic [ref=f188e236] [cursor=pointer]:
+                      - generic [ref=f188e237]: brands
+                      - img [ref=f188e238]
+                  - generic [ref=f188e240]:
+                    - generic [ref=f188e241]: Volatility
+                    - generic [ref=f188e246] [cursor=pointer]:
+                      - generic [ref=f188e247]: Volatile + Stable
+                      - img [ref=f188e248]
+                - generic [ref=f188e251]:
+                  - link "Stitched 4.09M Volume +109% Growth Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives. Track Topic" [ref=f188e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stitched
+                    - link "Stitched 4.09M Volume +109% Growth Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives. Track Topic" [ref=f188e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stitched
+                      - generic [ref=f188e255]:
+                        - generic [ref=f188e256]:
+                          - generic [ref=f188e258]: Stitched
+                          - generic [ref=f188e261]:
+                            - generic [ref=f188e262]:
+                              - generic [ref=f188e263]: 4.09M
+                              - generic [ref=f188e264]: Volume
+                            - generic [ref=f188e265]:
+                              - generic [ref=f188e266]: +109%
+                              - generic [ref=f188e267]: Growth
+                        - generic [ref=f188e271]:
+                          - generic [ref=f188e272]: Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives.
+                          - generic [ref=f188e276]: Track Topic
+                  - link "Onitsuka Tiger 3.35M Volume +538% Growth Japanese sports fashion brand established in 1949 by Kihachiro Onitsuka, known for its stylish and functional sports shoes. The brand differentiates itself through its blend of traditional craftsmanship and modern design, offering a unique aesthetic that appeals to both athletes and fashion enthusiasts. Onitsuka Tiger primarily targets individuals who value high-quality, fashionable sportswear and footwear. Track Topic" [ref=f188e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/onitsuka-tiger
+                    - link "Onitsuka Tiger 3.35M Volume +538% Growth Japanese sports fashion brand established in 1949 by Kihachiro Onitsuka, known for its stylish and functional sports shoes. The brand differentiates itself through its blend of traditional craftsmanship and modern design, offering a unique aesthetic that appeals to both athletes and fashion enthusiasts. Onitsuka Tiger primarily targets individuals who value high-quality, fashionable sportswear and footwear. Track Topic" [ref=f188e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/onitsuka-tiger
+                      - generic [ref=f188e280]:
+                        - generic [ref=f188e281]:
+                          - generic [ref=f188e283]: Onitsuka Tiger
+                          - generic [ref=f188e286]:
+                            - generic [ref=f188e287]:
+                              - generic [ref=f188e288]: 3.35M
+                              - generic [ref=f188e289]: Volume
+                            - generic [ref=f188e290]:
+                              - generic [ref=f188e291]: +538%
+                              - generic [ref=f188e292]: Growth
+                        - generic [ref=f188e296]:
+                          - generic [ref=f188e297]: Japanese sports fashion brand established in 1949 by Kihachiro Onitsuka, known for its stylish and functional sports shoes. The brand differentiates itself through its blend of traditional craftsmanship and modern design, offering a unique aesthetic that appeals to both athletes and fashion enthusiasts. Onitsuka Tiger primarily targets individuals who value high-quality, fashionable sportswear and footwear.
+                          - generic [ref=f188e301]: Track Topic
+                  - link "Hoka 2.74M Volume +235% Growth Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes. Track Topic" [ref=f188e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hoka-1
+                    - link "Hoka 2.74M Volume +235% Growth Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes. Track Topic" [ref=f188e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hoka-1
+                      - generic [ref=f188e305]:
+                        - generic [ref=f188e306]:
+                          - generic [ref=f188e308]: Hoka
+                          - generic [ref=f188e311]:
+                            - generic [ref=f188e312]:
+                              - generic [ref=f188e313]: 2.74M
+                              - generic [ref=f188e314]: Volume
+                            - generic [ref=f188e315]:
+                              - generic [ref=f188e316]: +235%
+                              - generic [ref=f188e317]: Growth
+                        - generic [ref=f188e321]:
+                          - generic [ref=f188e322]: Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes.
+                          - generic [ref=f188e326]: Track Topic
+                  - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f188e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                    - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f188e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                      - generic [ref=f188e330]:
+                        - generic [ref=f188e331]:
+                          - generic [ref=f188e333]: Edikted
+                          - generic [ref=f188e336]:
+                            - generic [ref=f188e337]:
+                              - generic [ref=f188e338]: 1.5M
+                              - generic [ref=f188e339]: Volume
+                            - generic [ref=f188e340]:
+                              - generic [ref=f188e341]: +1467%
+                              - generic [ref=f188e342]: Growth
+                        - generic [ref=f188e346]:
+                          - generic [ref=f188e347]: Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok.
+                          - generic [ref=f188e351]: Track Topic
+                  - link "White fox 1.5M Volume +200% Growth A small species of fox native to the Arctic regions of the Northern Hemisphere, known for its adaptability to extreme cold. The Arctic fox has a stable population and is classified as 'Least Concern' in terms of conservation status, with a diet that includes birds, lemmings, and squirrels. It is primarily of interest to wildlife enthusiasts, researchers, and conservationists due to its unique adaptations and role in the Arctic ecosystem. Track Topic" [ref=f188e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/white-fox
+                    - link "White fox 1.5M Volume +200% Growth A small species of fox native to the Arctic regions of the Northern Hemisphere, known for its adaptability to extreme cold. The Arctic fox has a stable population and is classified as 'Least Concern' in terms of conservation status, with a diet that includes birds, lemmings, and squirrels. It is primarily of interest to wildlife enthusiasts, researchers, and conservationists due to its unique adaptations and role in the Arctic ecosystem. Track Topic" [ref=f188e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/white-fox
+                      - generic [ref=f188e355]:
+                        - generic [ref=f188e356]:
+                          - generic [ref=f188e358]: White fox
+                          - generic [ref=f188e361]:
+                            - generic [ref=f188e362]:
+                              - generic [ref=f188e363]: 1.5M
+                              - generic [ref=f188e364]: Volume
+                            - generic [ref=f188e365]:
+                              - generic [ref=f188e366]: +200%
+                              - generic [ref=f188e367]: Growth
+                        - generic [ref=f188e371]:
+                          - generic [ref=f188e372]: A small species of fox native to the Arctic regions of the Northern Hemisphere, known for its adaptability to extreme cold. The Arctic fox has a stable population and is classified as 'Least Concern' in terms of conservation status, with a diet that includes birds, lemmings, and squirrels. It is primarily of interest to wildlife enthusiasts, researchers, and conservationists due to its unique adaptations and role in the Arctic ecosystem.
+                          - generic [ref=f188e376]: Track Topic
+                  - link "Atolea 1.22M Volume +2800% Growth Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions. Track Topic" [ref=f188e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/atolea-JCAwQE5z
+                    - link "Atolea 1.22M Volume +2800% Growth Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions. Track Topic" [ref=f188e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/atolea-JCAwQE5z
+                      - generic [ref=f188e380]:
+                        - generic [ref=f188e381]:
+                          - generic [ref=f188e383]: Atolea
+                          - generic [ref=f188e386]:
+                            - generic [ref=f188e387]:
+                              - generic [ref=f188e388]: 1.22M
+                              - generic [ref=f188e389]: Volume
+                            - generic [ref=f188e390]:
+                              - generic [ref=f188e391]: +2800%
+                              - generic [ref=f188e392]: Growth
+                        - generic [ref=f188e396]:
+                          - generic [ref=f188e397]: Atolea is a brand specializing in waterproof and ocean-inspired jewelry, designed to withstand exposure to water while maintaining its aesthetic appeal. The brand differentiates itself by offering jewelry that retains its color and durability over time, making it suitable for active lifestyles and water-related activities. Atolea's products are primarily targeted at individuals who appreciate ocean-themed designs and require durable accessories that can endure various environmental conditions.
+                          - generic [ref=f188e401]: Track Topic
+                  - link "Alohas 673K Volume +220% Growth Fashion brand established in 2015 in Hawaii, recognized for its distinctive espadrilles, a traditional Spanish summer shoe. Alohas differentiates itself by combining sustainable practices with innovative designs, offering a range of footwear that is both stylish and eco-friendly. The brand primarily targets fashion-conscious consumers who value sustainability and unique, high-quality footwear. Track Topic" [ref=f188e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/alohas
+                    - link "Alohas 673K Volume +220% Growth Fashion brand established in 2015 in Hawaii, recognized for its distinctive espadrilles, a traditional Spanish summer shoe. Alohas differentiates itself by combining sustainable practices with innovative designs, offering a range of footwear that is both stylish and eco-friendly. The brand primarily targets fashion-conscious consumers who value sustainability and unique, high-quality footwear. Track Topic" [ref=f188e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/alohas
+                      - generic [ref=f188e405]:
+                        - generic [ref=f188e406]:
+                          - generic [ref=f188e408]: Alohas
+                          - generic [ref=f188e411]:
+                            - generic [ref=f188e412]:
+                              - generic [ref=f188e413]: 673K
+                              - generic [ref=f188e414]: Volume
+                            - generic [ref=f188e415]:
+                              - generic [ref=f188e416]: +220%
+                              - generic [ref=f188e417]: Growth
+                        - generic [ref=f188e421]:
+                          - generic [ref=f188e422]: Fashion brand established in 2015 in Hawaii, recognized for its distinctive espadrilles, a traditional Spanish summer shoe. Alohas differentiates itself by combining sustainable practices with innovative designs, offering a range of footwear that is both stylish and eco-friendly. The brand primarily targets fashion-conscious consumers who value sustainability and unique, high-quality footwear.
+                          - generic [ref=f188e426]: Track Topic
+                  - link "Suitsupply 673K Volume +131% Growth Dutch men's suit and fashion brand founded in 2000 by Fokke de Jong in Amsterdam. The company is vertically integrated, controlling its supply chain from production to retail, and sources fabrics from renowned Italian mills such as Vitale Barberis Canonico and Reda. Suitsupply primarily targets fashion-conscious men seeking high-quality, stylish suits with a strong international presence. Track Topic" [ref=f188e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/suitsupply
+                    - link "Suitsupply 673K Volume +131% Growth Dutch men's suit and fashion brand founded in 2000 by Fokke de Jong in Amsterdam. The company is vertically integrated, controlling its supply chain from production to retail, and sources fabrics from renowned Italian mills such as Vitale Barberis Canonico and Reda. Suitsupply primarily targets fashion-conscious men seeking high-quality, stylish suits with a strong international presence. Track Topic" [ref=f188e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/suitsupply
+                      - generic [ref=f188e430]:
+                        - generic [ref=f188e431]:
+                          - generic [ref=f188e433]: Suitsupply
+                          - generic [ref=f188e436]:
+                            - generic [ref=f188e437]:
+                              - generic [ref=f188e438]: 673K
+                              - generic [ref=f188e439]: Volume
+                            - generic [ref=f188e440]:
+                              - generic [ref=f188e441]: +131%
+                              - generic [ref=f188e442]: Growth
+                        - generic [ref=f188e446]:
+                          - generic [ref=f188e447]: Dutch men's suit and fashion brand founded in 2000 by Fokke de Jong in Amsterdam. The company is vertically integrated, controlling its supply chain from production to retail, and sources fabrics from renowned Italian mills such as Vitale Barberis Canonico and Reda. Suitsupply primarily targets fashion-conscious men seeking high-quality, stylish suits with a strong international presence.
+                          - generic [ref=f188e451]: Track Topic
+                  - link "Nuuly 550K Volume +1775% Growth Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly. Track Topic" [ref=f188e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nuuly
+                    - link "Nuuly 550K Volume +1775% Growth Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly. Track Topic" [ref=f188e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nuuly
+                      - generic [ref=f188e455]:
+                        - generic [ref=f188e456]:
+                          - generic [ref=f188e458]: Nuuly
+                          - generic [ref=f188e461]:
+                            - generic [ref=f188e462]:
+                              - generic [ref=f188e463]: 550K
+                              - generic [ref=f188e464]: Volume
+                            - generic [ref=f188e465]:
+                              - generic [ref=f188e466]: +1775%
+                              - generic [ref=f188e467]: Growth
+                        - generic [ref=f188e471]:
+                          - generic [ref=f188e472]: Clothing rental service offering a subscription model for $98 per month, plus applicable taxes. Subscribers can select any six items to rent each month, with benefits including free and fast shipping, returns, and laundry services, along with the option to purchase items at a discounted price. This service is targeted at fashion-conscious individuals looking for a flexible and cost-effective way to refresh their wardrobe regularly.
+                          - generic [ref=f188e476]: Track Topic
+                  - link "Tecovas 550K Volume +253% Growth American retailer specializing in cowboy boots and Western-style apparel, founded by Paul Hedrick. Tecovas differentiates itself by operating as a direct-to-consumer business, offering high-quality products at more accessible prices compared to traditional retailers. The brand primarily targets individuals interested in Western fashion and those seeking premium leather goods. Track Topic" [ref=f188e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tecovas-1
+                    - link "Tecovas 550K Volume +253% Growth American retailer specializing in cowboy boots and Western-style apparel, founded by Paul Hedrick. Tecovas differentiates itself by operating as a direct-to-consumer business, offering high-quality products at more accessible prices compared to traditional retailers. The brand primarily targets individuals interested in Western fashion and those seeking premium leather goods. Track Topic" [ref=f188e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tecovas-1
+                      - generic [ref=f188e480]:
+                        - generic [ref=f188e481]:
+                          - generic [ref=f188e483]: Tecovas
+                          - generic [ref=f188e486]:
+                            - generic [ref=f188e487]:
+                              - generic [ref=f188e488]: 550K
+                              - generic [ref=f188e489]: Volume
+                            - generic [ref=f188e490]:
+                              - generic [ref=f188e491]: +253%
+                              - generic [ref=f188e492]: Growth
+                        - generic [ref=f188e496]:
+                          - generic [ref=f188e497]: American retailer specializing in cowboy boots and Western-style apparel, founded by Paul Hedrick. Tecovas differentiates itself by operating as a direct-to-consumer business, offering high-quality products at more accessible prices compared to traditional retailers. The brand primarily targets individuals interested in Western fashion and those seeking premium leather goods.
+                          - generic [ref=f188e501]: Track Topic
+                  - link "Tala 450K Volume +48% Growth Mobile technology and data science company providing accessible financial services. It offers a credit scoring and reporting platform that enables users to apply for a loan and receive a decision quickly, differentiating itself with its use of alternative data to assess creditworthiness. Tala primarily targets underserved populations in emerging markets who lack access to traditional banking services. Track Topic" [ref=f188e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tala
+                    - link "Tala 450K Volume +48% Growth Mobile technology and data science company providing accessible financial services. It offers a credit scoring and reporting platform that enables users to apply for a loan and receive a decision quickly, differentiating itself with its use of alternative data to assess creditworthiness. Tala primarily targets underserved populations in emerging markets who lack access to traditional banking services. Track Topic" [ref=f188e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tala
+                      - generic [ref=f188e505]:
+                        - generic [ref=f188e506]:
+                          - generic [ref=f188e508]: Tala
+                          - generic [ref=f188e511]:
+                            - generic [ref=f188e512]:
+                              - generic [ref=f188e513]: 450K
+                              - generic [ref=f188e514]: Volume
+                            - generic [ref=f188e515]:
+                              - generic [ref=f188e516]: +48%
+                              - generic [ref=f188e517]: Growth
+                        - generic [ref=f188e521]:
+                          - generic [ref=f188e522]: Mobile technology and data science company providing accessible financial services. It offers a credit scoring and reporting platform that enables users to apply for a loan and receive a decision quickly, differentiating itself with its use of alternative data to assess creditworthiness. Tala primarily targets underserved populations in emerging markets who lack access to traditional banking services.
+                          - generic [ref=f188e526]: Track Topic
+                  - link "Vivobarefoot 450K Volume +115% Growth Footwear company that designs shoes to mimic the experience of being barefoot, promoting a natural walking and running style. Vivobarefoot differentiates itself by combining ancient indigenous wisdom with modern innovation, using natural, biosynthetic, and recycled materials to create minimalist designs that connect wearers to the earth. The target demographic includes individuals seeking a more natural and sustainable approach to footwear, often appealing to those interested in health, wellness, and eco-friendly products. Track Topic" [ref=f188e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vivobarefoot
+                    - link "Vivobarefoot 450K Volume +115% Growth Footwear company that designs shoes to mimic the experience of being barefoot, promoting a natural walking and running style. Vivobarefoot differentiates itself by combining ancient indigenous wisdom with modern innovation, using natural, biosynthetic, and recycled materials to create minimalist designs that connect wearers to the earth. The target demographic includes individuals seeking a more natural and sustainable approach to footwear, often appealing to those interested in health, wellness, and eco-friendly products. Track Topic" [ref=f188e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vivobarefoot
+                      - generic [ref=f188e530]:
+                        - generic [ref=f188e531]:
+                          - generic [ref=f188e533]: Vivobarefoot
+                          - generic [ref=f188e536]:
+                            - generic [ref=f188e537]:
+                              - generic [ref=f188e538]: 450K
+                              - generic [ref=f188e539]: Volume
+                            - generic [ref=f188e540]:
+                              - generic [ref=f188e541]: +115%
+                              - generic [ref=f188e542]: Growth
+                        - generic [ref=f188e546]:
+                          - generic [ref=f188e547]: Footwear company that designs shoes to mimic the experience of being barefoot, promoting a natural walking and running style. Vivobarefoot differentiates itself by combining ancient indigenous wisdom with modern innovation, using natural, biosynthetic, and recycled materials to create minimalist designs that connect wearers to the earth. The target demographic includes individuals seeking a more natural and sustainable approach to footwear, often appealing to those interested in health, wellness, and eco-friendly products.
+                          - generic [ref=f188e551]: Track Topic
+                  - link "X-Large 450K Volume +550% Growth American streetwear brand and clothing store based in Los Angeles, California, founded in 1991 by Eli Bonerz and Adam Silverman. Known for its bold graphics and urban style, X-Large has expanded its presence to cities like New York City, Tokyo, Seattle, and Toronto, differentiating itself with a blend of hip-hop and skate culture influences. The brand primarily targets young, fashion-forward individuals who are interested in streetwear and urban fashion trends. Track Topic" [ref=f188e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/x-large
+                    - link "X-Large 450K Volume +550% Growth American streetwear brand and clothing store based in Los Angeles, California, founded in 1991 by Eli Bonerz and Adam Silverman. Known for its bold graphics and urban style, X-Large has expanded its presence to cities like New York City, Tokyo, Seattle, and Toronto, differentiating itself with a blend of hip-hop and skate culture influences. The brand primarily targets young, fashion-forward individuals who are interested in streetwear and urban fashion trends. Track Topic" [ref=f188e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/x-large
+                      - generic [ref=f188e555]:
+                        - generic [ref=f188e556]:
+                          - generic [ref=f188e558]: X-Large
+                          - generic [ref=f188e561]:
+                            - generic [ref=f188e562]:
+                              - generic [ref=f188e563]: 450K
+                              - generic [ref=f188e564]: Volume
+                            - generic [ref=f188e565]:
+                              - generic [ref=f188e566]: +550%
+                              - generic [ref=f188e567]: Growth
+                        - generic [ref=f188e571]:
+                          - generic [ref=f188e572]: American streetwear brand and clothing store based in Los Angeles, California, founded in 1991 by Eli Bonerz and Adam Silverman. Known for its bold graphics and urban style, X-Large has expanded its presence to cities like New York City, Tokyo, Seattle, and Toronto, differentiating itself with a blend of hip-hop and skate culture influences. The brand primarily targets young, fashion-forward individuals who are interested in streetwear and urban fashion trends.
+                          - generic [ref=f188e576]: Track Topic
+                  - link "autry 368K Volume +260% Growth Autry is a brand specializing in sneakers and shoes, known for its retro-inspired designs and high-quality craftsmanship. The brand differentiates itself by combining vintage aesthetics with modern comfort and durability, appealing to both fashion enthusiasts and casual wearers. Autry primarily targets individuals who appreciate classic sneaker styles and value premium footwear quality. Track Topic" [ref=f188e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/autry
+                    - link "autry 368K Volume +260% Growth Autry is a brand specializing in sneakers and shoes, known for its retro-inspired designs and high-quality craftsmanship. The brand differentiates itself by combining vintage aesthetics with modern comfort and durability, appealing to both fashion enthusiasts and casual wearers. Autry primarily targets individuals who appreciate classic sneaker styles and value premium footwear quality. Track Topic" [ref=f188e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/autry
+                      - generic [ref=f188e580]:
+                        - generic [ref=f188e581]:
+                          - generic [ref=f188e583]: autry
+                          - generic [ref=f188e586]:
+                            - generic [ref=f188e587]:
+                              - generic [ref=f188e588]: 368K
+                              - generic [ref=f188e589]: Volume
+                            - generic [ref=f188e590]:
+                              - generic [ref=f188e591]: +260%
+                              - generic [ref=f188e592]: Growth
+                        - generic [ref=f188e596]:
+                          - generic [ref=f188e597]: Autry is a brand specializing in sneakers and shoes, known for its retro-inspired designs and high-quality craftsmanship. The brand differentiates itself by combining vintage aesthetics with modern comfort and durability, appealing to both fashion enthusiasts and casual wearers. Autry primarily targets individuals who appreciate classic sneaker styles and value premium footwear quality.
+                          - generic [ref=f188e601]: Track Topic
+                  - link "Evereve 246K Volume +121% Growth Fashion company that aims to make fashion warm and approachable, focusing on styling women and helping them see the best version of themselves. The company differentiates itself by valuing every customer and team member, celebrating their differences, and emphasizing HEART values to make everyone feel valuable and joyful through fashion. Evereve primarily targets women seeking a personalized and inclusive fashion experience. Track Topic" [ref=f188e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/evereve
+                    - link "Evereve 246K Volume +121% Growth Fashion company that aims to make fashion warm and approachable, focusing on styling women and helping them see the best version of themselves. The company differentiates itself by valuing every customer and team member, celebrating their differences, and emphasizing HEART values to make everyone feel valuable and joyful through fashion. Evereve primarily targets women seeking a personalized and inclusive fashion experience. Track Topic" [ref=f188e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/evereve
+                      - generic [ref=f188e605]:
+                        - generic [ref=f188e606]:
+                          - generic [ref=f188e608]: Evereve
+                          - generic [ref=f188e611]:
+                            - generic [ref=f188e612]:
+                              - generic [ref=f188e613]: 246K
+                              - generic [ref=f188e614]: Volume
+                            - generic [ref=f188e615]:
+                              - generic [ref=f188e616]: +121%
+                              - generic [ref=f188e617]: Growth
+                        - generic [ref=f188e621]:
+                          - generic [ref=f188e622]: Fashion company that aims to make fashion warm and approachable, focusing on styling women and helping them see the best version of themselves. The company differentiates itself by valuing every customer and team member, celebrating their differences, and emphasizing HEART values to make everyone feel valuable and joyful through fashion. Evereve primarily targets women seeking a personalized and inclusive fashion experience.
+                          - generic [ref=f188e626]: Track Topic
+                  - link "Vivaia 246K Volume +1017% Growth Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear. Track Topic" [ref=f188e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vivaia
+                    - link "Vivaia 246K Volume +1017% Growth Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear. Track Topic" [ref=f188e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vivaia
+                      - generic [ref=f188e630]:
+                        - generic [ref=f188e631]:
+                          - generic [ref=f188e633]: Vivaia
+                          - generic [ref=f188e636]:
+                            - generic [ref=f188e637]:
+                              - generic [ref=f188e638]: 246K
+                              - generic [ref=f188e639]: Volume
+                            - generic [ref=f188e640]:
+                              - generic [ref=f188e641]: +1017%
+                              - generic [ref=f188e642]: Growth
+                        - generic [ref=f188e646]:
+                          - generic [ref=f188e647]: Footwear brand that emphasizes sustainability by using recycled and eco-friendly materials in their products. The brand offers a wide range of comfortable and trendy shoes, differentiating itself through its commitment to environmental responsibility and direct-to-consumer model. Vivaia primarily targets eco-conscious consumers who value sustainable fashion and comfortable footwear.
+                          - generic [ref=f188e651]: Track Topic
+                  - link "Commense 201K Volume +4650% Growth Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear. Track Topic" [ref=f188e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/commense
+                    - link "Commense 201K Volume +4650% Growth Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear. Track Topic" [ref=f188e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/commense
+                      - generic [ref=f188e655]:
+                        - generic [ref=f188e656]:
+                          - generic [ref=f188e658]: Commense
+                          - generic [ref=f188e661]:
+                            - generic [ref=f188e662]:
+                              - generic [ref=f188e663]: 201K
+                              - generic [ref=f188e664]: Volume
+                            - generic [ref=f188e665]:
+                              - generic [ref=f188e666]: +4650%
+                              - generic [ref=f188e667]: Growth
+                        - generic [ref=f188e671]:
+                          - generic [ref=f188e672]: Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear.
+                          - generic [ref=f188e676]: Track Topic
+                  - link "MUSINSA 201K Volume +1011% Growth A prominent fashion brand and retailer based in Seoul, South Korea, founded in 2001. It operates as an online shopping mall, fashion magazine, and online promotion service, while also incubating smaller brands and offering its own fashion line. The company primarily targets fashion-conscious consumers and e-commerce shoppers, with a significant presence both online and offline, particularly in the Hongdae area of Seoul. Track Topic" [ref=f188e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/musinsa
+                    - link "MUSINSA 201K Volume +1011% Growth A prominent fashion brand and retailer based in Seoul, South Korea, founded in 2001. It operates as an online shopping mall, fashion magazine, and online promotion service, while also incubating smaller brands and offering its own fashion line. The company primarily targets fashion-conscious consumers and e-commerce shoppers, with a significant presence both online and offline, particularly in the Hongdae area of Seoul. Track Topic" [ref=f188e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/musinsa
+                      - generic [ref=f188e680]:
+                        - generic [ref=f188e681]:
+                          - generic [ref=f188e683]: MUSINSA
+                          - generic [ref=f188e686]:
+                            - generic [ref=f188e687]:
+                              - generic [ref=f188e688]: 201K
+                              - generic [ref=f188e689]: Volume
+                            - generic [ref=f188e690]:
+                              - generic [ref=f188e691]: +1011%
+                              - generic [ref=f188e692]: Growth
+                        - generic [ref=f188e696]:
+                          - generic [ref=f188e697]: A prominent fashion brand and retailer based in Seoul, South Korea, founded in 2001. It operates as an online shopping mall, fashion magazine, and online promotion service, while also incubating smaller brands and offering its own fashion line. The company primarily targets fashion-conscious consumers and e-commerce shoppers, with a significant presence both online and offline, particularly in the Hongdae area of Seoul.
+                          - generic [ref=f188e701]: Track Topic
+                  - link "Altra shoes 165K Volume +231% Growth Footwear brand recognized for its unique 'FootShape' toe box and 'Zero Drop' platform, which encourage natural foot positioning and running form. Altra shoes are designed to provide comfort and support for both road and trail running, with a focus on reducing the risk of injury. They are particularly popular among runners and outdoor enthusiasts seeking footwear that promotes a natural running experience. Track Topic" [ref=f188e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/altra-shoes-Tdd2gCqj
+                    - link "Altra shoes 165K Volume +231% Growth Footwear brand recognized for its unique 'FootShape' toe box and 'Zero Drop' platform, which encourage natural foot positioning and running form. Altra shoes are designed to provide comfort and support for both road and trail running, with a focus on reducing the risk of injury. They are particularly popular among runners and outdoor enthusiasts seeking footwear that promotes a natural running experience. Track Topic" [ref=f188e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/altra-shoes-Tdd2gCqj
+                      - generic [ref=f188e705]:
+                        - generic [ref=f188e706]:
+                          - generic [ref=f188e708]: Altra shoes
+                          - generic [ref=f188e711]:
+                            - generic [ref=f188e712]:
+                              - generic [ref=f188e713]: 165K
+                              - generic [ref=f188e714]: Volume
+                            - generic [ref=f188e715]:
+                              - generic [ref=f188e716]: +231%
+                              - generic [ref=f188e717]: Growth
+                        - generic [ref=f188e721]:
+                          - generic [ref=f188e722]: Footwear brand recognized for its unique 'FootShape' toe box and 'Zero Drop' platform, which encourage natural foot positioning and running form. Altra shoes are designed to provide comfort and support for both road and trail running, with a focus on reducing the risk of injury. They are particularly popular among runners and outdoor enthusiasts seeking footwear that promotes a natural running experience.
+                          - generic [ref=f188e726]: Track Topic
+                  - link "Assembly Label 165K Volume +431% Growth Australian brand offering a range of fashion and lifestyle products inspired by coastal landscapes. Assembly Label focuses on creating timeless and versatile designs for men, women, and children, and also offers homewares and lifestyle products, known for its minimalist aesthetic and commitment to quality and sustainability. The brand primarily appeals to individuals seeking high-quality, sustainable, and minimalist fashion and homeware options. Track Topic" [ref=f188e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/assembly-label
+                    - link "Assembly Label 165K Volume +431% Growth Australian brand offering a range of fashion and lifestyle products inspired by coastal landscapes. Assembly Label focuses on creating timeless and versatile designs for men, women, and children, and also offers homewares and lifestyle products, known for its minimalist aesthetic and commitment to quality and sustainability. The brand primarily appeals to individuals seeking high-quality, sustainable, and minimalist fashion and homeware options. Track Topic" [ref=f188e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/assembly-label
+                      - generic [ref=f188e730]:
+                        - generic [ref=f188e731]:
+                          - generic [ref=f188e733]: Assembly Label
+                          - generic [ref=f188e736]:
+                            - generic [ref=f188e737]:
+                              - generic [ref=f188e738]: 165K
+                              - generic [ref=f188e739]: Volume
+                            - generic [ref=f188e740]:
+                              - generic [ref=f188e741]: +431%
+                              - generic [ref=f188e742]: Growth
+                        - generic [ref=f188e746]:
+                          - generic [ref=f188e747]: Australian brand offering a range of fashion and lifestyle products inspired by coastal landscapes. Assembly Label focuses on creating timeless and versatile designs for men, women, and children, and also offers homewares and lifestyle products, known for its minimalist aesthetic and commitment to quality and sustainability. The brand primarily appeals to individuals seeking high-quality, sustainable, and minimalist fashion and homeware options.
+                          - generic [ref=f188e751]: Track Topic
+                  - link "Jean paul gaultier le beau 165K Volume +1425% Growth This fragrance is characterized by its woody scent profile, featuring notes of bergamot, coconut wood, and tonka bean. It is renowned for its ultra-sexy masculine appeal and distinctive bottle design, setting it apart in the fragrance market. The product primarily targets men seeking a bold and unique scent experience. Track Topic" [ref=f188e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jean-paul-gaultier-le-beau
+                    - link "Jean paul gaultier le beau 165K Volume +1425% Growth This fragrance is characterized by its woody scent profile, featuring notes of bergamot, coconut wood, and tonka bean. It is renowned for its ultra-sexy masculine appeal and distinctive bottle design, setting it apart in the fragrance market. The product primarily targets men seeking a bold and unique scent experience. Track Topic" [ref=f188e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jean-paul-gaultier-le-beau
+                      - generic [ref=f188e755]:
+                        - generic [ref=f188e756]:
+                          - generic [ref=f188e758]: Jean paul gaultier le beau
+                          - generic [ref=f188e761]:
+                            - generic [ref=f188e762]:
+                              - generic [ref=f188e763]: 165K
+                              - generic [ref=f188e764]: Volume
+                            - generic [ref=f188e765]:
+                              - generic [ref=f188e766]: +1425%
+                              - generic [ref=f188e767]: Growth
+                        - generic [ref=f188e771]:
+                          - generic [ref=f188e772]: This fragrance is characterized by its woody scent profile, featuring notes of bergamot, coconut wood, and tonka bean. It is renowned for its ultra-sexy masculine appeal and distinctive bottle design, setting it apart in the fragrance market. The product primarily targets men seeking a bold and unique scent experience.
+                          - generic [ref=f188e776]: Track Topic
+                  - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f188e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                    - link "LTK 165K Volume +756% Growth Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content. Track Topic" [ref=f188e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ltk
+                      - generic [ref=f188e780]:
+                        - generic [ref=f188e781]:
+                          - generic [ref=f188e783]: LTK
+                          - generic [ref=f188e786]:
+                            - generic [ref=f188e787]:
+                              - generic [ref=f188e788]: 165K
+                              - generic [ref=f188e789]: Volume
+                            - generic [ref=f188e790]:
+                              - generic [ref=f188e791]: +756%
+                              - generic [ref=f188e792]: Growth
+                        - generic [ref=f188e796]:
+                          - generic [ref=f188e797]: Software company that operates the platform Shop LTK, enabling users to shop for fashion, home, beauty, and fitness products recommended by influencers. Founded in 2011 and based in Dallas, TX, LTK differentiates itself by leveraging influencer marketing to provide curated shopping experiences. The platform primarily targets consumers interested in influencer-recommended products and brands, as well as influencers looking to monetize their content.
+                          - generic [ref=f188e801]: Track Topic
+                  - link "Seed Heritage 165K Volume +68% Growth Iconic Australian brand founded in 2000, specializing in beautifully crafted apparel and accessories for women, children, teens, and babies. The brand is distinguished by its use of natural fibers and fabrics, offering unique products with exceptional quality and style. Seed Heritage primarily targets fashion-conscious individuals and families seeking high-quality, stylish clothing and accessories. Track Topic" [ref=f188e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/seed-heritage
+                    - link "Seed Heritage 165K Volume +68% Growth Iconic Australian brand founded in 2000, specializing in beautifully crafted apparel and accessories for women, children, teens, and babies. The brand is distinguished by its use of natural fibers and fabrics, offering unique products with exceptional quality and style. Seed Heritage primarily targets fashion-conscious individuals and families seeking high-quality, stylish clothing and accessories. Track Topic" [ref=f188e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/seed-heritage
+                      - generic [ref=f188e805]:
+                        - generic [ref=f188e806]:
+                          - generic [ref=f188e808]: Seed Heritage
+                          - generic [ref=f188e811]:
+                            - generic [ref=f188e812]:
+                              - generic [ref=f188e813]: 165K
+                              - generic [ref=f188e814]: Volume
+                            - generic [ref=f188e815]:
+                              - generic [ref=f188e816]: +68%
+                              - generic [ref=f188e817]: Growth
+                        - generic [ref=f188e821]:
+                          - generic [ref=f188e822]: Iconic Australian brand founded in 2000, specializing in beautifully crafted apparel and accessories for women, children, teens, and babies. The brand is distinguished by its use of natural fibers and fabrics, offering unique products with exceptional quality and style. Seed Heritage primarily targets fashion-conscious individuals and families seeking high-quality, stylish clothing and accessories.
+                          - generic [ref=f188e826]: Track Topic
+                  - link "Staud 165K Volume +253% Growth Contemporary fashion brand founded by Sarah Staudinger and George Augusto in 2015, known for its modern, chic, and accessible designs. The brand often features unique silhouettes and vibrant colors, setting it apart in the fashion industry. Staud appeals to a wide range of fashion enthusiasts, particularly those seeking stylish handbags, clothing, and accessories. Track Topic" [ref=f188e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/staud
+                    - link "Staud 165K Volume +253% Growth Contemporary fashion brand founded by Sarah Staudinger and George Augusto in 2015, known for its modern, chic, and accessible designs. The brand often features unique silhouettes and vibrant colors, setting it apart in the fashion industry. Staud appeals to a wide range of fashion enthusiasts, particularly those seeking stylish handbags, clothing, and accessories. Track Topic" [ref=f188e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/staud
+                      - generic [ref=f188e830]:
+                        - generic [ref=f188e831]:
+                          - generic [ref=f188e833]: Staud
+                          - generic [ref=f188e836]:
+                            - generic [ref=f188e837]:
+                              - generic [ref=f188e838]: 165K
+                              - generic [ref=f188e839]: Volume
+                            - generic [ref=f188e840]:
+                              - generic [ref=f188e841]: +253%
+                              - generic [ref=f188e842]: Growth
+                        - generic [ref=f188e846]:
+                          - generic [ref=f188e847]: Contemporary fashion brand founded by Sarah Staudinger and George Augusto in 2015, known for its modern, chic, and accessible designs. The brand often features unique silhouettes and vibrant colors, setting it apart in the fashion industry. Staud appeals to a wide range of fashion enthusiasts, particularly those seeking stylish handbags, clothing, and accessories.
+                          - generic [ref=f188e851]: Track Topic
+                  - link "The Frankie Shop 165K Volume +206% Growth Fashion retailer established in New York's Lower East Side in 2015, known for its smart, oversized suiting. The brand emphasizes individuality and unfettered self-expression, offering unique and stylish clothing options that set it apart from competitors. The Frankie Shop primarily appeals to fashion-forward individuals seeking distinctive and contemporary apparel. Track Topic" [ref=f188e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-frankie-shop
+                    - link "The Frankie Shop 165K Volume +206% Growth Fashion retailer established in New York's Lower East Side in 2015, known for its smart, oversized suiting. The brand emphasizes individuality and unfettered self-expression, offering unique and stylish clothing options that set it apart from competitors. The Frankie Shop primarily appeals to fashion-forward individuals seeking distinctive and contemporary apparel. Track Topic" [ref=f188e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-frankie-shop
+                      - generic [ref=f188e855]:
+                        - generic [ref=f188e856]:
+                          - generic [ref=f188e858]: The Frankie Shop
+                          - generic [ref=f188e861]:
+                            - generic [ref=f188e862]:
+                              - generic [ref=f188e863]: 165K
+                              - generic [ref=f188e864]: Volume
+                            - generic [ref=f188e865]:
+                              - generic [ref=f188e866]: +206%
+                              - generic [ref=f188e867]: Growth
+                        - generic [ref=f188e871]:
+                          - generic [ref=f188e872]: Fashion retailer established in New York's Lower East Side in 2015, known for its smart, oversized suiting. The brand emphasizes individuality and unfettered self-expression, offering unique and stylish clothing options that set it apart from competitors. The Frankie Shop primarily appeals to fashion-forward individuals seeking distinctive and contemporary apparel.
+                          - generic [ref=f188e876]: Track Topic
+                  - link "Grana 135K Volume +8% Growth Stacks of structures called thylakoids found within chloroplasts in plant cells. These thylakoids are membrane-bound compartments where the light-dependent reactions of photosynthesis occur, and their stacking into grana increases the surface area, thereby maximizing the efficiency of photosynthesis. Grana are essential for plants and other photosynthetic organisms to efficiently convert light energy into chemical energy. Track Topic" [ref=f188e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grana
+                    - link "Grana 135K Volume +8% Growth Stacks of structures called thylakoids found within chloroplasts in plant cells. These thylakoids are membrane-bound compartments where the light-dependent reactions of photosynthesis occur, and their stacking into grana increases the surface area, thereby maximizing the efficiency of photosynthesis. Grana are essential for plants and other photosynthetic organisms to efficiently convert light energy into chemical energy. Track Topic" [ref=f188e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grana
+                      - generic [ref=f188e880]:
+                        - generic [ref=f188e881]:
+                          - generic [ref=f188e883]: Grana
+                          - generic [ref=f188e886]:
+                            - generic [ref=f188e887]:
+                              - generic [ref=f188e888]: 135K
+                              - generic [ref=f188e889]: Volume
+                            - generic [ref=f188e890]:
+                              - generic [ref=f188e891]: +8%
+                              - generic [ref=f188e892]: Growth
+                        - generic [ref=f188e896]:
+                          - generic [ref=f188e897]: Stacks of structures called thylakoids found within chloroplasts in plant cells. These thylakoids are membrane-bound compartments where the light-dependent reactions of photosynthesis occur, and their stacking into grana increases the surface area, thereby maximizing the efficiency of photosynthesis. Grana are essential for plants and other photosynthetic organisms to efficiently convert light energy into chemical energy.
+                          - generic [ref=f188e901]: Track Topic
+                  - link "Our Legacy 135K Volume +323% Growth Independent fashion brand based in Stockholm, Sweden, founded in 2005 by Jockum Hallin, Cristopher Nying, and Richardos Klarén. Known for its ready-to-wear collections, including menswear, womenswear, shoes, and accessories, the brand focuses on classic menswear with a modern twist, differentiating itself through its unique blend of traditional and contemporary styles. The brand primarily appeals to fashion-conscious individuals seeking high-quality, timeless pieces with a modern edge. Track Topic" [ref=f188e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/our-legacy
+                    - link "Our Legacy 135K Volume +323% Growth Independent fashion brand based in Stockholm, Sweden, founded in 2005 by Jockum Hallin, Cristopher Nying, and Richardos Klarén. Known for its ready-to-wear collections, including menswear, womenswear, shoes, and accessories, the brand focuses on classic menswear with a modern twist, differentiating itself through its unique blend of traditional and contemporary styles. The brand primarily appeals to fashion-conscious individuals seeking high-quality, timeless pieces with a modern edge. Track Topic" [ref=f188e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/our-legacy
+                      - generic [ref=f188e905]:
+                        - generic [ref=f188e906]:
+                          - generic [ref=f188e908]: Our Legacy
+                          - generic [ref=f188e911]:
+                            - generic [ref=f188e912]:
+                              - generic [ref=f188e913]: 135K
+                              - generic [ref=f188e914]: Volume
+                            - generic [ref=f188e915]:
+                              - generic [ref=f188e916]: +323%
+                              - generic [ref=f188e917]: Growth
+                        - generic [ref=f188e921]:
+                          - generic [ref=f188e922]: Independent fashion brand based in Stockholm, Sweden, founded in 2005 by Jockum Hallin, Cristopher Nying, and Richardos Klarén. Known for its ready-to-wear collections, including menswear, womenswear, shoes, and accessories, the brand focuses on classic menswear with a modern twist, differentiating itself through its unique blend of traditional and contemporary styles. The brand primarily appeals to fashion-conscious individuals seeking high-quality, timeless pieces with a modern edge.
+                          - generic [ref=f188e926]: Track Topic
+                  - link "Veronica Beard 135K Volume +175% Growth Fashion brand known for its mix of cool, classic, and chic styles, offering a range of women's designer clothing. Recognized for its sophisticated yet versatile pieces, the brand provides the latest styles and trends, differentiating itself with its unique blend of elegance and practicality. Veronica Beard primarily appeals to fashion-forward women seeking stylish and adaptable wardrobe options. Track Topic" [ref=f188e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/veronica-beard
+                    - link "Veronica Beard 135K Volume +175% Growth Fashion brand known for its mix of cool, classic, and chic styles, offering a range of women's designer clothing. Recognized for its sophisticated yet versatile pieces, the brand provides the latest styles and trends, differentiating itself with its unique blend of elegance and practicality. Veronica Beard primarily appeals to fashion-forward women seeking stylish and adaptable wardrobe options. Track Topic" [ref=f188e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/veronica-beard
+                      - generic [ref=f188e930]:
+                        - generic [ref=f188e931]:
+                          - generic [ref=f188e933]: Veronica Beard
+                          - generic [ref=f188e936]:
+                            - generic [ref=f188e937]:
+                              - generic [ref=f188e938]: 135K
+                              - generic [ref=f188e939]: Volume
+                            - generic [ref=f188e940]:
+                              - generic [ref=f188e941]: +175%
+                              - generic [ref=f188e942]: Growth
+                        - generic [ref=f188e946]:
+                          - generic [ref=f188e947]: Fashion brand known for its mix of cool, classic, and chic styles, offering a range of women's designer clothing. Recognized for its sophisticated yet versatile pieces, the brand provides the latest styles and trends, differentiating itself with its unique blend of elegance and practicality. Veronica Beard primarily appeals to fashion-forward women seeking stylish and adaptable wardrobe options.
+                          - generic [ref=f188e951]: Track Topic
+                  - link "Xero shoes 135K Volume +389% Growth A company that specializes in minimalist footwear designed to promote natural foot movement and comfort. Xero Shoes are characterized by their lightweight design, flexibility, and wide toe box, which allows for natural toe splay, providing a barefoot feel while offering protection and support. These shoes are popular among individuals who prefer a minimalist approach to footwear and are often used for activities such as running, hiking, and everyday wear. Track Topic" [ref=f188e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/xero-shoes
+                    - link "Xero shoes 135K Volume +389% Growth A company that specializes in minimalist footwear designed to promote natural foot movement and comfort. Xero Shoes are characterized by their lightweight design, flexibility, and wide toe box, which allows for natural toe splay, providing a barefoot feel while offering protection and support. These shoes are popular among individuals who prefer a minimalist approach to footwear and are often used for activities such as running, hiking, and everyday wear. Track Topic" [ref=f188e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/xero-shoes
+                      - generic [ref=f188e955]:
+                        - generic [ref=f188e956]:
+                          - generic [ref=f188e958]: Xero shoes
+                          - generic [ref=f188e961]:
+                            - generic [ref=f188e962]:
+                              - generic [ref=f188e963]: 135K
+                              - generic [ref=f188e964]: Volume
+                            - generic [ref=f188e965]:
+                              - generic [ref=f188e966]: +389%
+                              - generic [ref=f188e967]: Growth
+                        - generic [ref=f188e971]:
+                          - generic [ref=f188e972]: A company that specializes in minimalist footwear designed to promote natural foot movement and comfort. Xero Shoes are characterized by their lightweight design, flexibility, and wide toe box, which allows for natural toe splay, providing a barefoot feel while offering protection and support. These shoes are popular among individuals who prefer a minimalist approach to footwear and are often used for activities such as running, hiking, and everyday wear.
+                          - generic [ref=f188e976]: Track Topic
+                  - link "Honeylove 110K Volume +383% Growth A brand specializing in women's shapewear and undergarments, offering products such as bras and shorts made from materials like nylon, spandex, microfiber, and polyester. Honeylove's products are designed to provide support and enhance body shape, differentiating themselves with a focus on comfort and a variety of sizes and colors. The target demographic includes women seeking supportive and body-enhancing undergarments. Track Topic" [ref=f188e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/honeylove
+                    - link "Honeylove 110K Volume +383% Growth A brand specializing in women's shapewear and undergarments, offering products such as bras and shorts made from materials like nylon, spandex, microfiber, and polyester. Honeylove's products are designed to provide support and enhance body shape, differentiating themselves with a focus on comfort and a variety of sizes and colors. The target demographic includes women seeking supportive and body-enhancing undergarments. Track Topic" [ref=f188e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/honeylove
+                      - generic [ref=f188e980]:
+                        - generic [ref=f188e981]:
+                          - generic [ref=f188e983]: Honeylove
+                          - generic [ref=f188e986]:
+                            - generic [ref=f188e987]:
+                              - generic [ref=f188e988]: 110K
+                              - generic [ref=f188e989]: Volume
+                            - generic [ref=f188e990]:
+                              - generic [ref=f188e991]: +383%
+                              - generic [ref=f188e992]: Growth
+                        - generic [ref=f188e996]:
+                          - generic [ref=f188e997]: A brand specializing in women's shapewear and undergarments, offering products such as bras and shorts made from materials like nylon, spandex, microfiber, and polyester. Honeylove's products are designed to provide support and enhance body shape, differentiating themselves with a focus on comfort and a variety of sizes and colors. The target demographic includes women seeking supportive and body-enhancing undergarments.
+                          - generic [ref=f188e1001]: Track Topic
+                - generic [ref=f188e1003]:
+                  - generic [ref=f188e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f188e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/fashion-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f188e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/fashion-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f188e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/fashion-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f188e1008]
+              - contentinfo [ref=f188e1010]:
+                - paragraph [ref=f188e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f187e39]:
+          - list "유용한 링크" [ref=f187e41]:
+            - listitem [ref=f187e42]:
+              - link "쿠키 설정" [ref=f187e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f187e44]:
+              - link "법률 정보" [ref=f187e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f187e46]:
+              - link "문의하기" [ref=f187e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f187e48] [cursor=pointer]
+        - contentinfo [ref=f187e53]:
+          - generic [ref=f187e54]:
+            - generic [ref=f187e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f187e56]
+              - paragraph [ref=f187e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f187e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f187e59]:
+              - generic [ref=f187e60]:
+                - paragraph [ref=f187e61]: Semrush
+                - list [ref=f187e62]:
+                  - listitem [ref=f187e63]:
+                    - link "Semrush One" [ref=f187e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f187e65]:
+                    - link "기능" [ref=f187e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f187e67]:
+                    - link "가격" [ref=f187e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f187e69]:
+                    - link "Semrush 비교" [ref=f187e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f187e71]:
+                    - link "성공사례" [ref=f187e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f187e73]:
+                    - link "통계 자료 및 수치" [ref=f187e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f187e75]:
+                    - link "제휴 프로그램" [ref=f187e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f187e77]:
+                - paragraph [ref=f187e78]: 추가 도구
+                - list [ref=f187e79]:
+                  - listitem [ref=f187e80]:
+                    - link "엔터프라이즈 SEO" [ref=f187e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e82]:
+                    - link "엔터프라이즈 AIO" [ref=f187e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f187e84]:
+                    - link "엔터프라이즈 SI" [ref=f187e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f187e86]:
+                    - link "Insights24" [ref=f187e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e88]:
+                    - link "Mfour" [ref=f187e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e90]:
+                    - link "App Center" [ref=f187e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e92]:
+                    - link "상위 웹사이트" [ref=f187e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e94]:
+                    - link "무료 도구" [ref=f187e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f187e96]:
+                    - link "Sensor" [ref=f187e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f187e98]:
+                - paragraph [ref=f187e99]: 회사
+                - list [ref=f187e100]:
+                  - listitem [ref=f187e101]:
+                    - link "회사 정보" [ref=f187e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f187e103]:
+                    - link "뉴스" [ref=f187e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f187e105]:
+                    - link "지원 가능 직무" [ref=f187e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f187e107]:
+                    - link "파트너" [ref=f187e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f187e109]:
+                    - link "Semrush Select" [ref=f187e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f187e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f187e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f187e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f187e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f187e115]:
+                    - link "문의하기" [ref=f187e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f187e117]:
+                - generic [ref=f187e118]:
+                  - paragraph [ref=f187e119]: 지원
+                  - list [ref=f187e120]:
+                    - listitem [ref=f187e121]:
+                      - link "지식 베이스" [ref=f187e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f187e123]:
+                      - link "아카데미" [ref=f187e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f187e125]:
+                      - link "Semrush API" [ref=f187e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f187e127]:
+                  - paragraph [ref=f187e128]: 업계 뉴스
+                  - list [ref=f187e129]:
+                    - listitem [ref=f187e130]:
+                      - link "Semrush 블로그" [ref=f187e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f187e132]:
+                      - link "웨비나" [ref=f187e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f187e134]:
+                      - link "앰배서더 프로그램" [ref=f187e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f187e136]:
+              - list [ref=f187e137]:
+                - listitem [ref=f187e138]:
+                  - link "Semrush linkedin" [ref=f187e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f187e140]:
+                  - link "Semrush instagram" [ref=f187e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f187e142]:
+                  - link "Semrush tiktok" [ref=f187e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f187e144]:
+                  - link "Semrush youtube" [ref=f187e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f187e146]:
+                  - link "Semrush facebook" [ref=f187e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f187e148]:
+                  - link "Semrush twitter" [ref=f187e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f187e150]:
+                - link "Adobe" [ref=f187e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f187e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f187e154]:
+              - listitem [ref=f187e155]:
+                - link "개인정보처리방침" [ref=f187e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f187e157]:
+                - link "서비스 약관" [ref=f187e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f187e159]:
+                - link "쿠키 설정" [ref=f187e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f187e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f187e164]:
+    
+  - button "Open Intercom Messenger" [ref=f187e165] [cursor=pointer]:
+    - img [ref=f187e167]
+    - generic:
+      - img

@@ -1,0 +1,518 @@
+- generic [active] [ref=f121e1]:
+  - generic [ref=f121e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f121e4]
+    - generic [ref=f121e5]:
+      - main [ref=f121e6]:
+        - generic [ref=f121e8]:
+          - generic [ref=f121e10]:
+            - generic [ref=f121e11]:
+              - link "Go to Semrush home" [ref=f121e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f121e13]
+              - navigation [ref=f121e15]:
+                - link "My apps" [ref=f121e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f121e18]: My apps
+                - link "Store" [ref=f121e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f121e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f121e22]:
+              - link "Exploding Topics" [ref=f121e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f121e25]: Exploding Topics
+            - generic [ref=f121e26]:
+              - link "User manual" [ref=f121e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f121e28]:
+                  - img
+                  - generic [ref=f121e29]: User manual
+              - button "Send feedback" [ref=f121e30] [cursor=pointer]:
+                - generic [ref=f121e31]:
+                  - img
+                  - generic [ref=f121e32]: Send feedback
+              - button "Open the app settings menu" [ref=f121e33] [cursor=pointer]:
+                - img [ref=f121e35]
+          - iframe [ref=f121e38]:
+            - generic [ref=f122e81]:
+              - generic [ref=f122e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f122e83]:
+                  - link [ref=f122e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f122e85]
+                  - link "Dashboard" [ref=f122e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f122e105]
+                    - generic [ref=f122e109]: Dashboard
+                  - link "Trend Tracking" [ref=f122e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f122e112]
+                    - generic [ref=f122e120]: Trend Tracking
+                  - link "Trends Database" [ref=f122e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f122e123]
+                    - generic [ref=f122e128]: Trends Database
+                    - img [ref=f122e129]
+                  - link "TikTok Insights BETA" [ref=f122e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f122e133]
+                    - generic [ref=f122e137]: TikTok Insights
+                    - generic [ref=f122e138]: BETA
+                  - link "Trend Analysis" [ref=f122e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f122e141]
+                    - generic [ref=f122e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f122e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f122e148]
+                    - generic [ref=f122e151]: Trending Startups
+                  - link "Trending Products" [ref=f122e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f122e154]
+                    - generic [ref=f122e161]: Trending Products
+                  - link "Meta Trends" [ref=f122e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f122e164]
+                    - generic [ref=f122e168]: Meta Trends
+                  - link "Reports Library" [ref=f122e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f122e171]
+                    - generic [ref=f122e178]: Reports Library
+                  - link "API Access" [ref=f122e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f122e181]
+                    - generic [ref=f122e185]: API Access
+              - generic [ref=f122e187]:
+                - generic [ref=f122e189]:
+                  - heading "Filtered showerhead" [level=1] [ref=f122e191]
+                  - generic [ref=f122e192]:
+                    - button "Export To CSV" [ref=f122e194] [cursor=pointer]:
+                      - img [ref=f122e195]
+                      - text: Export To CSV
+                    - generic [ref=f122e201] [cursor=pointer]: Track Topic
+                - generic [ref=f122e202]:
+                  - generic [ref=f122e205]:
+                    - generic [ref=f122e206]:
+                      - button "5 years" [ref=f122e209] [cursor=pointer]:
+                        - generic [ref=f122e210]: 5 years
+                        - img [ref=f122e211]
+                      - generic [ref=f122e214]:
+                        - generic [ref=f122e215] [cursor=pointer]:
+                          - paragraph [ref=f122e216]:
+                            - img [ref=f122e217]
+                          - paragraph [ref=f122e219]: Forecast
+                          - generic [ref=f122e220]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f122e224]
+                    - generic [ref=f122e228]:
+                      - generic [ref=f122e229]:
+                        - generic [ref=f122e230]: "20"
+                        - generic [ref=f122e231]:
+                          - text: Volume
+                          - img [ref=f122e232]
+                      - generic [ref=f122e234]:
+                        - generic [ref=f122e235]: +4000%
+                        - generic [ref=f122e236]:
+                          - text: Growth
+                          - img [ref=f122e237]
+                  - generic [ref=f122e243]:
+                    - generic [ref=f122e244]:
+                      - text: About the Topic
+                      - img [ref=f122e247]
+                    - paragraph [ref=f122e251]: A device designed to reduce skin irritants such as chlorine and chloramines in shower water. Filtered showerheads achieve this by passing the water through a filtration media, such as KDF (Kinetic Degradation Fluxion), which helps to remove these harmful substances, resulting in softer skin and hair, and a more pleasant showering experience. They are particularly beneficial for individuals with sensitive skin or those looking to improve the quality of their shower water.
+                  - generic [ref=f122e252]:
+                    - generic [ref=f122e253]:
+                      - text: Channel Breakdown
+                      - img [ref=f122e254]
+                    - generic [ref=f122e257]:
+                      - img [ref=f122e260]
+                      - img [ref=f122e268]
+                      - img [ref=f122e275]
+                      - img [ref=f122e282]
+                      - img [ref=f122e290]
+                      - img [ref=f122e297]
+                      - img [ref=f122e304]
+                      - img [ref=f122e312]
+                    - generic [ref=f122e317]:
+                      - button [ref=f122e318] [cursor=pointer]:
+                        - img [ref=f122e319]
+                      - generic [ref=f122e323]:
+                        - generic:
+                          - img [ref=f122e326]
+                          - img [ref=f122e330]
+                          - img [ref=f122e333]
+                          - img [ref=f122e336]
+                          - img [ref=f122e340]
+                          - img [ref=f122e344]
+                          - img [ref=f122e347]
+                          - img [ref=f122e351]
+                  - generic [ref=f122e353]:
+                    - generic [ref=f122e354]: Key Indicators
+                    - generic [ref=f122e356]:
+                      - generic [ref=f122e357]:
+                        - heading "Growth" [level=6] [ref=f122e358]:
+                          - text: Growth
+                          - img [ref=f122e361]
+                        - list [ref=f122e363]:
+                          - listitem [ref=f122e364]:
+                            - generic [ref=f122e365]: Exploding
+                          - listitem [ref=f122e366]:
+                            - generic [ref=f122e367]: Regular
+                          - listitem [ref=f122e368]:
+                            - generic [ref=f122e369]: Peaked
+                      - generic [ref=f122e370]:
+                        - heading "Speed" [level=6] [ref=f122e371]:
+                          - text: Speed
+                          - img [ref=f122e374]
+                        - list [ref=f122e376]:
+                          - listitem [ref=f122e377]:
+                            - generic [ref=f122e378]: Exponential
+                          - listitem [ref=f122e379]:
+                            - generic [ref=f122e380]: Constant
+                          - listitem [ref=f122e381]:
+                            - generic [ref=f122e382]: Stationary
+                      - generic [ref=f122e383]:
+                        - heading "Seasonality" [level=6] [ref=f122e384]:
+                          - text: Seasonality
+                          - img [ref=f122e387]
+                        - list [ref=f122e389]:
+                          - listitem [ref=f122e390]:
+                            - generic [ref=f122e391]: High
+                          - listitem [ref=f122e392]:
+                            - generic [ref=f122e393]: Medium
+                          - listitem [ref=f122e394]:
+                            - generic [ref=f122e395]: Low
+                      - generic [ref=f122e396]:
+                        - heading "Volatility" [level=6] [ref=f122e397]:
+                          - text: Volatility
+                          - img [ref=f122e400]
+                        - list [ref=f122e402]:
+                          - listitem [ref=f122e403]:
+                            - generic [ref=f122e404]: High
+                          - listitem [ref=f122e405]:
+                            - generic [ref=f122e406]: Average
+                          - listitem [ref=f122e407]:
+                            - generic [ref=f122e408]: Low
+                      - generic [ref=f122e409]:
+                        - heading "Sentiment" [level=6] [ref=f122e410]:
+                          - text: Sentiment
+                          - img [ref=f122e413]
+                        - list [ref=f122e415]:
+                          - listitem [ref=f122e416]:
+                            - generic [ref=f122e417]: Positive
+                          - listitem [ref=f122e418]:
+                            - generic [ref=f122e419]: Neutral
+                          - listitem [ref=f122e420]:
+                            - generic [ref=f122e421]: Negative
+                      - generic [ref=f122e422]:
+                        - heading "Forecast" [level=6] [ref=f122e423]:
+                          - text: Forecast
+                          - img [ref=f122e426]
+                        - list [ref=f122e428]:
+                          - listitem [ref=f122e429]:
+                            - generic [ref=f122e430]: Growing
+                          - listitem [ref=f122e431]:
+                            - generic [ref=f122e432]: Stationary
+                          - listitem [ref=f122e433]:
+                            - generic [ref=f122e434]: Declining
+                  - generic [ref=f122e435]:
+                    - generic [ref=f122e436]: Categories
+                    - generic [ref=f122e438]:
+                      - link "Health & Wellness" [ref=f122e439] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/health-topics
+                      - link "Home" [ref=f122e440] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/home-topics
+                      - link "Personal Care" [ref=f122e441] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/personal-care-topics
+                      - link "Home Decor" [ref=f122e442] [cursor=pointer]:
+                        - /url: https://semrush.com/app/exploding-topics/home-decor-topics
+                  - generic [ref=f122e443]:
+                    - generic [ref=f122e444]: Related Topics
+                    - link "Filtered shower head +1400% 135K" [ref=f122e448] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/filtered-shower-head
+                      - generic [ref=f122e449]:
+                        - generic [ref=f122e450]: Filtered shower head
+                        - generic [ref=f122e455]:
+                          - generic [ref=f122e457]: +1400%
+                          - generic [ref=f122e459]: 135K
+                    - link "Dual shower head +382% 9.9K" [ref=f122e463] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dual-shower-head
+                      - generic [ref=f122e464]:
+                        - generic [ref=f122e465]: Dual shower head
+                        - generic [ref=f122e470]:
+                          - generic [ref=f122e472]: +382%
+                          - generic [ref=f122e474]: 9.9K
+                    - link "Handshower +400% 40.5K" [ref=f122e478] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/handshower
+                      - generic [ref=f122e479]:
+                        - generic [ref=f122e480]: Handshower
+                        - generic [ref=f122e485]:
+                          - generic [ref=f122e487]: +400%
+                          - generic [ref=f122e489]: 40.5K
+                    - link "Shower filter +344% 110K" [ref=f122e493] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shower-filter
+                      - generic [ref=f122e494]:
+                        - generic [ref=f122e495]: Shower filter
+                        - generic [ref=f122e500]:
+                          - generic [ref=f122e502]: +344%
+                          - generic [ref=f122e504]: 110K
+                    - link "Cat Water Fountain +195% 90.5K" [ref=f122e508] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cat-water-fountain
+                      - generic [ref=f122e509]:
+                        - generic [ref=f122e510]: Cat Water Fountain
+                        - generic [ref=f122e515]:
+                          - generic [ref=f122e517]: +195%
+                          - generic [ref=f122e519]: 90.5K
+                  - generic [ref=f122e521]:
+                    - generic [ref=f122e523]:
+                      - img [ref=f122e525]
+                      - generic [ref=f122e530]: Related Trends
+                    - generic [ref=f122e533]:
+                      - generic [ref=f122e534]:
+                        - link "filtered shower head with handheld +50%" [ref=f122e535] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=filtered%20shower%20head%20with%20handheld&geo=ALL
+                          - generic [ref=f122e536]:
+                            - generic [ref=f122e537]: filtered shower head with handheld
+                            - generic [ref=f122e545]: +50%
+                        - link "jolie filtered showerhead +652%" [ref=f122e546] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=jolie%20filtered%20showerhead&geo=ALL
+                          - generic [ref=f122e547]:
+                            - generic [ref=f122e548]: jolie filtered showerhead
+                            - generic [ref=f122e556]: +652%
+                        - link "eskiin filtered showerhead +650%" [ref=f122e557] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=eskiin%20filtered%20showerhead&geo=ALL
+                          - generic [ref=f122e558]:
+                            - generic [ref=f122e559]: eskiin filtered showerhead
+                            - generic [ref=f122e567]: +650%
+                        - link "canopy filtered showerhead +125%" [ref=f122e568] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=canopy%20filtered%20showerhead&geo=ALL
+                          - generic [ref=f122e569]:
+                            - generic [ref=f122e570]: canopy filtered showerhead
+                            - generic [ref=f122e578]: +125%
+                        - link "mdhair filtered showerhead +457%" [ref=f122e579] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=mdhair%20filtered%20showerhead&geo=ALL
+                          - generic [ref=f122e580]:
+                            - generic [ref=f122e581]: mdhair filtered showerhead
+                            - generic [ref=f122e589]: +457%
+                        - link "lucinn pro filtered showerhead +400%" [ref=f122e590] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=lucinn%20pro%20filtered%20showerhead&geo=ALL
+                          - generic [ref=f122e591]:
+                            - generic [ref=f122e592]: lucinn pro filtered showerhead
+                            - generic [ref=f122e600]: +400%
+                        - link "filtered shower head lowes +39%" [ref=f122e601] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=filtered%20shower%20head%20lowes&geo=ALL
+                          - generic [ref=f122e602]:
+                            - generic [ref=f122e603]: filtered shower head lowes
+                            - generic [ref=f122e611]: +39%
+                        - link "filtered shower head attachment +50%" [ref=f122e612] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=filtered%20shower%20head%20attachment&geo=ALL
+                          - generic [ref=f122e613]:
+                            - generic [ref=f122e614]: filtered shower head attachment
+                            - generic [ref=f122e622]: +50%
+                        - link "filtered shower head afina amazon +900%" [ref=f122e623] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=filtered%20shower%20head%20afina%20amazon&geo=ALL
+                          - generic [ref=f122e624]:
+                            - generic [ref=f122e625]: filtered shower head afina amazon
+                            - generic [ref=f122e633]: +900%
+                        - link "filtered detachable shower head +80%" [ref=f122e634] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=filtered%20detachable%20shower%20head&geo=ALL
+                          - generic [ref=f122e635]:
+                            - generic [ref=f122e636]: filtered detachable shower head
+                            - generic [ref=f122e644]: +80%
+                        - link "filtered shower head drivse +900%" [ref=f122e645] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=filtered%20shower%20head%20drivse&geo=ALL
+                          - generic [ref=f122e646]:
+                            - generic [ref=f122e647]: filtered shower head drivse
+                            - generic [ref=f122e655]: +900%
+                        - link "filtered shower head best +22%" [ref=f122e656] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=filtered%20shower%20head%20best&geo=ALL
+                          - generic [ref=f122e657]:
+                            - generic [ref=f122e658]: filtered shower head best
+                            - generic [ref=f122e666]: +22%
+                        - link "filtered shower head bronze +22%" [ref=f122e667] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=filtered%20shower%20head%20bronze&geo=ALL
+                          - generic [ref=f122e668]:
+                            - generic [ref=f122e669]: filtered shower head bronze
+                            - generic [ref=f122e677]: +22%
+                        - link "filtered showerhead for hard water +457%" [ref=f122e678] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=filtered%20showerhead%20for%20hard%20water&geo=ALL
+                          - generic [ref=f122e679]:
+                            - generic [ref=f122e680]: filtered showerhead for hard water
+                            - generic [ref=f122e688]: +457%
+                      - generic [ref=f122e689]:
+                        - generic [ref=f122e690]: Page 1 of 6
+                        - generic [ref=f122e691] [cursor=pointer]:
+                          - generic [ref=f122e692]: Next
+                          - img [ref=f122e693]
+              - contentinfo [ref=f122e695]:
+                - paragraph [ref=f122e696]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f121e39]:
+          - list "유용한 링크" [ref=f121e41]:
+            - listitem [ref=f121e42]:
+              - link "쿠키 설정" [ref=f121e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f121e44]:
+              - link "법률 정보" [ref=f121e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f121e46]:
+              - link "문의하기" [ref=f121e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f121e48] [cursor=pointer]
+        - contentinfo [ref=f121e53]:
+          - generic [ref=f121e54]:
+            - generic [ref=f121e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f121e56]
+              - paragraph [ref=f121e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f121e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f121e59]:
+              - generic [ref=f121e60]:
+                - paragraph [ref=f121e61]: Semrush
+                - list [ref=f121e62]:
+                  - listitem [ref=f121e63]:
+                    - link "Semrush One" [ref=f121e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f121e65]:
+                    - link "기능" [ref=f121e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f121e67]:
+                    - link "가격" [ref=f121e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f121e69]:
+                    - link "Semrush 비교" [ref=f121e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f121e71]:
+                    - link "성공사례" [ref=f121e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f121e73]:
+                    - link "통계 자료 및 수치" [ref=f121e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f121e75]:
+                    - link "제휴 프로그램" [ref=f121e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f121e77]:
+                - paragraph [ref=f121e78]: 추가 도구
+                - list [ref=f121e79]:
+                  - listitem [ref=f121e80]:
+                    - link "엔터프라이즈 SEO" [ref=f121e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e82]:
+                    - link "엔터프라이즈 AIO" [ref=f121e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f121e84]:
+                    - link "엔터프라이즈 SI" [ref=f121e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f121e86]:
+                    - link "Insights24" [ref=f121e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e88]:
+                    - link "Mfour" [ref=f121e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e90]:
+                    - link "App Center" [ref=f121e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e92]:
+                    - link "상위 웹사이트" [ref=f121e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e94]:
+                    - link "무료 도구" [ref=f121e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e96]:
+                    - link "Sensor" [ref=f121e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f121e98]:
+                - paragraph [ref=f121e99]: 회사
+                - list [ref=f121e100]:
+                  - listitem [ref=f121e101]:
+                    - link "회사 정보" [ref=f121e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f121e103]:
+                    - link "뉴스" [ref=f121e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f121e105]:
+                    - link "지원 가능 직무" [ref=f121e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f121e107]:
+                    - link "파트너" [ref=f121e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f121e109]:
+                    - link "Semrush Select" [ref=f121e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f121e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f121e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f121e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f121e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f121e115]:
+                    - link "문의하기" [ref=f121e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f121e117]:
+                - generic [ref=f121e118]:
+                  - paragraph [ref=f121e119]: 지원
+                  - list [ref=f121e120]:
+                    - listitem [ref=f121e121]:
+                      - link "지식 베이스" [ref=f121e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f121e123]:
+                      - link "아카데미" [ref=f121e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f121e125]:
+                      - link "Semrush API" [ref=f121e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f121e127]:
+                  - paragraph [ref=f121e128]: 업계 뉴스
+                  - list [ref=f121e129]:
+                    - listitem [ref=f121e130]:
+                      - link "Semrush 블로그" [ref=f121e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f121e132]:
+                      - link "웨비나" [ref=f121e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f121e134]:
+                      - link "앰배서더 프로그램" [ref=f121e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f121e136]:
+              - list [ref=f121e137]:
+                - listitem [ref=f121e138]:
+                  - link "Semrush linkedin" [ref=f121e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f121e140]:
+                  - link "Semrush instagram" [ref=f121e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f121e142]:
+                  - link "Semrush tiktok" [ref=f121e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f121e144]:
+                  - link "Semrush youtube" [ref=f121e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f121e146]:
+                  - link "Semrush facebook" [ref=f121e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f121e148]:
+                  - link "Semrush twitter" [ref=f121e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f121e150]:
+                - link "Adobe" [ref=f121e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f121e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f121e154]:
+              - listitem [ref=f121e155]:
+                - link "개인정보처리방침" [ref=f121e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f121e157]:
+                - link "서비스 약관" [ref=f121e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f121e159]:
+                - link "쿠키 설정" [ref=f121e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f121e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f121e164]:
+    
+  - button "Open Intercom Messenger" [ref=f121e165] [cursor=pointer]:
+    - img [ref=f121e167]
+    - generic:
+      - img

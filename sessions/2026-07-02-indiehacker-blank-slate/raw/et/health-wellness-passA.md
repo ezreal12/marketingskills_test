@@ -1,0 +1,813 @@
+- generic [active] [ref=f110e1]:
+  - generic [ref=f110e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f110e4]
+    - generic [ref=f110e5]:
+      - main [ref=f110e6]:
+        - generic [ref=f110e8]:
+          - generic [ref=f110e10]:
+            - generic [ref=f110e11]:
+              - link "Go to Semrush home" [ref=f110e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f110e13]
+              - navigation [ref=f110e15]:
+                - link "My apps" [ref=f110e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f110e18]: My apps
+                - link "Store" [ref=f110e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f110e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f110e22]:
+              - link "Exploding Topics" [ref=f110e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f110e25]: Exploding Topics
+            - generic [ref=f110e26]:
+              - link "User manual" [ref=f110e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f110e28]:
+                  - img
+                  - generic [ref=f110e29]: User manual
+              - button "Send feedback" [ref=f110e30] [cursor=pointer]:
+                - generic [ref=f110e31]:
+                  - img
+                  - generic [ref=f110e32]: Send feedback
+              - button "Open the app settings menu" [ref=f110e33] [cursor=pointer]:
+                - img [ref=f110e35]
+          - iframe [ref=f110e38]:
+            - generic [ref=f111e81]:
+              - generic [ref=f111e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f111e83]:
+                  - link [ref=f111e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f111e85]
+                  - link "Dashboard" [ref=f111e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f111e105]
+                    - generic [ref=f111e109]: Dashboard
+                  - link "Trend Tracking" [ref=f111e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f111e112]
+                    - generic [ref=f111e120]: Trend Tracking
+                  - link "Trends Database" [ref=f111e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f111e123]
+                    - generic [ref=f111e128]: Trends Database
+                    - img [ref=f111e129]
+                  - link "TikTok Insights BETA" [ref=f111e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f111e133]
+                    - generic [ref=f111e137]: TikTok Insights
+                    - generic [ref=f111e138]: BETA
+                  - link "Trend Analysis" [ref=f111e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f111e141]
+                    - generic [ref=f111e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f111e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f111e148]
+                    - generic [ref=f111e151]: Trending Startups
+                  - link "Trending Products" [ref=f111e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f111e154]
+                    - generic [ref=f111e161]: Trending Products
+                  - link "Meta Trends" [ref=f111e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f111e164]
+                    - generic [ref=f111e168]: Meta Trends
+                  - link "Reports Library" [ref=f111e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f111e171]
+                    - generic [ref=f111e178]: Reports Library
+                  - link "API Access" [ref=f111e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f111e181]
+                    - generic [ref=f111e185]: API Access
+              - generic [ref=f111e186]:
+                - generic [ref=f111e187]:
+                  - link "Database" [ref=f111e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f111e189]: /
+                  - generic [ref=f111e190]: Health & Wellness
+                - generic [ref=f111e191]:
+                  - generic [ref=f111e192]: Health & Wellness Topics
+                  - button "Export Trend Data to CSV" [ref=f111e194] [cursor=pointer]:
+                    - img [ref=f111e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f111e199]:
+                  - generic [ref=f111e200]:
+                    - generic [ref=f111e201]: Sort By
+                    - generic [ref=f111e206] [cursor=pointer]:
+                      - generic [ref=f111e207]: Highest Volume
+                      - img [ref=f111e208]
+                  - generic [ref=f111e210]:
+                    - generic [ref=f111e211]: Timeframe
+                    - generic [ref=f111e216] [cursor=pointer]:
+                      - generic [ref=f111e217]: 5 years
+                      - img [ref=f111e218]
+                  - generic [ref=f111e220]:
+                    - generic [ref=f111e221]: Growth
+                    - generic [ref=f111e226] [cursor=pointer]:
+                      - generic [ref=f111e227]: exploding
+                      - img [ref=f111e228]
+                  - generic [ref=f111e230]:
+                    - generic [ref=f111e231]: Type
+                    - generic [ref=f111e236] [cursor=pointer]:
+                      - generic [ref=f111e237]: brands
+                      - img [ref=f111e238]
+                  - generic [ref=f111e240]:
+                    - generic [ref=f111e241]: Volatility
+                    - generic [ref=f111e246] [cursor=pointer]:
+                      - generic [ref=f111e247]: Volatile + Stable
+                      - img [ref=f111e248]
+                - generic [ref=f111e251]:
+                  - link "Labcorp 4.09M Volume +17% Growth A leading global life sciences company that provides comprehensive clinical laboratory and end-to-end drug development services. Known for its expertise in gene-based and esoteric testing, Labcorp offers a wide range of frequently requested and specialty testing services, including anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, and parentage testing. Labcorp primarily serves healthcare providers, pharmaceutical companies, and patients seeking advanced diagnostic and drug development solutions. Track Topic" [ref=f111e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/labcorp
+                    - link "Labcorp 4.09M Volume +17% Growth A leading global life sciences company that provides comprehensive clinical laboratory and end-to-end drug development services. Known for its expertise in gene-based and esoteric testing, Labcorp offers a wide range of frequently requested and specialty testing services, including anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, and parentage testing. Labcorp primarily serves healthcare providers, pharmaceutical companies, and patients seeking advanced diagnostic and drug development solutions. Track Topic" [ref=f111e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/labcorp
+                      - generic [ref=f111e255]:
+                        - generic [ref=f111e256]:
+                          - generic [ref=f111e258]: Labcorp
+                          - generic [ref=f111e261]:
+                            - generic [ref=f111e262]:
+                              - generic [ref=f111e263]: 4.09M
+                              - generic [ref=f111e264]: Volume
+                            - generic [ref=f111e265]:
+                              - generic [ref=f111e266]: +17%
+                              - generic [ref=f111e267]: Growth
+                        - generic [ref=f111e271]:
+                          - generic [ref=f111e272]: A leading global life sciences company that provides comprehensive clinical laboratory and end-to-end drug development services. Known for its expertise in gene-based and esoteric testing, Labcorp offers a wide range of frequently requested and specialty testing services, including anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, and parentage testing. Labcorp primarily serves healthcare providers, pharmaceutical companies, and patients seeking advanced diagnostic and drug development solutions.
+                          - generic [ref=f111e276]: Track Topic
+                  - link "Hoka 2.74M Volume +235% Growth Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes. Track Topic" [ref=f111e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hoka-1
+                    - link "Hoka 2.74M Volume +235% Growth Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes. Track Topic" [ref=f111e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hoka-1
+                      - generic [ref=f111e280]:
+                        - generic [ref=f111e281]:
+                          - generic [ref=f111e283]: Hoka
+                          - generic [ref=f111e286]:
+                            - generic [ref=f111e287]:
+                              - generic [ref=f111e288]: 2.74M
+                              - generic [ref=f111e289]: Volume
+                            - generic [ref=f111e290]:
+                              - generic [ref=f111e291]: +235%
+                              - generic [ref=f111e292]: Growth
+                        - generic [ref=f111e296]:
+                          - generic [ref=f111e297]: Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes.
+                          - generic [ref=f111e301]: Track Topic
+                  - link "Whoop 1.83M Volume +546% Growth Wearable health and fitness tracker that provides continuous monitoring of various health metrics, including heart rate, sleep, calories, stress levels, exercise duration, and blood oxygen saturation. The latest model, Whoop 4.0, is compatible with Android and iOS devices and typically comes with a subscription service for extended use, differentiating itself with its comprehensive data analytics and personalized insights. Whoop is primarily targeted at athletes, fitness enthusiasts, and individuals seeking detailed health and performance tracking. Track Topic" [ref=f111e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/whoop
+                    - link "Whoop 1.83M Volume +546% Growth Wearable health and fitness tracker that provides continuous monitoring of various health metrics, including heart rate, sleep, calories, stress levels, exercise duration, and blood oxygen saturation. The latest model, Whoop 4.0, is compatible with Android and iOS devices and typically comes with a subscription service for extended use, differentiating itself with its comprehensive data analytics and personalized insights. Whoop is primarily targeted at athletes, fitness enthusiasts, and individuals seeking detailed health and performance tracking. Track Topic" [ref=f111e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/whoop
+                      - generic [ref=f111e305]:
+                        - generic [ref=f111e306]:
+                          - generic [ref=f111e308]: Whoop
+                          - generic [ref=f111e311]:
+                            - generic [ref=f111e312]:
+                              - generic [ref=f111e313]: 1.83M
+                              - generic [ref=f111e314]: Volume
+                            - generic [ref=f111e315]:
+                              - generic [ref=f111e316]: +546%
+                              - generic [ref=f111e317]: Growth
+                        - generic [ref=f111e321]:
+                          - generic [ref=f111e322]: Wearable health and fitness tracker that provides continuous monitoring of various health metrics, including heart rate, sleep, calories, stress levels, exercise duration, and blood oxygen saturation. The latest model, Whoop 4.0, is compatible with Android and iOS devices and typically comes with a subscription service for extended use, differentiating itself with its comprehensive data analytics and personalized insights. Whoop is primarily targeted at athletes, fitness enthusiasts, and individuals seeking detailed health and performance tracking.
+                          - generic [ref=f111e326]: Track Topic
+                  - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f111e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                    - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f111e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                      - generic [ref=f111e330]:
+                        - generic [ref=f111e331]:
+                          - generic [ref=f111e333]: Sol De Janeiro
+                          - generic [ref=f111e336]:
+                            - generic [ref=f111e337]:
+                              - generic [ref=f111e338]: 1.5M
+                              - generic [ref=f111e339]: Volume
+                            - generic [ref=f111e340]:
+                              - generic [ref=f111e341]: +1850%
+                              - generic [ref=f111e342]: Growth
+                        - generic [ref=f111e346]:
+                          - generic [ref=f111e347]: Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience.
+                          - generic [ref=f111e351]: Track Topic
+                  - link "Carroten 823K Volume +567% Growth Brand specializing in sun care products, including sunscreens, tanning oils, and after-sun lotions. Carroten focuses on using natural ingredients and advanced formulations to provide effective sun protection and skin nourishment, differentiating itself with a commitment to high-quality, skin-friendly products. The brand primarily targets individuals seeking reliable and natural sun care solutions for various skin types and needs. Track Topic" [ref=f111e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/carroten
+                    - link "Carroten 823K Volume +567% Growth Brand specializing in sun care products, including sunscreens, tanning oils, and after-sun lotions. Carroten focuses on using natural ingredients and advanced formulations to provide effective sun protection and skin nourishment, differentiating itself with a commitment to high-quality, skin-friendly products. The brand primarily targets individuals seeking reliable and natural sun care solutions for various skin types and needs. Track Topic" [ref=f111e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/carroten
+                      - generic [ref=f111e355]:
+                        - generic [ref=f111e356]:
+                          - generic [ref=f111e358]: Carroten
+                          - generic [ref=f111e361]:
+                            - generic [ref=f111e362]:
+                              - generic [ref=f111e363]: 823K
+                              - generic [ref=f111e364]: Volume
+                            - generic [ref=f111e365]:
+                              - generic [ref=f111e366]: +567%
+                              - generic [ref=f111e367]: Growth
+                        - generic [ref=f111e371]:
+                          - generic [ref=f111e372]: Brand specializing in sun care products, including sunscreens, tanning oils, and after-sun lotions. Carroten focuses on using natural ingredients and advanced formulations to provide effective sun protection and skin nourishment, differentiating itself with a commitment to high-quality, skin-friendly products. The brand primarily targets individuals seeking reliable and natural sun care solutions for various skin types and needs.
+                          - generic [ref=f111e376]: Track Topic
+                  - link "Neuro 823K Volume +98% Growth Company that produces nootropic gum and mints designed to enhance cognitive function using ingredients such as natural caffeine, L-theanine, and B vitamins. These products aim to provide a convenient and quick way to boost mental performance, focus, and energy levels, differentiating themselves from traditional energy drinks and supplements. Neuro primarily targets individuals seeking cognitive enhancement and increased productivity, including students, professionals, and athletes. Track Topic" [ref=f111e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/neuro
+                    - link "Neuro 823K Volume +98% Growth Company that produces nootropic gum and mints designed to enhance cognitive function using ingredients such as natural caffeine, L-theanine, and B vitamins. These products aim to provide a convenient and quick way to boost mental performance, focus, and energy levels, differentiating themselves from traditional energy drinks and supplements. Neuro primarily targets individuals seeking cognitive enhancement and increased productivity, including students, professionals, and athletes. Track Topic" [ref=f111e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/neuro
+                      - generic [ref=f111e380]:
+                        - generic [ref=f111e381]:
+                          - generic [ref=f111e383]: Neuro
+                          - generic [ref=f111e386]:
+                            - generic [ref=f111e387]:
+                              - generic [ref=f111e388]: 823K
+                              - generic [ref=f111e389]: Volume
+                            - generic [ref=f111e390]:
+                              - generic [ref=f111e391]: +98%
+                              - generic [ref=f111e392]: Growth
+                        - generic [ref=f111e396]:
+                          - generic [ref=f111e397]: Company that produces nootropic gum and mints designed to enhance cognitive function using ingredients such as natural caffeine, L-theanine, and B vitamins. These products aim to provide a convenient and quick way to boost mental performance, focus, and energy levels, differentiating themselves from traditional energy drinks and supplements. Neuro primarily targets individuals seeking cognitive enhancement and increased productivity, including students, professionals, and athletes.
+                          - generic [ref=f111e401]: Track Topic
+                  - link "Geek bar 673K Volume +106% Growth Brand of disposable electronic cigarettes known for their realistic flavors and stable taste performance. One of their notable products, the Geek Bar Pulse, features a rechargeable battery via a USB-C port and a significant 16ml e-liquid capacity, allowing for up to 15,000 puffs, making it a more sustainable option compared to other disposable vapes. Geek Bar primarily targets adult smokers and vapers looking for a convenient and flavorful vaping experience. Track Topic" [ref=f111e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/geek-bar
+                    - link "Geek bar 673K Volume +106% Growth Brand of disposable electronic cigarettes known for their realistic flavors and stable taste performance. One of their notable products, the Geek Bar Pulse, features a rechargeable battery via a USB-C port and a significant 16ml e-liquid capacity, allowing for up to 15,000 puffs, making it a more sustainable option compared to other disposable vapes. Geek Bar primarily targets adult smokers and vapers looking for a convenient and flavorful vaping experience. Track Topic" [ref=f111e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/geek-bar
+                      - generic [ref=f111e405]:
+                        - generic [ref=f111e406]:
+                          - generic [ref=f111e408]: Geek bar
+                          - generic [ref=f111e411]:
+                            - generic [ref=f111e412]:
+                              - generic [ref=f111e413]: 673K
+                              - generic [ref=f111e414]: Volume
+                            - generic [ref=f111e415]:
+                              - generic [ref=f111e416]: +106%
+                              - generic [ref=f111e417]: Growth
+                        - generic [ref=f111e421]:
+                          - generic [ref=f111e422]: Brand of disposable electronic cigarettes known for their realistic flavors and stable taste performance. One of their notable products, the Geek Bar Pulse, features a rechargeable battery via a USB-C port and a significant 16ml e-liquid capacity, allowing for up to 15,000 puffs, making it a more sustainable option compared to other disposable vapes. Geek Bar primarily targets adult smokers and vapers looking for a convenient and flavorful vaping experience.
+                          - generic [ref=f111e426]: Track Topic
+                  - link "Kinder's 673K Volume +671% Growth Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings. Track Topic" [ref=f111e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kinders
+                    - link "Kinder's 673K Volume +671% Growth Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings. Track Topic" [ref=f111e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kinders
+                      - generic [ref=f111e430]:
+                        - generic [ref=f111e431]:
+                          - generic [ref=f111e433]: Kinder's
+                          - generic [ref=f111e436]:
+                            - generic [ref=f111e437]:
+                              - generic [ref=f111e438]: 673K
+                              - generic [ref=f111e439]: Volume
+                            - generic [ref=f111e440]:
+                              - generic [ref=f111e441]: +671%
+                              - generic [ref=f111e442]: Growth
+                        - generic [ref=f111e446]:
+                          - generic [ref=f111e447]: Company specializing in BBQ products such as seasonings, rubs, and sauces. Founded in 1946, it is dedicated to providing high-quality and flavorful food products, differentiating itself through its long-standing tradition and commitment to taste. The target demographic includes BBQ enthusiasts and home cooks seeking premium BBQ flavors and seasonings.
+                          - generic [ref=f111e451]: Track Topic
+                  - link "Vitals 550K Volume +179% Growth Software tool that enables tracking of customers from prospect to resident in a single integrated web-based solution. Vitals offers functionalities for lead management and census tracking, providing a streamlined process for managing customer data and interactions. This tool is particularly beneficial for businesses and organizations that require efficient customer tracking and management solutions. Track Topic" [ref=f111e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vitals
+                    - link "Vitals 550K Volume +179% Growth Software tool that enables tracking of customers from prospect to resident in a single integrated web-based solution. Vitals offers functionalities for lead management and census tracking, providing a streamlined process for managing customer data and interactions. This tool is particularly beneficial for businesses and organizations that require efficient customer tracking and management solutions. Track Topic" [ref=f111e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vitals
+                      - generic [ref=f111e455]:
+                        - generic [ref=f111e456]:
+                          - generic [ref=f111e458]: Vitals
+                          - generic [ref=f111e461]:
+                            - generic [ref=f111e462]:
+                              - generic [ref=f111e463]: 550K
+                              - generic [ref=f111e464]: Volume
+                            - generic [ref=f111e465]:
+                              - generic [ref=f111e466]: +179%
+                              - generic [ref=f111e467]: Growth
+                        - generic [ref=f111e471]:
+                          - generic [ref=f111e472]: Software tool that enables tracking of customers from prospect to resident in a single integrated web-based solution. Vitals offers functionalities for lead management and census tracking, providing a streamlined process for managing customer data and interactions. This tool is particularly beneficial for businesses and organizations that require efficient customer tracking and management solutions.
+                          - generic [ref=f111e476]: Track Topic
+                  - link "Loop earplugs 450K Volume +1900% Growth Loop earplugs are designed to protect ears from harmful noise levels while still allowing important sounds to be heard. They offer different models tailored for specific needs, such as Loop Quiet for maximum noise reduction, Loop Experience for maintaining sound quality in loud environments, and Loop Engage for reducing background noise in social situations. These earplugs are comfortable, reusable, and come in various sizes to ensure a perfect fit, making them suitable for individuals seeking effective and stylish hearing protection. Track Topic" [ref=f111e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/loop-earplugs
+                    - link "Loop earplugs 450K Volume +1900% Growth Loop earplugs are designed to protect ears from harmful noise levels while still allowing important sounds to be heard. They offer different models tailored for specific needs, such as Loop Quiet for maximum noise reduction, Loop Experience for maintaining sound quality in loud environments, and Loop Engage for reducing background noise in social situations. These earplugs are comfortable, reusable, and come in various sizes to ensure a perfect fit, making them suitable for individuals seeking effective and stylish hearing protection. Track Topic" [ref=f111e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/loop-earplugs
+                      - generic [ref=f111e480]:
+                        - generic [ref=f111e481]:
+                          - generic [ref=f111e483]: Loop earplugs
+                          - generic [ref=f111e486]:
+                            - generic [ref=f111e487]:
+                              - generic [ref=f111e488]: 450K
+                              - generic [ref=f111e489]: Volume
+                            - generic [ref=f111e490]:
+                              - generic [ref=f111e491]: +1900%
+                              - generic [ref=f111e492]: Growth
+                        - generic [ref=f111e496]:
+                          - generic [ref=f111e497]: Loop earplugs are designed to protect ears from harmful noise levels while still allowing important sounds to be heard. They offer different models tailored for specific needs, such as Loop Quiet for maximum noise reduction, Loop Experience for maintaining sound quality in loud environments, and Loop Engage for reducing background noise in social situations. These earplugs are comfortable, reusable, and come in various sizes to ensure a perfect fit, making them suitable for individuals seeking effective and stylish hearing protection.
+                          - generic [ref=f111e501]: Track Topic
+                  - link "Coros 368K Volume +267% Growth A company specializing in performance sports wearables, COROS Wearables Inc. focuses on developing technology to help athletes train and perform at their best. Founded in 2014 and headquartered in Shenzhen, Guangdong, China, the company offers advanced sports watches and other wearable devices designed to evaluate fitness, fatigue, and performance, particularly for outdoor and mountain sports. COROS primarily targets athletes and outdoor enthusiasts seeking high-performance, reliable wearables to enhance their training and performance metrics. Track Topic" [ref=f111e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/coros
+                    - link "Coros 368K Volume +267% Growth A company specializing in performance sports wearables, COROS Wearables Inc. focuses on developing technology to help athletes train and perform at their best. Founded in 2014 and headquartered in Shenzhen, Guangdong, China, the company offers advanced sports watches and other wearable devices designed to evaluate fitness, fatigue, and performance, particularly for outdoor and mountain sports. COROS primarily targets athletes and outdoor enthusiasts seeking high-performance, reliable wearables to enhance their training and performance metrics. Track Topic" [ref=f111e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/coros
+                      - generic [ref=f111e505]:
+                        - generic [ref=f111e506]:
+                          - generic [ref=f111e508]: Coros
+                          - generic [ref=f111e511]:
+                            - generic [ref=f111e512]:
+                              - generic [ref=f111e513]: 368K
+                              - generic [ref=f111e514]: Volume
+                            - generic [ref=f111e515]:
+                              - generic [ref=f111e516]: +267%
+                              - generic [ref=f111e517]: Growth
+                        - generic [ref=f111e521]:
+                          - generic [ref=f111e522]: A company specializing in performance sports wearables, COROS Wearables Inc. focuses on developing technology to help athletes train and perform at their best. Founded in 2014 and headquartered in Shenzhen, Guangdong, China, the company offers advanced sports watches and other wearable devices designed to evaluate fitness, fatigue, and performance, particularly for outdoor and mountain sports. COROS primarily targets athletes and outdoor enthusiasts seeking high-performance, reliable wearables to enhance their training and performance metrics.
+                          - generic [ref=f111e526]: Track Topic
+                  - link "Grounding 368K Volume +236% Growth Grounding can refer to several concepts depending on the context, such as electrical grounding, psychological grounding techniques, or grounding in linguistics and philosophy. Electrical grounding is a safety measure used in electrical systems to prevent electric shock by connecting circuits to the ground. Psychological grounding techniques help individuals stay present and manage anxiety, while linguistic and philosophical grounding deals with establishing relevance and context in language or the relationship between fundamental aspects of reality. Track Topic" [ref=f111e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grounding
+                    - link "Grounding 368K Volume +236% Growth Grounding can refer to several concepts depending on the context, such as electrical grounding, psychological grounding techniques, or grounding in linguistics and philosophy. Electrical grounding is a safety measure used in electrical systems to prevent electric shock by connecting circuits to the ground. Psychological grounding techniques help individuals stay present and manage anxiety, while linguistic and philosophical grounding deals with establishing relevance and context in language or the relationship between fundamental aspects of reality. Track Topic" [ref=f111e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grounding
+                      - generic [ref=f111e530]:
+                        - generic [ref=f111e531]:
+                          - generic [ref=f111e533]: Grounding
+                          - generic [ref=f111e536]:
+                            - generic [ref=f111e537]:
+                              - generic [ref=f111e538]: 368K
+                              - generic [ref=f111e539]: Volume
+                            - generic [ref=f111e540]:
+                              - generic [ref=f111e541]: +236%
+                              - generic [ref=f111e542]: Growth
+                        - generic [ref=f111e546]:
+                          - generic [ref=f111e547]: Grounding can refer to several concepts depending on the context, such as electrical grounding, psychological grounding techniques, or grounding in linguistics and philosophy. Electrical grounding is a safety measure used in electrical systems to prevent electric shock by connecting circuits to the ground. Psychological grounding techniques help individuals stay present and manage anxiety, while linguistic and philosophical grounding deals with establishing relevance and context in language or the relationship between fundamental aspects of reality.
+                          - generic [ref=f111e551]: Track Topic
+                  - link "Tenga 368K Volume +117% Growth A well-known brand specializing in the design and manufacture of adult toys, particularly male masturbators. Based in Japan, the company has gained international recognition for its innovative and discreet products, including the Tenga Egg, Tenga Cup, and Tenga Flip Hole. These products are designed to provide a pleasurable experience while maintaining a high level of hygiene and ease of use, primarily targeting adult males seeking high-quality personal pleasure devices. Track Topic" [ref=f111e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tenga
+                    - link "Tenga 368K Volume +117% Growth A well-known brand specializing in the design and manufacture of adult toys, particularly male masturbators. Based in Japan, the company has gained international recognition for its innovative and discreet products, including the Tenga Egg, Tenga Cup, and Tenga Flip Hole. These products are designed to provide a pleasurable experience while maintaining a high level of hygiene and ease of use, primarily targeting adult males seeking high-quality personal pleasure devices. Track Topic" [ref=f111e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tenga
+                      - generic [ref=f111e555]:
+                        - generic [ref=f111e556]:
+                          - generic [ref=f111e558]: Tenga
+                          - generic [ref=f111e561]:
+                            - generic [ref=f111e562]:
+                              - generic [ref=f111e563]: 368K
+                              - generic [ref=f111e564]: Volume
+                            - generic [ref=f111e565]:
+                              - generic [ref=f111e566]: +117%
+                              - generic [ref=f111e567]: Growth
+                        - generic [ref=f111e571]:
+                          - generic [ref=f111e572]: A well-known brand specializing in the design and manufacture of adult toys, particularly male masturbators. Based in Japan, the company has gained international recognition for its innovative and discreet products, including the Tenga Egg, Tenga Cup, and Tenga Flip Hole. These products are designed to provide a pleasurable experience while maintaining a high level of hygiene and ease of use, primarily targeting adult males seeking high-quality personal pleasure devices.
+                          - generic [ref=f111e576]: Track Topic
+                  - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f111e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                    - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f111e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                      - generic [ref=f111e580]:
+                        - generic [ref=f111e581]:
+                          - generic [ref=f111e583]: momcozy
+                          - generic [ref=f111e586]:
+                            - generic [ref=f111e587]:
+                              - generic [ref=f111e588]: 368K
+                              - generic [ref=f111e589]: Volume
+                            - generic [ref=f111e590]:
+                              - generic [ref=f111e591]: +6700%
+                              - generic [ref=f111e592]: Growth
+                        - generic [ref=f111e596]:
+                          - generic [ref=f111e597]: Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products.
+                          - generic [ref=f111e601]: Track Topic
+                  - link "Dr. Squatch 301K Volume +107% Growth An American personal care company founded in 2013, specializing in organic and natural handmade soap and other personal care products. The company differentiates itself by focusing on high-quality, natural ingredients and marketing its products specifically towards men, offering a range of items including bar soap, toothpaste, and deodorant. Dr. Squatch primarily targets men who are interested in natural and organic personal care solutions. Track Topic" [ref=f111e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dr-squatch
+                    - link "Dr. Squatch 301K Volume +107% Growth An American personal care company founded in 2013, specializing in organic and natural handmade soap and other personal care products. The company differentiates itself by focusing on high-quality, natural ingredients and marketing its products specifically towards men, offering a range of items including bar soap, toothpaste, and deodorant. Dr. Squatch primarily targets men who are interested in natural and organic personal care solutions. Track Topic" [ref=f111e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dr-squatch
+                      - generic [ref=f111e605]:
+                        - generic [ref=f111e606]:
+                          - generic [ref=f111e608]: Dr. Squatch
+                          - generic [ref=f111e611]:
+                            - generic [ref=f111e612]:
+                              - generic [ref=f111e613]: 301K
+                              - generic [ref=f111e614]: Volume
+                            - generic [ref=f111e615]:
+                              - generic [ref=f111e616]: +107%
+                              - generic [ref=f111e617]: Growth
+                        - generic [ref=f111e621]:
+                          - generic [ref=f111e622]: An American personal care company founded in 2013, specializing in organic and natural handmade soap and other personal care products. The company differentiates itself by focusing on high-quality, natural ingredients and marketing its products specifically towards men, offering a range of items including bar soap, toothpaste, and deodorant. Dr. Squatch primarily targets men who are interested in natural and organic personal care solutions.
+                          - generic [ref=f111e626]: Track Topic
+                  - link "LMNT 301K Volume +775% Growth Brand offering zero-sugar electrolyte drinks and hydration powder packets designed to provide essential electrolytes without added sugars. These products are suitable for keto and paleo diets, differentiating themselves by avoiding dodgy ingredients and offering various forms such as powder packets and carbonated drinks. LMNT primarily targets health-conscious individuals, athletes, and those following specific dietary regimens like keto and paleo. Track Topic" [ref=f111e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lmnt
+                    - link "LMNT 301K Volume +775% Growth Brand offering zero-sugar electrolyte drinks and hydration powder packets designed to provide essential electrolytes without added sugars. These products are suitable for keto and paleo diets, differentiating themselves by avoiding dodgy ingredients and offering various forms such as powder packets and carbonated drinks. LMNT primarily targets health-conscious individuals, athletes, and those following specific dietary regimens like keto and paleo. Track Topic" [ref=f111e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lmnt
+                      - generic [ref=f111e630]:
+                        - generic [ref=f111e631]:
+                          - generic [ref=f111e633]: LMNT
+                          - generic [ref=f111e636]:
+                            - generic [ref=f111e637]:
+                              - generic [ref=f111e638]: 301K
+                              - generic [ref=f111e639]: Volume
+                            - generic [ref=f111e640]:
+                              - generic [ref=f111e641]: +775%
+                              - generic [ref=f111e642]: Growth
+                        - generic [ref=f111e646]:
+                          - generic [ref=f111e647]: Brand offering zero-sugar electrolyte drinks and hydration powder packets designed to provide essential electrolytes without added sugars. These products are suitable for keto and paleo diets, differentiating themselves by avoiding dodgy ingredients and offering various forms such as powder packets and carbonated drinks. LMNT primarily targets health-conscious individuals, athletes, and those following specific dietary regimens like keto and paleo.
+                          - generic [ref=f111e651]: Track Topic
+                  - link "Blue Chew 246K Volume +233% Growth Service offering chewable tablets for the treatment of erectile dysfunction (ED). The tablets contain active ingredients like sildenafil, tadalafil, or vardenafil, which are designed to help individuals develop or maintain an erection and improve the quality and duration of erections. Blue Chew primarily targets men experiencing erectile dysfunction or those seeking to enhance their sexual performance. Track Topic" [ref=f111e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blue-chew
+                    - link "Blue Chew 246K Volume +233% Growth Service offering chewable tablets for the treatment of erectile dysfunction (ED). The tablets contain active ingredients like sildenafil, tadalafil, or vardenafil, which are designed to help individuals develop or maintain an erection and improve the quality and duration of erections. Blue Chew primarily targets men experiencing erectile dysfunction or those seeking to enhance their sexual performance. Track Topic" [ref=f111e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blue-chew
+                      - generic [ref=f111e655]:
+                        - generic [ref=f111e656]:
+                          - generic [ref=f111e658]: Blue Chew
+                          - generic [ref=f111e661]:
+                            - generic [ref=f111e662]:
+                              - generic [ref=f111e663]: 246K
+                              - generic [ref=f111e664]: Volume
+                            - generic [ref=f111e665]:
+                              - generic [ref=f111e666]: +233%
+                              - generic [ref=f111e667]: Growth
+                        - generic [ref=f111e671]:
+                          - generic [ref=f111e672]: Service offering chewable tablets for the treatment of erectile dysfunction (ED). The tablets contain active ingredients like sildenafil, tadalafil, or vardenafil, which are designed to help individuals develop or maintain an erection and improve the quality and duration of erections. Blue Chew primarily targets men experiencing erectile dysfunction or those seeking to enhance their sexual performance.
+                          - generic [ref=f111e676]: Track Topic
+                  - link "Carpe deodorant 246K Volume +1775% Growth Clinical strength antiperspirant and deodorant designed to combat excessive sweating. It offers various scents and is priced around $19.95, available for purchase on the Carpe website and Amazon, with positive reviews and a 60-day return policy. This product is targeted at individuals who experience excessive sweating and are seeking a reliable solution to manage it. Track Topic" [ref=f111e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/carpe-deodorant
+                    - link "Carpe deodorant 246K Volume +1775% Growth Clinical strength antiperspirant and deodorant designed to combat excessive sweating. It offers various scents and is priced around $19.95, available for purchase on the Carpe website and Amazon, with positive reviews and a 60-day return policy. This product is targeted at individuals who experience excessive sweating and are seeking a reliable solution to manage it. Track Topic" [ref=f111e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/carpe-deodorant
+                      - generic [ref=f111e680]:
+                        - generic [ref=f111e681]:
+                          - generic [ref=f111e683]: Carpe deodorant
+                          - generic [ref=f111e686]:
+                            - generic [ref=f111e687]:
+                              - generic [ref=f111e688]: 246K
+                              - generic [ref=f111e689]: Volume
+                            - generic [ref=f111e690]:
+                              - generic [ref=f111e691]: +1775%
+                              - generic [ref=f111e692]: Growth
+                        - generic [ref=f111e696]:
+                          - generic [ref=f111e697]: Clinical strength antiperspirant and deodorant designed to combat excessive sweating. It offers various scents and is priced around $19.95, available for purchase on the Carpe website and Amazon, with positive reviews and a 60-day return policy. This product is targeted at individuals who experience excessive sweating and are seeking a reliable solution to manage it.
+                          - generic [ref=f111e701]: Track Topic
+                  - link "Cure, Inc. 246K Volume +23% Growth Female-founded company specializing in hydration products. Cure, Inc. differentiates itself by offering a range of hydration solutions that are accessible through their website, Amazon, Thrive Market, and over 13,000 retail locations including CVS, Walgreens, Sprouts, and Kroger. The target demographic includes health-conscious consumers seeking convenient and effective hydration options. Track Topic" [ref=f111e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cure-inc
+                    - link "Cure, Inc. 246K Volume +23% Growth Female-founded company specializing in hydration products. Cure, Inc. differentiates itself by offering a range of hydration solutions that are accessible through their website, Amazon, Thrive Market, and over 13,000 retail locations including CVS, Walgreens, Sprouts, and Kroger. The target demographic includes health-conscious consumers seeking convenient and effective hydration options. Track Topic" [ref=f111e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cure-inc
+                      - generic [ref=f111e705]:
+                        - generic [ref=f111e706]:
+                          - generic [ref=f111e708]: Cure, Inc.
+                          - generic [ref=f111e711]:
+                            - generic [ref=f111e712]:
+                              - generic [ref=f111e713]: 246K
+                              - generic [ref=f111e714]: Volume
+                            - generic [ref=f111e715]:
+                              - generic [ref=f111e716]: +23%
+                              - generic [ref=f111e717]: Growth
+                        - generic [ref=f111e721]:
+                          - generic [ref=f111e722]: Female-founded company specializing in hydration products. Cure, Inc. differentiates itself by offering a range of hydration solutions that are accessible through their website, Amazon, Thrive Market, and over 13,000 retail locations including CVS, Walgreens, Sprouts, and Kroger. The target demographic includes health-conscious consumers seeking convenient and effective hydration options.
+                          - generic [ref=f111e726]: Track Topic
+                  - link "Grow therapy 246K Volume +1425% Growth This company facilitates access to mental healthcare by connecting clients with qualified in-network therapists. It differentiates itself by focusing on expanding access to mental health services through a network of vetted professionals, ensuring clients receive appropriate care. The primary beneficiaries of this service are individuals seeking mental health support who prefer or require in-network therapy options. Track Topic" [ref=f111e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grow-therapy
+                    - link "Grow therapy 246K Volume +1425% Growth This company facilitates access to mental healthcare by connecting clients with qualified in-network therapists. It differentiates itself by focusing on expanding access to mental health services through a network of vetted professionals, ensuring clients receive appropriate care. The primary beneficiaries of this service are individuals seeking mental health support who prefer or require in-network therapy options. Track Topic" [ref=f111e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grow-therapy
+                      - generic [ref=f111e730]:
+                        - generic [ref=f111e731]:
+                          - generic [ref=f111e733]: Grow therapy
+                          - generic [ref=f111e736]:
+                            - generic [ref=f111e737]:
+                              - generic [ref=f111e738]: 246K
+                              - generic [ref=f111e739]: Volume
+                            - generic [ref=f111e740]:
+                              - generic [ref=f111e741]: +1425%
+                              - generic [ref=f111e742]: Growth
+                        - generic [ref=f111e746]:
+                          - generic [ref=f111e747]: This company facilitates access to mental healthcare by connecting clients with qualified in-network therapists. It differentiates itself by focusing on expanding access to mental health services through a network of vetted professionals, ensuring clients receive appropriate care. The primary beneficiaries of this service are individuals seeking mental health support who prefer or require in-network therapy options.
+                          - generic [ref=f111e751]: Track Topic
+                  - link "Oura 246K Volume +1567% Growth The company is recognized for its innovative smart ring, which monitors various health metrics such as sleep patterns, physical activity, heart rate, and body temperature to deliver comprehensive health insights. This product differentiates itself by offering a discreet, wearable solution that provides users with detailed health data and personalized recommendations to improve overall well-being. The Oura Ring is primarily targeted at health-conscious individuals seeking to optimize their lifestyle through advanced health tracking technology. Track Topic" [ref=f111e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/oura-dr2Epngs
+                    - link "Oura 246K Volume +1567% Growth The company is recognized for its innovative smart ring, which monitors various health metrics such as sleep patterns, physical activity, heart rate, and body temperature to deliver comprehensive health insights. This product differentiates itself by offering a discreet, wearable solution that provides users with detailed health data and personalized recommendations to improve overall well-being. The Oura Ring is primarily targeted at health-conscious individuals seeking to optimize their lifestyle through advanced health tracking technology. Track Topic" [ref=f111e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/oura-dr2Epngs
+                      - generic [ref=f111e755]:
+                        - generic [ref=f111e756]:
+                          - generic [ref=f111e758]: Oura
+                          - generic [ref=f111e761]:
+                            - generic [ref=f111e762]:
+                              - generic [ref=f111e763]: 246K
+                              - generic [ref=f111e764]: Volume
+                            - generic [ref=f111e765]:
+                              - generic [ref=f111e766]: +1567%
+                              - generic [ref=f111e767]: Growth
+                        - generic [ref=f111e771]:
+                          - generic [ref=f111e772]: The company is recognized for its innovative smart ring, which monitors various health metrics such as sleep patterns, physical activity, heart rate, and body temperature to deliver comprehensive health insights. This product differentiates itself by offering a discreet, wearable solution that provides users with detailed health data and personalized recommendations to improve overall well-being. The Oura Ring is primarily targeted at health-conscious individuals seeking to optimize their lifestyle through advanced health tracking technology.
+                          - generic [ref=f111e776]: Track Topic
+                  - link "Ringconn 246K Volume +6900% Growth A company that provides a smart ring aimed at monitoring sleep and tracking various health metrics to enhance overall wellness. The smart ring utilizes advanced sensors and AI algorithms to offer detailed insights into the user's health, setting it apart from other wearable health devices. It primarily targets health-conscious individuals seeking to improve their wellness through technology-driven solutions. Track Topic" [ref=f111e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ringconn
+                    - link "Ringconn 246K Volume +6900% Growth A company that provides a smart ring aimed at monitoring sleep and tracking various health metrics to enhance overall wellness. The smart ring utilizes advanced sensors and AI algorithms to offer detailed insights into the user's health, setting it apart from other wearable health devices. It primarily targets health-conscious individuals seeking to improve their wellness through technology-driven solutions. Track Topic" [ref=f111e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ringconn
+                      - generic [ref=f111e780]:
+                        - generic [ref=f111e781]:
+                          - generic [ref=f111e783]: Ringconn
+                          - generic [ref=f111e786]:
+                            - generic [ref=f111e787]:
+                              - generic [ref=f111e788]: 246K
+                              - generic [ref=f111e789]: Volume
+                            - generic [ref=f111e790]:
+                              - generic [ref=f111e791]: +6900%
+                              - generic [ref=f111e792]: Growth
+                        - generic [ref=f111e796]:
+                          - generic [ref=f111e797]: A company that provides a smart ring aimed at monitoring sleep and tracking various health metrics to enhance overall wellness. The smart ring utilizes advanced sensors and AI algorithms to offer detailed insights into the user's health, setting it apart from other wearable health devices. It primarily targets health-conscious individuals seeking to improve their wellness through technology-driven solutions.
+                          - generic [ref=f111e801]: Track Topic
+                  - link "Salt and stone 246K Volume +1014% Growth Brand offering personal care products such as deodorants and body washes, marketed as natural and cruelty-free. The products are free from harmful chemicals like parabens and sulfates, differentiating them from many conventional personal care items. Salt and Stone primarily targets health-conscious consumers seeking eco-friendly and non-toxic personal care solutions. Track Topic" [ref=f111e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/salt-and-stone
+                    - link "Salt and stone 246K Volume +1014% Growth Brand offering personal care products such as deodorants and body washes, marketed as natural and cruelty-free. The products are free from harmful chemicals like parabens and sulfates, differentiating them from many conventional personal care items. Salt and Stone primarily targets health-conscious consumers seeking eco-friendly and non-toxic personal care solutions. Track Topic" [ref=f111e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/salt-and-stone
+                      - generic [ref=f111e805]:
+                        - generic [ref=f111e806]:
+                          - generic [ref=f111e808]: Salt and stone
+                          - generic [ref=f111e811]:
+                            - generic [ref=f111e812]:
+                              - generic [ref=f111e813]: 246K
+                              - generic [ref=f111e814]: Volume
+                            - generic [ref=f111e815]:
+                              - generic [ref=f111e816]: +1014%
+                              - generic [ref=f111e817]: Growth
+                        - generic [ref=f111e821]:
+                          - generic [ref=f111e822]: Brand offering personal care products such as deodorants and body washes, marketed as natural and cruelty-free. The products are free from harmful chemicals like parabens and sulfates, differentiating them from many conventional personal care items. Salt and Stone primarily targets health-conscious consumers seeking eco-friendly and non-toxic personal care solutions.
+                          - generic [ref=f111e826]: Track Topic
+                  - link "Wild deodorant 246K Volume +382% Growth Natural, eco-friendly, refillable, vegan, and cruelty-free deodorant offering long-lasting protection. It differentiates itself with a variety of scents and colors, and its refillable design reduces waste, making it a sustainable choice. This product is targeted at environmentally conscious consumers seeking effective and ethical personal care solutions. Track Topic" [ref=f111e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wild-deodorant
+                    - link "Wild deodorant 246K Volume +382% Growth Natural, eco-friendly, refillable, vegan, and cruelty-free deodorant offering long-lasting protection. It differentiates itself with a variety of scents and colors, and its refillable design reduces waste, making it a sustainable choice. This product is targeted at environmentally conscious consumers seeking effective and ethical personal care solutions. Track Topic" [ref=f111e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wild-deodorant
+                      - generic [ref=f111e830]:
+                        - generic [ref=f111e831]:
+                          - generic [ref=f111e833]: Wild deodorant
+                          - generic [ref=f111e836]:
+                            - generic [ref=f111e837]:
+                              - generic [ref=f111e838]: 246K
+                              - generic [ref=f111e839]: Volume
+                            - generic [ref=f111e840]:
+                              - generic [ref=f111e841]: +382%
+                              - generic [ref=f111e842]: Growth
+                        - generic [ref=f111e846]:
+                          - generic [ref=f111e847]: Natural, eco-friendly, refillable, vegan, and cruelty-free deodorant offering long-lasting protection. It differentiates itself with a variety of scents and colors, and its refillable design reduces waste, making it a sustainable choice. This product is targeted at environmentally conscious consumers seeking effective and ethical personal care solutions.
+                          - generic [ref=f111e851]: Track Topic
+                  - link "Cando 201K Volume +100% Growth Centralized online resource offering hard-to-find products, services, and information for people with mobility disabilities. Cando aims to inspire independence and improve daily living by providing specialized resources that are often difficult to locate, setting it apart from general marketplaces. The primary beneficiaries are individuals with mobility disabilities and their support services seeking tailored solutions to enhance their quality of life. Track Topic" [ref=f111e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cando
+                    - link "Cando 201K Volume +100% Growth Centralized online resource offering hard-to-find products, services, and information for people with mobility disabilities. Cando aims to inspire independence and improve daily living by providing specialized resources that are often difficult to locate, setting it apart from general marketplaces. The primary beneficiaries are individuals with mobility disabilities and their support services seeking tailored solutions to enhance their quality of life. Track Topic" [ref=f111e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cando
+                      - generic [ref=f111e855]:
+                        - generic [ref=f111e856]:
+                          - generic [ref=f111e858]: Cando
+                          - generic [ref=f111e861]:
+                            - generic [ref=f111e862]:
+                              - generic [ref=f111e863]: 201K
+                              - generic [ref=f111e864]: Volume
+                            - generic [ref=f111e865]:
+                              - generic [ref=f111e866]: +100%
+                              - generic [ref=f111e867]: Growth
+                        - generic [ref=f111e871]:
+                          - generic [ref=f111e872]: Centralized online resource offering hard-to-find products, services, and information for people with mobility disabilities. Cando aims to inspire independence and improve daily living by providing specialized resources that are often difficult to locate, setting it apart from general marketplaces. The primary beneficiaries are individuals with mobility disabilities and their support services seeking tailored solutions to enhance their quality of life.
+                          - generic [ref=f111e876]: Track Topic
+                  - link "FlexiSpot 201K Volume +675% Growth Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments. Track Topic" [ref=f111e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/flexispot
+                    - link "FlexiSpot 201K Volume +675% Growth Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments. Track Topic" [ref=f111e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/flexispot
+                      - generic [ref=f111e880]:
+                        - generic [ref=f111e881]:
+                          - generic [ref=f111e883]: FlexiSpot
+                          - generic [ref=f111e886]:
+                            - generic [ref=f111e887]:
+                              - generic [ref=f111e888]: 201K
+                              - generic [ref=f111e889]: Volume
+                            - generic [ref=f111e890]:
+                              - generic [ref=f111e891]: +675%
+                              - generic [ref=f111e892]: Growth
+                        - generic [ref=f111e896]:
+                          - generic [ref=f111e897]: Company specializing in kinetic furniture designed to adapt and create more space for various activities at a desk. FlexiSpot's product range includes height-adjustable desks, bike chairs, monitor stands, and other ergonomic office solutions, distinguished by their advanced design, sturdiness, and eco-friendly materials. The company's offerings are targeted at individuals and businesses seeking flexible, dynamic, and ergonomic work environments.
+                          - generic [ref=f111e901]: Track Topic
+                  - link "Function health 201K Volume +1567% Growth Healthcare technology company offering an insurance-free model with transparent pricing. Function Health partners with independent providers to deliver laboratory and medical services, aiming to simplify access to healthcare. It primarily targets individuals seeking straightforward, cost-effective healthcare solutions without the complexities of traditional insurance models. Track Topic" [ref=f111e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/function-health-R6FLPLsZ
+                    - link "Function health 201K Volume +1567% Growth Healthcare technology company offering an insurance-free model with transparent pricing. Function Health partners with independent providers to deliver laboratory and medical services, aiming to simplify access to healthcare. It primarily targets individuals seeking straightforward, cost-effective healthcare solutions without the complexities of traditional insurance models. Track Topic" [ref=f111e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/function-health-R6FLPLsZ
+                      - generic [ref=f111e905]:
+                        - generic [ref=f111e906]:
+                          - generic [ref=f111e908]: Function health
+                          - generic [ref=f111e911]:
+                            - generic [ref=f111e912]:
+                              - generic [ref=f111e913]: 201K
+                              - generic [ref=f111e914]: Volume
+                            - generic [ref=f111e915]:
+                              - generic [ref=f111e916]: +1567%
+                              - generic [ref=f111e917]: Growth
+                        - generic [ref=f111e921]:
+                          - generic [ref=f111e922]: Healthcare technology company offering an insurance-free model with transparent pricing. Function Health partners with independent providers to deliver laboratory and medical services, aiming to simplify access to healthcare. It primarily targets individuals seeking straightforward, cost-effective healthcare solutions without the complexities of traditional insurance models.
+                          - generic [ref=f111e926]: Track Topic
+                  - link "Manucurist 201K Volume +525% Growth Manucurist is a French nail care brand specializing in vegan and bio-sourced nail polishes and treatments. Founded in 1996, the company offers products free from harmful chemicals, focusing on clean formulations that prioritize both health and environmental sustainability. Manucurist caters to individuals seeking high-quality, eco-friendly nail care options. Track Topic" [ref=f111e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/manucurist-jNTZQGD3
+                    - link "Manucurist 201K Volume +525% Growth Manucurist is a French nail care brand specializing in vegan and bio-sourced nail polishes and treatments. Founded in 1996, the company offers products free from harmful chemicals, focusing on clean formulations that prioritize both health and environmental sustainability. Manucurist caters to individuals seeking high-quality, eco-friendly nail care options. Track Topic" [ref=f111e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/manucurist-jNTZQGD3
+                      - generic [ref=f111e930]:
+                        - generic [ref=f111e931]:
+                          - generic [ref=f111e933]: Manucurist
+                          - generic [ref=f111e936]:
+                            - generic [ref=f111e937]:
+                              - generic [ref=f111e938]: 201K
+                              - generic [ref=f111e939]: Volume
+                            - generic [ref=f111e940]:
+                              - generic [ref=f111e941]: +525%
+                              - generic [ref=f111e942]: Growth
+                        - generic [ref=f111e946]:
+                          - generic [ref=f111e947]: Manucurist is a French nail care brand specializing in vegan and bio-sourced nail polishes and treatments. Founded in 1996, the company offers products free from harmful chemicals, focusing on clean formulations that prioritize both health and environmental sustainability. Manucurist caters to individuals seeking high-quality, eco-friendly nail care options.
+                          - generic [ref=f111e951]: Track Topic
+                  - link "OLIPOP 201K Volume +520% Growth A beverage designed to taste like traditional soda while supporting microbiome and digestive health. It contains plant fiber, prebiotics, botanicals, and other ingredients aimed at making it a healthier and more delicious alternative to conventional sodas. OLIPOP is targeted at health-conscious consumers looking for a tasty yet beneficial drink option. Track Topic" [ref=f111e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/olipop-inc
+                    - link "OLIPOP 201K Volume +520% Growth A beverage designed to taste like traditional soda while supporting microbiome and digestive health. It contains plant fiber, prebiotics, botanicals, and other ingredients aimed at making it a healthier and more delicious alternative to conventional sodas. OLIPOP is targeted at health-conscious consumers looking for a tasty yet beneficial drink option. Track Topic" [ref=f111e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/olipop-inc
+                      - generic [ref=f111e955]:
+                        - generic [ref=f111e956]:
+                          - generic [ref=f111e958]: OLIPOP
+                          - generic [ref=f111e961]:
+                            - generic [ref=f111e962]:
+                              - generic [ref=f111e963]: 201K
+                              - generic [ref=f111e964]: Volume
+                            - generic [ref=f111e965]:
+                              - generic [ref=f111e966]: +520%
+                              - generic [ref=f111e967]: Growth
+                        - generic [ref=f111e971]:
+                          - generic [ref=f111e972]: A beverage designed to taste like traditional soda while supporting microbiome and digestive health. It contains plant fiber, prebiotics, botanicals, and other ingredients aimed at making it a healthier and more delicious alternative to conventional sodas. OLIPOP is targeted at health-conscious consumers looking for a tasty yet beneficial drink option.
+                          - generic [ref=f111e976]: Track Topic
+                  - link "Transparent Labs 201K Volume +2250% Growth A company based in American Fork, Utah, that produces and retails health and body growth supplements. They offer a range of products including bulk and lean pre-workout supplements and proteins, known for being free from gluten, GMOs, unnecessary fillers, and food dyes, with an emphasis on 100% formula transparency and no proprietary blends. Transparent Labs primarily targets fitness enthusiasts and health-conscious individuals seeking high-quality, transparent supplement options. Track Topic" [ref=f111e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/transparent-labs
+                    - link "Transparent Labs 201K Volume +2250% Growth A company based in American Fork, Utah, that produces and retails health and body growth supplements. They offer a range of products including bulk and lean pre-workout supplements and proteins, known for being free from gluten, GMOs, unnecessary fillers, and food dyes, with an emphasis on 100% formula transparency and no proprietary blends. Transparent Labs primarily targets fitness enthusiasts and health-conscious individuals seeking high-quality, transparent supplement options. Track Topic" [ref=f111e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/transparent-labs
+                      - generic [ref=f111e980]:
+                        - generic [ref=f111e981]:
+                          - generic [ref=f111e983]: Transparent Labs
+                          - generic [ref=f111e986]:
+                            - generic [ref=f111e987]:
+                              - generic [ref=f111e988]: 201K
+                              - generic [ref=f111e989]: Volume
+                            - generic [ref=f111e990]:
+                              - generic [ref=f111e991]: +2250%
+                              - generic [ref=f111e992]: Growth
+                        - generic [ref=f111e996]:
+                          - generic [ref=f111e997]: A company based in American Fork, Utah, that produces and retails health and body growth supplements. They offer a range of products including bulk and lean pre-workout supplements and proteins, known for being free from gluten, GMOs, unnecessary fillers, and food dyes, with an emphasis on 100% formula transparency and no proprietary blends. Transparent Labs primarily targets fitness enthusiasts and health-conscious individuals seeking high-quality, transparent supplement options.
+                          - generic [ref=f111e1001]: Track Topic
+                - generic [ref=f111e1003]:
+                  - generic [ref=f111e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f111e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f111e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f111e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f111e1008]
+              - contentinfo [ref=f111e1010]:
+                - paragraph [ref=f111e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f110e39]:
+          - list "유용한 링크" [ref=f110e41]:
+            - listitem [ref=f110e42]:
+              - link "쿠키 설정" [ref=f110e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f110e44]:
+              - link "법률 정보" [ref=f110e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f110e46]:
+              - link "문의하기" [ref=f110e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f110e48] [cursor=pointer]
+        - contentinfo [ref=f110e53]:
+          - generic [ref=f110e54]:
+            - generic [ref=f110e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f110e56]
+              - paragraph [ref=f110e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f110e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f110e59]:
+              - generic [ref=f110e60]:
+                - paragraph [ref=f110e61]: Semrush
+                - list [ref=f110e62]:
+                  - listitem [ref=f110e63]:
+                    - link "Semrush One" [ref=f110e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f110e65]:
+                    - link "기능" [ref=f110e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f110e67]:
+                    - link "가격" [ref=f110e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f110e69]:
+                    - link "Semrush 비교" [ref=f110e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f110e71]:
+                    - link "성공사례" [ref=f110e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f110e73]:
+                    - link "통계 자료 및 수치" [ref=f110e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f110e75]:
+                    - link "제휴 프로그램" [ref=f110e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f110e77]:
+                - paragraph [ref=f110e78]: 추가 도구
+                - list [ref=f110e79]:
+                  - listitem [ref=f110e80]:
+                    - link "엔터프라이즈 SEO" [ref=f110e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e82]:
+                    - link "엔터프라이즈 AIO" [ref=f110e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f110e84]:
+                    - link "엔터프라이즈 SI" [ref=f110e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f110e86]:
+                    - link "Insights24" [ref=f110e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e88]:
+                    - link "Mfour" [ref=f110e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e90]:
+                    - link "App Center" [ref=f110e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e92]:
+                    - link "상위 웹사이트" [ref=f110e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e94]:
+                    - link "무료 도구" [ref=f110e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f110e96]:
+                    - link "Sensor" [ref=f110e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f110e98]:
+                - paragraph [ref=f110e99]: 회사
+                - list [ref=f110e100]:
+                  - listitem [ref=f110e101]:
+                    - link "회사 정보" [ref=f110e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f110e103]:
+                    - link "뉴스" [ref=f110e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f110e105]:
+                    - link "지원 가능 직무" [ref=f110e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f110e107]:
+                    - link "파트너" [ref=f110e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f110e109]:
+                    - link "Semrush Select" [ref=f110e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f110e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f110e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f110e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f110e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f110e115]:
+                    - link "문의하기" [ref=f110e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f110e117]:
+                - generic [ref=f110e118]:
+                  - paragraph [ref=f110e119]: 지원
+                  - list [ref=f110e120]:
+                    - listitem [ref=f110e121]:
+                      - link "지식 베이스" [ref=f110e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f110e123]:
+                      - link "아카데미" [ref=f110e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f110e125]:
+                      - link "Semrush API" [ref=f110e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f110e127]:
+                  - paragraph [ref=f110e128]: 업계 뉴스
+                  - list [ref=f110e129]:
+                    - listitem [ref=f110e130]:
+                      - link "Semrush 블로그" [ref=f110e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f110e132]:
+                      - link "웨비나" [ref=f110e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f110e134]:
+                      - link "앰배서더 프로그램" [ref=f110e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f110e136]:
+              - list [ref=f110e137]:
+                - listitem [ref=f110e138]:
+                  - link "Semrush linkedin" [ref=f110e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f110e140]:
+                  - link "Semrush instagram" [ref=f110e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f110e142]:
+                  - link "Semrush tiktok" [ref=f110e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f110e144]:
+                  - link "Semrush youtube" [ref=f110e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f110e146]:
+                  - link "Semrush facebook" [ref=f110e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f110e148]:
+                  - link "Semrush twitter" [ref=f110e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f110e150]:
+                - link "Adobe" [ref=f110e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f110e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f110e154]:
+              - listitem [ref=f110e155]:
+                - link "개인정보처리방침" [ref=f110e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f110e157]:
+                - link "서비스 약관" [ref=f110e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f110e159]:
+                - link "쿠키 설정" [ref=f110e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f110e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f110e164]:
+    
+  - button "Open Intercom Messenger" [ref=f110e165] [cursor=pointer]:
+    - img [ref=f110e167]
+    - generic:
+      - img

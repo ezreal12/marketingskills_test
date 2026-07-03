@@ -1,0 +1,473 @@
+- generic [active] [ref=f77e1]:
+  - generic [ref=f77e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f77e4]
+    - generic [ref=f77e5]:
+      - main [ref=f77e6]:
+        - generic [ref=f77e8]:
+          - generic [ref=f77e10]:
+            - generic [ref=f77e11]:
+              - link "Go to Semrush home" [ref=f77e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f77e13]
+              - navigation [ref=f77e15]:
+                - link "My apps" [ref=f77e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f77e18]: My apps
+                - link "Store" [ref=f77e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f77e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f77e22]:
+              - link "Exploding Topics" [ref=f77e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f77e25]: Exploding Topics
+            - generic [ref=f77e26]:
+              - link "User manual" [ref=f77e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f77e28]:
+                  - img
+                  - generic [ref=f77e29]: User manual
+              - button "Send feedback" [ref=f77e30] [cursor=pointer]:
+                - generic [ref=f77e31]:
+                  - img
+                  - generic [ref=f77e32]: Send feedback
+              - button "Open the app settings menu" [ref=f77e33] [cursor=pointer]:
+                - img [ref=f77e35]
+          - iframe [ref=f77e38]:
+            - generic [ref=f78e81]:
+              - generic [ref=f78e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f78e83]:
+                  - link [ref=f78e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f78e85]
+                  - link "Dashboard" [ref=f78e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f78e105]
+                    - generic [ref=f78e109]: Dashboard
+                  - link "Trend Tracking" [ref=f78e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f78e112]
+                    - generic [ref=f78e120]: Trend Tracking
+                  - link "Trends Database" [ref=f78e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f78e123]
+                    - generic [ref=f78e128]: Trends Database
+                    - img [ref=f78e129]
+                  - link "TikTok Insights BETA" [ref=f78e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f78e133]
+                    - generic [ref=f78e137]: TikTok Insights
+                    - generic [ref=f78e138]: BETA
+                  - link "Trend Analysis" [ref=f78e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f78e141]
+                    - generic [ref=f78e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f78e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f78e148]
+                    - generic [ref=f78e151]: Trending Startups
+                  - link "Trending Products" [ref=f78e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f78e154]
+                    - generic [ref=f78e161]: Trending Products
+                  - link "Meta Trends" [ref=f78e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f78e164]
+                    - generic [ref=f78e168]: Meta Trends
+                  - link "Reports Library" [ref=f78e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f78e171]
+                    - generic [ref=f78e178]: Reports Library
+                  - link "API Access" [ref=f78e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f78e181]
+                    - generic [ref=f78e185]: API Access
+              - generic [ref=f78e187]:
+                - generic [ref=f78e189]:
+                  - heading "Birch toner" [level=1] [ref=f78e191]
+                  - generic [ref=f78e192]:
+                    - button "Export To CSV" [ref=f78e194] [cursor=pointer]:
+                      - img [ref=f78e195]
+                      - text: Export To CSV
+                    - link "Product Details" [ref=f78e199] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/product/birch-toner
+                      - generic [ref=f78e200]: Product Details
+                    - generic [ref=f78e204] [cursor=pointer]: Track Topic
+                - generic [ref=f78e205]:
+                  - generic [ref=f78e208]:
+                    - generic [ref=f78e209]:
+                      - button "5 years" [ref=f78e212] [cursor=pointer]:
+                        - generic [ref=f78e213]: 5 years
+                        - img [ref=f78e214]
+                      - generic [ref=f78e217]:
+                        - generic [ref=f78e218] [cursor=pointer]:
+                          - paragraph [ref=f78e219]:
+                            - img [ref=f78e220]
+                          - paragraph [ref=f78e222]: Forecast
+                          - generic [ref=f78e223]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f78e227]
+                    - generic [ref=f78e231]:
+                      - generic [ref=f78e232]:
+                        - generic [ref=f78e233]: "110"
+                        - generic [ref=f78e234]:
+                          - text: Volume
+                          - img [ref=f78e235]
+                      - generic [ref=f78e237]:
+                        - generic [ref=f78e238]: +4300%
+                        - generic [ref=f78e239]:
+                          - text: Growth
+                          - img [ref=f78e240]
+                  - generic [ref=f78e246]:
+                    - generic [ref=f78e247]:
+                      - text: About the Topic
+                      - img [ref=f78e250]
+                    - paragraph [ref=f78e254]: Skincare product designed to hydrate and protect the skin, presented in an ampoule-like form. It is infused with Birch Extract to form a moisture barrier and contains Vitamin Hyaluronic Acid for deep hydration, enhancing skin's moisture retention and overall health. Birch toner is particularly beneficial for individuals with dry or dehydrated skin seeking intensive hydration and a fortified skin barrier.
+                  - generic [ref=f78e255]:
+                    - generic [ref=f78e256]:
+                      - text: Channel Breakdown
+                      - img [ref=f78e257]
+                    - generic [ref=f78e260]:
+                      - img [ref=f78e263]
+                      - img [ref=f78e270]
+                      - img [ref=f78e277]
+                      - img [ref=f78e283]
+                      - img [ref=f78e291]
+                      - img [ref=f78e298]
+                      - img [ref=f78e305]
+                      - img [ref=f78e312]
+                    - generic [ref=f78e317]:
+                      - button [ref=f78e318] [cursor=pointer]:
+                        - img [ref=f78e319]
+                      - generic [ref=f78e323]:
+                        - generic:
+                          - img [ref=f78e326]
+                          - img [ref=f78e330]
+                          - img [ref=f78e333]
+                          - img [ref=f78e336]
+                          - img [ref=f78e340]
+                          - img [ref=f78e344]
+                          - img [ref=f78e347]
+                          - img [ref=f78e351]
+                  - generic [ref=f78e353]:
+                    - generic [ref=f78e354]: Key Indicators
+                    - generic [ref=f78e356]:
+                      - generic [ref=f78e357]:
+                        - heading "Growth" [level=6] [ref=f78e358]:
+                          - text: Growth
+                          - img [ref=f78e361]
+                        - list [ref=f78e363]:
+                          - listitem [ref=f78e364]:
+                            - generic [ref=f78e365]: Exploding
+                          - listitem [ref=f78e366]:
+                            - generic [ref=f78e367]: Regular
+                          - listitem [ref=f78e368]:
+                            - generic [ref=f78e369]: Peaked
+                      - generic [ref=f78e370]:
+                        - heading "Speed" [level=6] [ref=f78e371]:
+                          - text: Speed
+                          - img [ref=f78e374]
+                        - list [ref=f78e376]:
+                          - listitem [ref=f78e377]:
+                            - generic [ref=f78e378]: Exponential
+                          - listitem [ref=f78e379]:
+                            - generic [ref=f78e380]: Constant
+                          - listitem [ref=f78e381]:
+                            - generic [ref=f78e382]: Stationary
+                      - generic [ref=f78e383]:
+                        - heading "Seasonality" [level=6] [ref=f78e384]:
+                          - text: Seasonality
+                          - img [ref=f78e387]
+                        - list [ref=f78e389]:
+                          - listitem [ref=f78e390]:
+                            - generic [ref=f78e391]: High
+                          - listitem [ref=f78e392]:
+                            - generic [ref=f78e393]: Medium
+                          - listitem [ref=f78e394]:
+                            - generic [ref=f78e395]: Low
+                      - generic [ref=f78e396]:
+                        - heading "Volatility" [level=6] [ref=f78e397]:
+                          - text: Volatility
+                          - img [ref=f78e400]
+                        - list [ref=f78e402]:
+                          - listitem [ref=f78e403]:
+                            - generic [ref=f78e404]: High
+                          - listitem [ref=f78e405]:
+                            - generic [ref=f78e406]: Average
+                          - listitem [ref=f78e407]:
+                            - generic [ref=f78e408]: Low
+                      - generic [ref=f78e409]:
+                        - heading "Sentiment" [level=6] [ref=f78e410]:
+                          - text: Sentiment
+                          - img [ref=f78e413]
+                        - list [ref=f78e415]:
+                          - listitem [ref=f78e416]:
+                            - generic [ref=f78e417]: Positive
+                          - listitem [ref=f78e418]:
+                            - generic [ref=f78e419]: Neutral
+                          - listitem [ref=f78e420]:
+                            - generic [ref=f78e421]: Negative
+                      - generic [ref=f78e422]:
+                        - heading "Forecast" [level=6] [ref=f78e423]:
+                          - text: Forecast
+                          - img [ref=f78e426]
+                        - list [ref=f78e428]:
+                          - listitem [ref=f78e429]:
+                            - generic [ref=f78e430]: Growing
+                          - listitem [ref=f78e431]:
+                            - generic [ref=f78e432]: Stationary
+                          - listitem [ref=f78e433]:
+                            - generic [ref=f78e434]: Declining
+                  - generic [ref=f78e435]:
+                    - generic [ref=f78e437]:
+                      - img [ref=f78e439]
+                      - generic [ref=f78e444]: Related Trends
+                    - generic [ref=f78e447]:
+                      - generic [ref=f78e448]:
+                        - link "birch juice moisturizing toner +52%" [ref=f78e449] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=birch%20juice%20moisturizing%20toner&geo=ALL
+                          - generic [ref=f78e450]:
+                            - generic [ref=f78e451]: birch juice moisturizing toner
+                            - generic [ref=f78e459]: +52%
+                        - link "birch tonewood +50%" [ref=f78e460] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=birch%20tonewood&geo=ALL
+                          - generic [ref=f78e461]:
+                            - generic [ref=f78e462]: birch tonewood
+                            - generic [ref=f78e470]: +50%
+                        - link "birch tower condominium +4789%" [ref=f78e471] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=birch%20tower%20condominium&geo=ALL
+                          - generic [ref=f78e472]:
+                            - generic [ref=f78e473]: birch tower condominium
+                            - generic [ref=f78e481]: +4789%
+                        - link "skincare milk toner +3900%" [ref=f78e482] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=skincare%20milk%20toner&geo=ALL
+                          - generic [ref=f78e483]:
+                            - generic [ref=f78e484]: skincare milk toner
+                            - generic [ref=f78e492]: +3900%
+                        - link "brightening toner +23%" [ref=f78e493] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=brightening%20toner&geo=ALL
+                          - generic [ref=f78e494]:
+                            - generic [ref=f78e495]: brightening toner
+                            - generic [ref=f78e503]: +23%
+                        - link "anua birch moisture boosting toner 250ml +33%" [ref=f78e504] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anua%20birch%20moisture%20boosting%20toner%20250ml&geo=ALL
+                          - generic [ref=f78e505]:
+                            - generic [ref=f78e506]: anua birch moisture boosting toner 250ml
+                            - generic [ref=f78e514]: +33%
+                        - link "birch tar glue +143%" [ref=f78e515] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=birch%20tar%20glue&geo=ALL
+                          - generic [ref=f78e516]:
+                            - generic [ref=f78e517]: birch tar glue
+                            - generic [ref=f78e525]: +143%
+                        - link "birch tower fort lauderdale +55%" [ref=f78e526] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=birch%20tower%20fort%20lauderdale&geo=ALL
+                          - generic [ref=f78e527]:
+                            - generic [ref=f78e528]: birch tower fort lauderdale
+                            - generic [ref=f78e536]: +55%
+                        - link "birch tar for sale +200%" [ref=f78e537] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=birch%20tar%20for%20sale&geo=ALL
+                          - generic [ref=f78e538]:
+                            - generic [ref=f78e539]: birch tar for sale
+                            - generic [ref=f78e547]: +200%
+                        - link "anua birch 70 toner +1900%" [ref=f78e548] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=anua%20birch%2070%20toner&geo=ALL
+                          - generic [ref=f78e549]:
+                            - generic [ref=f78e550]: anua birch 70 toner
+                            - generic [ref=f78e558]: +1900%
+                        - link "birch tree milk +23%" [ref=f78e559] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=birch%20tree%20milk&geo=ALL
+                          - generic [ref=f78e560]:
+                            - generic [ref=f78e561]: birch tree milk
+                            - generic [ref=f78e569]: +23%
+                        - link "h toner +75%" [ref=f78e570] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=h%20toner&geo=ALL
+                          - generic [ref=f78e571]:
+                            - generic [ref=f78e572]: h toner
+                            - generic [ref=f78e580]: +75%
+                        - link "round lab birch juice moisturizing toner +48%" [ref=f78e581] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=round%20lab%20birch%20juice%20moisturizing%20toner&geo=ALL
+                          - generic [ref=f78e582]:
+                            - generic [ref=f78e583]: round lab birch juice moisturizing toner
+                            - generic [ref=f78e591]: +48%
+                        - link "round lab birch juice toner +39%" [ref=f78e592] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/pro/search?query=round%20lab%20birch%20juice%20toner&geo=ALL
+                          - generic [ref=f78e593]:
+                            - generic [ref=f78e594]: round lab birch juice toner
+                            - generic [ref=f78e602]: +39%
+                      - generic [ref=f78e603]:
+                        - generic [ref=f78e604]: Page 1 of 3
+                        - generic [ref=f78e605] [cursor=pointer]:
+                          - generic [ref=f78e606]: Next
+                          - img [ref=f78e607]
+              - contentinfo [ref=f78e609]:
+                - paragraph [ref=f78e610]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f77e39]:
+          - list "유용한 링크" [ref=f77e41]:
+            - listitem [ref=f77e42]:
+              - link "쿠키 설정" [ref=f77e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f77e44]:
+              - link "법률 정보" [ref=f77e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f77e46]:
+              - link "문의하기" [ref=f77e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f77e48] [cursor=pointer]
+        - contentinfo [ref=f77e53]:
+          - generic [ref=f77e54]:
+            - generic [ref=f77e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f77e56]
+              - paragraph [ref=f77e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f77e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f77e59]:
+              - generic [ref=f77e60]:
+                - paragraph [ref=f77e61]: Semrush
+                - list [ref=f77e62]:
+                  - listitem [ref=f77e63]:
+                    - link "Semrush One" [ref=f77e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f77e65]:
+                    - link "기능" [ref=f77e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f77e67]:
+                    - link "가격" [ref=f77e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f77e69]:
+                    - link "Semrush 비교" [ref=f77e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f77e71]:
+                    - link "성공사례" [ref=f77e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f77e73]:
+                    - link "통계 자료 및 수치" [ref=f77e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f77e75]:
+                    - link "제휴 프로그램" [ref=f77e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f77e77]:
+                - paragraph [ref=f77e78]: 추가 도구
+                - list [ref=f77e79]:
+                  - listitem [ref=f77e80]:
+                    - link "엔터프라이즈 SEO" [ref=f77e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f77e82]:
+                    - link "엔터프라이즈 AIO" [ref=f77e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f77e84]:
+                    - link "엔터프라이즈 SI" [ref=f77e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f77e86]:
+                    - link "Insights24" [ref=f77e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f77e88]:
+                    - link "Mfour" [ref=f77e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f77e90]:
+                    - link "App Center" [ref=f77e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f77e92]:
+                    - link "상위 웹사이트" [ref=f77e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f77e94]:
+                    - link "무료 도구" [ref=f77e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f77e96]:
+                    - link "Sensor" [ref=f77e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f77e98]:
+                - paragraph [ref=f77e99]: 회사
+                - list [ref=f77e100]:
+                  - listitem [ref=f77e101]:
+                    - link "회사 정보" [ref=f77e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f77e103]:
+                    - link "뉴스" [ref=f77e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f77e105]:
+                    - link "지원 가능 직무" [ref=f77e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f77e107]:
+                    - link "파트너" [ref=f77e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f77e109]:
+                    - link "Semrush Select" [ref=f77e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f77e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f77e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f77e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f77e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f77e115]:
+                    - link "문의하기" [ref=f77e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f77e117]:
+                - generic [ref=f77e118]:
+                  - paragraph [ref=f77e119]: 지원
+                  - list [ref=f77e120]:
+                    - listitem [ref=f77e121]:
+                      - link "지식 베이스" [ref=f77e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f77e123]:
+                      - link "아카데미" [ref=f77e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f77e125]:
+                      - link "Semrush API" [ref=f77e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f77e127]:
+                  - paragraph [ref=f77e128]: 업계 뉴스
+                  - list [ref=f77e129]:
+                    - listitem [ref=f77e130]:
+                      - link "Semrush 블로그" [ref=f77e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f77e132]:
+                      - link "웨비나" [ref=f77e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f77e134]:
+                      - link "앰배서더 프로그램" [ref=f77e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f77e136]:
+              - list [ref=f77e137]:
+                - listitem [ref=f77e138]:
+                  - link "Semrush linkedin" [ref=f77e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f77e140]:
+                  - link "Semrush instagram" [ref=f77e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f77e142]:
+                  - link "Semrush tiktok" [ref=f77e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f77e144]:
+                  - link "Semrush youtube" [ref=f77e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f77e146]:
+                  - link "Semrush facebook" [ref=f77e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f77e148]:
+                  - link "Semrush twitter" [ref=f77e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f77e150]:
+                - link "Adobe" [ref=f77e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f77e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f77e154]:
+              - listitem [ref=f77e155]:
+                - link "개인정보처리방침" [ref=f77e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f77e157]:
+                - link "서비스 약관" [ref=f77e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f77e159]:
+                - link "쿠키 설정" [ref=f77e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f77e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f77e164]:
+    
+  - button "Open Intercom Messenger" [ref=f77e165] [cursor=pointer]:
+    - img [ref=f77e167]
+    - generic:
+      - img

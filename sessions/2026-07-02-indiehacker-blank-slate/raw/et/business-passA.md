@@ -1,0 +1,813 @@
+- generic [ref=f11e1]:
+  - generic [ref=f11e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f11e4]
+    - generic [ref=f11e5]:
+      - main [ref=f11e6]:
+        - generic [ref=f11e8]:
+          - generic [ref=f11e10]:
+            - generic [ref=f11e11]:
+              - link "Go to Semrush home" [ref=f11e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f11e13]
+              - navigation [ref=f11e15]:
+                - link "My apps" [ref=f11e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f11e18]: My apps
+                - link "Store" [ref=f11e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f11e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f11e22]:
+              - link "Exploding Topics" [ref=f11e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f11e25]: Exploding Topics
+            - generic [ref=f11e26]:
+              - link "User manual" [ref=f11e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f11e28]:
+                  - img
+                  - generic [ref=f11e29]: User manual
+              - button "Send feedback" [ref=f11e30] [cursor=pointer]:
+                - generic [ref=f11e31]:
+                  - img
+                  - generic [ref=f11e32]: Send feedback
+              - button "Open the app settings menu" [ref=f11e33] [cursor=pointer]:
+                - img [ref=f11e35]
+          - iframe [active] [ref=f11e38]:
+            - generic [ref=f12e311]:
+              - generic [ref=f12e312]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f12e313]:
+                  - link [ref=f12e314] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f12e315]
+                  - link "Dashboard" [ref=f12e333] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f12e335]
+                    - generic [ref=f12e339]: Dashboard
+                  - link "Trend Tracking" [ref=f12e340] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f12e342]
+                    - generic [ref=f12e350]: Trend Tracking
+                  - link "Trends Database" [ref=f12e351] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f12e353]
+                    - generic [ref=f12e358]: Trends Database
+                    - img [ref=f12e359]
+                  - link "TikTok Insights BETA" [ref=f12e361] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f12e363]
+                    - generic [ref=f12e367]: TikTok Insights
+                    - generic [ref=f12e368]: BETA
+                  - link "Trend Analysis" [ref=f12e369] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f12e371]
+                    - generic [ref=f12e375]: Trend Analysis
+                  - link "Trending Startups" [ref=f12e376] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f12e378]
+                    - generic [ref=f12e381]: Trending Startups
+                  - link "Trending Products" [ref=f12e382] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f12e384]
+                    - generic [ref=f12e391]: Trending Products
+                  - link "Meta Trends" [ref=f12e392] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f12e394]
+                    - generic [ref=f12e398]: Meta Trends
+                  - link "Reports Library" [ref=f12e399] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f12e401]
+                    - generic [ref=f12e408]: Reports Library
+                  - link "API Access" [ref=f12e409] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f12e411]
+                    - generic [ref=f12e415]: API Access
+              - generic [ref=f12e416]:
+                - generic [ref=f12e417]:
+                  - link "Database" [ref=f12e418] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f12e419]: /
+                  - generic [ref=f12e420]: Business
+                - generic [ref=f12e421]:
+                  - generic [ref=f12e422]: Business Topics
+                  - button "Export Trend Data to CSV" [ref=f12e424] [cursor=pointer]:
+                    - img [ref=f12e425]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f12e429]:
+                  - generic [ref=f12e430]:
+                    - generic [ref=f12e431]: Sort By
+                    - generic [ref=f12e436] [cursor=pointer]:
+                      - generic [ref=f12e437]: Highest Volume
+                      - img [ref=f12e438]
+                  - generic [ref=f12e440]:
+                    - generic [ref=f12e441]: Timeframe
+                    - generic [ref=f12e446] [cursor=pointer]:
+                      - generic [ref=f12e447]: 5 years
+                      - img [ref=f12e448]
+                  - generic [ref=f12e450]:
+                    - generic [ref=f12e451]: Growth
+                    - generic [ref=f12e456] [cursor=pointer]:
+                      - generic [ref=f12e457]: exploding
+                      - img [ref=f12e458]
+                  - generic [ref=f12e460]:
+                    - generic [ref=f12e461]: Type
+                    - generic [ref=f12e466] [cursor=pointer]:
+                      - generic [ref=f12e467]: brands
+                      - img [ref=f12e468]
+                  - generic [ref=f12e470]:
+                    - generic [ref=f12e471]: Volatility
+                    - generic [ref=f12e476] [cursor=pointer]:
+                      - generic [ref=f12e477]: Volatile + Stable
+                      - img [ref=f12e478]
+                - generic [ref=f12e481]:
+                  - link "Claude ai 45.5M Volume +99X+ Growth AI assistant developed by Anthropic, designed to generate natural, human-like responses to users' prompts and questions. Claude can handle both text and image-based inputs, providing versatile interaction capabilities for various user needs. It is accessible via the web or through a mobile app, targeting individuals and businesses seeking advanced AI-driven conversational tools. Track Topic" [ref=f12e483] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/claude-ai
+                    - link "Claude ai 45.5M Volume +99X+ Growth AI assistant developed by Anthropic, designed to generate natural, human-like responses to users' prompts and questions. Claude can handle both text and image-based inputs, providing versatile interaction capabilities for various user needs. It is accessible via the web or through a mobile app, targeting individuals and businesses seeking advanced AI-driven conversational tools. Track Topic" [ref=f12e484]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/claude-ai
+                      - generic [ref=f12e2712]:
+                        - generic [ref=f12e2713]:
+                          - generic [ref=f12e2715]: Claude ai
+                          - generic [ref=f12e2718]:
+                            - generic [ref=f12e2719]:
+                              - generic [ref=f12e2720]: 45.5M
+                              - generic [ref=f12e2721]: Volume
+                            - generic [ref=f12e2722]:
+                              - generic [ref=f12e2723]: +99X+
+                              - generic [ref=f12e2724]: Growth
+                        - generic [ref=f12e2728]:
+                          - generic [ref=f12e2729]: AI assistant developed by Anthropic, designed to generate natural, human-like responses to users' prompts and questions. Claude can handle both text and image-based inputs, providing versatile interaction capabilities for various user needs. It is accessible via the web or through a mobile app, targeting individuals and businesses seeking advanced AI-driven conversational tools.
+                          - generic [ref=f12e2733]: Track Topic
+                  - link "Sofascore 7.48M Volume +92% Growth Comprehensive sports app that provides real-time updates on multiple sports events, including football, tennis, basketball, darts, badminton, and more. It offers live scores, statistics, league tables, fixtures, and videos from over 600 soccer leagues and other sports, differentiating itself with extensive coverage and detailed analytics. The app is targeted at sports enthusiasts who want to stay updated about match progress and receive alerts related to their favorite sports events. Track Topic" [ref=f12e2734] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sofascore
+                    - link "Sofascore 7.48M Volume +92% Growth Comprehensive sports app that provides real-time updates on multiple sports events, including football, tennis, basketball, darts, badminton, and more. It offers live scores, statistics, league tables, fixtures, and videos from over 600 soccer leagues and other sports, differentiating itself with extensive coverage and detailed analytics. The app is targeted at sports enthusiasts who want to stay updated about match progress and receive alerts related to their favorite sports events. Track Topic" [ref=f12e2735]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sofascore
+                      - generic [ref=f12e2736]:
+                        - generic [ref=f12e2737]:
+                          - generic [ref=f12e2739]: Sofascore
+                          - generic [ref=f12e2742]:
+                            - generic [ref=f12e2743]:
+                              - generic [ref=f12e2744]: 7.48M
+                              - generic [ref=f12e2745]: Volume
+                            - generic [ref=f12e2746]:
+                              - generic [ref=f12e2747]: +92%
+                              - generic [ref=f12e2748]: Growth
+                        - generic [ref=f12e2752]:
+                          - generic [ref=f12e2753]: Comprehensive sports app that provides real-time updates on multiple sports events, including football, tennis, basketball, darts, badminton, and more. It offers live scores, statistics, league tables, fixtures, and videos from over 600 soccer leagues and other sports, differentiating itself with extensive coverage and detailed analytics. The app is targeted at sports enthusiasts who want to stay updated about match progress and receive alerts related to their favorite sports events.
+                          - generic [ref=f12e2757]: Track Topic
+                  - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f12e2758] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stake
+                    - link "Stake 7.48M Volume +208% Growth Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios. Track Topic" [ref=f12e2759]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stake
+                      - generic [ref=f12e2760]:
+                        - generic [ref=f12e2761]:
+                          - generic [ref=f12e2763]: Stake
+                          - generic [ref=f12e2766]:
+                            - generic [ref=f12e2767]:
+                              - generic [ref=f12e2768]: 7.48M
+                              - generic [ref=f12e2769]: Volume
+                            - generic [ref=f12e2770]:
+                              - generic [ref=f12e2771]: +208%
+                              - generic [ref=f12e2772]: Growth
+                        - generic [ref=f12e2776]:
+                          - generic [ref=f12e2777]: Financial services platform that enables users to buy, sell, invest, or trade in various financial instruments including stocks, bonds, OTC securities, REITs, hybrid securities, and ETFs. Stake differentiates itself by offering a user-friendly interface and access to a wide range of investment options, catering to both novice and experienced investors. The platform primarily targets individual investors looking for a comprehensive and accessible way to manage their investment portfolios.
+                          - generic [ref=f12e2781]: Track Topic
+                  - link "govee 7.48M Volume +386% Growth Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions. Track Topic" [ref=f12e2782] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/govee
+                    - link "govee 7.48M Volume +386% Growth Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions. Track Topic" [ref=f12e2783]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/govee
+                      - generic [ref=f12e2784]:
+                        - generic [ref=f12e2785]:
+                          - generic [ref=f12e2787]: govee
+                          - generic [ref=f12e2790]:
+                            - generic [ref=f12e2791]:
+                              - generic [ref=f12e2792]: 7.48M
+                              - generic [ref=f12e2793]: Volume
+                            - generic [ref=f12e2794]:
+                              - generic [ref=f12e2795]: +386%
+                              - generic [ref=f12e2796]: Growth
+                        - generic [ref=f12e2800]:
+                          - generic [ref=f12e2801]: Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions.
+                          - generic [ref=f12e2805]: Track Topic
+                  - link "Softr 5M Volume +1867% Growth No-code platform enabling users to build web applications quickly and easily using pre-built functional blocks like Lists, Charts, Forms, Tables, Calendar, and Maps. It offers a drag-and-drop interface that allows users to create apps in minutes without requiring developers, making it accessible for non-technical users. Softr is ideal for entrepreneurs, small businesses, and individuals looking to create web applications without coding expertise. Track Topic" [ref=f12e2806] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/softr
+                    - link "Softr 5M Volume +1867% Growth No-code platform enabling users to build web applications quickly and easily using pre-built functional blocks like Lists, Charts, Forms, Tables, Calendar, and Maps. It offers a drag-and-drop interface that allows users to create apps in minutes without requiring developers, making it accessible for non-technical users. Softr is ideal for entrepreneurs, small businesses, and individuals looking to create web applications without coding expertise. Track Topic" [ref=f12e2807]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/softr
+                      - generic [ref=f12e2808]:
+                        - generic [ref=f12e2809]:
+                          - generic [ref=f12e2811]: Softr
+                          - generic [ref=f12e2814]:
+                            - generic [ref=f12e2815]:
+                              - generic [ref=f12e2816]: 5M
+                              - generic [ref=f12e2817]: Volume
+                            - generic [ref=f12e2818]:
+                              - generic [ref=f12e2819]: +1867%
+                              - generic [ref=f12e2820]: Growth
+                        - generic [ref=f12e2824]:
+                          - generic [ref=f12e2825]: No-code platform enabling users to build web applications quickly and easily using pre-built functional blocks like Lists, Charts, Forms, Tables, Calendar, and Maps. It offers a drag-and-drop interface that allows users to create apps in minutes without requiring developers, making it accessible for non-technical users. Softr is ideal for entrepreneurs, small businesses, and individuals looking to create web applications without coding expertise.
+                          - generic [ref=f12e2829]: Track Topic
+                  - link "Labcorp 4.09M Volume +17% Growth A leading global life sciences company that provides comprehensive clinical laboratory and end-to-end drug development services. Known for its expertise in gene-based and esoteric testing, Labcorp offers a wide range of frequently requested and specialty testing services, including anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, and parentage testing. Labcorp primarily serves healthcare providers, pharmaceutical companies, and patients seeking advanced diagnostic and drug development solutions. Track Topic" [ref=f12e2830] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/labcorp
+                    - link "Labcorp 4.09M Volume +17% Growth A leading global life sciences company that provides comprehensive clinical laboratory and end-to-end drug development services. Known for its expertise in gene-based and esoteric testing, Labcorp offers a wide range of frequently requested and specialty testing services, including anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, and parentage testing. Labcorp primarily serves healthcare providers, pharmaceutical companies, and patients seeking advanced diagnostic and drug development solutions. Track Topic" [ref=f12e2831]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/labcorp
+                      - generic [ref=f12e2832]:
+                        - generic [ref=f12e2833]:
+                          - generic [ref=f12e2835]: Labcorp
+                          - generic [ref=f12e2838]:
+                            - generic [ref=f12e2839]:
+                              - generic [ref=f12e2840]: 4.09M
+                              - generic [ref=f12e2841]: Volume
+                            - generic [ref=f12e2842]:
+                              - generic [ref=f12e2843]: +17%
+                              - generic [ref=f12e2844]: Growth
+                        - generic [ref=f12e2848]:
+                          - generic [ref=f12e2849]: A leading global life sciences company that provides comprehensive clinical laboratory and end-to-end drug development services. Known for its expertise in gene-based and esoteric testing, Labcorp offers a wide range of frequently requested and specialty testing services, including anatomic pathology/oncology, cardiovascular disease, coagulation, diagnostic genetics, endocrinology, infectious disease, women's health, pharmacogenetics, and parentage testing. Labcorp primarily serves healthcare providers, pharmaceutical companies, and patients seeking advanced diagnostic and drug development solutions.
+                          - generic [ref=f12e2853]: Track Topic
+                  - link "Protonmail 4.09M Volume +22% Growth Email service that provides end-to-end encryption to ensure the privacy and security of user communications. ProtonMail differentiates itself with its zero access architecture, meaning even the service itself cannot read user emails, and it operates under Swiss privacy laws, which offer strong data protection. The service is ideal for individuals and organizations seeking a secure and private email solution, including those concerned with data privacy and security. Track Topic" [ref=f12e2854] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/protonmail-1
+                    - link "Protonmail 4.09M Volume +22% Growth Email service that provides end-to-end encryption to ensure the privacy and security of user communications. ProtonMail differentiates itself with its zero access architecture, meaning even the service itself cannot read user emails, and it operates under Swiss privacy laws, which offer strong data protection. The service is ideal for individuals and organizations seeking a secure and private email solution, including those concerned with data privacy and security. Track Topic" [ref=f12e2855]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/protonmail-1
+                      - generic [ref=f12e2856]:
+                        - generic [ref=f12e2857]:
+                          - generic [ref=f12e2859]: Protonmail
+                          - generic [ref=f12e2862]:
+                            - generic [ref=f12e2863]:
+                              - generic [ref=f12e2864]: 4.09M
+                              - generic [ref=f12e2865]: Volume
+                            - generic [ref=f12e2866]:
+                              - generic [ref=f12e2867]: +22%
+                              - generic [ref=f12e2868]: Growth
+                        - generic [ref=f12e2872]:
+                          - generic [ref=f12e2873]: Email service that provides end-to-end encryption to ensure the privacy and security of user communications. ProtonMail differentiates itself with its zero access architecture, meaning even the service itself cannot read user emails, and it operates under Swiss privacy laws, which offer strong data protection. The service is ideal for individuals and organizations seeking a secure and private email solution, including those concerned with data privacy and security.
+                          - generic [ref=f12e2877]: Track Topic
+                  - link "Stitched 4.09M Volume +109% Growth Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives. Track Topic" [ref=f12e2878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stitched
+                    - link "Stitched 4.09M Volume +109% Growth Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives. Track Topic" [ref=f12e2879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stitched
+                      - generic [ref=f12e2880]:
+                        - generic [ref=f12e2881]:
+                          - generic [ref=f12e2883]: Stitched
+                          - generic [ref=f12e2886]:
+                            - generic [ref=f12e2887]:
+                              - generic [ref=f12e2888]: 4.09M
+                              - generic [ref=f12e2889]: Volume
+                            - generic [ref=f12e2890]:
+                              - generic [ref=f12e2891]: +109%
+                              - generic [ref=f12e2892]: Growth
+                        - generic [ref=f12e2896]:
+                          - generic [ref=f12e2897]: Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives.
+                          - generic [ref=f12e2901]: Track Topic
+                  - link "buc-ees 4.09M Volume +194% Growth American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road. Track Topic" [ref=f12e2902] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/buc-ees
+                    - link "buc-ees 4.09M Volume +194% Growth American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road. Track Topic" [ref=f12e2903]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/buc-ees
+                      - generic [ref=f12e2904]:
+                        - generic [ref=f12e2905]:
+                          - generic [ref=f12e2907]: buc-ees
+                          - generic [ref=f12e2910]:
+                            - generic [ref=f12e2911]:
+                              - generic [ref=f12e2912]: 4.09M
+                              - generic [ref=f12e2913]: Volume
+                            - generic [ref=f12e2914]:
+                              - generic [ref=f12e2915]: +194%
+                              - generic [ref=f12e2916]: Growth
+                        - generic [ref=f12e2920]:
+                          - generic [ref=f12e2921]: American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road.
+                          - generic [ref=f12e2925]: Track Topic
+                  - link "Cloudflare 3.35M Volume +900% Growth Technology company that provides a suite of services aimed at enhancing the security, performance, and reliability of internet properties. Cloudflare differentiates itself through its comprehensive offerings, including content delivery network (CDN) services, DDoS mitigation, internet security, and distributed domain name server (DNS) services, which collectively improve internet performance and security. The company's services are primarily targeted at businesses and organizations seeking robust internet infrastructure solutions to protect and optimize their online presence. Track Topic" [ref=f12e2926] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloudflare-1
+                    - link "Cloudflare 3.35M Volume +900% Growth Technology company that provides a suite of services aimed at enhancing the security, performance, and reliability of internet properties. Cloudflare differentiates itself through its comprehensive offerings, including content delivery network (CDN) services, DDoS mitigation, internet security, and distributed domain name server (DNS) services, which collectively improve internet performance and security. The company's services are primarily targeted at businesses and organizations seeking robust internet infrastructure solutions to protect and optimize their online presence. Track Topic" [ref=f12e2927]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloudflare-1
+                      - generic [ref=f12e2928]:
+                        - generic [ref=f12e2929]:
+                          - generic [ref=f12e2931]: Cloudflare
+                          - generic [ref=f12e2934]:
+                            - generic [ref=f12e2935]:
+                              - generic [ref=f12e2936]: 3.35M
+                              - generic [ref=f12e2937]: Volume
+                            - generic [ref=f12e2938]:
+                              - generic [ref=f12e2939]: +900%
+                              - generic [ref=f12e2940]: Growth
+                        - generic [ref=f12e2944]:
+                          - generic [ref=f12e2945]: Technology company that provides a suite of services aimed at enhancing the security, performance, and reliability of internet properties. Cloudflare differentiates itself through its comprehensive offerings, including content delivery network (CDN) services, DDoS mitigation, internet security, and distributed domain name server (DNS) services, which collectively improve internet performance and security. The company's services are primarily targeted at businesses and organizations seeking robust internet infrastructure solutions to protect and optimize their online presence.
+                          - generic [ref=f12e2949]: Track Topic
+                  - link "Rocket Lawyer 3.35M Volume +79% Growth Rocket Lawyer is an online legal technology company that offers legal documents, contracts, and access to licensed attorneys for individuals and businesses. It provides a subscription-based service that allows users to create customizable legal forms, get legal advice, and have documents reviewed, distinguishing itself through a user-friendly platform and on-demand legal support. Rocket Lawyer primarily serves small business owners, individuals seeking affordable legal solutions, and professionals needing quick access to legal documentation and advice. Track Topic" [ref=f12e2950] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rocket-lawyer
+                    - link "Rocket Lawyer 3.35M Volume +79% Growth Rocket Lawyer is an online legal technology company that offers legal documents, contracts, and access to licensed attorneys for individuals and businesses. It provides a subscription-based service that allows users to create customizable legal forms, get legal advice, and have documents reviewed, distinguishing itself through a user-friendly platform and on-demand legal support. Rocket Lawyer primarily serves small business owners, individuals seeking affordable legal solutions, and professionals needing quick access to legal documentation and advice. Track Topic" [ref=f12e2951]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rocket-lawyer
+                      - generic [ref=f12e2952]:
+                        - generic [ref=f12e2953]:
+                          - generic [ref=f12e2955]: Rocket Lawyer
+                          - generic [ref=f12e2958]:
+                            - generic [ref=f12e2959]:
+                              - generic [ref=f12e2960]: 3.35M
+                              - generic [ref=f12e2961]: Volume
+                            - generic [ref=f12e2962]:
+                              - generic [ref=f12e2963]: +79%
+                              - generic [ref=f12e2964]: Growth
+                        - generic [ref=f12e2968]:
+                          - generic [ref=f12e2969]: Rocket Lawyer is an online legal technology company that offers legal documents, contracts, and access to licensed attorneys for individuals and businesses. It provides a subscription-based service that allows users to create customizable legal forms, get legal advice, and have documents reviewed, distinguishing itself through a user-friendly platform and on-demand legal support. Rocket Lawyer primarily serves small business owners, individuals seeking affordable legal solutions, and professionals needing quick access to legal documentation and advice.
+                          - generic [ref=f12e2973]: Track Topic
+                  - link "Hoka 2.74M Volume +235% Growth Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes. Track Topic" [ref=f12e2974] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hoka-1
+                    - link "Hoka 2.74M Volume +235% Growth Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes. Track Topic" [ref=f12e2975]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hoka-1
+                      - generic [ref=f12e2976]:
+                        - generic [ref=f12e2977]:
+                          - generic [ref=f12e2979]: Hoka
+                          - generic [ref=f12e2982]:
+                            - generic [ref=f12e2983]:
+                              - generic [ref=f12e2984]: 2.74M
+                              - generic [ref=f12e2985]: Volume
+                            - generic [ref=f12e2986]:
+                              - generic [ref=f12e2987]: +235%
+                              - generic [ref=f12e2988]: Growth
+                        - generic [ref=f12e2992]:
+                          - generic [ref=f12e2993]: Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes.
+                          - generic [ref=f12e2997]: Track Topic
+                  - link "Revolut 2.74M Volume +333% Growth Financial technology company offering a range of banking services through a mobile app, including currency exchange, peer-to-peer payments, and budgeting tools. It differentiates itself by providing a more efficient and cost-effective alternative to traditional banking, with features like real-time spending notifications and fee-free global spending. The primary target demographic includes tech-savvy individuals and frequent travelers seeking convenient and affordable financial services. Track Topic" [ref=f12e2998] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/revolut
+                    - link "Revolut 2.74M Volume +333% Growth Financial technology company offering a range of banking services through a mobile app, including currency exchange, peer-to-peer payments, and budgeting tools. It differentiates itself by providing a more efficient and cost-effective alternative to traditional banking, with features like real-time spending notifications and fee-free global spending. The primary target demographic includes tech-savvy individuals and frequent travelers seeking convenient and affordable financial services. Track Topic" [ref=f12e2999]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/revolut
+                      - generic [ref=f12e3000]:
+                        - generic [ref=f12e3001]:
+                          - generic [ref=f12e3003]: Revolut
+                          - generic [ref=f12e3006]:
+                            - generic [ref=f12e3007]:
+                              - generic [ref=f12e3008]: 2.74M
+                              - generic [ref=f12e3009]: Volume
+                            - generic [ref=f12e3010]:
+                              - generic [ref=f12e3011]: +333%
+                              - generic [ref=f12e3012]: Growth
+                        - generic [ref=f12e3016]:
+                          - generic [ref=f12e3017]: Financial technology company offering a range of banking services through a mobile app, including currency exchange, peer-to-peer payments, and budgeting tools. It differentiates itself by providing a more efficient and cost-effective alternative to traditional banking, with features like real-time spending notifications and fee-free global spending. The primary target demographic includes tech-savvy individuals and frequent travelers seeking convenient and affordable financial services.
+                          - generic [ref=f12e3021]: Track Topic
+                  - link "Stripe, Inc. 2.74M Volume +171% Growth Technology company that builds economic infrastructure for the internet, enabling businesses to accept payments and manage their operations online. Stripe differentiates itself by offering a comprehensive suite of payment APIs that support various online business models, including subscription services, on-demand marketplaces, e-commerce stores, and crowdfunding platforms. The primary users of Stripe's services are businesses of all sizes, from startups to large public companies, seeking efficient and scalable payment processing solutions. Track Topic" [ref=f12e3022] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stripe-inc
+                    - link "Stripe, Inc. 2.74M Volume +171% Growth Technology company that builds economic infrastructure for the internet, enabling businesses to accept payments and manage their operations online. Stripe differentiates itself by offering a comprehensive suite of payment APIs that support various online business models, including subscription services, on-demand marketplaces, e-commerce stores, and crowdfunding platforms. The primary users of Stripe's services are businesses of all sizes, from startups to large public companies, seeking efficient and scalable payment processing solutions. Track Topic" [ref=f12e3023]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stripe-inc
+                      - generic [ref=f12e3024]:
+                        - generic [ref=f12e3025]:
+                          - generic [ref=f12e3027]: Stripe, Inc.
+                          - generic [ref=f12e3030]:
+                            - generic [ref=f12e3031]:
+                              - generic [ref=f12e3032]: 2.74M
+                              - generic [ref=f12e3033]: Volume
+                            - generic [ref=f12e3034]:
+                              - generic [ref=f12e3035]: +171%
+                              - generic [ref=f12e3036]: Growth
+                        - generic [ref=f12e3040]:
+                          - generic [ref=f12e3041]: Technology company that builds economic infrastructure for the internet, enabling businesses to accept payments and manage their operations online. Stripe differentiates itself by offering a comprehensive suite of payment APIs that support various online business models, including subscription services, on-demand marketplaces, e-commerce stores, and crowdfunding platforms. The primary users of Stripe's services are businesses of all sizes, from startups to large public companies, seeking efficient and scalable payment processing solutions.
+                          - generic [ref=f12e3045]: Track Topic
+                  - link "Vercel 2.74M Volume +3750% Growth Cloud platform designed for hosting static sites and serverless functions, enabling developers to deploy websites and web applications instantly. Known for its ease of use, performance, and integration with front-end frameworks like Next.js, Vercel offers features such as automatic deployments, serverless functions, and a global edge network for fast load times. It primarily targets developers and businesses seeking efficient, scalable, and low-maintenance hosting solutions for their web projects. Track Topic" [ref=f12e3046] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vercel
+                    - link "Vercel 2.74M Volume +3750% Growth Cloud platform designed for hosting static sites and serverless functions, enabling developers to deploy websites and web applications instantly. Known for its ease of use, performance, and integration with front-end frameworks like Next.js, Vercel offers features such as automatic deployments, serverless functions, and a global edge network for fast load times. It primarily targets developers and businesses seeking efficient, scalable, and low-maintenance hosting solutions for their web projects. Track Topic" [ref=f12e3047]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vercel
+                      - generic [ref=f12e3048]:
+                        - generic [ref=f12e3049]:
+                          - generic [ref=f12e3051]: Vercel
+                          - generic [ref=f12e3054]:
+                            - generic [ref=f12e3055]:
+                              - generic [ref=f12e3056]: 2.74M
+                              - generic [ref=f12e3057]: Volume
+                            - generic [ref=f12e3058]:
+                              - generic [ref=f12e3059]: +3750%
+                              - generic [ref=f12e3060]: Growth
+                        - generic [ref=f12e3064]:
+                          - generic [ref=f12e3065]: Cloud platform designed for hosting static sites and serverless functions, enabling developers to deploy websites and web applications instantly. Known for its ease of use, performance, and integration with front-end frameworks like Next.js, Vercel offers features such as automatic deployments, serverless functions, and a global edge network for fast load times. It primarily targets developers and businesses seeking efficient, scalable, and low-maintenance hosting solutions for their web projects.
+                          - generic [ref=f12e3069]: Track Topic
+                  - link "itchio 2.74M Volume +567% Growth Online marketplace that caters to independent digital creators, particularly those developing indie video games. Itch.io provides a platform for developers to upload, distribute, and sell their games and other digital content, offering flexible pricing models and participation in game jams and bundles. The platform primarily benefits indie game developers and digital content creators seeking a supportive and flexible marketplace to reach their audience. Track Topic" [ref=f12e3070] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/itchio
+                    - link "itchio 2.74M Volume +567% Growth Online marketplace that caters to independent digital creators, particularly those developing indie video games. Itch.io provides a platform for developers to upload, distribute, and sell their games and other digital content, offering flexible pricing models and participation in game jams and bundles. The platform primarily benefits indie game developers and digital content creators seeking a supportive and flexible marketplace to reach their audience. Track Topic" [ref=f12e3071]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/itchio
+                      - generic [ref=f12e3072]:
+                        - generic [ref=f12e3073]:
+                          - generic [ref=f12e3075]: itchio
+                          - generic [ref=f12e3078]:
+                            - generic [ref=f12e3079]:
+                              - generic [ref=f12e3080]: 2.74M
+                              - generic [ref=f12e3081]: Volume
+                            - generic [ref=f12e3082]:
+                              - generic [ref=f12e3083]: +567%
+                              - generic [ref=f12e3084]: Growth
+                        - generic [ref=f12e3088]:
+                          - generic [ref=f12e3089]: Online marketplace that caters to independent digital creators, particularly those developing indie video games. Itch.io provides a platform for developers to upload, distribute, and sell their games and other digital content, offering flexible pricing models and participation in game jams and bundles. The platform primarily benefits indie game developers and digital content creators seeking a supportive and flexible marketplace to reach their audience.
+                          - generic [ref=f12e3093]: Track Topic
+                  - link "Bandlab 2.24M Volume +422% Growth BandLab is a cloud-based digital audio workstation (DAW) and social music platform that enables users to create, collaborate, and share music online. Founded in 2015 by BandLab Technologies, it offers a suite of tools including a multi-track Studio, over 330 virtual MIDI instruments, and a vast library of royalty-free loops and samples, facilitating the entire music production process from ideation to distribution. BandLab caters to musicians, producers, and music enthusiasts of all skill levels seeking an accessible and integrated platform for music creation and community engagement. Track Topic" [ref=f12e3094] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bandlab-LS8X9jMf
+                    - link "Bandlab 2.24M Volume +422% Growth BandLab is a cloud-based digital audio workstation (DAW) and social music platform that enables users to create, collaborate, and share music online. Founded in 2015 by BandLab Technologies, it offers a suite of tools including a multi-track Studio, over 330 virtual MIDI instruments, and a vast library of royalty-free loops and samples, facilitating the entire music production process from ideation to distribution. BandLab caters to musicians, producers, and music enthusiasts of all skill levels seeking an accessible and integrated platform for music creation and community engagement. Track Topic" [ref=f12e3095]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bandlab-LS8X9jMf
+                      - generic [ref=f12e3096]:
+                        - generic [ref=f12e3097]:
+                          - generic [ref=f12e3099]: Bandlab
+                          - generic [ref=f12e3102]:
+                            - generic [ref=f12e3103]:
+                              - generic [ref=f12e3104]: 2.24M
+                              - generic [ref=f12e3105]: Volume
+                            - generic [ref=f12e3106]:
+                              - generic [ref=f12e3107]: +422%
+                              - generic [ref=f12e3108]: Growth
+                        - generic [ref=f12e3112]:
+                          - generic [ref=f12e3113]: BandLab is a cloud-based digital audio workstation (DAW) and social music platform that enables users to create, collaborate, and share music online. Founded in 2015 by BandLab Technologies, it offers a suite of tools including a multi-track Studio, over 330 virtual MIDI instruments, and a vast library of royalty-free loops and samples, facilitating the entire music production process from ideation to distribution. BandLab caters to musicians, producers, and music enthusiasts of all skill levels seeking an accessible and integrated platform for music creation and community engagement.
+                          - generic [ref=f12e3117]: Track Topic
+                  - link "Netlify 2.24M Volume +1000% Growth Platform that automates the deployment of static websites and web applications. It offers services such as continuous deployment from Git, serverless functions, and a global CDN to ensure fast and reliable delivery of web content, distinguishing itself with ease of use and powerful features. Netlify is popular among developers looking for streamlined web development workflows and efficient content delivery. Track Topic" [ref=f12e3118] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/netlify
+                    - link "Netlify 2.24M Volume +1000% Growth Platform that automates the deployment of static websites and web applications. It offers services such as continuous deployment from Git, serverless functions, and a global CDN to ensure fast and reliable delivery of web content, distinguishing itself with ease of use and powerful features. Netlify is popular among developers looking for streamlined web development workflows and efficient content delivery. Track Topic" [ref=f12e3119]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/netlify
+                      - generic [ref=f12e3120]:
+                        - generic [ref=f12e3121]:
+                          - generic [ref=f12e3123]: Netlify
+                          - generic [ref=f12e3126]:
+                            - generic [ref=f12e3127]:
+                              - generic [ref=f12e3128]: 2.24M
+                              - generic [ref=f12e3129]: Volume
+                            - generic [ref=f12e3130]:
+                              - generic [ref=f12e3131]: +1000%
+                              - generic [ref=f12e3132]: Growth
+                        - generic [ref=f12e3136]:
+                          - generic [ref=f12e3137]: Platform that automates the deployment of static websites and web applications. It offers services such as continuous deployment from Git, serverless functions, and a global CDN to ensure fast and reliable delivery of web content, distinguishing itself with ease of use and powerful features. Netlify is popular among developers looking for streamlined web development workflows and efficient content delivery.
+                          - generic [ref=f12e3141]: Track Topic
+                  - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f12e3142] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/owala
+                    - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f12e3143]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/owala
+                      - generic [ref=f12e3144]:
+                        - generic [ref=f12e3145]:
+                          - generic [ref=f12e3147]: Owala
+                          - generic [ref=f12e3150]:
+                            - generic [ref=f12e3151]:
+                              - generic [ref=f12e3152]: 2.24M
+                              - generic [ref=f12e3153]: Volume
+                            - generic [ref=f12e3154]:
+                              - generic [ref=f12e3155]: +6600%
+                              - generic [ref=f12e3156]: Growth
+                        - generic [ref=f12e3160]:
+                          - generic [ref=f12e3161]: Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use.
+                          - generic [ref=f12e3165]: Track Topic
+                  - link "ClickUp 1.83M Volume +222% Growth All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution. Track Topic" [ref=f12e3166] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clickup-1
+                    - link "ClickUp 1.83M Volume +222% Growth All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution. Track Topic" [ref=f12e3167]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clickup-1
+                      - generic [ref=f12e3168]:
+                        - generic [ref=f12e3169]:
+                          - generic [ref=f12e3171]: ClickUp
+                          - generic [ref=f12e3174]:
+                            - generic [ref=f12e3175]:
+                              - generic [ref=f12e3176]: 1.83M
+                              - generic [ref=f12e3177]: Volume
+                            - generic [ref=f12e3178]:
+                              - generic [ref=f12e3179]: +222%
+                              - generic [ref=f12e3180]: Growth
+                        - generic [ref=f12e3184]:
+                          - generic [ref=f12e3185]: All-in-one productivity platform designed to help teams collaborate, plan, and manage various tasks and projects. It offers a unique hierarchy system that allows users to create a scalable structure tailored to their needs, supporting a wide range of use cases including process documentation, product design, and task management. ClickUp is aimed at teams and organizations looking to centralize their work processes into a single tool for efficient project execution.
+                          - generic [ref=f12e3189]: Track Topic
+                  - link "Matific 1.83M Volume +520% Growth Collection of interactive math games and activities designed for students in grades K-6. It aims to help children build a conceptual understanding of various foundational math skills through engaging and educational content available on the website, tablet, or Chrome app. Matific is primarily targeted at young students and educators seeking to enhance math learning through interactive and fun methods. Track Topic" [ref=f12e3190] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/matific
+                    - link "Matific 1.83M Volume +520% Growth Collection of interactive math games and activities designed for students in grades K-6. It aims to help children build a conceptual understanding of various foundational math skills through engaging and educational content available on the website, tablet, or Chrome app. Matific is primarily targeted at young students and educators seeking to enhance math learning through interactive and fun methods. Track Topic" [ref=f12e3191]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/matific
+                      - generic [ref=f12e3192]:
+                        - generic [ref=f12e3193]:
+                          - generic [ref=f12e3195]: Matific
+                          - generic [ref=f12e3198]:
+                            - generic [ref=f12e3199]:
+                              - generic [ref=f12e3200]: 1.83M
+                              - generic [ref=f12e3201]: Volume
+                            - generic [ref=f12e3202]:
+                              - generic [ref=f12e3203]: +520%
+                              - generic [ref=f12e3204]: Growth
+                        - generic [ref=f12e3208]:
+                          - generic [ref=f12e3209]: Collection of interactive math games and activities designed for students in grades K-6. It aims to help children build a conceptual understanding of various foundational math skills through engaging and educational content available on the website, tablet, or Chrome app. Matific is primarily targeted at young students and educators seeking to enhance math learning through interactive and fun methods.
+                          - generic [ref=f12e3213]: Track Topic
+                  - link "Palantir 1.83M Volume +290% Growth A software company specializing in big data analytics, known for its work with government and commercial clients. It differentiates itself through platforms like Gotham and Foundry, which provide comprehensive data integration and analysis capabilities. The company primarily serves government agencies, financial institutions, and large enterprises seeking advanced data solutions. Track Topic" [ref=f12e3214] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/palantir-3zGQ9Weq
+                    - link "Palantir 1.83M Volume +290% Growth A software company specializing in big data analytics, known for its work with government and commercial clients. It differentiates itself through platforms like Gotham and Foundry, which provide comprehensive data integration and analysis capabilities. The company primarily serves government agencies, financial institutions, and large enterprises seeking advanced data solutions. Track Topic" [ref=f12e3215]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/palantir-3zGQ9Weq
+                      - generic [ref=f12e3216]:
+                        - generic [ref=f12e3217]:
+                          - generic [ref=f12e3219]: Palantir
+                          - generic [ref=f12e3222]:
+                            - generic [ref=f12e3223]:
+                              - generic [ref=f12e3224]: 1.83M
+                              - generic [ref=f12e3225]: Volume
+                            - generic [ref=f12e3226]:
+                              - generic [ref=f12e3227]: +290%
+                              - generic [ref=f12e3228]: Growth
+                        - generic [ref=f12e3232]:
+                          - generic [ref=f12e3233]: A software company specializing in big data analytics, known for its work with government and commercial clients. It differentiates itself through platforms like Gotham and Foundry, which provide comprehensive data integration and analysis capabilities. The company primarily serves government agencies, financial institutions, and large enterprises seeking advanced data solutions.
+                          - generic [ref=f12e3237]: Track Topic
+                  - link "Substack 1.83M Volume +1183% Growth Online platform that provides publishing, payment, analytics, and design infrastructure to support subscription newsletters. It allows writers and creators to send digital newsletters directly to their subscribers and monetize their content through paid subscriptions, differentiating itself by offering a straightforward way to build a direct relationship with the audience. Substack is popular among journalists, writers, and independent creators seeking to bypass traditional media outlets. Track Topic" [ref=f12e3238] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/substack
+                    - link "Substack 1.83M Volume +1183% Growth Online platform that provides publishing, payment, analytics, and design infrastructure to support subscription newsletters. It allows writers and creators to send digital newsletters directly to their subscribers and monetize their content through paid subscriptions, differentiating itself by offering a straightforward way to build a direct relationship with the audience. Substack is popular among journalists, writers, and independent creators seeking to bypass traditional media outlets. Track Topic" [ref=f12e3239]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/substack
+                      - generic [ref=f12e3240]:
+                        - generic [ref=f12e3241]:
+                          - generic [ref=f12e3243]: Substack
+                          - generic [ref=f12e3246]:
+                            - generic [ref=f12e3247]:
+                              - generic [ref=f12e3248]: 1.83M
+                              - generic [ref=f12e3249]: Volume
+                            - generic [ref=f12e3250]:
+                              - generic [ref=f12e3251]: +1183%
+                              - generic [ref=f12e3252]: Growth
+                        - generic [ref=f12e3256]:
+                          - generic [ref=f12e3257]: Online platform that provides publishing, payment, analytics, and design infrastructure to support subscription newsletters. It allows writers and creators to send digital newsletters directly to their subscribers and monetize their content through paid subscriptions, differentiating itself by offering a straightforward way to build a direct relationship with the audience. Substack is popular among journalists, writers, and independent creators seeking to bypass traditional media outlets.
+                          - generic [ref=f12e3261]: Track Topic
+                  - link "Arc'teryx 1.5M Volume +225% Growth Arc'teryx Equipment Inc. is a company specializing in retailing high-quality sporting goods and outdoor gear. The company offers a wide range of products including clothing, shell jackets, pants, shirts, boots, climbing gear, rope bags, hiking and trekking equipment, as well as hats, caps, and beanies, known for their durability and performance. Arc'teryx primarily targets outdoor enthusiasts and adventurers who require reliable and premium gear for activities such as climbing, hiking, and other outdoor pursuits. Track Topic" [ref=f12e3262] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arcteryx-1
+                    - link "Arc'teryx 1.5M Volume +225% Growth Arc'teryx Equipment Inc. is a company specializing in retailing high-quality sporting goods and outdoor gear. The company offers a wide range of products including clothing, shell jackets, pants, shirts, boots, climbing gear, rope bags, hiking and trekking equipment, as well as hats, caps, and beanies, known for their durability and performance. Arc'teryx primarily targets outdoor enthusiasts and adventurers who require reliable and premium gear for activities such as climbing, hiking, and other outdoor pursuits. Track Topic" [ref=f12e3263]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arcteryx-1
+                      - generic [ref=f12e3264]:
+                        - generic [ref=f12e3265]:
+                          - generic [ref=f12e3267]: Arc'teryx
+                          - generic [ref=f12e3270]:
+                            - generic [ref=f12e3271]:
+                              - generic [ref=f12e3272]: 1.5M
+                              - generic [ref=f12e3273]: Volume
+                            - generic [ref=f12e3274]:
+                              - generic [ref=f12e3275]: +225%
+                              - generic [ref=f12e3276]: Growth
+                        - generic [ref=f12e3280]:
+                          - generic [ref=f12e3281]: Arc'teryx Equipment Inc. is a company specializing in retailing high-quality sporting goods and outdoor gear. The company offers a wide range of products including clothing, shell jackets, pants, shirts, boots, climbing gear, rope bags, hiking and trekking equipment, as well as hats, caps, and beanies, known for their durability and performance. Arc'teryx primarily targets outdoor enthusiasts and adventurers who require reliable and premium gear for activities such as climbing, hiking, and other outdoor pursuits.
+                          - generic [ref=f12e3285]: Track Topic
+                  - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f12e3286] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                    - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f12e3287]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                      - generic [ref=f12e3288]:
+                        - generic [ref=f12e3289]:
+                          - generic [ref=f12e3291]: Edikted
+                          - generic [ref=f12e3294]:
+                            - generic [ref=f12e3295]:
+                              - generic [ref=f12e3296]: 1.5M
+                              - generic [ref=f12e3297]: Volume
+                            - generic [ref=f12e3298]:
+                              - generic [ref=f12e3299]: +1467%
+                              - generic [ref=f12e3300]: Growth
+                        - generic [ref=f12e3304]:
+                          - generic [ref=f12e3305]: Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok.
+                          - generic [ref=f12e3309]: Track Topic
+                  - link "Kaggle 1.5M Volume +344% Growth Online community and platform for data scientists and machine learning practitioners. It allows users to find and publish datasets, build models in a web-based environment, collaborate with peers, and participate in competitions to solve data science challenges. Kaggle primarily benefits data scientists, machine learning engineers, and researchers seeking to enhance their skills and gain recognition in the field. Track Topic" [ref=f12e3310] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kaggle
+                    - link "Kaggle 1.5M Volume +344% Growth Online community and platform for data scientists and machine learning practitioners. It allows users to find and publish datasets, build models in a web-based environment, collaborate with peers, and participate in competitions to solve data science challenges. Kaggle primarily benefits data scientists, machine learning engineers, and researchers seeking to enhance their skills and gain recognition in the field. Track Topic" [ref=f12e3311]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kaggle
+                      - generic [ref=f12e3312]:
+                        - generic [ref=f12e3313]:
+                          - generic [ref=f12e3315]: Kaggle
+                          - generic [ref=f12e3318]:
+                            - generic [ref=f12e3319]:
+                              - generic [ref=f12e3320]: 1.5M
+                              - generic [ref=f12e3321]: Volume
+                            - generic [ref=f12e3322]:
+                              - generic [ref=f12e3323]: +344%
+                              - generic [ref=f12e3324]: Growth
+                        - generic [ref=f12e3328]:
+                          - generic [ref=f12e3329]: Online community and platform for data scientists and machine learning practitioners. It allows users to find and publish datasets, build models in a web-based environment, collaborate with peers, and participate in competitions to solve data science challenges. Kaggle primarily benefits data scientists, machine learning engineers, and researchers seeking to enhance their skills and gain recognition in the field.
+                          - generic [ref=f12e3333]: Track Topic
+                  - link "Konami 1.5M Volume +151% Growth Japanese entertainment and gaming company founded in 1969, known for developing and publishing a variety of video games, trading card games, anime, tokusatsu, slot machines, and arcade cabinets. It differentiates itself with famous video game franchises such as 'Metal Gear,' 'Silent Hill,' 'Castlevania,' 'Contra,' and 'Pro Evolution Soccer,' which have garnered a significant following. Konami primarily targets gamers and entertainment enthusiasts worldwide, offering a diverse range of products and experiences. Track Topic" [ref=f12e3334] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/konami
+                    - link "Konami 1.5M Volume +151% Growth Japanese entertainment and gaming company founded in 1969, known for developing and publishing a variety of video games, trading card games, anime, tokusatsu, slot machines, and arcade cabinets. It differentiates itself with famous video game franchises such as 'Metal Gear,' 'Silent Hill,' 'Castlevania,' 'Contra,' and 'Pro Evolution Soccer,' which have garnered a significant following. Konami primarily targets gamers and entertainment enthusiasts worldwide, offering a diverse range of products and experiences. Track Topic" [ref=f12e3335]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/konami
+                      - generic [ref=f12e3336]:
+                        - generic [ref=f12e3337]:
+                          - generic [ref=f12e3339]: Konami
+                          - generic [ref=f12e3342]:
+                            - generic [ref=f12e3343]:
+                              - generic [ref=f12e3344]: 1.5M
+                              - generic [ref=f12e3345]: Volume
+                            - generic [ref=f12e3346]:
+                              - generic [ref=f12e3347]: +151%
+                              - generic [ref=f12e3348]: Growth
+                        - generic [ref=f12e3352]:
+                          - generic [ref=f12e3353]: Japanese entertainment and gaming company founded in 1969, known for developing and publishing a variety of video games, trading card games, anime, tokusatsu, slot machines, and arcade cabinets. It differentiates itself with famous video game franchises such as 'Metal Gear,' 'Silent Hill,' 'Castlevania,' 'Contra,' and 'Pro Evolution Soccer,' which have garnered a significant following. Konami primarily targets gamers and entertainment enthusiasts worldwide, offering a diverse range of products and experiences.
+                          - generic [ref=f12e3357]: Track Topic
+                  - link "Medicube 1.5M Volume +7700% Growth Skincare company offering a range of products designed to address various skin concerns. It emphasizes scientifically-backed formulations and may focus on ethical and sustainable practices, differentiating itself in a competitive market. The target demographic includes individuals seeking effective skincare solutions backed by scientific research and ethical standards. Track Topic" [ref=f12e3358] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/medicube
+                    - link "Medicube 1.5M Volume +7700% Growth Skincare company offering a range of products designed to address various skin concerns. It emphasizes scientifically-backed formulations and may focus on ethical and sustainable practices, differentiating itself in a competitive market. The target demographic includes individuals seeking effective skincare solutions backed by scientific research and ethical standards. Track Topic" [ref=f12e3359]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/medicube
+                      - generic [ref=f12e3360]:
+                        - generic [ref=f12e3361]:
+                          - generic [ref=f12e3363]: Medicube
+                          - generic [ref=f12e3366]:
+                            - generic [ref=f12e3367]:
+                              - generic [ref=f12e3368]: 1.5M
+                              - generic [ref=f12e3369]: Volume
+                            - generic [ref=f12e3370]:
+                              - generic [ref=f12e3371]: +7700%
+                              - generic [ref=f12e3372]: Growth
+                        - generic [ref=f12e3376]:
+                          - generic [ref=f12e3377]: Skincare company offering a range of products designed to address various skin concerns. It emphasizes scientifically-backed formulations and may focus on ethical and sustainable practices, differentiating itself in a competitive market. The target demographic includes individuals seeking effective skincare solutions backed by scientific research and ethical standards.
+                          - generic [ref=f12e3381]: Track Topic
+                  - link "Proton VPN 1.5M Volume +1243% Growth A Switzerland-based VPN service known for its strong privacy features, including a no-logs policy that ensures internet activity is not recorded. It is notable for its open-source applications and use of secure VPN protocols, providing a high level of security and transparency. Proton VPN is particularly beneficial for privacy-conscious users and those seeking secure internet browsing. Track Topic" [ref=f12e3382] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/proton-vpn
+                    - link "Proton VPN 1.5M Volume +1243% Growth A Switzerland-based VPN service known for its strong privacy features, including a no-logs policy that ensures internet activity is not recorded. It is notable for its open-source applications and use of secure VPN protocols, providing a high level of security and transparency. Proton VPN is particularly beneficial for privacy-conscious users and those seeking secure internet browsing. Track Topic" [ref=f12e3383]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/proton-vpn
+                      - generic [ref=f12e3384]:
+                        - generic [ref=f12e3385]:
+                          - generic [ref=f12e3387]: Proton VPN
+                          - generic [ref=f12e3390]:
+                            - generic [ref=f12e3391]:
+                              - generic [ref=f12e3392]: 1.5M
+                              - generic [ref=f12e3393]: Volume
+                            - generic [ref=f12e3394]:
+                              - generic [ref=f12e3395]: +1243%
+                              - generic [ref=f12e3396]: Growth
+                        - generic [ref=f12e3400]:
+                          - generic [ref=f12e3401]: A Switzerland-based VPN service known for its strong privacy features, including a no-logs policy that ensures internet activity is not recorded. It is notable for its open-source applications and use of secure VPN protocols, providing a high level of security and transparency. Proton VPN is particularly beneficial for privacy-conscious users and those seeking secure internet browsing.
+                          - generic [ref=f12e3405]: Track Topic
+                  - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f12e3406] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                    - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f12e3407]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                      - generic [ref=f12e3408]:
+                        - generic [ref=f12e3409]:
+                          - generic [ref=f12e3411]: Sol De Janeiro
+                          - generic [ref=f12e3414]:
+                            - generic [ref=f12e3415]:
+                              - generic [ref=f12e3416]: 1.5M
+                              - generic [ref=f12e3417]: Volume
+                            - generic [ref=f12e3418]:
+                              - generic [ref=f12e3419]: +1850%
+                              - generic [ref=f12e3420]: Growth
+                        - generic [ref=f12e3424]:
+                          - generic [ref=f12e3425]: Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience.
+                          - generic [ref=f12e3429]: Track Topic
+                - generic [ref=f12e1233]:
+                  - generic [ref=f12e1234] [cursor=pointer]: "1"
+                  - link "2" [ref=f12e1235] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f12e1236] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f12e1237] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/business-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f12e1238]
+              - contentinfo [ref=f12e1240]:
+                - paragraph [ref=f12e1241]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f11e39]:
+          - list "유용한 링크" [ref=f11e41]:
+            - listitem [ref=f11e42]:
+              - link "쿠키 설정" [ref=f11e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f11e44]:
+              - link "법률 정보" [ref=f11e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f11e46]:
+              - link "문의하기" [ref=f11e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f11e48] [cursor=pointer]
+        - contentinfo [ref=f11e53]:
+          - generic [ref=f11e54]:
+            - generic [ref=f11e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f11e56]
+              - paragraph [ref=f11e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f11e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f11e59]:
+              - generic [ref=f11e60]:
+                - paragraph [ref=f11e61]: Semrush
+                - list [ref=f11e62]:
+                  - listitem [ref=f11e63]:
+                    - link "Semrush One" [ref=f11e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f11e65]:
+                    - link "기능" [ref=f11e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f11e67]:
+                    - link "가격" [ref=f11e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f11e69]:
+                    - link "Semrush 비교" [ref=f11e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f11e71]:
+                    - link "성공사례" [ref=f11e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f11e73]:
+                    - link "통계 자료 및 수치" [ref=f11e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f11e75]:
+                    - link "제휴 프로그램" [ref=f11e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f11e77]:
+                - paragraph [ref=f11e78]: 추가 도구
+                - list [ref=f11e79]:
+                  - listitem [ref=f11e80]:
+                    - link "엔터프라이즈 SEO" [ref=f11e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f11e82]:
+                    - link "엔터프라이즈 AIO" [ref=f11e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f11e84]:
+                    - link "엔터프라이즈 SI" [ref=f11e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f11e86]:
+                    - link "Insights24" [ref=f11e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f11e88]:
+                    - link "Mfour" [ref=f11e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f11e90]:
+                    - link "App Center" [ref=f11e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f11e92]:
+                    - link "상위 웹사이트" [ref=f11e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f11e94]:
+                    - link "무료 도구" [ref=f11e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f11e96]:
+                    - link "Sensor" [ref=f11e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f11e98]:
+                - paragraph [ref=f11e99]: 회사
+                - list [ref=f11e100]:
+                  - listitem [ref=f11e101]:
+                    - link "회사 정보" [ref=f11e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f11e103]:
+                    - link "뉴스" [ref=f11e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f11e105]:
+                    - link "지원 가능 직무" [ref=f11e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f11e107]:
+                    - link "파트너" [ref=f11e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f11e109]:
+                    - link "Semrush Select" [ref=f11e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f11e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f11e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f11e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f11e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f11e115]:
+                    - link "문의하기" [ref=f11e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f11e117]:
+                - generic [ref=f11e118]:
+                  - paragraph [ref=f11e119]: 지원
+                  - list [ref=f11e120]:
+                    - listitem [ref=f11e121]:
+                      - link "지식 베이스" [ref=f11e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f11e123]:
+                      - link "아카데미" [ref=f11e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f11e125]:
+                      - link "Semrush API" [ref=f11e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f11e127]:
+                  - paragraph [ref=f11e128]: 업계 뉴스
+                  - list [ref=f11e129]:
+                    - listitem [ref=f11e130]:
+                      - link "Semrush 블로그" [ref=f11e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f11e132]:
+                      - link "웨비나" [ref=f11e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f11e134]:
+                      - link "앰배서더 프로그램" [ref=f11e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f11e136]:
+              - list [ref=f11e137]:
+                - listitem [ref=f11e138]:
+                  - link "Semrush linkedin" [ref=f11e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f11e140]:
+                  - link "Semrush instagram" [ref=f11e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f11e142]:
+                  - link "Semrush tiktok" [ref=f11e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f11e144]:
+                  - link "Semrush youtube" [ref=f11e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f11e146]:
+                  - link "Semrush facebook" [ref=f11e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f11e148]:
+                  - link "Semrush twitter" [ref=f11e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f11e150]:
+                - link "Adobe" [ref=f11e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f11e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f11e154]:
+              - listitem [ref=f11e155]:
+                - link "개인정보처리방침" [ref=f11e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f11e157]:
+                - link "서비스 약관" [ref=f11e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f11e159]:
+                - link "쿠키 설정" [ref=f11e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f11e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f11e164]:
+    
+  - button "Open Intercom Messenger" [ref=f11e165] [cursor=pointer]:
+    - img [ref=f11e167]
+    - generic:
+      - img

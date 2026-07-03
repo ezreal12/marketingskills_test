@@ -1,0 +1,813 @@
+- generic [active] [ref=f462e1]:
+  - generic [ref=f462e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f462e4]
+    - generic [ref=f462e5]:
+      - main [ref=f462e6]:
+        - generic [ref=f462e8]:
+          - generic [ref=f462e10]:
+            - generic [ref=f462e11]:
+              - link "Go to Semrush home" [ref=f462e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f462e13]
+              - navigation [ref=f462e15]:
+                - link "My apps" [ref=f462e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f462e18]: My apps
+                - link "Store" [ref=f462e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f462e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f462e22]:
+              - link "Exploding Topics" [ref=f462e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f462e25]: Exploding Topics
+            - generic [ref=f462e26]:
+              - link "User manual" [ref=f462e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f462e28]:
+                  - img
+                  - generic [ref=f462e29]: User manual
+              - button "Send feedback" [ref=f462e30] [cursor=pointer]:
+                - generic [ref=f462e31]:
+                  - img
+                  - generic [ref=f462e32]: Send feedback
+              - button "Open the app settings menu" [ref=f462e33] [cursor=pointer]:
+                - img [ref=f462e35]
+          - iframe [ref=f462e38]:
+            - generic [ref=f463e81]:
+              - generic [ref=f463e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f463e83]:
+                  - link [ref=f463e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f463e85]
+                  - link "Dashboard" [ref=f463e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f463e105]
+                    - generic [ref=f463e109]: Dashboard
+                  - link "Trend Tracking" [ref=f463e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f463e112]
+                    - generic [ref=f463e120]: Trend Tracking
+                  - link "Trends Database" [ref=f463e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f463e123]
+                    - generic [ref=f463e128]: Trends Database
+                    - img [ref=f463e129]
+                  - link "TikTok Insights BETA" [ref=f463e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f463e133]
+                    - generic [ref=f463e137]: TikTok Insights
+                    - generic [ref=f463e138]: BETA
+                  - link "Trend Analysis" [ref=f463e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f463e141]
+                    - generic [ref=f463e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f463e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f463e148]
+                    - generic [ref=f463e151]: Trending Startups
+                  - link "Trending Products" [ref=f463e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f463e154]
+                    - generic [ref=f463e161]: Trending Products
+                  - link "Meta Trends" [ref=f463e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f463e164]
+                    - generic [ref=f463e168]: Meta Trends
+                  - link "Reports Library" [ref=f463e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f463e171]
+                    - generic [ref=f463e178]: Reports Library
+                  - link "API Access" [ref=f463e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f463e181]
+                    - generic [ref=f463e185]: API Access
+              - generic [ref=f463e186]:
+                - generic [ref=f463e187]:
+                  - link "Database" [ref=f463e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f463e189]: /
+                  - generic [ref=f463e190]: Retail
+                - generic [ref=f463e191]:
+                  - generic [ref=f463e192]: Retail Topics
+                  - button "Export Trend Data to CSV" [ref=f463e194] [cursor=pointer]:
+                    - img [ref=f463e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f463e199]:
+                  - generic [ref=f463e200]:
+                    - generic [ref=f463e201]: Sort By
+                    - generic [ref=f463e206] [cursor=pointer]:
+                      - generic [ref=f463e207]: Highest Volume
+                      - img [ref=f463e208]
+                  - generic [ref=f463e210]:
+                    - generic [ref=f463e211]: Timeframe
+                    - generic [ref=f463e216] [cursor=pointer]:
+                      - generic [ref=f463e217]: 5 years
+                      - img [ref=f463e218]
+                  - generic [ref=f463e220]:
+                    - generic [ref=f463e221]: Growth
+                    - generic [ref=f463e226] [cursor=pointer]:
+                      - generic [ref=f463e227]: exploding
+                      - img [ref=f463e228]
+                  - generic [ref=f463e230]:
+                    - generic [ref=f463e231]: Type
+                    - generic [ref=f463e236] [cursor=pointer]:
+                      - generic [ref=f463e237]: brands
+                      - img [ref=f463e238]
+                  - generic [ref=f463e240]:
+                    - generic [ref=f463e241]: Volatility
+                    - generic [ref=f463e246] [cursor=pointer]:
+                      - generic [ref=f463e247]: Volatile + Stable
+                      - img [ref=f463e248]
+                - generic [ref=f463e251]:
+                  - link "govee 7.48M Volume +386% Growth Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions. Track Topic" [ref=f463e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/govee
+                    - link "govee 7.48M Volume +386% Growth Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions. Track Topic" [ref=f463e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/govee
+                      - generic [ref=f463e255]:
+                        - generic [ref=f463e256]:
+                          - generic [ref=f463e258]: govee
+                          - generic [ref=f463e261]:
+                            - generic [ref=f463e262]:
+                              - generic [ref=f463e263]: 7.48M
+                              - generic [ref=f463e264]: Volume
+                            - generic [ref=f463e265]:
+                              - generic [ref=f463e266]: +386%
+                              - generic [ref=f463e267]: Growth
+                        - generic [ref=f463e271]:
+                          - generic [ref=f463e272]: Company specializing in consumer lighting and home products, focusing on smart home ambient lighting and home appliances. Govee differentiates itself through continuous innovation aimed at creating personalized and enjoyable life experiences. The target demographic includes tech-savvy consumers and homeowners looking to enhance their living spaces with smart lighting solutions.
+                          - generic [ref=f463e276]: Track Topic
+                  - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f463e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                    - link "Jellycat 6.12M Volume +1150% Growth London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys. Track Topic" [ref=f463e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jellycat
+                      - generic [ref=f463e280]:
+                        - generic [ref=f463e281]:
+                          - generic [ref=f463e283]: Jellycat
+                          - generic [ref=f463e286]:
+                            - generic [ref=f463e287]:
+                              - generic [ref=f463e288]: 6.12M
+                              - generic [ref=f463e289]: Volume
+                            - generic [ref=f463e290]:
+                              - generic [ref=f463e291]: +1150%
+                              - generic [ref=f463e292]: Growth
+                        - generic [ref=f463e296]:
+                          - generic [ref=f463e297]: London-based brand renowned for its high-quality, innovative soft toys and stuffed animals, established in 1999. Known for unique designs and luxurious plush toys, Jellycat distinguishes itself with a wide range of whimsical and charming characters that appeal to both children and adults. The brand primarily targets parents, gift buyers, and collectors seeking premium, imaginative plush toys.
+                          - generic [ref=f463e301]: Track Topic
+                  - link "Stitched 4.09M Volume +109% Growth Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives. Track Topic" [ref=f463e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stitched
+                    - link "Stitched 4.09M Volume +109% Growth Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives. Track Topic" [ref=f463e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stitched
+                      - generic [ref=f463e305]:
+                        - generic [ref=f463e306]:
+                          - generic [ref=f463e308]: Stitched
+                          - generic [ref=f463e311]:
+                            - generic [ref=f463e312]:
+                              - generic [ref=f463e313]: 4.09M
+                              - generic [ref=f463e314]: Volume
+                            - generic [ref=f463e315]:
+                              - generic [ref=f463e316]: +109%
+                              - generic [ref=f463e317]: Growth
+                        - generic [ref=f463e321]:
+                          - generic [ref=f463e322]: Horror comic book created by Garth Ennis and Mike Wolfer, combining elements of horror with themes of war. The storyline follows a group of soldiers who encounter supernatural horrors in a war-torn setting, blending intense action with eerie, supernatural elements. This comic book primarily appeals to fans of horror and war genres, as well as readers who enjoy graphic novels with dark, suspenseful narratives.
+                          - generic [ref=f463e326]: Track Topic
+                  - link "buc-ees 4.09M Volume +194% Growth American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road. Track Topic" [ref=f463e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/buc-ees
+                    - link "buc-ees 4.09M Volume +194% Growth American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road. Track Topic" [ref=f463e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/buc-ees
+                      - generic [ref=f463e330]:
+                        - generic [ref=f463e331]:
+                          - generic [ref=f463e333]: buc-ees
+                          - generic [ref=f463e336]:
+                            - generic [ref=f463e337]:
+                              - generic [ref=f463e338]: 4.09M
+                              - generic [ref=f463e339]: Volume
+                            - generic [ref=f463e340]:
+                              - generic [ref=f463e341]: +194%
+                              - generic [ref=f463e342]: Growth
+                        - generic [ref=f463e346]:
+                          - generic [ref=f463e347]: American chain of country stores, gas stations, and electric vehicle chargers known for its large, clean, and well-stocked stores. Buc-ee's differentiates itself with an extensive selection of snacks, clean restrooms, and unique merchandise, making it a popular stop for travelers. The chain primarily serves travelers and commuters seeking a convenient and pleasant shopping experience on the road.
+                          - generic [ref=f463e351]: Track Topic
+                  - link "Hoka 2.74M Volume +235% Growth Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes. Track Topic" [ref=f463e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hoka-1
+                    - link "Hoka 2.74M Volume +235% Growth Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes. Track Topic" [ref=f463e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hoka-1
+                      - generic [ref=f463e355]:
+                        - generic [ref=f463e356]:
+                          - generic [ref=f463e358]: Hoka
+                          - generic [ref=f463e361]:
+                            - generic [ref=f463e362]:
+                              - generic [ref=f463e363]: 2.74M
+                              - generic [ref=f463e364]: Volume
+                            - generic [ref=f463e365]:
+                              - generic [ref=f463e366]: +235%
+                              - generic [ref=f463e367]: Growth
+                        - generic [ref=f463e371]:
+                          - generic [ref=f463e372]: Brand specializing in athletic shoes, particularly known for their running shoes. Recognized for their maximalist designs, featuring thick cushioning to provide extra comfort and support, Hoka shoes are popular among runners, hikers, and other athletes for their ability to reduce impact and improve performance. The brand is often recommended for people with specific foot issues or those seeking high-performance athletic shoes.
+                          - generic [ref=f463e376]: Track Topic
+                  - link "itchio 2.74M Volume +567% Growth Online marketplace that caters to independent digital creators, particularly those developing indie video games. Itch.io provides a platform for developers to upload, distribute, and sell their games and other digital content, offering flexible pricing models and participation in game jams and bundles. The platform primarily benefits indie game developers and digital content creators seeking a supportive and flexible marketplace to reach their audience. Track Topic" [ref=f463e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/itchio
+                    - link "itchio 2.74M Volume +567% Growth Online marketplace that caters to independent digital creators, particularly those developing indie video games. Itch.io provides a platform for developers to upload, distribute, and sell their games and other digital content, offering flexible pricing models and participation in game jams and bundles. The platform primarily benefits indie game developers and digital content creators seeking a supportive and flexible marketplace to reach their audience. Track Topic" [ref=f463e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/itchio
+                      - generic [ref=f463e380]:
+                        - generic [ref=f463e381]:
+                          - generic [ref=f463e383]: itchio
+                          - generic [ref=f463e386]:
+                            - generic [ref=f463e387]:
+                              - generic [ref=f463e388]: 2.74M
+                              - generic [ref=f463e389]: Volume
+                            - generic [ref=f463e390]:
+                              - generic [ref=f463e391]: +567%
+                              - generic [ref=f463e392]: Growth
+                        - generic [ref=f463e396]:
+                          - generic [ref=f463e397]: Online marketplace that caters to independent digital creators, particularly those developing indie video games. Itch.io provides a platform for developers to upload, distribute, and sell their games and other digital content, offering flexible pricing models and participation in game jams and bundles. The platform primarily benefits indie game developers and digital content creators seeking a supportive and flexible marketplace to reach their audience.
+                          - generic [ref=f463e401]: Track Topic
+                  - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f463e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/owala
+                    - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f463e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/owala
+                      - generic [ref=f463e405]:
+                        - generic [ref=f463e406]:
+                          - generic [ref=f463e408]: Owala
+                          - generic [ref=f463e411]:
+                            - generic [ref=f463e412]:
+                              - generic [ref=f463e413]: 2.24M
+                              - generic [ref=f463e414]: Volume
+                            - generic [ref=f463e415]:
+                              - generic [ref=f463e416]: +6600%
+                              - generic [ref=f463e417]: Growth
+                        - generic [ref=f463e421]:
+                          - generic [ref=f463e422]: Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use.
+                          - generic [ref=f463e426]: Track Topic
+                  - link "Arc'teryx 1.5M Volume +225% Growth Arc'teryx Equipment Inc. is a company specializing in retailing high-quality sporting goods and outdoor gear. The company offers a wide range of products including clothing, shell jackets, pants, shirts, boots, climbing gear, rope bags, hiking and trekking equipment, as well as hats, caps, and beanies, known for their durability and performance. Arc'teryx primarily targets outdoor enthusiasts and adventurers who require reliable and premium gear for activities such as climbing, hiking, and other outdoor pursuits. Track Topic" [ref=f463e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arcteryx-1
+                    - link "Arc'teryx 1.5M Volume +225% Growth Arc'teryx Equipment Inc. is a company specializing in retailing high-quality sporting goods and outdoor gear. The company offers a wide range of products including clothing, shell jackets, pants, shirts, boots, climbing gear, rope bags, hiking and trekking equipment, as well as hats, caps, and beanies, known for their durability and performance. Arc'teryx primarily targets outdoor enthusiasts and adventurers who require reliable and premium gear for activities such as climbing, hiking, and other outdoor pursuits. Track Topic" [ref=f463e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arcteryx-1
+                      - generic [ref=f463e430]:
+                        - generic [ref=f463e431]:
+                          - generic [ref=f463e433]: Arc'teryx
+                          - generic [ref=f463e436]:
+                            - generic [ref=f463e437]:
+                              - generic [ref=f463e438]: 1.5M
+                              - generic [ref=f463e439]: Volume
+                            - generic [ref=f463e440]:
+                              - generic [ref=f463e441]: +225%
+                              - generic [ref=f463e442]: Growth
+                        - generic [ref=f463e446]:
+                          - generic [ref=f463e447]: Arc'teryx Equipment Inc. is a company specializing in retailing high-quality sporting goods and outdoor gear. The company offers a wide range of products including clothing, shell jackets, pants, shirts, boots, climbing gear, rope bags, hiking and trekking equipment, as well as hats, caps, and beanies, known for their durability and performance. Arc'teryx primarily targets outdoor enthusiasts and adventurers who require reliable and premium gear for activities such as climbing, hiking, and other outdoor pursuits.
+                          - generic [ref=f463e451]: Track Topic
+                  - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f463e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                    - link "Edikted 1.5M Volume +1467% Growth Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok. Track Topic" [ref=f463e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/edikted
+                      - generic [ref=f463e455]:
+                        - generic [ref=f463e456]:
+                          - generic [ref=f463e458]: Edikted
+                          - generic [ref=f463e461]:
+                            - generic [ref=f463e462]:
+                              - generic [ref=f463e463]: 1.5M
+                              - generic [ref=f463e464]: Volume
+                            - generic [ref=f463e465]:
+                              - generic [ref=f463e466]: +1467%
+                              - generic [ref=f463e467]: Growth
+                        - generic [ref=f463e471]:
+                          - generic [ref=f463e472]: Fashion brand with over 10 years of industry experience, focusing on trendy fashion pieces. It draws inspiration from the fashion scene in L.A., social media, and celebrity culture, differentiating itself with its contemporary and youthful designs. The brand is particularly popular among Gen Z, as indicated by the high engagement on platforms like TikTok.
+                          - generic [ref=f463e476]: Track Topic
+                  - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f463e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                    - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f463e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                      - generic [ref=f463e480]:
+                        - generic [ref=f463e481]:
+                          - generic [ref=f463e483]: Sol De Janeiro
+                          - generic [ref=f463e486]:
+                            - generic [ref=f463e487]:
+                              - generic [ref=f463e488]: 1.5M
+                              - generic [ref=f463e489]: Volume
+                            - generic [ref=f463e490]:
+                              - generic [ref=f463e491]: +1850%
+                              - generic [ref=f463e492]: Growth
+                        - generic [ref=f463e496]:
+                          - generic [ref=f463e497]: Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience.
+                          - generic [ref=f463e501]: Track Topic
+                  - link "in-n-out 1.5M Volume +138% Growth American regional chain of fast food restaurants primarily located in the Southwest and Pacific coast. Known for its simple menu featuring burgers, fries, and shakes, In-N-Out Burger differentiates itself with high-quality ingredients and a 'secret menu' that includes items like 'Animal Style' burgers and fries. The chain appeals to fast food enthusiasts who value fresh ingredients and a straightforward dining experience. Track Topic" [ref=f463e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/in-n-out
+                    - link "in-n-out 1.5M Volume +138% Growth American regional chain of fast food restaurants primarily located in the Southwest and Pacific coast. Known for its simple menu featuring burgers, fries, and shakes, In-N-Out Burger differentiates itself with high-quality ingredients and a 'secret menu' that includes items like 'Animal Style' burgers and fries. The chain appeals to fast food enthusiasts who value fresh ingredients and a straightforward dining experience. Track Topic" [ref=f463e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/in-n-out
+                      - generic [ref=f463e505]:
+                        - generic [ref=f463e506]:
+                          - generic [ref=f463e508]: in-n-out
+                          - generic [ref=f463e511]:
+                            - generic [ref=f463e512]:
+                              - generic [ref=f463e513]: 1.5M
+                              - generic [ref=f463e514]: Volume
+                            - generic [ref=f463e515]:
+                              - generic [ref=f463e516]: +138%
+                              - generic [ref=f463e517]: Growth
+                        - generic [ref=f463e521]:
+                          - generic [ref=f463e522]: American regional chain of fast food restaurants primarily located in the Southwest and Pacific coast. Known for its simple menu featuring burgers, fries, and shakes, In-N-Out Burger differentiates itself with high-quality ingredients and a 'secret menu' that includes items like 'Animal Style' burgers and fries. The chain appeals to fast food enthusiasts who value fresh ingredients and a straightforward dining experience.
+                          - generic [ref=f463e526]: Track Topic
+                  - link "Whatnot 1.22M Volume +4800% Growth Live shopping marketplace enabling users to shop, sell, and connect across diverse product categories such as coins, sneakers, and fashion. Whatnot differentiates itself by offering a dynamic, interactive shopping experience through live streaming, fostering community engagement and real-time transactions. It primarily targets collectors, enthusiasts, and consumers interested in unique and niche products, providing a platform for both buyers and sellers to interact directly. Track Topic" [ref=f463e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/whatnot
+                    - link "Whatnot 1.22M Volume +4800% Growth Live shopping marketplace enabling users to shop, sell, and connect across diverse product categories such as coins, sneakers, and fashion. Whatnot differentiates itself by offering a dynamic, interactive shopping experience through live streaming, fostering community engagement and real-time transactions. It primarily targets collectors, enthusiasts, and consumers interested in unique and niche products, providing a platform for both buyers and sellers to interact directly. Track Topic" [ref=f463e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/whatnot
+                      - generic [ref=f463e530]:
+                        - generic [ref=f463e531]:
+                          - generic [ref=f463e533]: Whatnot
+                          - generic [ref=f463e536]:
+                            - generic [ref=f463e537]:
+                              - generic [ref=f463e538]: 1.22M
+                              - generic [ref=f463e539]: Volume
+                            - generic [ref=f463e540]:
+                              - generic [ref=f463e541]: +4800%
+                              - generic [ref=f463e542]: Growth
+                        - generic [ref=f463e546]:
+                          - generic [ref=f463e547]: Live shopping marketplace enabling users to shop, sell, and connect across diverse product categories such as coins, sneakers, and fashion. Whatnot differentiates itself by offering a dynamic, interactive shopping experience through live streaming, fostering community engagement and real-time transactions. It primarily targets collectors, enthusiasts, and consumers interested in unique and niche products, providing a platform for both buyers and sellers to interact directly.
+                          - generic [ref=f463e551]: Track Topic
+                  - link "vevor 1.22M Volume +3900% Growth Supplier of a wide range of equipment and tools, established in 2007 and based in Shanghai, China. Vevor offers products including forestry tools, hydroponic gardening supplies, pots, planters, fishing equipment, and construction equipment, distinguishing itself with a diverse product range available in retail stores. The company's offerings are targeted at both professional and amateur users in various industries such as construction, gardening, and fishing. Track Topic" [ref=f463e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vevor
+                    - link "vevor 1.22M Volume +3900% Growth Supplier of a wide range of equipment and tools, established in 2007 and based in Shanghai, China. Vevor offers products including forestry tools, hydroponic gardening supplies, pots, planters, fishing equipment, and construction equipment, distinguishing itself with a diverse product range available in retail stores. The company's offerings are targeted at both professional and amateur users in various industries such as construction, gardening, and fishing. Track Topic" [ref=f463e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vevor
+                      - generic [ref=f463e555]:
+                        - generic [ref=f463e556]:
+                          - generic [ref=f463e558]: vevor
+                          - generic [ref=f463e561]:
+                            - generic [ref=f463e562]:
+                              - generic [ref=f463e563]: 1.22M
+                              - generic [ref=f463e564]: Volume
+                            - generic [ref=f463e565]:
+                              - generic [ref=f463e566]: +3900%
+                              - generic [ref=f463e567]: Growth
+                        - generic [ref=f463e571]:
+                          - generic [ref=f463e572]: Supplier of a wide range of equipment and tools, established in 2007 and based in Shanghai, China. Vevor offers products including forestry tools, hydroponic gardening supplies, pots, planters, fishing equipment, and construction equipment, distinguishing itself with a diverse product range available in retail stores. The company's offerings are targeted at both professional and amateur users in various industries such as construction, gardening, and fishing.
+                          - generic [ref=f463e576]: Track Topic
+                  - link "Ube 1M Volume +133% Growth A type of purple yam commonly used in Filipino cuisine, known for its vibrant purple color and sweet, nutty flavor. Ube is often utilized in desserts such as ice cream, cakes, and pastries, providing both visual appeal and a unique taste. It is particularly popular among those seeking nutritious ingredients rich in vitamins, minerals, and antioxidants. Track Topic" [ref=f463e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ube
+                    - link "Ube 1M Volume +133% Growth A type of purple yam commonly used in Filipino cuisine, known for its vibrant purple color and sweet, nutty flavor. Ube is often utilized in desserts such as ice cream, cakes, and pastries, providing both visual appeal and a unique taste. It is particularly popular among those seeking nutritious ingredients rich in vitamins, minerals, and antioxidants. Track Topic" [ref=f463e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ube
+                      - generic [ref=f463e580]:
+                        - generic [ref=f463e581]:
+                          - generic [ref=f463e583]: Ube
+                          - generic [ref=f463e586]:
+                            - generic [ref=f463e587]:
+                              - generic [ref=f463e588]: 1M
+                              - generic [ref=f463e589]: Volume
+                            - generic [ref=f463e590]:
+                              - generic [ref=f463e591]: +133%
+                              - generic [ref=f463e592]: Growth
+                        - generic [ref=f463e596]:
+                          - generic [ref=f463e597]: A type of purple yam commonly used in Filipino cuisine, known for its vibrant purple color and sweet, nutty flavor. Ube is often utilized in desserts such as ice cream, cakes, and pastries, providing both visual appeal and a unique taste. It is particularly popular among those seeking nutritious ingredients rich in vitamins, minerals, and antioxidants.
+                          - generic [ref=f463e601]: Track Topic
+                  - link "lepro 1M Volume +269% Growth Brand that manufactures and sells LED lighting products, including smart LED bulbs, smart LED strip lights, and high bay LED lights. Lepro differentiates itself by offering energy-efficient, long-lasting lighting solutions with smart features that can be controlled via mobile apps or voice assistants, enhancing convenience and customization for users. The target demographic for Lepro includes homeowners, businesses, and industrial facilities seeking reliable and advanced lighting solutions. Track Topic" [ref=f463e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lepro
+                    - link "lepro 1M Volume +269% Growth Brand that manufactures and sells LED lighting products, including smart LED bulbs, smart LED strip lights, and high bay LED lights. Lepro differentiates itself by offering energy-efficient, long-lasting lighting solutions with smart features that can be controlled via mobile apps or voice assistants, enhancing convenience and customization for users. The target demographic for Lepro includes homeowners, businesses, and industrial facilities seeking reliable and advanced lighting solutions. Track Topic" [ref=f463e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lepro
+                      - generic [ref=f463e605]:
+                        - generic [ref=f463e606]:
+                          - generic [ref=f463e608]: lepro
+                          - generic [ref=f463e611]:
+                            - generic [ref=f463e612]:
+                              - generic [ref=f463e613]: 1M
+                              - generic [ref=f463e614]: Volume
+                            - generic [ref=f463e615]:
+                              - generic [ref=f463e616]: +269%
+                              - generic [ref=f463e617]: Growth
+                        - generic [ref=f463e621]:
+                          - generic [ref=f463e622]: Brand that manufactures and sells LED lighting products, including smart LED bulbs, smart LED strip lights, and high bay LED lights. Lepro differentiates itself by offering energy-efficient, long-lasting lighting solutions with smart features that can be controlled via mobile apps or voice assistants, enhancing convenience and customization for users. The target demographic for Lepro includes homeowners, businesses, and industrial facilities seeking reliable and advanced lighting solutions.
+                          - generic [ref=f463e626]: Track Topic
+                  - link "Beauty of joseon 823K Volume +6800% Growth Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin. Track Topic" [ref=f463e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beauty-of-joseon
+                    - link "Beauty of joseon 823K Volume +6800% Growth Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin. Track Topic" [ref=f463e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beauty-of-joseon
+                      - generic [ref=f463e630]:
+                        - generic [ref=f463e631]:
+                          - generic [ref=f463e633]: Beauty of joseon
+                          - generic [ref=f463e636]:
+                            - generic [ref=f463e637]:
+                              - generic [ref=f463e638]: 823K
+                              - generic [ref=f463e639]: Volume
+                            - generic [ref=f463e640]:
+                              - generic [ref=f463e641]: +6800%
+                              - generic [ref=f463e642]: Growth
+                        - generic [ref=f463e646]:
+                          - generic [ref=f463e647]: Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin.
+                          - generic [ref=f463e651]: Track Topic
+                  - link "Gumroad 823K Volume +293% Growth Online platform that enables creators to sell products directly to consumers. It is especially favored by independent artists, writers, musicians, and other creators for selling digital products like e-books, music, software, and courses, offering a user-friendly interface for storefront creation, sales management, and payment processing. Gumroad is ideal for creators seeking a simple and accessible way to monetize their digital content without needing extensive technical skills. Track Topic" [ref=f463e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gumroad-1
+                    - link "Gumroad 823K Volume +293% Growth Online platform that enables creators to sell products directly to consumers. It is especially favored by independent artists, writers, musicians, and other creators for selling digital products like e-books, music, software, and courses, offering a user-friendly interface for storefront creation, sales management, and payment processing. Gumroad is ideal for creators seeking a simple and accessible way to monetize their digital content without needing extensive technical skills. Track Topic" [ref=f463e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gumroad-1
+                      - generic [ref=f463e655]:
+                        - generic [ref=f463e656]:
+                          - generic [ref=f463e658]: Gumroad
+                          - generic [ref=f463e661]:
+                            - generic [ref=f463e662]:
+                              - generic [ref=f463e663]: 823K
+                              - generic [ref=f463e664]: Volume
+                            - generic [ref=f463e665]:
+                              - generic [ref=f463e666]: +293%
+                              - generic [ref=f463e667]: Growth
+                        - generic [ref=f463e671]:
+                          - generic [ref=f463e672]: Online platform that enables creators to sell products directly to consumers. It is especially favored by independent artists, writers, musicians, and other creators for selling digital products like e-books, music, software, and courses, offering a user-friendly interface for storefront creation, sales management, and payment processing. Gumroad is ideal for creators seeking a simple and accessible way to monetize their digital content without needing extensive technical skills.
+                          - generic [ref=f463e676]: Track Topic
+                  - link "Viator 823K Volume +359% Growth Online platform that offers a variety of tours, activities, and travel experiences globally. As a subsidiary of TripAdvisor, it partners with local tour operators to provide these services, often including user reviews and ratings to help travelers make informed decisions. Viator primarily targets tourists and travelers seeking curated and reliable travel experiences worldwide. Track Topic" [ref=f463e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/viator
+                    - link "Viator 823K Volume +359% Growth Online platform that offers a variety of tours, activities, and travel experiences globally. As a subsidiary of TripAdvisor, it partners with local tour operators to provide these services, often including user reviews and ratings to help travelers make informed decisions. Viator primarily targets tourists and travelers seeking curated and reliable travel experiences worldwide. Track Topic" [ref=f463e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/viator
+                      - generic [ref=f463e680]:
+                        - generic [ref=f463e681]:
+                          - generic [ref=f463e683]: Viator
+                          - generic [ref=f463e686]:
+                            - generic [ref=f463e687]:
+                              - generic [ref=f463e688]: 823K
+                              - generic [ref=f463e689]: Volume
+                            - generic [ref=f463e690]:
+                              - generic [ref=f463e691]: +359%
+                              - generic [ref=f463e692]: Growth
+                        - generic [ref=f463e696]:
+                          - generic [ref=f463e697]: Online platform that offers a variety of tours, activities, and travel experiences globally. As a subsidiary of TripAdvisor, it partners with local tour operators to provide these services, often including user reviews and ratings to help travelers make informed decisions. Viator primarily targets tourists and travelers seeking curated and reliable travel experiences worldwide.
+                          - generic [ref=f463e701]: Track Topic
+                  - link "Ecoflow 673K Volume +1440% Growth Company specializing in the development, manufacturing, and distribution of energy storage batteries. EcoFlow Technology Ltd. offers a range of products including portable home batteries, outdoor batteries, and professional batteries, differentiating itself with innovative energy solutions and high-performance products. The company's target demographic includes homeowners, outdoor enthusiasts, and professionals in need of reliable and portable energy storage solutions. Track Topic" [ref=f463e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ecoflow
+                    - link "Ecoflow 673K Volume +1440% Growth Company specializing in the development, manufacturing, and distribution of energy storage batteries. EcoFlow Technology Ltd. offers a range of products including portable home batteries, outdoor batteries, and professional batteries, differentiating itself with innovative energy solutions and high-performance products. The company's target demographic includes homeowners, outdoor enthusiasts, and professionals in need of reliable and portable energy storage solutions. Track Topic" [ref=f463e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ecoflow
+                      - generic [ref=f463e705]:
+                        - generic [ref=f463e706]:
+                          - generic [ref=f463e708]: Ecoflow
+                          - generic [ref=f463e711]:
+                            - generic [ref=f463e712]:
+                              - generic [ref=f463e713]: 673K
+                              - generic [ref=f463e714]: Volume
+                            - generic [ref=f463e715]:
+                              - generic [ref=f463e716]: +1440%
+                              - generic [ref=f463e717]: Growth
+                        - generic [ref=f463e721]:
+                          - generic [ref=f463e722]: Company specializing in the development, manufacturing, and distribution of energy storage batteries. EcoFlow Technology Ltd. offers a range of products including portable home batteries, outdoor batteries, and professional batteries, differentiating itself with innovative energy solutions and high-performance products. The company's target demographic includes homeowners, outdoor enthusiasts, and professionals in need of reliable and portable energy storage solutions.
+                          - generic [ref=f463e726]: Track Topic
+                  - link "Shiprocket 673K Volume +80% Growth Logistics and shipping platform that provides end-to-end solutions for eCommerce businesses, including order management, shipping, and tracking services. Shiprocket differentiates itself by offering a wide range of courier partners, automated shipping solutions, and real-time tracking, which streamline the logistics process for online retailers. The platform primarily targets SMEs, D2C retailers, and social commerce retailers looking to optimize their shipping operations and improve customer satisfaction. Track Topic" [ref=f463e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shiprocket
+                    - link "Shiprocket 673K Volume +80% Growth Logistics and shipping platform that provides end-to-end solutions for eCommerce businesses, including order management, shipping, and tracking services. Shiprocket differentiates itself by offering a wide range of courier partners, automated shipping solutions, and real-time tracking, which streamline the logistics process for online retailers. The platform primarily targets SMEs, D2C retailers, and social commerce retailers looking to optimize their shipping operations and improve customer satisfaction. Track Topic" [ref=f463e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shiprocket
+                      - generic [ref=f463e730]:
+                        - generic [ref=f463e731]:
+                          - generic [ref=f463e733]: Shiprocket
+                          - generic [ref=f463e736]:
+                            - generic [ref=f463e737]:
+                              - generic [ref=f463e738]: 673K
+                              - generic [ref=f463e739]: Volume
+                            - generic [ref=f463e740]:
+                              - generic [ref=f463e741]: +80%
+                              - generic [ref=f463e742]: Growth
+                        - generic [ref=f463e746]:
+                          - generic [ref=f463e747]: Logistics and shipping platform that provides end-to-end solutions for eCommerce businesses, including order management, shipping, and tracking services. Shiprocket differentiates itself by offering a wide range of courier partners, automated shipping solutions, and real-time tracking, which streamline the logistics process for online retailers. The platform primarily targets SMEs, D2C retailers, and social commerce retailers looking to optimize their shipping operations and improve customer satisfaction.
+                          - generic [ref=f463e751]: Track Topic
+                  - link "Suitsupply 673K Volume +131% Growth Dutch men's suit and fashion brand founded in 2000 by Fokke de Jong in Amsterdam. The company is vertically integrated, controlling its supply chain from production to retail, and sources fabrics from renowned Italian mills such as Vitale Barberis Canonico and Reda. Suitsupply primarily targets fashion-conscious men seeking high-quality, stylish suits with a strong international presence. Track Topic" [ref=f463e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/suitsupply
+                    - link "Suitsupply 673K Volume +131% Growth Dutch men's suit and fashion brand founded in 2000 by Fokke de Jong in Amsterdam. The company is vertically integrated, controlling its supply chain from production to retail, and sources fabrics from renowned Italian mills such as Vitale Barberis Canonico and Reda. Suitsupply primarily targets fashion-conscious men seeking high-quality, stylish suits with a strong international presence. Track Topic" [ref=f463e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/suitsupply
+                      - generic [ref=f463e755]:
+                        - generic [ref=f463e756]:
+                          - generic [ref=f463e758]: Suitsupply
+                          - generic [ref=f463e761]:
+                            - generic [ref=f463e762]:
+                              - generic [ref=f463e763]: 673K
+                              - generic [ref=f463e764]: Volume
+                            - generic [ref=f463e765]:
+                              - generic [ref=f463e766]: +131%
+                              - generic [ref=f463e767]: Growth
+                        - generic [ref=f463e771]:
+                          - generic [ref=f463e772]: Dutch men's suit and fashion brand founded in 2000 by Fokke de Jong in Amsterdam. The company is vertically integrated, controlling its supply chain from production to retail, and sources fabrics from renowned Italian mills such as Vitale Barberis Canonico and Reda. Suitsupply primarily targets fashion-conscious men seeking high-quality, stylish suits with a strong international presence.
+                          - generic [ref=f463e776]: Track Topic
+                  - link "Dreame 550K Volume +983% Growth Dreame Technology Co., Ltd. is a company specializing in the production of smart home cleaning appliances, such as vacuum cleaners. The company differentiates itself through its advanced technology and strong backing from investors like Xiaomi, Yunfeng Capital, and Shunwei Capital, which has enabled it to expand its market presence globally. Dreame's products are primarily targeted at consumers seeking innovative and efficient home cleaning solutions. Track Topic" [ref=f463e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dreame
+                    - link "Dreame 550K Volume +983% Growth Dreame Technology Co., Ltd. is a company specializing in the production of smart home cleaning appliances, such as vacuum cleaners. The company differentiates itself through its advanced technology and strong backing from investors like Xiaomi, Yunfeng Capital, and Shunwei Capital, which has enabled it to expand its market presence globally. Dreame's products are primarily targeted at consumers seeking innovative and efficient home cleaning solutions. Track Topic" [ref=f463e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dreame
+                      - generic [ref=f463e780]:
+                        - generic [ref=f463e781]:
+                          - generic [ref=f463e783]: Dreame
+                          - generic [ref=f463e786]:
+                            - generic [ref=f463e787]:
+                              - generic [ref=f463e788]: 550K
+                              - generic [ref=f463e789]: Volume
+                            - generic [ref=f463e790]:
+                              - generic [ref=f463e791]: +983%
+                              - generic [ref=f463e792]: Growth
+                        - generic [ref=f463e796]:
+                          - generic [ref=f463e797]: Dreame Technology Co., Ltd. is a company specializing in the production of smart home cleaning appliances, such as vacuum cleaners. The company differentiates itself through its advanced technology and strong backing from investors like Xiaomi, Yunfeng Capital, and Shunwei Capital, which has enabled it to expand its market presence globally. Dreame's products are primarily targeted at consumers seeking innovative and efficient home cleaning solutions.
+                          - generic [ref=f463e801]: Track Topic
+                  - link "Kettl 550K Volume +175% Growth US-based Japanese tea company fully incorporated in Japan, with an office in Fukuoka. The company is committed to the future of Japanese tea and focuses on providing fresh tea products, differentiating itself by sourcing directly from Japanese tea farmers to ensure quality and authenticity. Kettl primarily targets tea enthusiasts and consumers seeking high-quality, authentic Japanese tea experiences. Track Topic" [ref=f463e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kettl
+                    - link "Kettl 550K Volume +175% Growth US-based Japanese tea company fully incorporated in Japan, with an office in Fukuoka. The company is committed to the future of Japanese tea and focuses on providing fresh tea products, differentiating itself by sourcing directly from Japanese tea farmers to ensure quality and authenticity. Kettl primarily targets tea enthusiasts and consumers seeking high-quality, authentic Japanese tea experiences. Track Topic" [ref=f463e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kettl
+                      - generic [ref=f463e805]:
+                        - generic [ref=f463e806]:
+                          - generic [ref=f463e808]: Kettl
+                          - generic [ref=f463e811]:
+                            - generic [ref=f463e812]:
+                              - generic [ref=f463e813]: 550K
+                              - generic [ref=f463e814]: Volume
+                            - generic [ref=f463e815]:
+                              - generic [ref=f463e816]: +175%
+                              - generic [ref=f463e817]: Growth
+                        - generic [ref=f463e821]:
+                          - generic [ref=f463e822]: US-based Japanese tea company fully incorporated in Japan, with an office in Fukuoka. The company is committed to the future of Japanese tea and focuses on providing fresh tea products, differentiating itself by sourcing directly from Japanese tea farmers to ensure quality and authenticity. Kettl primarily targets tea enthusiasts and consumers seeking high-quality, authentic Japanese tea experiences.
+                          - generic [ref=f463e826]: Track Topic
+                  - link "Royal Canin 550K Volume +16% Growth Global company specializing in pet food, particularly for cats and dogs. Founded in 1968 by French veterinarian Jean Cathary, it is known for scientifically formulated diets tailored to the specific needs of different breeds, sizes, ages, and health conditions of pets. The target demographic includes pet owners seeking specialized nutrition for their pets' unique dietary requirements. Track Topic" [ref=f463e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/royal-canin
+                    - link "Royal Canin 550K Volume +16% Growth Global company specializing in pet food, particularly for cats and dogs. Founded in 1968 by French veterinarian Jean Cathary, it is known for scientifically formulated diets tailored to the specific needs of different breeds, sizes, ages, and health conditions of pets. The target demographic includes pet owners seeking specialized nutrition for their pets' unique dietary requirements. Track Topic" [ref=f463e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/royal-canin
+                      - generic [ref=f463e830]:
+                        - generic [ref=f463e831]:
+                          - generic [ref=f463e833]: Royal Canin
+                          - generic [ref=f463e836]:
+                            - generic [ref=f463e837]:
+                              - generic [ref=f463e838]: 550K
+                              - generic [ref=f463e839]: Volume
+                            - generic [ref=f463e840]:
+                              - generic [ref=f463e841]: +16%
+                              - generic [ref=f463e842]: Growth
+                        - generic [ref=f463e846]:
+                          - generic [ref=f463e847]: Global company specializing in pet food, particularly for cats and dogs. Founded in 1968 by French veterinarian Jean Cathary, it is known for scientifically formulated diets tailored to the specific needs of different breeds, sizes, ages, and health conditions of pets. The target demographic includes pet owners seeking specialized nutrition for their pets' unique dietary requirements.
+                          - generic [ref=f463e851]: Track Topic
+                  - link "upi 550K Volume +96% Growth Unified Payments Interface (UPI) is a real-time payment system developed by the National Payments Corporation of India (NPCI) that facilitates inter-bank transactions. It allows users to link multiple bank accounts to a single mobile application, enabling seamless fund routing, merchant payments, and peer-to-peer collect requests. UPI is primarily targeted at individuals and businesses in India seeking a convenient and secure method for instant money transfers and payments. Track Topic" [ref=f463e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/upi
+                    - link "upi 550K Volume +96% Growth Unified Payments Interface (UPI) is a real-time payment system developed by the National Payments Corporation of India (NPCI) that facilitates inter-bank transactions. It allows users to link multiple bank accounts to a single mobile application, enabling seamless fund routing, merchant payments, and peer-to-peer collect requests. UPI is primarily targeted at individuals and businesses in India seeking a convenient and secure method for instant money transfers and payments. Track Topic" [ref=f463e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/upi
+                      - generic [ref=f463e855]:
+                        - generic [ref=f463e856]:
+                          - generic [ref=f463e858]: upi
+                          - generic [ref=f463e861]:
+                            - generic [ref=f463e862]:
+                              - generic [ref=f463e863]: 550K
+                              - generic [ref=f463e864]: Volume
+                            - generic [ref=f463e865]:
+                              - generic [ref=f463e866]: +96%
+                              - generic [ref=f463e867]: Growth
+                        - generic [ref=f463e871]:
+                          - generic [ref=f463e872]: Unified Payments Interface (UPI) is a real-time payment system developed by the National Payments Corporation of India (NPCI) that facilitates inter-bank transactions. It allows users to link multiple bank accounts to a single mobile application, enabling seamless fund routing, merchant payments, and peer-to-peer collect requests. UPI is primarily targeted at individuals and businesses in India seeking a convenient and secure method for instant money transfers and payments.
+                          - generic [ref=f463e876]: Track Topic
+                  - link "Cardtrader 450K Volume +1417% Growth Online marketplace where individuals and shops can buy and sell trading cards for games such as Magic the Gathering (MTG), Yu-Gi-Oh!, and Pokémon TCG. It differentiates itself by offering a wide range of cards and a user-friendly platform that facilitates easy transactions between buyers and sellers. The platform primarily targets trading card enthusiasts and collectors looking for a reliable and comprehensive marketplace to buy and sell their cards. Track Topic" [ref=f463e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cardtrader
+                    - link "Cardtrader 450K Volume +1417% Growth Online marketplace where individuals and shops can buy and sell trading cards for games such as Magic the Gathering (MTG), Yu-Gi-Oh!, and Pokémon TCG. It differentiates itself by offering a wide range of cards and a user-friendly platform that facilitates easy transactions between buyers and sellers. The platform primarily targets trading card enthusiasts and collectors looking for a reliable and comprehensive marketplace to buy and sell their cards. Track Topic" [ref=f463e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cardtrader
+                      - generic [ref=f463e880]:
+                        - generic [ref=f463e881]:
+                          - generic [ref=f463e883]: Cardtrader
+                          - generic [ref=f463e886]:
+                            - generic [ref=f463e887]:
+                              - generic [ref=f463e888]: 450K
+                              - generic [ref=f463e889]: Volume
+                            - generic [ref=f463e890]:
+                              - generic [ref=f463e891]: +1417%
+                              - generic [ref=f463e892]: Growth
+                        - generic [ref=f463e896]:
+                          - generic [ref=f463e897]: Online marketplace where individuals and shops can buy and sell trading cards for games such as Magic the Gathering (MTG), Yu-Gi-Oh!, and Pokémon TCG. It differentiates itself by offering a wide range of cards and a user-friendly platform that facilitates easy transactions between buyers and sellers. The platform primarily targets trading card enthusiasts and collectors looking for a reliable and comprehensive marketplace to buy and sell their cards.
+                          - generic [ref=f463e901]: Track Topic
+                  - link "Laneige 450K Volume +106% Growth South Korean cosmetics brand launched by Amore Pacific in 1994, known for its focus on hydration and moisture. Laneige differentiates itself with flagship products like the Water Bank skin care line, Water Sleeping Mask, BB Cushion foundation, and two-tone lipsticks, emphasizing innovative formulations and effective hydration solutions. The brand primarily targets individuals seeking high-quality skincare products that enhance both inner and outer beauty through superior hydration. Track Topic" [ref=f463e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/laneige
+                    - link "Laneige 450K Volume +106% Growth South Korean cosmetics brand launched by Amore Pacific in 1994, known for its focus on hydration and moisture. Laneige differentiates itself with flagship products like the Water Bank skin care line, Water Sleeping Mask, BB Cushion foundation, and two-tone lipsticks, emphasizing innovative formulations and effective hydration solutions. The brand primarily targets individuals seeking high-quality skincare products that enhance both inner and outer beauty through superior hydration. Track Topic" [ref=f463e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/laneige
+                      - generic [ref=f463e905]:
+                        - generic [ref=f463e906]:
+                          - generic [ref=f463e908]: Laneige
+                          - generic [ref=f463e911]:
+                            - generic [ref=f463e912]:
+                              - generic [ref=f463e913]: 450K
+                              - generic [ref=f463e914]: Volume
+                            - generic [ref=f463e915]:
+                              - generic [ref=f463e916]: +106%
+                              - generic [ref=f463e917]: Growth
+                        - generic [ref=f463e921]:
+                          - generic [ref=f463e922]: South Korean cosmetics brand launched by Amore Pacific in 1994, known for its focus on hydration and moisture. Laneige differentiates itself with flagship products like the Water Bank skin care line, Water Sleeping Mask, BB Cushion foundation, and two-tone lipsticks, emphasizing innovative formulations and effective hydration solutions. The brand primarily targets individuals seeking high-quality skincare products that enhance both inner and outer beauty through superior hydration.
+                          - generic [ref=f463e926]: Track Topic
+                  - link "Loop earplugs 450K Volume +1900% Growth Loop earplugs are designed to protect ears from harmful noise levels while still allowing important sounds to be heard. They offer different models tailored for specific needs, such as Loop Quiet for maximum noise reduction, Loop Experience for maintaining sound quality in loud environments, and Loop Engage for reducing background noise in social situations. These earplugs are comfortable, reusable, and come in various sizes to ensure a perfect fit, making them suitable for individuals seeking effective and stylish hearing protection. Track Topic" [ref=f463e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/loop-earplugs
+                    - link "Loop earplugs 450K Volume +1900% Growth Loop earplugs are designed to protect ears from harmful noise levels while still allowing important sounds to be heard. They offer different models tailored for specific needs, such as Loop Quiet for maximum noise reduction, Loop Experience for maintaining sound quality in loud environments, and Loop Engage for reducing background noise in social situations. These earplugs are comfortable, reusable, and come in various sizes to ensure a perfect fit, making them suitable for individuals seeking effective and stylish hearing protection. Track Topic" [ref=f463e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/loop-earplugs
+                      - generic [ref=f463e930]:
+                        - generic [ref=f463e931]:
+                          - generic [ref=f463e933]: Loop earplugs
+                          - generic [ref=f463e936]:
+                            - generic [ref=f463e937]:
+                              - generic [ref=f463e938]: 450K
+                              - generic [ref=f463e939]: Volume
+                            - generic [ref=f463e940]:
+                              - generic [ref=f463e941]: +1900%
+                              - generic [ref=f463e942]: Growth
+                        - generic [ref=f463e946]:
+                          - generic [ref=f463e947]: Loop earplugs are designed to protect ears from harmful noise levels while still allowing important sounds to be heard. They offer different models tailored for specific needs, such as Loop Quiet for maximum noise reduction, Loop Experience for maintaining sound quality in loud environments, and Loop Engage for reducing background noise in social situations. These earplugs are comfortable, reusable, and come in various sizes to ensure a perfect fit, making them suitable for individuals seeking effective and stylish hearing protection.
+                          - generic [ref=f463e951]: Track Topic
+                  - link "Shokz 450K Volume +6100% Growth A company founded in 2011 in New York, specializing in bone conduction technology. It focuses on enhancing user experience and advancing bone conduction technology, with innovations like PremiumPitch+ and LeakSlayer, and holds over 200 patents globally. The target demographic includes athletes, outdoor enthusiasts, and individuals seeking an alternative to traditional headphones. Track Topic" [ref=f463e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shokz
+                    - link "Shokz 450K Volume +6100% Growth A company founded in 2011 in New York, specializing in bone conduction technology. It focuses on enhancing user experience and advancing bone conduction technology, with innovations like PremiumPitch+ and LeakSlayer, and holds over 200 patents globally. The target demographic includes athletes, outdoor enthusiasts, and individuals seeking an alternative to traditional headphones. Track Topic" [ref=f463e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shokz
+                      - generic [ref=f463e955]:
+                        - generic [ref=f463e956]:
+                          - generic [ref=f463e958]: Shokz
+                          - generic [ref=f463e961]:
+                            - generic [ref=f463e962]:
+                              - generic [ref=f463e963]: 450K
+                              - generic [ref=f463e964]: Volume
+                            - generic [ref=f463e965]:
+                              - generic [ref=f463e966]: +6100%
+                              - generic [ref=f463e967]: Growth
+                        - generic [ref=f463e971]:
+                          - generic [ref=f463e972]: A company founded in 2011 in New York, specializing in bone conduction technology. It focuses on enhancing user experience and advancing bone conduction technology, with innovations like PremiumPitch+ and LeakSlayer, and holds over 200 patents globally. The target demographic includes athletes, outdoor enthusiasts, and individuals seeking an alternative to traditional headphones.
+                          - generic [ref=f463e976]: Track Topic
+                  - link "Spinny 450K Volume +203% Growth Spinny is a company that specializes in the buying and selling of used cars, founded in 2015 by Ramanshu Mahaur, Niraj Singh, Ganesh Pawar, and Mohit Gupta. The company differentiates itself by offering a seamless and transparent car buying experience, including services like used car loans through its finance partners with competitive interest rates based on creditworthiness. Spinny primarily targets individuals looking to purchase reliable used cars with a hassle-free and trustworthy process. Track Topic" [ref=f463e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spinny
+                    - link "Spinny 450K Volume +203% Growth Spinny is a company that specializes in the buying and selling of used cars, founded in 2015 by Ramanshu Mahaur, Niraj Singh, Ganesh Pawar, and Mohit Gupta. The company differentiates itself by offering a seamless and transparent car buying experience, including services like used car loans through its finance partners with competitive interest rates based on creditworthiness. Spinny primarily targets individuals looking to purchase reliable used cars with a hassle-free and trustworthy process. Track Topic" [ref=f463e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spinny
+                      - generic [ref=f463e980]:
+                        - generic [ref=f463e981]:
+                          - generic [ref=f463e983]: Spinny
+                          - generic [ref=f463e986]:
+                            - generic [ref=f463e987]:
+                              - generic [ref=f463e988]: 450K
+                              - generic [ref=f463e989]: Volume
+                            - generic [ref=f463e990]:
+                              - generic [ref=f463e991]: +203%
+                              - generic [ref=f463e992]: Growth
+                        - generic [ref=f463e996]:
+                          - generic [ref=f463e997]: Spinny is a company that specializes in the buying and selling of used cars, founded in 2015 by Ramanshu Mahaur, Niraj Singh, Ganesh Pawar, and Mohit Gupta. The company differentiates itself by offering a seamless and transparent car buying experience, including services like used car loans through its finance partners with competitive interest rates based on creditworthiness. Spinny primarily targets individuals looking to purchase reliable used cars with a hassle-free and trustworthy process.
+                          - generic [ref=f463e1001]: Track Topic
+                - generic [ref=f463e1003]:
+                  - generic [ref=f463e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f463e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-highest-search-volume?page=2&brands=true
+                  - link "3" [ref=f463e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-highest-search-volume?page=3&brands=true
+                  - link [ref=f463e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/retail-exploding-topics-by-highest-search-volume?page=2&brands=true
+                    - img [ref=f463e1008]
+              - contentinfo [ref=f463e1010]:
+                - paragraph [ref=f463e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f462e39]:
+          - list "유용한 링크" [ref=f462e41]:
+            - listitem [ref=f462e42]:
+              - link "쿠키 설정" [ref=f462e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f462e44]:
+              - link "법률 정보" [ref=f462e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f462e46]:
+              - link "문의하기" [ref=f462e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f462e48] [cursor=pointer]
+        - contentinfo [ref=f462e53]:
+          - generic [ref=f462e54]:
+            - generic [ref=f462e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f462e56]
+              - paragraph [ref=f462e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f462e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f462e59]:
+              - generic [ref=f462e60]:
+                - paragraph [ref=f462e61]: Semrush
+                - list [ref=f462e62]:
+                  - listitem [ref=f462e63]:
+                    - link "Semrush One" [ref=f462e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f462e65]:
+                    - link "기능" [ref=f462e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f462e67]:
+                    - link "가격" [ref=f462e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f462e69]:
+                    - link "Semrush 비교" [ref=f462e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f462e71]:
+                    - link "성공사례" [ref=f462e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f462e73]:
+                    - link "통계 자료 및 수치" [ref=f462e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f462e75]:
+                    - link "제휴 프로그램" [ref=f462e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f462e77]:
+                - paragraph [ref=f462e78]: 추가 도구
+                - list [ref=f462e79]:
+                  - listitem [ref=f462e80]:
+                    - link "엔터프라이즈 SEO" [ref=f462e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f462e82]:
+                    - link "엔터프라이즈 AIO" [ref=f462e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f462e84]:
+                    - link "엔터프라이즈 SI" [ref=f462e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f462e86]:
+                    - link "Insights24" [ref=f462e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f462e88]:
+                    - link "Mfour" [ref=f462e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f462e90]:
+                    - link "App Center" [ref=f462e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f462e92]:
+                    - link "상위 웹사이트" [ref=f462e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f462e94]:
+                    - link "무료 도구" [ref=f462e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f462e96]:
+                    - link "Sensor" [ref=f462e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f462e98]:
+                - paragraph [ref=f462e99]: 회사
+                - list [ref=f462e100]:
+                  - listitem [ref=f462e101]:
+                    - link "회사 정보" [ref=f462e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f462e103]:
+                    - link "뉴스" [ref=f462e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f462e105]:
+                    - link "지원 가능 직무" [ref=f462e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f462e107]:
+                    - link "파트너" [ref=f462e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f462e109]:
+                    - link "Semrush Select" [ref=f462e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f462e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f462e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f462e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f462e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f462e115]:
+                    - link "문의하기" [ref=f462e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f462e117]:
+                - generic [ref=f462e118]:
+                  - paragraph [ref=f462e119]: 지원
+                  - list [ref=f462e120]:
+                    - listitem [ref=f462e121]:
+                      - link "지식 베이스" [ref=f462e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f462e123]:
+                      - link "아카데미" [ref=f462e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f462e125]:
+                      - link "Semrush API" [ref=f462e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f462e127]:
+                  - paragraph [ref=f462e128]: 업계 뉴스
+                  - list [ref=f462e129]:
+                    - listitem [ref=f462e130]:
+                      - link "Semrush 블로그" [ref=f462e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f462e132]:
+                      - link "웨비나" [ref=f462e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f462e134]:
+                      - link "앰배서더 프로그램" [ref=f462e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f462e136]:
+              - list [ref=f462e137]:
+                - listitem [ref=f462e138]:
+                  - link "Semrush linkedin" [ref=f462e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f462e140]:
+                  - link "Semrush instagram" [ref=f462e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f462e142]:
+                  - link "Semrush tiktok" [ref=f462e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f462e144]:
+                  - link "Semrush youtube" [ref=f462e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f462e146]:
+                  - link "Semrush facebook" [ref=f462e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f462e148]:
+                  - link "Semrush twitter" [ref=f462e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f462e150]:
+                - link "Adobe" [ref=f462e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f462e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f462e154]:
+              - listitem [ref=f462e155]:
+                - link "개인정보처리방침" [ref=f462e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f462e157]:
+                - link "서비스 약관" [ref=f462e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f462e159]:
+                - link "쿠키 설정" [ref=f462e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f462e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f462e164]:
+    
+  - button "Open Intercom Messenger" [ref=f462e165] [cursor=pointer]:
+    - img [ref=f462e167]
+    - generic:
+      - img

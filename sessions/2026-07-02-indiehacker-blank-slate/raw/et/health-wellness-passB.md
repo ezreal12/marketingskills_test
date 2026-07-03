@@ -1,0 +1,813 @@
+- generic [active] [ref=f121e1]:
+  - generic [ref=f121e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f121e4]
+    - generic [ref=f121e5]:
+      - main [ref=f121e6]:
+        - generic [ref=f121e8]:
+          - generic [ref=f121e10]:
+            - generic [ref=f121e11]:
+              - link "Go to Semrush home" [ref=f121e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f121e13]
+              - navigation [ref=f121e15]:
+                - link "My apps" [ref=f121e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f121e18]: My apps
+                - link "Store" [ref=f121e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f121e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f121e22]:
+              - link "Exploding Topics" [ref=f121e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f121e25]: Exploding Topics
+            - generic [ref=f121e26]:
+              - link "User manual" [ref=f121e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f121e28]:
+                  - img
+                  - generic [ref=f121e29]: User manual
+              - button "Send feedback" [ref=f121e30] [cursor=pointer]:
+                - generic [ref=f121e31]:
+                  - img
+                  - generic [ref=f121e32]: Send feedback
+              - button "Open the app settings menu" [ref=f121e33] [cursor=pointer]:
+                - img [ref=f121e35]
+          - iframe [ref=f121e38]:
+            - generic [ref=f122e81]:
+              - generic [ref=f122e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f122e83]:
+                  - link [ref=f122e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f122e85]
+                  - link "Dashboard" [ref=f122e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f122e105]
+                    - generic [ref=f122e109]: Dashboard
+                  - link "Trend Tracking" [ref=f122e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f122e112]
+                    - generic [ref=f122e120]: Trend Tracking
+                  - link "Trends Database" [ref=f122e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f122e123]
+                    - generic [ref=f122e128]: Trends Database
+                    - img [ref=f122e129]
+                  - link "TikTok Insights BETA" [ref=f122e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f122e133]
+                    - generic [ref=f122e137]: TikTok Insights
+                    - generic [ref=f122e138]: BETA
+                  - link "Trend Analysis" [ref=f122e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f122e141]
+                    - generic [ref=f122e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f122e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f122e148]
+                    - generic [ref=f122e151]: Trending Startups
+                  - link "Trending Products" [ref=f122e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f122e154]
+                    - generic [ref=f122e161]: Trending Products
+                  - link "Meta Trends" [ref=f122e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f122e164]
+                    - generic [ref=f122e168]: Meta Trends
+                  - link "Reports Library" [ref=f122e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f122e171]
+                    - generic [ref=f122e178]: Reports Library
+                  - link "API Access" [ref=f122e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f122e181]
+                    - generic [ref=f122e185]: API Access
+              - generic [ref=f122e186]:
+                - generic [ref=f122e187]:
+                  - link "Database" [ref=f122e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f122e189]: /
+                  - generic [ref=f122e190]: Health & Wellness
+                - generic [ref=f122e191]:
+                  - generic [ref=f122e192]: Health & Wellness Topics
+                  - button "Export Trend Data to CSV" [ref=f122e194] [cursor=pointer]:
+                    - img [ref=f122e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f122e199]:
+                  - generic [ref=f122e200]:
+                    - generic [ref=f122e201]: Sort By
+                    - generic [ref=f122e206] [cursor=pointer]:
+                      - generic [ref=f122e207]: Lowest Volume
+                      - img [ref=f122e208]
+                  - generic [ref=f122e210]:
+                    - generic [ref=f122e211]: Timeframe
+                    - generic [ref=f122e216] [cursor=pointer]:
+                      - generic [ref=f122e217]: 5 years
+                      - img [ref=f122e218]
+                  - generic [ref=f122e220]:
+                    - generic [ref=f122e221]: Growth
+                    - generic [ref=f122e226] [cursor=pointer]:
+                      - generic [ref=f122e227]: regular
+                      - img [ref=f122e228]
+                  - generic [ref=f122e230]:
+                    - generic [ref=f122e231]: Type
+                    - generic [ref=f122e236] [cursor=pointer]:
+                      - generic [ref=f122e237]: non-brands
+                      - img [ref=f122e238]
+                  - generic [ref=f122e240]:
+                    - generic [ref=f122e241]: Volatility
+                    - generic [ref=f122e246] [cursor=pointer]:
+                      - generic [ref=f122e247]: Volatile + Stable
+                      - img [ref=f122e248]
+                - generic [ref=f122e251]:
+                  - link "31 modified 0-100 Volume +4400% Growth Referring to a fitness regimen, the '31 Modified' is a variant of the '31 Hard Challenge'. It's designed to facilitate individuals in gradually adapting to a fitness routine. This program is considered less strenuous than the original, making it more accessible for beginners or those returning to fitness after a break. Track Topic" [ref=f122e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/31-modified
+                    - link "31 modified 0-100 Volume +4400% Growth Referring to a fitness regimen, the '31 Modified' is a variant of the '31 Hard Challenge'. It's designed to facilitate individuals in gradually adapting to a fitness routine. This program is considered less strenuous than the original, making it more accessible for beginners or those returning to fitness after a break. Track Topic" [ref=f122e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/31-modified
+                      - generic [ref=f122e255]:
+                        - generic [ref=f122e256]:
+                          - generic [ref=f122e258]: 31 modified
+                          - generic [ref=f122e261]:
+                            - generic [ref=f122e262]:
+                              - generic [ref=f122e263]: 0-100
+                              - generic [ref=f122e264]: Volume
+                            - generic [ref=f122e265]:
+                              - generic [ref=f122e266]: +4400%
+                              - generic [ref=f122e267]: Growth
+                        - generic [ref=f122e271]:
+                          - generic [ref=f122e272]: Referring to a fitness regimen, the '31 Modified' is a variant of the '31 Hard Challenge'. It's designed to facilitate individuals in gradually adapting to a fitness routine. This program is considered less strenuous than the original, making it more accessible for beginners or those returning to fitness after a break.
+                          - generic [ref=f122e276]: Track Topic
+                  - link "3d printed health 0-100 Volume +3200% Growth The use of 3D printing technology in healthcare to create customized and patient-specific medical devices, prosthetics, implants, and anatomical models. This technology enables the production of complex structures tailored to individual patients' needs, improving comfort, functionality, and surgical outcomes. It primarily benefits patients requiring personalized medical solutions, surgeons, and healthcare providers seeking advanced tools for treatment and planning. Track Topic" [ref=f122e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/3d-printed-health
+                    - link "3d printed health 0-100 Volume +3200% Growth The use of 3D printing technology in healthcare to create customized and patient-specific medical devices, prosthetics, implants, and anatomical models. This technology enables the production of complex structures tailored to individual patients' needs, improving comfort, functionality, and surgical outcomes. It primarily benefits patients requiring personalized medical solutions, surgeons, and healthcare providers seeking advanced tools for treatment and planning. Track Topic" [ref=f122e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-printed-health
+                      - generic [ref=f122e280]:
+                        - generic [ref=f122e281]:
+                          - generic [ref=f122e283]: 3d printed health
+                          - generic [ref=f122e286]:
+                            - generic [ref=f122e287]:
+                              - generic [ref=f122e288]: 0-100
+                              - generic [ref=f122e289]: Volume
+                            - generic [ref=f122e290]:
+                              - generic [ref=f122e291]: +3200%
+                              - generic [ref=f122e292]: Growth
+                        - generic [ref=f122e296]:
+                          - generic [ref=f122e297]: The use of 3D printing technology in healthcare to create customized and patient-specific medical devices, prosthetics, implants, and anatomical models. This technology enables the production of complex structures tailored to individual patients' needs, improving comfort, functionality, and surgical outcomes. It primarily benefits patients requiring personalized medical solutions, surgeons, and healthcare providers seeking advanced tools for treatment and planning.
+                          - generic [ref=f122e301]: Track Topic
+                  - link "Health record platform 0-100 Volume +4700% Growth A digital system that systematically collects and stores patient and population health information. These records are stored electronically and can be shared across different healthcare settings, facilitating better coordination and management of patient care. Health record platforms are primarily used by healthcare providers, including hospitals, clinics, and private practices, to improve patient outcomes and streamline administrative processes. Track Topic" [ref=f122e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/health-record-platform
+                    - link "Health record platform 0-100 Volume +4700% Growth A digital system that systematically collects and stores patient and population health information. These records are stored electronically and can be shared across different healthcare settings, facilitating better coordination and management of patient care. Health record platforms are primarily used by healthcare providers, including hospitals, clinics, and private practices, to improve patient outcomes and streamline administrative processes. Track Topic" [ref=f122e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/health-record-platform
+                      - generic [ref=f122e305]:
+                        - generic [ref=f122e306]:
+                          - generic [ref=f122e308]: Health record platform
+                          - generic [ref=f122e311]:
+                            - generic [ref=f122e312]:
+                              - generic [ref=f122e313]: 0-100
+                              - generic [ref=f122e314]: Volume
+                            - generic [ref=f122e315]:
+                              - generic [ref=f122e316]: +4700%
+                              - generic [ref=f122e317]: Growth
+                        - generic [ref=f122e321]:
+                          - generic [ref=f122e322]: A digital system that systematically collects and stores patient and population health information. These records are stored electronically and can be shared across different healthcare settings, facilitating better coordination and management of patient care. Health record platforms are primarily used by healthcare providers, including hospitals, clinics, and private practices, to improve patient outcomes and streamline administrative processes.
+                          - generic [ref=f122e326]: Track Topic
+                  - link "Personal health platform 0-100 Volume +1700% Growth A digital tool that allows individuals to manage and access their health information using computers or smartphones. These platforms typically include features such as personal health records (PHRs), patient portals, and other functionalities that enable users to store, track, and share their medical information, providing value through improved communication with healthcare providers and better management of chronic conditions. Personal health platforms are particularly beneficial for individuals seeking easy access to their medical records and those aiming to make informed health decisions. Track Topic" [ref=f122e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/personal-health-platform
+                    - link "Personal health platform 0-100 Volume +1700% Growth A digital tool that allows individuals to manage and access their health information using computers or smartphones. These platforms typically include features such as personal health records (PHRs), patient portals, and other functionalities that enable users to store, track, and share their medical information, providing value through improved communication with healthcare providers and better management of chronic conditions. Personal health platforms are particularly beneficial for individuals seeking easy access to their medical records and those aiming to make informed health decisions. Track Topic" [ref=f122e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/personal-health-platform
+                      - generic [ref=f122e330]:
+                        - generic [ref=f122e331]:
+                          - generic [ref=f122e333]: Personal health platform
+                          - generic [ref=f122e336]:
+                            - generic [ref=f122e337]:
+                              - generic [ref=f122e338]: 0-100
+                              - generic [ref=f122e339]: Volume
+                            - generic [ref=f122e340]:
+                              - generic [ref=f122e341]: +1700%
+                              - generic [ref=f122e342]: Growth
+                        - generic [ref=f122e346]:
+                          - generic [ref=f122e347]: A digital tool that allows individuals to manage and access their health information using computers or smartphones. These platforms typically include features such as personal health records (PHRs), patient portals, and other functionalities that enable users to store, track, and share their medical information, providing value through improved communication with healthcare providers and better management of chronic conditions. Personal health platforms are particularly beneficial for individuals seeking easy access to their medical records and those aiming to make informed health decisions.
+                          - generic [ref=f122e351]: Track Topic
+                  - link "Sugar Dilemma 0-100 Volume +47% Growth The Sugar Dilemma refers to the complex issues surrounding sugar consumption, including its addictive nature, health impacts, and the challenges of reducing sugar intake. It also encompasses the conflicting dietary principles and cultural responses to sugar consumption, making it a multifaceted issue that affects public health policies and individual dietary choices. This dilemma primarily concerns health-conscious individuals, policymakers, and healthcare professionals who are focused on addressing the negative health outcomes associated with high sugar consumption. Track Topic" [ref=f122e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sugar-dilemma
+                    - link "Sugar Dilemma 0-100 Volume +47% Growth The Sugar Dilemma refers to the complex issues surrounding sugar consumption, including its addictive nature, health impacts, and the challenges of reducing sugar intake. It also encompasses the conflicting dietary principles and cultural responses to sugar consumption, making it a multifaceted issue that affects public health policies and individual dietary choices. This dilemma primarily concerns health-conscious individuals, policymakers, and healthcare professionals who are focused on addressing the negative health outcomes associated with high sugar consumption. Track Topic" [ref=f122e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sugar-dilemma
+                      - generic [ref=f122e355]:
+                        - generic [ref=f122e356]:
+                          - generic [ref=f122e358]: Sugar Dilemma
+                          - generic [ref=f122e361]:
+                            - generic [ref=f122e362]:
+                              - generic [ref=f122e363]: 0-100
+                              - generic [ref=f122e364]: Volume
+                            - generic [ref=f122e365]:
+                              - generic [ref=f122e366]: +47%
+                              - generic [ref=f122e367]: Growth
+                        - generic [ref=f122e371]:
+                          - generic [ref=f122e372]: The Sugar Dilemma refers to the complex issues surrounding sugar consumption, including its addictive nature, health impacts, and the challenges of reducing sugar intake. It also encompasses the conflicting dietary principles and cultural responses to sugar consumption, making it a multifaceted issue that affects public health policies and individual dietary choices. This dilemma primarily concerns health-conscious individuals, policymakers, and healthcare professionals who are focused on addressing the negative health outcomes associated with high sugar consumption.
+                          - generic [ref=f122e376]: Track Topic
+                  - link "Breastfeeding tech 10 Volume +4400% Growth Breastfeeding technology encompasses a range of innovations designed to support and enhance the breastfeeding experience for mothers and infants. These technologies, such as the nfant Thrive Breast, provide valuable insights into milk flow and supply, helping to ensure proper nourishment for newborns during critical growth periods. The primary beneficiaries of breastfeeding technology are new mothers and healthcare professionals seeking to optimize breastfeeding practices and infant health. Track Topic" [ref=f122e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/breastfeeding-tech
+                    - link "Breastfeeding tech 10 Volume +4400% Growth Breastfeeding technology encompasses a range of innovations designed to support and enhance the breastfeeding experience for mothers and infants. These technologies, such as the nfant Thrive Breast, provide valuable insights into milk flow and supply, helping to ensure proper nourishment for newborns during critical growth periods. The primary beneficiaries of breastfeeding technology are new mothers and healthcare professionals seeking to optimize breastfeeding practices and infant health. Track Topic" [ref=f122e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/breastfeeding-tech
+                      - generic [ref=f122e380]:
+                        - generic [ref=f122e381]:
+                          - generic [ref=f122e383]: Breastfeeding tech
+                          - generic [ref=f122e386]:
+                            - generic [ref=f122e387]:
+                              - generic [ref=f122e388]: "10"
+                              - generic [ref=f122e389]: Volume
+                            - generic [ref=f122e390]:
+                              - generic [ref=f122e391]: +4400%
+                              - generic [ref=f122e392]: Growth
+                        - generic [ref=f122e396]:
+                          - generic [ref=f122e397]: Breastfeeding technology encompasses a range of innovations designed to support and enhance the breastfeeding experience for mothers and infants. These technologies, such as the nfant Thrive Breast, provide valuable insights into milk flow and supply, helping to ensure proper nourishment for newborns during critical growth periods. The primary beneficiaries of breastfeeding technology are new mothers and healthcare professionals seeking to optimize breastfeeding practices and infant health.
+                          - generic [ref=f122e401]: Track Topic
+                  - link "Hidden elixir 10 Volume +4500% Growth Supplement featuring a highly concentrated Ajuga Turkestanica extract standardized to 10% Turkesterone. It employs complex technology to enhance absorption through Hydroxypropyl-β-Cyclodextrin, aiming to maximize the bioavailability of its active ingredients. This supplement is targeted at individuals seeking to improve their physical performance and muscle growth through natural means. Track Topic" [ref=f122e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hidden-elixir
+                    - link "Hidden elixir 10 Volume +4500% Growth Supplement featuring a highly concentrated Ajuga Turkestanica extract standardized to 10% Turkesterone. It employs complex technology to enhance absorption through Hydroxypropyl-β-Cyclodextrin, aiming to maximize the bioavailability of its active ingredients. This supplement is targeted at individuals seeking to improve their physical performance and muscle growth through natural means. Track Topic" [ref=f122e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hidden-elixir
+                      - generic [ref=f122e405]:
+                        - generic [ref=f122e406]:
+                          - generic [ref=f122e408]: Hidden elixir
+                          - generic [ref=f122e411]:
+                            - generic [ref=f122e412]:
+                              - generic [ref=f122e413]: "10"
+                              - generic [ref=f122e414]: Volume
+                            - generic [ref=f122e415]:
+                              - generic [ref=f122e416]: +4500%
+                              - generic [ref=f122e417]: Growth
+                        - generic [ref=f122e421]:
+                          - generic [ref=f122e422]: Supplement featuring a highly concentrated Ajuga Turkestanica extract standardized to 10% Turkesterone. It employs complex technology to enhance absorption through Hydroxypropyl-β-Cyclodextrin, aiming to maximize the bioavailability of its active ingredients. This supplement is targeted at individuals seeking to improve their physical performance and muscle growth through natural means.
+                          - generic [ref=f122e426]: Track Topic
+                  - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f122e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                    - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f122e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                      - generic [ref=f122e430]:
+                        - generic [ref=f122e431]:
+                          - generic [ref=f122e433]: Quantum app development
+                          - generic [ref=f122e436]:
+                            - generic [ref=f122e437]:
+                              - generic [ref=f122e438]: "10"
+                              - generic [ref=f122e439]: Volume
+                            - generic [ref=f122e440]:
+                              - generic [ref=f122e441]: +179%
+                              - generic [ref=f122e442]: Growth
+                        - generic [ref=f122e446]:
+                          - generic [ref=f122e447]: Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances.
+                          - generic [ref=f122e451]: Track Topic
+                  - link "Sports performance technology 10 Volume +1900% Growth Tools and devices designed to enhance athletic performance and optimize training. These include wearable devices like fitness trackers and smartwatches that monitor metrics such as heart rate, steps, and sleep patterns, as well as apps and software tools for performance analysis and training optimization. Sports performance technology is beneficial for athletes and fitness enthusiasts looking to improve their performance and achieve their goals. Track Topic" [ref=f122e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sports-performance-technology
+                    - link "Sports performance technology 10 Volume +1900% Growth Tools and devices designed to enhance athletic performance and optimize training. These include wearable devices like fitness trackers and smartwatches that monitor metrics such as heart rate, steps, and sleep patterns, as well as apps and software tools for performance analysis and training optimization. Sports performance technology is beneficial for athletes and fitness enthusiasts looking to improve their performance and achieve their goals. Track Topic" [ref=f122e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sports-performance-technology
+                      - generic [ref=f122e455]:
+                        - generic [ref=f122e456]:
+                          - generic [ref=f122e458]: Sports performance technology
+                          - generic [ref=f122e461]:
+                            - generic [ref=f122e462]:
+                              - generic [ref=f122e463]: "10"
+                              - generic [ref=f122e464]: Volume
+                            - generic [ref=f122e465]:
+                              - generic [ref=f122e466]: +1900%
+                              - generic [ref=f122e467]: Growth
+                        - generic [ref=f122e471]:
+                          - generic [ref=f122e472]: Tools and devices designed to enhance athletic performance and optimize training. These include wearable devices like fitness trackers and smartwatches that monitor metrics such as heart rate, steps, and sleep patterns, as well as apps and software tools for performance analysis and training optimization. Sports performance technology is beneficial for athletes and fitness enthusiasts looking to improve their performance and achieve their goals.
+                          - generic [ref=f122e476]: Track Topic
+                  - link "Chondroitin gummies 20 Volume +1400% Growth Dietary supplements that may support joint health by potentially slowing the breakdown of cartilage in the joints. Often combined with glucosamine and sometimes MSM (Methylsulfonylmethane) to enhance effectiveness, these gummies are believed to help reduce pain and swelling. Commonly used by adults, including both men and women, to support joint function and overall joint health. Track Topic" [ref=f122e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/chondroitin-gummies
+                    - link "Chondroitin gummies 20 Volume +1400% Growth Dietary supplements that may support joint health by potentially slowing the breakdown of cartilage in the joints. Often combined with glucosamine and sometimes MSM (Methylsulfonylmethane) to enhance effectiveness, these gummies are believed to help reduce pain and swelling. Commonly used by adults, including both men and women, to support joint function and overall joint health. Track Topic" [ref=f122e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/chondroitin-gummies
+                      - generic [ref=f122e480]:
+                        - generic [ref=f122e481]:
+                          - generic [ref=f122e483]: Chondroitin gummies
+                          - generic [ref=f122e486]:
+                            - generic [ref=f122e487]:
+                              - generic [ref=f122e488]: "20"
+                              - generic [ref=f122e489]: Volume
+                            - generic [ref=f122e490]:
+                              - generic [ref=f122e491]: +1400%
+                              - generic [ref=f122e492]: Growth
+                        - generic [ref=f122e496]:
+                          - generic [ref=f122e497]: Dietary supplements that may support joint health by potentially slowing the breakdown of cartilage in the joints. Often combined with glucosamine and sometimes MSM (Methylsulfonylmethane) to enhance effectiveness, these gummies are believed to help reduce pain and swelling. Commonly used by adults, including both men and women, to support joint function and overall joint health.
+                          - generic [ref=f122e501]: Track Topic
+                  - link "Filtered showerhead 20 Volume +4000% Growth A device designed to reduce skin irritants such as chlorine and chloramines in shower water. Filtered showerheads achieve this by passing the water through a filtration media, such as KDF (Kinetic Degradation Fluxion), which helps to remove these harmful substances, resulting in softer skin and hair, and a more pleasant showering experience. They are particularly beneficial for individuals with sensitive skin or those looking to improve the quality of their shower water. Track Topic" [ref=f122e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/filtered-showerhead
+                    - link "Filtered showerhead 20 Volume +4000% Growth A device designed to reduce skin irritants such as chlorine and chloramines in shower water. Filtered showerheads achieve this by passing the water through a filtration media, such as KDF (Kinetic Degradation Fluxion), which helps to remove these harmful substances, resulting in softer skin and hair, and a more pleasant showering experience. They are particularly beneficial for individuals with sensitive skin or those looking to improve the quality of their shower water. Track Topic" [ref=f122e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/filtered-showerhead
+                      - generic [ref=f122e505]:
+                        - generic [ref=f122e506]:
+                          - generic [ref=f122e508]: Filtered showerhead
+                          - generic [ref=f122e511]:
+                            - generic [ref=f122e512]:
+                              - generic [ref=f122e513]: "20"
+                              - generic [ref=f122e514]: Volume
+                            - generic [ref=f122e515]:
+                              - generic [ref=f122e516]: +4000%
+                              - generic [ref=f122e517]: Growth
+                        - generic [ref=f122e521]:
+                          - generic [ref=f122e522]: A device designed to reduce skin irritants such as chlorine and chloramines in shower water. Filtered showerheads achieve this by passing the water through a filtration media, such as KDF (Kinetic Degradation Fluxion), which helps to remove these harmful substances, resulting in softer skin and hair, and a more pleasant showering experience. They are particularly beneficial for individuals with sensitive skin or those looking to improve the quality of their shower water.
+                          - generic [ref=f122e526]: Track Topic
+                  - link "L glutamine supplements 20 Volume +88% Growth L-glutamine supplements are dietary products that provide the amino acid L-glutamine, which is essential for various bodily functions including immune support, gut health, and muscle recovery. These supplements are commonly used by athletes and bodybuilders to enhance muscle recovery and reduce soreness, and they are also utilized to support gut health in conditions like leaky gut syndrome and irritable bowel syndrome (IBS). L-glutamine supplements are typically available in forms such as powders, capsules, and tablets, and are generally considered safe when taken in appropriate doses under the guidance of a healthcare provider. Track Topic" [ref=f122e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/l-glutamine-supplements
+                    - link "L glutamine supplements 20 Volume +88% Growth L-glutamine supplements are dietary products that provide the amino acid L-glutamine, which is essential for various bodily functions including immune support, gut health, and muscle recovery. These supplements are commonly used by athletes and bodybuilders to enhance muscle recovery and reduce soreness, and they are also utilized to support gut health in conditions like leaky gut syndrome and irritable bowel syndrome (IBS). L-glutamine supplements are typically available in forms such as powders, capsules, and tablets, and are generally considered safe when taken in appropriate doses under the guidance of a healthcare provider. Track Topic" [ref=f122e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/l-glutamine-supplements
+                      - generic [ref=f122e530]:
+                        - generic [ref=f122e531]:
+                          - generic [ref=f122e533]: L glutamine supplements
+                          - generic [ref=f122e536]:
+                            - generic [ref=f122e537]:
+                              - generic [ref=f122e538]: "20"
+                              - generic [ref=f122e539]: Volume
+                            - generic [ref=f122e540]:
+                              - generic [ref=f122e541]: +88%
+                              - generic [ref=f122e542]: Growth
+                        - generic [ref=f122e546]:
+                          - generic [ref=f122e547]: L-glutamine supplements are dietary products that provide the amino acid L-glutamine, which is essential for various bodily functions including immune support, gut health, and muscle recovery. These supplements are commonly used by athletes and bodybuilders to enhance muscle recovery and reduce soreness, and they are also utilized to support gut health in conditions like leaky gut syndrome and irritable bowel syndrome (IBS). L-glutamine supplements are typically available in forms such as powders, capsules, and tablets, and are generally considered safe when taken in appropriate doses under the guidance of a healthcare provider.
+                          - generic [ref=f122e551]: Track Topic
+                  - link "Rye serum 30 Volume +2900% Growth Skincare product designed for eyebrow care, combining the benefits of a growth-supporting serum and a grooming gel. Rye serum aims to enhance eyebrow growth while also providing a grooming effect, making it a dual-purpose product for eyebrow maintenance. It is primarily targeted at individuals looking to improve the fullness and appearance of their eyebrows. Track Topic" [ref=f122e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rye-serum
+                    - link "Rye serum 30 Volume +2900% Growth Skincare product designed for eyebrow care, combining the benefits of a growth-supporting serum and a grooming gel. Rye serum aims to enhance eyebrow growth while also providing a grooming effect, making it a dual-purpose product for eyebrow maintenance. It is primarily targeted at individuals looking to improve the fullness and appearance of their eyebrows. Track Topic" [ref=f122e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rye-serum
+                      - generic [ref=f122e555]:
+                        - generic [ref=f122e556]:
+                          - generic [ref=f122e558]: Rye serum
+                          - generic [ref=f122e561]:
+                            - generic [ref=f122e562]:
+                              - generic [ref=f122e563]: "30"
+                              - generic [ref=f122e564]: Volume
+                            - generic [ref=f122e565]:
+                              - generic [ref=f122e566]: +2900%
+                              - generic [ref=f122e567]: Growth
+                        - generic [ref=f122e571]:
+                          - generic [ref=f122e572]: Skincare product designed for eyebrow care, combining the benefits of a growth-supporting serum and a grooming gel. Rye serum aims to enhance eyebrow growth while also providing a grooming effect, making it a dual-purpose product for eyebrow maintenance. It is primarily targeted at individuals looking to improve the fullness and appearance of their eyebrows.
+                          - generic [ref=f122e576]: Track Topic
+                  - link "Sea moss powder 40 Volume +111% Growth Derived from red seaweed, this supplement is known for its potential health benefits. It offers anti-cancer activity, enhanced immune response, and anti-inflammatory effects, making it valuable in health and wellness applications. Sea moss powder is primarily targeted at individuals seeking natural supplements to support their overall health and well-being. Track Topic" [ref=f122e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sea-moss-powder-1
+                    - link "Sea moss powder 40 Volume +111% Growth Derived from red seaweed, this supplement is known for its potential health benefits. It offers anti-cancer activity, enhanced immune response, and anti-inflammatory effects, making it valuable in health and wellness applications. Sea moss powder is primarily targeted at individuals seeking natural supplements to support their overall health and well-being. Track Topic" [ref=f122e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sea-moss-powder-1
+                      - generic [ref=f122e580]:
+                        - generic [ref=f122e581]:
+                          - generic [ref=f122e583]: Sea moss powder
+                          - generic [ref=f122e586]:
+                            - generic [ref=f122e587]:
+                              - generic [ref=f122e588]: "40"
+                              - generic [ref=f122e589]: Volume
+                            - generic [ref=f122e590]:
+                              - generic [ref=f122e591]: +111%
+                              - generic [ref=f122e592]: Growth
+                        - generic [ref=f122e596]:
+                          - generic [ref=f122e597]: Derived from red seaweed, this supplement is known for its potential health benefits. It offers anti-cancer activity, enhanced immune response, and anti-inflammatory effects, making it valuable in health and wellness applications. Sea moss powder is primarily targeted at individuals seeking natural supplements to support their overall health and well-being.
+                          - generic [ref=f122e601]: Track Topic
+                  - link "Sea moss serum 40 Volume +2400% Growth Skincare product derived from sea moss, a type of red algae, known for its rich nutrient profile. Sea moss serum hydrates the skin, improves elasticity, reduces fine lines and wrinkles, and has anti-inflammatory and antioxidant properties that protect the skin from damage and soothe irritation. It is particularly beneficial for individuals seeking to enhance their skin health and address issues like dryness, aging, and inflammation. Track Topic" [ref=f122e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sea-moss-serum
+                    - link "Sea moss serum 40 Volume +2400% Growth Skincare product derived from sea moss, a type of red algae, known for its rich nutrient profile. Sea moss serum hydrates the skin, improves elasticity, reduces fine lines and wrinkles, and has anti-inflammatory and antioxidant properties that protect the skin from damage and soothe irritation. It is particularly beneficial for individuals seeking to enhance their skin health and address issues like dryness, aging, and inflammation. Track Topic" [ref=f122e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sea-moss-serum
+                      - generic [ref=f122e605]:
+                        - generic [ref=f122e606]:
+                          - generic [ref=f122e608]: Sea moss serum
+                          - generic [ref=f122e611]:
+                            - generic [ref=f122e612]:
+                              - generic [ref=f122e613]: "40"
+                              - generic [ref=f122e614]: Volume
+                            - generic [ref=f122e615]:
+                              - generic [ref=f122e616]: +2400%
+                              - generic [ref=f122e617]: Growth
+                        - generic [ref=f122e621]:
+                          - generic [ref=f122e622]: Skincare product derived from sea moss, a type of red algae, known for its rich nutrient profile. Sea moss serum hydrates the skin, improves elasticity, reduces fine lines and wrinkles, and has anti-inflammatory and antioxidant properties that protect the skin from damage and soothe irritation. It is particularly beneficial for individuals seeking to enhance their skin health and address issues like dryness, aging, and inflammation.
+                          - generic [ref=f122e626]: Track Topic
+                  - link "Fit king boots 50 Volume +2800% Growth Fit King offers a range of air compression massage boots designed to improve circulation, aid in recovery, and provide relief for the legs and feet. These boots are distinguished by their advanced air massage technology, which helps to revitalize circulation and provide therapeutic benefits, particularly for those needing improved circulation or recovery from physical activities. Fit King boots are primarily targeted at athletes, individuals with circulation issues, and those seeking relief from leg and foot discomfort. Track Topic" [ref=f122e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fit-king-boots
+                    - link "Fit king boots 50 Volume +2800% Growth Fit King offers a range of air compression massage boots designed to improve circulation, aid in recovery, and provide relief for the legs and feet. These boots are distinguished by their advanced air massage technology, which helps to revitalize circulation and provide therapeutic benefits, particularly for those needing improved circulation or recovery from physical activities. Fit King boots are primarily targeted at athletes, individuals with circulation issues, and those seeking relief from leg and foot discomfort. Track Topic" [ref=f122e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fit-king-boots
+                      - generic [ref=f122e630]:
+                        - generic [ref=f122e631]:
+                          - generic [ref=f122e633]: Fit king boots
+                          - generic [ref=f122e636]:
+                            - generic [ref=f122e637]:
+                              - generic [ref=f122e638]: "50"
+                              - generic [ref=f122e639]: Volume
+                            - generic [ref=f122e640]:
+                              - generic [ref=f122e641]: +2800%
+                              - generic [ref=f122e642]: Growth
+                        - generic [ref=f122e646]:
+                          - generic [ref=f122e647]: Fit King offers a range of air compression massage boots designed to improve circulation, aid in recovery, and provide relief for the legs and feet. These boots are distinguished by their advanced air massage technology, which helps to revitalize circulation and provide therapeutic benefits, particularly for those needing improved circulation or recovery from physical activities. Fit King boots are primarily targeted at athletes, individuals with circulation issues, and those seeking relief from leg and foot discomfort.
+                          - generic [ref=f122e651]: Track Topic
+                  - link "Glycolipid cream 50 Volume +3600% Growth A skincare product designed to cleanse the skin while maintaining the integrity of the skin barrier. Glycolipid cream is known for its gentle formulation, which helps to soften and smooth the skin without causing irritation. This product is particularly beneficial for individuals with sensitive skin or those looking for a mild yet effective cleansing solution. Track Topic" [ref=f122e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/glycolipid-cream
+                    - link "Glycolipid cream 50 Volume +3600% Growth A skincare product designed to cleanse the skin while maintaining the integrity of the skin barrier. Glycolipid cream is known for its gentle formulation, which helps to soften and smooth the skin without causing irritation. This product is particularly beneficial for individuals with sensitive skin or those looking for a mild yet effective cleansing solution. Track Topic" [ref=f122e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/glycolipid-cream
+                      - generic [ref=f122e655]:
+                        - generic [ref=f122e656]:
+                          - generic [ref=f122e658]: Glycolipid cream
+                          - generic [ref=f122e661]:
+                            - generic [ref=f122e662]:
+                              - generic [ref=f122e663]: "50"
+                              - generic [ref=f122e664]: Volume
+                            - generic [ref=f122e665]:
+                              - generic [ref=f122e666]: +3600%
+                              - generic [ref=f122e667]: Growth
+                        - generic [ref=f122e671]:
+                          - generic [ref=f122e672]: A skincare product designed to cleanse the skin while maintaining the integrity of the skin barrier. Glycolipid cream is known for its gentle formulation, which helps to soften and smooth the skin without causing irritation. This product is particularly beneficial for individuals with sensitive skin or those looking for a mild yet effective cleansing solution.
+                          - generic [ref=f122e676]: Track Topic
+                  - link "Concomitant drug 70 Volume +100% Growth Medications that are taken simultaneously with other drugs. The interactions between these drugs can affect the efficacy and safety of treatments, necessitating careful management by healthcare providers to mitigate potential side effects and ensure optimal therapeutic outcomes. Concomitant drugs are particularly relevant for patients undergoing complex treatment regimens involving multiple medications. Track Topic" [ref=f122e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/concomitant-drug
+                    - link "Concomitant drug 70 Volume +100% Growth Medications that are taken simultaneously with other drugs. The interactions between these drugs can affect the efficacy and safety of treatments, necessitating careful management by healthcare providers to mitigate potential side effects and ensure optimal therapeutic outcomes. Concomitant drugs are particularly relevant for patients undergoing complex treatment regimens involving multiple medications. Track Topic" [ref=f122e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/concomitant-drug
+                      - generic [ref=f122e680]:
+                        - generic [ref=f122e681]:
+                          - generic [ref=f122e683]: Concomitant drug
+                          - generic [ref=f122e686]:
+                            - generic [ref=f122e687]:
+                              - generic [ref=f122e688]: "70"
+                              - generic [ref=f122e689]: Volume
+                            - generic [ref=f122e690]:
+                              - generic [ref=f122e691]: +100%
+                              - generic [ref=f122e692]: Growth
+                        - generic [ref=f122e696]:
+                          - generic [ref=f122e697]: Medications that are taken simultaneously with other drugs. The interactions between these drugs can affect the efficacy and safety of treatments, necessitating careful management by healthcare providers to mitigate potential side effects and ensure optimal therapeutic outcomes. Concomitant drugs are particularly relevant for patients undergoing complex treatment regimens involving multiple medications.
+                          - generic [ref=f122e701]: Track Topic
+                  - link "Indestructible smartwatch 70 Volume +500% Growth The Indestructible smartwatch is a rugged, waterproof smartwatch designed for durability and outdoor use. It offers features such as Bluetooth call functionality, HD touch screens, and long battery life, distinguishing it from other smartwatches. This product is targeted at outdoor enthusiasts, athletes, and individuals who require a durable and reliable smartwatch for extreme conditions. Track Topic" [ref=f122e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/indestructible-smartwatch
+                    - link "Indestructible smartwatch 70 Volume +500% Growth The Indestructible smartwatch is a rugged, waterproof smartwatch designed for durability and outdoor use. It offers features such as Bluetooth call functionality, HD touch screens, and long battery life, distinguishing it from other smartwatches. This product is targeted at outdoor enthusiasts, athletes, and individuals who require a durable and reliable smartwatch for extreme conditions. Track Topic" [ref=f122e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/indestructible-smartwatch
+                      - generic [ref=f122e705]:
+                        - generic [ref=f122e706]:
+                          - generic [ref=f122e708]: Indestructible smartwatch
+                          - generic [ref=f122e711]:
+                            - generic [ref=f122e712]:
+                              - generic [ref=f122e713]: "70"
+                              - generic [ref=f122e714]: Volume
+                            - generic [ref=f122e715]:
+                              - generic [ref=f122e716]: +500%
+                              - generic [ref=f122e717]: Growth
+                        - generic [ref=f122e721]:
+                          - generic [ref=f122e722]: The Indestructible smartwatch is a rugged, waterproof smartwatch designed for durability and outdoor use. It offers features such as Bluetooth call functionality, HD touch screens, and long battery life, distinguishing it from other smartwatches. This product is targeted at outdoor enthusiasts, athletes, and individuals who require a durable and reliable smartwatch for extreme conditions.
+                          - generic [ref=f122e726]: Track Topic
+                  - link "Pelvic therapy wand 70 Volume +4300% Growth A tool designed to release muscle tension and trigger points in the pelvic floor muscles. Often made from medical-grade materials, it is used under the guidance of a healthcare professional to alleviate pelvic pain and improve muscle function. This device is primarily beneficial for individuals experiencing pelvic floor dysfunction or chronic pelvic pain. Track Topic" [ref=f122e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pelvic-therapy-wand
+                    - link "Pelvic therapy wand 70 Volume +4300% Growth A tool designed to release muscle tension and trigger points in the pelvic floor muscles. Often made from medical-grade materials, it is used under the guidance of a healthcare professional to alleviate pelvic pain and improve muscle function. This device is primarily beneficial for individuals experiencing pelvic floor dysfunction or chronic pelvic pain. Track Topic" [ref=f122e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pelvic-therapy-wand
+                      - generic [ref=f122e730]:
+                        - generic [ref=f122e731]:
+                          - generic [ref=f122e733]: Pelvic therapy wand
+                          - generic [ref=f122e736]:
+                            - generic [ref=f122e737]:
+                              - generic [ref=f122e738]: "70"
+                              - generic [ref=f122e739]: Volume
+                            - generic [ref=f122e740]:
+                              - generic [ref=f122e741]: +4300%
+                              - generic [ref=f122e742]: Growth
+                        - generic [ref=f122e746]:
+                          - generic [ref=f122e747]: A tool designed to release muscle tension and trigger points in the pelvic floor muscles. Often made from medical-grade materials, it is used under the guidance of a healthcare professional to alleviate pelvic pain and improve muscle function. This device is primarily beneficial for individuals experiencing pelvic floor dysfunction or chronic pelvic pain.
+                          - generic [ref=f122e751]: Track Topic
+                  - link "Speaker bracelet 70 Volume +1800% Growth A wearable device that combines the functionality of a speaker with the convenience of a bracelet. These devices are designed to be portable and hands-free, allowing users to listen to music, take calls, and interact with voice assistants while on the go. They are ideal for individuals who seek a convenient and stylish way to enjoy audio content without the need for traditional headphones or speakers. Track Topic" [ref=f122e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/speaker-bracelet
+                    - link "Speaker bracelet 70 Volume +1800% Growth A wearable device that combines the functionality of a speaker with the convenience of a bracelet. These devices are designed to be portable and hands-free, allowing users to listen to music, take calls, and interact with voice assistants while on the go. They are ideal for individuals who seek a convenient and stylish way to enjoy audio content without the need for traditional headphones or speakers. Track Topic" [ref=f122e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/speaker-bracelet
+                      - generic [ref=f122e755]:
+                        - generic [ref=f122e756]:
+                          - generic [ref=f122e758]: Speaker bracelet
+                          - generic [ref=f122e761]:
+                            - generic [ref=f122e762]:
+                              - generic [ref=f122e763]: "70"
+                              - generic [ref=f122e764]: Volume
+                            - generic [ref=f122e765]:
+                              - generic [ref=f122e766]: +1800%
+                              - generic [ref=f122e767]: Growth
+                        - generic [ref=f122e771]:
+                          - generic [ref=f122e772]: A wearable device that combines the functionality of a speaker with the convenience of a bracelet. These devices are designed to be portable and hands-free, allowing users to listen to music, take calls, and interact with voice assistants while on the go. They are ideal for individuals who seek a convenient and stylish way to enjoy audio content without the need for traditional headphones or speakers.
+                          - generic [ref=f122e776]: Track Topic
+                  - link "freebirth 70 Volume +254% Growth Freebirth, also known as unassisted childbirth, is the process of intentionally giving birth without the assistance of a medical birth attendant, such as a doctor or midwife. This approach to childbirth is chosen by some for greater independence and a more natural birthing experience, but it comes with certain risks, including potential complications that may require medical intervention. Freebirth is primarily considered by individuals who prefer a highly personal and autonomous birthing process, often valuing minimal medical intervention. Track Topic" [ref=f122e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/freebirth
+                    - link "freebirth 70 Volume +254% Growth Freebirth, also known as unassisted childbirth, is the process of intentionally giving birth without the assistance of a medical birth attendant, such as a doctor or midwife. This approach to childbirth is chosen by some for greater independence and a more natural birthing experience, but it comes with certain risks, including potential complications that may require medical intervention. Freebirth is primarily considered by individuals who prefer a highly personal and autonomous birthing process, often valuing minimal medical intervention. Track Topic" [ref=f122e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/freebirth
+                      - generic [ref=f122e780]:
+                        - generic [ref=f122e781]:
+                          - generic [ref=f122e783]: freebirth
+                          - generic [ref=f122e786]:
+                            - generic [ref=f122e787]:
+                              - generic [ref=f122e788]: "70"
+                              - generic [ref=f122e789]: Volume
+                            - generic [ref=f122e790]:
+                              - generic [ref=f122e791]: +254%
+                              - generic [ref=f122e792]: Growth
+                        - generic [ref=f122e796]:
+                          - generic [ref=f122e797]: Freebirth, also known as unassisted childbirth, is the process of intentionally giving birth without the assistance of a medical birth attendant, such as a doctor or midwife. This approach to childbirth is chosen by some for greater independence and a more natural birthing experience, but it comes with certain risks, including potential complications that may require medical intervention. Freebirth is primarily considered by individuals who prefer a highly personal and autonomous birthing process, often valuing minimal medical intervention.
+                          - generic [ref=f122e801]: Track Topic
+                  - link "Ethyl eicosapentaenoic acid 90 Volume +2600% Growth Ethyl eicosapentaenoic acid is a medication used to treat dyslipidemia and hypertriglyceridemia. It is often prescribed alongside dietary changes to help reduce triglyceride levels in adults with hypertriglyceridemia, particularly when triglyceride levels are 150 mg/dL or higher. This medication is primarily targeted at adults with elevated triglyceride levels who are at risk of cardiovascular diseases. Track Topic" [ref=f122e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ethyl-eicosapentaenoic-acid
+                    - link "Ethyl eicosapentaenoic acid 90 Volume +2600% Growth Ethyl eicosapentaenoic acid is a medication used to treat dyslipidemia and hypertriglyceridemia. It is often prescribed alongside dietary changes to help reduce triglyceride levels in adults with hypertriglyceridemia, particularly when triglyceride levels are 150 mg/dL or higher. This medication is primarily targeted at adults with elevated triglyceride levels who are at risk of cardiovascular diseases. Track Topic" [ref=f122e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ethyl-eicosapentaenoic-acid
+                      - generic [ref=f122e805]:
+                        - generic [ref=f122e806]:
+                          - generic [ref=f122e808]: Ethyl eicosapentaenoic acid
+                          - generic [ref=f122e811]:
+                            - generic [ref=f122e812]:
+                              - generic [ref=f122e813]: "90"
+                              - generic [ref=f122e814]: Volume
+                            - generic [ref=f122e815]:
+                              - generic [ref=f122e816]: +2600%
+                              - generic [ref=f122e817]: Growth
+                        - generic [ref=f122e821]:
+                          - generic [ref=f122e822]: Ethyl eicosapentaenoic acid is a medication used to treat dyslipidemia and hypertriglyceridemia. It is often prescribed alongside dietary changes to help reduce triglyceride levels in adults with hypertriglyceridemia, particularly when triglyceride levels are 150 mg/dL or higher. This medication is primarily targeted at adults with elevated triglyceride levels who are at risk of cardiovascular diseases.
+                          - generic [ref=f122e826]: Track Topic
+                  - link "Portable hyperbaric bag 90 Volume +2700% Growth A portable hyperbaric bag is a lightweight, inflatable device used for emergency treatment of severe cases of acute mountain sickness (AMS), high altitude pulmonary edema (HAPE), and high altitude cerebral edema (HACE). It is pressurized using hand or foot pumps, creating a high-pressure environment that simulates lower altitudes, thereby alleviating symptoms. This device is particularly beneficial for mountaineers, trekkers, and high-altitude expedition teams who need immediate relief from altitude-related illnesses. Track Topic" [ref=f122e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/portable-hyperbaric-bag
+                    - link "Portable hyperbaric bag 90 Volume +2700% Growth A portable hyperbaric bag is a lightweight, inflatable device used for emergency treatment of severe cases of acute mountain sickness (AMS), high altitude pulmonary edema (HAPE), and high altitude cerebral edema (HACE). It is pressurized using hand or foot pumps, creating a high-pressure environment that simulates lower altitudes, thereby alleviating symptoms. This device is particularly beneficial for mountaineers, trekkers, and high-altitude expedition teams who need immediate relief from altitude-related illnesses. Track Topic" [ref=f122e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/portable-hyperbaric-bag
+                      - generic [ref=f122e830]:
+                        - generic [ref=f122e831]:
+                          - generic [ref=f122e833]: Portable hyperbaric bag
+                          - generic [ref=f122e836]:
+                            - generic [ref=f122e837]:
+                              - generic [ref=f122e838]: "90"
+                              - generic [ref=f122e839]: Volume
+                            - generic [ref=f122e840]:
+                              - generic [ref=f122e841]: +2700%
+                              - generic [ref=f122e842]: Growth
+                        - generic [ref=f122e846]:
+                          - generic [ref=f122e847]: A portable hyperbaric bag is a lightweight, inflatable device used for emergency treatment of severe cases of acute mountain sickness (AMS), high altitude pulmonary edema (HAPE), and high altitude cerebral edema (HACE). It is pressurized using hand or foot pumps, creating a high-pressure environment that simulates lower altitudes, thereby alleviating symptoms. This device is particularly beneficial for mountaineers, trekkers, and high-altitude expedition teams who need immediate relief from altitude-related illnesses.
+                          - generic [ref=f122e851]: Track Topic
+                  - link "Shoulder relaxer 90 Volume +160% Growth A cervical traction device designed to relieve TMJ pain and aid in cervical spine alignment. The RESTCLOUD Neck and Shoulder Relaxer, also known as a chiropractic pillow neck stretcher, helps to alleviate tension and discomfort in the neck and shoulder area by gently stretching and supporting the cervical spine. This product is particularly beneficial for individuals suffering from TMJ pain, neck stiffness, or poor cervical alignment. Track Topic" [ref=f122e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shoulder-relaxer
+                    - link "Shoulder relaxer 90 Volume +160% Growth A cervical traction device designed to relieve TMJ pain and aid in cervical spine alignment. The RESTCLOUD Neck and Shoulder Relaxer, also known as a chiropractic pillow neck stretcher, helps to alleviate tension and discomfort in the neck and shoulder area by gently stretching and supporting the cervical spine. This product is particularly beneficial for individuals suffering from TMJ pain, neck stiffness, or poor cervical alignment. Track Topic" [ref=f122e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shoulder-relaxer
+                      - generic [ref=f122e855]:
+                        - generic [ref=f122e856]:
+                          - generic [ref=f122e858]: Shoulder relaxer
+                          - generic [ref=f122e861]:
+                            - generic [ref=f122e862]:
+                              - generic [ref=f122e863]: "90"
+                              - generic [ref=f122e864]: Volume
+                            - generic [ref=f122e865]:
+                              - generic [ref=f122e866]: +160%
+                              - generic [ref=f122e867]: Growth
+                        - generic [ref=f122e871]:
+                          - generic [ref=f122e872]: A cervical traction device designed to relieve TMJ pain and aid in cervical spine alignment. The RESTCLOUD Neck and Shoulder Relaxer, also known as a chiropractic pillow neck stretcher, helps to alleviate tension and discomfort in the neck and shoulder area by gently stretching and supporting the cervical spine. This product is particularly beneficial for individuals suffering from TMJ pain, neck stiffness, or poor cervical alignment.
+                          - generic [ref=f122e876]: Track Topic
+                  - link "human norms 90 Volume +364% Growth Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation. Track Topic" [ref=f122e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/human-norms
+                    - link "human norms 90 Volume +364% Growth Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation. Track Topic" [ref=f122e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/human-norms
+                      - generic [ref=f122e880]:
+                        - generic [ref=f122e881]:
+                          - generic [ref=f122e883]: human norms
+                          - generic [ref=f122e886]:
+                            - generic [ref=f122e887]:
+                              - generic [ref=f122e888]: "90"
+                              - generic [ref=f122e889]: Volume
+                            - generic [ref=f122e890]:
+                              - generic [ref=f122e891]: +364%
+                              - generic [ref=f122e892]: Growth
+                        - generic [ref=f122e896]:
+                          - generic [ref=f122e897]: Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation.
+                          - generic [ref=f122e901]: Track Topic
+                  - link "Bakuchiol powder 110 Volume +167% Growth A vegan skincare ingredient derived from the leaves and seeds of the Psoralea corylifolia plant. Known for being a potent antioxidant, it helps to visibly reduce skin discolorations caused by environmental exposure and has a pronounced soothing effect on the skin. Bakuchiol powder is particularly beneficial for individuals seeking natural alternatives to retinol for anti-aging and skin-soothing benefits. Track Topic" [ref=f122e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bakuchiol-powder
+                    - link "Bakuchiol powder 110 Volume +167% Growth A vegan skincare ingredient derived from the leaves and seeds of the Psoralea corylifolia plant. Known for being a potent antioxidant, it helps to visibly reduce skin discolorations caused by environmental exposure and has a pronounced soothing effect on the skin. Bakuchiol powder is particularly beneficial for individuals seeking natural alternatives to retinol for anti-aging and skin-soothing benefits. Track Topic" [ref=f122e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bakuchiol-powder
+                      - generic [ref=f122e905]:
+                        - generic [ref=f122e906]:
+                          - generic [ref=f122e908]: Bakuchiol powder
+                          - generic [ref=f122e911]:
+                            - generic [ref=f122e912]:
+                              - generic [ref=f122e913]: "110"
+                              - generic [ref=f122e914]: Volume
+                            - generic [ref=f122e915]:
+                              - generic [ref=f122e916]: +167%
+                              - generic [ref=f122e917]: Growth
+                        - generic [ref=f122e921]:
+                          - generic [ref=f122e922]: A vegan skincare ingredient derived from the leaves and seeds of the Psoralea corylifolia plant. Known for being a potent antioxidant, it helps to visibly reduce skin discolorations caused by environmental exposure and has a pronounced soothing effect on the skin. Bakuchiol powder is particularly beneficial for individuals seeking natural alternatives to retinol for anti-aging and skin-soothing benefits.
+                          - generic [ref=f122e926]: Track Topic
+                  - link "Birch toner 110 Volume +4300% Growth Skincare product designed to hydrate and protect the skin, presented in an ampoule-like form. It is infused with Birch Extract to form a moisture barrier and contains Vitamin Hyaluronic Acid for deep hydration, enhancing skin's moisture retention and overall health. Birch toner is particularly beneficial for individuals with dry or dehydrated skin seeking intensive hydration and a fortified skin barrier. Track Topic" [ref=f122e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/birch-toner
+                    - link "Birch toner 110 Volume +4300% Growth Skincare product designed to hydrate and protect the skin, presented in an ampoule-like form. It is infused with Birch Extract to form a moisture barrier and contains Vitamin Hyaluronic Acid for deep hydration, enhancing skin's moisture retention and overall health. Birch toner is particularly beneficial for individuals with dry or dehydrated skin seeking intensive hydration and a fortified skin barrier. Track Topic" [ref=f122e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/birch-toner
+                      - generic [ref=f122e930]:
+                        - generic [ref=f122e931]:
+                          - generic [ref=f122e933]: Birch toner
+                          - generic [ref=f122e936]:
+                            - generic [ref=f122e937]:
+                              - generic [ref=f122e938]: "110"
+                              - generic [ref=f122e939]: Volume
+                            - generic [ref=f122e940]:
+                              - generic [ref=f122e941]: +4300%
+                              - generic [ref=f122e942]: Growth
+                        - generic [ref=f122e946]:
+                          - generic [ref=f122e947]: Skincare product designed to hydrate and protect the skin, presented in an ampoule-like form. It is infused with Birch Extract to form a moisture barrier and contains Vitamin Hyaluronic Acid for deep hydration, enhancing skin's moisture retention and overall health. Birch toner is particularly beneficial for individuals with dry or dehydrated skin seeking intensive hydration and a fortified skin barrier.
+                          - generic [ref=f122e951]: Track Topic
+                  - link "Heatless curler 110 Volume +414% Growth Tools designed to curl hair without using heat, typically used overnight to achieve curls by morning. They help prevent hair damage and often come with accessories like hair clips, offering a safer alternative to traditional heated curling tools. Heatless curlers are popular among individuals looking to maintain hair health while achieving styled curls. Track Topic" [ref=f122e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/heatless-curler
+                    - link "Heatless curler 110 Volume +414% Growth Tools designed to curl hair without using heat, typically used overnight to achieve curls by morning. They help prevent hair damage and often come with accessories like hair clips, offering a safer alternative to traditional heated curling tools. Heatless curlers are popular among individuals looking to maintain hair health while achieving styled curls. Track Topic" [ref=f122e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/heatless-curler
+                      - generic [ref=f122e955]:
+                        - generic [ref=f122e956]:
+                          - generic [ref=f122e958]: Heatless curler
+                          - generic [ref=f122e961]:
+                            - generic [ref=f122e962]:
+                              - generic [ref=f122e963]: "110"
+                              - generic [ref=f122e964]: Volume
+                            - generic [ref=f122e965]:
+                              - generic [ref=f122e966]: +414%
+                              - generic [ref=f122e967]: Growth
+                        - generic [ref=f122e971]:
+                          - generic [ref=f122e972]: Tools designed to curl hair without using heat, typically used overnight to achieve curls by morning. They help prevent hair damage and often come with accessories like hair clips, offering a safer alternative to traditional heated curling tools. Heatless curlers are popular among individuals looking to maintain hair health while achieving styled curls.
+                          - generic [ref=f122e976]: Track Topic
+                  - link "Live hard challenge 110 Volume +120% Growth Comprehensive program consisting of multiple stages, including the well-known '75 HARD' challenge. It involves completing a series of daily tasks over a specified period, such as drinking a gallon of water, reading 10 pages of a non-fiction, self-development book, and completing two 45-minute workouts. The challenge is designed to build mental toughness, discipline, and overall personal development, targeting individuals seeking significant personal growth and resilience. Track Topic" [ref=f122e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/live-hard-challenge
+                    - link "Live hard challenge 110 Volume +120% Growth Comprehensive program consisting of multiple stages, including the well-known '75 HARD' challenge. It involves completing a series of daily tasks over a specified period, such as drinking a gallon of water, reading 10 pages of a non-fiction, self-development book, and completing two 45-minute workouts. The challenge is designed to build mental toughness, discipline, and overall personal development, targeting individuals seeking significant personal growth and resilience. Track Topic" [ref=f122e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/live-hard-challenge
+                      - generic [ref=f122e980]:
+                        - generic [ref=f122e981]:
+                          - generic [ref=f122e983]: Live hard challenge
+                          - generic [ref=f122e986]:
+                            - generic [ref=f122e987]:
+                              - generic [ref=f122e988]: "110"
+                              - generic [ref=f122e989]: Volume
+                            - generic [ref=f122e990]:
+                              - generic [ref=f122e991]: +120%
+                              - generic [ref=f122e992]: Growth
+                        - generic [ref=f122e996]:
+                          - generic [ref=f122e997]: Comprehensive program consisting of multiple stages, including the well-known '75 HARD' challenge. It involves completing a series of daily tasks over a specified period, such as drinking a gallon of water, reading 10 pages of a non-fiction, self-development book, and completing two 45-minute workouts. The challenge is designed to build mental toughness, discipline, and overall personal development, targeting individuals seeking significant personal growth and resilience.
+                          - generic [ref=f122e1001]: Track Topic
+                - generic [ref=f122e1003]:
+                  - generic [ref=f122e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f122e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f122e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f122e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/health-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f122e1008]
+              - contentinfo [ref=f122e1010]:
+                - paragraph [ref=f122e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f121e39]:
+          - list "유용한 링크" [ref=f121e41]:
+            - listitem [ref=f121e42]:
+              - link "쿠키 설정" [ref=f121e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f121e44]:
+              - link "법률 정보" [ref=f121e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f121e46]:
+              - link "문의하기" [ref=f121e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f121e48] [cursor=pointer]
+        - contentinfo [ref=f121e53]:
+          - generic [ref=f121e54]:
+            - generic [ref=f121e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f121e56]
+              - paragraph [ref=f121e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f121e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f121e59]:
+              - generic [ref=f121e60]:
+                - paragraph [ref=f121e61]: Semrush
+                - list [ref=f121e62]:
+                  - listitem [ref=f121e63]:
+                    - link "Semrush One" [ref=f121e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f121e65]:
+                    - link "기능" [ref=f121e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f121e67]:
+                    - link "가격" [ref=f121e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f121e69]:
+                    - link "Semrush 비교" [ref=f121e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f121e71]:
+                    - link "성공사례" [ref=f121e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f121e73]:
+                    - link "통계 자료 및 수치" [ref=f121e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f121e75]:
+                    - link "제휴 프로그램" [ref=f121e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f121e77]:
+                - paragraph [ref=f121e78]: 추가 도구
+                - list [ref=f121e79]:
+                  - listitem [ref=f121e80]:
+                    - link "엔터프라이즈 SEO" [ref=f121e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e82]:
+                    - link "엔터프라이즈 AIO" [ref=f121e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f121e84]:
+                    - link "엔터프라이즈 SI" [ref=f121e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f121e86]:
+                    - link "Insights24" [ref=f121e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e88]:
+                    - link "Mfour" [ref=f121e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e90]:
+                    - link "App Center" [ref=f121e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e92]:
+                    - link "상위 웹사이트" [ref=f121e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e94]:
+                    - link "무료 도구" [ref=f121e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f121e96]:
+                    - link "Sensor" [ref=f121e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f121e98]:
+                - paragraph [ref=f121e99]: 회사
+                - list [ref=f121e100]:
+                  - listitem [ref=f121e101]:
+                    - link "회사 정보" [ref=f121e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f121e103]:
+                    - link "뉴스" [ref=f121e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f121e105]:
+                    - link "지원 가능 직무" [ref=f121e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f121e107]:
+                    - link "파트너" [ref=f121e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f121e109]:
+                    - link "Semrush Select" [ref=f121e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f121e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f121e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f121e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f121e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f121e115]:
+                    - link "문의하기" [ref=f121e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f121e117]:
+                - generic [ref=f121e118]:
+                  - paragraph [ref=f121e119]: 지원
+                  - list [ref=f121e120]:
+                    - listitem [ref=f121e121]:
+                      - link "지식 베이스" [ref=f121e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f121e123]:
+                      - link "아카데미" [ref=f121e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f121e125]:
+                      - link "Semrush API" [ref=f121e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f121e127]:
+                  - paragraph [ref=f121e128]: 업계 뉴스
+                  - list [ref=f121e129]:
+                    - listitem [ref=f121e130]:
+                      - link "Semrush 블로그" [ref=f121e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f121e132]:
+                      - link "웨비나" [ref=f121e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f121e134]:
+                      - link "앰배서더 프로그램" [ref=f121e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f121e136]:
+              - list [ref=f121e137]:
+                - listitem [ref=f121e138]:
+                  - link "Semrush linkedin" [ref=f121e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f121e140]:
+                  - link "Semrush instagram" [ref=f121e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f121e142]:
+                  - link "Semrush tiktok" [ref=f121e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f121e144]:
+                  - link "Semrush youtube" [ref=f121e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f121e146]:
+                  - link "Semrush facebook" [ref=f121e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f121e148]:
+                  - link "Semrush twitter" [ref=f121e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f121e150]:
+                - link "Adobe" [ref=f121e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f121e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f121e154]:
+              - listitem [ref=f121e155]:
+                - link "개인정보처리방침" [ref=f121e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f121e157]:
+                - link "서비스 약관" [ref=f121e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f121e159]:
+                - link "쿠키 설정" [ref=f121e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f121e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f121e164]:
+    
+  - button "Open Intercom Messenger" [ref=f121e165] [cursor=pointer]:
+    - img [ref=f121e167]
+    - generic:
+      - img
