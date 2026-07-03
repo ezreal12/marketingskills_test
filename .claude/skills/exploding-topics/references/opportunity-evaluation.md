@@ -23,7 +23,7 @@ Replace binary ✅/⚠️/❌ verdicts with a score so candidates can be **ranke
 | **Timing** | Is now the entry window? | 10% | T-Score (§3) — NOT gut feel |
 | **Pain frequency × intensity** | Recurring pain + budget authority + bottom-up SOM turns a profit | 10% | Frequency×Intensity matrix (§2); price × 500–5,000 users = profitable? |
 
-### SUBTRACT layer (the fatal flaw most rubrics miss)
+**🚨 "Solo-builder fit" must name the specific unfair advantage, not generic buildability (IMPORTANT).** A past session scored "white-label sourcing from a Chinese ODM factory, Amazon FBA path" and "MVP is an LLM API wrapper" as high solo-builder-fit (7/10 and 8/10) for a builder whose stated edge was LLM agent development + quantization/fine-tuning + edge LLM serving — neither score named that edge at all, because "any solo generalist could ship this" was scored as if it were the same thing as "this specific builder has an edge here." Those are opposite signals: broad buildability is a *floor* (does it disqualify the builder?), not a *score driver* — the highest scores on this dimension should go to candidates that **use a skill this builder has and most competitors don't**, and any score of 7+ must cite which named skill (from the builder's stated profile) is actually exercised, not just "buildable in N weeks."
 
 > "Most rubrics only add points — this is a fatal flaw." A candidate can score high on upside and still be a landmine. Subtract:
 
