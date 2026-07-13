@@ -1,0 +1,813 @@
+- generic [active] [ref=f368e1]:
+  - generic [ref=f368e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f368e4]
+    - generic [ref=f368e5]:
+      - main [ref=f368e6]:
+        - generic [ref=f368e8]:
+          - generic [ref=f368e10]:
+            - generic [ref=f368e11]:
+              - link "Go to Semrush home" [ref=f368e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f368e13]
+              - navigation [ref=f368e15]:
+                - link "My apps" [ref=f368e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f368e18]: My apps
+                - link "Store" [ref=f368e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f368e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f368e22]:
+              - link "Exploding Topics" [ref=f368e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f368e25]: Exploding Topics
+            - generic [ref=f368e26]:
+              - link "User manual" [ref=f368e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f368e28]:
+                  - img
+                  - generic [ref=f368e29]: User manual
+              - button "Send feedback" [ref=f368e30] [cursor=pointer]:
+                - generic [ref=f368e31]:
+                  - img
+                  - generic [ref=f368e32]: Send feedback
+              - button "Open the app settings menu" [ref=f368e33] [cursor=pointer]:
+                - img [ref=f368e35]
+          - iframe [ref=f368e38]:
+            - generic [ref=f369e81]:
+              - generic [ref=f369e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f369e83]:
+                  - link [ref=f369e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f369e85]
+                  - link "Dashboard" [ref=f369e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f369e105]
+                    - generic [ref=f369e109]: Dashboard
+                  - link "Trend Tracking" [ref=f369e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f369e112]
+                    - generic [ref=f369e120]: Trend Tracking
+                  - link "Trends Database" [ref=f369e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f369e123]
+                    - generic [ref=f369e128]: Trends Database
+                    - img [ref=f369e129]
+                  - link "TikTok Insights BETA" [ref=f369e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f369e133]
+                    - generic [ref=f369e137]: TikTok Insights
+                    - generic [ref=f369e138]: BETA
+                  - link "Trend Analysis" [ref=f369e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f369e141]
+                    - generic [ref=f369e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f369e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f369e148]
+                    - generic [ref=f369e151]: Trending Startups
+                  - link "Trending Products" [ref=f369e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f369e154]
+                    - generic [ref=f369e161]: Trending Products
+                  - link "Meta Trends" [ref=f369e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f369e164]
+                    - generic [ref=f369e168]: Meta Trends
+                  - link "Reports Library" [ref=f369e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f369e171]
+                    - generic [ref=f369e178]: Reports Library
+                  - link "API Access" [ref=f369e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f369e181]
+                    - generic [ref=f369e185]: API Access
+              - generic [ref=f369e186]:
+                - generic [ref=f369e187]:
+                  - link "Database" [ref=f369e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f369e189]: /
+                  - generic [ref=f369e190]: Cybersecurity
+                - generic [ref=f369e191]:
+                  - generic [ref=f369e192]: Cybersecurity Topics
+                  - button "Export Trend Data to CSV" [ref=f369e194] [cursor=pointer]:
+                    - img [ref=f369e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f369e199]:
+                  - generic [ref=f369e200]:
+                    - generic [ref=f369e201]: Sort By
+                    - generic [ref=f369e206] [cursor=pointer]:
+                      - generic [ref=f369e207]: Lowest Volume
+                      - img [ref=f369e208]
+                  - generic [ref=f369e210]:
+                    - generic [ref=f369e211]: Timeframe
+                    - generic [ref=f369e216] [cursor=pointer]:
+                      - generic [ref=f369e217]: 5 years
+                      - img [ref=f369e218]
+                  - generic [ref=f369e220]:
+                    - generic [ref=f369e221]: Growth
+                    - generic [ref=f369e226] [cursor=pointer]:
+                      - generic [ref=f369e227]: regular
+                      - img [ref=f369e228]
+                  - generic [ref=f369e230]:
+                    - generic [ref=f369e231]: Type
+                    - generic [ref=f369e236] [cursor=pointer]:
+                      - generic [ref=f369e237]: non-brands
+                      - img [ref=f369e238]
+                  - generic [ref=f369e240]:
+                    - generic [ref=f369e241]: Volatility
+                    - generic [ref=f369e246] [cursor=pointer]:
+                      - generic [ref=f369e247]: Volatile + Stable
+                      - img [ref=f369e248]
+                - generic [ref=f369e251]:
+                  - link "Cloud visualization software 0-100 Volume +2700% Growth Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments. Track Topic" [ref=f369e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloud-visualization-software
+                    - link "Cloud visualization software 0-100 Volume +2700% Growth Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments. Track Topic" [ref=f369e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloud-visualization-software
+                      - generic [ref=f369e255]:
+                        - generic [ref=f369e256]:
+                          - generic [ref=f369e258]: Cloud visualization software
+                          - generic [ref=f369e261]:
+                            - generic [ref=f369e262]:
+                              - generic [ref=f369e263]: 0-100
+                              - generic [ref=f369e264]: Volume
+                            - generic [ref=f369e265]:
+                              - generic [ref=f369e266]: +2700%
+                              - generic [ref=f369e267]: Growth
+                        - generic [ref=f369e271]:
+                          - generic [ref=f369e272]: Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments.
+                          - generic [ref=f369e276]: Track Topic
+                  - link "AI Laptop Lock 10 Volume +2500% Growth An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data. Track Topic" [ref=f369e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-laptop-lock
+                    - link "AI Laptop Lock 10 Volume +2500% Growth An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data. Track Topic" [ref=f369e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-laptop-lock
+                      - generic [ref=f369e280]:
+                        - generic [ref=f369e281]:
+                          - generic [ref=f369e283]: AI Laptop Lock
+                          - generic [ref=f369e286]:
+                            - generic [ref=f369e287]:
+                              - generic [ref=f369e288]: "10"
+                              - generic [ref=f369e289]: Volume
+                            - generic [ref=f369e290]:
+                              - generic [ref=f369e291]: +2500%
+                              - generic [ref=f369e292]: Growth
+                        - generic [ref=f369e296]:
+                          - generic [ref=f369e297]: An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data.
+                          - generic [ref=f369e301]: Track Topic
+                  - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f369e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                    - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f369e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                      - generic [ref=f369e305]:
+                        - generic [ref=f369e306]:
+                          - generic [ref=f369e308]: Quantum app development
+                          - generic [ref=f369e311]:
+                            - generic [ref=f369e312]:
+                              - generic [ref=f369e313]: "10"
+                              - generic [ref=f369e314]: Volume
+                            - generic [ref=f369e315]:
+                              - generic [ref=f369e316]: +179%
+                              - generic [ref=f369e317]: Growth
+                        - generic [ref=f369e321]:
+                          - generic [ref=f369e322]: Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances.
+                          - generic [ref=f369e326]: Track Topic
+                  - link "Serverless cloud technology 10 Volume +1400% Growth Serverless computing is a cloud-computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. This model allows applications to run in stateless compute containers that are event-triggered and fully managed by the cloud provider, offering benefits such as automatic scaling and a pay-as-you-go pricing model. Serverless technology is particularly beneficial for developers and businesses looking to reduce infrastructure management overhead and optimize costs based on actual usage. Track Topic" [ref=f369e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/serverless-cloud-technology
+                    - link "Serverless cloud technology 10 Volume +1400% Growth Serverless computing is a cloud-computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. This model allows applications to run in stateless compute containers that are event-triggered and fully managed by the cloud provider, offering benefits such as automatic scaling and a pay-as-you-go pricing model. Serverless technology is particularly beneficial for developers and businesses looking to reduce infrastructure management overhead and optimize costs based on actual usage. Track Topic" [ref=f369e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/serverless-cloud-technology
+                      - generic [ref=f369e330]:
+                        - generic [ref=f369e331]:
+                          - generic [ref=f369e333]: Serverless cloud technology
+                          - generic [ref=f369e336]:
+                            - generic [ref=f369e337]:
+                              - generic [ref=f369e338]: "10"
+                              - generic [ref=f369e339]: Volume
+                            - generic [ref=f369e340]:
+                              - generic [ref=f369e341]: +1400%
+                              - generic [ref=f369e342]: Growth
+                        - generic [ref=f369e346]:
+                          - generic [ref=f369e347]: Serverless computing is a cloud-computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. This model allows applications to run in stateless compute containers that are event-triggered and fully managed by the cloud provider, offering benefits such as automatic scaling and a pay-as-you-go pricing model. Serverless technology is particularly beneficial for developers and businesses looking to reduce infrastructure management overhead and optimize costs based on actual usage.
+                          - generic [ref=f369e351]: Track Topic
+                  - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f369e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                    - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f369e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                      - generic [ref=f369e355]:
+                        - generic [ref=f369e356]:
+                          - generic [ref=f369e358]: Enterprise Forensics
+                          - generic [ref=f369e361]:
+                            - generic [ref=f369e362]:
+                              - generic [ref=f369e363]: "20"
+                              - generic [ref=f369e364]: Volume
+                            - generic [ref=f369e365]:
+                              - generic [ref=f369e366]: +3600%
+                              - generic [ref=f369e367]: Growth
+                        - generic [ref=f369e371]:
+                          - generic [ref=f369e372]: Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively.
+                          - generic [ref=f369e376]: Track Topic
+                  - link "Web3 identity 30 Volume +3300% Growth Decentralized approach to digital identity management that leverages blockchain technology to provide users with greater control over their personal data and privacy. It emphasizes decentralization, self-sovereign identity, interoperability, and enhanced privacy and security, differentiating it from traditional centralized identity systems. Web3 identity primarily benefits individuals and organizations seeking enhanced privacy, security, and control over their digital identities. Track Topic" [ref=f369e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/web3-identity
+                    - link "Web3 identity 30 Volume +3300% Growth Decentralized approach to digital identity management that leverages blockchain technology to provide users with greater control over their personal data and privacy. It emphasizes decentralization, self-sovereign identity, interoperability, and enhanced privacy and security, differentiating it from traditional centralized identity systems. Web3 identity primarily benefits individuals and organizations seeking enhanced privacy, security, and control over their digital identities. Track Topic" [ref=f369e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/web3-identity
+                      - generic [ref=f369e380]:
+                        - generic [ref=f369e381]:
+                          - generic [ref=f369e383]: Web3 identity
+                          - generic [ref=f369e386]:
+                            - generic [ref=f369e387]:
+                              - generic [ref=f369e388]: "30"
+                              - generic [ref=f369e389]: Volume
+                            - generic [ref=f369e390]:
+                              - generic [ref=f369e391]: +3300%
+                              - generic [ref=f369e392]: Growth
+                        - generic [ref=f369e396]:
+                          - generic [ref=f369e397]: Decentralized approach to digital identity management that leverages blockchain technology to provide users with greater control over their personal data and privacy. It emphasizes decentralization, self-sovereign identity, interoperability, and enhanced privacy and security, differentiating it from traditional centralized identity systems. Web3 identity primarily benefits individuals and organizations seeking enhanced privacy, security, and control over their digital identities.
+                          - generic [ref=f369e401]: Track Topic
+                  - link "Key fob signal blocker 70 Volume +2200% Growth A device designed to prevent unauthorized access to vehicles by blocking the signal transmitted by car key fobs. These blockers typically use layers of metallic material to prevent the key fob's signal from being transmitted, thereby stopping thieves from amplifying the signal to unlock and start the car. They are particularly useful for vehicle owners looking to protect against relay theft, where criminals capture and amplify the key fob's signal to gain access to the vehicle. Track Topic" [ref=f369e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/key-fob-signal-blocker
+                    - link "Key fob signal blocker 70 Volume +2200% Growth A device designed to prevent unauthorized access to vehicles by blocking the signal transmitted by car key fobs. These blockers typically use layers of metallic material to prevent the key fob's signal from being transmitted, thereby stopping thieves from amplifying the signal to unlock and start the car. They are particularly useful for vehicle owners looking to protect against relay theft, where criminals capture and amplify the key fob's signal to gain access to the vehicle. Track Topic" [ref=f369e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/key-fob-signal-blocker
+                      - generic [ref=f369e405]:
+                        - generic [ref=f369e406]:
+                          - generic [ref=f369e408]: Key fob signal blocker
+                          - generic [ref=f369e411]:
+                            - generic [ref=f369e412]:
+                              - generic [ref=f369e413]: "70"
+                              - generic [ref=f369e414]: Volume
+                            - generic [ref=f369e415]:
+                              - generic [ref=f369e416]: +2200%
+                              - generic [ref=f369e417]: Growth
+                        - generic [ref=f369e421]:
+                          - generic [ref=f369e422]: A device designed to prevent unauthorized access to vehicles by blocking the signal transmitted by car key fobs. These blockers typically use layers of metallic material to prevent the key fob's signal from being transmitted, thereby stopping thieves from amplifying the signal to unlock and start the car. They are particularly useful for vehicle owners looking to protect against relay theft, where criminals capture and amplify the key fob's signal to gain access to the vehicle.
+                          - generic [ref=f369e426]: Track Topic
+                  - link "Ai email security 90 Volume +2000% Growth AI email security leverages artificial intelligence to improve the protection of email systems by identifying and mitigating threats like phishing, business email compromise, and account takeovers. It utilizes machine learning algorithms to analyze communication patterns and detect anomalies, thereby enhancing the ability to block potential security threats before they cause harm. This technology is particularly beneficial for businesses and organizations seeking to safeguard sensitive information and maintain secure communication channels. Track Topic" [ref=f369e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-email-security-Xmg8Hu2t
+                    - link "Ai email security 90 Volume +2000% Growth AI email security leverages artificial intelligence to improve the protection of email systems by identifying and mitigating threats like phishing, business email compromise, and account takeovers. It utilizes machine learning algorithms to analyze communication patterns and detect anomalies, thereby enhancing the ability to block potential security threats before they cause harm. This technology is particularly beneficial for businesses and organizations seeking to safeguard sensitive information and maintain secure communication channels. Track Topic" [ref=f369e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-email-security-Xmg8Hu2t
+                      - generic [ref=f369e430]:
+                        - generic [ref=f369e431]:
+                          - generic [ref=f369e433]: Ai email security
+                          - generic [ref=f369e436]:
+                            - generic [ref=f369e437]:
+                              - generic [ref=f369e438]: "90"
+                              - generic [ref=f369e439]: Volume
+                            - generic [ref=f369e440]:
+                              - generic [ref=f369e441]: +2000%
+                              - generic [ref=f369e442]: Growth
+                        - generic [ref=f369e446]:
+                          - generic [ref=f369e447]: AI email security leverages artificial intelligence to improve the protection of email systems by identifying and mitigating threats like phishing, business email compromise, and account takeovers. It utilizes machine learning algorithms to analyze communication patterns and detect anomalies, thereby enhancing the ability to block potential security threats before they cause harm. This technology is particularly beneficial for businesses and organizations seeking to safeguard sensitive information and maintain secure communication channels.
+                          - generic [ref=f369e451]: Track Topic
+                  - link "Cloud-based monitoring 90 Volume +3900% Growth Cloud-based monitoring involves overseeing, managing, and ensuring the performance, availability, and security of applications, services, and infrastructure hosted in the cloud. It utilizes cloud-based tools and services to collect, analyze, and visualize data from various cloud resources, providing insights into performance, availability, security, and cost management. This type of monitoring is essential for businesses and organizations that rely on cloud infrastructure to ensure optimal operation and resource utilization. Track Topic" [ref=f369e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloud-based-monitoring
+                    - link "Cloud-based monitoring 90 Volume +3900% Growth Cloud-based monitoring involves overseeing, managing, and ensuring the performance, availability, and security of applications, services, and infrastructure hosted in the cloud. It utilizes cloud-based tools and services to collect, analyze, and visualize data from various cloud resources, providing insights into performance, availability, security, and cost management. This type of monitoring is essential for businesses and organizations that rely on cloud infrastructure to ensure optimal operation and resource utilization. Track Topic" [ref=f369e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloud-based-monitoring
+                      - generic [ref=f369e455]:
+                        - generic [ref=f369e456]:
+                          - generic [ref=f369e458]: Cloud-based monitoring
+                          - generic [ref=f369e461]:
+                            - generic [ref=f369e462]:
+                              - generic [ref=f369e463]: "90"
+                              - generic [ref=f369e464]: Volume
+                            - generic [ref=f369e465]:
+                              - generic [ref=f369e466]: +3900%
+                              - generic [ref=f369e467]: Growth
+                        - generic [ref=f369e471]:
+                          - generic [ref=f369e472]: Cloud-based monitoring involves overseeing, managing, and ensuring the performance, availability, and security of applications, services, and infrastructure hosted in the cloud. It utilizes cloud-based tools and services to collect, analyze, and visualize data from various cloud resources, providing insights into performance, availability, security, and cost management. This type of monitoring is essential for businesses and organizations that rely on cloud infrastructure to ensure optimal operation and resource utilization.
+                          - generic [ref=f369e476]: Track Topic
+                  - link "Web3 email 90 Volume +4100% Growth Communication channel that leverages blockchain technology to ensure secure and transparent email exchanges. By recording each email on the blockchain, it guarantees the integrity and authenticity of the communication, enhancing security and trust. This technology is particularly beneficial for individuals and organizations that prioritize data security and privacy in their email communications. Track Topic" [ref=f369e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/web3-email
+                    - link "Web3 email 90 Volume +4100% Growth Communication channel that leverages blockchain technology to ensure secure and transparent email exchanges. By recording each email on the blockchain, it guarantees the integrity and authenticity of the communication, enhancing security and trust. This technology is particularly beneficial for individuals and organizations that prioritize data security and privacy in their email communications. Track Topic" [ref=f369e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/web3-email
+                      - generic [ref=f369e480]:
+                        - generic [ref=f369e481]:
+                          - generic [ref=f369e483]: Web3 email
+                          - generic [ref=f369e486]:
+                            - generic [ref=f369e487]:
+                              - generic [ref=f369e488]: "90"
+                              - generic [ref=f369e489]: Volume
+                            - generic [ref=f369e490]:
+                              - generic [ref=f369e491]: +4100%
+                              - generic [ref=f369e492]: Growth
+                        - generic [ref=f369e496]:
+                          - generic [ref=f369e497]: Communication channel that leverages blockchain technology to ensure secure and transparent email exchanges. By recording each email on the blockchain, it guarantees the integrity and authenticity of the communication, enhancing security and trust. This technology is particularly beneficial for individuals and organizations that prioritize data security and privacy in their email communications.
+                          - generic [ref=f369e501]: Track Topic
+                  - link "Cybersecurity mesh 170 Volume +4500% Growth Modern security approach that involves designing and implementing an IT security infrastructure without focusing on a single, large perimeter around all devices or nodes of an IT network. Instead, it establishes smaller, individual perimeters around each access point, allowing for more flexible, scalable, and reliable security measures, especially in environments with distributed and cloud-based resources. This approach is particularly beneficial for organizations with dynamic and complex IT infrastructures, aiming to enhance security through decentralized and identity-centric controls. Track Topic" [ref=f369e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cybersecurity-mesh
+                    - link "Cybersecurity mesh 170 Volume +4500% Growth Modern security approach that involves designing and implementing an IT security infrastructure without focusing on a single, large perimeter around all devices or nodes of an IT network. Instead, it establishes smaller, individual perimeters around each access point, allowing for more flexible, scalable, and reliable security measures, especially in environments with distributed and cloud-based resources. This approach is particularly beneficial for organizations with dynamic and complex IT infrastructures, aiming to enhance security through decentralized and identity-centric controls. Track Topic" [ref=f369e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cybersecurity-mesh
+                      - generic [ref=f369e505]:
+                        - generic [ref=f369e506]:
+                          - generic [ref=f369e508]: Cybersecurity mesh
+                          - generic [ref=f369e511]:
+                            - generic [ref=f369e512]:
+                              - generic [ref=f369e513]: "170"
+                              - generic [ref=f369e514]: Volume
+                            - generic [ref=f369e515]:
+                              - generic [ref=f369e516]: +4500%
+                              - generic [ref=f369e517]: Growth
+                        - generic [ref=f369e521]:
+                          - generic [ref=f369e522]: Modern security approach that involves designing and implementing an IT security infrastructure without focusing on a single, large perimeter around all devices or nodes of an IT network. Instead, it establishes smaller, individual perimeters around each access point, allowing for more flexible, scalable, and reliable security measures, especially in environments with distributed and cloud-based resources. This approach is particularly beneficial for organizations with dynamic and complex IT infrastructures, aiming to enhance security through decentralized and identity-centric controls.
+                          - generic [ref=f369e526]: Track Topic
+                  - link "Healthcare data interoperability 210 Volume +950% Growth Healthcare data interoperability is the ability of different systems to exchange and use health information. The goal of interoperability is to improve health outcomes by allowing clinicians to access a patient's most important health information. Track Topic" [ref=f369e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/healthcare-data-interoperability
+                    - link "Healthcare data interoperability 210 Volume +950% Growth Healthcare data interoperability is the ability of different systems to exchange and use health information. The goal of interoperability is to improve health outcomes by allowing clinicians to access a patient's most important health information. Track Topic" [ref=f369e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/healthcare-data-interoperability
+                      - generic [ref=f369e530]:
+                        - generic [ref=f369e531]:
+                          - generic [ref=f369e533]: Healthcare data interoperability
+                          - generic [ref=f369e536]:
+                            - generic [ref=f369e537]:
+                              - generic [ref=f369e538]: "210"
+                              - generic [ref=f369e539]: Volume
+                            - generic [ref=f369e540]:
+                              - generic [ref=f369e541]: +950%
+                              - generic [ref=f369e542]: Growth
+                        - generic [ref=f369e546]:
+                          - generic [ref=f369e547]: Healthcare data interoperability is the ability of different systems to exchange and use health information. The goal of interoperability is to improve health outcomes by allowing clinicians to access a patient's most important health information.
+                          - generic [ref=f369e551]: Track Topic
+                  - link "Multi-cloud solution 320 Volume +3000% Growth A multi-cloud solution involves utilizing multiple cloud computing services from different providers within a single architecture. This approach helps organizations avoid vendor lock-in, enhance redundancy, and optimize performance and costs by leveraging the unique strengths of various cloud providers. It is particularly beneficial for enterprises seeking high availability, cost efficiency, and flexibility in their cloud infrastructure. Track Topic" [ref=f369e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/multi-cloud-solution
+                    - link "Multi-cloud solution 320 Volume +3000% Growth A multi-cloud solution involves utilizing multiple cloud computing services from different providers within a single architecture. This approach helps organizations avoid vendor lock-in, enhance redundancy, and optimize performance and costs by leveraging the unique strengths of various cloud providers. It is particularly beneficial for enterprises seeking high availability, cost efficiency, and flexibility in their cloud infrastructure. Track Topic" [ref=f369e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/multi-cloud-solution
+                      - generic [ref=f369e555]:
+                        - generic [ref=f369e556]:
+                          - generic [ref=f369e558]: Multi-cloud solution
+                          - generic [ref=f369e561]:
+                            - generic [ref=f369e562]:
+                              - generic [ref=f369e563]: "320"
+                              - generic [ref=f369e564]: Volume
+                            - generic [ref=f369e565]:
+                              - generic [ref=f369e566]: +3000%
+                              - generic [ref=f369e567]: Growth
+                        - generic [ref=f369e571]:
+                          - generic [ref=f369e572]: A multi-cloud solution involves utilizing multiple cloud computing services from different providers within a single architecture. This approach helps organizations avoid vendor lock-in, enhance redundancy, and optimize performance and costs by leveraging the unique strengths of various cloud providers. It is particularly beneficial for enterprises seeking high availability, cost efficiency, and flexibility in their cloud infrastructure.
+                          - generic [ref=f369e576]: Track Topic
+                  - link "Tempest browser 390 Volume +1900% Growth This web browser is engineered to prioritize speed, security, and privacy, offering users enhanced control over their personal data while online. It differentiates itself by blocking tracking, profiling, fingerprinting, and targeted advertisements, ensuring a seamless and fast browsing experience. The Tempest browser is particularly beneficial for privacy-conscious individuals who seek to protect their online activities from intrusive data collection and targeted marketing. Track Topic" [ref=f369e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tempest-browser-TtAqogzZ
+                    - link "Tempest browser 390 Volume +1900% Growth This web browser is engineered to prioritize speed, security, and privacy, offering users enhanced control over their personal data while online. It differentiates itself by blocking tracking, profiling, fingerprinting, and targeted advertisements, ensuring a seamless and fast browsing experience. The Tempest browser is particularly beneficial for privacy-conscious individuals who seek to protect their online activities from intrusive data collection and targeted marketing. Track Topic" [ref=f369e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tempest-browser-TtAqogzZ
+                      - generic [ref=f369e580]:
+                        - generic [ref=f369e581]:
+                          - generic [ref=f369e583]: Tempest browser
+                          - generic [ref=f369e586]:
+                            - generic [ref=f369e587]:
+                              - generic [ref=f369e588]: "390"
+                              - generic [ref=f369e589]: Volume
+                            - generic [ref=f369e590]:
+                              - generic [ref=f369e591]: +1900%
+                              - generic [ref=f369e592]: Growth
+                        - generic [ref=f369e596]:
+                          - generic [ref=f369e597]: This web browser is engineered to prioritize speed, security, and privacy, offering users enhanced control over their personal data while online. It differentiates itself by blocking tracking, profiling, fingerprinting, and targeted advertisements, ensuring a seamless and fast browsing experience. The Tempest browser is particularly beneficial for privacy-conscious individuals who seek to protect their online activities from intrusive data collection and targeted marketing.
+                          - generic [ref=f369e601]: Track Topic
+                  - link "Transaction monitoring software 390 Volume +767% Growth Technology used by financial institutions and other organizations to monitor and analyze financial transactions in real-time or near real-time. The primary purpose of this software is to detect suspicious activities that may indicate money laundering, fraud, or other financial crimes, often utilizing rule-based alerts, risk scoring, and machine learning to enhance detection accuracy. It is primarily targeted at compliance teams within financial institutions to ensure regulatory compliance and mitigate financial crime risks. Track Topic" [ref=f369e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/transaction-monitoring-software
+                    - link "Transaction monitoring software 390 Volume +767% Growth Technology used by financial institutions and other organizations to monitor and analyze financial transactions in real-time or near real-time. The primary purpose of this software is to detect suspicious activities that may indicate money laundering, fraud, or other financial crimes, often utilizing rule-based alerts, risk scoring, and machine learning to enhance detection accuracy. It is primarily targeted at compliance teams within financial institutions to ensure regulatory compliance and mitigate financial crime risks. Track Topic" [ref=f369e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/transaction-monitoring-software
+                      - generic [ref=f369e605]:
+                        - generic [ref=f369e606]:
+                          - generic [ref=f369e608]: Transaction monitoring software
+                          - generic [ref=f369e611]:
+                            - generic [ref=f369e612]:
+                              - generic [ref=f369e613]: "390"
+                              - generic [ref=f369e614]: Volume
+                            - generic [ref=f369e615]:
+                              - generic [ref=f369e616]: +767%
+                              - generic [ref=f369e617]: Growth
+                        - generic [ref=f369e621]:
+                          - generic [ref=f369e622]: Technology used by financial institutions and other organizations to monitor and analyze financial transactions in real-time or near real-time. The primary purpose of this software is to detect suspicious activities that may indicate money laundering, fraud, or other financial crimes, often utilizing rule-based alerts, risk scoring, and machine learning to enhance detection accuracy. It is primarily targeted at compliance teams within financial institutions to ensure regulatory compliance and mitigate financial crime risks.
+                          - generic [ref=f369e626]: Track Topic
+                  - link "Automated incident response 480 Volume +6400% Growth Automated incident response is a cybersecurity strategy that utilizes advanced technologies like Artificial Intelligence (AI) and Machine Learning (ML) to streamline and expedite the handling of security incidents. By automating repetitive tasks, it enhances the efficiency and effectiveness of incident response, enabling faster detection, analysis, and mitigation of security threats. This approach is particularly beneficial for organizations looking to improve their cybersecurity posture and reduce the time and resources required to manage security incidents. Track Topic" [ref=f369e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/automated-incident-response
+                    - link "Automated incident response 480 Volume +6400% Growth Automated incident response is a cybersecurity strategy that utilizes advanced technologies like Artificial Intelligence (AI) and Machine Learning (ML) to streamline and expedite the handling of security incidents. By automating repetitive tasks, it enhances the efficiency and effectiveness of incident response, enabling faster detection, analysis, and mitigation of security threats. This approach is particularly beneficial for organizations looking to improve their cybersecurity posture and reduce the time and resources required to manage security incidents. Track Topic" [ref=f369e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/automated-incident-response
+                      - generic [ref=f369e630]:
+                        - generic [ref=f369e631]:
+                          - generic [ref=f369e633]: Automated incident response
+                          - generic [ref=f369e636]:
+                            - generic [ref=f369e637]:
+                              - generic [ref=f369e638]: "480"
+                              - generic [ref=f369e639]: Volume
+                            - generic [ref=f369e640]:
+                              - generic [ref=f369e641]: +6400%
+                              - generic [ref=f369e642]: Growth
+                        - generic [ref=f369e646]:
+                          - generic [ref=f369e647]: Automated incident response is a cybersecurity strategy that utilizes advanced technologies like Artificial Intelligence (AI) and Machine Learning (ML) to streamline and expedite the handling of security incidents. By automating repetitive tasks, it enhances the efficiency and effectiveness of incident response, enabling faster detection, analysis, and mitigation of security threats. This approach is particularly beneficial for organizations looking to improve their cybersecurity posture and reduce the time and resources required to manage security incidents.
+                          - generic [ref=f369e651]: Track Topic
+                  - link "Cyber threat hunting 590 Volume +76% Growth Proactive approach to identifying and mitigating cyber threats that have evaded traditional security measures. It involves actively searching through networks, endpoints, and datasets to detect and isolate advanced threats that may not have triggered any alerts, using a combination of automated tools and manual techniques. Cyber threat hunting is essential for organizations aiming to stay ahead of sophisticated attackers and enhance their overall cybersecurity posture. Track Topic" [ref=f369e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cyber-threat-hunting
+                    - link "Cyber threat hunting 590 Volume +76% Growth Proactive approach to identifying and mitigating cyber threats that have evaded traditional security measures. It involves actively searching through networks, endpoints, and datasets to detect and isolate advanced threats that may not have triggered any alerts, using a combination of automated tools and manual techniques. Cyber threat hunting is essential for organizations aiming to stay ahead of sophisticated attackers and enhance their overall cybersecurity posture. Track Topic" [ref=f369e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cyber-threat-hunting
+                      - generic [ref=f369e655]:
+                        - generic [ref=f369e656]:
+                          - generic [ref=f369e658]: Cyber threat hunting
+                          - generic [ref=f369e661]:
+                            - generic [ref=f369e662]:
+                              - generic [ref=f369e663]: "590"
+                              - generic [ref=f369e664]: Volume
+                            - generic [ref=f369e665]:
+                              - generic [ref=f369e666]: +76%
+                              - generic [ref=f369e667]: Growth
+                        - generic [ref=f369e671]:
+                          - generic [ref=f369e672]: Proactive approach to identifying and mitigating cyber threats that have evaded traditional security measures. It involves actively searching through networks, endpoints, and datasets to detect and isolate advanced threats that may not have triggered any alerts, using a combination of automated tools and manual techniques. Cyber threat hunting is essential for organizations aiming to stay ahead of sophisticated attackers and enhance their overall cybersecurity posture.
+                          - generic [ref=f369e676]: Track Topic
+                  - link "Decentralized identifier 590 Volume +2600% Growth A decentralized identifier (DID) is a new type of identifier that enables verifiable, self-sovereign digital identities. DIDs are designed to be decentralized, meaning they do not rely on a central authority or intermediary, and they use cryptographic techniques to ensure the security and integrity of identity data. This technology is particularly beneficial for individuals and organizations seeking greater control over their digital identities and privacy-preserving interactions. Track Topic" [ref=f369e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/decentralized-identifier
+                    - link "Decentralized identifier 590 Volume +2600% Growth A decentralized identifier (DID) is a new type of identifier that enables verifiable, self-sovereign digital identities. DIDs are designed to be decentralized, meaning they do not rely on a central authority or intermediary, and they use cryptographic techniques to ensure the security and integrity of identity data. This technology is particularly beneficial for individuals and organizations seeking greater control over their digital identities and privacy-preserving interactions. Track Topic" [ref=f369e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/decentralized-identifier
+                      - generic [ref=f369e680]:
+                        - generic [ref=f369e681]:
+                          - generic [ref=f369e683]: Decentralized identifier
+                          - generic [ref=f369e686]:
+                            - generic [ref=f369e687]:
+                              - generic [ref=f369e688]: "590"
+                              - generic [ref=f369e689]: Volume
+                            - generic [ref=f369e690]:
+                              - generic [ref=f369e691]: +2600%
+                              - generic [ref=f369e692]: Growth
+                        - generic [ref=f369e696]:
+                          - generic [ref=f369e697]: A decentralized identifier (DID) is a new type of identifier that enables verifiable, self-sovereign digital identities. DIDs are designed to be decentralized, meaning they do not rely on a central authority or intermediary, and they use cryptographic techniques to ensure the security and integrity of identity data. This technology is particularly beneficial for individuals and organizations seeking greater control over their digital identities and privacy-preserving interactions.
+                          - generic [ref=f369e701]: Track Topic
+                  - link "Cyber defamation law 720 Volume +200% Growth Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content. Track Topic" [ref=f369e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cyber-defamation-law
+                    - link "Cyber defamation law 720 Volume +200% Growth Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content. Track Topic" [ref=f369e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cyber-defamation-law
+                      - generic [ref=f369e705]:
+                        - generic [ref=f369e706]:
+                          - generic [ref=f369e708]: Cyber defamation law
+                          - generic [ref=f369e711]:
+                            - generic [ref=f369e712]:
+                              - generic [ref=f369e713]: "720"
+                              - generic [ref=f369e714]: Volume
+                            - generic [ref=f369e715]:
+                              - generic [ref=f369e716]: +200%
+                              - generic [ref=f369e717]: Growth
+                        - generic [ref=f369e721]:
+                          - generic [ref=f369e722]: Legal framework addressing the act of defaming individuals or entities through digital platforms like social media, websites, or other online mediums. It involves making false statements that can harm reputations, leading to potential civil lawsuits where victims seek damages. This law applies to public figures, businesses, and ordinary individuals, with legal consequences including monetary compensation and injunctions to remove defamatory content.
+                          - generic [ref=f369e726]: Track Topic
+                  - link "Advance-fee scam 1K Volume +3000% Growth An advance-fee scam is a type of fraud where the victim is promised a significant sum of money or a valuable item in return for a small upfront payment. The scammer typically disappears or continues to ask for more money under various pretexts once the initial fee is paid, but the promised reward never materializes. This scam targets individuals who are enticed by the prospect of a large financial gain or valuable item. Track Topic" [ref=f369e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/advance-fee-scam
+                    - link "Advance-fee scam 1K Volume +3000% Growth An advance-fee scam is a type of fraud where the victim is promised a significant sum of money or a valuable item in return for a small upfront payment. The scammer typically disappears or continues to ask for more money under various pretexts once the initial fee is paid, but the promised reward never materializes. This scam targets individuals who are enticed by the prospect of a large financial gain or valuable item. Track Topic" [ref=f369e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/advance-fee-scam
+                      - generic [ref=f369e730]:
+                        - generic [ref=f369e731]:
+                          - generic [ref=f369e733]: Advance-fee scam
+                          - generic [ref=f369e736]:
+                            - generic [ref=f369e737]:
+                              - generic [ref=f369e738]: 1K
+                              - generic [ref=f369e739]: Volume
+                            - generic [ref=f369e740]:
+                              - generic [ref=f369e741]: +3000%
+                              - generic [ref=f369e742]: Growth
+                        - generic [ref=f369e746]:
+                          - generic [ref=f369e747]: An advance-fee scam is a type of fraud where the victim is promised a significant sum of money or a valuable item in return for a small upfront payment. The scammer typically disappears or continues to ask for more money under various pretexts once the initial fee is paid, but the promised reward never materializes. This scam targets individuals who are enticed by the prospect of a large financial gain or valuable item.
+                          - generic [ref=f369e751]: Track Topic
+                  - link "ptaas 1K Volume +2700% Growth Service model that combines manual human penetration testing with a modern delivery platform. PTaaS is designed to deploy ongoing penetration testing programs efficiently, offering features like integrations, ease of reporting, and eliminating the need for repeated procurement processes for each test. This service is particularly beneficial for organizations seeking continuous security assessments and streamlined vulnerability management. Track Topic" [ref=f369e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ptaas
+                    - link "ptaas 1K Volume +2700% Growth Service model that combines manual human penetration testing with a modern delivery platform. PTaaS is designed to deploy ongoing penetration testing programs efficiently, offering features like integrations, ease of reporting, and eliminating the need for repeated procurement processes for each test. This service is particularly beneficial for organizations seeking continuous security assessments and streamlined vulnerability management. Track Topic" [ref=f369e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ptaas
+                      - generic [ref=f369e755]:
+                        - generic [ref=f369e756]:
+                          - generic [ref=f369e758]: ptaas
+                          - generic [ref=f369e761]:
+                            - generic [ref=f369e762]:
+                              - generic [ref=f369e763]: 1K
+                              - generic [ref=f369e764]: Volume
+                            - generic [ref=f369e765]:
+                              - generic [ref=f369e766]: +2700%
+                              - generic [ref=f369e767]: Growth
+                        - generic [ref=f369e771]:
+                          - generic [ref=f369e772]: Service model that combines manual human penetration testing with a modern delivery platform. PTaaS is designed to deploy ongoing penetration testing programs efficiently, offering features like integrations, ease of reporting, and eliminating the need for repeated procurement processes for each test. This service is particularly beneficial for organizations seeking continuous security assessments and streamlined vulnerability management.
+                          - generic [ref=f369e776]: Track Topic
+                  - link "Data security posture management 1.3K Volume +3200% Growth This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place. Track Topic" [ref=f369e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-security-posture-management-dpKDtuAT
+                    - link "Data security posture management 1.3K Volume +3200% Growth This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place. Track Topic" [ref=f369e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-security-posture-management-dpKDtuAT
+                      - generic [ref=f369e780]:
+                        - generic [ref=f369e781]:
+                          - generic [ref=f369e783]: Data security posture management
+                          - generic [ref=f369e786]:
+                            - generic [ref=f369e787]:
+                              - generic [ref=f369e788]: 1.3K
+                              - generic [ref=f369e789]: Volume
+                            - generic [ref=f369e790]:
+                              - generic [ref=f369e791]: +3200%
+                              - generic [ref=f369e792]: Growth
+                        - generic [ref=f369e796]:
+                          - generic [ref=f369e797]: This concept involves the ongoing evaluation and enhancement of an organization's data security strategies to ensure they meet industry standards and regulatory requirements. It focuses on identifying and mitigating risks to protect sensitive information and maintain compliance. Data security posture management is particularly beneficial for organizations that handle large volumes of sensitive data and need to ensure robust security measures are in place.
+                          - generic [ref=f369e801]: Track Topic
+                  - link "Identity and Access Management Tools 1.3K Volume +320% Growth Tools designed to manage digital identities and control access to resources within an organization. These tools ensure that the right individuals have appropriate access to technology resources, featuring capabilities such as user provisioning, authentication, authorization, single sign-on, access governance, and audit reporting. Identity and Access Management tools are essential for organizations aiming to maintain security, ensure compliance, and improve operational efficiency. Track Topic" [ref=f369e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/identity-and-access-management-tools
+                    - link "Identity and Access Management Tools 1.3K Volume +320% Growth Tools designed to manage digital identities and control access to resources within an organization. These tools ensure that the right individuals have appropriate access to technology resources, featuring capabilities such as user provisioning, authentication, authorization, single sign-on, access governance, and audit reporting. Identity and Access Management tools are essential for organizations aiming to maintain security, ensure compliance, and improve operational efficiency. Track Topic" [ref=f369e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/identity-and-access-management-tools
+                      - generic [ref=f369e805]:
+                        - generic [ref=f369e806]:
+                          - generic [ref=f369e808]: Identity and Access Management Tools
+                          - generic [ref=f369e811]:
+                            - generic [ref=f369e812]:
+                              - generic [ref=f369e813]: 1.3K
+                              - generic [ref=f369e814]: Volume
+                            - generic [ref=f369e815]:
+                              - generic [ref=f369e816]: +320%
+                              - generic [ref=f369e817]: Growth
+                        - generic [ref=f369e821]:
+                          - generic [ref=f369e822]: Tools designed to manage digital identities and control access to resources within an organization. These tools ensure that the right individuals have appropriate access to technology resources, featuring capabilities such as user provisioning, authentication, authorization, single sign-on, access governance, and audit reporting. Identity and Access Management tools are essential for organizations aiming to maintain security, ensure compliance, and improve operational efficiency.
+                          - generic [ref=f369e826]: Track Topic
+                  - link "Indicator of compromise 1.3K Volume +13% Growth Indicators of Compromise (IOCs) are pieces of forensic data that identify potentially malicious activity on a system or network. They are used by cybersecurity professionals to detect, respond to, and prevent cyber threats, and can include file hashes, IP addresses, domain names, URLs, email addresses, registry keys, file paths, and network artifacts. IOCs are essential for security teams to identify and mitigate threats effectively, benefiting organizations looking to enhance their cybersecurity posture. Track Topic" [ref=f369e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/indicator-of-compromise
+                    - link "Indicator of compromise 1.3K Volume +13% Growth Indicators of Compromise (IOCs) are pieces of forensic data that identify potentially malicious activity on a system or network. They are used by cybersecurity professionals to detect, respond to, and prevent cyber threats, and can include file hashes, IP addresses, domain names, URLs, email addresses, registry keys, file paths, and network artifacts. IOCs are essential for security teams to identify and mitigate threats effectively, benefiting organizations looking to enhance their cybersecurity posture. Track Topic" [ref=f369e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/indicator-of-compromise
+                      - generic [ref=f369e830]:
+                        - generic [ref=f369e831]:
+                          - generic [ref=f369e833]: Indicator of compromise
+                          - generic [ref=f369e836]:
+                            - generic [ref=f369e837]:
+                              - generic [ref=f369e838]: 1.3K
+                              - generic [ref=f369e839]: Volume
+                            - generic [ref=f369e840]:
+                              - generic [ref=f369e841]: +13%
+                              - generic [ref=f369e842]: Growth
+                        - generic [ref=f369e846]:
+                          - generic [ref=f369e847]: Indicators of Compromise (IOCs) are pieces of forensic data that identify potentially malicious activity on a system or network. They are used by cybersecurity professionals to detect, respond to, and prevent cyber threats, and can include file hashes, IP addresses, domain names, URLs, email addresses, registry keys, file paths, and network artifacts. IOCs are essential for security teams to identify and mitigate threats effectively, benefiting organizations looking to enhance their cybersecurity posture.
+                          - generic [ref=f369e851]: Track Topic
+                  - link "Self-sovereign identity 1.3K Volume +540% Growth Digital identity management model where individuals or organizations have sole ownership and control over their digital identities. It emphasizes user control and consent, decentralization, interoperability, portability, and enhanced security and privacy, often utilizing technologies like blockchain, cryptographic keys, and digital wallets to enable secure and verifiable identity credentials. This model primarily benefits individuals and organizations seeking enhanced privacy, security, and control over their digital identities. Track Topic" [ref=f369e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/self-sovereign-identity
+                    - link "Self-sovereign identity 1.3K Volume +540% Growth Digital identity management model where individuals or organizations have sole ownership and control over their digital identities. It emphasizes user control and consent, decentralization, interoperability, portability, and enhanced security and privacy, often utilizing technologies like blockchain, cryptographic keys, and digital wallets to enable secure and verifiable identity credentials. This model primarily benefits individuals and organizations seeking enhanced privacy, security, and control over their digital identities. Track Topic" [ref=f369e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/self-sovereign-identity
+                      - generic [ref=f369e855]:
+                        - generic [ref=f369e856]:
+                          - generic [ref=f369e858]: Self-sovereign identity
+                          - generic [ref=f369e861]:
+                            - generic [ref=f369e862]:
+                              - generic [ref=f369e863]: 1.3K
+                              - generic [ref=f369e864]: Volume
+                            - generic [ref=f369e865]:
+                              - generic [ref=f369e866]: +540%
+                              - generic [ref=f369e867]: Growth
+                        - generic [ref=f369e871]:
+                          - generic [ref=f369e872]: Digital identity management model where individuals or organizations have sole ownership and control over their digital identities. It emphasizes user control and consent, decentralization, interoperability, portability, and enhanced security and privacy, often utilizing technologies like blockchain, cryptographic keys, and digital wallets to enable secure and verifiable identity credentials. This model primarily benefits individuals and organizations seeking enhanced privacy, security, and control over their digital identities.
+                          - generic [ref=f369e876]: Track Topic
+                  - link "pcileech 1.3K Volume +156% Growth Tool used for Direct Memory Access (DMA) attacks, allowing an attacker to read and write to the memory of a target system by exploiting the DMA capabilities of certain hardware interfaces, such as PCI Express (PCIe). PCILeech can be used for various purposes, including memory forensics, security research, and potentially malicious activities like bypassing operating system security mechanisms. It is primarily utilized by security researchers and professionals who require deep access to system memory for analysis or testing purposes. Track Topic" [ref=f369e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pcileech
+                    - link "pcileech 1.3K Volume +156% Growth Tool used for Direct Memory Access (DMA) attacks, allowing an attacker to read and write to the memory of a target system by exploiting the DMA capabilities of certain hardware interfaces, such as PCI Express (PCIe). PCILeech can be used for various purposes, including memory forensics, security research, and potentially malicious activities like bypassing operating system security mechanisms. It is primarily utilized by security researchers and professionals who require deep access to system memory for analysis or testing purposes. Track Topic" [ref=f369e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pcileech
+                      - generic [ref=f369e880]:
+                        - generic [ref=f369e881]:
+                          - generic [ref=f369e883]: pcileech
+                          - generic [ref=f369e886]:
+                            - generic [ref=f369e887]:
+                              - generic [ref=f369e888]: 1.3K
+                              - generic [ref=f369e889]: Volume
+                            - generic [ref=f369e890]:
+                              - generic [ref=f369e891]: +156%
+                              - generic [ref=f369e892]: Growth
+                        - generic [ref=f369e896]:
+                          - generic [ref=f369e897]: Tool used for Direct Memory Access (DMA) attacks, allowing an attacker to read and write to the memory of a target system by exploiting the DMA capabilities of certain hardware interfaces, such as PCI Express (PCIe). PCILeech can be used for various purposes, including memory forensics, security research, and potentially malicious activities like bypassing operating system security mechanisms. It is primarily utilized by security researchers and professionals who require deep access to system memory for analysis or testing purposes.
+                          - generic [ref=f369e901]: Track Topic
+                  - link "Ai penetration testing 1.6K Volume +3300% Growth AI penetration testing involves emulating an adversary's interaction with AI modules deployed on an organization's attack surface. This process includes mimicking the carefully crafted prompts an attacker would send, analyzing the technology stacks surrounding the AI, and exploring for any potential points of entry to uncover common application security flaws and vulnerabilities. It is particularly valuable for organizations deploying AI technologies who seek to enhance their security posture and protect against potential cyber threats. Track Topic" [ref=f369e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-penetration-testing
+                    - link "Ai penetration testing 1.6K Volume +3300% Growth AI penetration testing involves emulating an adversary's interaction with AI modules deployed on an organization's attack surface. This process includes mimicking the carefully crafted prompts an attacker would send, analyzing the technology stacks surrounding the AI, and exploring for any potential points of entry to uncover common application security flaws and vulnerabilities. It is particularly valuable for organizations deploying AI technologies who seek to enhance their security posture and protect against potential cyber threats. Track Topic" [ref=f369e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-penetration-testing
+                      - generic [ref=f369e905]:
+                        - generic [ref=f369e906]:
+                          - generic [ref=f369e908]: Ai penetration testing
+                          - generic [ref=f369e911]:
+                            - generic [ref=f369e912]:
+                              - generic [ref=f369e913]: 1.6K
+                              - generic [ref=f369e914]: Volume
+                            - generic [ref=f369e915]:
+                              - generic [ref=f369e916]: +3300%
+                              - generic [ref=f369e917]: Growth
+                        - generic [ref=f369e921]:
+                          - generic [ref=f369e922]: AI penetration testing involves emulating an adversary's interaction with AI modules deployed on an organization's attack surface. This process includes mimicking the carefully crafted prompts an attacker would send, analyzing the technology stacks surrounding the AI, and exploring for any potential points of entry to uncover common application security flaws and vulnerabilities. It is particularly valuable for organizations deploying AI technologies who seek to enhance their security posture and protect against potential cyber threats.
+                          - generic [ref=f369e926]: Track Topic
+                  - link "Networking as a service 1.6K Volume +39% Growth Cloud-based networking solution that allows businesses to access network resources on-demand without the need to own or maintain physical network infrastructure. It operates on a subscription model, enabling organizations to scale their network capabilities as needed, providing flexibility and cost-efficiency. Networking as a Service is particularly beneficial for businesses looking to reduce capital expenditures and improve network management efficiency. Track Topic" [ref=f369e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/networking-as-a-service
+                    - link "Networking as a service 1.6K Volume +39% Growth Cloud-based networking solution that allows businesses to access network resources on-demand without the need to own or maintain physical network infrastructure. It operates on a subscription model, enabling organizations to scale their network capabilities as needed, providing flexibility and cost-efficiency. Networking as a Service is particularly beneficial for businesses looking to reduce capital expenditures and improve network management efficiency. Track Topic" [ref=f369e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/networking-as-a-service
+                      - generic [ref=f369e930]:
+                        - generic [ref=f369e931]:
+                          - generic [ref=f369e933]: Networking as a service
+                          - generic [ref=f369e936]:
+                            - generic [ref=f369e937]:
+                              - generic [ref=f369e938]: 1.6K
+                              - generic [ref=f369e939]: Volume
+                            - generic [ref=f369e940]:
+                              - generic [ref=f369e941]: +39%
+                              - generic [ref=f369e942]: Growth
+                        - generic [ref=f369e946]:
+                          - generic [ref=f369e947]: Cloud-based networking solution that allows businesses to access network resources on-demand without the need to own or maintain physical network infrastructure. It operates on a subscription model, enabling organizations to scale their network capabilities as needed, providing flexibility and cost-efficiency. Networking as a Service is particularly beneficial for businesses looking to reduce capital expenditures and improve network management efficiency.
+                          - generic [ref=f369e951]: Track Topic
+                  - link "Data clean rooms 1.9K Volume +4900% Growth Secure environments where organizations can analyze and process data without exposing sensitive information. They provide tools and infrastructure for advanced data analysis while ensuring data privacy and security, allowing analysts to explore correlations, identify patterns, and extract valuable insights without the risk of data breaches. These environments are particularly useful for industries handling sensitive data, such as finance, healthcare, and marketing, enabling collaborative data analysis with strict privacy controls. Track Topic" [ref=f369e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-clean-rooms
+                    - link "Data clean rooms 1.9K Volume +4900% Growth Secure environments where organizations can analyze and process data without exposing sensitive information. They provide tools and infrastructure for advanced data analysis while ensuring data privacy and security, allowing analysts to explore correlations, identify patterns, and extract valuable insights without the risk of data breaches. These environments are particularly useful for industries handling sensitive data, such as finance, healthcare, and marketing, enabling collaborative data analysis with strict privacy controls. Track Topic" [ref=f369e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-clean-rooms
+                      - generic [ref=f369e955]:
+                        - generic [ref=f369e956]:
+                          - generic [ref=f369e958]: Data clean rooms
+                          - generic [ref=f369e961]:
+                            - generic [ref=f369e962]:
+                              - generic [ref=f369e963]: 1.9K
+                              - generic [ref=f369e964]: Volume
+                            - generic [ref=f369e965]:
+                              - generic [ref=f369e966]: +4900%
+                              - generic [ref=f369e967]: Growth
+                        - generic [ref=f369e971]:
+                          - generic [ref=f369e972]: Secure environments where organizations can analyze and process data without exposing sensitive information. They provide tools and infrastructure for advanced data analysis while ensuring data privacy and security, allowing analysts to explore correlations, identify patterns, and extract valuable insights without the risk of data breaches. These environments are particularly useful for industries handling sensitive data, such as finance, healthcare, and marketing, enabling collaborative data analysis with strict privacy controls.
+                          - generic [ref=f369e976]: Track Topic
+                  - link "kubescape 1.9K Volume +6400% Growth Open-source Kubernetes security tool that scans clusters for misconfigurations and vulnerabilities, providing detailed reports and supporting multiple compliance frameworks. It helps ensure Kubernetes deployments adhere to best practices and security standards, differentiating itself by offering comprehensive security assessments and actionable insights. Kubescape is primarily targeted at DevOps teams, security professionals, and organizations using Kubernetes who seek to enhance the security and compliance of their containerized environments. Track Topic" [ref=f369e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kubescape
+                    - link "kubescape 1.9K Volume +6400% Growth Open-source Kubernetes security tool that scans clusters for misconfigurations and vulnerabilities, providing detailed reports and supporting multiple compliance frameworks. It helps ensure Kubernetes deployments adhere to best practices and security standards, differentiating itself by offering comprehensive security assessments and actionable insights. Kubescape is primarily targeted at DevOps teams, security professionals, and organizations using Kubernetes who seek to enhance the security and compliance of their containerized environments. Track Topic" [ref=f369e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kubescape
+                      - generic [ref=f369e980]:
+                        - generic [ref=f369e981]:
+                          - generic [ref=f369e983]: kubescape
+                          - generic [ref=f369e986]:
+                            - generic [ref=f369e987]:
+                              - generic [ref=f369e988]: 1.9K
+                              - generic [ref=f369e989]: Volume
+                            - generic [ref=f369e990]:
+                              - generic [ref=f369e991]: +6400%
+                              - generic [ref=f369e992]: Growth
+                        - generic [ref=f369e996]:
+                          - generic [ref=f369e997]: Open-source Kubernetes security tool that scans clusters for misconfigurations and vulnerabilities, providing detailed reports and supporting multiple compliance frameworks. It helps ensure Kubernetes deployments adhere to best practices and security standards, differentiating itself by offering comprehensive security assessments and actionable insights. Kubescape is primarily targeted at DevOps teams, security professionals, and organizations using Kubernetes who seek to enhance the security and compliance of their containerized environments.
+                          - generic [ref=f369e1001]: Track Topic
+                - generic [ref=f369e1003]:
+                  - generic [ref=f369e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f369e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f369e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f369e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f369e1008]
+              - contentinfo [ref=f369e1010]:
+                - paragraph [ref=f369e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f368e39]:
+          - list "유용한 링크" [ref=f368e41]:
+            - listitem [ref=f368e42]:
+              - link "쿠키 설정" [ref=f368e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f368e44]:
+              - link "법률 정보" [ref=f368e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f368e46]:
+              - link "문의하기" [ref=f368e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f368e48] [cursor=pointer]
+        - contentinfo [ref=f368e53]:
+          - generic [ref=f368e54]:
+            - generic [ref=f368e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f368e56]
+              - paragraph [ref=f368e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f368e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f368e59]:
+              - generic [ref=f368e60]:
+                - paragraph [ref=f368e61]: Semrush
+                - list [ref=f368e62]:
+                  - listitem [ref=f368e63]:
+                    - link "Semrush One" [ref=f368e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f368e65]:
+                    - link "기능" [ref=f368e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f368e67]:
+                    - link "가격" [ref=f368e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f368e69]:
+                    - link "Semrush 비교" [ref=f368e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f368e71]:
+                    - link "성공사례" [ref=f368e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f368e73]:
+                    - link "통계 자료 및 수치" [ref=f368e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f368e75]:
+                    - link "제휴 프로그램" [ref=f368e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f368e77]:
+                - paragraph [ref=f368e78]: 추가 도구
+                - list [ref=f368e79]:
+                  - listitem [ref=f368e80]:
+                    - link "엔터프라이즈 SEO" [ref=f368e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f368e82]:
+                    - link "엔터프라이즈 AIO" [ref=f368e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f368e84]:
+                    - link "엔터프라이즈 SI" [ref=f368e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f368e86]:
+                    - link "Insights24" [ref=f368e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f368e88]:
+                    - link "Mfour" [ref=f368e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f368e90]:
+                    - link "App Center" [ref=f368e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f368e92]:
+                    - link "상위 웹사이트" [ref=f368e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f368e94]:
+                    - link "무료 도구" [ref=f368e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f368e96]:
+                    - link "Sensor" [ref=f368e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f368e98]:
+                - paragraph [ref=f368e99]: 회사
+                - list [ref=f368e100]:
+                  - listitem [ref=f368e101]:
+                    - link "회사 정보" [ref=f368e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f368e103]:
+                    - link "뉴스" [ref=f368e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f368e105]:
+                    - link "지원 가능 직무" [ref=f368e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f368e107]:
+                    - link "파트너" [ref=f368e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f368e109]:
+                    - link "Semrush Select" [ref=f368e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f368e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f368e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f368e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f368e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f368e115]:
+                    - link "문의하기" [ref=f368e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f368e117]:
+                - generic [ref=f368e118]:
+                  - paragraph [ref=f368e119]: 지원
+                  - list [ref=f368e120]:
+                    - listitem [ref=f368e121]:
+                      - link "지식 베이스" [ref=f368e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f368e123]:
+                      - link "아카데미" [ref=f368e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f368e125]:
+                      - link "Semrush API" [ref=f368e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f368e127]:
+                  - paragraph [ref=f368e128]: 업계 뉴스
+                  - list [ref=f368e129]:
+                    - listitem [ref=f368e130]:
+                      - link "Semrush 블로그" [ref=f368e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f368e132]:
+                      - link "웨비나" [ref=f368e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f368e134]:
+                      - link "앰배서더 프로그램" [ref=f368e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f368e136]:
+              - list [ref=f368e137]:
+                - listitem [ref=f368e138]:
+                  - link "Semrush linkedin" [ref=f368e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f368e140]:
+                  - link "Semrush instagram" [ref=f368e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f368e142]:
+                  - link "Semrush tiktok" [ref=f368e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f368e144]:
+                  - link "Semrush youtube" [ref=f368e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f368e146]:
+                  - link "Semrush facebook" [ref=f368e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f368e148]:
+                  - link "Semrush twitter" [ref=f368e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f368e150]:
+                - link "Adobe" [ref=f368e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f368e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f368e154]:
+              - listitem [ref=f368e155]:
+                - link "개인정보처리방침" [ref=f368e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f368e157]:
+                - link "서비스 약관" [ref=f368e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f368e159]:
+                - link "쿠키 설정" [ref=f368e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f368e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f368e164]:
+    
+  - button "Open Intercom Messenger" [ref=f368e165] [cursor=pointer]:
+    - img [ref=f368e167]
+    - generic:
+      - img

@@ -1,0 +1,490 @@
+- generic [ref=f1423e1]:
+  - generic [ref=f1423e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1423e4]
+    - generic [ref=f1423e5]:
+      - main [ref=f1423e6]:
+        - generic [ref=f1423e8]:
+          - generic [ref=f1423e10]:
+            - generic [ref=f1423e11]:
+              - link "Go to Semrush home" [ref=f1423e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1423e13]
+              - navigation [ref=f1423e15]:
+                - link "My apps" [ref=f1423e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1423e18]: My apps
+                - link "Store" [ref=f1423e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1423e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1423e22]:
+              - link "Exploding Topics" [ref=f1423e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1423e25]: Exploding Topics
+            - generic [ref=f1423e26]:
+              - link "User manual" [ref=f1423e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1423e28]:
+                  - img
+                  - generic [ref=f1423e29]: User manual
+              - button "Send feedback" [ref=f1423e30] [cursor=pointer]:
+                - generic [ref=f1423e31]:
+                  - img
+                  - generic [ref=f1423e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1423e33] [cursor=pointer]:
+                - img [ref=f1423e35]
+          - iframe [active] [ref=f1423e38]:
+            - generic [ref=f1424e81]:
+              - generic [ref=f1424e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1424e83]:
+                  - link [ref=f1424e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1424e85]
+                  - link "Dashboard" [ref=f1424e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1424e105]
+                    - generic [ref=f1424e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1424e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1424e112]
+                    - generic [ref=f1424e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1424e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1424e123]
+                    - generic [ref=f1424e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1424e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1424e131]
+                    - generic [ref=f1424e135]: TikTok Insights
+                    - generic [ref=f1424e136]: BETA
+                  - link "Trend Analysis" [ref=f1424e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1424e139]
+                    - generic [ref=f1424e143]: Trend Analysis
+                    - img [ref=f1424e144]
+                  - link "Trending Startups" [ref=f1424e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1424e148]
+                    - generic [ref=f1424e151]: Trending Startups
+                  - link "Trending Products" [ref=f1424e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1424e154]
+                    - generic [ref=f1424e161]: Trending Products
+                  - link "Meta Trends" [ref=f1424e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1424e164]
+                    - generic [ref=f1424e168]: Meta Trends
+                  - link "Reports Library" [ref=f1424e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1424e171]
+                    - generic [ref=f1424e178]: Reports Library
+                  - link "API Access" [ref=f1424e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1424e181]
+                    - generic [ref=f1424e185]: API Access
+              - generic [ref=f1424e251]:
+                - generic [ref=f1424e187]:
+                  - generic [ref=f1424e188]: Trend Analysis
+                  - generic [ref=f1424e190]:
+                    - generic [ref=f1424e191] [cursor=pointer]:
+                      - img [ref=f1424e192]
+                      - button "Healthcare AI" [ref=f1424e250]:
+                        - textbox "Search for any topic" [ref=f1424e196]: Healthcare AI
+                    - generic [ref=f1424e197]:
+                      - button "Worldwide" [ref=f1424e199] [cursor=pointer]:
+                        - generic [ref=f1424e200]:
+                          - img [ref=f1424e201]
+                          - generic [ref=f1424e204]: Worldwide
+                        - img [ref=f1424e206]
+                      - generic [ref=f1424e207]: Search
+                  - generic [ref=f1424e273]:
+                    - generic [ref=f1424e274]: 494/500
+                    - paragraph [ref=f1424e275]: Analyses remaining
+                    - paragraph [ref=f1424e276]: Refreshes in 28 days
+                - generic [ref=f1424e253]:
+                  - generic [ref=f1424e277]:
+                    - link "Healthcare AI 5 years 4.4K Volume +4100% Growth Healthcare AI refers to the application of artificial intelligence technologies in the healthcare sector to enhance various functions such as diagnostics, treatment planning, and patient management. In 2023, large health systems have adopted AI for marketing, telehealth, and emergency medicine, showcasing its broad utility in improving efficiency and patient care. The primary beneficiaries of Healthcare AI are healthcare providers and patients, as it aims to streamline operations and enhance the quality of medical services. exploding Track Topic" [ref=f1424e281] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/healthcare-ai
+                      - generic [ref=f1424e282]:
+                        - generic [ref=f1424e283]:
+                          - generic [ref=f1424e285]: Healthcare AI
+                          - generic [ref=f1424e286]:
+                            - button "5 years" [ref=f1424e289]:
+                              - generic [ref=f1424e290]: 5 years
+                              - img [ref=f1424e291]
+                            - generic [ref=f1424e294]:
+                              - generic [ref=f1424e295]:
+                                - generic [ref=f1424e296]: 4.4K
+                                - generic [ref=f1424e297]: Volume
+                              - generic [ref=f1424e298]:
+                                - generic [ref=f1424e299]: +4100%
+                                - generic [ref=f1424e300]: Growth
+                        - generic [ref=f1424e304]:
+                          - generic [ref=f1424e305]: Healthcare AI refers to the application of artificial intelligence technologies in the healthcare sector to enhance various functions such as diagnostics, treatment planning, and patient management. In 2023, large health systems have adopted AI for marketing, telehealth, and emergency medicine, showcasing its broad utility in improving efficiency and patient care. The primary beneficiaries of Healthcare AI are healthcare providers and patients, as it aims to streamline operations and enhance the quality of medical services.
+                          - generic [ref=f1424e306]:
+                            - generic [ref=f1424e310]: exploding
+                            - generic [ref=f1424e313]: Track Topic
+                    - generic [ref=f1424e315]:
+                      - generic [ref=f1424e316]:
+                        - text: Channel Breakdown
+                        - img [ref=f1424e317]
+                      - generic [ref=f1424e320]:
+                        - img [ref=f1424e323]
+                        - img [ref=f1424e331]
+                        - img [ref=f1424e338]
+                        - img [ref=f1424e345]
+                        - img [ref=f1424e353]
+                        - img [ref=f1424e361]
+                        - img [ref=f1424e368]
+                        - img [ref=f1424e376]
+                  - generic [ref=f1424e382]:
+                    - generic [ref=f1424e383]:
+                      - generic [ref=f1424e384]:
+                        - img [ref=f1424e385]
+                        - generic [ref=f1424e390]: Related Trends
+                      - button "Export Related Trends Data" [ref=f1424e392] [cursor=pointer]:
+                        - img [ref=f1424e393]
+                        - text: Export Related Trends Data
+                    - generic [ref=f1424e396]:
+                      - table [ref=f1424e397]:
+                        - rowgroup [ref=f1424e398]:
+                          - row "Topic Growth (1 Year) Volume (1 Month) Track" [ref=f1424e399]:
+                            - columnheader "Topic" [ref=f1424e400]:
+                              - generic [ref=f1424e401]:
+                                - text: Topic
+                                - img [ref=f1424e404]
+                            - columnheader "Growth (1 Year)" [ref=f1424e406]:
+                              - generic [ref=f1424e408]:
+                                - generic [ref=f1424e411] [cursor=pointer]: Growth (1 Year)
+                                - img [ref=f1424e415]
+                                - button [ref=f1424e419] [cursor=pointer]:
+                                  - img [ref=f1424e421]
+                            - columnheader "Volume (1 Month)" [ref=f1424e422]:
+                              - generic [ref=f1424e424]:
+                                - generic [ref=f1424e427] [cursor=pointer]: Volume (1 Month)
+                                - img [ref=f1424e431]
+                                - button [ref=f1424e435] [cursor=pointer]:
+                                  - img [ref=f1424e437]
+                            - columnheader "Track" [ref=f1424e438]:
+                              - generic [ref=f1424e439]: Track
+                        - rowgroup [ref=f1424e440]:
+                          - row "healthcare ai agent +23% 480 Track Topic" [ref=f1424e441]:
+                            - cell "healthcare ai agent" [ref=f1424e442]:
+                              - generic [ref=f1424e443]: healthcare ai agent
+                            - cell "+23%" [ref=f1424e444]:
+                              - paragraph [ref=f1424e446]: +23%
+                            - cell "480" [ref=f1424e449]:
+                              - generic [ref=f1424e450]: "480"
+                            - cell "Track Topic" [ref=f1424e451]:
+                              - generic [ref=f1424e454] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e455]
+                          - row "healthcare ai jobs +48% 1.3K Track Topic" [ref=f1424e457]:
+                            - cell "healthcare ai jobs" [ref=f1424e458]:
+                              - generic [ref=f1424e459]: healthcare ai jobs
+                            - cell "+48%" [ref=f1424e460]:
+                              - paragraph [ref=f1424e462]: +48%
+                            - cell "1.3K" [ref=f1424e465]:
+                              - generic [ref=f1424e466]: 1.3K
+                            - cell "Track Topic" [ref=f1424e467]:
+                              - generic [ref=f1424e470] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e471]
+                          - row "healthcare ai course +22% 390 Track Topic" [ref=f1424e473]:
+                            - cell "healthcare ai course" [ref=f1424e474]:
+                              - generic [ref=f1424e475]: healthcare ai course
+                            - cell "+22%" [ref=f1424e476]:
+                              - paragraph [ref=f1424e478]: +22%
+                            - cell "390" [ref=f1424e481]:
+                              - generic [ref=f1424e482]: "390"
+                            - cell "Track Topic" [ref=f1424e483]:
+                              - generic [ref=f1424e486] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e487]
+                          - row "healthcare ai podcast +900% 10 Track Topic" [ref=f1424e489]:
+                            - cell "healthcare ai podcast" [ref=f1424e490]:
+                              - generic [ref=f1424e491]: healthcare ai podcast
+                            - cell "+900%" [ref=f1424e492]:
+                              - paragraph [ref=f1424e494]: +900%
+                            - cell "10" [ref=f1424e497]:
+                              - generic [ref=f1424e498]: "10"
+                            - cell "Track Topic" [ref=f1424e499]:
+                              - generic [ref=f1424e502] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e503]
+                          - row "healthcare ai engineer +125% 90 Track Topic" [ref=f1424e505]:
+                            - cell "healthcare ai engineer" [ref=f1424e506]:
+                              - generic [ref=f1424e507]: healthcare ai engineer
+                            - cell "+125%" [ref=f1424e508]:
+                              - paragraph [ref=f1424e510]: +125%
+                            - cell "90" [ref=f1424e513]:
+                              - generic [ref=f1424e514]: "90"
+                            - cell "Track Topic" [ref=f1424e515]:
+                              - generic [ref=f1424e518] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e519]
+                          - row "healthcare ai courses +22% 390 Track Topic" [ref=f1424e521]:
+                            - cell "healthcare ai courses" [ref=f1424e522]:
+                              - generic [ref=f1424e523]: healthcare ai courses
+                            - cell "+22%" [ref=f1424e524]:
+                              - paragraph [ref=f1424e526]: +22%
+                            - cell "390" [ref=f1424e529]:
+                              - generic [ref=f1424e530]: "390"
+                            - cell "Track Topic" [ref=f1424e531]:
+                              - generic [ref=f1424e534] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e535]
+                          - row "healthcare ai certification +24% 210 Track Topic" [ref=f1424e537]:
+                            - cell "healthcare ai certification" [ref=f1424e538]:
+                              - generic [ref=f1424e539]: healthcare ai certification
+                            - cell "+24%" [ref=f1424e540]:
+                              - paragraph [ref=f1424e542]: +24%
+                            - cell "210" [ref=f1424e545]:
+                              - generic [ref=f1424e546]: "210"
+                            - cell "Track Topic" [ref=f1424e547]:
+                              - generic [ref=f1424e550] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e551]
+                          - row "healthcare ai agents +23% 480 Track Topic" [ref=f1424e553]:
+                            - cell "healthcare ai agents" [ref=f1424e554]:
+                              - generic [ref=f1424e555]: healthcare ai agents
+                            - cell "+23%" [ref=f1424e556]:
+                              - paragraph [ref=f1424e558]: +23%
+                            - cell "480" [ref=f1424e561]:
+                              - generic [ref=f1424e562]: "480"
+                            - cell "Track Topic" [ref=f1424e563]:
+                              - generic [ref=f1424e566] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e567]
+                          - row "healthcare ai news +136% 260 Track Topic" [ref=f1424e569]:
+                            - cell "healthcare ai news" [ref=f1424e570]:
+                              - generic [ref=f1424e571]: healthcare ai news
+                            - cell "+136%" [ref=f1424e572]:
+                              - paragraph [ref=f1424e574]: +136%
+                            - cell "260" [ref=f1424e577]:
+                              - generic [ref=f1424e578]: "260"
+                            - cell "Track Topic" [ref=f1424e579]:
+                              - generic [ref=f1424e582] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e583]
+                          - row "healthcare ai jobs remote +89% 170 Track Topic" [ref=f1424e585]:
+                            - cell "healthcare ai jobs remote" [ref=f1424e586]:
+                              - generic [ref=f1424e587]: healthcare ai jobs remote
+                            - cell "+89%" [ref=f1424e588]:
+                              - paragraph [ref=f1424e590]: +89%
+                            - cell "170" [ref=f1424e593]:
+                              - generic [ref=f1424e594]: "170"
+                            - cell "Track Topic" [ref=f1424e595]:
+                              - generic [ref=f1424e598] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e599]
+                          - row "ai healthcare chatbot using python +900% 10 Track Topic" [ref=f1424e601]:
+                            - cell "ai healthcare chatbot using python" [ref=f1424e602]:
+                              - generic [ref=f1424e603]: ai healthcare chatbot using python
+                            - cell "+900%" [ref=f1424e604]:
+                              - paragraph [ref=f1424e606]: +900%
+                            - cell "10" [ref=f1424e609]:
+                              - generic [ref=f1424e610]: "10"
+                            - cell "Track Topic" [ref=f1424e611]:
+                              - generic [ref=f1424e614] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e615]
+                          - row "health ai +83% 9.9K Track Topic" [ref=f1424e617]:
+                            - cell "health ai" [ref=f1424e618]:
+                              - generic [ref=f1424e619]: health ai
+                            - cell "+83%" [ref=f1424e620]:
+                              - paragraph [ref=f1424e622]: +83%
+                            - cell "9.9K" [ref=f1424e625]:
+                              - generic [ref=f1424e626]: 9.9K
+                            - cell "Track Topic" [ref=f1424e627]:
+                              - generic [ref=f1424e630] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e631]
+                          - row "ai healthcare builder +900% 10 Track Topic" [ref=f1424e633]:
+                            - cell "ai healthcare builder" [ref=f1424e634]:
+                              - generic [ref=f1424e635]: ai healthcare builder
+                            - cell "+900%" [ref=f1424e636]:
+                              - paragraph [ref=f1424e638]: +900%
+                            - cell "10" [ref=f1424e641]:
+                              - generic [ref=f1424e642]: "10"
+                            - cell "Track Topic" [ref=f1424e643]:
+                              - generic [ref=f1424e646] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1424e647]
+                      - generic [ref=f1424e649]:
+                        - generic [ref=f1424e650]: Page 1 of 8
+                        - generic [ref=f1424e651] [cursor=pointer]:
+                          - generic [ref=f1424e652]: Next
+                          - img [ref=f1424e653]
+              - contentinfo [ref=f1424e213]:
+                - paragraph [ref=f1424e214]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1423e39]:
+          - list "유용한 링크" [ref=f1423e41]:
+            - listitem [ref=f1423e42]:
+              - link "쿠키 설정" [ref=f1423e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1423e44]:
+              - link "법률 정보" [ref=f1423e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1423e46]:
+              - link "문의하기" [ref=f1423e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1423e48] [cursor=pointer]
+        - contentinfo [ref=f1423e53]:
+          - generic [ref=f1423e54]:
+            - generic [ref=f1423e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1423e56]
+              - paragraph [ref=f1423e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1423e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1423e59]:
+              - generic [ref=f1423e60]:
+                - paragraph [ref=f1423e61]: Semrush
+                - list [ref=f1423e62]:
+                  - listitem [ref=f1423e63]:
+                    - link "Semrush One" [ref=f1423e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1423e65]:
+                    - link "기능" [ref=f1423e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1423e67]:
+                    - link "가격" [ref=f1423e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1423e69]:
+                    - link "Semrush 비교" [ref=f1423e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1423e71]:
+                    - link "성공사례" [ref=f1423e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1423e73]:
+                    - link "통계 자료 및 수치" [ref=f1423e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1423e75]:
+                    - link "제휴 프로그램" [ref=f1423e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1423e77]:
+                - paragraph [ref=f1423e78]: 추가 도구
+                - list [ref=f1423e79]:
+                  - listitem [ref=f1423e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1423e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1423e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1423e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1423e84]:
+                    - link "엔터프라이즈 SI" [ref=f1423e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1423e86]:
+                    - link "Insights24" [ref=f1423e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1423e88]:
+                    - link "Mfour" [ref=f1423e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1423e90]:
+                    - link "App Center" [ref=f1423e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1423e92]:
+                    - link "상위 웹사이트" [ref=f1423e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1423e94]:
+                    - link "무료 도구" [ref=f1423e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1423e96]:
+                    - link "Sensor" [ref=f1423e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1423e98]:
+                - paragraph [ref=f1423e99]: 회사
+                - list [ref=f1423e100]:
+                  - listitem [ref=f1423e101]:
+                    - link "회사 정보" [ref=f1423e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1423e103]:
+                    - link "뉴스" [ref=f1423e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1423e105]:
+                    - link "지원 가능 직무" [ref=f1423e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1423e107]:
+                    - link "파트너" [ref=f1423e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1423e109]:
+                    - link "Semrush Select" [ref=f1423e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1423e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1423e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1423e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1423e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1423e115]:
+                    - link "문의하기" [ref=f1423e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1423e117]:
+                - generic [ref=f1423e118]:
+                  - paragraph [ref=f1423e119]: 지원
+                  - list [ref=f1423e120]:
+                    - listitem [ref=f1423e121]:
+                      - link "지식 베이스" [ref=f1423e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1423e123]:
+                      - link "아카데미" [ref=f1423e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1423e125]:
+                      - link "Semrush API" [ref=f1423e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1423e127]:
+                  - paragraph [ref=f1423e128]: 업계 뉴스
+                  - list [ref=f1423e129]:
+                    - listitem [ref=f1423e130]:
+                      - link "Semrush 블로그" [ref=f1423e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1423e132]:
+                      - link "웨비나" [ref=f1423e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1423e134]:
+                      - link "앰배서더 프로그램" [ref=f1423e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1423e136]:
+              - list [ref=f1423e137]:
+                - listitem [ref=f1423e138]:
+                  - link "Semrush linkedin" [ref=f1423e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1423e140]:
+                  - link "Semrush instagram" [ref=f1423e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1423e142]:
+                  - link "Semrush tiktok" [ref=f1423e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1423e144]:
+                  - link "Semrush youtube" [ref=f1423e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1423e146]:
+                  - link "Semrush facebook" [ref=f1423e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1423e148]:
+                  - link "Semrush twitter" [ref=f1423e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1423e150]:
+                - link "Adobe" [ref=f1423e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1423e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1423e154]:
+              - listitem [ref=f1423e155]:
+                - link "개인정보처리방침" [ref=f1423e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1423e157]:
+                - link "서비스 약관" [ref=f1423e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1423e159]:
+                - link "쿠키 설정" [ref=f1423e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1423e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1423e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1423e165] [cursor=pointer]:
+    - img [ref=f1423e167]
+    - generic:
+      - img
