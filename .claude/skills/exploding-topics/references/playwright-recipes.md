@@ -13,6 +13,7 @@ Base URL: `https://ko.semrush.com/app/exploding-topics/pro/`
 - Session is pre-authenticated via persistent profile — never enter credentials
 - **Read via snapshot, not CSV.** File downloads are unreliable to re-read; narrow rows with UI filters first, then snapshot the visible table. CSV export is a fallback only.
 - **Rule 5 hooks (mandatory).** As you go: append each snapshot's key rows to a session `raw/<source>/<date>/<page>.md`, and update a session `progress.md` at each step (`- [x] <target> — <status> — backup: <path> — YYYY-MM-DD HH:MM`). Failed/blocked pages go into the Rule 1 checklist.
+- **🚨 Never fabricate or truncate a slug.** `/topic/`, `/startup/`, `/product/` URLs end in a random case-mixed suffix ET assigns on name collision (`reworkd-6Mc75dxn`, not `reworkd`). Two ways this breaks: (1) guessing the slug from the topic's display name, (2) extracting it from a saved snapshot with a lowercase-only regex (`[a-z0-9-]+`), which silently cuts the string at the first uppercase char. Both produce a URL that 404s identically to a genuinely wrong one. Fix: get the slug **only** from a real `href` — click the card, or grep raw files with `[A-Za-z0-9_-]+` (case-inclusive) and sanity-check the match isn't shorter than the visible link text. **A 404 is never proof the topic left ET's database** — re-open the live category/listing page and find the current link before recording anything as "removed" or "does not exist." Retrying the exact same fabricated URL is not a valid retry.
 
 ---
 
@@ -117,9 +118,9 @@ Log the in→out count of each stage to progress.md.
 ## Recipe 3: Open Topic Detail Page
 
 ```
-1. From Trends Database or Search results, click a topic card:
-   browser_click(target=<topic link ref>)
-   OR
+1. Click the topic card (preferred): browser_click(target=<topic link ref>)
+   OR navigate directly — ONLY with a `<slug>` copied verbatim from a real href
+   already in a snapshot/raw file (see Prerequisites — never guess or truncate it):
    browser_navigate(url="https://ko.semrush.com/app/exploding-topics/topic/<slug>")
 2. browser_snapshot(filename="snap-topic-<slug>.md")
    → H1 title, Volume, Growth, Key Indicators, Channel Breakdown, Related Trends
@@ -167,9 +168,8 @@ browser_take_screenshot(filename="screenshot-topic-<slug>.png")
 ## Recipe 5: Open Startup Detail Page
 
 ```
-1. From Trending Startups table, click a company row:
-   browser_click(target=<startup row ref>)
-   OR
+1. Click the company row (preferred): browser_click(target=<startup row ref>)
+   OR navigate directly with a verbatim-copied `<slug>` only (slug rule: see Recipe 3 step 1 / Prerequisites):
    browser_navigate(url="https://ko.semrush.com/app/exploding-topics/startup/<slug>")
 2. browser_snapshot(filename="snap-startup-<slug>.md")
    → Name (generic, not H1) · Founded Date · No. Employees · Total Funding · Latest Round · Location · Website · Social links
@@ -199,9 +199,8 @@ browser_take_screenshot(filename="screenshot-topic-<slug>.png")
 ## Recipe 7: Open Product Detail
 
 ```
-1. From Trending Products, click a row:
-   browser_click(target=<product row ref>)
-   OR
+1. Click the row (preferred): browser_click(target=<product row ref>)
+   OR navigate directly with a verbatim-copied `<slug>` only (slug rule: see Recipe 3 step 1 / Prerequisites):
    browser_navigate(url="https://ko.semrush.com/app/exploding-topics/product/<slug>")
 2. browser_snapshot(filename="snap-product-<slug>.md")
    → Key Metrics tab (default): Amazon metrics + Channel Breakdown (⚠️) + Key Indicators + Categories
@@ -286,3 +285,6 @@ browser_take_screenshot(filename="screenshot-topic-<slug>.png")
 | Entering credentials | Never needed — persistent profile handles auth |
 | Using browsermcp | Playwright MCP only (`mcp__playwright__browser_*`) |
 | Off-by-one in filter snapshots | Click filter → snapshot captures NEXT open state; take snapshot AFTER clicking |
+| **Guessing a `/topic\|startup\|product/<slug>` from its display name** | Slugs carry a random suffix — click the card, or copy the `href` verbatim from a saved snapshot |
+| **Extracting slugs with a lowercase-only regex** (`[a-z0-9-]+`) | The random suffix is case-mixed — use `[A-Za-z0-9_-]+` or the match silently truncates |
+| **Treating a repeated 404 as "topic removed from ET"** | Re-verify via the live category/listing page first — a 404 usually means the slug you built is wrong, not that the topic disappeared |
