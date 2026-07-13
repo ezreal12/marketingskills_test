@@ -1,0 +1,813 @@
+- generic [active] [ref=f247e1]:
+  - generic [ref=f247e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f247e4]
+    - generic [ref=f247e5]:
+      - main [ref=f247e6]:
+        - generic [ref=f247e8]:
+          - generic [ref=f247e10]:
+            - generic [ref=f247e11]:
+              - link "Go to Semrush home" [ref=f247e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f247e13]
+              - navigation [ref=f247e15]:
+                - link "My apps" [ref=f247e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f247e18]: My apps
+                - link "Store" [ref=f247e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f247e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f247e22]:
+              - link "Exploding Topics" [ref=f247e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f247e25]: Exploding Topics
+            - generic [ref=f247e26]:
+              - link "User manual" [ref=f247e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f247e28]:
+                  - img
+                  - generic [ref=f247e29]: User manual
+              - button "Send feedback" [ref=f247e30] [cursor=pointer]:
+                - generic [ref=f247e31]:
+                  - img
+                  - generic [ref=f247e32]: Send feedback
+              - button "Open the app settings menu" [ref=f247e33] [cursor=pointer]:
+                - img [ref=f247e35]
+          - iframe [ref=f247e38]:
+            - generic [ref=f248e81]:
+              - generic [ref=f248e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f248e83]:
+                  - link [ref=f248e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f248e85]
+                  - link "Dashboard" [ref=f248e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f248e105]
+                    - generic [ref=f248e109]: Dashboard
+                  - link "Trend Tracking" [ref=f248e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f248e112]
+                    - generic [ref=f248e120]: Trend Tracking
+                  - link "Trends Database" [ref=f248e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f248e123]
+                    - generic [ref=f248e128]: Trends Database
+                    - img [ref=f248e129]
+                  - link "TikTok Insights BETA" [ref=f248e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f248e133]
+                    - generic [ref=f248e137]: TikTok Insights
+                    - generic [ref=f248e138]: BETA
+                  - link "Trend Analysis" [ref=f248e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f248e141]
+                    - generic [ref=f248e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f248e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f248e148]
+                    - generic [ref=f248e151]: Trending Startups
+                  - link "Trending Products" [ref=f248e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f248e154]
+                    - generic [ref=f248e161]: Trending Products
+                  - link "Meta Trends" [ref=f248e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f248e164]
+                    - generic [ref=f248e168]: Meta Trends
+                  - link "Reports Library" [ref=f248e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f248e171]
+                    - generic [ref=f248e178]: Reports Library
+                  - link "API Access" [ref=f248e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f248e181]
+                    - generic [ref=f248e185]: API Access
+              - generic [ref=f248e186]:
+                - generic [ref=f248e187]:
+                  - link "Database" [ref=f248e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f248e189]: /
+                  - generic [ref=f248e190]: Lifestyle & Culture
+                - generic [ref=f248e191]:
+                  - generic [ref=f248e192]: Lifestyle & Culture Topics
+                  - button "Export Trend Data to CSV" [ref=f248e194] [cursor=pointer]:
+                    - img [ref=f248e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f248e199]:
+                  - generic [ref=f248e200]:
+                    - generic [ref=f248e201]: Sort By
+                    - generic [ref=f248e206] [cursor=pointer]:
+                      - generic [ref=f248e207]: Growth
+                      - img [ref=f248e208]
+                  - generic [ref=f248e210]:
+                    - generic [ref=f248e211]: Timeframe
+                    - generic [ref=f248e216] [cursor=pointer]:
+                      - generic [ref=f248e217]: 5 years
+                      - img [ref=f248e218]
+                  - generic [ref=f248e220]:
+                    - generic [ref=f248e221]: Growth
+                    - generic [ref=f248e226] [cursor=pointer]:
+                      - generic [ref=f248e227]: exploding
+                      - img [ref=f248e228]
+                  - generic [ref=f248e230]:
+                    - generic [ref=f248e231]: Type
+                    - generic [ref=f248e236] [cursor=pointer]:
+                      - generic [ref=f248e237]: brands
+                      - img [ref=f248e238]
+                  - generic [ref=f248e240]:
+                    - generic [ref=f248e241]: Volatility
+                    - generic [ref=f248e246] [cursor=pointer]:
+                      - generic [ref=f248e247]: Volatile + Stable
+                      - img [ref=f248e248]
+                - generic [ref=f248e251]:
+                  - link "Marleybones 5.4K Volume +99X+ Growth Sustainable dog food subscription service that delivers highly nutritious and tailor-made plans directly to your doorstep. It is notable for being the world's first and only dog food company with a guaranteed net-zero plastic footprint, differentiating itself through its commitment to environmental sustainability. Marleybones primarily targets environmentally conscious pet owners who seek high-quality, personalized nutrition for their dogs. Track Topic" [ref=f248e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/marleybones
+                    - link "Marleybones 5.4K Volume +99X+ Growth Sustainable dog food subscription service that delivers highly nutritious and tailor-made plans directly to your doorstep. It is notable for being the world's first and only dog food company with a guaranteed net-zero plastic footprint, differentiating itself through its commitment to environmental sustainability. Marleybones primarily targets environmentally conscious pet owners who seek high-quality, personalized nutrition for their dogs. Track Topic" [ref=f248e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/marleybones
+                      - generic [ref=f248e255]:
+                        - generic [ref=f248e256]:
+                          - generic [ref=f248e258]: Marleybones
+                          - generic [ref=f248e261]:
+                            - generic [ref=f248e262]:
+                              - generic [ref=f248e263]: 5.4K
+                              - generic [ref=f248e264]: Volume
+                            - generic [ref=f248e265]:
+                              - generic [ref=f248e266]: +99X+
+                              - generic [ref=f248e267]: Growth
+                        - generic [ref=f248e271]:
+                          - generic [ref=f248e272]: Sustainable dog food subscription service that delivers highly nutritious and tailor-made plans directly to your doorstep. It is notable for being the world's first and only dog food company with a guaranteed net-zero plastic footprint, differentiating itself through its commitment to environmental sustainability. Marleybones primarily targets environmentally conscious pet owners who seek high-quality, personalized nutrition for their dogs.
+                          - generic [ref=f248e276]: Track Topic
+                  - link "Piccalio 3.6K Volume +99X+ Growth Brand offering products like the 'Mini Chef Foldable Helper Tower' designed to assist children in safely reaching elevated surfaces such as kitchen counters. These products are distinguished by their positive reviews and availability in various finishes, emphasizing safety and functionality. Piccalio primarily targets parents and caregivers seeking safe and practical solutions for involving children in kitchen activities. Track Topic" [ref=f248e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/piccalio
+                    - link "Piccalio 3.6K Volume +99X+ Growth Brand offering products like the 'Mini Chef Foldable Helper Tower' designed to assist children in safely reaching elevated surfaces such as kitchen counters. These products are distinguished by their positive reviews and availability in various finishes, emphasizing safety and functionality. Piccalio primarily targets parents and caregivers seeking safe and practical solutions for involving children in kitchen activities. Track Topic" [ref=f248e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/piccalio
+                      - generic [ref=f248e280]:
+                        - generic [ref=f248e281]:
+                          - generic [ref=f248e283]: Piccalio
+                          - generic [ref=f248e286]:
+                            - generic [ref=f248e287]:
+                              - generic [ref=f248e288]: 3.6K
+                              - generic [ref=f248e289]: Volume
+                            - generic [ref=f248e290]:
+                              - generic [ref=f248e291]: +99X+
+                              - generic [ref=f248e292]: Growth
+                        - generic [ref=f248e296]:
+                          - generic [ref=f248e297]: Brand offering products like the 'Mini Chef Foldable Helper Tower' designed to assist children in safely reaching elevated surfaces such as kitchen counters. These products are distinguished by their positive reviews and availability in various finishes, emphasizing safety and functionality. Piccalio primarily targets parents and caregivers seeking safe and practical solutions for involving children in kitchen activities.
+                          - generic [ref=f248e301]: Track Topic
+                  - link "Ridepanda 1.9K Volume +99X+ Growth Company that offers leasing and purchase programs for e-bikes and e-scooters, primarily targeting companies for employee benefits. Ridepanda provides comprehensive plans that include theft insurance, regular preventative maintenance, and labor for repairs, differentiating itself by offering a hassle-free, sustainable transportation solution. The target demographic includes companies looking to provide eco-friendly commuting options for their employees. Track Topic" [ref=f248e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ridepanda
+                    - link "Ridepanda 1.9K Volume +99X+ Growth Company that offers leasing and purchase programs for e-bikes and e-scooters, primarily targeting companies for employee benefits. Ridepanda provides comprehensive plans that include theft insurance, regular preventative maintenance, and labor for repairs, differentiating itself by offering a hassle-free, sustainable transportation solution. The target demographic includes companies looking to provide eco-friendly commuting options for their employees. Track Topic" [ref=f248e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ridepanda
+                      - generic [ref=f248e305]:
+                        - generic [ref=f248e306]:
+                          - generic [ref=f248e308]: Ridepanda
+                          - generic [ref=f248e311]:
+                            - generic [ref=f248e312]:
+                              - generic [ref=f248e313]: 1.9K
+                              - generic [ref=f248e314]: Volume
+                            - generic [ref=f248e315]:
+                              - generic [ref=f248e316]: +99X+
+                              - generic [ref=f248e317]: Growth
+                        - generic [ref=f248e321]:
+                          - generic [ref=f248e322]: Company that offers leasing and purchase programs for e-bikes and e-scooters, primarily targeting companies for employee benefits. Ridepanda provides comprehensive plans that include theft insurance, regular preventative maintenance, and labor for repairs, differentiating itself by offering a hassle-free, sustainable transportation solution. The target demographic includes companies looking to provide eco-friendly commuting options for their employees.
+                          - generic [ref=f248e326]: Track Topic
+                  - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f248e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                    - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f248e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                      - generic [ref=f248e330]:
+                        - generic [ref=f248e331]:
+                          - generic [ref=f248e333]: Spicychat
+                          - generic [ref=f248e336]:
+                            - generic [ref=f248e337]:
+                              - generic [ref=f248e338]: 3.35M
+                              - generic [ref=f248e339]: Volume
+                            - generic [ref=f248e340]:
+                              - generic [ref=f248e341]: +99X+
+                              - generic [ref=f248e342]: Growth
+                        - generic [ref=f248e346]:
+                          - generic [ref=f248e347]: Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions.
+                          - generic [ref=f248e351]: Track Topic
+                  - link "Terra.do 880 Volume +99X+ Growth A company dedicated to mobilizing a global community to combat climate change through education and empowerment. It offers courses and programs designed to help individuals and organizations transition into the climate space and contribute effectively to climate-related initiatives, differentiating itself by focusing on practical skills and networking opportunities. Terra.do primarily targets individuals and organizations committed to making a significant impact on the planet's future through environmental action. Track Topic" [ref=f248e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/terrado
+                    - link "Terra.do 880 Volume +99X+ Growth A company dedicated to mobilizing a global community to combat climate change through education and empowerment. It offers courses and programs designed to help individuals and organizations transition into the climate space and contribute effectively to climate-related initiatives, differentiating itself by focusing on practical skills and networking opportunities. Terra.do primarily targets individuals and organizations committed to making a significant impact on the planet's future through environmental action. Track Topic" [ref=f248e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/terrado
+                      - generic [ref=f248e355]:
+                        - generic [ref=f248e356]:
+                          - generic [ref=f248e358]: Terra.do
+                          - generic [ref=f248e361]:
+                            - generic [ref=f248e362]:
+                              - generic [ref=f248e363]: "880"
+                              - generic [ref=f248e364]: Volume
+                            - generic [ref=f248e365]:
+                              - generic [ref=f248e366]: +99X+
+                              - generic [ref=f248e367]: Growth
+                        - generic [ref=f248e371]:
+                          - generic [ref=f248e372]: A company dedicated to mobilizing a global community to combat climate change through education and empowerment. It offers courses and programs designed to help individuals and organizations transition into the climate space and contribute effectively to climate-related initiatives, differentiating itself by focusing on practical skills and networking opportunities. Terra.do primarily targets individuals and organizations committed to making a significant impact on the planet's future through environmental action.
+                          - generic [ref=f248e376]: Track Topic
+                  - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f248e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                    - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f248e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                      - generic [ref=f248e380]:
+                        - generic [ref=f248e381]:
+                          - generic [ref=f248e383]: Ttsmaker
+                          - generic [ref=f248e386]:
+                            - generic [ref=f248e387]:
+                              - generic [ref=f248e388]: 246K
+                              - generic [ref=f248e389]: Volume
+                            - generic [ref=f248e390]:
+                              - generic [ref=f248e391]: +99X+
+                              - generic [ref=f248e392]: Growth
+                        - generic [ref=f248e396]:
+                          - generic [ref=f248e397]: Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service.
+                          - generic [ref=f248e401]: Track Topic
+                  - link "Petfolk 12.1K Volume +9700% Growth Founded in 2019 by experienced veterinarians, this company is dedicated to providing world-class veterinary care. It differentiates itself by offering comprehensive and personalized pet healthcare services, utilizing modern technology to enhance the veterinary experience. The primary target demographic includes pet owners seeking high-quality, accessible, and innovative veterinary services for their animals. Track Topic" [ref=f248e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/petfolk
+                    - link "Petfolk 12.1K Volume +9700% Growth Founded in 2019 by experienced veterinarians, this company is dedicated to providing world-class veterinary care. It differentiates itself by offering comprehensive and personalized pet healthcare services, utilizing modern technology to enhance the veterinary experience. The primary target demographic includes pet owners seeking high-quality, accessible, and innovative veterinary services for their animals. Track Topic" [ref=f248e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/petfolk
+                      - generic [ref=f248e405]:
+                        - generic [ref=f248e406]:
+                          - generic [ref=f248e408]: Petfolk
+                          - generic [ref=f248e411]:
+                            - generic [ref=f248e412]:
+                              - generic [ref=f248e413]: 12.1K
+                              - generic [ref=f248e414]: Volume
+                            - generic [ref=f248e415]:
+                              - generic [ref=f248e416]: +9700%
+                              - generic [ref=f248e417]: Growth
+                        - generic [ref=f248e421]:
+                          - generic [ref=f248e422]: Founded in 2019 by experienced veterinarians, this company is dedicated to providing world-class veterinary care. It differentiates itself by offering comprehensive and personalized pet healthcare services, utilizing modern technology to enhance the veterinary experience. The primary target demographic includes pet owners seeking high-quality, accessible, and innovative veterinary services for their animals.
+                          - generic [ref=f248e426]: Track Topic
+                  - link "Moonkie 22.2K Volume +9300% Growth Brand specializing in Montessori toys and educational products for young children, offering various gift sets and sensory toys. Moonkie's products are designed to promote sensory observation and exploration, differentiating themselves by adhering to Montessori principles that encourage independent learning and development. The target demographic includes parents and educators seeking high-quality, educational toys for early childhood development. Track Topic" [ref=f248e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/moonkie
+                    - link "Moonkie 22.2K Volume +9300% Growth Brand specializing in Montessori toys and educational products for young children, offering various gift sets and sensory toys. Moonkie's products are designed to promote sensory observation and exploration, differentiating themselves by adhering to Montessori principles that encourage independent learning and development. The target demographic includes parents and educators seeking high-quality, educational toys for early childhood development. Track Topic" [ref=f248e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/moonkie
+                      - generic [ref=f248e430]:
+                        - generic [ref=f248e431]:
+                          - generic [ref=f248e433]: Moonkie
+                          - generic [ref=f248e436]:
+                            - generic [ref=f248e437]:
+                              - generic [ref=f248e438]: 22.2K
+                              - generic [ref=f248e439]: Volume
+                            - generic [ref=f248e440]:
+                              - generic [ref=f248e441]: +9300%
+                              - generic [ref=f248e442]: Growth
+                        - generic [ref=f248e446]:
+                          - generic [ref=f248e447]: Brand specializing in Montessori toys and educational products for young children, offering various gift sets and sensory toys. Moonkie's products are designed to promote sensory observation and exploration, differentiating themselves by adhering to Montessori principles that encourage independent learning and development. The target demographic includes parents and educators seeking high-quality, educational toys for early childhood development.
+                          - generic [ref=f248e451]: Track Topic
+                  - link "Qamaria yemeni coffee 60.5K Volume +9100% Growth This coffee company specializes in sourcing its beans from Haraz, Yemen, a region renowned for its rare coffee due to unique elevation, soil, and climate conditions. It distinguishes itself by providing a cozy and international atmosphere at its Houston, Texas location, offering a distinctive coffee experience. The target demographic includes coffee enthusiasts and individuals seeking unique, high-quality coffee experiences from international sources. Track Topic" [ref=f248e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/qamaria-yemeni-coffee-9g4rQJxF
+                    - link "Qamaria yemeni coffee 60.5K Volume +9100% Growth This coffee company specializes in sourcing its beans from Haraz, Yemen, a region renowned for its rare coffee due to unique elevation, soil, and climate conditions. It distinguishes itself by providing a cozy and international atmosphere at its Houston, Texas location, offering a distinctive coffee experience. The target demographic includes coffee enthusiasts and individuals seeking unique, high-quality coffee experiences from international sources. Track Topic" [ref=f248e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/qamaria-yemeni-coffee-9g4rQJxF
+                      - generic [ref=f248e455]:
+                        - generic [ref=f248e456]:
+                          - generic [ref=f248e458]: Qamaria yemeni coffee
+                          - generic [ref=f248e461]:
+                            - generic [ref=f248e462]:
+                              - generic [ref=f248e463]: 60.5K
+                              - generic [ref=f248e464]: Volume
+                            - generic [ref=f248e465]:
+                              - generic [ref=f248e466]: +9100%
+                              - generic [ref=f248e467]: Growth
+                        - generic [ref=f248e471]:
+                          - generic [ref=f248e472]: This coffee company specializes in sourcing its beans from Haraz, Yemen, a region renowned for its rare coffee due to unique elevation, soil, and climate conditions. It distinguishes itself by providing a cozy and international atmosphere at its Houston, Texas location, offering a distinctive coffee experience. The target demographic includes coffee enthusiasts and individuals seeking unique, high-quality coffee experiences from international sources.
+                          - generic [ref=f248e476]: Track Topic
+                  - link "Buzzcast 246K Volume +9000% Growth Social community platform designed for young and active individuals to meet new friends, find dates, and form meaningful connections. BuzzCast differentiates itself by offering a user-friendly interface and features that facilitate easy interaction and engagement among its members. The platform primarily targets young adults seeking to expand their social circles and build relationships in a dynamic and interactive environment. Track Topic" [ref=f248e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/buzzcast
+                    - link "Buzzcast 246K Volume +9000% Growth Social community platform designed for young and active individuals to meet new friends, find dates, and form meaningful connections. BuzzCast differentiates itself by offering a user-friendly interface and features that facilitate easy interaction and engagement among its members. The platform primarily targets young adults seeking to expand their social circles and build relationships in a dynamic and interactive environment. Track Topic" [ref=f248e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/buzzcast
+                      - generic [ref=f248e480]:
+                        - generic [ref=f248e481]:
+                          - generic [ref=f248e483]: Buzzcast
+                          - generic [ref=f248e486]:
+                            - generic [ref=f248e487]:
+                              - generic [ref=f248e488]: 246K
+                              - generic [ref=f248e489]: Volume
+                            - generic [ref=f248e490]:
+                              - generic [ref=f248e491]: +9000%
+                              - generic [ref=f248e492]: Growth
+                        - generic [ref=f248e496]:
+                          - generic [ref=f248e497]: Social community platform designed for young and active individuals to meet new friends, find dates, and form meaningful connections. BuzzCast differentiates itself by offering a user-friendly interface and features that facilitate easy interaction and engagement among its members. The platform primarily targets young adults seeking to expand their social circles and build relationships in a dynamic and interactive environment.
+                          - generic [ref=f248e501]: Track Topic
+                  - link "Fastmoss 60.5K Volume +9000% Growth Company providing tools for TikTok Shop sellers to analyze sales data and discover trending products, creators, and shoppable videos on the platform. Fastmoss differentiates itself by offering specialized insights into TikTok's dynamic marketplace, enabling sellers to optimize their strategies and capitalize on emerging trends. The primary users of Fastmoss are TikTok Shop sellers looking to enhance their sales performance and market presence through data-driven decisions. Track Topic" [ref=f248e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fastmoss
+                    - link "Fastmoss 60.5K Volume +9000% Growth Company providing tools for TikTok Shop sellers to analyze sales data and discover trending products, creators, and shoppable videos on the platform. Fastmoss differentiates itself by offering specialized insights into TikTok's dynamic marketplace, enabling sellers to optimize their strategies and capitalize on emerging trends. The primary users of Fastmoss are TikTok Shop sellers looking to enhance their sales performance and market presence through data-driven decisions. Track Topic" [ref=f248e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fastmoss
+                      - generic [ref=f248e505]:
+                        - generic [ref=f248e506]:
+                          - generic [ref=f248e508]: Fastmoss
+                          - generic [ref=f248e511]:
+                            - generic [ref=f248e512]:
+                              - generic [ref=f248e513]: 60.5K
+                              - generic [ref=f248e514]: Volume
+                            - generic [ref=f248e515]:
+                              - generic [ref=f248e516]: +9000%
+                              - generic [ref=f248e517]: Growth
+                        - generic [ref=f248e521]:
+                          - generic [ref=f248e522]: Company providing tools for TikTok Shop sellers to analyze sales data and discover trending products, creators, and shoppable videos on the platform. Fastmoss differentiates itself by offering specialized insights into TikTok's dynamic marketplace, enabling sellers to optimize their strategies and capitalize on emerging trends. The primary users of Fastmoss are TikTok Shop sellers looking to enhance their sales performance and market presence through data-driven decisions.
+                          - generic [ref=f248e526]: Track Topic
+                  - link "Little chonk 3.6K Volume +8700% Growth Brand specializing in dog carrier backpacks designed to accommodate dogs of various sizes. Little Chonk differentiates itself by offering ergonomic designs that ensure comfort for both the pet and the owner, featuring adjustable straps and breathable materials. The target demographic includes pet owners who frequently travel or engage in outdoor activities with their dogs, seeking a convenient and comfortable way to transport their pets. Track Topic" [ref=f248e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/little-chonk-A3FmErD3
+                    - link "Little chonk 3.6K Volume +8700% Growth Brand specializing in dog carrier backpacks designed to accommodate dogs of various sizes. Little Chonk differentiates itself by offering ergonomic designs that ensure comfort for both the pet and the owner, featuring adjustable straps and breathable materials. The target demographic includes pet owners who frequently travel or engage in outdoor activities with their dogs, seeking a convenient and comfortable way to transport their pets. Track Topic" [ref=f248e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/little-chonk-A3FmErD3
+                      - generic [ref=f248e530]:
+                        - generic [ref=f248e531]:
+                          - generic [ref=f248e533]: Little chonk
+                          - generic [ref=f248e536]:
+                            - generic [ref=f248e537]:
+                              - generic [ref=f248e538]: 3.6K
+                              - generic [ref=f248e539]: Volume
+                            - generic [ref=f248e540]:
+                              - generic [ref=f248e541]: +8700%
+                              - generic [ref=f248e542]: Growth
+                        - generic [ref=f248e546]:
+                          - generic [ref=f248e547]: Brand specializing in dog carrier backpacks designed to accommodate dogs of various sizes. Little Chonk differentiates itself by offering ergonomic designs that ensure comfort for both the pet and the owner, featuring adjustable straps and breathable materials. The target demographic includes pet owners who frequently travel or engage in outdoor activities with their dogs, seeking a convenient and comfortable way to transport their pets.
+                          - generic [ref=f248e551]: Track Topic
+                  - link "Serene herbs 33.1K Volume +8500% Growth A fast-growing herbal wellness brand in the U.S. that likely offers products aimed at promoting wellness with a focus on calming or relaxing properties. The brand differentiates itself by providing natural and herbal solutions for stress relief and overall well-being. Serene Herbs primarily targets individuals seeking natural remedies for stress management and relaxation. Track Topic" [ref=f248e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/serene-herbs
+                    - link "Serene herbs 33.1K Volume +8500% Growth A fast-growing herbal wellness brand in the U.S. that likely offers products aimed at promoting wellness with a focus on calming or relaxing properties. The brand differentiates itself by providing natural and herbal solutions for stress relief and overall well-being. Serene Herbs primarily targets individuals seeking natural remedies for stress management and relaxation. Track Topic" [ref=f248e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/serene-herbs
+                      - generic [ref=f248e555]:
+                        - generic [ref=f248e556]:
+                          - generic [ref=f248e558]: Serene herbs
+                          - generic [ref=f248e561]:
+                            - generic [ref=f248e562]:
+                              - generic [ref=f248e563]: 33.1K
+                              - generic [ref=f248e564]: Volume
+                            - generic [ref=f248e565]:
+                              - generic [ref=f248e566]: +8500%
+                              - generic [ref=f248e567]: Growth
+                        - generic [ref=f248e571]:
+                          - generic [ref=f248e572]: A fast-growing herbal wellness brand in the U.S. that likely offers products aimed at promoting wellness with a focus on calming or relaxing properties. The brand differentiates itself by providing natural and herbal solutions for stress relief and overall well-being. Serene Herbs primarily targets individuals seeking natural remedies for stress management and relaxation.
+                          - generic [ref=f248e576]: Track Topic
+                  - link "Smart cat feeder 4.4K Volume +8500% Growth A device designed to automate the feeding process for cats, allowing pet owners to schedule meals and control portions remotely. Smart cat feeders often feature app connectivity, enabling users to manage feeding times and quantities from their smartphones, ensuring food freshness and consistency. These feeders are particularly beneficial for busy pet owners who want to maintain a regular feeding schedule for their cats even when they are away from home. Track Topic" [ref=f248e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/smart-cat-feeder-QxhTNM6a
+                    - link "Smart cat feeder 4.4K Volume +8500% Growth A device designed to automate the feeding process for cats, allowing pet owners to schedule meals and control portions remotely. Smart cat feeders often feature app connectivity, enabling users to manage feeding times and quantities from their smartphones, ensuring food freshness and consistency. These feeders are particularly beneficial for busy pet owners who want to maintain a regular feeding schedule for their cats even when they are away from home. Track Topic" [ref=f248e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/smart-cat-feeder-QxhTNM6a
+                      - generic [ref=f248e580]:
+                        - generic [ref=f248e581]:
+                          - generic [ref=f248e583]: Smart cat feeder
+                          - generic [ref=f248e586]:
+                            - generic [ref=f248e587]:
+                              - generic [ref=f248e588]: 4.4K
+                              - generic [ref=f248e589]: Volume
+                            - generic [ref=f248e590]:
+                              - generic [ref=f248e591]: +8500%
+                              - generic [ref=f248e592]: Growth
+                        - generic [ref=f248e596]:
+                          - generic [ref=f248e597]: A device designed to automate the feeding process for cats, allowing pet owners to schedule meals and control portions remotely. Smart cat feeders often feature app connectivity, enabling users to manage feeding times and quantities from their smartphones, ensuring food freshness and consistency. These feeders are particularly beneficial for busy pet owners who want to maintain a regular feeding schedule for their cats even when they are away from home.
+                          - generic [ref=f248e601]: Track Topic
+                  - link "Rula therapy 9.9K Volume +8400% Growth Associated with a mental health service provider, this therapy may involve counseling or therapy sessions. It is not a widely recognized therapeutic method under the name 'Rula therapy,' and specific details about its unique approach or differentiation from other therapies are not well-documented. The target demographic likely includes individuals seeking mental health support or counseling services. Track Topic" [ref=f248e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rula-therapy
+                    - link "Rula therapy 9.9K Volume +8400% Growth Associated with a mental health service provider, this therapy may involve counseling or therapy sessions. It is not a widely recognized therapeutic method under the name 'Rula therapy,' and specific details about its unique approach or differentiation from other therapies are not well-documented. The target demographic likely includes individuals seeking mental health support or counseling services. Track Topic" [ref=f248e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rula-therapy
+                      - generic [ref=f248e605]:
+                        - generic [ref=f248e606]:
+                          - generic [ref=f248e608]: Rula therapy
+                          - generic [ref=f248e611]:
+                            - generic [ref=f248e612]:
+                              - generic [ref=f248e613]: 9.9K
+                              - generic [ref=f248e614]: Volume
+                            - generic [ref=f248e615]:
+                              - generic [ref=f248e616]: +8400%
+                              - generic [ref=f248e617]: Growth
+                        - generic [ref=f248e621]:
+                          - generic [ref=f248e622]: Associated with a mental health service provider, this therapy may involve counseling or therapy sessions. It is not a widely recognized therapeutic method under the name 'Rula therapy,' and specific details about its unique approach or differentiation from other therapies are not well-documented. The target demographic likely includes individuals seeking mental health support or counseling services.
+                          - generic [ref=f248e626]: Track Topic
+                  - link "Magic ai 60.5K Volume +7700% Growth Tool that allows users to input documents and websites, enabling the AI to answer questions based on that information. It is user-friendly and requires no coding to get started, with a free initial offering, distinguishing itself by its accessibility and ease of use for non-technical users. Magic AI is particularly beneficial for individuals and businesses seeking to leverage AI for information retrieval and question answering without the need for technical expertise. Track Topic" [ref=f248e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/magic-ai-4GzNpStc
+                    - link "Magic ai 60.5K Volume +7700% Growth Tool that allows users to input documents and websites, enabling the AI to answer questions based on that information. It is user-friendly and requires no coding to get started, with a free initial offering, distinguishing itself by its accessibility and ease of use for non-technical users. Magic AI is particularly beneficial for individuals and businesses seeking to leverage AI for information retrieval and question answering without the need for technical expertise. Track Topic" [ref=f248e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/magic-ai-4GzNpStc
+                      - generic [ref=f248e630]:
+                        - generic [ref=f248e631]:
+                          - generic [ref=f248e633]: Magic ai
+                          - generic [ref=f248e636]:
+                            - generic [ref=f248e637]:
+                              - generic [ref=f248e638]: 60.5K
+                              - generic [ref=f248e639]: Volume
+                            - generic [ref=f248e640]:
+                              - generic [ref=f248e641]: +7700%
+                              - generic [ref=f248e642]: Growth
+                        - generic [ref=f248e646]:
+                          - generic [ref=f248e647]: Tool that allows users to input documents and websites, enabling the AI to answer questions based on that information. It is user-friendly and requires no coding to get started, with a free initial offering, distinguishing itself by its accessibility and ease of use for non-technical users. Magic AI is particularly beneficial for individuals and businesses seeking to leverage AI for information retrieval and question answering without the need for technical expertise.
+                          - generic [ref=f248e651]: Track Topic
+                  - link "Allmatters 1K Volume +6900% Growth Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options. Track Topic" [ref=f248e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/allmatters
+                    - link "Allmatters 1K Volume +6900% Growth Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options. Track Topic" [ref=f248e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/allmatters
+                      - generic [ref=f248e655]:
+                        - generic [ref=f248e656]:
+                          - generic [ref=f248e658]: Allmatters
+                          - generic [ref=f248e661]:
+                            - generic [ref=f248e662]:
+                              - generic [ref=f248e663]: 1K
+                              - generic [ref=f248e664]: Volume
+                            - generic [ref=f248e665]:
+                              - generic [ref=f248e666]: +6900%
+                              - generic [ref=f248e667]: Growth
+                        - generic [ref=f248e671]:
+                          - generic [ref=f248e672]: Company dedicated to producing reusable period products, originally founded as OrganiCup in Denmark in 2012. It promotes sustainability and accessibility by offering products at democratic price points and ensuring wide distribution, differentiating itself through its commitment to eco-friendly menstrual solutions. The target demographic includes environmentally conscious individuals seeking sustainable and cost-effective menstrual care options.
+                          - generic [ref=f248e676]: Track Topic
+                  - link "Rarebird coffee 12.1K Volume +6700% Growth A small specialty coffee roaster and bakery located in Falls Church, Virginia, known for its seasonal espresso drinks, sandwiches, and baked goods. It distinguishes itself by celebrating the differences in both coffee and people, offering a comfortable space for sharing high-quality coffee and food. The target demographic includes coffee enthusiasts and local residents seeking a cozy environment to enjoy specialty coffee and baked goods. Track Topic" [ref=f248e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rarebird-coffee-gsvJZzm5
+                    - link "Rarebird coffee 12.1K Volume +6700% Growth A small specialty coffee roaster and bakery located in Falls Church, Virginia, known for its seasonal espresso drinks, sandwiches, and baked goods. It distinguishes itself by celebrating the differences in both coffee and people, offering a comfortable space for sharing high-quality coffee and food. The target demographic includes coffee enthusiasts and local residents seeking a cozy environment to enjoy specialty coffee and baked goods. Track Topic" [ref=f248e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rarebird-coffee-gsvJZzm5
+                      - generic [ref=f248e680]:
+                        - generic [ref=f248e681]:
+                          - generic [ref=f248e683]: Rarebird coffee
+                          - generic [ref=f248e686]:
+                            - generic [ref=f248e687]:
+                              - generic [ref=f248e688]: 12.1K
+                              - generic [ref=f248e689]: Volume
+                            - generic [ref=f248e690]:
+                              - generic [ref=f248e691]: +6700%
+                              - generic [ref=f248e692]: Growth
+                        - generic [ref=f248e696]:
+                          - generic [ref=f248e697]: A small specialty coffee roaster and bakery located in Falls Church, Virginia, known for its seasonal espresso drinks, sandwiches, and baked goods. It distinguishes itself by celebrating the differences in both coffee and people, offering a comfortable space for sharing high-quality coffee and food. The target demographic includes coffee enthusiasts and local residents seeking a cozy environment to enjoy specialty coffee and baked goods.
+                          - generic [ref=f248e701]: Track Topic
+                  - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f248e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                    - link "momcozy 368K Volume +6700% Growth Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products. Track Topic" [ref=f248e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/momcozy
+                      - generic [ref=f248e705]:
+                        - generic [ref=f248e706]:
+                          - generic [ref=f248e708]: momcozy
+                          - generic [ref=f248e711]:
+                            - generic [ref=f248e712]:
+                              - generic [ref=f248e713]: 368K
+                              - generic [ref=f248e714]: Volume
+                            - generic [ref=f248e715]:
+                              - generic [ref=f248e716]: +6700%
+                              - generic [ref=f248e717]: Growth
+                        - generic [ref=f248e721]:
+                          - generic [ref=f248e722]: Company specializing in products designed for mothers, including wearable breast pumps, nursing bras, and other mom care items. Momcozy differentiates itself by offering innovative and comfortable solutions that support mothers from pregnancy through early motherhood, endorsed by 3 million mothers across more than 40 countries. The primary target demographic is expectant and new mothers seeking reliable and convenient maternity and nursing products.
+                          - generic [ref=f248e726]: Track Topic
+                  - link "Invited clubs 12.1K Volume +6500% Growth Invited clubs, formerly known as ClubCorp Holdings, Inc., is a company that manages private golf and country clubs. The rebranding to 'Invited' was intended to convey a message of inclusivity, indicating that all are welcome at their facilities, differentiating it from competitors by emphasizing a welcoming atmosphere. The company primarily serves golf enthusiasts, fitness seekers, and individuals looking for exclusive social and recreational experiences. Track Topic" [ref=f248e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/invited-clubs
+                    - link "Invited clubs 12.1K Volume +6500% Growth Invited clubs, formerly known as ClubCorp Holdings, Inc., is a company that manages private golf and country clubs. The rebranding to 'Invited' was intended to convey a message of inclusivity, indicating that all are welcome at their facilities, differentiating it from competitors by emphasizing a welcoming atmosphere. The company primarily serves golf enthusiasts, fitness seekers, and individuals looking for exclusive social and recreational experiences. Track Topic" [ref=f248e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/invited-clubs
+                      - generic [ref=f248e730]:
+                        - generic [ref=f248e731]:
+                          - generic [ref=f248e733]: Invited clubs
+                          - generic [ref=f248e736]:
+                            - generic [ref=f248e737]:
+                              - generic [ref=f248e738]: 12.1K
+                              - generic [ref=f248e739]: Volume
+                            - generic [ref=f248e740]:
+                              - generic [ref=f248e741]: +6500%
+                              - generic [ref=f248e742]: Growth
+                        - generic [ref=f248e746]:
+                          - generic [ref=f248e747]: Invited clubs, formerly known as ClubCorp Holdings, Inc., is a company that manages private golf and country clubs. The rebranding to 'Invited' was intended to convey a message of inclusivity, indicating that all are welcome at their facilities, differentiating it from competitors by emphasizing a welcoming atmosphere. The company primarily serves golf enthusiasts, fitness seekers, and individuals looking for exclusive social and recreational experiences.
+                          - generic [ref=f248e751]: Track Topic
+                  - link "Sunroom app 590 Volume +6500% Growth The Sunroom app is a platform that allows users to download and browse content for free, see private content, and chat with their favorite creators. It emphasizes user engagement through features like 'Liking' posts to help users get noticed by creators, differentiating itself by fostering a more interactive and personalized experience. The app primarily targets individuals who are interested in exclusive content and direct interaction with content creators. Track Topic" [ref=f248e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sunroom-app
+                    - link "Sunroom app 590 Volume +6500% Growth The Sunroom app is a platform that allows users to download and browse content for free, see private content, and chat with their favorite creators. It emphasizes user engagement through features like 'Liking' posts to help users get noticed by creators, differentiating itself by fostering a more interactive and personalized experience. The app primarily targets individuals who are interested in exclusive content and direct interaction with content creators. Track Topic" [ref=f248e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sunroom-app
+                      - generic [ref=f248e755]:
+                        - generic [ref=f248e756]:
+                          - generic [ref=f248e758]: Sunroom app
+                          - generic [ref=f248e761]:
+                            - generic [ref=f248e762]:
+                              - generic [ref=f248e763]: "590"
+                              - generic [ref=f248e764]: Volume
+                            - generic [ref=f248e765]:
+                              - generic [ref=f248e766]: +6500%
+                              - generic [ref=f248e767]: Growth
+                        - generic [ref=f248e771]:
+                          - generic [ref=f248e772]: The Sunroom app is a platform that allows users to download and browse content for free, see private content, and chat with their favorite creators. It emphasizes user engagement through features like 'Liking' posts to help users get noticed by creators, differentiating itself by fostering a more interactive and personalized experience. The app primarily targets individuals who are interested in exclusive content and direct interaction with content creators.
+                          - generic [ref=f248e776]: Track Topic
+                  - link "Rascals diapers 40.5K Volume +6200% Growth Rascals is a baby care brand specializing in premium diapers, training pants, and wipes, founded in 2016 by Louise Taylor in New Zealand. The company offers products engineered with six core innovations, including ultra-absorbent materials and a unique Hydrolock Core™ technology, to provide up to 12 hours of leak protection while being gentle on sensitive skin. Rascals primarily caters to parents seeking high-quality, affordable, and dermatologist-tested diapering solutions for their children Track Topic" [ref=f248e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rascals-diapers-T4HKKW2w
+                    - link "Rascals diapers 40.5K Volume +6200% Growth Rascals is a baby care brand specializing in premium diapers, training pants, and wipes, founded in 2016 by Louise Taylor in New Zealand. The company offers products engineered with six core innovations, including ultra-absorbent materials and a unique Hydrolock Core™ technology, to provide up to 12 hours of leak protection while being gentle on sensitive skin. Rascals primarily caters to parents seeking high-quality, affordable, and dermatologist-tested diapering solutions for their children Track Topic" [ref=f248e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rascals-diapers-T4HKKW2w
+                      - generic [ref=f248e780]:
+                        - generic [ref=f248e781]:
+                          - generic [ref=f248e783]: Rascals diapers
+                          - generic [ref=f248e786]:
+                            - generic [ref=f248e787]:
+                              - generic [ref=f248e788]: 40.5K
+                              - generic [ref=f248e789]: Volume
+                            - generic [ref=f248e790]:
+                              - generic [ref=f248e791]: +6200%
+                              - generic [ref=f248e792]: Growth
+                        - generic [ref=f248e796]:
+                          - generic [ref=f248e797]: Rascals is a baby care brand specializing in premium diapers, training pants, and wipes, founded in 2016 by Louise Taylor in New Zealand. The company offers products engineered with six core innovations, including ultra-absorbent materials and a unique Hydrolock Core™ technology, to provide up to 12 hours of leak protection while being gentle on sensitive skin. Rascals primarily caters to parents seeking high-quality, affordable, and dermatologist-tested diapering solutions for their children
+                          - generic [ref=f248e801]: Track Topic
+                  - link "Owlet dream 5.4K Volume +6100% Growth Smart baby monitoring system that includes the Dream Sock and Owlet Cam. The Dream Sock monitors live health readings such as heart rate and oxygen levels, while the Owlet Cam streams HD video with night vision and offers sound and motion notifications, providing comprehensive health and sleep tracking for infants. This system is primarily targeted at parents who want to closely monitor their baby's health and sleep patterns for added peace of mind. Track Topic" [ref=f248e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/owlet-dream
+                    - link "Owlet dream 5.4K Volume +6100% Growth Smart baby monitoring system that includes the Dream Sock and Owlet Cam. The Dream Sock monitors live health readings such as heart rate and oxygen levels, while the Owlet Cam streams HD video with night vision and offers sound and motion notifications, providing comprehensive health and sleep tracking for infants. This system is primarily targeted at parents who want to closely monitor their baby's health and sleep patterns for added peace of mind. Track Topic" [ref=f248e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/owlet-dream
+                      - generic [ref=f248e805]:
+                        - generic [ref=f248e806]:
+                          - generic [ref=f248e808]: Owlet dream
+                          - generic [ref=f248e811]:
+                            - generic [ref=f248e812]:
+                              - generic [ref=f248e813]: 5.4K
+                              - generic [ref=f248e814]: Volume
+                            - generic [ref=f248e815]:
+                              - generic [ref=f248e816]: +6100%
+                              - generic [ref=f248e817]: Growth
+                        - generic [ref=f248e821]:
+                          - generic [ref=f248e822]: Smart baby monitoring system that includes the Dream Sock and Owlet Cam. The Dream Sock monitors live health readings such as heart rate and oxygen levels, while the Owlet Cam streams HD video with night vision and offers sound and motion notifications, providing comprehensive health and sleep tracking for infants. This system is primarily targeted at parents who want to closely monitor their baby's health and sleep patterns for added peace of mind.
+                          - generic [ref=f248e826]: Track Topic
+                  - link "Ecos cleaning 2.9K Volume +5300% Growth Cleaning products built with safer, plant-derived ingredients designed to provide a powerful clean while reducing environmental impact. Ecos cleaning products differentiate themselves by being eco-conscious and environmentally friendly, aiming to minimize the ecological footprint of household cleaning. These products are targeted at environmentally conscious consumers who prioritize sustainability and the use of non-toxic cleaning solutions in their homes. Track Topic" [ref=f248e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ecos-cleaning
+                    - link "Ecos cleaning 2.9K Volume +5300% Growth Cleaning products built with safer, plant-derived ingredients designed to provide a powerful clean while reducing environmental impact. Ecos cleaning products differentiate themselves by being eco-conscious and environmentally friendly, aiming to minimize the ecological footprint of household cleaning. These products are targeted at environmentally conscious consumers who prioritize sustainability and the use of non-toxic cleaning solutions in their homes. Track Topic" [ref=f248e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ecos-cleaning
+                      - generic [ref=f248e830]:
+                        - generic [ref=f248e831]:
+                          - generic [ref=f248e833]: Ecos cleaning
+                          - generic [ref=f248e836]:
+                            - generic [ref=f248e837]:
+                              - generic [ref=f248e838]: 2.9K
+                              - generic [ref=f248e839]: Volume
+                            - generic [ref=f248e840]:
+                              - generic [ref=f248e841]: +5300%
+                              - generic [ref=f248e842]: Growth
+                        - generic [ref=f248e846]:
+                          - generic [ref=f248e847]: Cleaning products built with safer, plant-derived ingredients designed to provide a powerful clean while reducing environmental impact. Ecos cleaning products differentiate themselves by being eco-conscious and environmentally friendly, aiming to minimize the ecological footprint of household cleaning. These products are targeted at environmentally conscious consumers who prioritize sustainability and the use of non-toxic cleaning solutions in their homes.
+                          - generic [ref=f248e851]: Track Topic
+                  - link "Wanderlog 246K Volume +5000% Growth A free travel app designed for planning various types of trips, including road trips and group travel. It allows users to create trip itineraries, budget costs, organize flight and hotel reservations, view places to visit on a map, and collaborate with friends, with an optional Pro subscription available for additional features. Wanderlog is particularly useful for travelers looking for a comprehensive tool to streamline their trip planning and coordination efforts. Track Topic" [ref=f248e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wanderlog
+                    - link "Wanderlog 246K Volume +5000% Growth A free travel app designed for planning various types of trips, including road trips and group travel. It allows users to create trip itineraries, budget costs, organize flight and hotel reservations, view places to visit on a map, and collaborate with friends, with an optional Pro subscription available for additional features. Wanderlog is particularly useful for travelers looking for a comprehensive tool to streamline their trip planning and coordination efforts. Track Topic" [ref=f248e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wanderlog
+                      - generic [ref=f248e855]:
+                        - generic [ref=f248e856]:
+                          - generic [ref=f248e858]: Wanderlog
+                          - generic [ref=f248e861]:
+                            - generic [ref=f248e862]:
+                              - generic [ref=f248e863]: 246K
+                              - generic [ref=f248e864]: Volume
+                            - generic [ref=f248e865]:
+                              - generic [ref=f248e866]: +5000%
+                              - generic [ref=f248e867]: Growth
+                        - generic [ref=f248e871]:
+                          - generic [ref=f248e872]: A free travel app designed for planning various types of trips, including road trips and group travel. It allows users to create trip itineraries, budget costs, organize flight and hotel reservations, view places to visit on a map, and collaborate with friends, with an optional Pro subscription available for additional features. Wanderlog is particularly useful for travelers looking for a comprehensive tool to streamline their trip planning and coordination efforts.
+                          - generic [ref=f248e876]: Track Topic
+                  - 'link "Heart Rate Social 10 Volume +4900% Growth Heart Rate Social is a platform designed to help active individuals find healthy relationships. It differentiates itself by encouraging users to tag their posts with #heartratesocial, fostering a community centered around fitness and well-being. The platform primarily targets fitness enthusiasts and health-conscious individuals seeking like-minded partners. Track Topic" [ref=f248e878] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/heart-rate-social
+                    - 'link "Heart Rate Social 10 Volume +4900% Growth Heart Rate Social is a platform designed to help active individuals find healthy relationships. It differentiates itself by encouraging users to tag their posts with #heartratesocial, fostering a community centered around fitness and well-being. The platform primarily targets fitness enthusiasts and health-conscious individuals seeking like-minded partners. Track Topic" [ref=f248e879]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/heart-rate-social
+                      - generic [ref=f248e880]:
+                        - generic [ref=f248e881]:
+                          - generic [ref=f248e883]: Heart Rate Social
+                          - generic [ref=f248e886]:
+                            - generic [ref=f248e887]:
+                              - generic [ref=f248e888]: "10"
+                              - generic [ref=f248e889]: Volume
+                            - generic [ref=f248e890]:
+                              - generic [ref=f248e891]: +4900%
+                              - generic [ref=f248e892]: Growth
+                        - generic [ref=f248e896]:
+                          - generic [ref=f248e897]: "Heart Rate Social is a platform designed to help active individuals find healthy relationships. It differentiates itself by encouraging users to tag their posts with #heartratesocial, fostering a community centered around fitness and well-being. The platform primarily targets fitness enthusiasts and health-conscious individuals seeking like-minded partners."
+                          - generic [ref=f248e901]: Track Topic
+                  - link "Men's fragrance 60.5K Volume +4900% Growth Men's fragrances are scented products designed to enhance personal aroma, typically available in various forms such as colognes, aftershaves, and perfumes. These fragrances are crafted using a blend of aromatic compounds, essential oils, and solvents, offering a wide range of scent profiles from fresh citrus to deep woody notes, catering to diverse preferences and occasions. The target demographic for men's fragrances includes individuals seeking to express personal style and enhance their presence through scent, often appealing to men across various age groups and lifestyles. Track Topic" [ref=f248e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mens-fragrance
+                    - link "Men's fragrance 60.5K Volume +4900% Growth Men's fragrances are scented products designed to enhance personal aroma, typically available in various forms such as colognes, aftershaves, and perfumes. These fragrances are crafted using a blend of aromatic compounds, essential oils, and solvents, offering a wide range of scent profiles from fresh citrus to deep woody notes, catering to diverse preferences and occasions. The target demographic for men's fragrances includes individuals seeking to express personal style and enhance their presence through scent, often appealing to men across various age groups and lifestyles. Track Topic" [ref=f248e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mens-fragrance
+                      - generic [ref=f248e905]:
+                        - generic [ref=f248e906]:
+                          - generic [ref=f248e908]: Men's fragrance
+                          - generic [ref=f248e911]:
+                            - generic [ref=f248e912]:
+                              - generic [ref=f248e913]: 60.5K
+                              - generic [ref=f248e914]: Volume
+                            - generic [ref=f248e915]:
+                              - generic [ref=f248e916]: +4900%
+                              - generic [ref=f248e917]: Growth
+                        - generic [ref=f248e921]:
+                          - generic [ref=f248e922]: Men's fragrances are scented products designed to enhance personal aroma, typically available in various forms such as colognes, aftershaves, and perfumes. These fragrances are crafted using a blend of aromatic compounds, essential oils, and solvents, offering a wide range of scent profiles from fresh citrus to deep woody notes, catering to diverse preferences and occasions. The target demographic for men's fragrances includes individuals seeking to express personal style and enhance their presence through scent, often appealing to men across various age groups and lifestyles.
+                          - generic [ref=f248e926]: Track Topic
+                  - link "Commense 201K Volume +4650% Growth Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear. Track Topic" [ref=f248e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/commense
+                    - link "Commense 201K Volume +4650% Growth Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear. Track Topic" [ref=f248e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/commense
+                      - generic [ref=f248e930]:
+                        - generic [ref=f248e931]:
+                          - generic [ref=f248e933]: Commense
+                          - generic [ref=f248e936]:
+                            - generic [ref=f248e937]:
+                              - generic [ref=f248e938]: 201K
+                              - generic [ref=f248e939]: Volume
+                            - generic [ref=f248e940]:
+                              - generic [ref=f248e941]: +4650%
+                              - generic [ref=f248e942]: Growth
+                        - generic [ref=f248e946]:
+                          - generic [ref=f248e947]: Fashion house that focuses on everyday luxury, comfort, and quality in their designs. Commense offers a range of fashion items, with mixed customer reviews highlighting both product quality and customer service issues. The brand primarily targets consumers seeking stylish yet comfortable clothing options for everyday wear.
+                          - generic [ref=f248e951]: Track Topic
+                  - link "Unitree robotics 60.5K Volume +4650% Growth A company specializing in the development of advanced quadruped robots designed for a range of applications, emphasizing agility and versatility. Unitree Robotics differentiates itself by creating robots that are capable of navigating complex environments, offering solutions for industries such as logistics, inspection, and research. The primary audience for Unitree Robotics includes businesses and researchers seeking innovative robotic solutions for tasks that require mobility and adaptability. Track Topic" [ref=f248e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/unitree-robotics-sAwBXHHw
+                    - link "Unitree robotics 60.5K Volume +4650% Growth A company specializing in the development of advanced quadruped robots designed for a range of applications, emphasizing agility and versatility. Unitree Robotics differentiates itself by creating robots that are capable of navigating complex environments, offering solutions for industries such as logistics, inspection, and research. The primary audience for Unitree Robotics includes businesses and researchers seeking innovative robotic solutions for tasks that require mobility and adaptability. Track Topic" [ref=f248e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/unitree-robotics-sAwBXHHw
+                      - generic [ref=f248e955]:
+                        - generic [ref=f248e956]:
+                          - generic [ref=f248e958]: Unitree robotics
+                          - generic [ref=f248e961]:
+                            - generic [ref=f248e962]:
+                              - generic [ref=f248e963]: 60.5K
+                              - generic [ref=f248e964]: Volume
+                            - generic [ref=f248e965]:
+                              - generic [ref=f248e966]: +4650%
+                              - generic [ref=f248e967]: Growth
+                        - generic [ref=f248e971]:
+                          - generic [ref=f248e972]: A company specializing in the development of advanced quadruped robots designed for a range of applications, emphasizing agility and versatility. Unitree Robotics differentiates itself by creating robots that are capable of navigating complex environments, offering solutions for industries such as logistics, inspection, and research. The primary audience for Unitree Robotics includes businesses and researchers seeking innovative robotic solutions for tasks that require mobility and adaptability.
+                          - generic [ref=f248e976]: Track Topic
+                  - link "Finch app 49.5K Volume +3350% Growth A self-care application designed to enhance mental health and well-being by engaging users in caring for a virtual pet. The app differentiates itself by integrating self-care tasks and activities that users complete to nurture their virtual pet, thereby promoting positive habits and mindfulness. It primarily targets individuals seeking to improve their mental health through interactive and engaging self-care routines. Track Topic" [ref=f248e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/finch-app-qDhWAfTQ
+                    - link "Finch app 49.5K Volume +3350% Growth A self-care application designed to enhance mental health and well-being by engaging users in caring for a virtual pet. The app differentiates itself by integrating self-care tasks and activities that users complete to nurture their virtual pet, thereby promoting positive habits and mindfulness. It primarily targets individuals seeking to improve their mental health through interactive and engaging self-care routines. Track Topic" [ref=f248e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/finch-app-qDhWAfTQ
+                      - generic [ref=f248e980]:
+                        - generic [ref=f248e981]:
+                          - generic [ref=f248e983]: Finch app
+                          - generic [ref=f248e986]:
+                            - generic [ref=f248e987]:
+                              - generic [ref=f248e988]: 49.5K
+                              - generic [ref=f248e989]: Volume
+                            - generic [ref=f248e990]:
+                              - generic [ref=f248e991]: +3350%
+                              - generic [ref=f248e992]: Growth
+                        - generic [ref=f248e996]:
+                          - generic [ref=f248e997]: A self-care application designed to enhance mental health and well-being by engaging users in caring for a virtual pet. The app differentiates itself by integrating self-care tasks and activities that users complete to nurture their virtual pet, thereby promoting positive habits and mindfulness. It primarily targets individuals seeking to improve their mental health through interactive and engaging self-care routines.
+                          - generic [ref=f248e1001]: Track Topic
+                - generic [ref=f248e1003]:
+                  - generic [ref=f248e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f248e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f248e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f248e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f248e1008]
+              - contentinfo [ref=f248e1010]:
+                - paragraph [ref=f248e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f247e39]:
+          - list "유용한 링크" [ref=f247e41]:
+            - listitem [ref=f247e42]:
+              - link "쿠키 설정" [ref=f247e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f247e44]:
+              - link "법률 정보" [ref=f247e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f247e46]:
+              - link "문의하기" [ref=f247e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f247e48] [cursor=pointer]
+        - contentinfo [ref=f247e53]:
+          - generic [ref=f247e54]:
+            - generic [ref=f247e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f247e56]
+              - paragraph [ref=f247e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f247e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f247e59]:
+              - generic [ref=f247e60]:
+                - paragraph [ref=f247e61]: Semrush
+                - list [ref=f247e62]:
+                  - listitem [ref=f247e63]:
+                    - link "Semrush One" [ref=f247e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f247e65]:
+                    - link "기능" [ref=f247e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f247e67]:
+                    - link "가격" [ref=f247e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f247e69]:
+                    - link "Semrush 비교" [ref=f247e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f247e71]:
+                    - link "성공사례" [ref=f247e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f247e73]:
+                    - link "통계 자료 및 수치" [ref=f247e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f247e75]:
+                    - link "제휴 프로그램" [ref=f247e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f247e77]:
+                - paragraph [ref=f247e78]: 추가 도구
+                - list [ref=f247e79]:
+                  - listitem [ref=f247e80]:
+                    - link "엔터프라이즈 SEO" [ref=f247e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f247e82]:
+                    - link "엔터프라이즈 AIO" [ref=f247e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f247e84]:
+                    - link "엔터프라이즈 SI" [ref=f247e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f247e86]:
+                    - link "Insights24" [ref=f247e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f247e88]:
+                    - link "Mfour" [ref=f247e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f247e90]:
+                    - link "App Center" [ref=f247e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f247e92]:
+                    - link "상위 웹사이트" [ref=f247e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f247e94]:
+                    - link "무료 도구" [ref=f247e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f247e96]:
+                    - link "Sensor" [ref=f247e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f247e98]:
+                - paragraph [ref=f247e99]: 회사
+                - list [ref=f247e100]:
+                  - listitem [ref=f247e101]:
+                    - link "회사 정보" [ref=f247e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f247e103]:
+                    - link "뉴스" [ref=f247e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f247e105]:
+                    - link "지원 가능 직무" [ref=f247e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f247e107]:
+                    - link "파트너" [ref=f247e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f247e109]:
+                    - link "Semrush Select" [ref=f247e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f247e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f247e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f247e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f247e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f247e115]:
+                    - link "문의하기" [ref=f247e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f247e117]:
+                - generic [ref=f247e118]:
+                  - paragraph [ref=f247e119]: 지원
+                  - list [ref=f247e120]:
+                    - listitem [ref=f247e121]:
+                      - link "지식 베이스" [ref=f247e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f247e123]:
+                      - link "아카데미" [ref=f247e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f247e125]:
+                      - link "Semrush API" [ref=f247e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f247e127]:
+                  - paragraph [ref=f247e128]: 업계 뉴스
+                  - list [ref=f247e129]:
+                    - listitem [ref=f247e130]:
+                      - link "Semrush 블로그" [ref=f247e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f247e132]:
+                      - link "웨비나" [ref=f247e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f247e134]:
+                      - link "앰배서더 프로그램" [ref=f247e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f247e136]:
+              - list [ref=f247e137]:
+                - listitem [ref=f247e138]:
+                  - link "Semrush linkedin" [ref=f247e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f247e140]:
+                  - link "Semrush instagram" [ref=f247e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f247e142]:
+                  - link "Semrush tiktok" [ref=f247e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f247e144]:
+                  - link "Semrush youtube" [ref=f247e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f247e146]:
+                  - link "Semrush facebook" [ref=f247e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f247e148]:
+                  - link "Semrush twitter" [ref=f247e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f247e150]:
+                - link "Adobe" [ref=f247e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f247e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f247e154]:
+              - listitem [ref=f247e155]:
+                - link "개인정보처리방침" [ref=f247e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f247e157]:
+                - link "서비스 약관" [ref=f247e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f247e159]:
+                - link "쿠키 설정" [ref=f247e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f247e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f247e164]:
+    
+  - button "Open Intercom Messenger" [ref=f247e165] [cursor=pointer]:
+    - img [ref=f247e167]
+    - generic:
+      - img

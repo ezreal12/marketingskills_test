@@ -1,0 +1,811 @@
+- generic [active] [ref=f137e1]:
+  - generic [ref=f137e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f137e4]
+    - generic [ref=f137e5]:
+      - main [ref=f137e6]:
+        - generic [ref=f137e8]:
+          - generic [ref=f137e10]:
+            - generic [ref=f137e11]:
+              - link "Go to Semrush home" [ref=f137e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f137e13]
+              - navigation [ref=f137e15]:
+                - link "My apps" [ref=f137e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f137e18]: My apps
+                - link "Store" [ref=f137e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f137e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f137e22]:
+              - link "Exploding Topics" [ref=f137e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f137e25]: Exploding Topics
+            - generic [ref=f137e26]:
+              - link "User manual" [ref=f137e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f137e28]:
+                  - img
+                  - generic [ref=f137e29]: User manual
+              - button "Send feedback" [ref=f137e30] [cursor=pointer]:
+                - generic [ref=f137e31]:
+                  - img
+                  - generic [ref=f137e32]: Send feedback
+              - button "Open the app settings menu" [ref=f137e33] [cursor=pointer]:
+                - img [ref=f137e35]
+          - iframe [ref=f137e38]:
+            - generic [ref=f138e81]:
+              - generic [ref=f138e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f138e83]:
+                  - link [ref=f138e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f138e85]
+                  - link "Dashboard" [ref=f138e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f138e105]
+                    - generic [ref=f138e109]: Dashboard
+                  - link "Trend Tracking" [ref=f138e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f138e112]
+                    - generic [ref=f138e120]: Trend Tracking
+                  - link "Trends Database" [ref=f138e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f138e123]
+                    - generic [ref=f138e128]: Trends Database
+                    - img [ref=f138e129]
+                  - link "TikTok Insights BETA" [ref=f138e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f138e133]
+                    - generic [ref=f138e137]: TikTok Insights
+                    - generic [ref=f138e138]: BETA
+                  - link "Trend Analysis" [ref=f138e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f138e141]
+                    - generic [ref=f138e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f138e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f138e148]
+                    - generic [ref=f138e151]: Trending Startups
+                  - link "Trending Products" [ref=f138e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f138e154]
+                    - generic [ref=f138e161]: Trending Products
+                  - link "Meta Trends" [ref=f138e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f138e164]
+                    - generic [ref=f138e168]: Meta Trends
+                  - link "Reports Library" [ref=f138e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f138e171]
+                    - generic [ref=f138e178]: Reports Library
+                  - link "API Access" [ref=f138e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f138e181]
+                    - generic [ref=f138e185]: API Access
+              - generic [ref=f138e186]:
+                - generic [ref=f138e187]:
+                  - link "Database" [ref=f138e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f138e189]: /
+                  - generic [ref=f138e190]: Entertainment
+                - generic [ref=f138e191]:
+                  - generic [ref=f138e192]: Entertainment Topics
+                  - button "Export Trend Data to CSV" [ref=f138e194] [cursor=pointer]:
+                    - img [ref=f138e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f138e199]:
+                  - generic [ref=f138e200]:
+                    - generic [ref=f138e201]: Sort By
+                    - generic [ref=f138e206] [cursor=pointer]:
+                      - generic [ref=f138e207]: Growth
+                      - img [ref=f138e208]
+                  - generic [ref=f138e210]:
+                    - generic [ref=f138e211]: Timeframe
+                    - generic [ref=f138e216] [cursor=pointer]:
+                      - generic [ref=f138e217]: 5 years
+                      - img [ref=f138e218]
+                  - generic [ref=f138e220]:
+                    - generic [ref=f138e221]: Growth
+                    - generic [ref=f138e226] [cursor=pointer]:
+                      - generic [ref=f138e227]: exploding
+                      - img [ref=f138e228]
+                  - generic [ref=f138e230]:
+                    - generic [ref=f138e231]: Type
+                    - generic [ref=f138e236] [cursor=pointer]:
+                      - generic [ref=f138e237]: brands
+                      - img [ref=f138e238]
+                  - generic [ref=f138e240]:
+                    - generic [ref=f138e241]: Volatility
+                    - generic [ref=f138e246] [cursor=pointer]:
+                      - generic [ref=f138e247]: Volatile + Stable
+                      - img [ref=f138e248]
+                - generic [ref=f138e251]:
+                  - link "GazeTV 880 Volume +99X+ Growth Social networking and entertainment platform leveraging Web 3.0 and blockchain technologies. It aims to create a community-owned and socially conscious environment that empowers content creators and incentivizes users through token-based rewards. GazeTV primarily targets content creators and users interested in decentralized platforms and blockchain-based incentives. Track Topic" [ref=f138e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gazetv
+                    - link "GazeTV 880 Volume +99X+ Growth Social networking and entertainment platform leveraging Web 3.0 and blockchain technologies. It aims to create a community-owned and socially conscious environment that empowers content creators and incentivizes users through token-based rewards. GazeTV primarily targets content creators and users interested in decentralized platforms and blockchain-based incentives. Track Topic" [ref=f138e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gazetv
+                      - generic [ref=f138e255]:
+                        - generic [ref=f138e256]:
+                          - generic [ref=f138e258]: GazeTV
+                          - generic [ref=f138e261]:
+                            - generic [ref=f138e262]:
+                              - generic [ref=f138e263]: "880"
+                              - generic [ref=f138e264]: Volume
+                            - generic [ref=f138e265]:
+                              - generic [ref=f138e266]: +99X+
+                              - generic [ref=f138e267]: Growth
+                        - generic [ref=f138e271]:
+                          - generic [ref=f138e272]: Social networking and entertainment platform leveraging Web 3.0 and blockchain technologies. It aims to create a community-owned and socially conscious environment that empowers content creators and incentivizes users through token-based rewards. GazeTV primarily targets content creators and users interested in decentralized platforms and blockchain-based incentives.
+                          - generic [ref=f138e276]: Track Topic
+                  - link "Lovescape 60.5K Volume +99X+ Growth AI-based platform that generates photorealistic, uncensored adult content, offering users full control and privacy over the content they create. It differentiates itself by providing a high level of customization and privacy, allowing users to tailor content to their preferences while ensuring discretion. The platform primarily targets adults seeking personalized adult content with an emphasis on privacy and user control. Track Topic" [ref=f138e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lovescape
+                    - link "Lovescape 60.5K Volume +99X+ Growth AI-based platform that generates photorealistic, uncensored adult content, offering users full control and privacy over the content they create. It differentiates itself by providing a high level of customization and privacy, allowing users to tailor content to their preferences while ensuring discretion. The platform primarily targets adults seeking personalized adult content with an emphasis on privacy and user control. Track Topic" [ref=f138e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lovescape
+                      - generic [ref=f138e280]:
+                        - generic [ref=f138e281]:
+                          - generic [ref=f138e283]: Lovescape
+                          - generic [ref=f138e286]:
+                            - generic [ref=f138e287]:
+                              - generic [ref=f138e288]: 60.5K
+                              - generic [ref=f138e289]: Volume
+                            - generic [ref=f138e290]:
+                              - generic [ref=f138e291]: +99X+
+                              - generic [ref=f138e292]: Growth
+                        - generic [ref=f138e296]:
+                          - generic [ref=f138e297]: AI-based platform that generates photorealistic, uncensored adult content, offering users full control and privacy over the content they create. It differentiates itself by providing a high level of customization and privacy, allowing users to tailor content to their preferences while ensuring discretion. The platform primarily targets adults seeking personalized adult content with an emphasis on privacy and user control.
+                          - generic [ref=f138e301]: Track Topic
+                  - link "Polymarket betting 27.1K Volume +99X+ Growth Decentralized prediction market platform operating on the Ethereum blockchain, allowing users to wager on the outcomes of real-world events using cryptocurrency. It differentiates itself by leveraging blockchain technology to provide a transparent and secure environment for betting, with a focus on diverse event categories and user-generated markets. The platform primarily targets cryptocurrency enthusiasts and individuals interested in speculative betting on global events. Track Topic" [ref=f138e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/polymarket-betting-v82p57WF
+                    - link "Polymarket betting 27.1K Volume +99X+ Growth Decentralized prediction market platform operating on the Ethereum blockchain, allowing users to wager on the outcomes of real-world events using cryptocurrency. It differentiates itself by leveraging blockchain technology to provide a transparent and secure environment for betting, with a focus on diverse event categories and user-generated markets. The platform primarily targets cryptocurrency enthusiasts and individuals interested in speculative betting on global events. Track Topic" [ref=f138e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/polymarket-betting-v82p57WF
+                      - generic [ref=f138e305]:
+                        - generic [ref=f138e306]:
+                          - generic [ref=f138e308]: Polymarket betting
+                          - generic [ref=f138e311]:
+                            - generic [ref=f138e312]:
+                              - generic [ref=f138e313]: 27.1K
+                              - generic [ref=f138e314]: Volume
+                            - generic [ref=f138e315]:
+                              - generic [ref=f138e316]: +99X+
+                              - generic [ref=f138e317]: Growth
+                        - generic [ref=f138e321]:
+                          - generic [ref=f138e322]: Decentralized prediction market platform operating on the Ethereum blockchain, allowing users to wager on the outcomes of real-world events using cryptocurrency. It differentiates itself by leveraging blockchain technology to provide a transparent and secure environment for betting, with a focus on diverse event categories and user-generated markets. The platform primarily targets cryptocurrency enthusiasts and individuals interested in speculative betting on global events.
+                          - generic [ref=f138e326]: Track Topic
+                  - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f138e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                    - link "Spicychat 3.35M Volume +99X+ Growth Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions. Track Topic" [ref=f138e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spicychat
+                      - generic [ref=f138e330]:
+                        - generic [ref=f138e331]:
+                          - generic [ref=f138e333]: Spicychat
+                          - generic [ref=f138e336]:
+                            - generic [ref=f138e337]:
+                              - generic [ref=f138e338]: 3.35M
+                              - generic [ref=f138e339]: Volume
+                            - generic [ref=f138e340]:
+                              - generic [ref=f138e341]: +99X+
+                              - generic [ref=f138e342]: Growth
+                        - generic [ref=f138e346]:
+                          - generic [ref=f138e347]: Platform that provides fully uncensored chats, allowing users to save chats, favorite chatbots, and create their own characters. Spicychat offers both free and premium accounts, with the premium service providing reduced waiting times, differentiating it from other chat platforms. The platform primarily targets users seeking unrestricted chat experiences and customizable chatbot interactions.
+                          - generic [ref=f138e351]: Track Topic
+                  - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f138e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                    - link "Ttsmaker 246K Volume +99X+ Growth Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service. Track Topic" [ref=f138e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ttsmaker
+                      - generic [ref=f138e355]:
+                        - generic [ref=f138e356]:
+                          - generic [ref=f138e358]: Ttsmaker
+                          - generic [ref=f138e361]:
+                            - generic [ref=f138e362]:
+                              - generic [ref=f138e363]: 246K
+                              - generic [ref=f138e364]: Volume
+                            - generic [ref=f138e365]:
+                              - generic [ref=f138e366]: +99X+
+                              - generic [ref=f138e367]: Growth
+                        - generic [ref=f138e371]:
+                          - generic [ref=f138e372]: Free text-to-speech tool and online text reader that converts text to speech. It supports over 100 languages and offers more than 100 voice styles, providing a versatile solution for various text-to-speech needs. TTSMaker is beneficial for individuals and businesses seeking an accessible and multilingual text-to-speech service.
+                          - generic [ref=f138e376]: Track Topic
+                  - link "Xpanceo 2.4K Volume +9500% Growth Track Topic" [ref=f138e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/xpanceo-sGBdJfNw
+                    - link "Xpanceo 2.4K Volume +9500% Growth Track Topic" [ref=f138e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/xpanceo-sGBdJfNw
+                      - generic [ref=f138e380]:
+                        - generic [ref=f138e381]:
+                          - generic [ref=f138e383]: Xpanceo
+                          - generic [ref=f138e386]:
+                            - generic [ref=f138e387]:
+                              - generic [ref=f138e388]: 2.4K
+                              - generic [ref=f138e389]: Volume
+                            - generic [ref=f138e390]:
+                              - generic [ref=f138e391]: +9500%
+                              - generic [ref=f138e392]: Growth
+                        - generic [ref=f138e401]: Track Topic
+                  - link "Draftea 22.2K Volume +8900% Growth A daily fantasy sports (DFS) platform catering to the Spanish-speaking market, allowing users to create their own dream teams and compete for monetary prizes. Draftea differentiates itself by focusing on the Spanish-speaking audience and providing a localized experience tailored to their preferences. The platform primarily targets sports enthusiasts and fantasy sports players looking for a competitive and engaging way to enjoy their favorite sports. Track Topic" [ref=f138e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/draftea
+                    - link "Draftea 22.2K Volume +8900% Growth A daily fantasy sports (DFS) platform catering to the Spanish-speaking market, allowing users to create their own dream teams and compete for monetary prizes. Draftea differentiates itself by focusing on the Spanish-speaking audience and providing a localized experience tailored to their preferences. The platform primarily targets sports enthusiasts and fantasy sports players looking for a competitive and engaging way to enjoy their favorite sports. Track Topic" [ref=f138e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/draftea
+                      - generic [ref=f138e405]:
+                        - generic [ref=f138e406]:
+                          - generic [ref=f138e408]: Draftea
+                          - generic [ref=f138e411]:
+                            - generic [ref=f138e412]:
+                              - generic [ref=f138e413]: 22.2K
+                              - generic [ref=f138e414]: Volume
+                            - generic [ref=f138e415]:
+                              - generic [ref=f138e416]: +8900%
+                              - generic [ref=f138e417]: Growth
+                        - generic [ref=f138e421]:
+                          - generic [ref=f138e422]: A daily fantasy sports (DFS) platform catering to the Spanish-speaking market, allowing users to create their own dream teams and compete for monetary prizes. Draftea differentiates itself by focusing on the Spanish-speaking audience and providing a localized experience tailored to their preferences. The platform primarily targets sports enthusiasts and fantasy sports players looking for a competitive and engaging way to enjoy their favorite sports.
+                          - generic [ref=f138e426]: Track Topic
+                  - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f138e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                    - link "Team ai 3.6K Volume +7000% Growth Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities. Track Topic" [ref=f138e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/team-ai
+                      - generic [ref=f138e430]:
+                        - generic [ref=f138e431]:
+                          - generic [ref=f138e433]: Team ai
+                          - generic [ref=f138e436]:
+                            - generic [ref=f138e437]:
+                              - generic [ref=f138e438]: 3.6K
+                              - generic [ref=f138e439]: Volume
+                            - generic [ref=f138e440]:
+                              - generic [ref=f138e441]: +7000%
+                              - generic [ref=f138e442]: Growth
+                        - generic [ref=f138e446]:
+                          - generic [ref=f138e447]: Company that provides a platform enabling organizations to capture key insights from candidates in real-time and get predicted compatibility scores using artificial intelligence. Team ai differentiates itself by offering interview analytics that help clients hire more effectively through data-driven insights. The platform is primarily targeted at HR professionals and organizations looking to enhance their recruitment processes with advanced AI capabilities.
+                          - generic [ref=f138e451]: Track Topic
+                  - link "Holbrook pickleball 3.6K Volume +6800% Growth The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport. Track Topic" [ref=f138e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/holbrook-pickleball
+                    - link "Holbrook pickleball 3.6K Volume +6800% Growth The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport. Track Topic" [ref=f138e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/holbrook-pickleball
+                      - generic [ref=f138e455]:
+                        - generic [ref=f138e456]:
+                          - generic [ref=f138e458]: Holbrook pickleball
+                          - generic [ref=f138e461]:
+                            - generic [ref=f138e462]:
+                              - generic [ref=f138e463]: 3.6K
+                              - generic [ref=f138e464]: Volume
+                            - generic [ref=f138e465]:
+                              - generic [ref=f138e466]: +6800%
+                              - generic [ref=f138e467]: Growth
+                        - generic [ref=f138e471]:
+                          - generic [ref=f138e472]: The Holbrook Pickleball Complex is a recreational facility featuring six outdoor pickleball courts equipped with lighting. Managed by the Town of Huntersville's Parks and Recreation Department, it provides a venue for both casual and competitive play, enhancing community engagement and promoting physical activity. The complex primarily serves local residents and pickleball enthusiasts looking for a well-maintained and accessible place to play the sport.
+                          - generic [ref=f138e476]: Track Topic
+                  - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f138e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/owala
+                    - link "Owala 2.24M Volume +6600% Growth Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use. Track Topic" [ref=f138e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/owala
+                      - generic [ref=f138e480]:
+                        - generic [ref=f138e481]:
+                          - generic [ref=f138e483]: Owala
+                          - generic [ref=f138e486]:
+                            - generic [ref=f138e487]:
+                              - generic [ref=f138e488]: 2.24M
+                              - generic [ref=f138e489]: Volume
+                            - generic [ref=f138e490]:
+                              - generic [ref=f138e491]: +6600%
+                              - generic [ref=f138e492]: Growth
+                        - generic [ref=f138e496]:
+                          - generic [ref=f138e497]: Company that designs and manufactures water bottles known for their innovative and user-friendly designs. Owala® differentiates itself with features like the FreeSip bottle, which combines a straw and spout for versatile drinking options, and emphasizes creating products that encourage hydration. Their water bottles are popular among individuals seeking BPA-free, insulated stainless steel options for sports, travel, and everyday use.
+                          - generic [ref=f138e501]: Track Topic
+                  - link "Sunroom app 590 Volume +6500% Growth The Sunroom app is a platform that allows users to download and browse content for free, see private content, and chat with their favorite creators. It emphasizes user engagement through features like 'Liking' posts to help users get noticed by creators, differentiating itself by fostering a more interactive and personalized experience. The app primarily targets individuals who are interested in exclusive content and direct interaction with content creators. Track Topic" [ref=f138e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sunroom-app
+                    - link "Sunroom app 590 Volume +6500% Growth The Sunroom app is a platform that allows users to download and browse content for free, see private content, and chat with their favorite creators. It emphasizes user engagement through features like 'Liking' posts to help users get noticed by creators, differentiating itself by fostering a more interactive and personalized experience. The app primarily targets individuals who are interested in exclusive content and direct interaction with content creators. Track Topic" [ref=f138e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sunroom-app
+                      - generic [ref=f138e505]:
+                        - generic [ref=f138e506]:
+                          - generic [ref=f138e508]: Sunroom app
+                          - generic [ref=f138e511]:
+                            - generic [ref=f138e512]:
+                              - generic [ref=f138e513]: "590"
+                              - generic [ref=f138e514]: Volume
+                            - generic [ref=f138e515]:
+                              - generic [ref=f138e516]: +6500%
+                              - generic [ref=f138e517]: Growth
+                        - generic [ref=f138e521]:
+                          - generic [ref=f138e522]: The Sunroom app is a platform that allows users to download and browse content for free, see private content, and chat with their favorite creators. It emphasizes user engagement through features like 'Liking' posts to help users get noticed by creators, differentiating itself by fostering a more interactive and personalized experience. The app primarily targets individuals who are interested in exclusive content and direct interaction with content creators.
+                          - generic [ref=f138e526]: Track Topic
+                  - link "Nuphy 74K Volume +6400% Growth Company specializing in wireless mechanical keyboards, offering products like the Air75 V2, Air96, and Halo75 V2. These keyboards are distinguished by their customizable features, high ratings, and wireless capabilities, providing a premium typing experience. The target demographic includes tech enthusiasts, gamers, and professionals seeking high-quality, customizable keyboard solutions. Track Topic" [ref=f138e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nuphy
+                    - link "Nuphy 74K Volume +6400% Growth Company specializing in wireless mechanical keyboards, offering products like the Air75 V2, Air96, and Halo75 V2. These keyboards are distinguished by their customizable features, high ratings, and wireless capabilities, providing a premium typing experience. The target demographic includes tech enthusiasts, gamers, and professionals seeking high-quality, customizable keyboard solutions. Track Topic" [ref=f138e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nuphy
+                      - generic [ref=f138e530]:
+                        - generic [ref=f138e531]:
+                          - generic [ref=f138e533]: Nuphy
+                          - generic [ref=f138e536]:
+                            - generic [ref=f138e537]:
+                              - generic [ref=f138e538]: 74K
+                              - generic [ref=f138e539]: Volume
+                            - generic [ref=f138e540]:
+                              - generic [ref=f138e541]: +6400%
+                              - generic [ref=f138e542]: Growth
+                        - generic [ref=f138e546]:
+                          - generic [ref=f138e547]: Company specializing in wireless mechanical keyboards, offering products like the Air75 V2, Air96, and Halo75 V2. These keyboards are distinguished by their customizable features, high ratings, and wireless capabilities, providing a premium typing experience. The target demographic includes tech enthusiasts, gamers, and professionals seeking high-quality, customizable keyboard solutions.
+                          - generic [ref=f138e551]: Track Topic
+                  - link "Muck Rack Daily 20 Volume +5900% Growth Daily digest of journalism curated and written by journalists, delivered to subscribers' inboxes. Muck Rack Daily provides a summary of the most important news stories and trends, offering insights and updates from various media outlets. It is targeted at media professionals, journalists, and news enthusiasts who seek a concise and reliable overview of current events. Track Topic" [ref=f138e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/muck-rack-daily
+                    - link "Muck Rack Daily 20 Volume +5900% Growth Daily digest of journalism curated and written by journalists, delivered to subscribers' inboxes. Muck Rack Daily provides a summary of the most important news stories and trends, offering insights and updates from various media outlets. It is targeted at media professionals, journalists, and news enthusiasts who seek a concise and reliable overview of current events. Track Topic" [ref=f138e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/muck-rack-daily
+                      - generic [ref=f138e555]:
+                        - generic [ref=f138e556]:
+                          - generic [ref=f138e558]: Muck Rack Daily
+                          - generic [ref=f138e561]:
+                            - generic [ref=f138e562]:
+                              - generic [ref=f138e563]: "20"
+                              - generic [ref=f138e564]: Volume
+                            - generic [ref=f138e565]:
+                              - generic [ref=f138e566]: +5900%
+                              - generic [ref=f138e567]: Growth
+                        - generic [ref=f138e571]:
+                          - generic [ref=f138e572]: Daily digest of journalism curated and written by journalists, delivered to subscribers' inboxes. Muck Rack Daily provides a summary of the most important news stories and trends, offering insights and updates from various media outlets. It is targeted at media professionals, journalists, and news enthusiasts who seek a concise and reliable overview of current events.
+                          - generic [ref=f138e576]: Track Topic
+                  - link "evoretro 2.9K Volume +5200% Growth Company specializing in affordable video game accessories and collector products. Evoretro offers a range of items including USB controllers, toys, box protectors, and binders designed to protect, store, organize, and display valuable trading cards, differentiating itself with a focus on affordability and collector needs. The target demographic includes video game enthusiasts and collectors seeking cost-effective solutions for their gaming and collectible storage needs. Track Topic" [ref=f138e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/evoretro
+                    - link "evoretro 2.9K Volume +5200% Growth Company specializing in affordable video game accessories and collector products. Evoretro offers a range of items including USB controllers, toys, box protectors, and binders designed to protect, store, organize, and display valuable trading cards, differentiating itself with a focus on affordability and collector needs. The target demographic includes video game enthusiasts and collectors seeking cost-effective solutions for their gaming and collectible storage needs. Track Topic" [ref=f138e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/evoretro
+                      - generic [ref=f138e580]:
+                        - generic [ref=f138e581]:
+                          - generic [ref=f138e583]: evoretro
+                          - generic [ref=f138e586]:
+                            - generic [ref=f138e587]:
+                              - generic [ref=f138e588]: 2.9K
+                              - generic [ref=f138e589]: Volume
+                            - generic [ref=f138e590]:
+                              - generic [ref=f138e591]: +5200%
+                              - generic [ref=f138e592]: Growth
+                        - generic [ref=f138e596]:
+                          - generic [ref=f138e597]: Company specializing in affordable video game accessories and collector products. Evoretro offers a range of items including USB controllers, toys, box protectors, and binders designed to protect, store, organize, and display valuable trading cards, differentiating itself with a focus on affordability and collector needs. The target demographic includes video game enthusiasts and collectors seeking cost-effective solutions for their gaming and collectible storage needs.
+                          - generic [ref=f138e601]: Track Topic
+                  - link "PrizePicks 135K Volume +4200% Growth PrizePicks is a daily fantasy sports platform that allows users to make predictions on the performance of individual athletes in various sports. It differentiates itself by offering a simple and user-friendly interface where users can select over/under predictions on player statistics rather than drafting entire teams. The platform primarily targets sports enthusiasts and fantasy sports players looking for a straightforward and engaging way to participate in daily fantasy sports contests. Track Topic" [ref=f138e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/prizepicks
+                    - link "PrizePicks 135K Volume +4200% Growth PrizePicks is a daily fantasy sports platform that allows users to make predictions on the performance of individual athletes in various sports. It differentiates itself by offering a simple and user-friendly interface where users can select over/under predictions on player statistics rather than drafting entire teams. The platform primarily targets sports enthusiasts and fantasy sports players looking for a straightforward and engaging way to participate in daily fantasy sports contests. Track Topic" [ref=f138e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/prizepicks
+                      - generic [ref=f138e605]:
+                        - generic [ref=f138e606]:
+                          - generic [ref=f138e608]: PrizePicks
+                          - generic [ref=f138e611]:
+                            - generic [ref=f138e612]:
+                              - generic [ref=f138e613]: 135K
+                              - generic [ref=f138e614]: Volume
+                            - generic [ref=f138e615]:
+                              - generic [ref=f138e616]: +4200%
+                              - generic [ref=f138e617]: Growth
+                        - generic [ref=f138e621]:
+                          - generic [ref=f138e622]: PrizePicks is a daily fantasy sports platform that allows users to make predictions on the performance of individual athletes in various sports. It differentiates itself by offering a simple and user-friendly interface where users can select over/under predictions on player statistics rather than drafting entire teams. The platform primarily targets sports enthusiasts and fantasy sports players looking for a straightforward and engaging way to participate in daily fantasy sports contests.
+                          - generic [ref=f138e626]: Track Topic
+                  - link "Status ai 6.6K Volume +4200% Growth Status AI is a social simulation game platform that allows users to create personas, interact with AI-generated characters, and participate in virtual online communities inspired by social media dynamics. The platform combines AI-driven conversations, roleplay mechanics, and customizable digital identities to simulate influencer culture and online social interactions, differentiating itself through its focus on immersive AI-powered social storytelling similar to life simulation games. Status AI primarily targets Gen Z users, gaming enthusiasts, and social media audiences interested in virtual identity exploration, fandom culture, and interactive AI experiences. Track Topic" [ref=f138e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/status-ai
+                    - link "Status ai 6.6K Volume +4200% Growth Status AI is a social simulation game platform that allows users to create personas, interact with AI-generated characters, and participate in virtual online communities inspired by social media dynamics. The platform combines AI-driven conversations, roleplay mechanics, and customizable digital identities to simulate influencer culture and online social interactions, differentiating itself through its focus on immersive AI-powered social storytelling similar to life simulation games. Status AI primarily targets Gen Z users, gaming enthusiasts, and social media audiences interested in virtual identity exploration, fandom culture, and interactive AI experiences. Track Topic" [ref=f138e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/status-ai
+                      - generic [ref=f138e630]:
+                        - generic [ref=f138e631]:
+                          - generic [ref=f138e633]: Status ai
+                          - generic [ref=f138e636]:
+                            - generic [ref=f138e637]:
+                              - generic [ref=f138e638]: 6.6K
+                              - generic [ref=f138e639]: Volume
+                            - generic [ref=f138e640]:
+                              - generic [ref=f138e641]: +4200%
+                              - generic [ref=f138e642]: Growth
+                        - generic [ref=f138e646]:
+                          - generic [ref=f138e647]: Status AI is a social simulation game platform that allows users to create personas, interact with AI-generated characters, and participate in virtual online communities inspired by social media dynamics. The platform combines AI-driven conversations, roleplay mechanics, and customizable digital identities to simulate influencer culture and online social interactions, differentiating itself through its focus on immersive AI-powered social storytelling similar to life simulation games. Status AI primarily targets Gen Z users, gaming enthusiasts, and social media audiences interested in virtual identity exploration, fandom culture, and interactive AI experiences.
+                          - generic [ref=f138e651]: Track Topic
+                  - link "Rgb mini led 8.1K Volume +3150% Growth RGB mini LED technology involves the use of individual red, green, and blue LEDs positioned behind an LCD panel to enhance display performance. This technology eliminates the need for a Quantum Dot Enhancement Film (QDEF) layer, potentially offering improved color accuracy and brightness compared to traditional LED displays. It is primarily targeted at consumers seeking high-quality visual experiences in televisions, monitors, and other display devices. Track Topic" [ref=f138e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rgb-mini-led-PwboA9vD
+                    - link "Rgb mini led 8.1K Volume +3150% Growth RGB mini LED technology involves the use of individual red, green, and blue LEDs positioned behind an LCD panel to enhance display performance. This technology eliminates the need for a Quantum Dot Enhancement Film (QDEF) layer, potentially offering improved color accuracy and brightness compared to traditional LED displays. It is primarily targeted at consumers seeking high-quality visual experiences in televisions, monitors, and other display devices. Track Topic" [ref=f138e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rgb-mini-led-PwboA9vD
+                      - generic [ref=f138e655]:
+                        - generic [ref=f138e656]:
+                          - generic [ref=f138e658]: Rgb mini led
+                          - generic [ref=f138e661]:
+                            - generic [ref=f138e662]:
+                              - generic [ref=f138e663]: 8.1K
+                              - generic [ref=f138e664]: Volume
+                            - generic [ref=f138e665]:
+                              - generic [ref=f138e666]: +3150%
+                              - generic [ref=f138e667]: Growth
+                        - generic [ref=f138e671]:
+                          - generic [ref=f138e672]: RGB mini LED technology involves the use of individual red, green, and blue LEDs positioned behind an LCD panel to enhance display performance. This technology eliminates the need for a Quantum Dot Enhancement Film (QDEF) layer, potentially offering improved color accuracy and brightness compared to traditional LED displays. It is primarily targeted at consumers seeking high-quality visual experiences in televisions, monitors, and other display devices.
+                          - generic [ref=f138e676]: Track Topic
+                  - link "Ayaneo 60.5K Volume +3000% Growth A brand founded in 2020 that specializes in portable gaming consoles. The company differentiates itself by combining high-performance hardware with a user-friendly interface, aiming to provide a seamless gaming experience on the go. Ayaneo primarily targets gamers who seek a portable yet powerful gaming solution. Track Topic" [ref=f138e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ayaneo
+                    - link "Ayaneo 60.5K Volume +3000% Growth A brand founded in 2020 that specializes in portable gaming consoles. The company differentiates itself by combining high-performance hardware with a user-friendly interface, aiming to provide a seamless gaming experience on the go. Ayaneo primarily targets gamers who seek a portable yet powerful gaming solution. Track Topic" [ref=f138e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ayaneo
+                      - generic [ref=f138e680]:
+                        - generic [ref=f138e681]:
+                          - generic [ref=f138e683]: Ayaneo
+                          - generic [ref=f138e686]:
+                            - generic [ref=f138e687]:
+                              - generic [ref=f138e688]: 60.5K
+                              - generic [ref=f138e689]: Volume
+                            - generic [ref=f138e690]:
+                              - generic [ref=f138e691]: +3000%
+                              - generic [ref=f138e692]: Growth
+                        - generic [ref=f138e696]:
+                          - generic [ref=f138e697]: A brand founded in 2020 that specializes in portable gaming consoles. The company differentiates itself by combining high-performance hardware with a user-friendly interface, aiming to provide a seamless gaming experience on the go. Ayaneo primarily targets gamers who seek a portable yet powerful gaming solution.
+                          - generic [ref=f138e701]: Track Topic
+                  - link "DUPR 74K Volume +3000% Growth Rating system that provides clubs and organizations with universal, real-time ratings for pickleball players. The system is based solely on players' results, ensuring objectivity and accuracy in player rankings across various competitive contexts such as leagues, organized play, tournaments, and round robins. DUPR is beneficial for pickleball clubs, organizations, and players seeking a standardized and reliable method for assessing player performance. Track Topic" [ref=f138e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dupr
+                    - link "DUPR 74K Volume +3000% Growth Rating system that provides clubs and organizations with universal, real-time ratings for pickleball players. The system is based solely on players' results, ensuring objectivity and accuracy in player rankings across various competitive contexts such as leagues, organized play, tournaments, and round robins. DUPR is beneficial for pickleball clubs, organizations, and players seeking a standardized and reliable method for assessing player performance. Track Topic" [ref=f138e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dupr
+                      - generic [ref=f138e705]:
+                        - generic [ref=f138e706]:
+                          - generic [ref=f138e708]: DUPR
+                          - generic [ref=f138e711]:
+                            - generic [ref=f138e712]:
+                              - generic [ref=f138e713]: 74K
+                              - generic [ref=f138e714]: Volume
+                            - generic [ref=f138e715]:
+                              - generic [ref=f138e716]: +3000%
+                              - generic [ref=f138e717]: Growth
+                        - generic [ref=f138e721]:
+                          - generic [ref=f138e722]: Rating system that provides clubs and organizations with universal, real-time ratings for pickleball players. The system is based solely on players' results, ensuring objectivity and accuracy in player rankings across various competitive contexts such as leagues, organized play, tournaments, and round robins. DUPR is beneficial for pickleball clubs, organizations, and players seeking a standardized and reliable method for assessing player performance.
+                          - generic [ref=f138e726]: Track Topic
+                  - link "Blender today 90 Volume +2600% Growth Blender is an open-source 3D creation suite that supports the entirety of the 3D pipeline, including modeling, rigging, animation, simulation, rendering, compositing, and motion tracking. It is widely used for creating animated films, visual effects, art, 3D printed models, and video games, offering a comprehensive set of tools for both beginners and professionals. Blender is particularly popular among independent artists, small studios, and hobbyists due to its robust features and free availability. Track Topic" [ref=f138e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/blender-today
+                    - link "Blender today 90 Volume +2600% Growth Blender is an open-source 3D creation suite that supports the entirety of the 3D pipeline, including modeling, rigging, animation, simulation, rendering, compositing, and motion tracking. It is widely used for creating animated films, visual effects, art, 3D printed models, and video games, offering a comprehensive set of tools for both beginners and professionals. Blender is particularly popular among independent artists, small studios, and hobbyists due to its robust features and free availability. Track Topic" [ref=f138e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/blender-today
+                      - generic [ref=f138e730]:
+                        - generic [ref=f138e731]:
+                          - generic [ref=f138e733]: Blender today
+                          - generic [ref=f138e736]:
+                            - generic [ref=f138e737]:
+                              - generic [ref=f138e738]: "90"
+                              - generic [ref=f138e739]: Volume
+                            - generic [ref=f138e740]:
+                              - generic [ref=f138e741]: +2600%
+                              - generic [ref=f138e742]: Growth
+                        - generic [ref=f138e746]:
+                          - generic [ref=f138e747]: Blender is an open-source 3D creation suite that supports the entirety of the 3D pipeline, including modeling, rigging, animation, simulation, rendering, compositing, and motion tracking. It is widely used for creating animated films, visual effects, art, 3D printed models, and video games, offering a comprehensive set of tools for both beginners and professionals. Blender is particularly popular among independent artists, small studios, and hobbyists due to its robust features and free availability.
+                          - generic [ref=f138e751]: Track Topic
+                  - link "Spatial app 8.1K Volume +2600% Growth Platform that enables users to transform their 3D creations into live multiplayer experiences accessible across web, mobile, and VR. It allows creators to build an audience and share their creations globally, offering a unique space for interactive and immersive content. The Spatial app is particularly beneficial for 3D artists, game developers, and educators looking to engage with a wider audience through innovative virtual experiences. Track Topic" [ref=f138e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spatial-app
+                    - link "Spatial app 8.1K Volume +2600% Growth Platform that enables users to transform their 3D creations into live multiplayer experiences accessible across web, mobile, and VR. It allows creators to build an audience and share their creations globally, offering a unique space for interactive and immersive content. The Spatial app is particularly beneficial for 3D artists, game developers, and educators looking to engage with a wider audience through innovative virtual experiences. Track Topic" [ref=f138e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spatial-app
+                      - generic [ref=f138e755]:
+                        - generic [ref=f138e756]:
+                          - generic [ref=f138e758]: Spatial app
+                          - generic [ref=f138e761]:
+                            - generic [ref=f138e762]:
+                              - generic [ref=f138e763]: 8.1K
+                              - generic [ref=f138e764]: Volume
+                            - generic [ref=f138e765]:
+                              - generic [ref=f138e766]: +2600%
+                              - generic [ref=f138e767]: Growth
+                        - generic [ref=f138e771]:
+                          - generic [ref=f138e772]: Platform that enables users to transform their 3D creations into live multiplayer experiences accessible across web, mobile, and VR. It allows creators to build an audience and share their creations globally, offering a unique space for interactive and immersive content. The Spatial app is particularly beneficial for 3D artists, game developers, and educators looking to engage with a wider audience through innovative virtual experiences.
+                          - generic [ref=f138e776]: Track Topic
+                  - link "Synthesia ai 49.5K Volume +2250% Growth AI video creation platform that enables users to produce professional videos without traditional video production equipment. It leverages machine learning to generate videos featuring human presenters by converting typed text into spoken content, streamlining the video creation process. Synthesia AI is particularly useful for businesses, educators, and content creators seeking an efficient and cost-effective way to produce high-quality video content. Track Topic" [ref=f138e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/synthesia-ai
+                    - link "Synthesia ai 49.5K Volume +2250% Growth AI video creation platform that enables users to produce professional videos without traditional video production equipment. It leverages machine learning to generate videos featuring human presenters by converting typed text into spoken content, streamlining the video creation process. Synthesia AI is particularly useful for businesses, educators, and content creators seeking an efficient and cost-effective way to produce high-quality video content. Track Topic" [ref=f138e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/synthesia-ai
+                      - generic [ref=f138e780]:
+                        - generic [ref=f138e781]:
+                          - generic [ref=f138e783]: Synthesia ai
+                          - generic [ref=f138e786]:
+                            - generic [ref=f138e787]:
+                              - generic [ref=f138e788]: 49.5K
+                              - generic [ref=f138e789]: Volume
+                            - generic [ref=f138e790]:
+                              - generic [ref=f138e791]: +2250%
+                              - generic [ref=f138e792]: Growth
+                        - generic [ref=f138e796]:
+                          - generic [ref=f138e797]: AI video creation platform that enables users to produce professional videos without traditional video production equipment. It leverages machine learning to generate videos featuring human presenters by converting typed text into spoken content, streamlining the video creation process. Synthesia AI is particularly useful for businesses, educators, and content creators seeking an efficient and cost-effective way to produce high-quality video content.
+                          - generic [ref=f138e801]: Track Topic
+                  - link "Resemble AI 22.2K Volume +2100% Growth Resemble AI is a voice technology platform that leverages artificial intelligence to create high-quality synthetic voices for a range of applications, including voiceovers, virtual assistants, and interactive media. The platform offers tools for voice cloning, real-time voice modulation, and multilingual speech synthesis, allowing users to generate custom AI voices that closely mimic human speech. Resemble AI is targeted at content creators, developers, and businesses looking to integrate realistic AI-generated voices into their products or services for enhanced user interaction and media production. Track Topic" [ref=f138e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/resemble-ai
+                    - link "Resemble AI 22.2K Volume +2100% Growth Resemble AI is a voice technology platform that leverages artificial intelligence to create high-quality synthetic voices for a range of applications, including voiceovers, virtual assistants, and interactive media. The platform offers tools for voice cloning, real-time voice modulation, and multilingual speech synthesis, allowing users to generate custom AI voices that closely mimic human speech. Resemble AI is targeted at content creators, developers, and businesses looking to integrate realistic AI-generated voices into their products or services for enhanced user interaction and media production. Track Topic" [ref=f138e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/resemble-ai
+                      - generic [ref=f138e805]:
+                        - generic [ref=f138e806]:
+                          - generic [ref=f138e808]: Resemble AI
+                          - generic [ref=f138e811]:
+                            - generic [ref=f138e812]:
+                              - generic [ref=f138e813]: 22.2K
+                              - generic [ref=f138e814]: Volume
+                            - generic [ref=f138e815]:
+                              - generic [ref=f138e816]: +2100%
+                              - generic [ref=f138e817]: Growth
+                        - generic [ref=f138e821]:
+                          - generic [ref=f138e822]: Resemble AI is a voice technology platform that leverages artificial intelligence to create high-quality synthetic voices for a range of applications, including voiceovers, virtual assistants, and interactive media. The platform offers tools for voice cloning, real-time voice modulation, and multilingual speech synthesis, allowing users to generate custom AI voices that closely mimic human speech. Resemble AI is targeted at content creators, developers, and businesses looking to integrate realistic AI-generated voices into their products or services for enhanced user interaction and media production.
+                          - generic [ref=f138e826]: Track Topic
+                  - link "Game influencer 880 Volume +2000% Growth Internet marketing service based in Munich, Germany, specializing in influencer marketing campaigns for the gaming industry. GameInfluencer GmbH differentiates itself by collaborating with gaming influencers to promote games and gaming-related products, leveraging the influencers' reach and engagement to drive marketing success. The service primarily targets game developers, publishers, and brands looking to enhance their visibility and engagement within the gaming community. Track Topic" [ref=f138e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/game-influencer
+                    - link "Game influencer 880 Volume +2000% Growth Internet marketing service based in Munich, Germany, specializing in influencer marketing campaigns for the gaming industry. GameInfluencer GmbH differentiates itself by collaborating with gaming influencers to promote games and gaming-related products, leveraging the influencers' reach and engagement to drive marketing success. The service primarily targets game developers, publishers, and brands looking to enhance their visibility and engagement within the gaming community. Track Topic" [ref=f138e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/game-influencer
+                      - generic [ref=f138e830]:
+                        - generic [ref=f138e831]:
+                          - generic [ref=f138e833]: Game influencer
+                          - generic [ref=f138e836]:
+                            - generic [ref=f138e837]:
+                              - generic [ref=f138e838]: "880"
+                              - generic [ref=f138e839]: Volume
+                            - generic [ref=f138e840]:
+                              - generic [ref=f138e841]: +2000%
+                              - generic [ref=f138e842]: Growth
+                        - generic [ref=f138e846]:
+                          - generic [ref=f138e847]: Internet marketing service based in Munich, Germany, specializing in influencer marketing campaigns for the gaming industry. GameInfluencer GmbH differentiates itself by collaborating with gaming influencers to promote games and gaming-related products, leveraging the influencers' reach and engagement to drive marketing success. The service primarily targets game developers, publishers, and brands looking to enhance their visibility and engagement within the gaming community.
+                          - generic [ref=f138e851]: Track Topic
+                  - link "Backloggd 135K Volume +1975% Growth Platform where users can virtually track their game collection, keep their backlog updated, rate the games they've played, and add upcoming games to their wishlist. It differentiates itself by providing a comprehensive and user-friendly interface for managing and reviewing video game collections, enhancing the gaming experience through community engagement and personalized recommendations. Backloggd primarily targets gamers who want to organize their game libraries, share their gaming experiences, and discover new titles. Track Topic" [ref=f138e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/backloggd
+                    - link "Backloggd 135K Volume +1975% Growth Platform where users can virtually track their game collection, keep their backlog updated, rate the games they've played, and add upcoming games to their wishlist. It differentiates itself by providing a comprehensive and user-friendly interface for managing and reviewing video game collections, enhancing the gaming experience through community engagement and personalized recommendations. Backloggd primarily targets gamers who want to organize their game libraries, share their gaming experiences, and discover new titles. Track Topic" [ref=f138e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/backloggd
+                      - generic [ref=f138e855]:
+                        - generic [ref=f138e856]:
+                          - generic [ref=f138e858]: Backloggd
+                          - generic [ref=f138e861]:
+                            - generic [ref=f138e862]:
+                              - generic [ref=f138e863]: 135K
+                              - generic [ref=f138e864]: Volume
+                            - generic [ref=f138e865]:
+                              - generic [ref=f138e866]: +1975%
+                              - generic [ref=f138e867]: Growth
+                        - generic [ref=f138e871]:
+                          - generic [ref=f138e872]: Platform where users can virtually track their game collection, keep their backlog updated, rate the games they've played, and add upcoming games to their wishlist. It differentiates itself by providing a comprehensive and user-friendly interface for managing and reviewing video game collections, enhancing the gaming experience through community engagement and personalized recommendations. Backloggd primarily targets gamers who want to organize their game libraries, share their gaming experiences, and discover new titles.
+                          - generic [ref=f138e876]: Track Topic
+                  - link "The Virtual Reality Company 320 Volume +1700% Growth Content studio and production company specializing in combining narrative storytelling, technology, art, and gaming to create immersive virtual reality (VR) experiences. VRC differentiates itself by focusing on producing compelling VR content that appeals to a global audience, leveraging advanced technology and creative expertise. The Virtual Reality Company primarily targets VR enthusiasts, gamers, and audiences seeking innovative and immersive entertainment experiences. Track Topic" [ref=f138e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-virtual-reality-company
+                    - link "The Virtual Reality Company 320 Volume +1700% Growth Content studio and production company specializing in combining narrative storytelling, technology, art, and gaming to create immersive virtual reality (VR) experiences. VRC differentiates itself by focusing on producing compelling VR content that appeals to a global audience, leveraging advanced technology and creative expertise. The Virtual Reality Company primarily targets VR enthusiasts, gamers, and audiences seeking innovative and immersive entertainment experiences. Track Topic" [ref=f138e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-virtual-reality-company
+                      - generic [ref=f138e880]:
+                        - generic [ref=f138e881]:
+                          - generic [ref=f138e883]: The Virtual Reality Company
+                          - generic [ref=f138e886]:
+                            - generic [ref=f138e887]:
+                              - generic [ref=f138e888]: "320"
+                              - generic [ref=f138e889]: Volume
+                            - generic [ref=f138e890]:
+                              - generic [ref=f138e891]: +1700%
+                              - generic [ref=f138e892]: Growth
+                        - generic [ref=f138e896]:
+                          - generic [ref=f138e897]: Content studio and production company specializing in combining narrative storytelling, technology, art, and gaming to create immersive virtual reality (VR) experiences. VRC differentiates itself by focusing on producing compelling VR content that appeals to a global audience, leveraging advanced technology and creative expertise. The Virtual Reality Company primarily targets VR enthusiasts, gamers, and audiences seeking innovative and immersive entertainment experiences.
+                          - generic [ref=f138e901]: Track Topic
+                  - link "Neo chair 1.6K Volume +1650% Growth The Neo chair is a line of office and gaming chairs designed to provide ergonomic support and comfort. It includes high-end models like the 9to5 Seating Neo 300 LB Mesh Mid-Back Office Task Chair, which offers advanced features and durability, as well as more affordable options like the Neo Chair Office Computer Desk Chair Gaming-Ergonomic Mid Back Cushion Lumbar Support. These chairs are targeted at professionals and gamers who seek ergonomic solutions for long hours of sitting. Track Topic" [ref=f138e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/neo-chair
+                    - link "Neo chair 1.6K Volume +1650% Growth The Neo chair is a line of office and gaming chairs designed to provide ergonomic support and comfort. It includes high-end models like the 9to5 Seating Neo 300 LB Mesh Mid-Back Office Task Chair, which offers advanced features and durability, as well as more affordable options like the Neo Chair Office Computer Desk Chair Gaming-Ergonomic Mid Back Cushion Lumbar Support. These chairs are targeted at professionals and gamers who seek ergonomic solutions for long hours of sitting. Track Topic" [ref=f138e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/neo-chair
+                      - generic [ref=f138e905]:
+                        - generic [ref=f138e906]:
+                          - generic [ref=f138e908]: Neo chair
+                          - generic [ref=f138e911]:
+                            - generic [ref=f138e912]:
+                              - generic [ref=f138e913]: 1.6K
+                              - generic [ref=f138e914]: Volume
+                            - generic [ref=f138e915]:
+                              - generic [ref=f138e916]: +1650%
+                              - generic [ref=f138e917]: Growth
+                        - generic [ref=f138e921]:
+                          - generic [ref=f138e922]: The Neo chair is a line of office and gaming chairs designed to provide ergonomic support and comfort. It includes high-end models like the 9to5 Seating Neo 300 LB Mesh Mid-Back Office Task Chair, which offers advanced features and durability, as well as more affordable options like the Neo Chair Office Computer Desk Chair Gaming-Ergonomic Mid Back Cushion Lumbar Support. These chairs are targeted at professionals and gamers who seek ergonomic solutions for long hours of sitting.
+                          - generic [ref=f138e926]: Track Topic
+                  - link "EVA AI 12.1K Volume +1600% Growth Versatile artificial intelligence system designed to serve as a virtual AI partner for companionship, including romantic interactions. EVA AI also functions as a predictive and conversational AI within a process automation platform for HR and HCM professionals, enhancing Talent Acquisition and Talent Management experiences through innovative solutions. The primary users of EVA AI include individuals seeking virtual companionship and HR professionals looking to optimize their talent management processes. Track Topic" [ref=f138e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/eva-ai
+                    - link "EVA AI 12.1K Volume +1600% Growth Versatile artificial intelligence system designed to serve as a virtual AI partner for companionship, including romantic interactions. EVA AI also functions as a predictive and conversational AI within a process automation platform for HR and HCM professionals, enhancing Talent Acquisition and Talent Management experiences through innovative solutions. The primary users of EVA AI include individuals seeking virtual companionship and HR professionals looking to optimize their talent management processes. Track Topic" [ref=f138e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/eva-ai
+                      - generic [ref=f138e930]:
+                        - generic [ref=f138e931]:
+                          - generic [ref=f138e933]: EVA AI
+                          - generic [ref=f138e936]:
+                            - generic [ref=f138e937]:
+                              - generic [ref=f138e938]: 12.1K
+                              - generic [ref=f138e939]: Volume
+                            - generic [ref=f138e940]:
+                              - generic [ref=f138e941]: +1600%
+                              - generic [ref=f138e942]: Growth
+                        - generic [ref=f138e946]:
+                          - generic [ref=f138e947]: Versatile artificial intelligence system designed to serve as a virtual AI partner for companionship, including romantic interactions. EVA AI also functions as a predictive and conversational AI within a process automation platform for HR and HCM professionals, enhancing Talent Acquisition and Talent Management experiences through innovative solutions. The primary users of EVA AI include individuals seeking virtual companionship and HR professionals looking to optimize their talent management processes.
+                          - generic [ref=f138e951]: Track Topic
+                  - link "Powder gg 880 Volume +1600% Growth Powder.gg is a platform that utilizes artificial intelligence to convert gaming streams into optimized clips for sharing on social media platforms. It offers value by automating the clip creation process, making it easier for gamers to share highlights and engage with their audience across platforms like TikTok, Twitter, Instagram, and YouTube. Powder.gg primarily targets gamers and content creators who want to efficiently produce and distribute engaging video content from their gaming sessions. Track Topic" [ref=f138e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/powder-gg
+                    - link "Powder gg 880 Volume +1600% Growth Powder.gg is a platform that utilizes artificial intelligence to convert gaming streams into optimized clips for sharing on social media platforms. It offers value by automating the clip creation process, making it easier for gamers to share highlights and engage with their audience across platforms like TikTok, Twitter, Instagram, and YouTube. Powder.gg primarily targets gamers and content creators who want to efficiently produce and distribute engaging video content from their gaming sessions. Track Topic" [ref=f138e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/powder-gg
+                      - generic [ref=f138e955]:
+                        - generic [ref=f138e956]:
+                          - generic [ref=f138e958]: Powder gg
+                          - generic [ref=f138e961]:
+                            - generic [ref=f138e962]:
+                              - generic [ref=f138e963]: "880"
+                              - generic [ref=f138e964]: Volume
+                            - generic [ref=f138e965]:
+                              - generic [ref=f138e966]: +1600%
+                              - generic [ref=f138e967]: Growth
+                        - generic [ref=f138e971]:
+                          - generic [ref=f138e972]: Powder.gg is a platform that utilizes artificial intelligence to convert gaming streams into optimized clips for sharing on social media platforms. It offers value by automating the clip creation process, making it easier for gamers to share highlights and engage with their audience across platforms like TikTok, Twitter, Instagram, and YouTube. Powder.gg primarily targets gamers and content creators who want to efficiently produce and distribute engaging video content from their gaming sessions.
+                          - generic [ref=f138e976]: Track Topic
+                  - link "Media.io 110K Volume +1533% Growth Comprehensive online media solution offering a wide range of tools for audio and video editing, conversion, and compression. It supports various formats and provides users with intuitive interfaces for easy manipulation of media files, leveraging AI to enhance content creation efficiency. Media.io is targeted at content creators looking for efficient and user-friendly tools to process video, audio, and image files. Track Topic" [ref=f138e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mediaio
+                    - link "Media.io 110K Volume +1533% Growth Comprehensive online media solution offering a wide range of tools for audio and video editing, conversion, and compression. It supports various formats and provides users with intuitive interfaces for easy manipulation of media files, leveraging AI to enhance content creation efficiency. Media.io is targeted at content creators looking for efficient and user-friendly tools to process video, audio, and image files. Track Topic" [ref=f138e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mediaio
+                      - generic [ref=f138e980]:
+                        - generic [ref=f138e981]:
+                          - generic [ref=f138e983]: Media.io
+                          - generic [ref=f138e986]:
+                            - generic [ref=f138e987]:
+                              - generic [ref=f138e988]: 110K
+                              - generic [ref=f138e989]: Volume
+                            - generic [ref=f138e990]:
+                              - generic [ref=f138e991]: +1533%
+                              - generic [ref=f138e992]: Growth
+                        - generic [ref=f138e996]:
+                          - generic [ref=f138e997]: Comprehensive online media solution offering a wide range of tools for audio and video editing, conversion, and compression. It supports various formats and provides users with intuitive interfaces for easy manipulation of media files, leveraging AI to enhance content creation efficiency. Media.io is targeted at content creators looking for efficient and user-friendly tools to process video, audio, and image files.
+                          - generic [ref=f138e1001]: Track Topic
+                - generic [ref=f138e1003]:
+                  - generic [ref=f138e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f138e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f138e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f138e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/entertainment-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f138e1008]
+              - contentinfo [ref=f138e1010]:
+                - paragraph [ref=f138e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f137e39]:
+          - list "유용한 링크" [ref=f137e41]:
+            - listitem [ref=f137e42]:
+              - link "쿠키 설정" [ref=f137e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f137e44]:
+              - link "법률 정보" [ref=f137e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f137e46]:
+              - link "문의하기" [ref=f137e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f137e48] [cursor=pointer]
+        - contentinfo [ref=f137e53]:
+          - generic [ref=f137e54]:
+            - generic [ref=f137e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f137e56]
+              - paragraph [ref=f137e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f137e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f137e59]:
+              - generic [ref=f137e60]:
+                - paragraph [ref=f137e61]: Semrush
+                - list [ref=f137e62]:
+                  - listitem [ref=f137e63]:
+                    - link "Semrush One" [ref=f137e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f137e65]:
+                    - link "기능" [ref=f137e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f137e67]:
+                    - link "가격" [ref=f137e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f137e69]:
+                    - link "Semrush 비교" [ref=f137e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f137e71]:
+                    - link "성공사례" [ref=f137e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f137e73]:
+                    - link "통계 자료 및 수치" [ref=f137e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f137e75]:
+                    - link "제휴 프로그램" [ref=f137e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f137e77]:
+                - paragraph [ref=f137e78]: 추가 도구
+                - list [ref=f137e79]:
+                  - listitem [ref=f137e80]:
+                    - link "엔터프라이즈 SEO" [ref=f137e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f137e82]:
+                    - link "엔터프라이즈 AIO" [ref=f137e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f137e84]:
+                    - link "엔터프라이즈 SI" [ref=f137e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f137e86]:
+                    - link "Insights24" [ref=f137e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f137e88]:
+                    - link "Mfour" [ref=f137e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f137e90]:
+                    - link "App Center" [ref=f137e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f137e92]:
+                    - link "상위 웹사이트" [ref=f137e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f137e94]:
+                    - link "무료 도구" [ref=f137e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f137e96]:
+                    - link "Sensor" [ref=f137e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f137e98]:
+                - paragraph [ref=f137e99]: 회사
+                - list [ref=f137e100]:
+                  - listitem [ref=f137e101]:
+                    - link "회사 정보" [ref=f137e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f137e103]:
+                    - link "뉴스" [ref=f137e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f137e105]:
+                    - link "지원 가능 직무" [ref=f137e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f137e107]:
+                    - link "파트너" [ref=f137e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f137e109]:
+                    - link "Semrush Select" [ref=f137e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f137e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f137e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f137e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f137e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f137e115]:
+                    - link "문의하기" [ref=f137e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f137e117]:
+                - generic [ref=f137e118]:
+                  - paragraph [ref=f137e119]: 지원
+                  - list [ref=f137e120]:
+                    - listitem [ref=f137e121]:
+                      - link "지식 베이스" [ref=f137e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f137e123]:
+                      - link "아카데미" [ref=f137e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f137e125]:
+                      - link "Semrush API" [ref=f137e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f137e127]:
+                  - paragraph [ref=f137e128]: 업계 뉴스
+                  - list [ref=f137e129]:
+                    - listitem [ref=f137e130]:
+                      - link "Semrush 블로그" [ref=f137e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f137e132]:
+                      - link "웨비나" [ref=f137e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f137e134]:
+                      - link "앰배서더 프로그램" [ref=f137e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f137e136]:
+              - list [ref=f137e137]:
+                - listitem [ref=f137e138]:
+                  - link "Semrush linkedin" [ref=f137e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f137e140]:
+                  - link "Semrush instagram" [ref=f137e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f137e142]:
+                  - link "Semrush tiktok" [ref=f137e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f137e144]:
+                  - link "Semrush youtube" [ref=f137e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f137e146]:
+                  - link "Semrush facebook" [ref=f137e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f137e148]:
+                  - link "Semrush twitter" [ref=f137e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f137e150]:
+                - link "Adobe" [ref=f137e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f137e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f137e154]:
+              - listitem [ref=f137e155]:
+                - link "개인정보처리방침" [ref=f137e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f137e157]:
+                - link "서비스 약관" [ref=f137e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f137e159]:
+                - link "쿠키 설정" [ref=f137e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f137e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f137e164]:
+    
+  - button "Open Intercom Messenger" [ref=f137e165] [cursor=pointer]:
+    - img [ref=f137e167]
+    - generic:
+      - img

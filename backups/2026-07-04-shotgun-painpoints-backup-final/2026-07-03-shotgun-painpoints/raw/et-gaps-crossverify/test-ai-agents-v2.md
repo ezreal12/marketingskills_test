@@ -1,0 +1,490 @@
+- generic [ref=f1368e1]:
+  - generic [ref=f1368e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1368e4]
+    - generic [ref=f1368e5]:
+      - main [ref=f1368e6]:
+        - generic [ref=f1368e8]:
+          - generic [ref=f1368e10]:
+            - generic [ref=f1368e11]:
+              - link "Go to Semrush home" [ref=f1368e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1368e13]
+              - navigation [ref=f1368e15]:
+                - link "My apps" [ref=f1368e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1368e18]: My apps
+                - link "Store" [ref=f1368e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1368e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1368e22]:
+              - link "Exploding Topics" [ref=f1368e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1368e25]: Exploding Topics
+            - generic [ref=f1368e26]:
+              - link "User manual" [ref=f1368e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1368e28]:
+                  - img
+                  - generic [ref=f1368e29]: User manual
+              - button "Send feedback" [ref=f1368e30] [cursor=pointer]:
+                - generic [ref=f1368e31]:
+                  - img
+                  - generic [ref=f1368e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1368e33] [cursor=pointer]:
+                - img [ref=f1368e35]
+          - iframe [active] [ref=f1368e38]:
+            - generic [ref=f1369e81]:
+              - generic [ref=f1369e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1369e83]:
+                  - link [ref=f1369e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1369e85]
+                  - link "Dashboard" [ref=f1369e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1369e105]
+                    - generic [ref=f1369e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1369e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1369e112]
+                    - generic [ref=f1369e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1369e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1369e123]
+                    - generic [ref=f1369e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f1369e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1369e131]
+                    - generic [ref=f1369e135]: TikTok Insights
+                    - generic [ref=f1369e136]: BETA
+                  - link "Trend Analysis" [ref=f1369e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1369e139]
+                    - generic [ref=f1369e143]: Trend Analysis
+                    - img [ref=f1369e144]
+                  - link "Trending Startups" [ref=f1369e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1369e148]
+                    - generic [ref=f1369e151]: Trending Startups
+                  - link "Trending Products" [ref=f1369e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1369e154]
+                    - generic [ref=f1369e161]: Trending Products
+                  - link "Meta Trends" [ref=f1369e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1369e164]
+                    - generic [ref=f1369e168]: Meta Trends
+                  - link "Reports Library" [ref=f1369e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1369e171]
+                    - generic [ref=f1369e178]: Reports Library
+                  - link "API Access" [ref=f1369e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1369e181]
+                    - generic [ref=f1369e185]: API Access
+              - generic [ref=f1369e241]:
+                - generic [ref=f1369e187]:
+                  - generic [ref=f1369e188]: Trend Analysis
+                  - generic [ref=f1369e190]:
+                    - generic [ref=f1369e191] [cursor=pointer]:
+                      - img [ref=f1369e192]
+                      - button "AI agents" [ref=f1369e240]:
+                        - textbox "Search for any topic" [ref=f1369e196]: AI agents
+                    - generic [ref=f1369e197]:
+                      - button "Worldwide" [ref=f1369e199] [cursor=pointer]:
+                        - generic [ref=f1369e200]:
+                          - img [ref=f1369e201]
+                          - generic [ref=f1369e204]: Worldwide
+                        - img [ref=f1369e206]
+                      - generic [ref=f1369e207]: Search
+                  - generic [ref=f1369e299]:
+                    - generic [ref=f1369e300]: 496/500
+                    - paragraph [ref=f1369e301]: Analyses remaining
+                    - paragraph [ref=f1369e302]: Refreshes in 28 days
+                - generic [ref=f1369e243]:
+                  - generic [ref=f1369e303]:
+                    - link "Ai agents 5 years 301K Volume +8500% Growth Software programs capable of performing tasks autonomously or semi-autonomously using artificial intelligence techniques. These agents can range from simple rule-based systems to complex machine learning models, and are utilized in applications such as virtual assistants, recommendation systems, and autonomous vehicles. AI agents are beneficial for industries and individuals seeking automation and enhanced decision-making capabilities. exploding Track Topic" [ref=f1369e307] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-agents-XsQqnfeX
+                      - generic [ref=f1369e308]:
+                        - generic [ref=f1369e309]:
+                          - generic [ref=f1369e311]: Ai agents
+                          - generic [ref=f1369e312]:
+                            - button "5 years" [ref=f1369e315]:
+                              - generic [ref=f1369e316]: 5 years
+                              - img [ref=f1369e317]
+                            - generic [ref=f1369e320]:
+                              - generic [ref=f1369e321]:
+                                - generic [ref=f1369e322]: 301K
+                                - generic [ref=f1369e323]: Volume
+                              - generic [ref=f1369e324]:
+                                - generic [ref=f1369e325]: +8500%
+                                - generic [ref=f1369e326]: Growth
+                        - generic [ref=f1369e330]:
+                          - generic [ref=f1369e331]: Software programs capable of performing tasks autonomously or semi-autonomously using artificial intelligence techniques. These agents can range from simple rule-based systems to complex machine learning models, and are utilized in applications such as virtual assistants, recommendation systems, and autonomous vehicles. AI agents are beneficial for industries and individuals seeking automation and enhanced decision-making capabilities.
+                          - generic [ref=f1369e332]:
+                            - generic [ref=f1369e336]: exploding
+                            - generic [ref=f1369e339]: Track Topic
+                    - generic [ref=f1369e341]:
+                      - generic [ref=f1369e342]:
+                        - text: Channel Breakdown
+                        - img [ref=f1369e343]
+                      - generic [ref=f1369e346]:
+                        - img [ref=f1369e349]
+                        - img [ref=f1369e357]
+                        - img [ref=f1369e364]
+                        - img [ref=f1369e371]
+                        - img [ref=f1369e379]
+                        - img [ref=f1369e387]
+                        - img [ref=f1369e394]
+                        - img [ref=f1369e402]
+                  - generic [ref=f1369e408]:
+                    - generic [ref=f1369e409]:
+                      - generic [ref=f1369e410]:
+                        - img [ref=f1369e411]
+                        - generic [ref=f1369e416]: Related Trends
+                      - button "Export Related Trends Data" [ref=f1369e418] [cursor=pointer]:
+                        - img [ref=f1369e419]
+                        - text: Export Related Trends Data
+                    - generic [ref=f1369e422]:
+                      - table [ref=f1369e423]:
+                        - rowgroup [ref=f1369e424]:
+                          - row "Topic Growth (1 Year) Volume (1 Month) Track" [ref=f1369e425]:
+                            - columnheader "Topic" [ref=f1369e426]:
+                              - generic [ref=f1369e427]:
+                                - text: Topic
+                                - img [ref=f1369e430]
+                            - columnheader "Growth (1 Year)" [ref=f1369e432]:
+                              - generic [ref=f1369e434]:
+                                - generic [ref=f1369e437] [cursor=pointer]: Growth (1 Year)
+                                - img [ref=f1369e441]
+                                - button [ref=f1369e445] [cursor=pointer]:
+                                  - img [ref=f1369e447]
+                            - columnheader "Volume (1 Month)" [ref=f1369e448]:
+                              - generic [ref=f1369e450]:
+                                - generic [ref=f1369e453] [cursor=pointer]: Volume (1 Month)
+                                - img [ref=f1369e457]
+                                - button [ref=f1369e461] [cursor=pointer]:
+                                  - img [ref=f1369e463]
+                            - columnheader "Track" [ref=f1369e464]:
+                              - generic [ref=f1369e465]: Track
+                        - rowgroup [ref=f1369e466]:
+                          - row "ai agents explained +52% 4.4K Track Topic" [ref=f1369e467]:
+                            - cell "ai agents explained" [ref=f1369e468]:
+                              - generic [ref=f1369e469]: ai agents explained
+                            - cell "+52%" [ref=f1369e470]:
+                              - paragraph [ref=f1369e472]: +52%
+                            - cell "4.4K" [ref=f1369e475]:
+                              - generic [ref=f1369e476]: 4.4K
+                            - cell "Track Topic" [ref=f1369e477]:
+                              - generic [ref=f1369e480] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e481]
+                          - row "ai agents claude +806% 2.9K Track Topic" [ref=f1369e483]:
+                            - cell "ai agents claude" [ref=f1369e484]:
+                              - generic [ref=f1369e485]: ai agents claude
+                            - cell "+806%" [ref=f1369e486]:
+                              - paragraph [ref=f1369e488]: +806%
+                            - cell "2.9K" [ref=f1369e491]:
+                              - generic [ref=f1369e492]: 2.9K
+                            - cell "Track Topic" [ref=f1369e493]:
+                              - generic [ref=f1369e496] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e497]
+                          - row "ai agents for beginners +50% 2.4K Track Topic" [ref=f1369e499]:
+                            - cell "ai agents for beginners" [ref=f1369e500]:
+                              - generic [ref=f1369e501]: ai agents for beginners
+                            - cell "+50%" [ref=f1369e502]:
+                              - paragraph [ref=f1369e504]: +50%
+                            - cell "2.4K" [ref=f1369e507]:
+                              - generic [ref=f1369e508]: 2.4K
+                            - cell "Track Topic" [ref=f1369e509]:
+                              - generic [ref=f1369e512] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e513]
+                          - row "ai agents business +22% 390 Track Topic" [ref=f1369e515]:
+                            - cell "ai agents business" [ref=f1369e516]:
+                              - generic [ref=f1369e517]: ai agents business
+                            - cell "+22%" [ref=f1369e518]:
+                              - paragraph [ref=f1369e520]: +22%
+                            - cell "390" [ref=f1369e523]:
+                              - generic [ref=f1369e524]: "390"
+                            - cell "Track Topic" [ref=f1369e525]:
+                              - generic [ref=f1369e528] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e529]
+                          - row "ai agents talking to each other +50% 390 Track Topic" [ref=f1369e531]:
+                            - cell "ai agents talking to each other" [ref=f1369e532]:
+                              - generic [ref=f1369e533]: ai agents talking to each other
+                            - cell "+50%" [ref=f1369e534]:
+                              - paragraph [ref=f1369e536]: +50%
+                            - cell "390" [ref=f1369e539]:
+                              - generic [ref=f1369e540]: "390"
+                            - cell "Track Topic" [ref=f1369e541]:
+                              - generic [ref=f1369e544] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e545]
+                          - row "ai agents with no boundaries +1900% 20 Track Topic" [ref=f1369e547]:
+                            - cell "ai agents with no boundaries" [ref=f1369e548]:
+                              - generic [ref=f1369e549]: ai agents with no boundaries
+                            - cell "+1900%" [ref=f1369e550]:
+                              - paragraph [ref=f1369e552]: +1900%
+                            - cell "20" [ref=f1369e555]:
+                              - generic [ref=f1369e556]: "20"
+                            - cell "Track Topic" [ref=f1369e557]:
+                              - generic [ref=f1369e560] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e561]
+                          - row "ai agents moltbook +99X+ 6.6K Track Topic" [ref=f1369e563]:
+                            - cell "ai agents moltbook" [ref=f1369e564]:
+                              - generic [ref=f1369e565]: ai agents moltbook
+                            - cell "+99X+" [ref=f1369e566]:
+                              - paragraph [ref=f1369e568]: +99X+
+                            - cell "6.6K" [ref=f1369e571]:
+                              - generic [ref=f1369e572]: 6.6K
+                            - cell "Track Topic" [ref=f1369e573]:
+                              - generic [ref=f1369e576] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e577]
+                          - row "ai agents social media +519% 1.3K Track Topic" [ref=f1369e579]:
+                            - cell "ai agents social media" [ref=f1369e580]:
+                              - generic [ref=f1369e581]: ai agents social media
+                            - cell "+519%" [ref=f1369e582]:
+                              - paragraph [ref=f1369e584]: +519%
+                            - cell "1.3K" [ref=f1369e587]:
+                              - generic [ref=f1369e588]: 1.3K
+                            - cell "Track Topic" [ref=f1369e589]:
+                              - generic [ref=f1369e592] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e593]
+                          - row "ai agents intensive course with google +99X+ 260 Track Topic" [ref=f1369e595]:
+                            - cell "ai agents intensive course with google" [ref=f1369e596]:
+                              - generic [ref=f1369e597]: ai agents intensive course with google
+                            - cell "+99X+" [ref=f1369e598]:
+                              - paragraph [ref=f1369e600]: +99X+
+                            - cell "260" [ref=f1369e603]:
+                              - generic [ref=f1369e604]: "260"
+                            - cell "Track Topic" [ref=f1369e605]:
+                              - generic [ref=f1369e608] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e609]
+                          - row "ai agents meaning +21% 2.9K Track Topic" [ref=f1369e611]:
+                            - cell "ai agents meaning" [ref=f1369e612]:
+                              - generic [ref=f1369e613]: ai agents meaning
+                            - cell "+21%" [ref=f1369e614]:
+                              - paragraph [ref=f1369e616]: +21%
+                            - cell "2.9K" [ref=f1369e619]:
+                              - generic [ref=f1369e620]: 2.9K
+                            - cell "Track Topic" [ref=f1369e621]:
+                              - generic [ref=f1369e624] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e625]
+                          - row "ai agents beginners +200% 90 Track Topic" [ref=f1369e627]:
+                            - cell "ai agents beginners" [ref=f1369e628]:
+                              - generic [ref=f1369e629]: ai agents beginners
+                            - cell "+200%" [ref=f1369e630]:
+                              - paragraph [ref=f1369e632]: +200%
+                            - cell "90" [ref=f1369e635]:
+                              - generic [ref=f1369e636]: "90"
+                            - cell "Track Topic" [ref=f1369e637]:
+                              - generic [ref=f1369e640] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e641]
+                          - row "ai agents beginner tutorial +900% 10 Track Topic" [ref=f1369e643]:
+                            - cell "ai agents beginner tutorial" [ref=f1369e644]:
+                              - generic [ref=f1369e645]: ai agents beginner tutorial
+                            - cell "+900%" [ref=f1369e646]:
+                              - paragraph [ref=f1369e648]: +900%
+                            - cell "10" [ref=f1369e651]:
+                              - generic [ref=f1369e652]: "10"
+                            - cell "Track Topic" [ref=f1369e653]:
+                              - generic [ref=f1369e656] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e657]
+                          - row "ai agent builder +22% 9.9K Track Topic" [ref=f1369e659]:
+                            - cell "ai agent builder" [ref=f1369e660]:
+                              - generic [ref=f1369e661]: ai agent builder
+                            - cell "+22%" [ref=f1369e662]:
+                              - paragraph [ref=f1369e664]: +22%
+                            - cell "9.9K" [ref=f1369e667]:
+                              - generic [ref=f1369e668]: 9.9K
+                            - cell "Track Topic" [ref=f1369e669]:
+                              - generic [ref=f1369e672] [cursor=pointer]:
+                                - text: Track Topic
+                                - img [ref=f1369e673]
+                      - generic [ref=f1369e675]:
+                        - generic [ref=f1369e676]: Page 1 of 32
+                        - generic [ref=f1369e677] [cursor=pointer]:
+                          - generic [ref=f1369e678]: Next
+                          - img [ref=f1369e679]
+              - contentinfo [ref=f1369e213]:
+                - paragraph [ref=f1369e214]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1368e39]:
+          - list "유용한 링크" [ref=f1368e41]:
+            - listitem [ref=f1368e42]:
+              - link "쿠키 설정" [ref=f1368e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1368e44]:
+              - link "법률 정보" [ref=f1368e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1368e46]:
+              - link "문의하기" [ref=f1368e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1368e48] [cursor=pointer]
+        - contentinfo [ref=f1368e53]:
+          - generic [ref=f1368e54]:
+            - generic [ref=f1368e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1368e56]
+              - paragraph [ref=f1368e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1368e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1368e59]:
+              - generic [ref=f1368e60]:
+                - paragraph [ref=f1368e61]: Semrush
+                - list [ref=f1368e62]:
+                  - listitem [ref=f1368e63]:
+                    - link "Semrush One" [ref=f1368e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1368e65]:
+                    - link "기능" [ref=f1368e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1368e67]:
+                    - link "가격" [ref=f1368e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1368e69]:
+                    - link "Semrush 비교" [ref=f1368e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1368e71]:
+                    - link "성공사례" [ref=f1368e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1368e73]:
+                    - link "통계 자료 및 수치" [ref=f1368e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1368e75]:
+                    - link "제휴 프로그램" [ref=f1368e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1368e77]:
+                - paragraph [ref=f1368e78]: 추가 도구
+                - list [ref=f1368e79]:
+                  - listitem [ref=f1368e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1368e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1368e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1368e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1368e84]:
+                    - link "엔터프라이즈 SI" [ref=f1368e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1368e86]:
+                    - link "Insights24" [ref=f1368e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1368e88]:
+                    - link "Mfour" [ref=f1368e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1368e90]:
+                    - link "App Center" [ref=f1368e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1368e92]:
+                    - link "상위 웹사이트" [ref=f1368e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1368e94]:
+                    - link "무료 도구" [ref=f1368e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1368e96]:
+                    - link "Sensor" [ref=f1368e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1368e98]:
+                - paragraph [ref=f1368e99]: 회사
+                - list [ref=f1368e100]:
+                  - listitem [ref=f1368e101]:
+                    - link "회사 정보" [ref=f1368e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1368e103]:
+                    - link "뉴스" [ref=f1368e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1368e105]:
+                    - link "지원 가능 직무" [ref=f1368e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1368e107]:
+                    - link "파트너" [ref=f1368e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1368e109]:
+                    - link "Semrush Select" [ref=f1368e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1368e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1368e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1368e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1368e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1368e115]:
+                    - link "문의하기" [ref=f1368e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1368e117]:
+                - generic [ref=f1368e118]:
+                  - paragraph [ref=f1368e119]: 지원
+                  - list [ref=f1368e120]:
+                    - listitem [ref=f1368e121]:
+                      - link "지식 베이스" [ref=f1368e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1368e123]:
+                      - link "아카데미" [ref=f1368e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1368e125]:
+                      - link "Semrush API" [ref=f1368e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1368e127]:
+                  - paragraph [ref=f1368e128]: 업계 뉴스
+                  - list [ref=f1368e129]:
+                    - listitem [ref=f1368e130]:
+                      - link "Semrush 블로그" [ref=f1368e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1368e132]:
+                      - link "웨비나" [ref=f1368e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1368e134]:
+                      - link "앰배서더 프로그램" [ref=f1368e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1368e136]:
+              - list [ref=f1368e137]:
+                - listitem [ref=f1368e138]:
+                  - link "Semrush linkedin" [ref=f1368e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1368e140]:
+                  - link "Semrush instagram" [ref=f1368e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1368e142]:
+                  - link "Semrush tiktok" [ref=f1368e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1368e144]:
+                  - link "Semrush youtube" [ref=f1368e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1368e146]:
+                  - link "Semrush facebook" [ref=f1368e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1368e148]:
+                  - link "Semrush twitter" [ref=f1368e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1368e150]:
+                - link "Adobe" [ref=f1368e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1368e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1368e154]:
+              - listitem [ref=f1368e155]:
+                - link "개인정보처리방침" [ref=f1368e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1368e157]:
+                - link "서비스 약관" [ref=f1368e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1368e159]:
+                - link "쿠키 설정" [ref=f1368e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1368e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1368e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1368e165] [cursor=pointer]:
+    - img [ref=f1368e167]
+    - generic:
+      - img

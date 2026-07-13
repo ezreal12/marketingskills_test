@@ -1,0 +1,813 @@
+- generic [active] [ref=f181e1]:
+  - generic [ref=f181e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f181e4]
+    - generic [ref=f181e5]:
+      - main [ref=f181e6]:
+        - generic [ref=f181e8]:
+          - generic [ref=f181e10]:
+            - generic [ref=f181e11]:
+              - link "Go to Semrush home" [ref=f181e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f181e13]
+              - navigation [ref=f181e15]:
+                - link "My apps" [ref=f181e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f181e18]: My apps
+                - link "Store" [ref=f181e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f181e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f181e22]:
+              - link "Exploding Topics" [ref=f181e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f181e25]: Exploding Topics
+            - generic [ref=f181e26]:
+              - link "User manual" [ref=f181e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f181e28]:
+                  - img
+                  - generic [ref=f181e29]: User manual
+              - button "Send feedback" [ref=f181e30] [cursor=pointer]:
+                - generic [ref=f181e31]:
+                  - img
+                  - generic [ref=f181e32]: Send feedback
+              - button "Open the app settings menu" [ref=f181e33] [cursor=pointer]:
+                - img [ref=f181e35]
+          - iframe [ref=f181e38]:
+            - generic [ref=f182e81]:
+              - generic [ref=f182e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f182e83]:
+                  - link [ref=f182e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f182e85]
+                  - link "Dashboard" [ref=f182e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f182e105]
+                    - generic [ref=f182e109]: Dashboard
+                  - link "Trend Tracking" [ref=f182e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f182e112]
+                    - generic [ref=f182e120]: Trend Tracking
+                  - link "Trends Database" [ref=f182e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f182e123]
+                    - generic [ref=f182e128]: Trends Database
+                    - img [ref=f182e129]
+                  - link "TikTok Insights BETA" [ref=f182e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f182e133]
+                    - generic [ref=f182e137]: TikTok Insights
+                    - generic [ref=f182e138]: BETA
+                  - link "Trend Analysis" [ref=f182e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f182e141]
+                    - generic [ref=f182e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f182e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f182e148]
+                    - generic [ref=f182e151]: Trending Startups
+                  - link "Trending Products" [ref=f182e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f182e154]
+                    - generic [ref=f182e161]: Trending Products
+                  - link "Meta Trends" [ref=f182e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f182e164]
+                    - generic [ref=f182e168]: Meta Trends
+                  - link "Reports Library" [ref=f182e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f182e171]
+                    - generic [ref=f182e178]: Reports Library
+                  - link "API Access" [ref=f182e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f182e181]
+                    - generic [ref=f182e185]: API Access
+              - generic [ref=f182e186]:
+                - generic [ref=f182e187]:
+                  - link "Database" [ref=f182e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f182e189]: /
+                  - generic [ref=f182e190]: Finance
+                - generic [ref=f182e191]:
+                  - generic [ref=f182e192]: Finance Topics
+                  - button "Export Trend Data to CSV" [ref=f182e194] [cursor=pointer]:
+                    - img [ref=f182e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f182e199]:
+                  - generic [ref=f182e200]:
+                    - generic [ref=f182e201]: Sort By
+                    - generic [ref=f182e206] [cursor=pointer]:
+                      - generic [ref=f182e207]: Growth
+                      - img [ref=f182e208]
+                  - generic [ref=f182e210]:
+                    - generic [ref=f182e211]: Timeframe
+                    - generic [ref=f182e216] [cursor=pointer]:
+                      - generic [ref=f182e217]: 5 years
+                      - img [ref=f182e218]
+                  - generic [ref=f182e220]:
+                    - generic [ref=f182e221]: Growth
+                    - generic [ref=f182e226] [cursor=pointer]:
+                      - generic [ref=f182e227]: exploding
+                      - img [ref=f182e228]
+                  - generic [ref=f182e230]:
+                    - generic [ref=f182e231]: Type
+                    - generic [ref=f182e236] [cursor=pointer]:
+                      - generic [ref=f182e237]: brands
+                      - img [ref=f182e238]
+                  - generic [ref=f182e240]:
+                    - generic [ref=f182e241]: Volatility
+                    - generic [ref=f182e246] [cursor=pointer]:
+                      - generic [ref=f182e247]: Volatile + Stable
+                      - img [ref=f182e248]
+                - generic [ref=f182e251]:
+                  - link "Nevermined 5.4K Volume +99X+ Growth A technology platform that focuses on data sharing and monetization, providing tools and infrastructure for secure and controlled data access. It leverages blockchain technology to ensure data integrity and security, allowing data owners to share their data while maintaining control over its usage. The platform is particularly beneficial for industries requiring secure data transactions, such as healthcare, finance, and research. Track Topic" [ref=f182e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nevermined-cfzHcZ7g
+                    - link "Nevermined 5.4K Volume +99X+ Growth A technology platform that focuses on data sharing and monetization, providing tools and infrastructure for secure and controlled data access. It leverages blockchain technology to ensure data integrity and security, allowing data owners to share their data while maintaining control over its usage. The platform is particularly beneficial for industries requiring secure data transactions, such as healthcare, finance, and research. Track Topic" [ref=f182e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nevermined-cfzHcZ7g
+                      - generic [ref=f182e255]:
+                        - generic [ref=f182e256]:
+                          - generic [ref=f182e258]: Nevermined
+                          - generic [ref=f182e261]:
+                            - generic [ref=f182e262]:
+                              - generic [ref=f182e263]: 5.4K
+                              - generic [ref=f182e264]: Volume
+                            - generic [ref=f182e265]:
+                              - generic [ref=f182e266]: +99X+
+                              - generic [ref=f182e267]: Growth
+                        - generic [ref=f182e271]:
+                          - generic [ref=f182e272]: A technology platform that focuses on data sharing and monetization, providing tools and infrastructure for secure and controlled data access. It leverages blockchain technology to ensure data integrity and security, allowing data owners to share their data while maintaining control over its usage. The platform is particularly beneficial for industries requiring secure data transactions, such as healthcare, finance, and research.
+                          - generic [ref=f182e276]: Track Topic
+                  - link "Ominimo 22.2K Volume +99X+ Growth Ominimo is a digital insurance provider specializing in AI-driven car insurance solutions, operating primarily in Hungary. It differentiates itself by utilizing advanced machine learning algorithms to assess risk more accurately, enabling rapid policy issuance and competitive pricing, supported by partnerships with established insurers like SIGNAL IDUNA and Zurich Insurance Group. Ominimo primarily targets cost-conscious drivers seeking efficient, transparent, and affordable motor insurance options through a fully digital platform Track Topic" [ref=f182e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ominimo-oMLzpDcw
+                    - link "Ominimo 22.2K Volume +99X+ Growth Ominimo is a digital insurance provider specializing in AI-driven car insurance solutions, operating primarily in Hungary. It differentiates itself by utilizing advanced machine learning algorithms to assess risk more accurately, enabling rapid policy issuance and competitive pricing, supported by partnerships with established insurers like SIGNAL IDUNA and Zurich Insurance Group. Ominimo primarily targets cost-conscious drivers seeking efficient, transparent, and affordable motor insurance options through a fully digital platform Track Topic" [ref=f182e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ominimo-oMLzpDcw
+                      - generic [ref=f182e280]:
+                        - generic [ref=f182e281]:
+                          - generic [ref=f182e283]: Ominimo
+                          - generic [ref=f182e286]:
+                            - generic [ref=f182e287]:
+                              - generic [ref=f182e288]: 22.2K
+                              - generic [ref=f182e289]: Volume
+                            - generic [ref=f182e290]:
+                              - generic [ref=f182e291]: +99X+
+                              - generic [ref=f182e292]: Growth
+                        - generic [ref=f182e296]:
+                          - generic [ref=f182e297]: Ominimo is a digital insurance provider specializing in AI-driven car insurance solutions, operating primarily in Hungary. It differentiates itself by utilizing advanced machine learning algorithms to assess risk more accurately, enabling rapid policy issuance and competitive pricing, supported by partnerships with established insurers like SIGNAL IDUNA and Zurich Insurance Group. Ominimo primarily targets cost-conscious drivers seeking efficient, transparent, and affordable motor insurance options through a fully digital platform
+                          - generic [ref=f182e301]: Track Topic
+                  - link "Polymarket betting 27.1K Volume +99X+ Growth Decentralized prediction market platform operating on the Ethereum blockchain, allowing users to wager on the outcomes of real-world events using cryptocurrency. It differentiates itself by leveraging blockchain technology to provide a transparent and secure environment for betting, with a focus on diverse event categories and user-generated markets. The platform primarily targets cryptocurrency enthusiasts and individuals interested in speculative betting on global events. Track Topic" [ref=f182e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/polymarket-betting-v82p57WF
+                    - link "Polymarket betting 27.1K Volume +99X+ Growth Decentralized prediction market platform operating on the Ethereum blockchain, allowing users to wager on the outcomes of real-world events using cryptocurrency. It differentiates itself by leveraging blockchain technology to provide a transparent and secure environment for betting, with a focus on diverse event categories and user-generated markets. The platform primarily targets cryptocurrency enthusiasts and individuals interested in speculative betting on global events. Track Topic" [ref=f182e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/polymarket-betting-v82p57WF
+                      - generic [ref=f182e305]:
+                        - generic [ref=f182e306]:
+                          - generic [ref=f182e308]: Polymarket betting
+                          - generic [ref=f182e311]:
+                            - generic [ref=f182e312]:
+                              - generic [ref=f182e313]: 27.1K
+                              - generic [ref=f182e314]: Volume
+                            - generic [ref=f182e315]:
+                              - generic [ref=f182e316]: +99X+
+                              - generic [ref=f182e317]: Growth
+                        - generic [ref=f182e321]:
+                          - generic [ref=f182e322]: Decentralized prediction market platform operating on the Ethereum blockchain, allowing users to wager on the outcomes of real-world events using cryptocurrency. It differentiates itself by leveraging blockchain technology to provide a transparent and secure environment for betting, with a focus on diverse event categories and user-generated markets. The platform primarily targets cryptocurrency enthusiasts and individuals interested in speculative betting on global events.
+                          - generic [ref=f182e326]: Track Topic
+                  - link "Sardine ai 2.4K Volume +99X+ Growth Platform designed to enhance enterprise risk and fraud workflows, helping organizations consolidate vendors and improve operational efficiency through the use of artificial intelligence. It differentiates itself by integrating AI to streamline processes, reduce fraud, and optimize vendor management, thereby increasing overall efficiency and security. The primary target demographic includes enterprises seeking to improve their risk management and fraud detection capabilities through advanced technological solutions. Track Topic" [ref=f182e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sardine-ai
+                    - link "Sardine ai 2.4K Volume +99X+ Growth Platform designed to enhance enterprise risk and fraud workflows, helping organizations consolidate vendors and improve operational efficiency through the use of artificial intelligence. It differentiates itself by integrating AI to streamline processes, reduce fraud, and optimize vendor management, thereby increasing overall efficiency and security. The primary target demographic includes enterprises seeking to improve their risk management and fraud detection capabilities through advanced technological solutions. Track Topic" [ref=f182e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sardine-ai
+                      - generic [ref=f182e330]:
+                        - generic [ref=f182e331]:
+                          - generic [ref=f182e333]: Sardine ai
+                          - generic [ref=f182e336]:
+                            - generic [ref=f182e337]:
+                              - generic [ref=f182e338]: 2.4K
+                              - generic [ref=f182e339]: Volume
+                            - generic [ref=f182e340]:
+                              - generic [ref=f182e341]: +99X+
+                              - generic [ref=f182e342]: Growth
+                        - generic [ref=f182e346]:
+                          - generic [ref=f182e347]: Platform designed to enhance enterprise risk and fraud workflows, helping organizations consolidate vendors and improve operational efficiency through the use of artificial intelligence. It differentiates itself by integrating AI to streamline processes, reduce fraud, and optimize vendor management, thereby increasing overall efficiency and security. The primary target demographic includes enterprises seeking to improve their risk management and fraud detection capabilities through advanced technological solutions.
+                          - generic [ref=f182e351]: Track Topic
+                  - link "Gretel ai 1K Volume +8800% Growth Platform offering tools for generating anonymized and secure synthetic data through APIs, facilitating innovation while maintaining data privacy. Gretel AI differentiates itself by providing robust data privacy solutions that allow developers to create synthetic datasets that mimic real-world data without compromising sensitive information. It is primarily targeted at developers, data scientists, and organizations that require secure data handling and privacy-preserving data generation for testing and development purposes. Track Topic" [ref=f182e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gretel-ai
+                    - link "Gretel ai 1K Volume +8800% Growth Platform offering tools for generating anonymized and secure synthetic data through APIs, facilitating innovation while maintaining data privacy. Gretel AI differentiates itself by providing robust data privacy solutions that allow developers to create synthetic datasets that mimic real-world data without compromising sensitive information. It is primarily targeted at developers, data scientists, and organizations that require secure data handling and privacy-preserving data generation for testing and development purposes. Track Topic" [ref=f182e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gretel-ai
+                      - generic [ref=f182e355]:
+                        - generic [ref=f182e356]:
+                          - generic [ref=f182e358]: Gretel ai
+                          - generic [ref=f182e361]:
+                            - generic [ref=f182e362]:
+                              - generic [ref=f182e363]: 1K
+                              - generic [ref=f182e364]: Volume
+                            - generic [ref=f182e365]:
+                              - generic [ref=f182e366]: +8800%
+                              - generic [ref=f182e367]: Growth
+                        - generic [ref=f182e371]:
+                          - generic [ref=f182e372]: Platform offering tools for generating anonymized and secure synthetic data through APIs, facilitating innovation while maintaining data privacy. Gretel AI differentiates itself by providing robust data privacy solutions that allow developers to create synthetic datasets that mimic real-world data without compromising sensitive information. It is primarily targeted at developers, data scientists, and organizations that require secure data handling and privacy-preserving data generation for testing and development purposes.
+                          - generic [ref=f182e376]: Track Topic
+                  - link "Constrafor 1K Volume +8400% Growth SaaS and fintech company focused on the construction industry, aiming to enhance productivity and cost-efficiency for general contractors (GCs) and subcontractors. It streamlines essential back-office tasks and financial transactions, differentiating itself by offering specialized tools tailored to the construction sector's unique needs. The primary beneficiaries are general contractors and subcontractors seeking to improve operational efficiency and financial management. Track Topic" [ref=f182e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/constrafor
+                    - link "Constrafor 1K Volume +8400% Growth SaaS and fintech company focused on the construction industry, aiming to enhance productivity and cost-efficiency for general contractors (GCs) and subcontractors. It streamlines essential back-office tasks and financial transactions, differentiating itself by offering specialized tools tailored to the construction sector's unique needs. The primary beneficiaries are general contractors and subcontractors seeking to improve operational efficiency and financial management. Track Topic" [ref=f182e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/constrafor
+                      - generic [ref=f182e380]:
+                        - generic [ref=f182e381]:
+                          - generic [ref=f182e383]: Constrafor
+                          - generic [ref=f182e386]:
+                            - generic [ref=f182e387]:
+                              - generic [ref=f182e388]: 1K
+                              - generic [ref=f182e389]: Volume
+                            - generic [ref=f182e390]:
+                              - generic [ref=f182e391]: +8400%
+                              - generic [ref=f182e392]: Growth
+                        - generic [ref=f182e396]:
+                          - generic [ref=f182e397]: SaaS and fintech company focused on the construction industry, aiming to enhance productivity and cost-efficiency for general contractors (GCs) and subcontractors. It streamlines essential back-office tasks and financial transactions, differentiating itself by offering specialized tools tailored to the construction sector's unique needs. The primary beneficiaries are general contractors and subcontractors seeking to improve operational efficiency and financial management.
+                          - generic [ref=f182e401]: Track Topic
+                  - link "Addy ai 720 Volume +8300% Growth Technology that utilizes custom AI models to automate manual tasks within the mortgage process, aiming to expedite loan closures and enhance profitability. Addy AI differentiates itself by streamlining complex mortgage operations, reducing processing time, and minimizing human error, thereby increasing efficiency and accuracy in loan management. This technology primarily benefits mortgage lenders and financial institutions seeking to optimize their loan processing workflows and improve overall operational efficiency. Track Topic" [ref=f182e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/addy-ai-hJdw9Ji2
+                    - link "Addy ai 720 Volume +8300% Growth Technology that utilizes custom AI models to automate manual tasks within the mortgage process, aiming to expedite loan closures and enhance profitability. Addy AI differentiates itself by streamlining complex mortgage operations, reducing processing time, and minimizing human error, thereby increasing efficiency and accuracy in loan management. This technology primarily benefits mortgage lenders and financial institutions seeking to optimize their loan processing workflows and improve overall operational efficiency. Track Topic" [ref=f182e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/addy-ai-hJdw9Ji2
+                      - generic [ref=f182e405]:
+                        - generic [ref=f182e406]:
+                          - generic [ref=f182e408]: Addy ai
+                          - generic [ref=f182e411]:
+                            - generic [ref=f182e412]:
+                              - generic [ref=f182e413]: "720"
+                              - generic [ref=f182e414]: Volume
+                            - generic [ref=f182e415]:
+                              - generic [ref=f182e416]: +8300%
+                              - generic [ref=f182e417]: Growth
+                        - generic [ref=f182e421]:
+                          - generic [ref=f182e422]: Technology that utilizes custom AI models to automate manual tasks within the mortgage process, aiming to expedite loan closures and enhance profitability. Addy AI differentiates itself by streamlining complex mortgage operations, reducing processing time, and minimizing human error, thereby increasing efficiency and accuracy in loan management. This technology primarily benefits mortgage lenders and financial institutions seeking to optimize their loan processing workflows and improve overall operational efficiency.
+                          - generic [ref=f182e426]: Track Topic
+                  - link "Hugo Insurance 368K Volume +7300% Growth Insurance company focused on making car insurance accessible to a wide range of customers. Hugo Insurance differentiates itself by offering budget-friendly options for full coverage and emphasizing quick and easy access to proof of insurance. The target demographic includes individuals seeking affordable and convenient car insurance solutions. Track Topic" [ref=f182e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hugo-insurance
+                    - link "Hugo Insurance 368K Volume +7300% Growth Insurance company focused on making car insurance accessible to a wide range of customers. Hugo Insurance differentiates itself by offering budget-friendly options for full coverage and emphasizing quick and easy access to proof of insurance. The target demographic includes individuals seeking affordable and convenient car insurance solutions. Track Topic" [ref=f182e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hugo-insurance
+                      - generic [ref=f182e430]:
+                        - generic [ref=f182e431]:
+                          - generic [ref=f182e433]: Hugo Insurance
+                          - generic [ref=f182e436]:
+                            - generic [ref=f182e437]:
+                              - generic [ref=f182e438]: 368K
+                              - generic [ref=f182e439]: Volume
+                            - generic [ref=f182e440]:
+                              - generic [ref=f182e441]: +7300%
+                              - generic [ref=f182e442]: Growth
+                        - generic [ref=f182e446]:
+                          - generic [ref=f182e447]: Insurance company focused on making car insurance accessible to a wide range of customers. Hugo Insurance differentiates itself by offering budget-friendly options for full coverage and emphasizing quick and easy access to proof of insurance. The target demographic includes individuals seeking affordable and convenient car insurance solutions.
+                          - generic [ref=f182e451]: Track Topic
+                  - link "Sage intacct 40.5K Volume +6100% Growth Cloud-based financial management software designed for small to medium-sized businesses. It offers features such as core financials, accounts payable, accounts receivable, cash management, and general ledger, with robust reporting and analytics capabilities to aid in informed financial decision-making. The software is targeted at businesses seeking to streamline their financial processes through automation and integration with other business applications. Track Topic" [ref=f182e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sage-intacct
+                    - link "Sage intacct 40.5K Volume +6100% Growth Cloud-based financial management software designed for small to medium-sized businesses. It offers features such as core financials, accounts payable, accounts receivable, cash management, and general ledger, with robust reporting and analytics capabilities to aid in informed financial decision-making. The software is targeted at businesses seeking to streamline their financial processes through automation and integration with other business applications. Track Topic" [ref=f182e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sage-intacct
+                      - generic [ref=f182e455]:
+                        - generic [ref=f182e456]:
+                          - generic [ref=f182e458]: Sage intacct
+                          - generic [ref=f182e461]:
+                            - generic [ref=f182e462]:
+                              - generic [ref=f182e463]: 40.5K
+                              - generic [ref=f182e464]: Volume
+                            - generic [ref=f182e465]:
+                              - generic [ref=f182e466]: +6100%
+                              - generic [ref=f182e467]: Growth
+                        - generic [ref=f182e471]:
+                          - generic [ref=f182e472]: Cloud-based financial management software designed for small to medium-sized businesses. It offers features such as core financials, accounts payable, accounts receivable, cash management, and general ledger, with robust reporting and analytics capabilities to aid in informed financial decision-making. The software is targeted at businesses seeking to streamline their financial processes through automation and integration with other business applications.
+                          - generic [ref=f182e476]: Track Topic
+                  - link "Founderpath 880 Volume +5500% Growth Software company that assists SaaS founders in accelerating growth by offering capital, tools, and exclusive events. Founderpath differentiates itself by providing non-dilutive growth capital, allowing founders to secure funding without giving up equity, and focusing specifically on B2B SaaS businesses. The primary beneficiaries of Founderpath's services are SaaS founders seeking to scale their businesses without diluting ownership. Track Topic" [ref=f182e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/founderpath
+                    - link "Founderpath 880 Volume +5500% Growth Software company that assists SaaS founders in accelerating growth by offering capital, tools, and exclusive events. Founderpath differentiates itself by providing non-dilutive growth capital, allowing founders to secure funding without giving up equity, and focusing specifically on B2B SaaS businesses. The primary beneficiaries of Founderpath's services are SaaS founders seeking to scale their businesses without diluting ownership. Track Topic" [ref=f182e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/founderpath
+                      - generic [ref=f182e480]:
+                        - generic [ref=f182e481]:
+                          - generic [ref=f182e483]: Founderpath
+                          - generic [ref=f182e486]:
+                            - generic [ref=f182e487]:
+                              - generic [ref=f182e488]: "880"
+                              - generic [ref=f182e489]: Volume
+                            - generic [ref=f182e490]:
+                              - generic [ref=f182e491]: +5500%
+                              - generic [ref=f182e492]: Growth
+                        - generic [ref=f182e496]:
+                          - generic [ref=f182e497]: Software company that assists SaaS founders in accelerating growth by offering capital, tools, and exclusive events. Founderpath differentiates itself by providing non-dilutive growth capital, allowing founders to secure funding without giving up equity, and focusing specifically on B2B SaaS businesses. The primary beneficiaries of Founderpath's services are SaaS founders seeking to scale their businesses without diluting ownership.
+                          - generic [ref=f182e501]: Track Topic
+                  - link "Payhawk 27.1K Volume +4900% Growth Financial technology company that provides businesses with a platform for managing their expenses, payments, and financial operations. It offers solutions such as corporate cards, expense management, and invoice processing to help companies streamline their financial workflows and improve efficiency. The platform is designed for businesses seeking to simplify financial management by integrating various financial tools into a single platform. Track Topic" [ref=f182e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/payhawk-Ew4GoiPP
+                    - link "Payhawk 27.1K Volume +4900% Growth Financial technology company that provides businesses with a platform for managing their expenses, payments, and financial operations. It offers solutions such as corporate cards, expense management, and invoice processing to help companies streamline their financial workflows and improve efficiency. The platform is designed for businesses seeking to simplify financial management by integrating various financial tools into a single platform. Track Topic" [ref=f182e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/payhawk-Ew4GoiPP
+                      - generic [ref=f182e505]:
+                        - generic [ref=f182e506]:
+                          - generic [ref=f182e508]: Payhawk
+                          - generic [ref=f182e511]:
+                            - generic [ref=f182e512]:
+                              - generic [ref=f182e513]: 27.1K
+                              - generic [ref=f182e514]: Volume
+                            - generic [ref=f182e515]:
+                              - generic [ref=f182e516]: +4900%
+                              - generic [ref=f182e517]: Growth
+                        - generic [ref=f182e521]:
+                          - generic [ref=f182e522]: Financial technology company that provides businesses with a platform for managing their expenses, payments, and financial operations. It offers solutions such as corporate cards, expense management, and invoice processing to help companies streamline their financial workflows and improve efficiency. The platform is designed for businesses seeking to simplify financial management by integrating various financial tools into a single platform.
+                          - generic [ref=f182e526]: Track Topic
+                  - link "Tapcheck 27.1K Volume +4900% Growth Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday. Track Topic" [ref=f182e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tapcheck
+                    - link "Tapcheck 27.1K Volume +4900% Growth Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday. Track Topic" [ref=f182e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tapcheck
+                      - generic [ref=f182e530]:
+                        - generic [ref=f182e531]:
+                          - generic [ref=f182e533]: Tapcheck
+                          - generic [ref=f182e536]:
+                            - generic [ref=f182e537]:
+                              - generic [ref=f182e538]: 27.1K
+                              - generic [ref=f182e539]: Volume
+                            - generic [ref=f182e540]:
+                              - generic [ref=f182e541]: +4900%
+                              - generic [ref=f182e542]: Growth
+                        - generic [ref=f182e546]:
+                          - generic [ref=f182e547]: Earned wage access platform that allows employees to access their earned wages on-demand. The service is provided at no cost to the employer and integrates with hundreds of systems, offering a user-friendly interface for easy access. Tapcheck primarily benefits employees who need flexible access to their wages before the traditional payday.
+                          - generic [ref=f182e551]: Track Topic
+                  - link "hiive 40.5K Volume +4900% Growth Hiive is a marketplace platform that enables the buying and selling of shares in pre-IPO private companies. It distinguishes itself by offering a transparent, centralized secondary market with real-time pricing, anonymous order matching, and issuer tools to manage shareholder liquidity. Hiive is primarily targeted at private company shareholders, institutional investors, and issuers seeking controlled liquidity solutions. Track Topic" [ref=f182e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hiive
+                    - link "hiive 40.5K Volume +4900% Growth Hiive is a marketplace platform that enables the buying and selling of shares in pre-IPO private companies. It distinguishes itself by offering a transparent, centralized secondary market with real-time pricing, anonymous order matching, and issuer tools to manage shareholder liquidity. Hiive is primarily targeted at private company shareholders, institutional investors, and issuers seeking controlled liquidity solutions. Track Topic" [ref=f182e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hiive
+                      - generic [ref=f182e555]:
+                        - generic [ref=f182e556]:
+                          - generic [ref=f182e558]: hiive
+                          - generic [ref=f182e561]:
+                            - generic [ref=f182e562]:
+                              - generic [ref=f182e563]: 40.5K
+                              - generic [ref=f182e564]: Volume
+                            - generic [ref=f182e565]:
+                              - generic [ref=f182e566]: +4900%
+                              - generic [ref=f182e567]: Growth
+                        - generic [ref=f182e571]:
+                          - generic [ref=f182e572]: Hiive is a marketplace platform that enables the buying and selling of shares in pre-IPO private companies. It distinguishes itself by offering a transparent, centralized secondary market with real-time pricing, anonymous order matching, and issuer tools to manage shareholder liquidity. Hiive is primarily targeted at private company shareholders, institutional investors, and issuers seeking controlled liquidity solutions.
+                          - generic [ref=f182e576]: Track Topic
+                  - link "Advice Revolution 30 Volume +4800% Growth Secure platform designed for financial advisors to digitally collect client information, thereby reducing the time and cost associated with delivering financial advice. It facilitates seamless data synchronization between the client portal and CRM systems such as Xplan and Worksorted, making the process more efficient and streamlined. The platform primarily benefits financial advisors and firms looking to enhance their client management and advisory processes. Track Topic" [ref=f182e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/advice-revolution
+                    - link "Advice Revolution 30 Volume +4800% Growth Secure platform designed for financial advisors to digitally collect client information, thereby reducing the time and cost associated with delivering financial advice. It facilitates seamless data synchronization between the client portal and CRM systems such as Xplan and Worksorted, making the process more efficient and streamlined. The platform primarily benefits financial advisors and firms looking to enhance their client management and advisory processes. Track Topic" [ref=f182e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/advice-revolution
+                      - generic [ref=f182e580]:
+                        - generic [ref=f182e581]:
+                          - generic [ref=f182e583]: Advice Revolution
+                          - generic [ref=f182e586]:
+                            - generic [ref=f182e587]:
+                              - generic [ref=f182e588]: "30"
+                              - generic [ref=f182e589]: Volume
+                            - generic [ref=f182e590]:
+                              - generic [ref=f182e591]: +4800%
+                              - generic [ref=f182e592]: Growth
+                        - generic [ref=f182e596]:
+                          - generic [ref=f182e597]: Secure platform designed for financial advisors to digitally collect client information, thereby reducing the time and cost associated with delivering financial advice. It facilitates seamless data synchronization between the client portal and CRM systems such as Xplan and Worksorted, making the process more efficient and streamlined. The platform primarily benefits financial advisors and firms looking to enhance their client management and advisory processes.
+                          - generic [ref=f182e601]: Track Topic
+                  - link "Caredge 60.5K Volume +3800% Growth Company founded in 2019 by Ray and Zach Shefska that provides services for buying, selling, insuring, financing, and protecting cars. It aims to address inequalities and exploitative practices in the car sales industry, differentiating itself by advocating for consumer rights and transparency. The primary target demographic includes car buyers and sellers seeking fair and transparent transactions in the automotive market. Track Topic" [ref=f182e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/caredge
+                    - link "Caredge 60.5K Volume +3800% Growth Company founded in 2019 by Ray and Zach Shefska that provides services for buying, selling, insuring, financing, and protecting cars. It aims to address inequalities and exploitative practices in the car sales industry, differentiating itself by advocating for consumer rights and transparency. The primary target demographic includes car buyers and sellers seeking fair and transparent transactions in the automotive market. Track Topic" [ref=f182e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/caredge
+                      - generic [ref=f182e605]:
+                        - generic [ref=f182e606]:
+                          - generic [ref=f182e608]: Caredge
+                          - generic [ref=f182e611]:
+                            - generic [ref=f182e612]:
+                              - generic [ref=f182e613]: 60.5K
+                              - generic [ref=f182e614]: Volume
+                            - generic [ref=f182e615]:
+                              - generic [ref=f182e616]: +3800%
+                              - generic [ref=f182e617]: Growth
+                        - generic [ref=f182e621]:
+                          - generic [ref=f182e622]: Company founded in 2019 by Ray and Zach Shefska that provides services for buying, selling, insuring, financing, and protecting cars. It aims to address inequalities and exploitative practices in the car sales industry, differentiating itself by advocating for consumer rights and transparency. The primary target demographic includes car buyers and sellers seeking fair and transparent transactions in the automotive market.
+                          - generic [ref=f182e626]: Track Topic
+                  - link "Inclusion score 10 Volume +2850% Growth Metric that represents the level of inclusion felt by individuals within an organization or a specific group. It allows for the comparison of inclusion levels across different groups and helps track changes in inclusion over time, providing valuable insights for improving diversity and inclusion initiatives. The Inclusion score is particularly useful for HR professionals, diversity officers, and organizational leaders aiming to foster a more inclusive workplace environment. Track Topic" [ref=f182e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/inclusion-score
+                    - link "Inclusion score 10 Volume +2850% Growth Metric that represents the level of inclusion felt by individuals within an organization or a specific group. It allows for the comparison of inclusion levels across different groups and helps track changes in inclusion over time, providing valuable insights for improving diversity and inclusion initiatives. The Inclusion score is particularly useful for HR professionals, diversity officers, and organizational leaders aiming to foster a more inclusive workplace environment. Track Topic" [ref=f182e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/inclusion-score
+                      - generic [ref=f182e630]:
+                        - generic [ref=f182e631]:
+                          - generic [ref=f182e633]: Inclusion score
+                          - generic [ref=f182e636]:
+                            - generic [ref=f182e637]:
+                              - generic [ref=f182e638]: "10"
+                              - generic [ref=f182e639]: Volume
+                            - generic [ref=f182e640]:
+                              - generic [ref=f182e641]: +2850%
+                              - generic [ref=f182e642]: Growth
+                        - generic [ref=f182e646]:
+                          - generic [ref=f182e647]: Metric that represents the level of inclusion felt by individuals within an organization or a specific group. It allows for the comparison of inclusion levels across different groups and helps track changes in inclusion over time, providing valuable insights for improving diversity and inclusion initiatives. The Inclusion score is particularly useful for HR professionals, diversity officers, and organizational leaders aiming to foster a more inclusive workplace environment.
+                          - generic [ref=f182e651]: Track Topic
+                  - link "brightdata 27.1K Volume +2767% Growth Bright Data is a web data platform that provides tools for collecting, accessing, and analyzing large-scale online information through proxies, APIs, and datasets. It distinguishes itself with a global proxy network of over 150 million IPs, AI-ready data solutions, customizable scrapers, and enterprise-grade infrastructure designed for real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and AI developers who require reliable, large-scale data acquisition for business intelligence, market research, and model training. Track Topic" [ref=f182e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/brightdata
+                    - link "brightdata 27.1K Volume +2767% Growth Bright Data is a web data platform that provides tools for collecting, accessing, and analyzing large-scale online information through proxies, APIs, and datasets. It distinguishes itself with a global proxy network of over 150 million IPs, AI-ready data solutions, customizable scrapers, and enterprise-grade infrastructure designed for real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and AI developers who require reliable, large-scale data acquisition for business intelligence, market research, and model training. Track Topic" [ref=f182e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/brightdata
+                      - generic [ref=f182e655]:
+                        - generic [ref=f182e656]:
+                          - generic [ref=f182e658]: brightdata
+                          - generic [ref=f182e661]:
+                            - generic [ref=f182e662]:
+                              - generic [ref=f182e663]: 27.1K
+                              - generic [ref=f182e664]: Volume
+                            - generic [ref=f182e665]:
+                              - generic [ref=f182e666]: +2767%
+                              - generic [ref=f182e667]: Growth
+                        - generic [ref=f182e671]:
+                          - generic [ref=f182e672]: Bright Data is a web data platform that provides tools for collecting, accessing, and analyzing large-scale online information through proxies, APIs, and datasets. It distinguishes itself with a global proxy network of over 150 million IPs, AI-ready data solutions, customizable scrapers, and enterprise-grade infrastructure designed for real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and AI developers who require reliable, large-scale data acquisition for business intelligence, market research, and model training.
+                          - generic [ref=f182e676]: Track Topic
+                  - link "SumSub 49.5K Volume +2467% Growth Verification platform that assists businesses in monitoring and preventing fraud on a global scale. It provides solutions for identity verification, compliance, and anti-fraud measures, helping companies ensure secure and compliant customer interactions. SumSub primarily targets businesses that require robust verification processes to mitigate fraud and adhere to regulatory standards. Track Topic" [ref=f182e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sumsub
+                    - link "SumSub 49.5K Volume +2467% Growth Verification platform that assists businesses in monitoring and preventing fraud on a global scale. It provides solutions for identity verification, compliance, and anti-fraud measures, helping companies ensure secure and compliant customer interactions. SumSub primarily targets businesses that require robust verification processes to mitigate fraud and adhere to regulatory standards. Track Topic" [ref=f182e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sumsub
+                      - generic [ref=f182e680]:
+                        - generic [ref=f182e681]:
+                          - generic [ref=f182e683]: SumSub
+                          - generic [ref=f182e686]:
+                            - generic [ref=f182e687]:
+                              - generic [ref=f182e688]: 49.5K
+                              - generic [ref=f182e689]: Volume
+                            - generic [ref=f182e690]:
+                              - generic [ref=f182e691]: +2467%
+                              - generic [ref=f182e692]: Growth
+                        - generic [ref=f182e696]:
+                          - generic [ref=f182e697]: Verification platform that assists businesses in monitoring and preventing fraud on a global scale. It provides solutions for identity verification, compliance, and anti-fraud measures, helping companies ensure secure and compliant customer interactions. SumSub primarily targets businesses that require robust verification processes to mitigate fraud and adhere to regulatory standards.
+                          - generic [ref=f182e701]: Track Topic
+                  - link "tradovate 450K Volume +2400% Growth Modern, cloud-based futures trading platform registered as a futures commission merchant with the NFA. It offers unlimited, commission-free trading for a flat price, eliminating per-trade commissions, platform licensing fees, order routing fees, and mobile app fees, making it a cost-effective and efficient trading solution. Tradovate primarily targets active futures traders seeking to minimize trading costs and maximize efficiency. Track Topic" [ref=f182e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tradovate
+                    - link "tradovate 450K Volume +2400% Growth Modern, cloud-based futures trading platform registered as a futures commission merchant with the NFA. It offers unlimited, commission-free trading for a flat price, eliminating per-trade commissions, platform licensing fees, order routing fees, and mobile app fees, making it a cost-effective and efficient trading solution. Tradovate primarily targets active futures traders seeking to minimize trading costs and maximize efficiency. Track Topic" [ref=f182e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tradovate
+                      - generic [ref=f182e705]:
+                        - generic [ref=f182e706]:
+                          - generic [ref=f182e708]: tradovate
+                          - generic [ref=f182e711]:
+                            - generic [ref=f182e712]:
+                              - generic [ref=f182e713]: 450K
+                              - generic [ref=f182e714]: Volume
+                            - generic [ref=f182e715]:
+                              - generic [ref=f182e716]: +2400%
+                              - generic [ref=f182e717]: Growth
+                        - generic [ref=f182e721]:
+                          - generic [ref=f182e722]: Modern, cloud-based futures trading platform registered as a futures commission merchant with the NFA. It offers unlimited, commission-free trading for a flat price, eliminating per-trade commissions, platform licensing fees, order routing fees, and mobile app fees, making it a cost-effective and efficient trading solution. Tradovate primarily targets active futures traders seeking to minimize trading costs and maximize efficiency.
+                          - generic [ref=f182e726]: Track Topic
+                  - link "Trm labs 12.1K Volume +2333% Growth This company specializes in utilizing blockchain data and advanced analytics to assist financial institutions and governments in combating fraud, money laundering, and financial crime. By leveraging cutting-edge technology, it provides tools and insights that enhance the detection and prevention of illicit financial activities, setting it apart from competitors in the field of financial security. The primary beneficiaries of its services are financial institutions and government agencies seeking to strengthen their financial crime prevention measures. Track Topic" [ref=f182e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/trm-labs
+                    - link "Trm labs 12.1K Volume +2333% Growth This company specializes in utilizing blockchain data and advanced analytics to assist financial institutions and governments in combating fraud, money laundering, and financial crime. By leveraging cutting-edge technology, it provides tools and insights that enhance the detection and prevention of illicit financial activities, setting it apart from competitors in the field of financial security. The primary beneficiaries of its services are financial institutions and government agencies seeking to strengthen their financial crime prevention measures. Track Topic" [ref=f182e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/trm-labs
+                      - generic [ref=f182e730]:
+                        - generic [ref=f182e731]:
+                          - generic [ref=f182e733]: Trm labs
+                          - generic [ref=f182e736]:
+                            - generic [ref=f182e737]:
+                              - generic [ref=f182e738]: 12.1K
+                              - generic [ref=f182e739]: Volume
+                            - generic [ref=f182e740]:
+                              - generic [ref=f182e741]: +2333%
+                              - generic [ref=f182e742]: Growth
+                        - generic [ref=f182e746]:
+                          - generic [ref=f182e747]: This company specializes in utilizing blockchain data and advanced analytics to assist financial institutions and governments in combating fraud, money laundering, and financial crime. By leveraging cutting-edge technology, it provides tools and insights that enhance the detection and prevention of illicit financial activities, setting it apart from competitors in the field of financial security. The primary beneficiaries of its services are financial institutions and government agencies seeking to strengthen their financial crime prevention measures.
+                          - generic [ref=f182e751]: Track Topic
+                  - link "Brand New Vision 50 Volume +2150% Growth Brand New Vision (BNV) is a company that has developed an ecosystem centered around style, identity, and culture. It utilizes Fa$h Coin, an ERC20 token, as a utility token for its upcoming metaverse project, BNV World, which aims to integrate fashion and digital experiences. The primary audience for BNV includes fashion enthusiasts, digital culture aficionados, and users interested in the metaverse and blockchain technology. Track Topic" [ref=f182e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/brand-new-vision
+                    - link "Brand New Vision 50 Volume +2150% Growth Brand New Vision (BNV) is a company that has developed an ecosystem centered around style, identity, and culture. It utilizes Fa$h Coin, an ERC20 token, as a utility token for its upcoming metaverse project, BNV World, which aims to integrate fashion and digital experiences. The primary audience for BNV includes fashion enthusiasts, digital culture aficionados, and users interested in the metaverse and blockchain technology. Track Topic" [ref=f182e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/brand-new-vision
+                      - generic [ref=f182e755]:
+                        - generic [ref=f182e756]:
+                          - generic [ref=f182e758]: Brand New Vision
+                          - generic [ref=f182e761]:
+                            - generic [ref=f182e762]:
+                              - generic [ref=f182e763]: "50"
+                              - generic [ref=f182e764]: Volume
+                            - generic [ref=f182e765]:
+                              - generic [ref=f182e766]: +2150%
+                              - generic [ref=f182e767]: Growth
+                        - generic [ref=f182e771]:
+                          - generic [ref=f182e772]: Brand New Vision (BNV) is a company that has developed an ecosystem centered around style, identity, and culture. It utilizes Fa$h Coin, an ERC20 token, as a utility token for its upcoming metaverse project, BNV World, which aims to integrate fashion and digital experiences. The primary audience for BNV includes fashion enthusiasts, digital culture aficionados, and users interested in the metaverse and blockchain technology.
+                          - generic [ref=f182e776]: Track Topic
+                  - link "Flex funding 2.4K Volume +2150% Growth Funding mechanism designed to supplement informal or volunteer resources to enhance the ability of families and communities to meet the service needs of children and young adults up to age 21. Flex funding aims to provide financial support for services that are not covered by traditional funding sources, thereby improving the overall well-being and stability of the recipients. This funding is particularly beneficial for families and communities seeking to address the unique and diverse needs of young individuals in a more flexible and responsive manner. Track Topic" [ref=f182e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/flex-funding
+                    - link "Flex funding 2.4K Volume +2150% Growth Funding mechanism designed to supplement informal or volunteer resources to enhance the ability of families and communities to meet the service needs of children and young adults up to age 21. Flex funding aims to provide financial support for services that are not covered by traditional funding sources, thereby improving the overall well-being and stability of the recipients. This funding is particularly beneficial for families and communities seeking to address the unique and diverse needs of young individuals in a more flexible and responsive manner. Track Topic" [ref=f182e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/flex-funding
+                      - generic [ref=f182e780]:
+                        - generic [ref=f182e781]:
+                          - generic [ref=f182e783]: Flex funding
+                          - generic [ref=f182e786]:
+                            - generic [ref=f182e787]:
+                              - generic [ref=f182e788]: 2.4K
+                              - generic [ref=f182e789]: Volume
+                            - generic [ref=f182e790]:
+                              - generic [ref=f182e791]: +2150%
+                              - generic [ref=f182e792]: Growth
+                        - generic [ref=f182e796]:
+                          - generic [ref=f182e797]: Funding mechanism designed to supplement informal or volunteer resources to enhance the ability of families and communities to meet the service needs of children and young adults up to age 21. Flex funding aims to provide financial support for services that are not covered by traditional funding sources, thereby improving the overall well-being and stability of the recipients. This funding is particularly beneficial for families and communities seeking to address the unique and diverse needs of young individuals in a more flexible and responsive manner.
+                          - generic [ref=f182e801]: Track Topic
+                  - link "Texture capital 210 Volume +2150% Growth A financial services company that leverages advanced technology to facilitate capital raising and investor connections. Texture Capital differentiates itself by being registered with the SEC as a broker, ensuring regulatory compliance and offering unique investment opportunities. The primary target demographic includes companies seeking to raise capital and investors looking for distinctive investment options. Track Topic" [ref=f182e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/texture-capital
+                    - link "Texture capital 210 Volume +2150% Growth A financial services company that leverages advanced technology to facilitate capital raising and investor connections. Texture Capital differentiates itself by being registered with the SEC as a broker, ensuring regulatory compliance and offering unique investment opportunities. The primary target demographic includes companies seeking to raise capital and investors looking for distinctive investment options. Track Topic" [ref=f182e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/texture-capital
+                      - generic [ref=f182e805]:
+                        - generic [ref=f182e806]:
+                          - generic [ref=f182e808]: Texture capital
+                          - generic [ref=f182e811]:
+                            - generic [ref=f182e812]:
+                              - generic [ref=f182e813]: "210"
+                              - generic [ref=f182e814]: Volume
+                            - generic [ref=f182e815]:
+                              - generic [ref=f182e816]: +2150%
+                              - generic [ref=f182e817]: Growth
+                        - generic [ref=f182e821]:
+                          - generic [ref=f182e822]: A financial services company that leverages advanced technology to facilitate capital raising and investor connections. Texture Capital differentiates itself by being registered with the SEC as a broker, ensuring regulatory compliance and offering unique investment opportunities. The primary target demographic includes companies seeking to raise capital and investors looking for distinctive investment options.
+                          - generic [ref=f182e826]: Track Topic
+                  - link "Fieldguide 160 Volume +2100% Growth Company offering an AI platform tailored for Advisory and Audit firms to enhance their growth. The platform, developed by former Big Four practitioners and Silicon Valley technologists, digitizes the entire engagement lifecycle to deliver improved results for professionals and their clients. Fieldguide primarily serves Advisory and Audit firms seeking to streamline their processes and achieve better outcomes through digital transformation. Track Topic" [ref=f182e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fieldguide
+                    - link "Fieldguide 160 Volume +2100% Growth Company offering an AI platform tailored for Advisory and Audit firms to enhance their growth. The platform, developed by former Big Four practitioners and Silicon Valley technologists, digitizes the entire engagement lifecycle to deliver improved results for professionals and their clients. Fieldguide primarily serves Advisory and Audit firms seeking to streamline their processes and achieve better outcomes through digital transformation. Track Topic" [ref=f182e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fieldguide
+                      - generic [ref=f182e830]:
+                        - generic [ref=f182e831]:
+                          - generic [ref=f182e833]: Fieldguide
+                          - generic [ref=f182e836]:
+                            - generic [ref=f182e837]:
+                              - generic [ref=f182e838]: "160"
+                              - generic [ref=f182e839]: Volume
+                            - generic [ref=f182e840]:
+                              - generic [ref=f182e841]: +2100%
+                              - generic [ref=f182e842]: Growth
+                        - generic [ref=f182e846]:
+                          - generic [ref=f182e847]: Company offering an AI platform tailored for Advisory and Audit firms to enhance their growth. The platform, developed by former Big Four practitioners and Silicon Valley technologists, digitizes the entire engagement lifecycle to deliver improved results for professionals and their clients. Fieldguide primarily serves Advisory and Audit firms seeking to streamline their processes and achieve better outcomes through digital transformation.
+                          - generic [ref=f182e851]: Track Topic
+                  - link "Hydrogen platform 40 Volume +2000% Growth No-code and API platform that enables developers to easily launch white-label financial products. It simplifies the process of creating and deploying financial services, making it accessible for businesses to offer customized financial solutions without extensive coding or development resources. The Hydrogen platform is particularly beneficial for financial institutions, fintech startups, and businesses looking to quickly implement financial services with minimal technical overhead. Track Topic" [ref=f182e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hydrogen-platform
+                    - link "Hydrogen platform 40 Volume +2000% Growth No-code and API platform that enables developers to easily launch white-label financial products. It simplifies the process of creating and deploying financial services, making it accessible for businesses to offer customized financial solutions without extensive coding or development resources. The Hydrogen platform is particularly beneficial for financial institutions, fintech startups, and businesses looking to quickly implement financial services with minimal technical overhead. Track Topic" [ref=f182e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hydrogen-platform
+                      - generic [ref=f182e855]:
+                        - generic [ref=f182e856]:
+                          - generic [ref=f182e858]: Hydrogen platform
+                          - generic [ref=f182e861]:
+                            - generic [ref=f182e862]:
+                              - generic [ref=f182e863]: "40"
+                              - generic [ref=f182e864]: Volume
+                            - generic [ref=f182e865]:
+                              - generic [ref=f182e866]: +2000%
+                              - generic [ref=f182e867]: Growth
+                        - generic [ref=f182e871]:
+                          - generic [ref=f182e872]: No-code and API platform that enables developers to easily launch white-label financial products. It simplifies the process of creating and deploying financial services, making it accessible for businesses to offer customized financial solutions without extensive coding or development resources. The Hydrogen platform is particularly beneficial for financial institutions, fintech startups, and businesses looking to quickly implement financial services with minimal technical overhead.
+                          - generic [ref=f182e876]: Track Topic
+                  - link "Startup bangladesh 1K Volume +1950% Growth Startup Bangladesh is an initiative aimed at fostering the startup ecosystem in Bangladesh. It focuses on building a 'Smart Bangladesh' by 2041, with significant investments in sectors like financial services, garments & textiles, and education, and a particular emphasis on fintech companies to achieve a cashless society. The initiative primarily benefits entrepreneurs and startups in Bangladesh by providing a conducive environment through streamlined customs procedures, improved infrastructure, and investments in digital infrastructure. Track Topic" [ref=f182e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/startup-bangladesh
+                    - link "Startup bangladesh 1K Volume +1950% Growth Startup Bangladesh is an initiative aimed at fostering the startup ecosystem in Bangladesh. It focuses on building a 'Smart Bangladesh' by 2041, with significant investments in sectors like financial services, garments & textiles, and education, and a particular emphasis on fintech companies to achieve a cashless society. The initiative primarily benefits entrepreneurs and startups in Bangladesh by providing a conducive environment through streamlined customs procedures, improved infrastructure, and investments in digital infrastructure. Track Topic" [ref=f182e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/startup-bangladesh
+                      - generic [ref=f182e880]:
+                        - generic [ref=f182e881]:
+                          - generic [ref=f182e883]: Startup bangladesh
+                          - generic [ref=f182e886]:
+                            - generic [ref=f182e887]:
+                              - generic [ref=f182e888]: 1K
+                              - generic [ref=f182e889]: Volume
+                            - generic [ref=f182e890]:
+                              - generic [ref=f182e891]: +1950%
+                              - generic [ref=f182e892]: Growth
+                        - generic [ref=f182e896]:
+                          - generic [ref=f182e897]: Startup Bangladesh is an initiative aimed at fostering the startup ecosystem in Bangladesh. It focuses on building a 'Smart Bangladesh' by 2041, with significant investments in sectors like financial services, garments & textiles, and education, and a particular emphasis on fintech companies to achieve a cashless society. The initiative primarily benefits entrepreneurs and startups in Bangladesh by providing a conducive environment through streamlined customs procedures, improved infrastructure, and investments in digital infrastructure.
+                          - generic [ref=f182e901]: Track Topic
+                  - link "Wellby 9.9K Volume +1900% Growth Measure of social value and progress, defined as one point of self-reported life satisfaction measured on a 0-to-10 Likert scale for one individual for one year. This unit of measurement can be used to derive more specific measures of national, international, and intergenerational value, providing a standardized way to assess well-being across different populations and time periods. Wellby is particularly useful for policymakers, researchers, and organizations focused on improving societal well-being and quality of life. Track Topic" [ref=f182e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wellby
+                    - link "Wellby 9.9K Volume +1900% Growth Measure of social value and progress, defined as one point of self-reported life satisfaction measured on a 0-to-10 Likert scale for one individual for one year. This unit of measurement can be used to derive more specific measures of national, international, and intergenerational value, providing a standardized way to assess well-being across different populations and time periods. Wellby is particularly useful for policymakers, researchers, and organizations focused on improving societal well-being and quality of life. Track Topic" [ref=f182e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wellby
+                      - generic [ref=f182e905]:
+                        - generic [ref=f182e906]:
+                          - generic [ref=f182e908]: Wellby
+                          - generic [ref=f182e911]:
+                            - generic [ref=f182e912]:
+                              - generic [ref=f182e913]: 9.9K
+                              - generic [ref=f182e914]: Volume
+                            - generic [ref=f182e915]:
+                              - generic [ref=f182e916]: +1900%
+                              - generic [ref=f182e917]: Growth
+                        - generic [ref=f182e921]:
+                          - generic [ref=f182e922]: Measure of social value and progress, defined as one point of self-reported life satisfaction measured on a 0-to-10 Likert scale for one individual for one year. This unit of measurement can be used to derive more specific measures of national, international, and intergenerational value, providing a standardized way to assess well-being across different populations and time periods. Wellby is particularly useful for policymakers, researchers, and organizations focused on improving societal well-being and quality of life.
+                          - generic [ref=f182e926]: Track Topic
+                  - link "Carbon equity 4.4K Volume +1867% Growth Carbon Equity is a financial technology platform that enables individuals to invest in climate-focused venture capital and private equity funds. It distinguishes itself by providing a simplified, accessible way for people to participate in climate investments, typically reserved for institutional investors, with a focus on funding technologies and projects that combat climate change. Carbon Equity is designed for environmentally conscious individuals and small investors who aim to align their financial portfolios with sustainable and impactful goals. Track Topic" [ref=f182e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/carbon-equity
+                    - link "Carbon equity 4.4K Volume +1867% Growth Carbon Equity is a financial technology platform that enables individuals to invest in climate-focused venture capital and private equity funds. It distinguishes itself by providing a simplified, accessible way for people to participate in climate investments, typically reserved for institutional investors, with a focus on funding technologies and projects that combat climate change. Carbon Equity is designed for environmentally conscious individuals and small investors who aim to align their financial portfolios with sustainable and impactful goals. Track Topic" [ref=f182e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/carbon-equity
+                      - generic [ref=f182e930]:
+                        - generic [ref=f182e931]:
+                          - generic [ref=f182e933]: Carbon equity
+                          - generic [ref=f182e936]:
+                            - generic [ref=f182e937]:
+                              - generic [ref=f182e938]: 4.4K
+                              - generic [ref=f182e939]: Volume
+                            - generic [ref=f182e940]:
+                              - generic [ref=f182e941]: +1867%
+                              - generic [ref=f182e942]: Growth
+                        - generic [ref=f182e946]:
+                          - generic [ref=f182e947]: Carbon Equity is a financial technology platform that enables individuals to invest in climate-focused venture capital and private equity funds. It distinguishes itself by providing a simplified, accessible way for people to participate in climate investments, typically reserved for institutional investors, with a focus on funding technologies and projects that combat climate change. Carbon Equity is designed for environmentally conscious individuals and small investors who aim to align their financial portfolios with sustainable and impactful goals.
+                          - generic [ref=f182e951]: Track Topic
+                  - link "Modern treasury 3.6K Volume +1633% Growth Company that automates the full cycle of money movement for businesses, offering products that facilitate payment initiation, approvals, and reconciliation. Modern Treasury differentiates itself by providing both a web app and an API, enabling businesses to monitor and reconcile payments efficiently and with ease. The company's services are primarily targeted at businesses looking to streamline their financial operations and enhance transparency in money movement. Track Topic" [ref=f182e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/modern-treasury
+                    - link "Modern treasury 3.6K Volume +1633% Growth Company that automates the full cycle of money movement for businesses, offering products that facilitate payment initiation, approvals, and reconciliation. Modern Treasury differentiates itself by providing both a web app and an API, enabling businesses to monitor and reconcile payments efficiently and with ease. The company's services are primarily targeted at businesses looking to streamline their financial operations and enhance transparency in money movement. Track Topic" [ref=f182e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/modern-treasury
+                      - generic [ref=f182e955]:
+                        - generic [ref=f182e956]:
+                          - generic [ref=f182e958]: Modern treasury
+                          - generic [ref=f182e961]:
+                            - generic [ref=f182e962]:
+                              - generic [ref=f182e963]: 3.6K
+                              - generic [ref=f182e964]: Volume
+                            - generic [ref=f182e965]:
+                              - generic [ref=f182e966]: +1633%
+                              - generic [ref=f182e967]: Growth
+                        - generic [ref=f182e971]:
+                          - generic [ref=f182e972]: Company that automates the full cycle of money movement for businesses, offering products that facilitate payment initiation, approvals, and reconciliation. Modern Treasury differentiates itself by providing both a web app and an API, enabling businesses to monitor and reconcile payments efficiently and with ease. The company's services are primarily targeted at businesses looking to streamline their financial operations and enhance transparency in money movement.
+                          - generic [ref=f182e976]: Track Topic
+                  - link "Briefly ai 1K Volume +1600% Growth Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up. Track Topic" [ref=f182e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/briefly-ai
+                    - link "Briefly ai 1K Volume +1600% Growth Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up. Track Topic" [ref=f182e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/briefly-ai
+                      - generic [ref=f182e980]:
+                        - generic [ref=f182e981]:
+                          - generic [ref=f182e983]: Briefly ai
+                          - generic [ref=f182e986]:
+                            - generic [ref=f182e987]:
+                              - generic [ref=f182e988]: 1K
+                              - generic [ref=f182e989]: Volume
+                            - generic [ref=f182e990]:
+                              - generic [ref=f182e991]: +1600%
+                              - generic [ref=f182e992]: Growth
+                        - generic [ref=f182e996]:
+                          - generic [ref=f182e997]: Tool designed to enhance productivity during and after meetings by automatically transcribing and categorizing content. Briefly AI generates summaries and action items, allowing users to be more present during meetings and more productive afterward by having organized notes and actionable insights readily available. It is particularly beneficial for professionals and teams who frequently engage in meetings and require efficient documentation and follow-up.
+                          - generic [ref=f182e1001]: Track Topic
+                - generic [ref=f182e1003]:
+                  - generic [ref=f182e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f182e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/finance-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f182e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/finance-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f182e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/finance-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f182e1008]
+              - contentinfo [ref=f182e1010]:
+                - paragraph [ref=f182e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f181e39]:
+          - list "유용한 링크" [ref=f181e41]:
+            - listitem [ref=f181e42]:
+              - link "쿠키 설정" [ref=f181e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f181e44]:
+              - link "법률 정보" [ref=f181e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f181e46]:
+              - link "문의하기" [ref=f181e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f181e48] [cursor=pointer]
+        - contentinfo [ref=f181e53]:
+          - generic [ref=f181e54]:
+            - generic [ref=f181e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f181e56]
+              - paragraph [ref=f181e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f181e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f181e59]:
+              - generic [ref=f181e60]:
+                - paragraph [ref=f181e61]: Semrush
+                - list [ref=f181e62]:
+                  - listitem [ref=f181e63]:
+                    - link "Semrush One" [ref=f181e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f181e65]:
+                    - link "기능" [ref=f181e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f181e67]:
+                    - link "가격" [ref=f181e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f181e69]:
+                    - link "Semrush 비교" [ref=f181e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f181e71]:
+                    - link "성공사례" [ref=f181e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f181e73]:
+                    - link "통계 자료 및 수치" [ref=f181e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f181e75]:
+                    - link "제휴 프로그램" [ref=f181e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f181e77]:
+                - paragraph [ref=f181e78]: 추가 도구
+                - list [ref=f181e79]:
+                  - listitem [ref=f181e80]:
+                    - link "엔터프라이즈 SEO" [ref=f181e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f181e82]:
+                    - link "엔터프라이즈 AIO" [ref=f181e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f181e84]:
+                    - link "엔터프라이즈 SI" [ref=f181e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f181e86]:
+                    - link "Insights24" [ref=f181e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f181e88]:
+                    - link "Mfour" [ref=f181e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f181e90]:
+                    - link "App Center" [ref=f181e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f181e92]:
+                    - link "상위 웹사이트" [ref=f181e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f181e94]:
+                    - link "무료 도구" [ref=f181e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f181e96]:
+                    - link "Sensor" [ref=f181e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f181e98]:
+                - paragraph [ref=f181e99]: 회사
+                - list [ref=f181e100]:
+                  - listitem [ref=f181e101]:
+                    - link "회사 정보" [ref=f181e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f181e103]:
+                    - link "뉴스" [ref=f181e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f181e105]:
+                    - link "지원 가능 직무" [ref=f181e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f181e107]:
+                    - link "파트너" [ref=f181e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f181e109]:
+                    - link "Semrush Select" [ref=f181e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f181e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f181e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f181e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f181e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f181e115]:
+                    - link "문의하기" [ref=f181e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f181e117]:
+                - generic [ref=f181e118]:
+                  - paragraph [ref=f181e119]: 지원
+                  - list [ref=f181e120]:
+                    - listitem [ref=f181e121]:
+                      - link "지식 베이스" [ref=f181e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f181e123]:
+                      - link "아카데미" [ref=f181e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f181e125]:
+                      - link "Semrush API" [ref=f181e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f181e127]:
+                  - paragraph [ref=f181e128]: 업계 뉴스
+                  - list [ref=f181e129]:
+                    - listitem [ref=f181e130]:
+                      - link "Semrush 블로그" [ref=f181e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f181e132]:
+                      - link "웨비나" [ref=f181e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f181e134]:
+                      - link "앰배서더 프로그램" [ref=f181e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f181e136]:
+              - list [ref=f181e137]:
+                - listitem [ref=f181e138]:
+                  - link "Semrush linkedin" [ref=f181e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f181e140]:
+                  - link "Semrush instagram" [ref=f181e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f181e142]:
+                  - link "Semrush tiktok" [ref=f181e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f181e144]:
+                  - link "Semrush youtube" [ref=f181e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f181e146]:
+                  - link "Semrush facebook" [ref=f181e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f181e148]:
+                  - link "Semrush twitter" [ref=f181e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f181e150]:
+                - link "Adobe" [ref=f181e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f181e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f181e154]:
+              - listitem [ref=f181e155]:
+                - link "개인정보처리방침" [ref=f181e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f181e157]:
+                - link "서비스 약관" [ref=f181e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f181e159]:
+                - link "쿠키 설정" [ref=f181e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f181e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f181e164]:
+    
+  - button "Open Intercom Messenger" [ref=f181e165] [cursor=pointer]:
+    - img [ref=f181e167]
+    - generic:
+      - img

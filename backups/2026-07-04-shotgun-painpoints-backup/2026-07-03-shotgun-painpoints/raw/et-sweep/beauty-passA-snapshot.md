@@ -1,0 +1,813 @@
+- generic [active] [ref=f71e1]:
+  - generic [ref=f71e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f71e4]
+    - generic [ref=f71e5]:
+      - main [ref=f71e6]:
+        - generic [ref=f71e8]:
+          - generic [ref=f71e10]:
+            - generic [ref=f71e11]:
+              - link "Go to Semrush home" [ref=f71e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f71e13]
+              - navigation [ref=f71e15]:
+                - link "My apps" [ref=f71e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f71e18]: My apps
+                - link "Store" [ref=f71e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f71e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f71e22]:
+              - link "Exploding Topics" [ref=f71e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f71e25]: Exploding Topics
+            - generic [ref=f71e26]:
+              - link "User manual" [ref=f71e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f71e28]:
+                  - img
+                  - generic [ref=f71e29]: User manual
+              - button "Send feedback" [ref=f71e30] [cursor=pointer]:
+                - generic [ref=f71e31]:
+                  - img
+                  - generic [ref=f71e32]: Send feedback
+              - button "Open the app settings menu" [ref=f71e33] [cursor=pointer]:
+                - img [ref=f71e35]
+          - iframe [ref=f71e38]:
+            - generic [ref=f72e81]:
+              - generic [ref=f72e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f72e83]:
+                  - link [ref=f72e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f72e85]
+                  - link "Dashboard" [ref=f72e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f72e105]
+                    - generic [ref=f72e109]: Dashboard
+                  - link "Trend Tracking" [ref=f72e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f72e112]
+                    - generic [ref=f72e120]: Trend Tracking
+                  - link "Trends Database" [ref=f72e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f72e123]
+                    - generic [ref=f72e128]: Trends Database
+                    - img [ref=f72e129]
+                  - link "TikTok Insights BETA" [ref=f72e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f72e133]
+                    - generic [ref=f72e137]: TikTok Insights
+                    - generic [ref=f72e138]: BETA
+                  - link "Trend Analysis" [ref=f72e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f72e141]
+                    - generic [ref=f72e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f72e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f72e148]
+                    - generic [ref=f72e151]: Trending Startups
+                  - link "Trending Products" [ref=f72e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f72e154]
+                    - generic [ref=f72e161]: Trending Products
+                  - link "Meta Trends" [ref=f72e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f72e164]
+                    - generic [ref=f72e168]: Meta Trends
+                  - link "Reports Library" [ref=f72e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f72e171]
+                    - generic [ref=f72e178]: Reports Library
+                  - link "API Access" [ref=f72e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f72e181]
+                    - generic [ref=f72e185]: API Access
+              - generic [ref=f72e186]:
+                - generic [ref=f72e187]:
+                  - link "Database" [ref=f72e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f72e189]: /
+                  - generic [ref=f72e190]: Beauty
+                - generic [ref=f72e191]:
+                  - generic [ref=f72e192]: Beauty Topics
+                  - button "Export Trend Data to CSV" [ref=f72e194] [cursor=pointer]:
+                    - img [ref=f72e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f72e199]:
+                  - generic [ref=f72e200]:
+                    - generic [ref=f72e201]: Sort By
+                    - generic [ref=f72e206] [cursor=pointer]:
+                      - generic [ref=f72e207]: Growth
+                      - img [ref=f72e208]
+                  - generic [ref=f72e210]:
+                    - generic [ref=f72e211]: Timeframe
+                    - generic [ref=f72e216] [cursor=pointer]:
+                      - generic [ref=f72e217]: 5 years
+                      - img [ref=f72e218]
+                  - generic [ref=f72e220]:
+                    - generic [ref=f72e221]: Growth
+                    - generic [ref=f72e226] [cursor=pointer]:
+                      - generic [ref=f72e227]: exploding
+                      - img [ref=f72e228]
+                  - generic [ref=f72e230]:
+                    - generic [ref=f72e231]: Type
+                    - generic [ref=f72e236] [cursor=pointer]:
+                      - generic [ref=f72e237]: brands
+                      - img [ref=f72e238]
+                  - generic [ref=f72e240]:
+                    - generic [ref=f72e241]: Volatility
+                    - generic [ref=f72e246] [cursor=pointer]:
+                      - generic [ref=f72e247]: Volatile + Stable
+                      - img [ref=f72e248]
+                - generic [ref=f72e251]:
+                  - 'link "Elorea 22.2K Volume +9400% Growth Brand founded with the mission to capture the essence of Korea through high-quality, thoughtfully designed products and experiences. Elorea offers unisex products featuring four distinct scent categories: floral, woody, fresh, and more, differentiating itself by reflecting the soul of Korea in its offerings. The brand primarily targets individuals who appreciate unique, culturally inspired fragrances and high-quality design. Track Topic" [ref=f72e253] [cursor=pointer]':
+                    - /url: https://semrush.com/app/exploding-topics/topic/elorea
+                    - 'link "Elorea 22.2K Volume +9400% Growth Brand founded with the mission to capture the essence of Korea through high-quality, thoughtfully designed products and experiences. Elorea offers unisex products featuring four distinct scent categories: floral, woody, fresh, and more, differentiating itself by reflecting the soul of Korea in its offerings. The brand primarily targets individuals who appreciate unique, culturally inspired fragrances and high-quality design. Track Topic" [ref=f72e254]':
+                      - /url: https://semrush.com/app/exploding-topics/topic/elorea
+                      - generic [ref=f72e255]:
+                        - generic [ref=f72e256]:
+                          - generic [ref=f72e258]: Elorea
+                          - generic [ref=f72e261]:
+                            - generic [ref=f72e262]:
+                              - generic [ref=f72e263]: 22.2K
+                              - generic [ref=f72e264]: Volume
+                            - generic [ref=f72e265]:
+                              - generic [ref=f72e266]: +9400%
+                              - generic [ref=f72e267]: Growth
+                        - generic [ref=f72e271]:
+                          - generic [ref=f72e272]: "Brand founded with the mission to capture the essence of Korea through high-quality, thoughtfully designed products and experiences. Elorea offers unisex products featuring four distinct scent categories: floral, woody, fresh, and more, differentiating itself by reflecting the soul of Korea in its offerings. The brand primarily targets individuals who appreciate unique, culturally inspired fragrances and high-quality design."
+                          - generic [ref=f72e276]: Track Topic
+                  - link "Fwee 90.5K Volume +9300% Growth Brand offering modern makeup products, including versatile blushes and non-sticky lip glosses, designed for buildability and blendability. Fwee differentiates itself by focusing on products that allow for easy layering and seamless blending, catering to a wide range of makeup styles and preferences. The brand primarily targets makeup enthusiasts and individuals seeking customizable and user-friendly cosmetic products. Track Topic" [ref=f72e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fwee
+                    - link "Fwee 90.5K Volume +9300% Growth Brand offering modern makeup products, including versatile blushes and non-sticky lip glosses, designed for buildability and blendability. Fwee differentiates itself by focusing on products that allow for easy layering and seamless blending, catering to a wide range of makeup styles and preferences. The brand primarily targets makeup enthusiasts and individuals seeking customizable and user-friendly cosmetic products. Track Topic" [ref=f72e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fwee
+                      - generic [ref=f72e280]:
+                        - generic [ref=f72e281]:
+                          - generic [ref=f72e283]: Fwee
+                          - generic [ref=f72e286]:
+                            - generic [ref=f72e287]:
+                              - generic [ref=f72e288]: 90.5K
+                              - generic [ref=f72e289]: Volume
+                            - generic [ref=f72e290]:
+                              - generic [ref=f72e291]: +9300%
+                              - generic [ref=f72e292]: Growth
+                        - generic [ref=f72e296]:
+                          - generic [ref=f72e297]: Brand offering modern makeup products, including versatile blushes and non-sticky lip glosses, designed for buildability and blendability. Fwee differentiates itself by focusing on products that allow for easy layering and seamless blending, catering to a wide range of makeup styles and preferences. The brand primarily targets makeup enthusiasts and individuals seeking customizable and user-friendly cosmetic products.
+                          - generic [ref=f72e301]: Track Topic
+                  - link "Tocobo 90.5K Volume +8500% Growth Skincare brand offering products such as sun creams and sun sticks designed for sun protection. Tocobo differentiates itself by providing a range of sun protection products that are accessible through various online platforms like YesStyle and Walmart, ensuring broad availability and convenience for consumers. The brand primarily targets individuals seeking effective sun protection solutions for their skincare routine. Track Topic" [ref=f72e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tocobo
+                    - link "Tocobo 90.5K Volume +8500% Growth Skincare brand offering products such as sun creams and sun sticks designed for sun protection. Tocobo differentiates itself by providing a range of sun protection products that are accessible through various online platforms like YesStyle and Walmart, ensuring broad availability and convenience for consumers. The brand primarily targets individuals seeking effective sun protection solutions for their skincare routine. Track Topic" [ref=f72e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tocobo
+                      - generic [ref=f72e305]:
+                        - generic [ref=f72e306]:
+                          - generic [ref=f72e308]: Tocobo
+                          - generic [ref=f72e311]:
+                            - generic [ref=f72e312]:
+                              - generic [ref=f72e313]: 90.5K
+                              - generic [ref=f72e314]: Volume
+                            - generic [ref=f72e315]:
+                              - generic [ref=f72e316]: +8500%
+                              - generic [ref=f72e317]: Growth
+                        - generic [ref=f72e321]:
+                          - generic [ref=f72e322]: Skincare brand offering products such as sun creams and sun sticks designed for sun protection. Tocobo differentiates itself by providing a range of sun protection products that are accessible through various online platforms like YesStyle and Walmart, ensuring broad availability and convenience for consumers. The brand primarily targets individuals seeking effective sun protection solutions for their skincare routine.
+                          - generic [ref=f72e326]: Track Topic
+                  - link "Rhode skin 49.5K Volume +7800% Growth Skincare brand founded by Hailey Bieber, offering a range of products focused on skin health and barrier protection. Rhode Skin differentiates itself with its emphasis on high-quality ingredients and effective formulations, receiving positive reviews from users. The brand primarily targets individuals seeking to improve their skin health and maintain a strong skin barrier. Track Topic" [ref=f72e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rhode-skin
+                    - link "Rhode skin 49.5K Volume +7800% Growth Skincare brand founded by Hailey Bieber, offering a range of products focused on skin health and barrier protection. Rhode Skin differentiates itself with its emphasis on high-quality ingredients and effective formulations, receiving positive reviews from users. The brand primarily targets individuals seeking to improve their skin health and maintain a strong skin barrier. Track Topic" [ref=f72e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rhode-skin
+                      - generic [ref=f72e330]:
+                        - generic [ref=f72e331]:
+                          - generic [ref=f72e333]: Rhode skin
+                          - generic [ref=f72e336]:
+                            - generic [ref=f72e337]:
+                              - generic [ref=f72e338]: 49.5K
+                              - generic [ref=f72e339]: Volume
+                            - generic [ref=f72e340]:
+                              - generic [ref=f72e341]: +7800%
+                              - generic [ref=f72e342]: Growth
+                        - generic [ref=f72e346]:
+                          - generic [ref=f72e347]: Skincare brand founded by Hailey Bieber, offering a range of products focused on skin health and barrier protection. Rhode Skin differentiates itself with its emphasis on high-quality ingredients and effective formulations, receiving positive reviews from users. The brand primarily targets individuals seeking to improve their skin health and maintain a strong skin barrier.
+                          - generic [ref=f72e351]: Track Topic
+                  - link "Medicube 1.5M Volume +7700% Growth Skincare company offering a range of products designed to address various skin concerns. It emphasizes scientifically-backed formulations and may focus on ethical and sustainable practices, differentiating itself in a competitive market. The target demographic includes individuals seeking effective skincare solutions backed by scientific research and ethical standards. Track Topic" [ref=f72e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/medicube
+                    - link "Medicube 1.5M Volume +7700% Growth Skincare company offering a range of products designed to address various skin concerns. It emphasizes scientifically-backed formulations and may focus on ethical and sustainable practices, differentiating itself in a competitive market. The target demographic includes individuals seeking effective skincare solutions backed by scientific research and ethical standards. Track Topic" [ref=f72e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/medicube
+                      - generic [ref=f72e355]:
+                        - generic [ref=f72e356]:
+                          - generic [ref=f72e358]: Medicube
+                          - generic [ref=f72e361]:
+                            - generic [ref=f72e362]:
+                              - generic [ref=f72e363]: 1.5M
+                              - generic [ref=f72e364]: Volume
+                            - generic [ref=f72e365]:
+                              - generic [ref=f72e366]: +7700%
+                              - generic [ref=f72e367]: Growth
+                        - generic [ref=f72e371]:
+                          - generic [ref=f72e372]: Skincare company offering a range of products designed to address various skin concerns. It emphasizes scientifically-backed formulations and may focus on ethical and sustainable practices, differentiating itself in a competitive market. The target demographic includes individuals seeking effective skincare solutions backed by scientific research and ethical standards.
+                          - generic [ref=f72e376]: Track Topic
+                  - link "Torriden 201K Volume +7300% Growth Korean skincare brand known for its eco-friendly and effective skincare solutions. Drawing inspiration from the Scottish village Torridon, the brand emphasizes individual beauty journeys and offers a range of products tailored to various skincare needs. Torriden primarily targets skincare enthusiasts looking for sustainable and personalized beauty products. Track Topic" [ref=f72e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/torriden
+                    - link "Torriden 201K Volume +7300% Growth Korean skincare brand known for its eco-friendly and effective skincare solutions. Drawing inspiration from the Scottish village Torridon, the brand emphasizes individual beauty journeys and offers a range of products tailored to various skincare needs. Torriden primarily targets skincare enthusiasts looking for sustainable and personalized beauty products. Track Topic" [ref=f72e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/torriden
+                      - generic [ref=f72e380]:
+                        - generic [ref=f72e381]:
+                          - generic [ref=f72e383]: Torriden
+                          - generic [ref=f72e386]:
+                            - generic [ref=f72e387]:
+                              - generic [ref=f72e388]: 201K
+                              - generic [ref=f72e389]: Volume
+                            - generic [ref=f72e390]:
+                              - generic [ref=f72e391]: +7300%
+                              - generic [ref=f72e392]: Growth
+                        - generic [ref=f72e396]:
+                          - generic [ref=f72e397]: Korean skincare brand known for its eco-friendly and effective skincare solutions. Drawing inspiration from the Scottish village Torridon, the brand emphasizes individual beauty journeys and offers a range of products tailored to various skincare needs. Torriden primarily targets skincare enthusiasts looking for sustainable and personalized beauty products.
+                          - generic [ref=f72e401]: Track Topic
+                  - link "Beauty of joseon 823K Volume +6800% Growth Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin. Track Topic" [ref=f72e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beauty-of-joseon
+                    - link "Beauty of joseon 823K Volume +6800% Growth Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin. Track Topic" [ref=f72e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beauty-of-joseon
+                      - generic [ref=f72e405]:
+                        - generic [ref=f72e406]:
+                          - generic [ref=f72e408]: Beauty of joseon
+                          - generic [ref=f72e411]:
+                            - generic [ref=f72e412]:
+                              - generic [ref=f72e413]: 823K
+                              - generic [ref=f72e414]: Volume
+                            - generic [ref=f72e415]:
+                              - generic [ref=f72e416]: +6800%
+                              - generic [ref=f72e417]: Growth
+                        - generic [ref=f72e421]:
+                          - generic [ref=f72e422]: Skincare brand that emphasizes traditional Korean beauty ingredients and principles. Beauty of Joseon offers products like sunscreens and serums that are cruelty-free and organic, known for their effectiveness and gentle formulations. The brand primarily targets individuals seeking high-quality, natural skincare solutions that are both effective and gentle on the skin.
+                          - generic [ref=f72e426]: Track Topic
+                  - link "btartbox 14.8K Volume +5600% Growth Brand offering a range of nail products, including press-on nails and gel nail tips. BTArtbox differentiates itself with a variety of designs such as French tips, gold leaf designs, and natural-looking gel tips, catering to DIY nail enthusiasts. The brand primarily targets individuals interested in at-home nail care and those seeking convenient, stylish nail solutions. Track Topic" [ref=f72e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/btartbox
+                    - link "btartbox 14.8K Volume +5600% Growth Brand offering a range of nail products, including press-on nails and gel nail tips. BTArtbox differentiates itself with a variety of designs such as French tips, gold leaf designs, and natural-looking gel tips, catering to DIY nail enthusiasts. The brand primarily targets individuals interested in at-home nail care and those seeking convenient, stylish nail solutions. Track Topic" [ref=f72e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/btartbox
+                      - generic [ref=f72e430]:
+                        - generic [ref=f72e431]:
+                          - generic [ref=f72e433]: btartbox
+                          - generic [ref=f72e436]:
+                            - generic [ref=f72e437]:
+                              - generic [ref=f72e438]: 14.8K
+                              - generic [ref=f72e439]: Volume
+                            - generic [ref=f72e440]:
+                              - generic [ref=f72e441]: +5600%
+                              - generic [ref=f72e442]: Growth
+                        - generic [ref=f72e446]:
+                          - generic [ref=f72e447]: Brand offering a range of nail products, including press-on nails and gel nail tips. BTArtbox differentiates itself with a variety of designs such as French tips, gold leaf designs, and natural-looking gel tips, catering to DIY nail enthusiasts. The brand primarily targets individuals interested in at-home nail care and those seeking convenient, stylish nail solutions.
+                          - generic [ref=f72e451]: Track Topic
+                  - link "Men's fragrance 60.5K Volume +4900% Growth Men's fragrances are scented products designed to enhance personal aroma, typically available in various forms such as colognes, aftershaves, and perfumes. These fragrances are crafted using a blend of aromatic compounds, essential oils, and solvents, offering a wide range of scent profiles from fresh citrus to deep woody notes, catering to diverse preferences and occasions. The target demographic for men's fragrances includes individuals seeking to express personal style and enhance their presence through scent, often appealing to men across various age groups and lifestyles. Track Topic" [ref=f72e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mens-fragrance
+                    - link "Men's fragrance 60.5K Volume +4900% Growth Men's fragrances are scented products designed to enhance personal aroma, typically available in various forms such as colognes, aftershaves, and perfumes. These fragrances are crafted using a blend of aromatic compounds, essential oils, and solvents, offering a wide range of scent profiles from fresh citrus to deep woody notes, catering to diverse preferences and occasions. The target demographic for men's fragrances includes individuals seeking to express personal style and enhance their presence through scent, often appealing to men across various age groups and lifestyles. Track Topic" [ref=f72e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mens-fragrance
+                      - generic [ref=f72e455]:
+                        - generic [ref=f72e456]:
+                          - generic [ref=f72e458]: Men's fragrance
+                          - generic [ref=f72e461]:
+                            - generic [ref=f72e462]:
+                              - generic [ref=f72e463]: 60.5K
+                              - generic [ref=f72e464]: Volume
+                            - generic [ref=f72e465]:
+                              - generic [ref=f72e466]: +4900%
+                              - generic [ref=f72e467]: Growth
+                        - generic [ref=f72e471]:
+                          - generic [ref=f72e472]: Men's fragrances are scented products designed to enhance personal aroma, typically available in various forms such as colognes, aftershaves, and perfumes. These fragrances are crafted using a blend of aromatic compounds, essential oils, and solvents, offering a wide range of scent profiles from fresh citrus to deep woody notes, catering to diverse preferences and occasions. The target demographic for men's fragrances includes individuals seeking to express personal style and enhance their presence through scent, often appealing to men across various age groups and lifestyles.
+                          - generic [ref=f72e476]: Track Topic
+                  - link "Round lab 110K Volume +4200% Growth Skincare company that focuses on using high-quality natural ingredients sourced from the Korean Peninsula. Inspired by the natural beauty and resources of Korea, the company aims to create skincare products that bring vibrancy and purity to the skin, differentiating itself through its commitment to natural and effective formulations. Round Lab primarily targets individuals seeking natural and effective skincare solutions, particularly those interested in Korean beauty products. Track Topic" [ref=f72e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/round-lab
+                    - link "Round lab 110K Volume +4200% Growth Skincare company that focuses on using high-quality natural ingredients sourced from the Korean Peninsula. Inspired by the natural beauty and resources of Korea, the company aims to create skincare products that bring vibrancy and purity to the skin, differentiating itself through its commitment to natural and effective formulations. Round Lab primarily targets individuals seeking natural and effective skincare solutions, particularly those interested in Korean beauty products. Track Topic" [ref=f72e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/round-lab
+                      - generic [ref=f72e480]:
+                        - generic [ref=f72e481]:
+                          - generic [ref=f72e483]: Round lab
+                          - generic [ref=f72e486]:
+                            - generic [ref=f72e487]:
+                              - generic [ref=f72e488]: 110K
+                              - generic [ref=f72e489]: Volume
+                            - generic [ref=f72e490]:
+                              - generic [ref=f72e491]: +4200%
+                              - generic [ref=f72e492]: Growth
+                        - generic [ref=f72e496]:
+                          - generic [ref=f72e497]: Skincare company that focuses on using high-quality natural ingredients sourced from the Korean Peninsula. Inspired by the natural beauty and resources of Korea, the company aims to create skincare products that bring vibrancy and purity to the skin, differentiating itself through its commitment to natural and effective formulations. Round Lab primarily targets individuals seeking natural and effective skincare solutions, particularly those interested in Korean beauty products.
+                          - generic [ref=f72e501]: Track Topic
+                  - link "Haus Labs 165K Volume +3700% Growth Beauty brand founded by Lady Gaga, offering a variety of makeup products such as foundations, blushes, and eyeshadow palettes. Known for its high-quality, versatile, and inclusive beauty products, Haus Labs reflects Lady Gaga's unique and bold style, differentiating itself with innovative formulations and vibrant colors. The brand primarily targets makeup enthusiasts and individuals seeking high-performance, inclusive beauty products. Track Topic" [ref=f72e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/haus-labs
+                    - link "Haus Labs 165K Volume +3700% Growth Beauty brand founded by Lady Gaga, offering a variety of makeup products such as foundations, blushes, and eyeshadow palettes. Known for its high-quality, versatile, and inclusive beauty products, Haus Labs reflects Lady Gaga's unique and bold style, differentiating itself with innovative formulations and vibrant colors. The brand primarily targets makeup enthusiasts and individuals seeking high-performance, inclusive beauty products. Track Topic" [ref=f72e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/haus-labs
+                      - generic [ref=f72e505]:
+                        - generic [ref=f72e506]:
+                          - generic [ref=f72e508]: Haus Labs
+                          - generic [ref=f72e511]:
+                            - generic [ref=f72e512]:
+                              - generic [ref=f72e513]: 165K
+                              - generic [ref=f72e514]: Volume
+                            - generic [ref=f72e515]:
+                              - generic [ref=f72e516]: +3700%
+                              - generic [ref=f72e517]: Growth
+                        - generic [ref=f72e521]:
+                          - generic [ref=f72e522]: Beauty brand founded by Lady Gaga, offering a variety of makeup products such as foundations, blushes, and eyeshadow palettes. Known for its high-quality, versatile, and inclusive beauty products, Haus Labs reflects Lady Gaga's unique and bold style, differentiating itself with innovative formulations and vibrant colors. The brand primarily targets makeup enthusiasts and individuals seeking high-performance, inclusive beauty products.
+                          - generic [ref=f72e526]: Track Topic
+                  - link "Numbuzin 135K Volume +3450% Growth Skincare brand offering a range of products designed to address various skin concerns, potentially through personalized or numbered routines. The brand differentiates itself by focusing on tailored skincare solutions that cater to individual needs, enhancing the effectiveness of skincare regimens. Numbuzin primarily targets consumers seeking customized skincare solutions that address specific skin issues and preferences. Track Topic" [ref=f72e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/numbuzin-3jvgHQxb
+                    - link "Numbuzin 135K Volume +3450% Growth Skincare brand offering a range of products designed to address various skin concerns, potentially through personalized or numbered routines. The brand differentiates itself by focusing on tailored skincare solutions that cater to individual needs, enhancing the effectiveness of skincare regimens. Numbuzin primarily targets consumers seeking customized skincare solutions that address specific skin issues and preferences. Track Topic" [ref=f72e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/numbuzin-3jvgHQxb
+                      - generic [ref=f72e530]:
+                        - generic [ref=f72e531]:
+                          - generic [ref=f72e533]: Numbuzin
+                          - generic [ref=f72e536]:
+                            - generic [ref=f72e537]:
+                              - generic [ref=f72e538]: 135K
+                              - generic [ref=f72e539]: Volume
+                            - generic [ref=f72e540]:
+                              - generic [ref=f72e541]: +3450%
+                              - generic [ref=f72e542]: Growth
+                        - generic [ref=f72e546]:
+                          - generic [ref=f72e547]: Skincare brand offering a range of products designed to address various skin concerns, potentially through personalized or numbered routines. The brand differentiates itself by focusing on tailored skincare solutions that cater to individual needs, enhancing the effectiveness of skincare regimens. Numbuzin primarily targets consumers seeking customized skincare solutions that address specific skin issues and preferences.
+                          - generic [ref=f72e551]: Track Topic
+                  - link "Brother cosmetics 480 Volume +3400% Growth Brother Nail Tech Cosmetics is a company specializing in high-quality nail care products. Their product line includes nail polishes, gels, and other nail accessories designed for professional use. The brand is primarily targeted at nail technicians and beauty professionals looking for reliable and effective products. Track Topic" [ref=f72e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/brother-cosmetics
+                    - link "Brother cosmetics 480 Volume +3400% Growth Brother Nail Tech Cosmetics is a company specializing in high-quality nail care products. Their product line includes nail polishes, gels, and other nail accessories designed for professional use. The brand is primarily targeted at nail technicians and beauty professionals looking for reliable and effective products. Track Topic" [ref=f72e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/brother-cosmetics
+                      - generic [ref=f72e555]:
+                        - generic [ref=f72e556]:
+                          - generic [ref=f72e558]: Brother cosmetics
+                          - generic [ref=f72e561]:
+                            - generic [ref=f72e562]:
+                              - generic [ref=f72e563]: "480"
+                              - generic [ref=f72e564]: Volume
+                            - generic [ref=f72e565]:
+                              - generic [ref=f72e566]: +3400%
+                              - generic [ref=f72e567]: Growth
+                        - generic [ref=f72e571]:
+                          - generic [ref=f72e572]: Brother Nail Tech Cosmetics is a company specializing in high-quality nail care products. Their product line includes nail polishes, gels, and other nail accessories designed for professional use. The brand is primarily targeted at nail technicians and beauty professionals looking for reliable and effective products.
+                          - generic [ref=f72e576]: Track Topic
+                  - link "Codeage 14.8K Volume +3000% Growth Company specializing in nutritional supplements aimed at improving overall health and well-being. Codeage differentiates itself by offering high-quality ingredients and a wide selection of unique formulas, including multi-collagen protein powders, liposomal NAD+ supplements, and multivitamins for men. The target demographic includes health-conscious individuals seeking premium dietary supplements to enhance their wellness routines. Track Topic" [ref=f72e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/codeage
+                    - link "Codeage 14.8K Volume +3000% Growth Company specializing in nutritional supplements aimed at improving overall health and well-being. Codeage differentiates itself by offering high-quality ingredients and a wide selection of unique formulas, including multi-collagen protein powders, liposomal NAD+ supplements, and multivitamins for men. The target demographic includes health-conscious individuals seeking premium dietary supplements to enhance their wellness routines. Track Topic" [ref=f72e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/codeage
+                      - generic [ref=f72e580]:
+                        - generic [ref=f72e581]:
+                          - generic [ref=f72e583]: Codeage
+                          - generic [ref=f72e586]:
+                            - generic [ref=f72e587]:
+                              - generic [ref=f72e588]: 14.8K
+                              - generic [ref=f72e589]: Volume
+                            - generic [ref=f72e590]:
+                              - generic [ref=f72e591]: +3000%
+                              - generic [ref=f72e592]: Growth
+                        - generic [ref=f72e596]:
+                          - generic [ref=f72e597]: Company specializing in nutritional supplements aimed at improving overall health and well-being. Codeage differentiates itself by offering high-quality ingredients and a wide selection of unique formulas, including multi-collagen protein powders, liposomal NAD+ supplements, and multivitamins for men. The target demographic includes health-conscious individuals seeking premium dietary supplements to enhance their wellness routines.
+                          - generic [ref=f72e601]: Track Topic
+                  - link "Tower 28 Beauty 4.4K Volume +2800% Growth A beauty brand that offers a variety of skincare and makeup products, including the Tower 28 Essentials Set, SOS Daily Rescue Facial Spray, and SOS Intensive Rescue Serum. Tower 28 Beauty differentiates itself with high customer ratings, a 30-day return policy, and occasional discounts, emphasizing clean and effective formulations. The brand primarily targets individuals seeking high-quality, reliable skincare and makeup solutions with a focus on sensitive skin. Track Topic" [ref=f72e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tower-28-beauty
+                    - link "Tower 28 Beauty 4.4K Volume +2800% Growth A beauty brand that offers a variety of skincare and makeup products, including the Tower 28 Essentials Set, SOS Daily Rescue Facial Spray, and SOS Intensive Rescue Serum. Tower 28 Beauty differentiates itself with high customer ratings, a 30-day return policy, and occasional discounts, emphasizing clean and effective formulations. The brand primarily targets individuals seeking high-quality, reliable skincare and makeup solutions with a focus on sensitive skin. Track Topic" [ref=f72e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tower-28-beauty
+                      - generic [ref=f72e605]:
+                        - generic [ref=f72e606]:
+                          - generic [ref=f72e608]: Tower 28 Beauty
+                          - generic [ref=f72e611]:
+                            - generic [ref=f72e612]:
+                              - generic [ref=f72e613]: 4.4K
+                              - generic [ref=f72e614]: Volume
+                            - generic [ref=f72e615]:
+                              - generic [ref=f72e616]: +2800%
+                              - generic [ref=f72e617]: Growth
+                        - generic [ref=f72e621]:
+                          - generic [ref=f72e622]: A beauty brand that offers a variety of skincare and makeup products, including the Tower 28 Essentials Set, SOS Daily Rescue Facial Spray, and SOS Intensive Rescue Serum. Tower 28 Beauty differentiates itself with high customer ratings, a 30-day return policy, and occasional discounts, emphasizing clean and effective formulations. The brand primarily targets individuals seeking high-quality, reliable skincare and makeup solutions with a focus on sensitive skin.
+                          - generic [ref=f72e626]: Track Topic
+                  - link "Peach & lily 49.5K Volume +2700% Growth Skincare brand known for its clean, clinically effective, and safe products suitable for sensitive skin. It differentiates itself by being vegan, sustainable, and cruelty-free, drawing inspiration from Korean Beauty principles to achieve 'glassy, smooth, luminous, translucent-looking skin.' The brand primarily targets individuals seeking high-quality, ethical skincare solutions that promote hydration, reduce inflammation, and protect against free radical damage. Track Topic" [ref=f72e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/peach-and-lily
+                    - link "Peach & lily 49.5K Volume +2700% Growth Skincare brand known for its clean, clinically effective, and safe products suitable for sensitive skin. It differentiates itself by being vegan, sustainable, and cruelty-free, drawing inspiration from Korean Beauty principles to achieve 'glassy, smooth, luminous, translucent-looking skin.' The brand primarily targets individuals seeking high-quality, ethical skincare solutions that promote hydration, reduce inflammation, and protect against free radical damage. Track Topic" [ref=f72e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/peach-and-lily
+                      - generic [ref=f72e630]:
+                        - generic [ref=f72e631]:
+                          - generic [ref=f72e633]: Peach & lily
+                          - generic [ref=f72e636]:
+                            - generic [ref=f72e637]:
+                              - generic [ref=f72e638]: 49.5K
+                              - generic [ref=f72e639]: Volume
+                            - generic [ref=f72e640]:
+                              - generic [ref=f72e641]: +2700%
+                              - generic [ref=f72e642]: Growth
+                        - generic [ref=f72e646]:
+                          - generic [ref=f72e647]: Skincare brand known for its clean, clinically effective, and safe products suitable for sensitive skin. It differentiates itself by being vegan, sustainable, and cruelty-free, drawing inspiration from Korean Beauty principles to achieve 'glassy, smooth, luminous, translucent-looking skin.' The brand primarily targets individuals seeking high-quality, ethical skincare solutions that promote hydration, reduce inflammation, and protect against free radical damage.
+                          - generic [ref=f72e651]: Track Topic
+                  - link "Magic molecule 18.1K Volume +1933% Growth Hypochlorous acid is a chemical compound produced by white blood cells to aid in skin repair and eliminate harmful bacteria. When bottled for external use, it mimics the body's natural healing process, offering antimicrobial and anti-inflammatory benefits. This product is particularly beneficial for individuals seeking to enhance skin healing and reduce infection risks. Track Topic" [ref=f72e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/magic-molecule
+                    - link "Magic molecule 18.1K Volume +1933% Growth Hypochlorous acid is a chemical compound produced by white blood cells to aid in skin repair and eliminate harmful bacteria. When bottled for external use, it mimics the body's natural healing process, offering antimicrobial and anti-inflammatory benefits. This product is particularly beneficial for individuals seeking to enhance skin healing and reduce infection risks. Track Topic" [ref=f72e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/magic-molecule
+                      - generic [ref=f72e655]:
+                        - generic [ref=f72e656]:
+                          - generic [ref=f72e658]: Magic molecule
+                          - generic [ref=f72e661]:
+                            - generic [ref=f72e662]:
+                              - generic [ref=f72e663]: 18.1K
+                              - generic [ref=f72e664]: Volume
+                            - generic [ref=f72e665]:
+                              - generic [ref=f72e666]: +1933%
+                              - generic [ref=f72e667]: Growth
+                        - generic [ref=f72e671]:
+                          - generic [ref=f72e672]: Hypochlorous acid is a chemical compound produced by white blood cells to aid in skin repair and eliminate harmful bacteria. When bottled for external use, it mimics the body's natural healing process, offering antimicrobial and anti-inflammatory benefits. This product is particularly beneficial for individuals seeking to enhance skin healing and reduce infection risks.
+                          - generic [ref=f72e676]: Track Topic
+                  - link "ILIA 165K Volume +1900% Growth An organization involved in the identification and tracking of livestock, focusing on ensuring accurate and reliable livestock identification systems. The International Livestock Identification Association (ILIA) provides resources, standards, and support to enhance the traceability and management of livestock, which is crucial for disease control, theft prevention, and market access. ILIA primarily serves livestock producers, regulatory agencies, and industry stakeholders who require effective livestock identification and tracking solutions. Track Topic" [ref=f72e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ilia
+                    - link "ILIA 165K Volume +1900% Growth An organization involved in the identification and tracking of livestock, focusing on ensuring accurate and reliable livestock identification systems. The International Livestock Identification Association (ILIA) provides resources, standards, and support to enhance the traceability and management of livestock, which is crucial for disease control, theft prevention, and market access. ILIA primarily serves livestock producers, regulatory agencies, and industry stakeholders who require effective livestock identification and tracking solutions. Track Topic" [ref=f72e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ilia
+                      - generic [ref=f72e680]:
+                        - generic [ref=f72e681]:
+                          - generic [ref=f72e683]: ILIA
+                          - generic [ref=f72e686]:
+                            - generic [ref=f72e687]:
+                              - generic [ref=f72e688]: 165K
+                              - generic [ref=f72e689]: Volume
+                            - generic [ref=f72e690]:
+                              - generic [ref=f72e691]: +1900%
+                              - generic [ref=f72e692]: Growth
+                        - generic [ref=f72e696]:
+                          - generic [ref=f72e697]: An organization involved in the identification and tracking of livestock, focusing on ensuring accurate and reliable livestock identification systems. The International Livestock Identification Association (ILIA) provides resources, standards, and support to enhance the traceability and management of livestock, which is crucial for disease control, theft prevention, and market access. ILIA primarily serves livestock producers, regulatory agencies, and industry stakeholders who require effective livestock identification and tracking solutions.
+                          - generic [ref=f72e701]: Track Topic
+                  - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f72e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                    - link "Sol De Janeiro 1.5M Volume +1850% Growth Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience. Track Topic" [ref=f72e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sol-de-janeiro
+                      - generic [ref=f72e705]:
+                        - generic [ref=f72e706]:
+                          - generic [ref=f72e708]: Sol De Janeiro
+                          - generic [ref=f72e711]:
+                            - generic [ref=f72e712]:
+                              - generic [ref=f72e713]: 1.5M
+                              - generic [ref=f72e714]: Volume
+                            - generic [ref=f72e715]:
+                              - generic [ref=f72e716]: +1850%
+                              - generic [ref=f72e717]: Growth
+                        - generic [ref=f72e721]:
+                          - generic [ref=f72e722]: Beauty and personal care brand inspired by Brazilian beauty secrets and culture. Known for luxurious body care products like the Brazilian Bum Bum Cream, which is popular for its firming and smoothing properties, the brand uses ingredients native to Brazil such as cupuaçu butter, açaí, and coconut oil, and is recognized for its distinctive tropical scents. Sol De Janeiro primarily targets individuals seeking high-quality, exotic body care products with a focus on skin health and sensory experience.
+                          - generic [ref=f72e726]: Track Topic
+                  - link "SKIN1004 246K Volume +1800% Growth Korean skincare brand known for its high-quality products made from plant-based ingredients sourced from Madagascar. The brand's main ingredient is centella asiatica, a soothing and hydrating antioxidant renowned for its wound-healing and skin-protective properties, which differentiates it from competitors. SKIN1004 primarily targets individuals seeking natural and effective skincare solutions to achieve healthier and more radiant skin. Track Topic" [ref=f72e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/skin1004
+                    - link "SKIN1004 246K Volume +1800% Growth Korean skincare brand known for its high-quality products made from plant-based ingredients sourced from Madagascar. The brand's main ingredient is centella asiatica, a soothing and hydrating antioxidant renowned for its wound-healing and skin-protective properties, which differentiates it from competitors. SKIN1004 primarily targets individuals seeking natural and effective skincare solutions to achieve healthier and more radiant skin. Track Topic" [ref=f72e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/skin1004
+                      - generic [ref=f72e730]:
+                        - generic [ref=f72e731]:
+                          - generic [ref=f72e733]: SKIN1004
+                          - generic [ref=f72e736]:
+                            - generic [ref=f72e737]:
+                              - generic [ref=f72e738]: 246K
+                              - generic [ref=f72e739]: Volume
+                            - generic [ref=f72e740]:
+                              - generic [ref=f72e741]: +1800%
+                              - generic [ref=f72e742]: Growth
+                        - generic [ref=f72e746]:
+                          - generic [ref=f72e747]: Korean skincare brand known for its high-quality products made from plant-based ingredients sourced from Madagascar. The brand's main ingredient is centella asiatica, a soothing and hydrating antioxidant renowned for its wound-healing and skin-protective properties, which differentiates it from competitors. SKIN1004 primarily targets individuals seeking natural and effective skincare solutions to achieve healthier and more radiant skin.
+                          - generic [ref=f72e751]: Track Topic
+                  - link "Carpe deodorant 246K Volume +1775% Growth Clinical strength antiperspirant and deodorant designed to combat excessive sweating. It offers various scents and is priced around $19.95, available for purchase on the Carpe website and Amazon, with positive reviews and a 60-day return policy. This product is targeted at individuals who experience excessive sweating and are seeking a reliable solution to manage it. Track Topic" [ref=f72e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/carpe-deodorant
+                    - link "Carpe deodorant 246K Volume +1775% Growth Clinical strength antiperspirant and deodorant designed to combat excessive sweating. It offers various scents and is priced around $19.95, available for purchase on the Carpe website and Amazon, with positive reviews and a 60-day return policy. This product is targeted at individuals who experience excessive sweating and are seeking a reliable solution to manage it. Track Topic" [ref=f72e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/carpe-deodorant
+                      - generic [ref=f72e755]:
+                        - generic [ref=f72e756]:
+                          - generic [ref=f72e758]: Carpe deodorant
+                          - generic [ref=f72e761]:
+                            - generic [ref=f72e762]:
+                              - generic [ref=f72e763]: 246K
+                              - generic [ref=f72e764]: Volume
+                            - generic [ref=f72e765]:
+                              - generic [ref=f72e766]: +1775%
+                              - generic [ref=f72e767]: Growth
+                        - generic [ref=f72e771]:
+                          - generic [ref=f72e772]: Clinical strength antiperspirant and deodorant designed to combat excessive sweating. It offers various scents and is priced around $19.95, available for purchase on the Carpe website and Amazon, with positive reviews and a 60-day return policy. This product is targeted at individuals who experience excessive sweating and are seeking a reliable solution to manage it.
+                          - generic [ref=f72e776]: Track Topic
+                  - link "Be bodywise 60.5K Volume +1725% Growth Be Bodywise is a women's health and wellness platform offering products and services tailored to various aspects of women's well-being, including hair care, skincare, nutrition, body care, and fitness. Developed by doctors and backed by science, their offerings address concerns such as hair fall, dandruff, body acne, and dry skin, aiming to provide effective solutions that work harmoniously with the body. Their primary target demographic is women seeking comprehensive and scientifically formulated health and wellness products Track Topic" [ref=f72e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/be-bodywise-C78zkyMD
+                    - link "Be bodywise 60.5K Volume +1725% Growth Be Bodywise is a women's health and wellness platform offering products and services tailored to various aspects of women's well-being, including hair care, skincare, nutrition, body care, and fitness. Developed by doctors and backed by science, their offerings address concerns such as hair fall, dandruff, body acne, and dry skin, aiming to provide effective solutions that work harmoniously with the body. Their primary target demographic is women seeking comprehensive and scientifically formulated health and wellness products Track Topic" [ref=f72e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/be-bodywise-C78zkyMD
+                      - generic [ref=f72e780]:
+                        - generic [ref=f72e781]:
+                          - generic [ref=f72e783]: Be bodywise
+                          - generic [ref=f72e786]:
+                            - generic [ref=f72e787]:
+                              - generic [ref=f72e788]: 60.5K
+                              - generic [ref=f72e789]: Volume
+                            - generic [ref=f72e790]:
+                              - generic [ref=f72e791]: +1725%
+                              - generic [ref=f72e792]: Growth
+                        - generic [ref=f72e796]:
+                          - generic [ref=f72e797]: Be Bodywise is a women's health and wellness platform offering products and services tailored to various aspects of women's well-being, including hair care, skincare, nutrition, body care, and fitness. Developed by doctors and backed by science, their offerings address concerns such as hair fall, dandruff, body acne, and dry skin, aiming to provide effective solutions that work harmoniously with the body. Their primary target demographic is women seeking comprehensive and scientifically formulated health and wellness products
+                          - generic [ref=f72e801]: Track Topic
+                  - link "Omnilux 60.5K Volume +1700% Growth Medical-grade LED light therapy devices designed to treat various skin conditions and improve overall skin health. These devices are distinguished by their clinical efficacy, safety, and widespread use by dermatologists, offering non-invasive treatment options for issues such as acne, wrinkles, and skin rejuvenation. Omnilux products are primarily targeted at individuals seeking professional-grade skincare treatments and dermatologists looking for reliable, effective light therapy solutions. Track Topic" [ref=f72e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/omnilux
+                    - link "Omnilux 60.5K Volume +1700% Growth Medical-grade LED light therapy devices designed to treat various skin conditions and improve overall skin health. These devices are distinguished by their clinical efficacy, safety, and widespread use by dermatologists, offering non-invasive treatment options for issues such as acne, wrinkles, and skin rejuvenation. Omnilux products are primarily targeted at individuals seeking professional-grade skincare treatments and dermatologists looking for reliable, effective light therapy solutions. Track Topic" [ref=f72e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/omnilux
+                      - generic [ref=f72e805]:
+                        - generic [ref=f72e806]:
+                          - generic [ref=f72e808]: Omnilux
+                          - generic [ref=f72e811]:
+                            - generic [ref=f72e812]:
+                              - generic [ref=f72e813]: 60.5K
+                              - generic [ref=f72e814]: Volume
+                            - generic [ref=f72e815]:
+                              - generic [ref=f72e816]: +1700%
+                              - generic [ref=f72e817]: Growth
+                        - generic [ref=f72e821]:
+                          - generic [ref=f72e822]: Medical-grade LED light therapy devices designed to treat various skin conditions and improve overall skin health. These devices are distinguished by their clinical efficacy, safety, and widespread use by dermatologists, offering non-invasive treatment options for issues such as acne, wrinkles, and skin rejuvenation. Omnilux products are primarily targeted at individuals seeking professional-grade skincare treatments and dermatologists looking for reliable, effective light therapy solutions.
+                          - generic [ref=f72e826]: Track Topic
+                  - link "Wonderskin 110K Volume +1650% Growth An emerging, award-winning beauty brand known for its innovative and disruptive products. Wonderskin offers high-tech, clean beauty solutions that deliver impressive results, with a product range that includes both makeup and skincare items addressing issues like dark circles, fine lines, and puffiness. The brand primarily targets beauty enthusiasts and individuals seeking effective, science-backed skincare and makeup solutions. Track Topic" [ref=f72e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/wonderskin
+                    - link "Wonderskin 110K Volume +1650% Growth An emerging, award-winning beauty brand known for its innovative and disruptive products. Wonderskin offers high-tech, clean beauty solutions that deliver impressive results, with a product range that includes both makeup and skincare items addressing issues like dark circles, fine lines, and puffiness. The brand primarily targets beauty enthusiasts and individuals seeking effective, science-backed skincare and makeup solutions. Track Topic" [ref=f72e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/wonderskin
+                      - generic [ref=f72e830]:
+                        - generic [ref=f72e831]:
+                          - generic [ref=f72e833]: Wonderskin
+                          - generic [ref=f72e836]:
+                            - generic [ref=f72e837]:
+                              - generic [ref=f72e838]: 110K
+                              - generic [ref=f72e839]: Volume
+                            - generic [ref=f72e840]:
+                              - generic [ref=f72e841]: +1650%
+                              - generic [ref=f72e842]: Growth
+                        - generic [ref=f72e846]:
+                          - generic [ref=f72e847]: An emerging, award-winning beauty brand known for its innovative and disruptive products. Wonderskin offers high-tech, clean beauty solutions that deliver impressive results, with a product range that includes both makeup and skincare items addressing issues like dark circles, fine lines, and puffiness. The brand primarily targets beauty enthusiasts and individuals seeking effective, science-backed skincare and makeup solutions.
+                          - generic [ref=f72e851]: Track Topic
+                  - link "Sacheu 18.1K Volume +1575% Growth Beauty brand recognized for its durable makeup products, particularly viral lip liners and lip stains. Sacheu distinguishes itself with its proprietary STAY-N® technology, which enhances the longevity and performance of its products. The brand primarily targets makeup enthusiasts and individuals seeking long-lasting cosmetic solutions. Track Topic" [ref=f72e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sacheu-wfDbt6AH
+                    - link "Sacheu 18.1K Volume +1575% Growth Beauty brand recognized for its durable makeup products, particularly viral lip liners and lip stains. Sacheu distinguishes itself with its proprietary STAY-N® technology, which enhances the longevity and performance of its products. The brand primarily targets makeup enthusiasts and individuals seeking long-lasting cosmetic solutions. Track Topic" [ref=f72e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sacheu-wfDbt6AH
+                      - generic [ref=f72e855]:
+                        - generic [ref=f72e856]:
+                          - generic [ref=f72e858]: Sacheu
+                          - generic [ref=f72e861]:
+                            - generic [ref=f72e862]:
+                              - generic [ref=f72e863]: 18.1K
+                              - generic [ref=f72e864]: Volume
+                            - generic [ref=f72e865]:
+                              - generic [ref=f72e866]: +1575%
+                              - generic [ref=f72e867]: Growth
+                        - generic [ref=f72e871]:
+                          - generic [ref=f72e872]: Beauty brand recognized for its durable makeup products, particularly viral lip liners and lip stains. Sacheu distinguishes itself with its proprietary STAY-N® technology, which enhances the longevity and performance of its products. The brand primarily targets makeup enthusiasts and individuals seeking long-lasting cosmetic solutions.
+                          - generic [ref=f72e876]: Track Topic
+                  - link "Currentbody 74K Volume +1467% Growth Retail company based in Cheadle Hulme, UK, specializing in beauty devices and related accessories. Currentbody differentiates itself by sourcing breakthrough, clinically proven technologies and making them accessible for home use, providing a wide range of products that cater to various beauty and wellness needs. The company primarily targets consumers interested in advanced beauty treatments and home-use beauty devices. Track Topic" [ref=f72e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/currentbody
+                    - link "Currentbody 74K Volume +1467% Growth Retail company based in Cheadle Hulme, UK, specializing in beauty devices and related accessories. Currentbody differentiates itself by sourcing breakthrough, clinically proven technologies and making them accessible for home use, providing a wide range of products that cater to various beauty and wellness needs. The company primarily targets consumers interested in advanced beauty treatments and home-use beauty devices. Track Topic" [ref=f72e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/currentbody
+                      - generic [ref=f72e880]:
+                        - generic [ref=f72e881]:
+                          - generic [ref=f72e883]: Currentbody
+                          - generic [ref=f72e886]:
+                            - generic [ref=f72e887]:
+                              - generic [ref=f72e888]: 74K
+                              - generic [ref=f72e889]: Volume
+                            - generic [ref=f72e890]:
+                              - generic [ref=f72e891]: +1467%
+                              - generic [ref=f72e892]: Growth
+                        - generic [ref=f72e896]:
+                          - generic [ref=f72e897]: Retail company based in Cheadle Hulme, UK, specializing in beauty devices and related accessories. Currentbody differentiates itself by sourcing breakthrough, clinically proven technologies and making them accessible for home use, providing a wide range of products that cater to various beauty and wellness needs. The company primarily targets consumers interested in advanced beauty treatments and home-use beauty devices.
+                          - generic [ref=f72e901]: Track Topic
+                  - link "Kitsch hair 9.9K Volume +1433% Growth Female-owned brand offering vegan and cruelty-free hair and body care products. Kitsch differentiates itself with a range of rice bar shampoos, conditioners, and rosemary oil designed for hair growth, providing moisturizing and volumizing benefits. The brand primarily targets individuals seeking ethical, sustainable, and effective hair care solutions. Track Topic" [ref=f72e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kitsch-hair
+                    - link "Kitsch hair 9.9K Volume +1433% Growth Female-owned brand offering vegan and cruelty-free hair and body care products. Kitsch differentiates itself with a range of rice bar shampoos, conditioners, and rosemary oil designed for hair growth, providing moisturizing and volumizing benefits. The brand primarily targets individuals seeking ethical, sustainable, and effective hair care solutions. Track Topic" [ref=f72e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kitsch-hair
+                      - generic [ref=f72e905]:
+                        - generic [ref=f72e906]:
+                          - generic [ref=f72e908]: Kitsch hair
+                          - generic [ref=f72e911]:
+                            - generic [ref=f72e912]:
+                              - generic [ref=f72e913]: 9.9K
+                              - generic [ref=f72e914]: Volume
+                            - generic [ref=f72e915]:
+                              - generic [ref=f72e916]: +1433%
+                              - generic [ref=f72e917]: Growth
+                        - generic [ref=f72e921]:
+                          - generic [ref=f72e922]: Female-owned brand offering vegan and cruelty-free hair and body care products. Kitsch differentiates itself with a range of rice bar shampoos, conditioners, and rosemary oil designed for hair growth, providing moisturizing and volumizing benefits. The brand primarily targets individuals seeking ethical, sustainable, and effective hair care solutions.
+                          - generic [ref=f72e926]: Track Topic
+                  - link "Jean paul gaultier le beau 165K Volume +1425% Growth This fragrance is characterized by its woody scent profile, featuring notes of bergamot, coconut wood, and tonka bean. It is renowned for its ultra-sexy masculine appeal and distinctive bottle design, setting it apart in the fragrance market. The product primarily targets men seeking a bold and unique scent experience. Track Topic" [ref=f72e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jean-paul-gaultier-le-beau
+                    - link "Jean paul gaultier le beau 165K Volume +1425% Growth This fragrance is characterized by its woody scent profile, featuring notes of bergamot, coconut wood, and tonka bean. It is renowned for its ultra-sexy masculine appeal and distinctive bottle design, setting it apart in the fragrance market. The product primarily targets men seeking a bold and unique scent experience. Track Topic" [ref=f72e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jean-paul-gaultier-le-beau
+                      - generic [ref=f72e930]:
+                        - generic [ref=f72e931]:
+                          - generic [ref=f72e933]: Jean paul gaultier le beau
+                          - generic [ref=f72e936]:
+                            - generic [ref=f72e937]:
+                              - generic [ref=f72e938]: 165K
+                              - generic [ref=f72e939]: Volume
+                            - generic [ref=f72e940]:
+                              - generic [ref=f72e941]: +1425%
+                              - generic [ref=f72e942]: Growth
+                        - generic [ref=f72e946]:
+                          - generic [ref=f72e947]: This fragrance is characterized by its woody scent profile, featuring notes of bergamot, coconut wood, and tonka bean. It is renowned for its ultra-sexy masculine appeal and distinctive bottle design, setting it apart in the fragrance market. The product primarily targets men seeking a bold and unique scent experience.
+                          - generic [ref=f72e951]: Track Topic
+                  - link "Vt cosmetics 74K Volume +1420% Growth South Korean beauty brand recognized for its skincare and makeup products, often collaborating with celebrities such as BTS. Vt Cosmetics is distinguished by its use of innovative ingredients like Cica, which are designed to enhance skin health and appearance. The brand primarily targets beauty enthusiasts and consumers interested in K-beauty trends and innovative skincare solutions. Track Topic" [ref=f72e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/vt-cosmetics-achTp7kn
+                    - link "Vt cosmetics 74K Volume +1420% Growth South Korean beauty brand recognized for its skincare and makeup products, often collaborating with celebrities such as BTS. Vt Cosmetics is distinguished by its use of innovative ingredients like Cica, which are designed to enhance skin health and appearance. The brand primarily targets beauty enthusiasts and consumers interested in K-beauty trends and innovative skincare solutions. Track Topic" [ref=f72e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/vt-cosmetics-achTp7kn
+                      - generic [ref=f72e955]:
+                        - generic [ref=f72e956]:
+                          - generic [ref=f72e958]: Vt cosmetics
+                          - generic [ref=f72e961]:
+                            - generic [ref=f72e962]:
+                              - generic [ref=f72e963]: 74K
+                              - generic [ref=f72e964]: Volume
+                            - generic [ref=f72e965]:
+                              - generic [ref=f72e966]: +1420%
+                              - generic [ref=f72e967]: Growth
+                        - generic [ref=f72e971]:
+                          - generic [ref=f72e972]: South Korean beauty brand recognized for its skincare and makeup products, often collaborating with celebrities such as BTS. Vt Cosmetics is distinguished by its use of innovative ingredients like Cica, which are designed to enhance skin health and appearance. The brand primarily targets beauty enthusiasts and consumers interested in K-beauty trends and innovative skincare solutions.
+                          - generic [ref=f72e976]: Track Topic
+                  - link "OneSkin 40.5K Volume +1350% Growth Longevity-focused company developing products aimed at extending skin and body health by targeting the aging process. OneSkin differentiates itself by utilizing principles of aging and longevity science to create products designed to improve skin health and potentially slow down aging. The target demographic includes individuals interested in anti-aging solutions and maintaining long-term skin health. Track Topic" [ref=f72e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/oneskin
+                    - link "OneSkin 40.5K Volume +1350% Growth Longevity-focused company developing products aimed at extending skin and body health by targeting the aging process. OneSkin differentiates itself by utilizing principles of aging and longevity science to create products designed to improve skin health and potentially slow down aging. The target demographic includes individuals interested in anti-aging solutions and maintaining long-term skin health. Track Topic" [ref=f72e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/oneskin
+                      - generic [ref=f72e980]:
+                        - generic [ref=f72e981]:
+                          - generic [ref=f72e983]: OneSkin
+                          - generic [ref=f72e986]:
+                            - generic [ref=f72e987]:
+                              - generic [ref=f72e988]: 40.5K
+                              - generic [ref=f72e989]: Volume
+                            - generic [ref=f72e990]:
+                              - generic [ref=f72e991]: +1350%
+                              - generic [ref=f72e992]: Growth
+                        - generic [ref=f72e996]:
+                          - generic [ref=f72e997]: Longevity-focused company developing products aimed at extending skin and body health by targeting the aging process. OneSkin differentiates itself by utilizing principles of aging and longevity science to create products designed to improve skin health and potentially slow down aging. The target demographic includes individuals interested in anti-aging solutions and maintaining long-term skin health.
+                          - generic [ref=f72e1001]: Track Topic
+                - generic [ref=f72e1003]:
+                  - generic [ref=f72e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f72e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/beauty-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f72e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/beauty-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f72e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/beauty-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f72e1008]
+              - contentinfo [ref=f72e1010]:
+                - paragraph [ref=f72e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f71e39]:
+          - list "유용한 링크" [ref=f71e41]:
+            - listitem [ref=f71e42]:
+              - link "쿠키 설정" [ref=f71e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f71e44]:
+              - link "법률 정보" [ref=f71e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f71e46]:
+              - link "문의하기" [ref=f71e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f71e48] [cursor=pointer]
+        - contentinfo [ref=f71e53]:
+          - generic [ref=f71e54]:
+            - generic [ref=f71e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f71e56]
+              - paragraph [ref=f71e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f71e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f71e59]:
+              - generic [ref=f71e60]:
+                - paragraph [ref=f71e61]: Semrush
+                - list [ref=f71e62]:
+                  - listitem [ref=f71e63]:
+                    - link "Semrush One" [ref=f71e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f71e65]:
+                    - link "기능" [ref=f71e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f71e67]:
+                    - link "가격" [ref=f71e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f71e69]:
+                    - link "Semrush 비교" [ref=f71e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f71e71]:
+                    - link "성공사례" [ref=f71e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f71e73]:
+                    - link "통계 자료 및 수치" [ref=f71e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f71e75]:
+                    - link "제휴 프로그램" [ref=f71e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f71e77]:
+                - paragraph [ref=f71e78]: 추가 도구
+                - list [ref=f71e79]:
+                  - listitem [ref=f71e80]:
+                    - link "엔터프라이즈 SEO" [ref=f71e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f71e82]:
+                    - link "엔터프라이즈 AIO" [ref=f71e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f71e84]:
+                    - link "엔터프라이즈 SI" [ref=f71e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f71e86]:
+                    - link "Insights24" [ref=f71e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f71e88]:
+                    - link "Mfour" [ref=f71e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f71e90]:
+                    - link "App Center" [ref=f71e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f71e92]:
+                    - link "상위 웹사이트" [ref=f71e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f71e94]:
+                    - link "무료 도구" [ref=f71e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f71e96]:
+                    - link "Sensor" [ref=f71e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f71e98]:
+                - paragraph [ref=f71e99]: 회사
+                - list [ref=f71e100]:
+                  - listitem [ref=f71e101]:
+                    - link "회사 정보" [ref=f71e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f71e103]:
+                    - link "뉴스" [ref=f71e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f71e105]:
+                    - link "지원 가능 직무" [ref=f71e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f71e107]:
+                    - link "파트너" [ref=f71e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f71e109]:
+                    - link "Semrush Select" [ref=f71e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f71e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f71e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f71e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f71e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f71e115]:
+                    - link "문의하기" [ref=f71e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f71e117]:
+                - generic [ref=f71e118]:
+                  - paragraph [ref=f71e119]: 지원
+                  - list [ref=f71e120]:
+                    - listitem [ref=f71e121]:
+                      - link "지식 베이스" [ref=f71e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f71e123]:
+                      - link "아카데미" [ref=f71e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f71e125]:
+                      - link "Semrush API" [ref=f71e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f71e127]:
+                  - paragraph [ref=f71e128]: 업계 뉴스
+                  - list [ref=f71e129]:
+                    - listitem [ref=f71e130]:
+                      - link "Semrush 블로그" [ref=f71e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f71e132]:
+                      - link "웨비나" [ref=f71e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f71e134]:
+                      - link "앰배서더 프로그램" [ref=f71e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f71e136]:
+              - list [ref=f71e137]:
+                - listitem [ref=f71e138]:
+                  - link "Semrush linkedin" [ref=f71e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f71e140]:
+                  - link "Semrush instagram" [ref=f71e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f71e142]:
+                  - link "Semrush tiktok" [ref=f71e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f71e144]:
+                  - link "Semrush youtube" [ref=f71e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f71e146]:
+                  - link "Semrush facebook" [ref=f71e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f71e148]:
+                  - link "Semrush twitter" [ref=f71e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f71e150]:
+                - link "Adobe" [ref=f71e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f71e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f71e154]:
+              - listitem [ref=f71e155]:
+                - link "개인정보처리방침" [ref=f71e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f71e157]:
+                - link "서비스 약관" [ref=f71e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f71e159]:
+                - link "쿠키 설정" [ref=f71e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f71e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f71e164]:
+    
+  - button "Open Intercom Messenger" [ref=f71e165] [cursor=pointer]:
+    - img [ref=f71e167]
+    - generic:
+      - img

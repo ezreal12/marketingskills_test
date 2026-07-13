@@ -1,0 +1,361 @@
+- generic [active] [ref=f1553e1]:
+  - generic [ref=f1553e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f1553e4]
+    - generic [ref=f1553e5]:
+      - main [ref=f1553e6]:
+        - generic [ref=f1553e8]:
+          - generic [ref=f1553e10]:
+            - generic [ref=f1553e11]:
+              - link "Go to Semrush home" [ref=f1553e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f1553e13]
+              - navigation [ref=f1553e15]:
+                - link "My apps" [ref=f1553e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f1553e18]: My apps
+                - link "Store" [ref=f1553e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f1553e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f1553e22]:
+              - link "Exploding Topics" [ref=f1553e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f1553e25]: Exploding Topics
+            - generic [ref=f1553e26]:
+              - link "User manual" [ref=f1553e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f1553e28]:
+                  - img
+                  - generic [ref=f1553e29]: User manual
+              - button "Send feedback" [ref=f1553e30] [cursor=pointer]:
+                - generic [ref=f1553e31]:
+                  - img
+                  - generic [ref=f1553e32]: Send feedback
+              - button "Open the app settings menu" [ref=f1553e33] [cursor=pointer]:
+                - img [ref=f1553e35]
+          - iframe [ref=f1553e38]:
+            - generic [ref=f1554e81]:
+              - generic [ref=f1554e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f1554e83]:
+                  - link [ref=f1554e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1554e85]
+                  - link "Dashboard" [ref=f1554e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f1554e105]
+                    - generic [ref=f1554e109]: Dashboard
+                  - link "Trend Tracking" [ref=f1554e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f1554e112]
+                    - generic [ref=f1554e120]: Trend Tracking
+                  - link "Trends Database" [ref=f1554e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f1554e123]
+                    - generic [ref=f1554e128]: Trends Database
+                    - img [ref=f1554e129]
+                  - link "TikTok Insights BETA" [ref=f1554e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f1554e133]
+                    - generic [ref=f1554e137]: TikTok Insights
+                    - generic [ref=f1554e138]: BETA
+                  - link "Trend Analysis" [ref=f1554e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f1554e141]
+                    - generic [ref=f1554e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f1554e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f1554e148]
+                    - generic [ref=f1554e151]: Trending Startups
+                  - link "Trending Products" [ref=f1554e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f1554e154]
+                    - generic [ref=f1554e161]: Trending Products
+                  - link "Meta Trends" [ref=f1554e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f1554e164]
+                    - generic [ref=f1554e168]: Meta Trends
+                  - link "Reports Library" [ref=f1554e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f1554e171]
+                    - generic [ref=f1554e178]: Reports Library
+                  - link "API Access" [ref=f1554e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f1554e181]
+                    - generic [ref=f1554e185]: API Access
+              - generic [ref=f1554e187]:
+                - generic [ref=f1554e189]:
+                  - heading "Self-hosting" [level=1] [ref=f1554e191]
+                  - button "Export To CSV" [ref=f1554e194] [cursor=pointer]:
+                    - img [ref=f1554e195]
+                    - text: Export To CSV
+                - generic [ref=f1554e200]:
+                  - generic [ref=f1554e203]:
+                    - generic [ref=f1554e204]:
+                      - button "5 years" [ref=f1554e207] [cursor=pointer]:
+                        - generic [ref=f1554e208]: 5 years
+                        - img [ref=f1554e209]
+                      - generic [ref=f1554e212]:
+                        - generic [ref=f1554e213] [cursor=pointer]:
+                          - paragraph [ref=f1554e214]:
+                            - img [ref=f1554e215]
+                          - paragraph [ref=f1554e217]: Forecast
+                          - generic [ref=f1554e218]:
+                            - checkbox "Forecast" [checked]
+                        - img [ref=f1554e222]
+                    - generic [ref=f1554e226]:
+                      - generic [ref=f1554e227]:
+                        - generic [ref=f1554e228]: 22.2K
+                        - generic [ref=f1554e229]:
+                          - text: Volume
+                          - img [ref=f1554e230]
+                      - generic [ref=f1554e232]:
+                        - generic [ref=f1554e233]: +3900%
+                        - generic [ref=f1554e234]:
+                          - text: Growth
+                          - img [ref=f1554e235]
+                  - generic [ref=f1554e241]:
+                    - generic [ref=f1554e242]:
+                      - text: About the Topic
+                      - img [ref=f1554e245]
+                    - paragraph [ref=f1554e249]: The practice of running and maintaining a service or application on one's own server, rather than relying on third-party providers. This approach offers greater control over data, privacy, and customization but requires technical knowledge and resources to manage and secure the infrastructure. Self-hosting is particularly beneficial for individuals or organizations that prioritize data privacy, customization, and have the technical expertise to manage their own servers.
+                  - generic [ref=f1554e304]:
+                    - generic [ref=f1554e305]: Key Indicators
+                    - generic [ref=f1554e307]:
+                      - generic [ref=f1554e308]:
+                        - heading "Growth" [level=6] [ref=f1554e309]:
+                          - text: Growth
+                          - img [ref=f1554e312]
+                        - list [ref=f1554e314]:
+                          - listitem [ref=f1554e315]:
+                            - generic [ref=f1554e316]: Exploding
+                          - listitem [ref=f1554e317]:
+                            - generic [ref=f1554e318]: Regular
+                          - listitem [ref=f1554e319]:
+                            - generic [ref=f1554e320]: Peaked
+                      - generic [ref=f1554e321]:
+                        - heading "Speed" [level=6] [ref=f1554e322]:
+                          - text: Speed
+                          - img [ref=f1554e325]
+                        - list [ref=f1554e327]:
+                          - listitem [ref=f1554e328]:
+                            - generic [ref=f1554e329]: Exponential
+                          - listitem [ref=f1554e330]:
+                            - generic [ref=f1554e331]: Constant
+                          - listitem [ref=f1554e332]:
+                            - generic [ref=f1554e333]: Stationary
+                      - generic [ref=f1554e334]:
+                        - heading "Seasonality" [level=6] [ref=f1554e335]:
+                          - text: Seasonality
+                          - img [ref=f1554e338]
+                        - list [ref=f1554e340]:
+                          - listitem [ref=f1554e341]:
+                            - generic [ref=f1554e342]: High
+                          - listitem [ref=f1554e343]:
+                            - generic [ref=f1554e344]: Medium
+                          - listitem [ref=f1554e345]:
+                            - generic [ref=f1554e346]: Low
+                      - generic [ref=f1554e347]:
+                        - heading "Volatility" [level=6] [ref=f1554e348]:
+                          - text: Volatility
+                          - img [ref=f1554e351]
+                        - list [ref=f1554e353]:
+                          - listitem [ref=f1554e354]:
+                            - generic [ref=f1554e355]: High
+                          - listitem [ref=f1554e356]:
+                            - generic [ref=f1554e357]: Average
+                          - listitem [ref=f1554e358]:
+                            - generic [ref=f1554e359]: Low
+                      - generic [ref=f1554e360]:
+                        - heading "Sentiment" [level=6] [ref=f1554e361]:
+                          - text: Sentiment
+                          - img [ref=f1554e364]
+                        - list [ref=f1554e366]:
+                          - listitem [ref=f1554e367]:
+                            - generic [ref=f1554e368]: Positive
+                          - listitem [ref=f1554e369]:
+                            - generic [ref=f1554e370]: Neutral
+                          - listitem [ref=f1554e371]:
+                            - generic [ref=f1554e372]: Negative
+                      - generic [ref=f1554e373]:
+                        - heading "Forecast" [level=6] [ref=f1554e374]:
+                          - text: Forecast
+                          - img [ref=f1554e377]
+                        - list [ref=f1554e379]:
+                          - listitem [ref=f1554e380]:
+                            - generic [ref=f1554e381]: Growing
+                          - listitem [ref=f1554e382]:
+                            - generic [ref=f1554e383]: Stationary
+                          - listitem [ref=f1554e384]:
+                            - generic [ref=f1554e385]: Declining
+              - contentinfo [ref=f1554e386]:
+                - paragraph [ref=f1554e387]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f1553e39]:
+          - list "유용한 링크" [ref=f1553e41]:
+            - listitem [ref=f1553e42]:
+              - link "쿠키 설정" [ref=f1553e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f1553e44]:
+              - link "법률 정보" [ref=f1553e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f1553e46]:
+              - link "문의하기" [ref=f1553e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f1553e48] [cursor=pointer]
+        - contentinfo [ref=f1553e53]:
+          - generic [ref=f1553e54]:
+            - generic [ref=f1553e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f1553e56]
+              - paragraph [ref=f1553e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f1553e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f1553e59]:
+              - generic [ref=f1553e60]:
+                - paragraph [ref=f1553e61]: Semrush
+                - list [ref=f1553e62]:
+                  - listitem [ref=f1553e63]:
+                    - link "Semrush One" [ref=f1553e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f1553e65]:
+                    - link "기능" [ref=f1553e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f1553e67]:
+                    - link "가격" [ref=f1553e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f1553e69]:
+                    - link "Semrush 비교" [ref=f1553e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f1553e71]:
+                    - link "성공사례" [ref=f1553e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f1553e73]:
+                    - link "통계 자료 및 수치" [ref=f1553e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f1553e75]:
+                    - link "제휴 프로그램" [ref=f1553e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1553e77]:
+                - paragraph [ref=f1553e78]: 추가 도구
+                - list [ref=f1553e79]:
+                  - listitem [ref=f1553e80]:
+                    - link "엔터프라이즈 SEO" [ref=f1553e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1553e82]:
+                    - link "엔터프라이즈 AIO" [ref=f1553e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f1553e84]:
+                    - link "엔터프라이즈 SI" [ref=f1553e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f1553e86]:
+                    - link "Insights24" [ref=f1553e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1553e88]:
+                    - link "Mfour" [ref=f1553e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1553e90]:
+                    - link "App Center" [ref=f1553e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1553e92]:
+                    - link "상위 웹사이트" [ref=f1553e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1553e94]:
+                    - link "무료 도구" [ref=f1553e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f1553e96]:
+                    - link "Sensor" [ref=f1553e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f1553e98]:
+                - paragraph [ref=f1553e99]: 회사
+                - list [ref=f1553e100]:
+                  - listitem [ref=f1553e101]:
+                    - link "회사 정보" [ref=f1553e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f1553e103]:
+                    - link "뉴스" [ref=f1553e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f1553e105]:
+                    - link "지원 가능 직무" [ref=f1553e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f1553e107]:
+                    - link "파트너" [ref=f1553e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f1553e109]:
+                    - link "Semrush Select" [ref=f1553e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f1553e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f1553e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f1553e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f1553e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f1553e115]:
+                    - link "문의하기" [ref=f1553e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f1553e117]:
+                - generic [ref=f1553e118]:
+                  - paragraph [ref=f1553e119]: 지원
+                  - list [ref=f1553e120]:
+                    - listitem [ref=f1553e121]:
+                      - link "지식 베이스" [ref=f1553e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f1553e123]:
+                      - link "아카데미" [ref=f1553e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f1553e125]:
+                      - link "Semrush API" [ref=f1553e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f1553e127]:
+                  - paragraph [ref=f1553e128]: 업계 뉴스
+                  - list [ref=f1553e129]:
+                    - listitem [ref=f1553e130]:
+                      - link "Semrush 블로그" [ref=f1553e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f1553e132]:
+                      - link "웨비나" [ref=f1553e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f1553e134]:
+                      - link "앰배서더 프로그램" [ref=f1553e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f1553e136]:
+              - list [ref=f1553e137]:
+                - listitem [ref=f1553e138]:
+                  - link "Semrush linkedin" [ref=f1553e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f1553e140]:
+                  - link "Semrush instagram" [ref=f1553e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f1553e142]:
+                  - link "Semrush tiktok" [ref=f1553e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f1553e144]:
+                  - link "Semrush youtube" [ref=f1553e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f1553e146]:
+                  - link "Semrush facebook" [ref=f1553e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f1553e148]:
+                  - link "Semrush twitter" [ref=f1553e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f1553e150]:
+                - link "Adobe" [ref=f1553e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f1553e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f1553e154]:
+              - listitem [ref=f1553e155]:
+                - link "개인정보처리방침" [ref=f1553e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f1553e157]:
+                - link "서비스 약관" [ref=f1553e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f1553e159]:
+                - link "쿠키 설정" [ref=f1553e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f1553e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f1553e164]:
+    
+  - button "Open Intercom Messenger" [ref=f1553e165] [cursor=pointer]:
+    - img [ref=f1553e167]
+    - generic:
+      - img

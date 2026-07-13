@@ -1,0 +1,813 @@
+- generic [active] [ref=f203e1]:
+  - generic [ref=f203e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f203e4]
+    - generic [ref=f203e5]:
+      - main [ref=f203e6]:
+        - generic [ref=f203e8]:
+          - generic [ref=f203e10]:
+            - generic [ref=f203e11]:
+              - link "Go to Semrush home" [ref=f203e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f203e13]
+              - navigation [ref=f203e15]:
+                - link "My apps" [ref=f203e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f203e18]: My apps
+                - link "Store" [ref=f203e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f203e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f203e22]:
+              - link "Exploding Topics" [ref=f203e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f203e25]: Exploding Topics
+            - generic [ref=f203e26]:
+              - link "User manual" [ref=f203e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f203e28]:
+                  - img
+                  - generic [ref=f203e29]: User manual
+              - button "Send feedback" [ref=f203e30] [cursor=pointer]:
+                - generic [ref=f203e31]:
+                  - img
+                  - generic [ref=f203e32]: Send feedback
+              - button "Open the app settings menu" [ref=f203e33] [cursor=pointer]:
+                - img [ref=f203e35]
+          - iframe [ref=f203e38]:
+            - generic [ref=f204e81]:
+              - generic [ref=f204e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f204e83]:
+                  - link [ref=f204e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f204e85]
+                  - link "Dashboard" [ref=f204e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f204e105]
+                    - generic [ref=f204e109]: Dashboard
+                  - link "Trend Tracking" [ref=f204e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f204e112]
+                    - generic [ref=f204e120]: Trend Tracking
+                  - link "Trends Database" [ref=f204e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f204e123]
+                    - generic [ref=f204e128]: Trends Database
+                    - img [ref=f204e129]
+                  - link "TikTok Insights BETA" [ref=f204e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f204e133]
+                    - generic [ref=f204e137]: TikTok Insights
+                    - generic [ref=f204e138]: BETA
+                  - link "Trend Analysis" [ref=f204e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f204e141]
+                    - generic [ref=f204e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f204e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f204e148]
+                    - generic [ref=f204e151]: Trending Startups
+                  - link "Trending Products" [ref=f204e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f204e154]
+                    - generic [ref=f204e161]: Trending Products
+                  - link "Meta Trends" [ref=f204e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f204e164]
+                    - generic [ref=f204e168]: Meta Trends
+                  - link "Reports Library" [ref=f204e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f204e171]
+                    - generic [ref=f204e178]: Reports Library
+                  - link "API Access" [ref=f204e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f204e181]
+                    - generic [ref=f204e185]: API Access
+              - generic [ref=f204e186]:
+                - generic [ref=f204e187]:
+                  - link "Database" [ref=f204e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f204e189]: /
+                  - generic [ref=f204e190]: Food & Beverage
+                - generic [ref=f204e191]:
+                  - generic [ref=f204e192]: Food & Beverage Topics
+                  - button "Export Trend Data to CSV" [ref=f204e194] [cursor=pointer]:
+                    - img [ref=f204e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f204e199]:
+                  - generic [ref=f204e200]:
+                    - generic [ref=f204e201]: Sort By
+                    - generic [ref=f204e206] [cursor=pointer]:
+                      - generic [ref=f204e207]: Growth
+                      - img [ref=f204e208]
+                  - generic [ref=f204e210]:
+                    - generic [ref=f204e211]: Timeframe
+                    - generic [ref=f204e216] [cursor=pointer]:
+                      - generic [ref=f204e217]: 5 years
+                      - img [ref=f204e218]
+                  - generic [ref=f204e220]:
+                    - generic [ref=f204e221]: Growth
+                    - generic [ref=f204e226] [cursor=pointer]:
+                      - generic [ref=f204e227]: exploding
+                      - img [ref=f204e228]
+                  - generic [ref=f204e230]:
+                    - generic [ref=f204e231]: Type
+                    - generic [ref=f204e236] [cursor=pointer]:
+                      - generic [ref=f204e237]: brands
+                      - img [ref=f204e238]
+                  - generic [ref=f204e240]:
+                    - generic [ref=f204e241]: Volatility
+                    - generic [ref=f204e246] [cursor=pointer]:
+                      - generic [ref=f204e247]: Volatile + Stable
+                      - img [ref=f204e248]
+                - generic [ref=f204e251]:
+                  - link "Kea ai 2.4K Volume +99X+ Growth Voice AI system designed to handle phone orders and customer inquiries for restaurants, enhancing the efficiency of call management. Kea AI differentiates itself by providing a seamless and automated call experience, allowing restaurant staff to focus on in-person customer service and operations. This technology primarily benefits restaurant owners and managers seeking to streamline their order-taking process and improve customer interaction efficiency. Track Topic" [ref=f204e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kea-ai-GwuLiNmQ
+                    - link "Kea ai 2.4K Volume +99X+ Growth Voice AI system designed to handle phone orders and customer inquiries for restaurants, enhancing the efficiency of call management. Kea AI differentiates itself by providing a seamless and automated call experience, allowing restaurant staff to focus on in-person customer service and operations. This technology primarily benefits restaurant owners and managers seeking to streamline their order-taking process and improve customer interaction efficiency. Track Topic" [ref=f204e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kea-ai-GwuLiNmQ
+                      - generic [ref=f204e255]:
+                        - generic [ref=f204e256]:
+                          - generic [ref=f204e258]: Kea ai
+                          - generic [ref=f204e261]:
+                            - generic [ref=f204e262]:
+                              - generic [ref=f204e263]: 2.4K
+                              - generic [ref=f204e264]: Volume
+                            - generic [ref=f204e265]:
+                              - generic [ref=f204e266]: +99X+
+                              - generic [ref=f204e267]: Growth
+                        - generic [ref=f204e271]:
+                          - generic [ref=f204e272]: Voice AI system designed to handle phone orders and customer inquiries for restaurants, enhancing the efficiency of call management. Kea AI differentiates itself by providing a seamless and automated call experience, allowing restaurant staff to focus on in-person customer service and operations. This technology primarily benefits restaurant owners and managers seeking to streamline their order-taking process and improve customer interaction efficiency.
+                          - generic [ref=f204e276]: Track Topic
+                  - link "Marleybones 5.4K Volume +99X+ Growth Sustainable dog food subscription service that delivers highly nutritious and tailor-made plans directly to your doorstep. It is notable for being the world's first and only dog food company with a guaranteed net-zero plastic footprint, differentiating itself through its commitment to environmental sustainability. Marleybones primarily targets environmentally conscious pet owners who seek high-quality, personalized nutrition for their dogs. Track Topic" [ref=f204e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/marleybones
+                    - link "Marleybones 5.4K Volume +99X+ Growth Sustainable dog food subscription service that delivers highly nutritious and tailor-made plans directly to your doorstep. It is notable for being the world's first and only dog food company with a guaranteed net-zero plastic footprint, differentiating itself through its commitment to environmental sustainability. Marleybones primarily targets environmentally conscious pet owners who seek high-quality, personalized nutrition for their dogs. Track Topic" [ref=f204e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/marleybones
+                      - generic [ref=f204e280]:
+                        - generic [ref=f204e281]:
+                          - generic [ref=f204e283]: Marleybones
+                          - generic [ref=f204e286]:
+                            - generic [ref=f204e287]:
+                              - generic [ref=f204e288]: 5.4K
+                              - generic [ref=f204e289]: Volume
+                            - generic [ref=f204e290]:
+                              - generic [ref=f204e291]: +99X+
+                              - generic [ref=f204e292]: Growth
+                        - generic [ref=f204e296]:
+                          - generic [ref=f204e297]: Sustainable dog food subscription service that delivers highly nutritious and tailor-made plans directly to your doorstep. It is notable for being the world's first and only dog food company with a guaranteed net-zero plastic footprint, differentiating itself through its commitment to environmental sustainability. Marleybones primarily targets environmentally conscious pet owners who seek high-quality, personalized nutrition for their dogs.
+                          - generic [ref=f204e301]: Track Topic
+                  - link "TÖST 110K Volume +99X+ Growth An all-natural, dry, sparkling non-alcoholic beverage made with white tea, white cranberry, and ginger. It provides a refreshing and meaningful alternative to alcoholic drinks, differentiating itself with its unique blend of ingredients that offer a sophisticated taste experience. TÖST is targeted at individuals seeking a non-alcoholic option for social occasions, including those who prefer a healthier lifestyle or are abstaining from alcohol. Track Topic" [ref=f204e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tost
+                    - link "TÖST 110K Volume +99X+ Growth An all-natural, dry, sparkling non-alcoholic beverage made with white tea, white cranberry, and ginger. It provides a refreshing and meaningful alternative to alcoholic drinks, differentiating itself with its unique blend of ingredients that offer a sophisticated taste experience. TÖST is targeted at individuals seeking a non-alcoholic option for social occasions, including those who prefer a healthier lifestyle or are abstaining from alcohol. Track Topic" [ref=f204e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tost
+                      - generic [ref=f204e305]:
+                        - generic [ref=f204e306]:
+                          - generic [ref=f204e308]: TÖST
+                          - generic [ref=f204e311]:
+                            - generic [ref=f204e312]:
+                              - generic [ref=f204e313]: 110K
+                              - generic [ref=f204e314]: Volume
+                            - generic [ref=f204e315]:
+                              - generic [ref=f204e316]: +99X+
+                              - generic [ref=f204e317]: Growth
+                        - generic [ref=f204e321]:
+                          - generic [ref=f204e322]: An all-natural, dry, sparkling non-alcoholic beverage made with white tea, white cranberry, and ginger. It provides a refreshing and meaningful alternative to alcoholic drinks, differentiating itself with its unique blend of ingredients that offer a sophisticated taste experience. TÖST is targeted at individuals seeking a non-alcoholic option for social occasions, including those who prefer a healthier lifestyle or are abstaining from alcohol.
+                          - generic [ref=f204e326]: Track Topic
+                  - link "Grubtech 1.9K Volume +9800% Growth A company that focuses on streamlining restaurant operations within the food service industry. It provides a dashboard for managing orders, payments, and operations, integrating with various sales channels, POS systems, and third-party applications, which differentiates it from competitors by offering a comprehensive solution for operational efficiency. The primary target demographic includes restaurant owners and managers seeking to optimize their operational workflows and enhance customer service. Track Topic" [ref=f204e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grubtech
+                    - link "Grubtech 1.9K Volume +9800% Growth A company that focuses on streamlining restaurant operations within the food service industry. It provides a dashboard for managing orders, payments, and operations, integrating with various sales channels, POS systems, and third-party applications, which differentiates it from competitors by offering a comprehensive solution for operational efficiency. The primary target demographic includes restaurant owners and managers seeking to optimize their operational workflows and enhance customer service. Track Topic" [ref=f204e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grubtech
+                      - generic [ref=f204e330]:
+                        - generic [ref=f204e331]:
+                          - generic [ref=f204e333]: Grubtech
+                          - generic [ref=f204e336]:
+                            - generic [ref=f204e337]:
+                              - generic [ref=f204e338]: 1.9K
+                              - generic [ref=f204e339]: Volume
+                            - generic [ref=f204e340]:
+                              - generic [ref=f204e341]: +9800%
+                              - generic [ref=f204e342]: Growth
+                        - generic [ref=f204e346]:
+                          - generic [ref=f204e347]: A company that focuses on streamlining restaurant operations within the food service industry. It provides a dashboard for managing orders, payments, and operations, integrating with various sales channels, POS systems, and third-party applications, which differentiates it from competitors by offering a comprehensive solution for operational efficiency. The primary target demographic includes restaurant owners and managers seeking to optimize their operational workflows and enhance customer service.
+                          - generic [ref=f204e351]: Track Topic
+                  - link "Qamaria yemeni coffee 60.5K Volume +9100% Growth This coffee company specializes in sourcing its beans from Haraz, Yemen, a region renowned for its rare coffee due to unique elevation, soil, and climate conditions. It distinguishes itself by providing a cozy and international atmosphere at its Houston, Texas location, offering a distinctive coffee experience. The target demographic includes coffee enthusiasts and individuals seeking unique, high-quality coffee experiences from international sources. Track Topic" [ref=f204e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/qamaria-yemeni-coffee-9g4rQJxF
+                    - link "Qamaria yemeni coffee 60.5K Volume +9100% Growth This coffee company specializes in sourcing its beans from Haraz, Yemen, a region renowned for its rare coffee due to unique elevation, soil, and climate conditions. It distinguishes itself by providing a cozy and international atmosphere at its Houston, Texas location, offering a distinctive coffee experience. The target demographic includes coffee enthusiasts and individuals seeking unique, high-quality coffee experiences from international sources. Track Topic" [ref=f204e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/qamaria-yemeni-coffee-9g4rQJxF
+                      - generic [ref=f204e355]:
+                        - generic [ref=f204e356]:
+                          - generic [ref=f204e358]: Qamaria yemeni coffee
+                          - generic [ref=f204e361]:
+                            - generic [ref=f204e362]:
+                              - generic [ref=f204e363]: 60.5K
+                              - generic [ref=f204e364]: Volume
+                            - generic [ref=f204e365]:
+                              - generic [ref=f204e366]: +9100%
+                              - generic [ref=f204e367]: Growth
+                        - generic [ref=f204e371]:
+                          - generic [ref=f204e372]: This coffee company specializes in sourcing its beans from Haraz, Yemen, a region renowned for its rare coffee due to unique elevation, soil, and climate conditions. It distinguishes itself by providing a cozy and international atmosphere at its Houston, Texas location, offering a distinctive coffee experience. The target demographic includes coffee enthusiasts and individuals seeking unique, high-quality coffee experiences from international sources.
+                          - generic [ref=f204e376]: Track Topic
+                  - link "Shinkei systems 1K Volume +8800% Growth Shinkei Systems is a robotics company that develops automated fish harvesting technology to improve seafood quality, reduce waste, and increase transparency across the seafood supply chain. The company differentiates itself by combining computer vision, robotics, and software to automate the traditional ike jime harvesting technique at commercial scale while providing end-to-end visibility from fishing vessels to distribution. Shinkei Systems is primarily targeted at commercial fishermen, seafood processors, distributors, retailers, and food businesses seeking higher-quality seafood and more efficient supply chain operations. Track Topic" [ref=f204e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/shinkei-systems
+                    - link "Shinkei systems 1K Volume +8800% Growth Shinkei Systems is a robotics company that develops automated fish harvesting technology to improve seafood quality, reduce waste, and increase transparency across the seafood supply chain. The company differentiates itself by combining computer vision, robotics, and software to automate the traditional ike jime harvesting technique at commercial scale while providing end-to-end visibility from fishing vessels to distribution. Shinkei Systems is primarily targeted at commercial fishermen, seafood processors, distributors, retailers, and food businesses seeking higher-quality seafood and more efficient supply chain operations. Track Topic" [ref=f204e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/shinkei-systems
+                      - generic [ref=f204e380]:
+                        - generic [ref=f204e381]:
+                          - generic [ref=f204e383]: Shinkei systems
+                          - generic [ref=f204e386]:
+                            - generic [ref=f204e387]:
+                              - generic [ref=f204e388]: 1K
+                              - generic [ref=f204e389]: Volume
+                            - generic [ref=f204e390]:
+                              - generic [ref=f204e391]: +8800%
+                              - generic [ref=f204e392]: Growth
+                        - generic [ref=f204e396]:
+                          - generic [ref=f204e397]: Shinkei Systems is a robotics company that develops automated fish harvesting technology to improve seafood quality, reduce waste, and increase transparency across the seafood supply chain. The company differentiates itself by combining computer vision, robotics, and software to automate the traditional ike jime harvesting technique at commercial scale while providing end-to-end visibility from fishing vessels to distribution. Shinkei Systems is primarily targeted at commercial fishermen, seafood processors, distributors, retailers, and food businesses seeking higher-quality seafood and more efficient supply chain operations.
+                          - generic [ref=f204e401]: Track Topic
+                  - link "Goodles 414M Volume +8000% Growth Goodles is a brand that offers gluten-free and vegan-friendly noodle products, particularly focusing on mac and cheese. Their products are designed to mimic the taste and texture of classic mac and cheese while providing added nutritional benefits, such as being enriched with protein, fiber, and plant-based nutrients. Goodles primarily targets health-conscious consumers, including those with dietary restrictions, who seek nutritious and convenient meal options. Track Topic" [ref=f204e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/goodles
+                    - link "Goodles 414M Volume +8000% Growth Goodles is a brand that offers gluten-free and vegan-friendly noodle products, particularly focusing on mac and cheese. Their products are designed to mimic the taste and texture of classic mac and cheese while providing added nutritional benefits, such as being enriched with protein, fiber, and plant-based nutrients. Goodles primarily targets health-conscious consumers, including those with dietary restrictions, who seek nutritious and convenient meal options. Track Topic" [ref=f204e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/goodles
+                      - generic [ref=f204e405]:
+                        - generic [ref=f204e406]:
+                          - generic [ref=f204e408]: Goodles
+                          - generic [ref=f204e411]:
+                            - generic [ref=f204e412]:
+                              - generic [ref=f204e413]: 414M
+                              - generic [ref=f204e414]: Volume
+                            - generic [ref=f204e415]:
+                              - generic [ref=f204e416]: +8000%
+                              - generic [ref=f204e417]: Growth
+                        - generic [ref=f204e421]:
+                          - generic [ref=f204e422]: Goodles is a brand that offers gluten-free and vegan-friendly noodle products, particularly focusing on mac and cheese. Their products are designed to mimic the taste and texture of classic mac and cheese while providing added nutritional benefits, such as being enriched with protein, fiber, and plant-based nutrients. Goodles primarily targets health-conscious consumers, including those with dietary restrictions, who seek nutritious and convenient meal options.
+                          - generic [ref=f204e426]: Track Topic
+                  - link "Taste salud 18.1K Volume +6800% Growth Taste Salud is a brand that offers a hydration and immunity drink mix designed to help with dehydration and boost immunity. The product is distinguished by its gluten-free, vegan, non-GMO, dairy-free, and soy-free formulation, and it includes beneficial ingredients like electrolytes and elderberry. It is targeted at health-conscious individuals seeking convenient and effective hydration and immune support solutions. Track Topic" [ref=f204e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/taste-salud
+                    - link "Taste salud 18.1K Volume +6800% Growth Taste Salud is a brand that offers a hydration and immunity drink mix designed to help with dehydration and boost immunity. The product is distinguished by its gluten-free, vegan, non-GMO, dairy-free, and soy-free formulation, and it includes beneficial ingredients like electrolytes and elderberry. It is targeted at health-conscious individuals seeking convenient and effective hydration and immune support solutions. Track Topic" [ref=f204e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/taste-salud
+                      - generic [ref=f204e430]:
+                        - generic [ref=f204e431]:
+                          - generic [ref=f204e433]: Taste salud
+                          - generic [ref=f204e436]:
+                            - generic [ref=f204e437]:
+                              - generic [ref=f204e438]: 18.1K
+                              - generic [ref=f204e439]: Volume
+                            - generic [ref=f204e440]:
+                              - generic [ref=f204e441]: +6800%
+                              - generic [ref=f204e442]: Growth
+                        - generic [ref=f204e446]:
+                          - generic [ref=f204e447]: Taste Salud is a brand that offers a hydration and immunity drink mix designed to help with dehydration and boost immunity. The product is distinguished by its gluten-free, vegan, non-GMO, dairy-free, and soy-free formulation, and it includes beneficial ingredients like electrolytes and elderberry. It is targeted at health-conscious individuals seeking convenient and effective hydration and immune support solutions.
+                          - generic [ref=f204e451]: Track Topic
+                  - link "Rarebird coffee 12.1K Volume +6700% Growth A small specialty coffee roaster and bakery located in Falls Church, Virginia, known for its seasonal espresso drinks, sandwiches, and baked goods. It distinguishes itself by celebrating the differences in both coffee and people, offering a comfortable space for sharing high-quality coffee and food. The target demographic includes coffee enthusiasts and local residents seeking a cozy environment to enjoy specialty coffee and baked goods. Track Topic" [ref=f204e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/rarebird-coffee-gsvJZzm5
+                    - link "Rarebird coffee 12.1K Volume +6700% Growth A small specialty coffee roaster and bakery located in Falls Church, Virginia, known for its seasonal espresso drinks, sandwiches, and baked goods. It distinguishes itself by celebrating the differences in both coffee and people, offering a comfortable space for sharing high-quality coffee and food. The target demographic includes coffee enthusiasts and local residents seeking a cozy environment to enjoy specialty coffee and baked goods. Track Topic" [ref=f204e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/rarebird-coffee-gsvJZzm5
+                      - generic [ref=f204e455]:
+                        - generic [ref=f204e456]:
+                          - generic [ref=f204e458]: Rarebird coffee
+                          - generic [ref=f204e461]:
+                            - generic [ref=f204e462]:
+                              - generic [ref=f204e463]: 12.1K
+                              - generic [ref=f204e464]: Volume
+                            - generic [ref=f204e465]:
+                              - generic [ref=f204e466]: +6700%
+                              - generic [ref=f204e467]: Growth
+                        - generic [ref=f204e471]:
+                          - generic [ref=f204e472]: A small specialty coffee roaster and bakery located in Falls Church, Virginia, known for its seasonal espresso drinks, sandwiches, and baked goods. It distinguishes itself by celebrating the differences in both coffee and people, offering a comfortable space for sharing high-quality coffee and food. The target demographic includes coffee enthusiasts and local residents seeking a cozy environment to enjoy specialty coffee and baked goods.
+                          - generic [ref=f204e476]: Track Topic
+                  - link "Pop Daddy Snacks 1.6K Volume +2000% Growth A company that specializes in producing and distributing a variety of snack items, including pretzels and popcorn. Known for its bold flavors, Pop Daddy Snacks expanded into seasoned pretzels in 2018, inspired by a homemade recipe brought by a family member, and operates out of a 14,500 square foot facility in Whitmore Lake. The target demographic includes snack enthusiasts looking for unique and flavorful snack options. Track Topic" [ref=f204e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pop-daddy-snacks
+                    - link "Pop Daddy Snacks 1.6K Volume +2000% Growth A company that specializes in producing and distributing a variety of snack items, including pretzels and popcorn. Known for its bold flavors, Pop Daddy Snacks expanded into seasoned pretzels in 2018, inspired by a homemade recipe brought by a family member, and operates out of a 14,500 square foot facility in Whitmore Lake. The target demographic includes snack enthusiasts looking for unique and flavorful snack options. Track Topic" [ref=f204e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pop-daddy-snacks
+                      - generic [ref=f204e480]:
+                        - generic [ref=f204e481]:
+                          - generic [ref=f204e483]: Pop Daddy Snacks
+                          - generic [ref=f204e486]:
+                            - generic [ref=f204e487]:
+                              - generic [ref=f204e488]: 1.6K
+                              - generic [ref=f204e489]: Volume
+                            - generic [ref=f204e490]:
+                              - generic [ref=f204e491]: +2000%
+                              - generic [ref=f204e492]: Growth
+                        - generic [ref=f204e496]:
+                          - generic [ref=f204e497]: A company that specializes in producing and distributing a variety of snack items, including pretzels and popcorn. Known for its bold flavors, Pop Daddy Snacks expanded into seasoned pretzels in 2018, inspired by a homemade recipe brought by a family member, and operates out of a 14,500 square foot facility in Whitmore Lake. The target demographic includes snack enthusiasts looking for unique and flavorful snack options.
+                          - generic [ref=f204e501]: Track Topic
+                  - link "Jinx dog food 22.2K Volume +1500% Growth Premium pet food brand offering grain-free kibble options made with high-quality ingredients such as salmon, beef, chicken, sweet potatoes, and carrots. Jinx dog food is distinguished by its focus on using natural, nutrient-rich components to promote overall pet health and well-being, which has garnered high customer ratings and satisfaction. The brand primarily targets pet owners who are seeking nutritious, high-quality food options for their dogs. Track Topic" [ref=f204e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/jinx-dog-food
+                    - link "Jinx dog food 22.2K Volume +1500% Growth Premium pet food brand offering grain-free kibble options made with high-quality ingredients such as salmon, beef, chicken, sweet potatoes, and carrots. Jinx dog food is distinguished by its focus on using natural, nutrient-rich components to promote overall pet health and well-being, which has garnered high customer ratings and satisfaction. The brand primarily targets pet owners who are seeking nutritious, high-quality food options for their dogs. Track Topic" [ref=f204e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/jinx-dog-food
+                      - generic [ref=f204e505]:
+                        - generic [ref=f204e506]:
+                          - generic [ref=f204e508]: Jinx dog food
+                          - generic [ref=f204e511]:
+                            - generic [ref=f204e512]:
+                              - generic [ref=f204e513]: 22.2K
+                              - generic [ref=f204e514]: Volume
+                            - generic [ref=f204e515]:
+                              - generic [ref=f204e516]: +1500%
+                              - generic [ref=f204e517]: Growth
+                        - generic [ref=f204e521]:
+                          - generic [ref=f204e522]: Premium pet food brand offering grain-free kibble options made with high-quality ingredients such as salmon, beef, chicken, sweet potatoes, and carrots. Jinx dog food is distinguished by its focus on using natural, nutrient-rich components to promote overall pet health and well-being, which has garnered high customer ratings and satisfaction. The brand primarily targets pet owners who are seeking nutritious, high-quality food options for their dogs.
+                          - generic [ref=f204e526]: Track Topic
+                  - link "tablecheck 49.5K Volume +1400% Growth Software company founded in 2011 that provides a reservation platform for restaurants. The platform consolidates all bookings into one dashboard and includes advanced features like a cancellation system, enhancing operational efficiency and customer management for restaurants. TableCheck primarily targets restaurant owners and managers seeking to streamline their reservation processes and improve customer service. Track Topic" [ref=f204e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tablecheck
+                    - link "tablecheck 49.5K Volume +1400% Growth Software company founded in 2011 that provides a reservation platform for restaurants. The platform consolidates all bookings into one dashboard and includes advanced features like a cancellation system, enhancing operational efficiency and customer management for restaurants. TableCheck primarily targets restaurant owners and managers seeking to streamline their reservation processes and improve customer service. Track Topic" [ref=f204e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tablecheck
+                      - generic [ref=f204e530]:
+                        - generic [ref=f204e531]:
+                          - generic [ref=f204e533]: tablecheck
+                          - generic [ref=f204e536]:
+                            - generic [ref=f204e537]:
+                              - generic [ref=f204e538]: 49.5K
+                              - generic [ref=f204e539]: Volume
+                            - generic [ref=f204e540]:
+                              - generic [ref=f204e541]: +1400%
+                              - generic [ref=f204e542]: Growth
+                        - generic [ref=f204e546]:
+                          - generic [ref=f204e547]: Software company founded in 2011 that provides a reservation platform for restaurants. The platform consolidates all bookings into one dashboard and includes advanced features like a cancellation system, enhancing operational efficiency and customer management for restaurants. TableCheck primarily targets restaurant owners and managers seeking to streamline their reservation processes and improve customer service.
+                          - generic [ref=f204e551]: Track Topic
+                  - link "Everyday dose 74K Volume +1320% Growth Everyday Dose is a wellness brand that offers a product called 'The Mushroom Latte,' which is a coffee extract formulated with ingredients such as grass-fed collagen, Lion's Mane, Chaga, and L-Theanine. This product aims to enhance focus, energy, digestion, and immunity, differentiating itself from traditional coffee by incorporating functional mushrooms and other health-boosting components. The target demographic includes health-conscious individuals seeking a nutritious alternative to regular coffee that supports overall well-being. Track Topic" [ref=f204e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/everyday-dose
+                    - link "Everyday dose 74K Volume +1320% Growth Everyday Dose is a wellness brand that offers a product called 'The Mushroom Latte,' which is a coffee extract formulated with ingredients such as grass-fed collagen, Lion's Mane, Chaga, and L-Theanine. This product aims to enhance focus, energy, digestion, and immunity, differentiating itself from traditional coffee by incorporating functional mushrooms and other health-boosting components. The target demographic includes health-conscious individuals seeking a nutritious alternative to regular coffee that supports overall well-being. Track Topic" [ref=f204e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/everyday-dose
+                      - generic [ref=f204e555]:
+                        - generic [ref=f204e556]:
+                          - generic [ref=f204e558]: Everyday dose
+                          - generic [ref=f204e561]:
+                            - generic [ref=f204e562]:
+                              - generic [ref=f204e563]: 74K
+                              - generic [ref=f204e564]: Volume
+                            - generic [ref=f204e565]:
+                              - generic [ref=f204e566]: +1320%
+                              - generic [ref=f204e567]: Growth
+                        - generic [ref=f204e571]:
+                          - generic [ref=f204e572]: Everyday Dose is a wellness brand that offers a product called 'The Mushroom Latte,' which is a coffee extract formulated with ingredients such as grass-fed collagen, Lion's Mane, Chaga, and L-Theanine. This product aims to enhance focus, energy, digestion, and immunity, differentiating itself from traditional coffee by incorporating functional mushrooms and other health-boosting components. The target demographic includes health-conscious individuals seeking a nutritious alternative to regular coffee that supports overall well-being.
+                          - generic [ref=f204e576]: Track Topic
+                  - link "Native pet 22.2K Volume +1300% Growth Company specializing in natural and organic pet supplements, focusing on high-quality, clean-label products for pets, particularly dogs. Native Pet differentiates itself by using simple, natural ingredients without artificial additives or fillers, catering to various health needs such as digestion, joint health, and overall wellness. The target demographic includes pet owners seeking natural and effective supplements to enhance their pets' health and well-being. Track Topic" [ref=f204e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/native-pet-Y7Ys7Xpy
+                    - link "Native pet 22.2K Volume +1300% Growth Company specializing in natural and organic pet supplements, focusing on high-quality, clean-label products for pets, particularly dogs. Native Pet differentiates itself by using simple, natural ingredients without artificial additives or fillers, catering to various health needs such as digestion, joint health, and overall wellness. The target demographic includes pet owners seeking natural and effective supplements to enhance their pets' health and well-being. Track Topic" [ref=f204e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/native-pet-Y7Ys7Xpy
+                      - generic [ref=f204e580]:
+                        - generic [ref=f204e581]:
+                          - generic [ref=f204e583]: Native pet
+                          - generic [ref=f204e586]:
+                            - generic [ref=f204e587]:
+                              - generic [ref=f204e588]: 22.2K
+                              - generic [ref=f204e589]: Volume
+                            - generic [ref=f204e590]:
+                              - generic [ref=f204e591]: +1300%
+                              - generic [ref=f204e592]: Growth
+                        - generic [ref=f204e596]:
+                          - generic [ref=f204e597]: Company specializing in natural and organic pet supplements, focusing on high-quality, clean-label products for pets, particularly dogs. Native Pet differentiates itself by using simple, natural ingredients without artificial additives or fillers, catering to various health needs such as digestion, joint health, and overall wellness. The target demographic includes pet owners seeking natural and effective supplements to enhance their pets' health and well-being.
+                          - generic [ref=f204e601]: Track Topic
+                  - link "Pop & bottle 6.6K Volume +1300% Growth Pop & Bottle is a San Francisco-based company specializing in plant-based, dairy-free beverages, including almond and oat milk lattes, as well as instant cold brew coffee concentrates. Their products are crafted with organic ingredients, free from refined sugars, and aim to offer a nourishing and indulgent coffee experience. Pop & Bottle primarily caters to health-conscious consumers seeking convenient, plant-based alternatives to traditional coffee drinks Track Topic" [ref=f204e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/pop-and-bottle-pQzHKjmN
+                    - link "Pop & bottle 6.6K Volume +1300% Growth Pop & Bottle is a San Francisco-based company specializing in plant-based, dairy-free beverages, including almond and oat milk lattes, as well as instant cold brew coffee concentrates. Their products are crafted with organic ingredients, free from refined sugars, and aim to offer a nourishing and indulgent coffee experience. Pop & Bottle primarily caters to health-conscious consumers seeking convenient, plant-based alternatives to traditional coffee drinks Track Topic" [ref=f204e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/pop-and-bottle-pQzHKjmN
+                      - generic [ref=f204e605]:
+                        - generic [ref=f204e606]:
+                          - generic [ref=f204e608]: Pop & bottle
+                          - generic [ref=f204e611]:
+                            - generic [ref=f204e612]:
+                              - generic [ref=f204e613]: 6.6K
+                              - generic [ref=f204e614]: Volume
+                            - generic [ref=f204e615]:
+                              - generic [ref=f204e616]: +1300%
+                              - generic [ref=f204e617]: Growth
+                        - generic [ref=f204e621]:
+                          - generic [ref=f204e622]: Pop & Bottle is a San Francisco-based company specializing in plant-based, dairy-free beverages, including almond and oat milk lattes, as well as instant cold brew coffee concentrates. Their products are crafted with organic ingredients, free from refined sugars, and aim to offer a nourishing and indulgent coffee experience. Pop & Bottle primarily caters to health-conscious consumers seeking convenient, plant-based alternatives to traditional coffee drinks
+                          - generic [ref=f204e626]: Track Topic
+                  - link "Organoids 27.1K Volume +1225% Growth Three-dimensional, miniaturized, and simplified versions of organs produced in vitro that mimic some of the organ's structure and function. Derived from stem cells, organoids are used for various purposes, including disease modeling, drug testing, and studying organ development, offering a more accurate representation of human biology compared to traditional cell cultures. Organoids are particularly valuable to researchers and pharmaceutical companies aiming to understand diseases and develop new treatments. Track Topic" [ref=f204e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/organoids
+                    - link "Organoids 27.1K Volume +1225% Growth Three-dimensional, miniaturized, and simplified versions of organs produced in vitro that mimic some of the organ's structure and function. Derived from stem cells, organoids are used for various purposes, including disease modeling, drug testing, and studying organ development, offering a more accurate representation of human biology compared to traditional cell cultures. Organoids are particularly valuable to researchers and pharmaceutical companies aiming to understand diseases and develop new treatments. Track Topic" [ref=f204e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/organoids
+                      - generic [ref=f204e630]:
+                        - generic [ref=f204e631]:
+                          - generic [ref=f204e633]: Organoids
+                          - generic [ref=f204e636]:
+                            - generic [ref=f204e637]:
+                              - generic [ref=f204e638]: 27.1K
+                              - generic [ref=f204e639]: Volume
+                            - generic [ref=f204e640]:
+                              - generic [ref=f204e641]: +1225%
+                              - generic [ref=f204e642]: Growth
+                        - generic [ref=f204e646]:
+                          - generic [ref=f204e647]: Three-dimensional, miniaturized, and simplified versions of organs produced in vitro that mimic some of the organ's structure and function. Derived from stem cells, organoids are used for various purposes, including disease modeling, drug testing, and studying organ development, offering a more accurate representation of human biology compared to traditional cell cultures. Organoids are particularly valuable to researchers and pharmaceutical companies aiming to understand diseases and develop new treatments.
+                          - generic [ref=f204e651]: Track Topic
+                  - link "Clean simple eats 110K Volume +1200% Growth Clean Simple Eats is a health and wellness brand that offers macro-balanced meal plans, recipes, protein powders, and supplements. Founded by Erika and JJ, the company aims to promote clean eating and fitness through its products and services. Their offerings cater to individuals seeking nutritious meal options and high-quality supplements to support a healthy lifestyle Track Topic" [ref=f204e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/clean-simple-eats-Zv454Cmn
+                    - link "Clean simple eats 110K Volume +1200% Growth Clean Simple Eats is a health and wellness brand that offers macro-balanced meal plans, recipes, protein powders, and supplements. Founded by Erika and JJ, the company aims to promote clean eating and fitness through its products and services. Their offerings cater to individuals seeking nutritious meal options and high-quality supplements to support a healthy lifestyle Track Topic" [ref=f204e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/clean-simple-eats-Zv454Cmn
+                      - generic [ref=f204e655]:
+                        - generic [ref=f204e656]:
+                          - generic [ref=f204e658]: Clean simple eats
+                          - generic [ref=f204e661]:
+                            - generic [ref=f204e662]:
+                              - generic [ref=f204e663]: 110K
+                              - generic [ref=f204e664]: Volume
+                            - generic [ref=f204e665]:
+                              - generic [ref=f204e666]: +1200%
+                              - generic [ref=f204e667]: Growth
+                        - generic [ref=f204e671]:
+                          - generic [ref=f204e672]: Clean Simple Eats is a health and wellness brand that offers macro-balanced meal plans, recipes, protein powders, and supplements. Founded by Erika and JJ, the company aims to promote clean eating and fitness through its products and services. Their offerings cater to individuals seeking nutritious meal options and high-quality supplements to support a healthy lifestyle
+                          - generic [ref=f204e676]: Track Topic
+                  - link "Boba tea protein 9.9K Volume +1150% Growth Protein powder that combines the flavors of popular boba tea with the nutritional benefits of protein supplements. It typically includes high-quality ingredients like grass-fed whey protein isolate, providing essential nutrients such as phosphorus and magnesium, and supporting muscle recovery and growth. Boba tea protein is targeted at fitness enthusiasts and individuals who enjoy boba tea flavors while seeking to maintain a healthy diet. Track Topic" [ref=f204e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boba-tea-protein
+                    - link "Boba tea protein 9.9K Volume +1150% Growth Protein powder that combines the flavors of popular boba tea with the nutritional benefits of protein supplements. It typically includes high-quality ingredients like grass-fed whey protein isolate, providing essential nutrients such as phosphorus and magnesium, and supporting muscle recovery and growth. Boba tea protein is targeted at fitness enthusiasts and individuals who enjoy boba tea flavors while seeking to maintain a healthy diet. Track Topic" [ref=f204e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boba-tea-protein
+                      - generic [ref=f204e680]:
+                        - generic [ref=f204e681]:
+                          - generic [ref=f204e683]: Boba tea protein
+                          - generic [ref=f204e686]:
+                            - generic [ref=f204e687]:
+                              - generic [ref=f204e688]: 9.9K
+                              - generic [ref=f204e689]: Volume
+                            - generic [ref=f204e690]:
+                              - generic [ref=f204e691]: +1150%
+                              - generic [ref=f204e692]: Growth
+                        - generic [ref=f204e696]:
+                          - generic [ref=f204e697]: Protein powder that combines the flavors of popular boba tea with the nutritional benefits of protein supplements. It typically includes high-quality ingredients like grass-fed whey protein isolate, providing essential nutrients such as phosphorus and magnesium, and supporting muscle recovery and growth. Boba tea protein is targeted at fitness enthusiasts and individuals who enjoy boba tea flavors while seeking to maintain a healthy diet.
+                          - generic [ref=f204e701]: Track Topic
+                  - link "Matcha and CO 22.2K Volume +1150% Growth Company specializing in ceremonial-grade Matcha tea sourced from Uji, Japan, known for its high-quality matcha production. The company highlights the health benefits of their matcha, promoting its versatility in consumption, whether with milk, water, or in various recipes, to support physical and mental well-being. Matcha and CO primarily targets health-conscious individuals and tea enthusiasts seeking premium matcha products for their daily routines. Track Topic" [ref=f204e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/matcha-and-co
+                    - link "Matcha and CO 22.2K Volume +1150% Growth Company specializing in ceremonial-grade Matcha tea sourced from Uji, Japan, known for its high-quality matcha production. The company highlights the health benefits of their matcha, promoting its versatility in consumption, whether with milk, water, or in various recipes, to support physical and mental well-being. Matcha and CO primarily targets health-conscious individuals and tea enthusiasts seeking premium matcha products for their daily routines. Track Topic" [ref=f204e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/matcha-and-co
+                      - generic [ref=f204e705]:
+                        - generic [ref=f204e706]:
+                          - generic [ref=f204e708]: Matcha and CO
+                          - generic [ref=f204e711]:
+                            - generic [ref=f204e712]:
+                              - generic [ref=f204e713]: 22.2K
+                              - generic [ref=f204e714]: Volume
+                            - generic [ref=f204e715]:
+                              - generic [ref=f204e716]: +1150%
+                              - generic [ref=f204e717]: Growth
+                        - generic [ref=f204e721]:
+                          - generic [ref=f204e722]: Company specializing in ceremonial-grade Matcha tea sourced from Uji, Japan, known for its high-quality matcha production. The company highlights the health benefits of their matcha, promoting its versatility in consumption, whether with milk, water, or in various recipes, to support physical and mental well-being. Matcha and CO primarily targets health-conscious individuals and tea enthusiasts seeking premium matcha products for their daily routines.
+                          - generic [ref=f204e726]: Track Topic
+                  - link "Halo hydration 480 Volume +1033% Growth Drink mix designed to support hydration and overall health through a proprietary blend of ingredients. It includes 100mg of magnesium for energy creation, muscle movement, and nervous system regulation, along with the recommended daily intake of Vitamin C and Zinc to boost the immune system. This product is targeted at individuals seeking convenient, on-the-go hydration and immune support. Track Topic" [ref=f204e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/halo-hydration
+                    - link "Halo hydration 480 Volume +1033% Growth Drink mix designed to support hydration and overall health through a proprietary blend of ingredients. It includes 100mg of magnesium for energy creation, muscle movement, and nervous system regulation, along with the recommended daily intake of Vitamin C and Zinc to boost the immune system. This product is targeted at individuals seeking convenient, on-the-go hydration and immune support. Track Topic" [ref=f204e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/halo-hydration
+                      - generic [ref=f204e730]:
+                        - generic [ref=f204e731]:
+                          - generic [ref=f204e733]: Halo hydration
+                          - generic [ref=f204e736]:
+                            - generic [ref=f204e737]:
+                              - generic [ref=f204e738]: "480"
+                              - generic [ref=f204e739]: Volume
+                            - generic [ref=f204e740]:
+                              - generic [ref=f204e741]: +1033%
+                              - generic [ref=f204e742]: Growth
+                        - generic [ref=f204e746]:
+                          - generic [ref=f204e747]: Drink mix designed to support hydration and overall health through a proprietary blend of ingredients. It includes 100mg of magnesium for energy creation, muscle movement, and nervous system regulation, along with the recommended daily intake of Vitamin C and Zinc to boost the immune system. This product is targeted at individuals seeking convenient, on-the-go hydration and immune support.
+                          - generic [ref=f204e751]: Track Topic
+                  - link "Stem chocolate 210 Volume +1000% Growth Company focused on breaking the stigma around medical magic mushrooms by offering psilocybin-infused chocolates. Stem Psilocybin Chocolates aims to educate consumers about the health benefits of psilocybin, the active compound in magic mushrooms, through their product offerings. The target demographic includes individuals interested in alternative health treatments and those curious about the potential therapeutic benefits of psilocybin. Track Topic" [ref=f204e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stem-chocolate
+                    - link "Stem chocolate 210 Volume +1000% Growth Company focused on breaking the stigma around medical magic mushrooms by offering psilocybin-infused chocolates. Stem Psilocybin Chocolates aims to educate consumers about the health benefits of psilocybin, the active compound in magic mushrooms, through their product offerings. The target demographic includes individuals interested in alternative health treatments and those curious about the potential therapeutic benefits of psilocybin. Track Topic" [ref=f204e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stem-chocolate
+                      - generic [ref=f204e755]:
+                        - generic [ref=f204e756]:
+                          - generic [ref=f204e758]: Stem chocolate
+                          - generic [ref=f204e761]:
+                            - generic [ref=f204e762]:
+                              - generic [ref=f204e763]: "210"
+                              - generic [ref=f204e764]: Volume
+                            - generic [ref=f204e765]:
+                              - generic [ref=f204e766]: +1000%
+                              - generic [ref=f204e767]: Growth
+                        - generic [ref=f204e771]:
+                          - generic [ref=f204e772]: Company focused on breaking the stigma around medical magic mushrooms by offering psilocybin-infused chocolates. Stem Psilocybin Chocolates aims to educate consumers about the health benefits of psilocybin, the active compound in magic mushrooms, through their product offerings. The target demographic includes individuals interested in alternative health treatments and those curious about the potential therapeutic benefits of psilocybin.
+                          - generic [ref=f204e776]: Track Topic
+                  - link "Culture pop soda 14.8K Volume +980% Growth Culture Pop Soda is a beverage brand that emphasizes the use of natural and organic ingredients in its products. The sodas incorporate organic fruit juices and spices like cardamom, juniper, and chili to create unique and flavorful drinks, offering a healthier alternative to traditional sodas. This brand primarily targets health-conscious consumers looking for natural and organic beverage options. Track Topic" [ref=f204e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/culture-pop-soda
+                    - link "Culture pop soda 14.8K Volume +980% Growth Culture Pop Soda is a beverage brand that emphasizes the use of natural and organic ingredients in its products. The sodas incorporate organic fruit juices and spices like cardamom, juniper, and chili to create unique and flavorful drinks, offering a healthier alternative to traditional sodas. This brand primarily targets health-conscious consumers looking for natural and organic beverage options. Track Topic" [ref=f204e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/culture-pop-soda
+                      - generic [ref=f204e780]:
+                        - generic [ref=f204e781]:
+                          - generic [ref=f204e783]: Culture pop soda
+                          - generic [ref=f204e786]:
+                            - generic [ref=f204e787]:
+                              - generic [ref=f204e788]: 14.8K
+                              - generic [ref=f204e789]: Volume
+                            - generic [ref=f204e790]:
+                              - generic [ref=f204e791]: +980%
+                              - generic [ref=f204e792]: Growth
+                        - generic [ref=f204e796]:
+                          - generic [ref=f204e797]: Culture Pop Soda is a beverage brand that emphasizes the use of natural and organic ingredients in its products. The sodas incorporate organic fruit juices and spices like cardamom, juniper, and chili to create unique and flavorful drinks, offering a healthier alternative to traditional sodas. This brand primarily targets health-conscious consumers looking for natural and organic beverage options.
+                          - generic [ref=f204e801]: Track Topic
+                  - link "Kitchen Ventures 70 Volume +975% Growth Company that develops and launches chef-centric and influencer-based brands, focusing on food delivery and takeaway services. Kitchen Ventures partners with renowned chefs to create unique culinary experiences, allowing customers to enjoy restaurant-quality meals at home. The target demographic includes food enthusiasts and individuals seeking high-quality, chef-prepared meals delivered to their doorstep. Track Topic" [ref=f204e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kitchen-ventures
+                    - link "Kitchen Ventures 70 Volume +975% Growth Company that develops and launches chef-centric and influencer-based brands, focusing on food delivery and takeaway services. Kitchen Ventures partners with renowned chefs to create unique culinary experiences, allowing customers to enjoy restaurant-quality meals at home. The target demographic includes food enthusiasts and individuals seeking high-quality, chef-prepared meals delivered to their doorstep. Track Topic" [ref=f204e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kitchen-ventures
+                      - generic [ref=f204e805]:
+                        - generic [ref=f204e806]:
+                          - generic [ref=f204e808]: Kitchen Ventures
+                          - generic [ref=f204e811]:
+                            - generic [ref=f204e812]:
+                              - generic [ref=f204e813]: "70"
+                              - generic [ref=f204e814]: Volume
+                            - generic [ref=f204e815]:
+                              - generic [ref=f204e816]: +975%
+                              - generic [ref=f204e817]: Growth
+                        - generic [ref=f204e821]:
+                          - generic [ref=f204e822]: Company that develops and launches chef-centric and influencer-based brands, focusing on food delivery and takeaway services. Kitchen Ventures partners with renowned chefs to create unique culinary experiences, allowing customers to enjoy restaurant-quality meals at home. The target demographic includes food enthusiasts and individuals seeking high-quality, chef-prepared meals delivered to their doorstep.
+                          - generic [ref=f204e826]: Track Topic
+                  - link "Madegood 10 Volume +800% Growth A company dedicated to producing healthy snacks while supporting organic farming and environmental sustainability. It differentiates itself by being a B Corp certified and Zero Waste certified, focusing on continuous innovation to reduce its carbon footprint. The target demographic includes health-conscious consumers and environmentally aware individuals seeking sustainable snack options. Track Topic" [ref=f204e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/madegood
+                    - link "Madegood 10 Volume +800% Growth A company dedicated to producing healthy snacks while supporting organic farming and environmental sustainability. It differentiates itself by being a B Corp certified and Zero Waste certified, focusing on continuous innovation to reduce its carbon footprint. The target demographic includes health-conscious consumers and environmentally aware individuals seeking sustainable snack options. Track Topic" [ref=f204e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/madegood
+                      - generic [ref=f204e830]:
+                        - generic [ref=f204e831]:
+                          - generic [ref=f204e833]: Madegood
+                          - generic [ref=f204e836]:
+                            - generic [ref=f204e837]:
+                              - generic [ref=f204e838]: "10"
+                              - generic [ref=f204e839]: Volume
+                            - generic [ref=f204e840]:
+                              - generic [ref=f204e841]: +800%
+                              - generic [ref=f204e842]: Growth
+                        - generic [ref=f204e846]:
+                          - generic [ref=f204e847]: A company dedicated to producing healthy snacks while supporting organic farming and environmental sustainability. It differentiates itself by being a B Corp certified and Zero Waste certified, focusing on continuous innovation to reduce its carbon footprint. The target demographic includes health-conscious consumers and environmentally aware individuals seeking sustainable snack options.
+                          - generic [ref=f204e851]: Track Topic
+                  - link "LMNT 301K Volume +775% Growth Brand offering zero-sugar electrolyte drinks and hydration powder packets designed to provide essential electrolytes without added sugars. These products are suitable for keto and paleo diets, differentiating themselves by avoiding dodgy ingredients and offering various forms such as powder packets and carbonated drinks. LMNT primarily targets health-conscious individuals, athletes, and those following specific dietary regimens like keto and paleo. Track Topic" [ref=f204e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lmnt
+                    - link "LMNT 301K Volume +775% Growth Brand offering zero-sugar electrolyte drinks and hydration powder packets designed to provide essential electrolytes without added sugars. These products are suitable for keto and paleo diets, differentiating themselves by avoiding dodgy ingredients and offering various forms such as powder packets and carbonated drinks. LMNT primarily targets health-conscious individuals, athletes, and those following specific dietary regimens like keto and paleo. Track Topic" [ref=f204e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lmnt
+                      - generic [ref=f204e855]:
+                        - generic [ref=f204e856]:
+                          - generic [ref=f204e858]: LMNT
+                          - generic [ref=f204e861]:
+                            - generic [ref=f204e862]:
+                              - generic [ref=f204e863]: 301K
+                              - generic [ref=f204e864]: Volume
+                            - generic [ref=f204e865]:
+                              - generic [ref=f204e866]: +775%
+                              - generic [ref=f204e867]: Growth
+                        - generic [ref=f204e871]:
+                          - generic [ref=f204e872]: Brand offering zero-sugar electrolyte drinks and hydration powder packets designed to provide essential electrolytes without added sugars. These products are suitable for keto and paleo diets, differentiating themselves by avoiding dodgy ingredients and offering various forms such as powder packets and carbonated drinks. LMNT primarily targets health-conscious individuals, athletes, and those following specific dietary regimens like keto and paleo.
+                          - generic [ref=f204e876]: Track Topic
+                  - link "The zero proof 1.6K Volume +775% Growth Zero-knowledge proofs (ZKPs) are cryptographic methods that enable one party to prove to another that they possess certain information without disclosing the information itself. This technique is widely used in blockchain and privacy technologies to enhance security and confidentiality. ZKPs are particularly beneficial for applications requiring high levels of privacy and data protection, such as financial transactions and identity verification. Track Topic" [ref=f204e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/the-zero-proof
+                    - link "The zero proof 1.6K Volume +775% Growth Zero-knowledge proofs (ZKPs) are cryptographic methods that enable one party to prove to another that they possess certain information without disclosing the information itself. This technique is widely used in blockchain and privacy technologies to enhance security and confidentiality. ZKPs are particularly beneficial for applications requiring high levels of privacy and data protection, such as financial transactions and identity verification. Track Topic" [ref=f204e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/the-zero-proof
+                      - generic [ref=f204e880]:
+                        - generic [ref=f204e881]:
+                          - generic [ref=f204e883]: The zero proof
+                          - generic [ref=f204e886]:
+                            - generic [ref=f204e887]:
+                              - generic [ref=f204e888]: 1.6K
+                              - generic [ref=f204e889]: Volume
+                            - generic [ref=f204e890]:
+                              - generic [ref=f204e891]: +775%
+                              - generic [ref=f204e892]: Growth
+                        - generic [ref=f204e896]:
+                          - generic [ref=f204e897]: Zero-knowledge proofs (ZKPs) are cryptographic methods that enable one party to prove to another that they possess certain information without disclosing the information itself. This technique is widely used in blockchain and privacy technologies to enhance security and confidentiality. ZKPs are particularly beneficial for applications requiring high levels of privacy and data protection, such as financial transactions and identity verification.
+                          - generic [ref=f204e901]: Track Topic
+                  - link "Outstanding Foods 480 Volume +760% Growth Plant-based foods company specializing in consumer goods, beverages, and snack foods. Outstanding Foods differentiates itself by using pure, wholesome ingredients combined with proprietary chef-crafted methods to create its products, aiming to offer healthier and delicious alternatives to traditional snacks. The company's products are primarily targeted at health-conscious consumers and those seeking plant-based dietary options. Track Topic" [ref=f204e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/outstanding-foods
+                    - link "Outstanding Foods 480 Volume +760% Growth Plant-based foods company specializing in consumer goods, beverages, and snack foods. Outstanding Foods differentiates itself by using pure, wholesome ingredients combined with proprietary chef-crafted methods to create its products, aiming to offer healthier and delicious alternatives to traditional snacks. The company's products are primarily targeted at health-conscious consumers and those seeking plant-based dietary options. Track Topic" [ref=f204e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/outstanding-foods
+                      - generic [ref=f204e905]:
+                        - generic [ref=f204e906]:
+                          - generic [ref=f204e908]: Outstanding Foods
+                          - generic [ref=f204e911]:
+                            - generic [ref=f204e912]:
+                              - generic [ref=f204e913]: "480"
+                              - generic [ref=f204e914]: Volume
+                            - generic [ref=f204e915]:
+                              - generic [ref=f204e916]: +760%
+                              - generic [ref=f204e917]: Growth
+                        - generic [ref=f204e921]:
+                          - generic [ref=f204e922]: Plant-based foods company specializing in consumer goods, beverages, and snack foods. Outstanding Foods differentiates itself by using pure, wholesome ingredients combined with proprietary chef-crafted methods to create its products, aiming to offer healthier and delicious alternatives to traditional snacks. The company's products are primarily targeted at health-conscious consumers and those seeking plant-based dietary options.
+                          - generic [ref=f204e926]: Track Topic
+                  - link "Functional drinks 8.1K Volume +738% Growth Functional drinks are beverages formulated to deliver health benefits beyond basic hydration. They typically contain added ingredients such as vitamins, minerals, probiotics, adaptogens, or electrolytes that support specific functions like energy, immunity, digestion, or relaxation, differentiating themselves through targeted wellness outcomes. Functional drinks are primarily intended for health-conscious consumers seeking convenient, on-the-go ways to support their physical or cognitive well-being. Track Topic" [ref=f204e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/functional-drinks
+                    - link "Functional drinks 8.1K Volume +738% Growth Functional drinks are beverages formulated to deliver health benefits beyond basic hydration. They typically contain added ingredients such as vitamins, minerals, probiotics, adaptogens, or electrolytes that support specific functions like energy, immunity, digestion, or relaxation, differentiating themselves through targeted wellness outcomes. Functional drinks are primarily intended for health-conscious consumers seeking convenient, on-the-go ways to support their physical or cognitive well-being. Track Topic" [ref=f204e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/functional-drinks
+                      - generic [ref=f204e930]:
+                        - generic [ref=f204e931]:
+                          - generic [ref=f204e933]: Functional drinks
+                          - generic [ref=f204e936]:
+                            - generic [ref=f204e937]:
+                              - generic [ref=f204e938]: 8.1K
+                              - generic [ref=f204e939]: Volume
+                            - generic [ref=f204e940]:
+                              - generic [ref=f204e941]: +738%
+                              - generic [ref=f204e942]: Growth
+                        - generic [ref=f204e946]:
+                          - generic [ref=f204e947]: Functional drinks are beverages formulated to deliver health benefits beyond basic hydration. They typically contain added ingredients such as vitamins, minerals, probiotics, adaptogens, or electrolytes that support specific functions like energy, immunity, digestion, or relaxation, differentiating themselves through targeted wellness outcomes. Functional drinks are primarily intended for health-conscious consumers seeking convenient, on-the-go ways to support their physical or cognitive well-being.
+                          - generic [ref=f204e951]: Track Topic
+                  - link "Fishwife 165K Volume +713% Growth An archaic term that originally referred to a woman who sells or works with fish, essentially a female fishmonger. Over time, it has also taken on a derogatory meaning, describing a vulgar, abusive, or nagging woman with a loud, unpleasant voice. In some regional dialects, such as Geordie, it can also refer to a person, especially a woman, with poor personal hygiene. Track Topic" [ref=f204e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fishwife
+                    - link "Fishwife 165K Volume +713% Growth An archaic term that originally referred to a woman who sells or works with fish, essentially a female fishmonger. Over time, it has also taken on a derogatory meaning, describing a vulgar, abusive, or nagging woman with a loud, unpleasant voice. In some regional dialects, such as Geordie, it can also refer to a person, especially a woman, with poor personal hygiene. Track Topic" [ref=f204e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fishwife
+                      - generic [ref=f204e955]:
+                        - generic [ref=f204e956]:
+                          - generic [ref=f204e958]: Fishwife
+                          - generic [ref=f204e961]:
+                            - generic [ref=f204e962]:
+                              - generic [ref=f204e963]: 165K
+                              - generic [ref=f204e964]: Volume
+                            - generic [ref=f204e965]:
+                              - generic [ref=f204e966]: +713%
+                              - generic [ref=f204e967]: Growth
+                        - generic [ref=f204e971]:
+                          - generic [ref=f204e972]: An archaic term that originally referred to a woman who sells or works with fish, essentially a female fishmonger. Over time, it has also taken on a derogatory meaning, describing a vulgar, abusive, or nagging woman with a loud, unpleasant voice. In some regional dialects, such as Geordie, it can also refer to a person, especially a woman, with poor personal hygiene.
+                          - generic [ref=f204e976]: Track Topic
+                  - link "A pup above 2.9K Volume +700% Growth Company that produces fresh, human-grade dog food using sous vide cooking to retain nutrients and flavor. Known for offering dog food with 50% more protein compared to some competitors, emphasizing high-quality ingredients and a variety of recipes. Primarily targets pet owners seeking nutritious and high-quality food options for their dogs. Track Topic" [ref=f204e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/a-pup-above
+                    - link "A pup above 2.9K Volume +700% Growth Company that produces fresh, human-grade dog food using sous vide cooking to retain nutrients and flavor. Known for offering dog food with 50% more protein compared to some competitors, emphasizing high-quality ingredients and a variety of recipes. Primarily targets pet owners seeking nutritious and high-quality food options for their dogs. Track Topic" [ref=f204e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/a-pup-above
+                      - generic [ref=f204e980]:
+                        - generic [ref=f204e981]:
+                          - generic [ref=f204e983]: A pup above
+                          - generic [ref=f204e986]:
+                            - generic [ref=f204e987]:
+                              - generic [ref=f204e988]: 2.9K
+                              - generic [ref=f204e989]: Volume
+                            - generic [ref=f204e990]:
+                              - generic [ref=f204e991]: +700%
+                              - generic [ref=f204e992]: Growth
+                        - generic [ref=f204e996]:
+                          - generic [ref=f204e997]: Company that produces fresh, human-grade dog food using sous vide cooking to retain nutrients and flavor. Known for offering dog food with 50% more protein compared to some competitors, emphasizing high-quality ingredients and a variety of recipes. Primarily targets pet owners seeking nutritious and high-quality food options for their dogs.
+                          - generic [ref=f204e1001]: Track Topic
+                - generic [ref=f204e1003]:
+                  - generic [ref=f204e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f204e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/food-beverage-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f204e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/food-beverage-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f204e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/food-beverage-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f204e1008]
+              - contentinfo [ref=f204e1010]:
+                - paragraph [ref=f204e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f203e39]:
+          - list "유용한 링크" [ref=f203e41]:
+            - listitem [ref=f203e42]:
+              - link "쿠키 설정" [ref=f203e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f203e44]:
+              - link "법률 정보" [ref=f203e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f203e46]:
+              - link "문의하기" [ref=f203e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f203e48] [cursor=pointer]
+        - contentinfo [ref=f203e53]:
+          - generic [ref=f203e54]:
+            - generic [ref=f203e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f203e56]
+              - paragraph [ref=f203e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f203e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f203e59]:
+              - generic [ref=f203e60]:
+                - paragraph [ref=f203e61]: Semrush
+                - list [ref=f203e62]:
+                  - listitem [ref=f203e63]:
+                    - link "Semrush One" [ref=f203e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f203e65]:
+                    - link "기능" [ref=f203e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f203e67]:
+                    - link "가격" [ref=f203e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f203e69]:
+                    - link "Semrush 비교" [ref=f203e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f203e71]:
+                    - link "성공사례" [ref=f203e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f203e73]:
+                    - link "통계 자료 및 수치" [ref=f203e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f203e75]:
+                    - link "제휴 프로그램" [ref=f203e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f203e77]:
+                - paragraph [ref=f203e78]: 추가 도구
+                - list [ref=f203e79]:
+                  - listitem [ref=f203e80]:
+                    - link "엔터프라이즈 SEO" [ref=f203e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f203e82]:
+                    - link "엔터프라이즈 AIO" [ref=f203e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f203e84]:
+                    - link "엔터프라이즈 SI" [ref=f203e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f203e86]:
+                    - link "Insights24" [ref=f203e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f203e88]:
+                    - link "Mfour" [ref=f203e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f203e90]:
+                    - link "App Center" [ref=f203e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f203e92]:
+                    - link "상위 웹사이트" [ref=f203e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f203e94]:
+                    - link "무료 도구" [ref=f203e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f203e96]:
+                    - link "Sensor" [ref=f203e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f203e98]:
+                - paragraph [ref=f203e99]: 회사
+                - list [ref=f203e100]:
+                  - listitem [ref=f203e101]:
+                    - link "회사 정보" [ref=f203e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f203e103]:
+                    - link "뉴스" [ref=f203e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f203e105]:
+                    - link "지원 가능 직무" [ref=f203e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f203e107]:
+                    - link "파트너" [ref=f203e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f203e109]:
+                    - link "Semrush Select" [ref=f203e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f203e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f203e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f203e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f203e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f203e115]:
+                    - link "문의하기" [ref=f203e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f203e117]:
+                - generic [ref=f203e118]:
+                  - paragraph [ref=f203e119]: 지원
+                  - list [ref=f203e120]:
+                    - listitem [ref=f203e121]:
+                      - link "지식 베이스" [ref=f203e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f203e123]:
+                      - link "아카데미" [ref=f203e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f203e125]:
+                      - link "Semrush API" [ref=f203e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f203e127]:
+                  - paragraph [ref=f203e128]: 업계 뉴스
+                  - list [ref=f203e129]:
+                    - listitem [ref=f203e130]:
+                      - link "Semrush 블로그" [ref=f203e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f203e132]:
+                      - link "웨비나" [ref=f203e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f203e134]:
+                      - link "앰배서더 프로그램" [ref=f203e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f203e136]:
+              - list [ref=f203e137]:
+                - listitem [ref=f203e138]:
+                  - link "Semrush linkedin" [ref=f203e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f203e140]:
+                  - link "Semrush instagram" [ref=f203e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f203e142]:
+                  - link "Semrush tiktok" [ref=f203e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f203e144]:
+                  - link "Semrush youtube" [ref=f203e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f203e146]:
+                  - link "Semrush facebook" [ref=f203e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f203e148]:
+                  - link "Semrush twitter" [ref=f203e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f203e150]:
+                - link "Adobe" [ref=f203e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f203e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f203e154]:
+              - listitem [ref=f203e155]:
+                - link "개인정보처리방침" [ref=f203e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f203e157]:
+                - link "서비스 약관" [ref=f203e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f203e159]:
+                - link "쿠키 설정" [ref=f203e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f203e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f203e164]:
+    
+  - button "Open Intercom Messenger" [ref=f203e165] [cursor=pointer]:
+    - img [ref=f203e167]
+    - generic:
+      - img

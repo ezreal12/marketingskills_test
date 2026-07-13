@@ -1,0 +1,200 @@
+<div class="item">
+  <span class="item-id mono">C28</span>
+  <div>
+    <p class="item-title">"에어갭"이라 홍보하면서 몰래 외부와 통신하는 걸 감시하는 도구</p>
+    <p class="item-reason">CalypsoAI 등 이미 큰 보안회사에 인수된 업체들이 이 영역을 차지하고 있습니다.</p>
+    <details class="item-detail">
+      <summary>탈락 사유 자세히 보기 (Method D, 2026-07-04)</summary>
+      <div class="detail-body">
+        <p><strong>판정: KILL</strong> — "AI 런타임 보안/egress 모니터링 SaaS" 각도는 펀딩 $10M+ 경쟁사와 빅테크 인수 두 조건이 모두 성립해 조기탈락 처리됐습니다.</p>
+        <ul>
+          <li><strong>CalypsoAI</strong> — AI 보안/가드레일 런타임 모니터링 플랫폼. 누적 $40M+ VC 조달(Paladin Capital·Crosspoint Capital·Lockheed Martin Ventures 참여). 2025-09 F5가 $180M에 인수해 "F5 AI Guardrails"로 흡수(F5 공식 보도자료, 2025-09, 최신).</li>
+          <li><strong>HiddenLayer</strong> — AI 모델 공급망 리스크·런타임 방어. 마지막 공개 라운드 Series A $50M(2023 — 12개월 초과, 오래됨. 단 2026년 현재도 회사 활동 지속 확인).</li>
+          <li><strong>Protect AI</strong> — 2025년 Palo Alto Networks에 인수(cbinsights.com, 정확한 인수일 미상).</li>
+          <li><strong>Galileo</strong> — LLM 모니터링, 온프레미스/에어갭 배포 옵션을 명시적으로 지원. 누적 $127M(Series C $70M, 2025-02).</li>
+        </ul>
+        <p><strong>빅테크 로드맵 겹침:</strong> F5(네트워크 보안 대기업)의 CalypsoAI 인수(2025-09)와 Palo Alto Networks의 Protect AI 인수(2025) 두 건 모두, "에어갭 egress 모니터링"이 이미 대형 보안벤더의 정식 제품 로드맵으로 편입됐음을 보여줍니다.</p>
+        <p><strong>카브아웃 검토(방치 아님, 명시적 플래그 상태):</strong> 위 4개사는 전부 엔터프라이즈 보안팀을 대상으로 한 <em>지속형 SaaS 모니터링 플랫폼</em>입니다. 반면 "에어갭 설치 시 1회성 zero-egress 컴플라이언스 인증·감사 리포트 발급" 같은 경량 서비스형 각도는 이들의 제품 형태와 달라 유력 카브아웃 후보로 플래그됐습니다. 다만 이번 세션에서 별도 DP헌팅으로 이어지지 않아 <strong>미검증(N) 상태로 남아있습니다</strong> — 규칙5-5 재료추적표에 등록된 미해결 항목입니다.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><span class="no-url">F5 공식 보도자료 — "F5 to acquire CalypsoAI" (f5.com, 2025-09)</span></li>
+            <li><span class="no-url">CB Insights — Protect AI, Palo Alto Networks 인수 (cbinsights.com, 2025)</span></li>
+            <li><span class="no-url">HiddenLayer Series A $50M 보도 (2023)</span></li>
+            <li><span class="no-url">Galileo Series C $70M 보도 (2025-02)</span></li>
+          </ul>
+          <p style="margin-top:6px;">raw: <span class="no-url">raw/methodd-air-gapped/C28.md</span></p>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C29</span>
+  <div>
+    <p class="item-title">법률사무소가 클라우드 대신 자체서버에 AI를 설치하도록 돕는 서비스</p>
+    <p class="item-reason">경쟁사가 없어 통과. <span class="followup">→ 법률검색·감사로그 아이디어와 합쳐져 최종 생존 후보가 됨 (위 참조)</span></p>
+    <details class="item-detail">
+      <summary>판정 요약 자세히 보기 (Method D, 2026-07-04 — 상세 점수는 최종생존후보 카드 참조)</summary>
+      <div class="detail-body">
+        <p><strong>판정: PASS</strong>(좁은 각도: 법무업계 온프레미스 배포) — 경쟁사가 이 좁은 각도에는 없어 통과했고, 이후 C17(감사로그)·C34(AI법률리서치)와 결합돼 <strong>최종 생존 후보 #9</strong>(소형로펌·솔로변호사 전용 온프레미스 AI법률리서치+감사로그, 50/100)로 흡수됐습니다. 6차원 가중 스코어표·리스크게이트 상세는 이 페이지 상단의 최종생존후보 카드에 있습니다 — 여기서는 중복 서술하지 않습니다.</p>
+        <p><strong>Harvey AI</strong>($11B 밸류에이션, 2026-03, 누적 $1B 조달)와 <strong>Legora</strong>($5.55B 밸류에이션, 누적 $816M+)가 법률AI 시장 자체는 양강으로 장악하고 있지만, 둘 다 <strong>클라우드 SaaS 제품</strong>이고 온프레미스 배포 옵션에 대한 근거는 확인되지 않았습니다. 따라서 "변호사-의뢰인 특권 보호를 위한 로컬(온프레미스) 설치"라는 좁은 각도에서는 이 두 회사가 직접 경쟁자로 성립하지 않습니다.</p>
+        <p>원 아이디어의 계기가 된 법원판례 2건(미국 SDNY·영국 Upper Tribunal)은 재조사에서 실재·법리 취지 모두 재확인됐습니다(단 영국측 사건명·판결일 인용 오류 1건은 정정됨).</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://www.cnbc.com/2026/03/25/legal-ai-startup-harvey-raises-200-million-at-11-billion-valuation.html" target="_blank" rel="noopener">CNBC — Harvey $200M 신규펀딩, $11B 밸류 (2026-03-25)</a></li>
+            <li><a href="https://www.harvey.ai/blog/harvey-raises-at-dollar11-billion-valuation-to-scale-agents-across-law-firms-and-enterprises" target="_blank" rel="noopener">Harvey AI 공식 블로그 — $11B 밸류 발표</a></li>
+            <li><a href="https://techcrunch.com/2026/03/10/legora-reaches-5-55-billion-valuation-as-ai-legaltech-boom-endures/" target="_blank" rel="noopener">TechCrunch — Legora $5.55B 밸류 (2026-03-10)</a></li>
+            <li><a href="https://legora.com/newsroom/legora-raises-550-million-series-d-to-fuel-us-growth" target="_blank" rel="noopener">Legora 공식 뉴스룸 — Series D $550M</a></li>
+            <li><a href="https://harvardlawreview.org/blog/2026/03/united-states-v-heppner/" target="_blank" rel="noopener">Harvard Law Review Blog — US v. Heppner (2026-03)</a></li>
+            <li><a href="https://tribunalsdecisions.service.gov.uk/utiac/2026-ukut-00081" target="_blank" rel="noopener">영국 Tribunal 공식 DB — R (Munir) v SSHD [2026] UKUT 81 (IAC)</a></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill hold">최종 생존 후보에 흡수</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C30</span>
+  <div>
+    <p class="item-title">정부·국방 기관 전용 에어갭 AI 파인튜닝 서비스</p>
+    <p class="item-reason">이미 큰 방산 AI 회사들(Ask Sage, Vannevar Labs 등)이 이 시장을 장악하고 있습니다.</p>
+    <details class="item-detail">
+      <summary>탈락 사유 자세히 보기 (Method D, 2026-07-04)</summary>
+      <div class="detail-body">
+        <p><strong>판정: KILL</strong>(국방·연방 전체 각도) — 펀딩 $10M+~수억달러 규모 직접 경쟁사 3곳과 공식 국방부 조달채널 장악이 동시에 확인됐습니다.</p>
+        <ul>
+          <li><strong>Ask Sage</strong> — 연방정부·국방산업 전용 GenAI 플랫폼. $17M Series A(2024-12, Sapphire Ventures 리드 — 라운드 자체는 12개월 초과했으나, 2026년 현재도 DoD 3만+ 사용자·IL5/FedRAMP High ATO 획득이 재확인돼 여전히 유효).</li>
+          <li><strong>Vannevar Labs</strong> — $75M Series B. 2024-11 DIU(Defense Innovation Unit) 프로덕션 계약 전환(계약 한도 $99M, 확정지급 $16M). "Defense Llama"(Meta Llama3 기반 국방특화 LLM) 보유.</li>
+          <li><strong>Scale AI</strong> — 2025-03 DIU "Thunderforge" 프로그램(전장급 계획·의사결정 LLM) 계약 수주. 이미 수십억달러 펀딩을 받은 회사.</li>
+          <li><strong>Palantir AIP</strong> — classified 환경 AI 플랫폼, $5M+ 가격대로 이미 시장 확인.</li>
+        </ul>
+        <p><strong>조달채널 겹침:</strong> DIU(국방부 산하 기관)가 Ask Sage·Vannevar Labs·Scale AI 세 회사 모두와 공식 계약을 맺고 있어, 사실상 미 국방부의 공인 AI 조달 경로 자체가 이 3개사로 채워져 있습니다. Los Alamos National Laboratory도 2025년 초 자체 온프레미스 LLM 스택을 이미 구축했습니다.</p>
+        <p><strong>카브아웃 검토(필수, 방치 아님):</strong> 위 3개사는 전부 국방부 프라임/DIU 계약 규모($16M~수억달러)의 엔터프라이즈 세일즈모션입니다. 주/지방정부·중소 방위하청업체·주방위군처럼 이보다 훨씬 작은 조직 단위는 이론상 카브아웃일 수 있지만, 이 각도는 C31(저비용 에어갭 배포 대안)과 실질적으로 동일한 것으로 판단해 별도 후보로 유지하지 않고 <strong>C31 검토로 흡수</strong>했습니다.</p>
+        <p>원래 이 아이디어의 근거였던 실채용공고 2건도 참고용으로 남깁니다 — D2 Consulting·Leidos 채용공고 모두 "air-gapped enclave 내 오픈소스 LLM 파인튜닝/배포" 스킬을 명시적으로 요구합니다. 다만 이는 인력수요 증거일 뿐 제품수요 증거는 아니라는 점에 주의가 필요합니다.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://www.clearancejobs.com/jobs/8277029/aillm-engineer" target="_blank" rel="noopener">ClearanceJobs — D2 Consulting "AI/LLM Engineer" 채용공고(air-gapped 요건 명시)</a></li>
+            <li><a href="https://www.clearancejobs.com/jobs/8905160/data-scientist-sme-aiml" target="_blank" rel="noopener">ClearanceJobs — Leidos "Data Scientist SME AI/ML" 채용공고(air-gapped enclave 명시)</a></li>
+            <li><span class="no-url">Ask Sage $17M Series A 보도 (asksage.ai / executivebiz.com, 2024-12)</span></li>
+            <li><span class="no-url">Vannevar Labs $75M Series B + DIU 계약 보도 (prnewswire.com; vannevarlabs.com; technologyreview.com, 2025-04)</span></li>
+            <li><span class="no-url">Palantir AIP 가격대 정보 (elementum.ai; instinctools.com)</span></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C31</span>
+  <div>
+    <p class="item-title">대기업 솔루션보다 싸고 빠른 에어갭 배포 대안</p>
+    <p class="item-reason">AirgapAI라는 회사가 이미 정확히 이걸 하고 있고, 인텔의 공식 파트너이기도 합니다.</p>
+    <details class="item-detail">
+      <summary>탈락 사유 자세히 보기 (Method D, 2026-07-04)</summary>
+      <div class="detail-body">
+        <p><strong>판정: KILL</strong> — 펀딩 규모 자체는 확인되지 않았지만, 빅테크(Intel/Dell/AWS) 파트너십만으로도 Method D 킬 조건이 성립했습니다.</p>
+        <p><strong>AirgapAI(Iternal Technologies)</strong>가 이 후보와 정확히 동일한 포지셔닝으로 이미 시장에 존재합니다 — "Palantir 등 대형 벤더는 $5M+에 6~18개월이 걸리지만, AirgapAI는 영구 라이선스 $697 1회성으로 수 주 내 배포 가능"이라고 자체 홍보합니다.</p>
+        <ul>
+          <li><strong>Intel 공동 브랜드 파트너십</strong> — Intel Core Ultra NPU 가속을 인텔 공식 파트너 솔루션 라이브러리(builders.intel.com)에 게재.</li>
+          <li><strong>Dell Technologies·AWS 파트너</strong> — "헬스케어·국방·금융·제약·컨설팅 업계에서 신뢰받는다"고 자체 소개.</li>
+          <li>펀딩 $10M+ 여부는 WebSearch로 직접 확인되지 않음(Crunchbase 등 공개 라운드 정보 없음 — 부트스트랩 또는 전략적 파트너 자금 추정). 다만 Method D 킬조건은 ①펀딩 또는 ②빅테크 로드맵 겹침 중 하나만 성립해도 KILL이며, Intel·Dell·AWS 파트너십이 조건 ②를 명확히 충족합니다.</li>
+          <li><strong>Bifrost(Maxim AI)</strong> — 에어갭 배포 지원 AI 거버넌스 게이트웨이(오픈소스 기반)도 같은 공간에서 확인됨(펀딩 정보 미확인).</li>
+        </ul>
+        <p><strong>카브아웃 검토:</strong> 특정 수직시장 워크플로우에 미리 통합된 저비용 배포(예: 업종 특화 turnkey 패키지)는 AirgapAI의 "2,800+ 사전설정 워크플로우"와 겹칠 위험이 높다고 판단해 우선순위를 낮췄고, 자원 부족을 사유로 이번 라운드에서는 추가 조사를 진행하지 않았습니다(N, 사유 명시 — 방치 아님).</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://iternal.ai/best-ai-air-gapped-environments" target="_blank" rel="noopener">iternal.ai — "Best AI for Air-Gapped Environments (2026)" 벤더 비교 페이지($697 가격 정보 포함)</a></li>
+            <li><span class="no-url">Intel 공식 파트너 솔루션 라이브러리 게재 (builders.intel.com)</span></li>
+            <li><span class="no-url">elementum.ai / instinctools.com (AirgapAI 가격·포지셔닝 인용)</span></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C32</span>
+  <div>
+    <p class="item-title">병원이 클라우드 대신 자체서버에 AI를 설치하도록 돕는 서비스</p>
+    <p class="item-reason">처음엔 경쟁사가 안 보였지만, 다시 파보니 위 C31의 AirgapAI가 병원 전용 상품(사전제작 임상 워크플로우 2,800개+)도 이미 팔고 있었습니다 — 처음 조사에서 놓친 경쟁사였습니다.</p>
+    <details class="item-detail">
+      <summary>탈락 사유 자세히 보기 — Method D "PASS"가 Stage3에서 "REJECT"로 뒤집힌 사례 (2026-07-04)</summary>
+      <div class="detail-body">
+        <p><strong>이 후보는 두 번 심사받았고, 두 번째 심사에서 판정이 뒤집혔습니다.</strong> 이런 케이스는 이 클러스터에서 C32가 유일합니다.</p>
+
+        <p><strong>① 1차 심사(Method D 킬게이트, 2026-07-04 오전) — 판정: PASS</strong></p>
+        <ul>
+          <li>Hathr AI(HIPAA 준수 LLM, Claude 기반) — AWS GovCloud <strong>클라우드</strong> 호스팅이라 온프레미스 아님. 펀딩 정보도 확인 안 됨.</li>
+          <li>John Snow Labs(헬스케어 NLP/LLM 전문, 온프레미스/Kubernetes 배포 실제 지원) — 그러나 <strong>VC 펀딩을 받은 적 없는 부트스트랩 회사</strong>(2015 설립)라 "$10M+ 펀딩 경쟁사" 기준을 비켜감.</li>
+          <li>Microsoft Nuance DAX·AWS HealthScribe·Google Med-Gemini — 전부 <strong>클라우드</strong> 제품이라 "온프레미스 전환 지원"이라는 각도와 다름.</li>
+          <li>→ 이 좁은 각도("헬스케어 온프레미스 전환 마이그레이션 지원 서비스")에는 펀딩$10M+ 직접 경쟁사도, 빅테크 로드맵 겹침도 확인되지 않아 <strong>PASS</strong> 판정.</li>
+        </ul>
+
+        <p><strong>② Stage3 딥다이브(같은 날 오후) — 신규 발견으로 판정 뒤집힘: REJECT</strong></p>
+        <p>VOC를 벤더편향 소스(healthcare.digital, ibl.ai) 밖에서 독립 소스 6건으로 보강하는 과정에서, <strong>1차 심사가 놓쳤던 직접 경쟁사가 드러났습니다</strong>:</p>
+        <ul>
+          <li><strong>AirgapAI(Iternal Technologies)</strong> — <code>iternal.ai/ai-for-healthcare-hipaa</code> 페이지에서 헬스케어 전용 제품을 이미 판매 중이었습니다: 2,800+ 사전제작 워크플로우(임상문서화·환자커뮤니케이션·사전승인 포함), "78x more accurate than RAG"(Blockify 기반), 다중에이전트("Entourage Mode"), $697/user 1회성. Microsoft Copilot/Nuance DAX/Epic AI/Google Cloud Healthcare AI/AWS HealthLake 대비 포지셔닝. <strong>이 회사는 C31 킬게이트에서 이미 "Intel 공식파트너+Dell/AWS 파트너=빅테크 로드맵 겹침"으로 확인됐던 바로 그 경쟁사입니다</strong> — C32 1차 심사 때 C31 결과와 교차참조가 안 됐던 것이 핵심 결함으로 지적됩니다.</li>
+          <li><strong>Deloitte</strong> — "Research Engineer, Post-Training & SLMs, Healthcare AI" 채용공고를 통해 Llama/Qwen/Mistral/DeepSeek 기반 헬스케어 특화 SLM을 "온프레미스 및 클라우드-하이브리드 배포"용으로 개발 중임을 확인. Deloitte의 "AI-first" 헬스케어 이니셔티브 $1B 투자(WebSearch 요약으로만 확인, 원문 1차 자료 대조는 미완료 — 갭으로 명시)가 정확히 같은 각도에 투입되고 있습니다.</li>
+          <li><strong>OpenAI</strong> — "Manager, AI Deployment Engineering (Health & Life Sciences)" 채용공고로, 헬스시스템의 "실험→프로덕션 전환"을 전담 지원하는 배포엔지니어 팀을 이미 구축 중임을 확인.</li>
+        </ul>
+        <p><strong>반증 신호(중요):</strong> IncludedHealth "Wordsmith" 사례(ZenML LLMOps 사례DB, 제3자 애그리게이터) — 2023년 초 HIPAA 클라우드 대응 지연을 예상해 셀프호스팅에 착수했으나, Google Cloud VertexAI가 예상보다 빨리 보안통제를 갖추자 <strong>6개월 내 셀프호스팅을 포기하고 클라우드(OpenAI/GCP/AWS) 중심으로 되돌아간 역방향 사례</strong>. "SaaS→인하우스"라는 이 후보의 기본 전제가 일방향이 아님을 보여줍니다.</p>
+
+        <p><strong>§5C 규제분류 게이트(CLAUDE.md 지시 문구 그대로 적용):</strong> "헬스케어 AI = high risk → avoid, OR 컴플라이언스 자체가 모트가 될 것." John Snow Labs·AirgapAI·Big Tech가 이미 컴플라이언스를 상품화해 판매 중이므로 "컴플라이언스=모트" 논리가 성립하지 않는다고 판단해 <strong>avoid 쪽으로 판정</strong>했습니다.</p>
+
+        <p><strong>6차원 가중 스코어링</strong> (아래 표는 candidates.md Stage3 딥다이브 섹션에 이미 개별 근거와 함께 기재돼 있던 것을 그대로 옮긴 것입니다 — 세부 항목별 점수와 근거는 raw/stage3-c32/01-voc-independent-sources.md, 02-wtp-tam-risk.md에서 재구성 가능하며, 지어낸 숫자는 없습니다):</p>
+        <table class="score-table">
+          <thead>
+            <tr><th>차원</th><th class="num">가중치</th><th class="num">점수(1-10)</th><th>근거</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>WTP</td><td class="num">25%</td><td class="num">4</td><td>John Snow Labs(견적제)·AirgapAI($697/user 1회성)·Hathr AI($45/mo)로 온프레미스/에어갭 AI 자체의 WTP는 입증되나, 이미 상품화된 벤더들이 이 WTP를 흡수 중. "전환지원 서비스"라는 좁은 각도 자체에 대한 별도 지불의사는 미검증.</td></tr>
+            <tr><td>유통</td><td class="num">20%</td><td class="num">3</td><td>HIMSS·Healthcare IT Today 등 채널은 있으나 엔터프라이즈 헬스IT 세일즈는 RFP·컴플라이언스 심사 포함 12~18개월+ 사이클 필요 — 솔로빌더의 PLG 자가확산 메커니즘 없음.</td></tr>
+            <tr><td>경쟁공백</td><td class="num">20%</td><td class="num">2</td><td>AirgapAI(Intel/Dell파트너)+Deloitte($1B)+John Snow Labs(다년 트랙레코드)+Big Tech(BAA) — 부트스트랩부터 Big-4 컨설팅까지 전 스펙트럼이 이미 점유. 원 PASS는 불완전한 스윕의 결과.</td></tr>
+            <tr><td>1인개발적합성</td><td class="num">15%</td><td class="num">3</td><td>엣지서빙 스킬 자체는 관련 있으나, HIPAA급 온프레미스 배포는 컴플라이언스 법무검토·임상검증·엔터프라이즈 관계구축이 핵심이라 순수 기술스킬만으론 부족. Big Tech가 BAA기반 클라우드로 상당 부분 니즈를 대체 충족.</td></tr>
+            <tr><td>타이밍/MRS</td><td class="num">10%</td><td class="num">5</td><td>검색트렌드 중·펀딩속도 높음(크라우디드 방향)·경쟁밀도 중(7-10개사)·고객성숙도 낮음(병원 조달 느림)·미디어관심 높음 → 가중MRS≈5.4, 경계 수준.</td></tr>
+            <tr><td>페인빈도×강도</td><td class="num">10%</td><td class="num">5</td><td>조직 차원의 "전환"은 1회성 프로젝트 성격(Hair-on-Fire에 가까움) — 반복구독 Sweet Spot이 아님.</td></tr>
+          </tbody>
+        </table>
+        <div class="final-calc">
+          가중합 = 4×.25 + 3×.20 + 2×.20 + 3×.15 + 5×.10 + 5×.10 = 1.00+0.60+0.40+0.45+0.50+0.50 = 34.5<br>
+          감점: 지원부담(병원별 맞춤 컴플라이언스·임상검증·핸드홀딩 극심) −15, 인프라복잡도(온프레미스 GPU+고가용성, 솔로빌더 지속지원 어려움) −15<br>
+          최종 = 34.5 − 30 = <strong>4.5/100 → REJECT (&lt;50)</strong>
+        </div>
+
+        <p><strong>바텀업 TAM(참고, ⚠️가정 다수):</strong> 미국 병원 총수 6,093개(2026 AHA Fast Facts) 중 실질 예산집행 가능 세그먼트 ≈ 상위 20~30%(1,200~1,800개 병원 또는 400~600개 시스템) × 1회성 전환지원 프로젝트 단가 $50k~$250k × 연간 침투율 1~2% → 연 $0.5M~$1.5M 잠재매출. 이미 Deloitte·John Snow Labs·AirgapAI가 나눠 갖고 있는 시장입니다. (리포트밀 수치인 "헬스케어AI 시장 500억~613억불"은 §7 화이트리스트 기준 신뢰 불가로 결론 근거에서 제외했습니다.)</p>
+
+        <p><strong>남은 갭(솔직히 명시):</strong> Deloitte "$1B" 투자 수치는 WebSearch 요약으로만 확인, 1차 자료 직접 대조 미완료. AirgapAI의 실제 헬스케어 고객사명·트랙션은 랜딩페이지 마케팅 문구로만 확인, 실고객 사례 미확인. r/healthIT·r/HealthInformatics 등 Reddit 커뮤니티 검색은 WebSearch로 8회 내외 시도 후 0건 — 규칙2 browsermcp 재조사 대상으로 gaps.md에 등록됨(세션 종료 시점까지 미완료).</p>
+
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <ul>
+            <li><a href="https://iternal.ai/ai-for-healthcare-hipaa" target="_blank" rel="noopener">iternal.ai — AirgapAI 헬스케어 전용 페이지 (2,800+ 워크플로우, $697/user)</a></li>
+            <li><a href="https://apply.deloitte.com/en_US/careers/JobDetail/Research-Engineer-Post-Training-Small-Language-Models-SLMs-Healthcare-AI/355692" target="_blank" rel="noopener">Deloitte — Research Engineer, Post-Training & SLMs, Healthcare AI 채용공고</a></li>
+            <li><a href="https://www.linkedin.com/jobs/view/research-engineer-%E2%80%94-post-training-small-language-models-slms-healthcare-ai-at-deloitte-4426726775" target="_blank" rel="noopener">LinkedIn 미러 — 위 Deloitte 채용공고</a></li>
+            <li><a href="https://openai.com/careers/manager-ai-deployment-engineering-health-and-life-sciences-seattle/" target="_blank" rel="noopener">OpenAI — Manager, AI Deployment Engineering (Health & Life Sciences) 채용공고</a></li>
+            <li><a href="https://www.zenml.io/llmops-database/building-a-comprehensive-llm-platform-for-healthcare-applications" target="_blank" rel="noopener">ZenML LLMOps Database — IncludedHealth "Wordsmith" 사례(반증 신호)</a></li>
+            <li><a href="https://hitconsultant.net/2026/03/24/sage-growth-partners-health-it-purchasing-forecast-2026-2027-ai-roi/" target="_blank" rel="noopener">HIT Consultant — Sage Growth Partners Health IT Purchasing Forecast 2026-2027</a></li>
+            <li><a href="https://www.nutanix.com/blog/why-the-future-of-healthcare-ai-is-hybrid-and-containerized" target="_blank" rel="noopener">Nutanix — Healthcare Enterprise Cloud Index (8th annual, 2026-06)</a></li>
+            <li><a href="https://www.hathr.ai/" target="_blank" rel="noopener">Hathr AI — 공식 사이트($45/mo 가격)</a></li>
+            <li><a href="https://aws.amazon.com/marketplace/pp/prodview-kz47umgfezydo" target="_blank" rel="noopener">AWS Marketplace — John Snow Labs 클라우드 가격($1.86~253.56/hr)</a></li>
+            <li><a href="https://www.aha.org/statistics/fast-facts-us-hospitals" target="_blank" rel="noopener">American Hospital Association — Fast Facts (미국 병원 총수 6,093개)</a></li>
+            <li><a href="https://www.budventure.technology/blog/cost-to-build-hipaa-compliant-ai-agents-2026" target="_blank" rel="noopener">Budventure — HIPAA 준수 AI 에이전트 구축비용 범위(WebSearch 요약, 원문 미확인)</a></li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill reject">탈락 · 4.5점</span>
+</div>

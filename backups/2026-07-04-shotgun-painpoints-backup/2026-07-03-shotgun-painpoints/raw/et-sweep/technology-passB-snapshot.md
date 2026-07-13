@@ -1,0 +1,813 @@
+- generic [active] [ref=f60e1]:
+  - generic [ref=f60e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f60e4]
+    - generic [ref=f60e5]:
+      - main [ref=f60e6]:
+        - generic [ref=f60e8]:
+          - generic [ref=f60e10]:
+            - generic [ref=f60e11]:
+              - link "Go to Semrush home" [ref=f60e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f60e13]
+              - navigation [ref=f60e15]:
+                - link "My apps" [ref=f60e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f60e18]: My apps
+                - link "Store" [ref=f60e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f60e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f60e22]:
+              - link "Exploding Topics" [ref=f60e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f60e25]: Exploding Topics
+            - generic [ref=f60e26]:
+              - link "User manual" [ref=f60e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f60e28]:
+                  - img
+                  - generic [ref=f60e29]: User manual
+              - button "Send feedback" [ref=f60e30] [cursor=pointer]:
+                - generic [ref=f60e31]:
+                  - img
+                  - generic [ref=f60e32]: Send feedback
+              - button "Open the app settings menu" [ref=f60e33] [cursor=pointer]:
+                - img [ref=f60e35]
+          - iframe [ref=f60e38]:
+            - generic [ref=f61e81]:
+              - generic [ref=f61e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f61e83]:
+                  - link [ref=f61e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f61e85]
+                  - link "Dashboard" [ref=f61e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f61e105]
+                    - generic [ref=f61e109]: Dashboard
+                  - link "Trend Tracking" [ref=f61e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f61e112]
+                    - generic [ref=f61e120]: Trend Tracking
+                  - link "Trends Database" [ref=f61e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f61e123]
+                    - generic [ref=f61e128]: Trends Database
+                    - img [ref=f61e129]
+                  - link "TikTok Insights BETA" [ref=f61e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f61e133]
+                    - generic [ref=f61e137]: TikTok Insights
+                    - generic [ref=f61e138]: BETA
+                  - link "Trend Analysis" [ref=f61e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f61e141]
+                    - generic [ref=f61e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f61e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f61e148]
+                    - generic [ref=f61e151]: Trending Startups
+                  - link "Trending Products" [ref=f61e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f61e154]
+                    - generic [ref=f61e161]: Trending Products
+                  - link "Meta Trends" [ref=f61e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f61e164]
+                    - generic [ref=f61e168]: Meta Trends
+                  - link "Reports Library" [ref=f61e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f61e171]
+                    - generic [ref=f61e178]: Reports Library
+                  - link "API Access" [ref=f61e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f61e181]
+                    - generic [ref=f61e185]: API Access
+              - generic [ref=f61e186]:
+                - generic [ref=f61e187]:
+                  - link "Database" [ref=f61e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f61e189]: /
+                  - generic [ref=f61e190]: Technology
+                - generic [ref=f61e191]:
+                  - generic [ref=f61e192]: Technology Topics
+                  - button "Export Trend Data to CSV" [ref=f61e194] [cursor=pointer]:
+                    - img [ref=f61e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f61e199]:
+                  - generic [ref=f61e200]:
+                    - generic [ref=f61e201]: Sort By
+                    - generic [ref=f61e206] [cursor=pointer]:
+                      - generic [ref=f61e207]: Lowest Volume
+                      - img [ref=f61e208]
+                  - generic [ref=f61e210]:
+                    - generic [ref=f61e211]: Timeframe
+                    - generic [ref=f61e216] [cursor=pointer]:
+                      - generic [ref=f61e217]: 5 years
+                      - img [ref=f61e218]
+                  - generic [ref=f61e220]:
+                    - generic [ref=f61e221]: Growth
+                    - generic [ref=f61e226] [cursor=pointer]:
+                      - generic [ref=f61e227]: regular
+                      - img [ref=f61e228]
+                  - generic [ref=f61e230]:
+                    - generic [ref=f61e231]: Type
+                    - generic [ref=f61e236] [cursor=pointer]:
+                      - generic [ref=f61e237]: non-brands
+                      - img [ref=f61e238]
+                  - generic [ref=f61e240]:
+                    - generic [ref=f61e241]: Volatility
+                    - generic [ref=f61e246] [cursor=pointer]:
+                      - generic [ref=f61e247]: Volatile + Stable
+                      - img [ref=f61e248]
+                - generic [ref=f61e251]:
+                  - link "31 modified 0-100 Volume +4400% Growth Referring to a fitness regimen, the '31 Modified' is a variant of the '31 Hard Challenge'. It's designed to facilitate individuals in gradually adapting to a fitness routine. This program is considered less strenuous than the original, making it more accessible for beginners or those returning to fitness after a break. Track Topic" [ref=f61e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/31-modified
+                    - link "31 modified 0-100 Volume +4400% Growth Referring to a fitness regimen, the '31 Modified' is a variant of the '31 Hard Challenge'. It's designed to facilitate individuals in gradually adapting to a fitness routine. This program is considered less strenuous than the original, making it more accessible for beginners or those returning to fitness after a break. Track Topic" [ref=f61e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/31-modified
+                      - generic [ref=f61e255]:
+                        - generic [ref=f61e256]:
+                          - generic [ref=f61e258]: 31 modified
+                          - generic [ref=f61e261]:
+                            - generic [ref=f61e262]:
+                              - generic [ref=f61e263]: 0-100
+                              - generic [ref=f61e264]: Volume
+                            - generic [ref=f61e265]:
+                              - generic [ref=f61e266]: +4400%
+                              - generic [ref=f61e267]: Growth
+                        - generic [ref=f61e271]:
+                          - generic [ref=f61e272]: Referring to a fitness regimen, the '31 Modified' is a variant of the '31 Hard Challenge'. It's designed to facilitate individuals in gradually adapting to a fitness routine. This program is considered less strenuous than the original, making it more accessible for beginners or those returning to fitness after a break.
+                          - generic [ref=f61e276]: Track Topic
+                  - link "3d printed health 0-100 Volume +3200% Growth The use of 3D printing technology in healthcare to create customized and patient-specific medical devices, prosthetics, implants, and anatomical models. This technology enables the production of complex structures tailored to individual patients' needs, improving comfort, functionality, and surgical outcomes. It primarily benefits patients requiring personalized medical solutions, surgeons, and healthcare providers seeking advanced tools for treatment and planning. Track Topic" [ref=f61e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/3d-printed-health
+                    - link "3d printed health 0-100 Volume +3200% Growth The use of 3D printing technology in healthcare to create customized and patient-specific medical devices, prosthetics, implants, and anatomical models. This technology enables the production of complex structures tailored to individual patients' needs, improving comfort, functionality, and surgical outcomes. It primarily benefits patients requiring personalized medical solutions, surgeons, and healthcare providers seeking advanced tools for treatment and planning. Track Topic" [ref=f61e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/3d-printed-health
+                      - generic [ref=f61e280]:
+                        - generic [ref=f61e281]:
+                          - generic [ref=f61e283]: 3d printed health
+                          - generic [ref=f61e286]:
+                            - generic [ref=f61e287]:
+                              - generic [ref=f61e288]: 0-100
+                              - generic [ref=f61e289]: Volume
+                            - generic [ref=f61e290]:
+                              - generic [ref=f61e291]: +3200%
+                              - generic [ref=f61e292]: Growth
+                        - generic [ref=f61e296]:
+                          - generic [ref=f61e297]: The use of 3D printing technology in healthcare to create customized and patient-specific medical devices, prosthetics, implants, and anatomical models. This technology enables the production of complex structures tailored to individual patients' needs, improving comfort, functionality, and surgical outcomes. It primarily benefits patients requiring personalized medical solutions, surgeons, and healthcare providers seeking advanced tools for treatment and planning.
+                          - generic [ref=f61e301]: Track Topic
+                  - link "Ai interference 0-100 Volume +2200% Growth Process of using a trained AI model to make predictions or decisions based on new data. AI inference is crucial for deploying AI systems in real-world applications, as it allows the model to apply learned patterns to new, unseen data, thereby providing actionable insights or automating tasks. This process is particularly beneficial for industries such as healthcare, finance, and retail, where data-driven decision-making is essential. Track Topic" [ref=f61e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-interference
+                    - link "Ai interference 0-100 Volume +2200% Growth Process of using a trained AI model to make predictions or decisions based on new data. AI inference is crucial for deploying AI systems in real-world applications, as it allows the model to apply learned patterns to new, unseen data, thereby providing actionable insights or automating tasks. This process is particularly beneficial for industries such as healthcare, finance, and retail, where data-driven decision-making is essential. Track Topic" [ref=f61e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-interference
+                      - generic [ref=f61e305]:
+                        - generic [ref=f61e306]:
+                          - generic [ref=f61e308]: Ai interference
+                          - generic [ref=f61e311]:
+                            - generic [ref=f61e312]:
+                              - generic [ref=f61e313]: 0-100
+                              - generic [ref=f61e314]: Volume
+                            - generic [ref=f61e315]:
+                              - generic [ref=f61e316]: +2200%
+                              - generic [ref=f61e317]: Growth
+                        - generic [ref=f61e321]:
+                          - generic [ref=f61e322]: Process of using a trained AI model to make predictions or decisions based on new data. AI inference is crucial for deploying AI systems in real-world applications, as it allows the model to apply learned patterns to new, unseen data, thereby providing actionable insights or automating tasks. This process is particularly beneficial for industries such as healthcare, finance, and retail, where data-driven decision-making is essential.
+                          - generic [ref=f61e326]: Track Topic
+                  - link "All in one task management 0-100 Volume +140% Growth Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency. Track Topic" [ref=f61e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/all-in-one-task-management
+                    - link "All in one task management 0-100 Volume +140% Growth Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency. Track Topic" [ref=f61e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/all-in-one-task-management
+                      - generic [ref=f61e330]:
+                        - generic [ref=f61e331]:
+                          - generic [ref=f61e333]: All in one task management
+                          - generic [ref=f61e336]:
+                            - generic [ref=f61e337]:
+                              - generic [ref=f61e338]: 0-100
+                              - generic [ref=f61e339]: Volume
+                            - generic [ref=f61e340]:
+                              - generic [ref=f61e341]: +140%
+                              - generic [ref=f61e342]: Growth
+                        - generic [ref=f61e346]:
+                          - generic [ref=f61e347]: Software that integrates various project management and productivity tools into a single platform, offering features like task and project management, collaboration, time tracking, resource management, reporting, and integration with other tools. This type of software enhances productivity by centralizing information, improving team collaboration, and providing better project visibility and resource utilization. It is particularly beneficial for businesses and teams looking to streamline their workflows and improve overall efficiency.
+                          - generic [ref=f61e351]: Track Topic
+                  - link "Arenti baby monitor 0-100 Volume +6500% Growth This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children. Track Topic" [ref=f61e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arenti-baby-monitor-DwZhfXtd
+                    - link "Arenti baby monitor 0-100 Volume +6500% Growth This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children. Track Topic" [ref=f61e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arenti-baby-monitor-DwZhfXtd
+                      - generic [ref=f61e355]:
+                        - generic [ref=f61e356]:
+                          - generic [ref=f61e358]: Arenti baby monitor
+                          - generic [ref=f61e361]:
+                            - generic [ref=f61e362]:
+                              - generic [ref=f61e363]: 0-100
+                              - generic [ref=f61e364]: Volume
+                            - generic [ref=f61e365]:
+                              - generic [ref=f61e366]: +6500%
+                              - generic [ref=f61e367]: Growth
+                        - generic [ref=f61e371]:
+                          - generic [ref=f61e372]: This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children.
+                          - generic [ref=f61e376]: Track Topic
+                  - link "Business sustainability platform 0-100 Volume +5000% Growth A software tool that businesses use to collect and analyze emissions data. This helps them develop effective strategies to reduce their environmental footprint, comply with regulations, and achieve their sustainability goals. The platform is primarily targeted at companies looking to enhance their sustainability practices and meet regulatory requirements. Track Topic" [ref=f61e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/business-sustainability-platform
+                    - link "Business sustainability platform 0-100 Volume +5000% Growth A software tool that businesses use to collect and analyze emissions data. This helps them develop effective strategies to reduce their environmental footprint, comply with regulations, and achieve their sustainability goals. The platform is primarily targeted at companies looking to enhance their sustainability practices and meet regulatory requirements. Track Topic" [ref=f61e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/business-sustainability-platform
+                      - generic [ref=f61e380]:
+                        - generic [ref=f61e381]:
+                          - generic [ref=f61e383]: Business sustainability platform
+                          - generic [ref=f61e386]:
+                            - generic [ref=f61e387]:
+                              - generic [ref=f61e388]: 0-100
+                              - generic [ref=f61e389]: Volume
+                            - generic [ref=f61e390]:
+                              - generic [ref=f61e391]: +5000%
+                              - generic [ref=f61e392]: Growth
+                        - generic [ref=f61e396]:
+                          - generic [ref=f61e397]: A software tool that businesses use to collect and analyze emissions data. This helps them develop effective strategies to reduce their environmental footprint, comply with regulations, and achieve their sustainability goals. The platform is primarily targeted at companies looking to enhance their sustainability practices and meet regulatory requirements.
+                          - generic [ref=f61e401]: Track Topic
+                  - link "Cloud visualization software 0-100 Volume +2700% Growth Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments. Track Topic" [ref=f61e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloud-visualization-software
+                    - link "Cloud visualization software 0-100 Volume +2700% Growth Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments. Track Topic" [ref=f61e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloud-visualization-software
+                      - generic [ref=f61e405]:
+                        - generic [ref=f61e406]:
+                          - generic [ref=f61e408]: Cloud visualization software
+                          - generic [ref=f61e411]:
+                            - generic [ref=f61e412]:
+                              - generic [ref=f61e413]: 0-100
+                              - generic [ref=f61e414]: Volume
+                            - generic [ref=f61e415]:
+                              - generic [ref=f61e416]: +2700%
+                              - generic [ref=f61e417]: Growth
+                        - generic [ref=f61e421]:
+                          - generic [ref=f61e422]: Software designed to graphically represent cloud infrastructure, showcasing the intricate network of relationships among various cloud resources. It utilizes diagrams, charts, and other visual tools to provide a detailed picture of a cloud environment's structure and interactions, aiding in understanding, managing, and optimizing cloud resources effectively. This type of software is particularly beneficial for IT professionals, cloud architects, and system administrators who need to monitor and optimize cloud environments.
+                          - generic [ref=f61e426]: Track Topic
+                  - link "Commodity data software 0-100 Volume +1300% Growth Specialized software designed to manage, analyze, and visualize data related to commodities such as oil, gas, metals, and agricultural products. It helps users quickly see trends, visualize future supply and demand, and integrate data with other systems, supporting complex strategies like arbitrage, derivative pricing, and swaps. This software is primarily used by traders, analysts, and companies involved in the commodities market to transform raw market data into actionable market intelligence for better decision-making and strategic planning. Track Topic" [ref=f61e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/commodity-data-software
+                    - link "Commodity data software 0-100 Volume +1300% Growth Specialized software designed to manage, analyze, and visualize data related to commodities such as oil, gas, metals, and agricultural products. It helps users quickly see trends, visualize future supply and demand, and integrate data with other systems, supporting complex strategies like arbitrage, derivative pricing, and swaps. This software is primarily used by traders, analysts, and companies involved in the commodities market to transform raw market data into actionable market intelligence for better decision-making and strategic planning. Track Topic" [ref=f61e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/commodity-data-software
+                      - generic [ref=f61e430]:
+                        - generic [ref=f61e431]:
+                          - generic [ref=f61e433]: Commodity data software
+                          - generic [ref=f61e436]:
+                            - generic [ref=f61e437]:
+                              - generic [ref=f61e438]: 0-100
+                              - generic [ref=f61e439]: Volume
+                            - generic [ref=f61e440]:
+                              - generic [ref=f61e441]: +1300%
+                              - generic [ref=f61e442]: Growth
+                        - generic [ref=f61e446]:
+                          - generic [ref=f61e447]: Specialized software designed to manage, analyze, and visualize data related to commodities such as oil, gas, metals, and agricultural products. It helps users quickly see trends, visualize future supply and demand, and integrate data with other systems, supporting complex strategies like arbitrage, derivative pricing, and swaps. This software is primarily used by traders, analysts, and companies involved in the commodities market to transform raw market data into actionable market intelligence for better decision-making and strategic planning.
+                          - generic [ref=f61e451]: Track Topic
+                  - link "Fan data software 0-100 Volume +4000% Growth Software that aggregates data from various sources to create comprehensive fan profiles. Fan data software, such as Fanbase™, is designed for professional fundraisers and focuses on analytics to identify new prospects, re-engage lapsed donors, and optimize individual donor performance, particularly in the context of athletic departments. This software is primarily targeted at fundraising professionals and athletic departments seeking to enhance their donor engagement and fundraising strategies. Track Topic" [ref=f61e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/fan-data-software
+                    - link "Fan data software 0-100 Volume +4000% Growth Software that aggregates data from various sources to create comprehensive fan profiles. Fan data software, such as Fanbase™, is designed for professional fundraisers and focuses on analytics to identify new prospects, re-engage lapsed donors, and optimize individual donor performance, particularly in the context of athletic departments. This software is primarily targeted at fundraising professionals and athletic departments seeking to enhance their donor engagement and fundraising strategies. Track Topic" [ref=f61e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/fan-data-software
+                      - generic [ref=f61e455]:
+                        - generic [ref=f61e456]:
+                          - generic [ref=f61e458]: Fan data software
+                          - generic [ref=f61e461]:
+                            - generic [ref=f61e462]:
+                              - generic [ref=f61e463]: 0-100
+                              - generic [ref=f61e464]: Volume
+                            - generic [ref=f61e465]:
+                              - generic [ref=f61e466]: +4000%
+                              - generic [ref=f61e467]: Growth
+                        - generic [ref=f61e471]:
+                          - generic [ref=f61e472]: Software that aggregates data from various sources to create comprehensive fan profiles. Fan data software, such as Fanbase™, is designed for professional fundraisers and focuses on analytics to identify new prospects, re-engage lapsed donors, and optimize individual donor performance, particularly in the context of athletic departments. This software is primarily targeted at fundraising professionals and athletic departments seeking to enhance their donor engagement and fundraising strategies.
+                          - generic [ref=f61e476]: Track Topic
+                  - link "Health record platform 0-100 Volume +4700% Growth A digital system that systematically collects and stores patient and population health information. These records are stored electronically and can be shared across different healthcare settings, facilitating better coordination and management of patient care. Health record platforms are primarily used by healthcare providers, including hospitals, clinics, and private practices, to improve patient outcomes and streamline administrative processes. Track Topic" [ref=f61e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/health-record-platform
+                    - link "Health record platform 0-100 Volume +4700% Growth A digital system that systematically collects and stores patient and population health information. These records are stored electronically and can be shared across different healthcare settings, facilitating better coordination and management of patient care. Health record platforms are primarily used by healthcare providers, including hospitals, clinics, and private practices, to improve patient outcomes and streamline administrative processes. Track Topic" [ref=f61e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/health-record-platform
+                      - generic [ref=f61e480]:
+                        - generic [ref=f61e481]:
+                          - generic [ref=f61e483]: Health record platform
+                          - generic [ref=f61e486]:
+                            - generic [ref=f61e487]:
+                              - generic [ref=f61e488]: 0-100
+                              - generic [ref=f61e489]: Volume
+                            - generic [ref=f61e490]:
+                              - generic [ref=f61e491]: +4700%
+                              - generic [ref=f61e492]: Growth
+                        - generic [ref=f61e496]:
+                          - generic [ref=f61e497]: A digital system that systematically collects and stores patient and population health information. These records are stored electronically and can be shared across different healthcare settings, facilitating better coordination and management of patient care. Health record platforms are primarily used by healthcare providers, including hospitals, clinics, and private practices, to improve patient outcomes and streamline administrative processes.
+                          - generic [ref=f61e501]: Track Topic
+                  - link "Personal health platform 0-100 Volume +1700% Growth A digital tool that allows individuals to manage and access their health information using computers or smartphones. These platforms typically include features such as personal health records (PHRs), patient portals, and other functionalities that enable users to store, track, and share their medical information, providing value through improved communication with healthcare providers and better management of chronic conditions. Personal health platforms are particularly beneficial for individuals seeking easy access to their medical records and those aiming to make informed health decisions. Track Topic" [ref=f61e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/personal-health-platform
+                    - link "Personal health platform 0-100 Volume +1700% Growth A digital tool that allows individuals to manage and access their health information using computers or smartphones. These platforms typically include features such as personal health records (PHRs), patient portals, and other functionalities that enable users to store, track, and share their medical information, providing value through improved communication with healthcare providers and better management of chronic conditions. Personal health platforms are particularly beneficial for individuals seeking easy access to their medical records and those aiming to make informed health decisions. Track Topic" [ref=f61e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/personal-health-platform
+                      - generic [ref=f61e505]:
+                        - generic [ref=f61e506]:
+                          - generic [ref=f61e508]: Personal health platform
+                          - generic [ref=f61e511]:
+                            - generic [ref=f61e512]:
+                              - generic [ref=f61e513]: 0-100
+                              - generic [ref=f61e514]: Volume
+                            - generic [ref=f61e515]:
+                              - generic [ref=f61e516]: +1700%
+                              - generic [ref=f61e517]: Growth
+                        - generic [ref=f61e521]:
+                          - generic [ref=f61e522]: A digital tool that allows individuals to manage and access their health information using computers or smartphones. These platforms typically include features such as personal health records (PHRs), patient portals, and other functionalities that enable users to store, track, and share their medical information, providing value through improved communication with healthcare providers and better management of chronic conditions. Personal health platforms are particularly beneficial for individuals seeking easy access to their medical records and those aiming to make informed health decisions.
+                          - generic [ref=f61e526]: Track Topic
+                  - link "Taurus api 0-100 Volume +4500% Growth Open-source test automation framework that uses a YAML-based configuration format and a domain-specific language (DSL) for defining test scenarios. Taurus API allows for the execution of tests through the command line and integrates with other testing tools like JMeter, Gatling, Locust, and Selenium, providing a unified interface for various testing needs. It is particularly useful for developers and QA engineers looking for a flexible and extensible testing solution. Track Topic" [ref=f61e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/taurus-api
+                    - link "Taurus api 0-100 Volume +4500% Growth Open-source test automation framework that uses a YAML-based configuration format and a domain-specific language (DSL) for defining test scenarios. Taurus API allows for the execution of tests through the command line and integrates with other testing tools like JMeter, Gatling, Locust, and Selenium, providing a unified interface for various testing needs. It is particularly useful for developers and QA engineers looking for a flexible and extensible testing solution. Track Topic" [ref=f61e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/taurus-api
+                      - generic [ref=f61e530]:
+                        - generic [ref=f61e531]:
+                          - generic [ref=f61e533]: Taurus api
+                          - generic [ref=f61e536]:
+                            - generic [ref=f61e537]:
+                              - generic [ref=f61e538]: 0-100
+                              - generic [ref=f61e539]: Volume
+                            - generic [ref=f61e540]:
+                              - generic [ref=f61e541]: +4500%
+                              - generic [ref=f61e542]: Growth
+                        - generic [ref=f61e546]:
+                          - generic [ref=f61e547]: Open-source test automation framework that uses a YAML-based configuration format and a domain-specific language (DSL) for defining test scenarios. Taurus API allows for the execution of tests through the command line and integrates with other testing tools like JMeter, Gatling, Locust, and Selenium, providing a unified interface for various testing needs. It is particularly useful for developers and QA engineers looking for a flexible and extensible testing solution.
+                          - generic [ref=f61e551]: Track Topic
+                  - link "AI Laptop Lock 10 Volume +2500% Growth An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data. Track Topic" [ref=f61e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-laptop-lock
+                    - link "AI Laptop Lock 10 Volume +2500% Growth An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data. Track Topic" [ref=f61e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-laptop-lock
+                      - generic [ref=f61e555]:
+                        - generic [ref=f61e556]:
+                          - generic [ref=f61e558]: AI Laptop Lock
+                          - generic [ref=f61e561]:
+                            - generic [ref=f61e562]:
+                              - generic [ref=f61e563]: "10"
+                              - generic [ref=f61e564]: Volume
+                            - generic [ref=f61e565]:
+                              - generic [ref=f61e566]: +2500%
+                              - generic [ref=f61e567]: Growth
+                        - generic [ref=f61e571]:
+                          - generic [ref=f61e572]: An AI laptop lock is a security device that uses artificial intelligence to enhance protection for laptops, combining physical locking mechanisms with smart features. These locks may include facial recognition, motion detection, or alerts triggered by suspicious activities, ensuring an advanced level of theft prevention and user-specific access control. AI laptop locks are ideal for professionals, students, and organizations seeking robust, high-tech solutions to safeguard their laptops and sensitive data.
+                          - generic [ref=f61e576]: Track Topic
+                  - link "Breastfeeding tech 10 Volume +4400% Growth Breastfeeding technology encompasses a range of innovations designed to support and enhance the breastfeeding experience for mothers and infants. These technologies, such as the nfant Thrive Breast, provide valuable insights into milk flow and supply, helping to ensure proper nourishment for newborns during critical growth periods. The primary beneficiaries of breastfeeding technology are new mothers and healthcare professionals seeking to optimize breastfeeding practices and infant health. Track Topic" [ref=f61e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/breastfeeding-tech
+                    - link "Breastfeeding tech 10 Volume +4400% Growth Breastfeeding technology encompasses a range of innovations designed to support and enhance the breastfeeding experience for mothers and infants. These technologies, such as the nfant Thrive Breast, provide valuable insights into milk flow and supply, helping to ensure proper nourishment for newborns during critical growth periods. The primary beneficiaries of breastfeeding technology are new mothers and healthcare professionals seeking to optimize breastfeeding practices and infant health. Track Topic" [ref=f61e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/breastfeeding-tech
+                      - generic [ref=f61e580]:
+                        - generic [ref=f61e581]:
+                          - generic [ref=f61e583]: Breastfeeding tech
+                          - generic [ref=f61e586]:
+                            - generic [ref=f61e587]:
+                              - generic [ref=f61e588]: "10"
+                              - generic [ref=f61e589]: Volume
+                            - generic [ref=f61e590]:
+                              - generic [ref=f61e591]: +4400%
+                              - generic [ref=f61e592]: Growth
+                        - generic [ref=f61e596]:
+                          - generic [ref=f61e597]: Breastfeeding technology encompasses a range of innovations designed to support and enhance the breastfeeding experience for mothers and infants. These technologies, such as the nfant Thrive Breast, provide valuable insights into milk flow and supply, helping to ensure proper nourishment for newborns during critical growth periods. The primary beneficiaries of breastfeeding technology are new mothers and healthcare professionals seeking to optimize breastfeeding practices and infant health.
+                          - generic [ref=f61e601]: Track Topic
+                  - link "Connected air fryer 10 Volume +2700% Growth A kitchen appliance that combines the functionality of a traditional air fryer with smart technology, allowing remote control and monitoring via smartphone and WiFi connectivity. This device offers features such as pre-programmed cooking settings, real-time notifications, and the ability to adjust cooking times and temperatures from a mobile device, with some models integrating with voice assistants for hands-free operation. Connected air fryers are particularly beneficial for individuals seeking convenience, precision in cooking, and the ability to multitask more effectively in the kitchen. Track Topic" [ref=f61e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/connected-air-fryer
+                    - link "Connected air fryer 10 Volume +2700% Growth A kitchen appliance that combines the functionality of a traditional air fryer with smart technology, allowing remote control and monitoring via smartphone and WiFi connectivity. This device offers features such as pre-programmed cooking settings, real-time notifications, and the ability to adjust cooking times and temperatures from a mobile device, with some models integrating with voice assistants for hands-free operation. Connected air fryers are particularly beneficial for individuals seeking convenience, precision in cooking, and the ability to multitask more effectively in the kitchen. Track Topic" [ref=f61e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/connected-air-fryer
+                      - generic [ref=f61e605]:
+                        - generic [ref=f61e606]:
+                          - generic [ref=f61e608]: Connected air fryer
+                          - generic [ref=f61e611]:
+                            - generic [ref=f61e612]:
+                              - generic [ref=f61e613]: "10"
+                              - generic [ref=f61e614]: Volume
+                            - generic [ref=f61e615]:
+                              - generic [ref=f61e616]: +2700%
+                              - generic [ref=f61e617]: Growth
+                        - generic [ref=f61e621]:
+                          - generic [ref=f61e622]: A kitchen appliance that combines the functionality of a traditional air fryer with smart technology, allowing remote control and monitoring via smartphone and WiFi connectivity. This device offers features such as pre-programmed cooking settings, real-time notifications, and the ability to adjust cooking times and temperatures from a mobile device, with some models integrating with voice assistants for hands-free operation. Connected air fryers are particularly beneficial for individuals seeking convenience, precision in cooking, and the ability to multitask more effectively in the kitchen.
+                          - generic [ref=f61e626]: Track Topic
+                  - link "Corporate metaverse 10 Volume +3300% Growth The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences. Track Topic" [ref=f61e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/corporate-metaverse
+                    - link "Corporate metaverse 10 Volume +3300% Growth The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences. Track Topic" [ref=f61e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/corporate-metaverse
+                      - generic [ref=f61e630]:
+                        - generic [ref=f61e631]:
+                          - generic [ref=f61e633]: Corporate metaverse
+                          - generic [ref=f61e636]:
+                            - generic [ref=f61e637]:
+                              - generic [ref=f61e638]: "10"
+                              - generic [ref=f61e639]: Volume
+                            - generic [ref=f61e640]:
+                              - generic [ref=f61e641]: +3300%
+                              - generic [ref=f61e642]: Growth
+                        - generic [ref=f61e646]:
+                          - generic [ref=f61e647]: The Corporate metaverse refers to the use of metaverse technologies within a business context, encompassing virtual shared spaces created by the convergence of virtually enhanced physical reality and persistent virtual reality. It is utilized for virtual meetings, training, collaboration, and virtual offices, offering a new dimension to remote work and employee engagement. This technology primarily benefits companies looking to enhance remote work capabilities, improve employee interaction, and explore new business opportunities through immersive experiences.
+                          - generic [ref=f61e651]: Track Topic
+                  - link "Metaverse api 10 Volume +2700% Growth The Metaverse API offers tools for embedding real-time maps that display the layout of virtual worlds, including regions and significant landmarks. These tools enable developers to create interactive map features, enhancing navigation and spatial awareness within the Metaverse. The primary users of the Metaverse API are developers and creators looking to integrate advanced mapping functionalities into virtual environments. Track Topic" [ref=f61e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/metaverse-api
+                    - link "Metaverse api 10 Volume +2700% Growth The Metaverse API offers tools for embedding real-time maps that display the layout of virtual worlds, including regions and significant landmarks. These tools enable developers to create interactive map features, enhancing navigation and spatial awareness within the Metaverse. The primary users of the Metaverse API are developers and creators looking to integrate advanced mapping functionalities into virtual environments. Track Topic" [ref=f61e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/metaverse-api
+                      - generic [ref=f61e655]:
+                        - generic [ref=f61e656]:
+                          - generic [ref=f61e658]: Metaverse api
+                          - generic [ref=f61e661]:
+                            - generic [ref=f61e662]:
+                              - generic [ref=f61e663]: "10"
+                              - generic [ref=f61e664]: Volume
+                            - generic [ref=f61e665]:
+                              - generic [ref=f61e666]: +2700%
+                              - generic [ref=f61e667]: Growth
+                        - generic [ref=f61e671]:
+                          - generic [ref=f61e672]: The Metaverse API offers tools for embedding real-time maps that display the layout of virtual worlds, including regions and significant landmarks. These tools enable developers to create interactive map features, enhancing navigation and spatial awareness within the Metaverse. The primary users of the Metaverse API are developers and creators looking to integrate advanced mapping functionalities into virtual environments.
+                          - generic [ref=f61e676]: Track Topic
+                  - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f61e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                    - link "Quantum app development 10 Volume +179% Growth Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances. Track Topic" [ref=f61e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/quantum-app-development
+                      - generic [ref=f61e680]:
+                        - generic [ref=f61e681]:
+                          - generic [ref=f61e683]: Quantum app development
+                          - generic [ref=f61e686]:
+                            - generic [ref=f61e687]:
+                              - generic [ref=f61e688]: "10"
+                              - generic [ref=f61e689]: Volume
+                            - generic [ref=f61e690]:
+                              - generic [ref=f61e691]: +179%
+                              - generic [ref=f61e692]: Growth
+                        - generic [ref=f61e696]:
+                          - generic [ref=f61e697]: Quantum app development involves creating applications tailored for quantum computers, utilizing quantum mechanics principles to solve complex problems more efficiently than classical computers. This development approach is anticipated to revolutionize various industries by incorporating advanced technologies like Artificial Intelligence (AI), Blockchain, and Machine Learning (ML), offering solutions to currently intractable challenges. The primary beneficiaries of quantum app development are businesses seeking a competitive edge and enhanced problem-solving capabilities as quantum computing technology advances.
+                          - generic [ref=f61e701]: Track Topic
+                  - link "Serverless cloud technology 10 Volume +1400% Growth Serverless computing is a cloud-computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. This model allows applications to run in stateless compute containers that are event-triggered and fully managed by the cloud provider, offering benefits such as automatic scaling and a pay-as-you-go pricing model. Serverless technology is particularly beneficial for developers and businesses looking to reduce infrastructure management overhead and optimize costs based on actual usage. Track Topic" [ref=f61e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/serverless-cloud-technology
+                    - link "Serverless cloud technology 10 Volume +1400% Growth Serverless computing is a cloud-computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. This model allows applications to run in stateless compute containers that are event-triggered and fully managed by the cloud provider, offering benefits such as automatic scaling and a pay-as-you-go pricing model. Serverless technology is particularly beneficial for developers and businesses looking to reduce infrastructure management overhead and optimize costs based on actual usage. Track Topic" [ref=f61e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/serverless-cloud-technology
+                      - generic [ref=f61e705]:
+                        - generic [ref=f61e706]:
+                          - generic [ref=f61e708]: Serverless cloud technology
+                          - generic [ref=f61e711]:
+                            - generic [ref=f61e712]:
+                              - generic [ref=f61e713]: "10"
+                              - generic [ref=f61e714]: Volume
+                            - generic [ref=f61e715]:
+                              - generic [ref=f61e716]: +1400%
+                              - generic [ref=f61e717]: Growth
+                        - generic [ref=f61e721]:
+                          - generic [ref=f61e722]: Serverless computing is a cloud-computing execution model where the cloud provider dynamically manages the allocation and provisioning of servers. This model allows applications to run in stateless compute containers that are event-triggered and fully managed by the cloud provider, offering benefits such as automatic scaling and a pay-as-you-go pricing model. Serverless technology is particularly beneficial for developers and businesses looking to reduce infrastructure management overhead and optimize costs based on actual usage.
+                          - generic [ref=f61e726]: Track Topic
+                  - link "Sports performance technology 10 Volume +1900% Growth Tools and devices designed to enhance athletic performance and optimize training. These include wearable devices like fitness trackers and smartwatches that monitor metrics such as heart rate, steps, and sleep patterns, as well as apps and software tools for performance analysis and training optimization. Sports performance technology is beneficial for athletes and fitness enthusiasts looking to improve their performance and achieve their goals. Track Topic" [ref=f61e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sports-performance-technology
+                    - link "Sports performance technology 10 Volume +1900% Growth Tools and devices designed to enhance athletic performance and optimize training. These include wearable devices like fitness trackers and smartwatches that monitor metrics such as heart rate, steps, and sleep patterns, as well as apps and software tools for performance analysis and training optimization. Sports performance technology is beneficial for athletes and fitness enthusiasts looking to improve their performance and achieve their goals. Track Topic" [ref=f61e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sports-performance-technology
+                      - generic [ref=f61e730]:
+                        - generic [ref=f61e731]:
+                          - generic [ref=f61e733]: Sports performance technology
+                          - generic [ref=f61e736]:
+                            - generic [ref=f61e737]:
+                              - generic [ref=f61e738]: "10"
+                              - generic [ref=f61e739]: Volume
+                            - generic [ref=f61e740]:
+                              - generic [ref=f61e741]: +1900%
+                              - generic [ref=f61e742]: Growth
+                        - generic [ref=f61e746]:
+                          - generic [ref=f61e747]: Tools and devices designed to enhance athletic performance and optimize training. These include wearable devices like fitness trackers and smartwatches that monitor metrics such as heart rate, steps, and sleep patterns, as well as apps and software tools for performance analysis and training optimization. Sports performance technology is beneficial for athletes and fitness enthusiasts looking to improve their performance and achieve their goals.
+                          - generic [ref=f61e751]: Track Topic
+                  - link "Web syndication 10 Volume +183% Growth Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually. Track Topic" [ref=f61e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/web-syndication
+                    - link "Web syndication 10 Volume +183% Growth Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually. Track Topic" [ref=f61e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/web-syndication
+                      - generic [ref=f61e755]:
+                        - generic [ref=f61e756]:
+                          - generic [ref=f61e758]: Web syndication
+                          - generic [ref=f61e761]:
+                            - generic [ref=f61e762]:
+                              - generic [ref=f61e763]: "10"
+                              - generic [ref=f61e764]: Volume
+                            - generic [ref=f61e765]:
+                              - generic [ref=f61e766]: +183%
+                              - generic [ref=f61e767]: Growth
+                        - generic [ref=f61e771]:
+                          - generic [ref=f61e772]: Method of making content available from one site to be used by other sites, commonly used for distributing news articles, blog posts, and other types of content across multiple platforms. RSS (Really Simple Syndication) and Atom are the most common formats for web syndication, allowing users to subscribe to updates from websites and read them using feed readers or aggregators. This method benefits users who want to stay updated with the latest content from their favorite websites without visiting each site individually.
+                          - generic [ref=f61e776]: Track Topic
+                  - link "Counter misinformation 20 Volume +4400% Growth Countering misinformation involves strategies and techniques aimed at reducing the spread and impact of false information. Key methods include debunking false information with evidence-based facts, prebunking to build resilience, media literacy education, fact-checking, algorithmic solutions, collaboration among stakeholders, and promoting transparency. These efforts benefit the general public by maintaining an informed society and reducing the influence of false information. Track Topic" [ref=f61e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/counter-misinformation
+                    - link "Counter misinformation 20 Volume +4400% Growth Countering misinformation involves strategies and techniques aimed at reducing the spread and impact of false information. Key methods include debunking false information with evidence-based facts, prebunking to build resilience, media literacy education, fact-checking, algorithmic solutions, collaboration among stakeholders, and promoting transparency. These efforts benefit the general public by maintaining an informed society and reducing the influence of false information. Track Topic" [ref=f61e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/counter-misinformation
+                      - generic [ref=f61e780]:
+                        - generic [ref=f61e781]:
+                          - generic [ref=f61e783]: Counter misinformation
+                          - generic [ref=f61e786]:
+                            - generic [ref=f61e787]:
+                              - generic [ref=f61e788]: "20"
+                              - generic [ref=f61e789]: Volume
+                            - generic [ref=f61e790]:
+                              - generic [ref=f61e791]: +4400%
+                              - generic [ref=f61e792]: Growth
+                        - generic [ref=f61e796]:
+                          - generic [ref=f61e797]: Countering misinformation involves strategies and techniques aimed at reducing the spread and impact of false information. Key methods include debunking false information with evidence-based facts, prebunking to build resilience, media literacy education, fact-checking, algorithmic solutions, collaboration among stakeholders, and promoting transparency. These efforts benefit the general public by maintaining an informed society and reducing the influence of false information.
+                          - generic [ref=f61e801]: Track Topic
+                  - link "Data exploration software 20 Volume +1900% Growth Tools or platforms designed to help users explore, analyze, and visualize data. They enable users to interact with data, identify patterns, and discover insights, often providing features like interactive dashboards, data integration, and advanced analytics. These tools are primarily targeted at data analysts, business intelligence professionals, and decision-makers who need to derive actionable insights from large datasets. Track Topic" [ref=f61e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/data-exploration-software
+                    - link "Data exploration software 20 Volume +1900% Growth Tools or platforms designed to help users explore, analyze, and visualize data. They enable users to interact with data, identify patterns, and discover insights, often providing features like interactive dashboards, data integration, and advanced analytics. These tools are primarily targeted at data analysts, business intelligence professionals, and decision-makers who need to derive actionable insights from large datasets. Track Topic" [ref=f61e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/data-exploration-software
+                      - generic [ref=f61e805]:
+                        - generic [ref=f61e806]:
+                          - generic [ref=f61e808]: Data exploration software
+                          - generic [ref=f61e811]:
+                            - generic [ref=f61e812]:
+                              - generic [ref=f61e813]: "20"
+                              - generic [ref=f61e814]: Volume
+                            - generic [ref=f61e815]:
+                              - generic [ref=f61e816]: +1900%
+                              - generic [ref=f61e817]: Growth
+                        - generic [ref=f61e821]:
+                          - generic [ref=f61e822]: Tools or platforms designed to help users explore, analyze, and visualize data. They enable users to interact with data, identify patterns, and discover insights, often providing features like interactive dashboards, data integration, and advanced analytics. These tools are primarily targeted at data analysts, business intelligence professionals, and decision-makers who need to derive actionable insights from large datasets.
+                          - generic [ref=f61e826]: Track Topic
+                  - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f61e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                    - link "Enterprise Forensics 20 Volume +3600% Growth Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively. Track Topic" [ref=f61e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-forensics
+                      - generic [ref=f61e830]:
+                        - generic [ref=f61e831]:
+                          - generic [ref=f61e833]: Enterprise Forensics
+                          - generic [ref=f61e836]:
+                            - generic [ref=f61e837]:
+                              - generic [ref=f61e838]: "20"
+                              - generic [ref=f61e839]: Volume
+                            - generic [ref=f61e840]:
+                              - generic [ref=f61e841]: +3600%
+                              - generic [ref=f61e842]: Growth
+                        - generic [ref=f61e846]:
+                          - generic [ref=f61e847]: Corporate technology focused on analyzing cyber crimes and security breaches. It aims to understand how these incidents occur, identify the impacted areas, and assess the extent of the damage, using various tools and techniques to collect, preserve, and analyze digital evidence. Enterprise Forensics is essential for organizations looking to respond to and recover from security incidents effectively.
+                          - generic [ref=f61e851]: Track Topic
+                  - link "Enterprise metaverse 20 Volume +112% Growth A digital and often immersive environment that replicates and connects various aspects of an organization to optimize experiences and operations. It enables business growth opportunities by providing immersive virtual spaces where businesses can promote their digital tools and services, including virtual meetings, training sessions, and product demonstrations. The Enterprise metaverse primarily benefits businesses looking to enhance their operational efficiency and customer engagement through advanced virtual interactions. Track Topic" [ref=f61e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/enterprise-metaverse
+                    - link "Enterprise metaverse 20 Volume +112% Growth A digital and often immersive environment that replicates and connects various aspects of an organization to optimize experiences and operations. It enables business growth opportunities by providing immersive virtual spaces where businesses can promote their digital tools and services, including virtual meetings, training sessions, and product demonstrations. The Enterprise metaverse primarily benefits businesses looking to enhance their operational efficiency and customer engagement through advanced virtual interactions. Track Topic" [ref=f61e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/enterprise-metaverse
+                      - generic [ref=f61e855]:
+                        - generic [ref=f61e856]:
+                          - generic [ref=f61e858]: Enterprise metaverse
+                          - generic [ref=f61e861]:
+                            - generic [ref=f61e862]:
+                              - generic [ref=f61e863]: "20"
+                              - generic [ref=f61e864]: Volume
+                            - generic [ref=f61e865]:
+                              - generic [ref=f61e866]: +112%
+                              - generic [ref=f61e867]: Growth
+                        - generic [ref=f61e871]:
+                          - generic [ref=f61e872]: A digital and often immersive environment that replicates and connects various aspects of an organization to optimize experiences and operations. It enables business growth opportunities by providing immersive virtual spaces where businesses can promote their digital tools and services, including virtual meetings, training sessions, and product demonstrations. The Enterprise metaverse primarily benefits businesses looking to enhance their operational efficiency and customer engagement through advanced virtual interactions.
+                          - generic [ref=f61e876]: Track Topic
+                  - link "Green crypto mining 20 Volume +227% Growth The practice of using renewable energy sources such as solar power, hydroelectric power, and nuclear energy to power cryptocurrency mining operations. This approach aims to reduce the carbon footprint and environmental impact associated with traditional crypto mining, which often relies on fossil fuels. Green crypto mining primarily benefits environmentally conscious investors and companies looking to minimize their ecological impact while engaging in cryptocurrency mining. Track Topic" [ref=f61e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/green-crypto-mining
+                    - link "Green crypto mining 20 Volume +227% Growth The practice of using renewable energy sources such as solar power, hydroelectric power, and nuclear energy to power cryptocurrency mining operations. This approach aims to reduce the carbon footprint and environmental impact associated with traditional crypto mining, which often relies on fossil fuels. Green crypto mining primarily benefits environmentally conscious investors and companies looking to minimize their ecological impact while engaging in cryptocurrency mining. Track Topic" [ref=f61e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/green-crypto-mining
+                      - generic [ref=f61e880]:
+                        - generic [ref=f61e881]:
+                          - generic [ref=f61e883]: Green crypto mining
+                          - generic [ref=f61e886]:
+                            - generic [ref=f61e887]:
+                              - generic [ref=f61e888]: "20"
+                              - generic [ref=f61e889]: Volume
+                            - generic [ref=f61e890]:
+                              - generic [ref=f61e891]: +227%
+                              - generic [ref=f61e892]: Growth
+                        - generic [ref=f61e896]:
+                          - generic [ref=f61e897]: The practice of using renewable energy sources such as solar power, hydroelectric power, and nuclear energy to power cryptocurrency mining operations. This approach aims to reduce the carbon footprint and environmental impact associated with traditional crypto mining, which often relies on fossil fuels. Green crypto mining primarily benefits environmentally conscious investors and companies looking to minimize their ecological impact while engaging in cryptocurrency mining.
+                          - generic [ref=f61e901]: Track Topic
+                  - link "Metaverse payments 20 Volume +1500% Growth Metaverse payments refer to digital transactions conducted within virtual environments, such as the Metaverse. These payments are designed to be fast and convenient, enabling users to make transactions without concerns about varying currencies, time zones, or physical forms of money. Metaverse payments primarily benefit users engaged in virtual worlds, online gaming, and digital commerce, providing a seamless and efficient transaction experience. Track Topic" [ref=f61e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/metaverse-payments
+                    - link "Metaverse payments 20 Volume +1500% Growth Metaverse payments refer to digital transactions conducted within virtual environments, such as the Metaverse. These payments are designed to be fast and convenient, enabling users to make transactions without concerns about varying currencies, time zones, or physical forms of money. Metaverse payments primarily benefit users engaged in virtual worlds, online gaming, and digital commerce, providing a seamless and efficient transaction experience. Track Topic" [ref=f61e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/metaverse-payments
+                      - generic [ref=f61e905]:
+                        - generic [ref=f61e906]:
+                          - generic [ref=f61e908]: Metaverse payments
+                          - generic [ref=f61e911]:
+                            - generic [ref=f61e912]:
+                              - generic [ref=f61e913]: "20"
+                              - generic [ref=f61e914]: Volume
+                            - generic [ref=f61e915]:
+                              - generic [ref=f61e916]: +1500%
+                              - generic [ref=f61e917]: Growth
+                        - generic [ref=f61e921]:
+                          - generic [ref=f61e922]: Metaverse payments refer to digital transactions conducted within virtual environments, such as the Metaverse. These payments are designed to be fast and convenient, enabling users to make transactions without concerns about varying currencies, time zones, or physical forms of money. Metaverse payments primarily benefit users engaged in virtual worlds, online gaming, and digital commerce, providing a seamless and efficient transaction experience.
+                          - generic [ref=f61e926]: Track Topic
+                  - link "Metaverse sports 20 Volume +3200% Growth The integration of virtual reality (VR) and augmented reality (AR) technologies to transform traditional sports events and broadcasting. This approach allows audiences to experience sports in innovative ways, such as watching a match from a player's perspective in VR or viewing real-time statistics through AR glasses. Metaverse sports primarily target tech-savvy sports enthusiasts and broadcasters looking to enhance viewer engagement and interactivity. Track Topic" [ref=f61e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/metaverse-sports
+                    - link "Metaverse sports 20 Volume +3200% Growth The integration of virtual reality (VR) and augmented reality (AR) technologies to transform traditional sports events and broadcasting. This approach allows audiences to experience sports in innovative ways, such as watching a match from a player's perspective in VR or viewing real-time statistics through AR glasses. Metaverse sports primarily target tech-savvy sports enthusiasts and broadcasters looking to enhance viewer engagement and interactivity. Track Topic" [ref=f61e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/metaverse-sports
+                      - generic [ref=f61e930]:
+                        - generic [ref=f61e931]:
+                          - generic [ref=f61e933]: Metaverse sports
+                          - generic [ref=f61e936]:
+                            - generic [ref=f61e937]:
+                              - generic [ref=f61e938]: "20"
+                              - generic [ref=f61e939]: Volume
+                            - generic [ref=f61e940]:
+                              - generic [ref=f61e941]: +3200%
+                              - generic [ref=f61e942]: Growth
+                        - generic [ref=f61e946]:
+                          - generic [ref=f61e947]: The integration of virtual reality (VR) and augmented reality (AR) technologies to transform traditional sports events and broadcasting. This approach allows audiences to experience sports in innovative ways, such as watching a match from a player's perspective in VR or viewing real-time statistics through AR glasses. Metaverse sports primarily target tech-savvy sports enthusiasts and broadcasters looking to enhance viewer engagement and interactivity.
+                          - generic [ref=f61e951]: Track Topic
+                  - link "Nft tax software 20 Volume +1200% Growth Software designed to help users manage and report taxes on transactions involving non-fungible tokens (NFTs). These tools provide features such as transaction tracking, tax calculation, and integration with various cryptocurrency exchanges and wallets, ensuring accurate and compliant tax reporting. NFT tax software is particularly beneficial for NFT traders, investors, and collectors who need to navigate the complexities of tax regulations related to digital assets. Track Topic" [ref=f61e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nft-tax-software
+                    - link "Nft tax software 20 Volume +1200% Growth Software designed to help users manage and report taxes on transactions involving non-fungible tokens (NFTs). These tools provide features such as transaction tracking, tax calculation, and integration with various cryptocurrency exchanges and wallets, ensuring accurate and compliant tax reporting. NFT tax software is particularly beneficial for NFT traders, investors, and collectors who need to navigate the complexities of tax regulations related to digital assets. Track Topic" [ref=f61e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nft-tax-software
+                      - generic [ref=f61e955]:
+                        - generic [ref=f61e956]:
+                          - generic [ref=f61e958]: Nft tax software
+                          - generic [ref=f61e961]:
+                            - generic [ref=f61e962]:
+                              - generic [ref=f61e963]: "20"
+                              - generic [ref=f61e964]: Volume
+                            - generic [ref=f61e965]:
+                              - generic [ref=f61e966]: +1200%
+                              - generic [ref=f61e967]: Growth
+                        - generic [ref=f61e971]:
+                          - generic [ref=f61e972]: Software designed to help users manage and report taxes on transactions involving non-fungible tokens (NFTs). These tools provide features such as transaction tracking, tax calculation, and integration with various cryptocurrency exchanges and wallets, ensuring accurate and compliant tax reporting. NFT tax software is particularly beneficial for NFT traders, investors, and collectors who need to navigate the complexities of tax regulations related to digital assets.
+                          - generic [ref=f61e976]: Track Topic
+                  - link "Ai website analytics 30 Volume +4200% Growth AI website analytics involves the use of artificial intelligence to automate the collection and analysis of user actions on a website. These tools provide businesses with valuable insights into visitor demographics, interests, and behavior patterns, facilitating more informed decision-making and optimization of the user experience. AI website analytics is particularly beneficial for digital marketers, web developers, and business owners looking to enhance their online presence and improve user engagement. Track Topic" [ref=f61e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ai-website-analytics
+                    - link "Ai website analytics 30 Volume +4200% Growth AI website analytics involves the use of artificial intelligence to automate the collection and analysis of user actions on a website. These tools provide businesses with valuable insights into visitor demographics, interests, and behavior patterns, facilitating more informed decision-making and optimization of the user experience. AI website analytics is particularly beneficial for digital marketers, web developers, and business owners looking to enhance their online presence and improve user engagement. Track Topic" [ref=f61e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ai-website-analytics
+                      - generic [ref=f61e980]:
+                        - generic [ref=f61e981]:
+                          - generic [ref=f61e983]: Ai website analytics
+                          - generic [ref=f61e986]:
+                            - generic [ref=f61e987]:
+                              - generic [ref=f61e988]: "30"
+                              - generic [ref=f61e989]: Volume
+                            - generic [ref=f61e990]:
+                              - generic [ref=f61e991]: +4200%
+                              - generic [ref=f61e992]: Growth
+                        - generic [ref=f61e996]:
+                          - generic [ref=f61e997]: AI website analytics involves the use of artificial intelligence to automate the collection and analysis of user actions on a website. These tools provide businesses with valuable insights into visitor demographics, interests, and behavior patterns, facilitating more informed decision-making and optimization of the user experience. AI website analytics is particularly beneficial for digital marketers, web developers, and business owners looking to enhance their online presence and improve user engagement.
+                          - generic [ref=f61e1001]: Track Topic
+                - generic [ref=f61e1003]:
+                  - generic [ref=f61e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f61e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f61e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f61e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/technology-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f61e1008]
+              - contentinfo [ref=f61e1010]:
+                - paragraph [ref=f61e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f60e39]:
+          - list "유용한 링크" [ref=f60e41]:
+            - listitem [ref=f60e42]:
+              - link "쿠키 설정" [ref=f60e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f60e44]:
+              - link "법률 정보" [ref=f60e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f60e46]:
+              - link "문의하기" [ref=f60e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f60e48] [cursor=pointer]
+        - contentinfo [ref=f60e53]:
+          - generic [ref=f60e54]:
+            - generic [ref=f60e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f60e56]
+              - paragraph [ref=f60e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f60e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f60e59]:
+              - generic [ref=f60e60]:
+                - paragraph [ref=f60e61]: Semrush
+                - list [ref=f60e62]:
+                  - listitem [ref=f60e63]:
+                    - link "Semrush One" [ref=f60e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f60e65]:
+                    - link "기능" [ref=f60e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f60e67]:
+                    - link "가격" [ref=f60e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f60e69]:
+                    - link "Semrush 비교" [ref=f60e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f60e71]:
+                    - link "성공사례" [ref=f60e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f60e73]:
+                    - link "통계 자료 및 수치" [ref=f60e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f60e75]:
+                    - link "제휴 프로그램" [ref=f60e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f60e77]:
+                - paragraph [ref=f60e78]: 추가 도구
+                - list [ref=f60e79]:
+                  - listitem [ref=f60e80]:
+                    - link "엔터프라이즈 SEO" [ref=f60e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f60e82]:
+                    - link "엔터프라이즈 AIO" [ref=f60e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f60e84]:
+                    - link "엔터프라이즈 SI" [ref=f60e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f60e86]:
+                    - link "Insights24" [ref=f60e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f60e88]:
+                    - link "Mfour" [ref=f60e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f60e90]:
+                    - link "App Center" [ref=f60e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f60e92]:
+                    - link "상위 웹사이트" [ref=f60e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f60e94]:
+                    - link "무료 도구" [ref=f60e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f60e96]:
+                    - link "Sensor" [ref=f60e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f60e98]:
+                - paragraph [ref=f60e99]: 회사
+                - list [ref=f60e100]:
+                  - listitem [ref=f60e101]:
+                    - link "회사 정보" [ref=f60e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f60e103]:
+                    - link "뉴스" [ref=f60e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f60e105]:
+                    - link "지원 가능 직무" [ref=f60e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f60e107]:
+                    - link "파트너" [ref=f60e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f60e109]:
+                    - link "Semrush Select" [ref=f60e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f60e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f60e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f60e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f60e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f60e115]:
+                    - link "문의하기" [ref=f60e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f60e117]:
+                - generic [ref=f60e118]:
+                  - paragraph [ref=f60e119]: 지원
+                  - list [ref=f60e120]:
+                    - listitem [ref=f60e121]:
+                      - link "지식 베이스" [ref=f60e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f60e123]:
+                      - link "아카데미" [ref=f60e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f60e125]:
+                      - link "Semrush API" [ref=f60e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f60e127]:
+                  - paragraph [ref=f60e128]: 업계 뉴스
+                  - list [ref=f60e129]:
+                    - listitem [ref=f60e130]:
+                      - link "Semrush 블로그" [ref=f60e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f60e132]:
+                      - link "웨비나" [ref=f60e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f60e134]:
+                      - link "앰배서더 프로그램" [ref=f60e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f60e136]:
+              - list [ref=f60e137]:
+                - listitem [ref=f60e138]:
+                  - link "Semrush linkedin" [ref=f60e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f60e140]:
+                  - link "Semrush instagram" [ref=f60e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f60e142]:
+                  - link "Semrush tiktok" [ref=f60e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f60e144]:
+                  - link "Semrush youtube" [ref=f60e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f60e146]:
+                  - link "Semrush facebook" [ref=f60e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f60e148]:
+                  - link "Semrush twitter" [ref=f60e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f60e150]:
+                - link "Adobe" [ref=f60e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f60e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f60e154]:
+              - listitem [ref=f60e155]:
+                - link "개인정보처리방침" [ref=f60e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f60e157]:
+                - link "서비스 약관" [ref=f60e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f60e159]:
+                - link "쿠키 설정" [ref=f60e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f60e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f60e164]:
+    
+  - button "Open Intercom Messenger" [ref=f60e165] [cursor=pointer]:
+    - img [ref=f60e167]
+    - generic:
+      - img

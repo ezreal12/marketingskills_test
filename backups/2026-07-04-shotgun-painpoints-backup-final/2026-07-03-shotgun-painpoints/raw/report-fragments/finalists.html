@@ -1,0 +1,198 @@
+<div class="finalist-card">
+  <div class="finalist-top">
+    <span class="finalist-title">llama.cpp(유명 오픈소스 AI 프로그램)가 업데이트 후 갑자기 느려지면 자동으로 감지해서 알려주는 도구</span>
+    <span class="score-badge mono">54 / 100</span>
+  </div>
+  <p>이 프로그램을 쓰는 사람이 10만명 이상이고, 비슷한 방식(자동 성능감지+알림)으로 이미 돈을 버는 회사들이 있어 "돈 낼 사람이 있다"는 근거가 확실합니다. 다만 시장 자체가 크지는 않습니다.</p>
+
+  <table class="score-table">
+    <tr><th>항목</th><th class="num">가중치</th><th class="num">점수</th><th>근거</th></tr>
+    <tr><td>WTP</td><td class="num">25%</td><td class="num">6</td><td>이 니치 전용 유료도구는 없지만, 같은 방식(연속 벤치마킹+회귀 알림)의 유사 카테고리는 이미 실제로 결제가 발생 중(Bencher $20/월+사용량, CodSpeed $15/유저/월). ODI 점수 16점(Ulwick 1-20 스케일 중 최우수 기회 등급)</td></tr>
+    <tr><td>유통(+PLG)</td><td class="num">20%</td><td class="num">8</td><td>GitHub 스타 109,000+(2026-03 10만 돌파, PyTorch·TensorFlow보다 빠른 성장), r/LocalLLaMA 약 68.6만~76.6만 명. 사용자들이 이미 백엔드별 벤치마크 결과를 GitHub Discussion에 자발적으로 공유하는 문화가 상시 존재</td></tr>
+    <tr><td>경쟁공백</td><td class="num">20%</td><td class="num">7</td><td>펀딩 $10M+ 경쟁사 없음(Method D 확인). 단 메인테이너 개인 벤치마크 페이지가 공식 CI로 격상되면 "master 회귀 감지"라는 넓은 각도가 잠식될 파샬힛 리스크 존재</td></tr>
+    <tr><td>1인개발적합성(구조적모트)</td><td class="num">15%</td><td class="num">8</td><td>GGML 백엔드 내부구조(Metal 커널선택·컴퓨트버퍼 재할당·MoE 라우팅 오버헤드 등) 이해가 직접 요구됨 — 클라우드 기반 범용 observability 벤더(Datadog·Galileo류)는 사업모델 구조상 온디바이스 백엔드 커널 레벨을 다루지 않음</td></tr>
+    <tr><td>타이밍(MRS 프록시)</td><td class="num">10%</td><td class="num">5</td><td>7개 신호(검색트렌드·펀딩속도·경쟁밀도·고객성숙도·인프라성숙도·미디어관심·규제명확성) 가중평균 ≈4.95/10 — borderline. 너무 이르지도 늦지도 않았으나 확신 신호는 약함</td></tr>
+    <tr><td>페인빈도×강도</td><td class="num">10%</td><td class="num">7</td><td>Metal 회귀 2건(#21655, #23752) 외에 ROCm/Vulkan에서도 동일 패턴의 독립 이슈 다수 확인(#20934, #19984, ROCm저장소 #4868/#4883) — 독립DP 6건 이상, 전부 실사용자 재현 리포트. 빈도 높음×강도 중상 = Sweet Spot 인접</td></tr>
+  </table>
+
+  <div class="final-calc">가중합 = (6×.25)+(8×.20)+(7×.20)+(8×.15)+(5×.10)+(7×.10) = 6.9/10 × 10 = 69.0/100 — 감점 −5(인프라복잡도: Metal/CUDA/Vulkan/ROCm 실기기 필요) −10(니치협소: 바텀업TAM 연 $1만~5.2만 추정, SOM이 얇음) → 최종 54/100 → HOLD(50-70 밴드)</div>
+
+  <details class="item-detail">
+    <summary>구체적 경쟁사·근거 자세히 보기</summary>
+    <div class="detail-body">
+      <p><strong>직접 경쟁사는 없지만, 같은 메커니즘으로 돈을 버는 회사가 이미 있습니다.</strong></p>
+      <ul>
+        <li><strong>Bencher</strong> — Free(오픈소스)/Pro <strong>$20/월+사용량</strong>(비공개 지표 결과당 $0.01, 온디맨드 러너 시간당 $1)/Enterprise 커스텀.</li>
+        <li><strong>CodSpeed</strong> — Free(오픈소스, 5인 이하)/Pro <strong>$15/유저/월</strong>(무제한 히스토리), 러너 분당 $0.032 초과사용.</li>
+        <li>범용 LLM observability(참고 상위 가격대, 이 니치와는 다른 카테고리): Galileo 무료~$240/월, Helicone 무료~$79/월, W&amp;B Weave 무료~$100/월.</li>
+        <li><strong>리스크(§5D 방어력)</strong>: llama.cpp 메인테이너 johannesgaessler의 개인 벤치마크 페이지가 이미 존재합니다. 이것이 공식 CI로 격상되면 "master 브랜치 회귀 감지"라는 넓은 제품 각도는 core가 무료로 흡수할 수 있습니다. 다만 "내 정확한 하드웨어·빌드플래그·다운스트림 포크(Ollama/LM Studio) 조합까지의 개인화 알림"이라는 좁은 카브아웃은 core CI가 구조적으로 못 덮습니다 — 이 카브아웃으로 피벗이 필요합니다.</li>
+        <li>구인공고 신호는 약함: "llama.cpp 백엔드 회귀 벤치마킹" 전담 채용공고는 발견되지 않았고, 대신 llama.cpp 엣지배포 전문 에이전시(Viston "Hire LLaMa Developers")의 마케팅 페이지만 확인됨 — 간접 신호로만 인정.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="item-detail">
+    <summary>남은 갭 (1차 조사 필요)</summary>
+    <div class="detail-body">
+      <ul>
+        <li>llama.cpp 프로덕션 채택 회사 실명 단위 목록 — 기업들이 LLM 인프라 스택을 경쟁/보안상 비공개로 취급해 구조적으로 확인 불가.</li>
+        <li>"회귀 벤치마킹 전담" 채용공고 원문 — browsermcp 재조사 대상, 다음 세션으로 이월.</li>
+        <li>WTP 실측(콘시어지·랜딩페이지 fake-door 테스트) — 사용자가 직접 진행 예정, 이번 스코프에서 의도적 제외.</li>
+        <li>Top-down 시장규모 15% 대조 — 니치가 너무 좁아 신뢰할 수 있는 top-down 수치 자체가 없어 바텀업 추정만 사용.</li>
+      </ul>
+    </div>
+  </details>
+
+  <div class="src-list">
+    <span class="src-label">출처</span>
+    <a href="https://aithinkerlab.com/llama-cpp-100k-github-stars-2026/" target="_blank">aithinkerlab.com(GitHub 스타 10만+)</a> ·
+    <a href="https://github.com/ggml-org/llama.cpp/discussions/250" target="_blank">GitHub Discussion #250(공식 Discord 없음)</a> ·
+    <a href="https://subredditstats.com/r/LocalLLaMA" target="_blank">subredditstats.com</a> ·
+    <a href="https://gummysearch.com/r/LocalLLaMA/" target="_blank">gummysearch.com</a> ·
+    <a href="https://bencher.dev/pricing/" target="_blank">bencher.dev/pricing</a> ·
+    <a href="https://codspeed.io/pricing/" target="_blank">codspeed.io/pricing</a> ·
+    <a href="https://github.com/ggml-org/llama.cpp/issues/21655" target="_blank">GitHub Issue #21655(Metal 회귀)</a> ·
+    <a href="https://github.com/ggml-org/llama.cpp/issues/23752" target="_blank">GitHub Issue #23752(Metal 회귀)</a> ·
+    <a href="https://github.com/ggml-org/llama.cpp/issues/20934" target="_blank">GitHub Issue #20934(ROCm 회귀)</a> ·
+    <a href="https://github.com/ggml-org/llama.cpp/issues/19984" target="_blank">GitHub Issue #19984(ROCm 회귀)</a> ·
+    <a href="https://johannesgaessler.github.io/llamacpp_performance" target="_blank">johannesgaessler.github.io(메인테이너 개인 CI)</a> ·
+    <a href="https://github.com/eugr/llama-benchy" target="_blank">llama-benchy(서드파티 벤치마크 CLI)</a> ·
+    <a href="https://viston.tech/hire-llama-developers/" target="_blank">viston.tech(에이전시 수요 페이지)</a> ·
+    <a href="https://www.braintrust.dev/articles/best-tools-tracking-llm-costs-2026" target="_blank">braintrust.dev</a> ·
+    <a href="https://www.grandviewresearch.com/industry-analysis/edge-ai-market-report" target="_blank">Grand View Research(Edge AI 시장)</a>
+  </div>
+</div>
+
+<div class="finalist-card">
+  <div class="finalist-top">
+    <span class="finalist-title">다른 회사가 광고한 AI모델이 실제로는 몰래 성능을 낮춘 건 아닌지 독립적으로 검증해주는 도구</span>
+    <span class="score-badge mono">53 / 100</span>
+  </div>
+  <p>이 문제로 화난 사람들의 목소리는 확실히 많고 강합니다(레딧 글 하나에 792표). 다만 재조사 결과 <strong>"아직 너무 이르다"</strong>는 게 확인됐습니다 — 지금은 학계 연구 단계일 뿐, 돈을 받고 파는 회사가 아직 없습니다.</p>
+
+  <table class="score-table">
+    <tr><th>항목</th><th class="num">가중치</th><th class="num">점수</th><th>근거</th></tr>
+    <tr><td>WTP(+ODI보정)</td><td class="num">25%</td><td class="num">6</td><td>인접 LLM 관측성 시장(LangSmith $39/월, Arize $50/월, Galileo $100/월)에서 유사한 "신뢰·품질" 서비스에 실제 지불이 확인됨. 단 이 좁은 각도(참조모델 비교 기반 독립 양자화 검증) 자체에 지불한 실사례는 미확인. ODI는 高중요도+低만족도로 고득점 영역</td></tr>
+    <tr><td>유통(Distribution+PLG)</td><td class="num">20%</td><td class="num">7</td><td>r/LocalLLaMA 766K명(§4A 1만명+ 기준 압도 충족). 단 이 프레이밍을 다룬 HN 포스트는 Algolia API 확인 결과 1포인트/0댓글로 사실상 무반응 — 커뮤니티 규모와 이 특정 화제성은 별개임이 확인됨</td></tr>
+    <tr><td>경쟁공백</td><td class="num">20%</td><td class="num">6</td><td>펀딩 $10M+ 경쟁사 없음(전부 학술연구 단계뿐, Method D 재확인). 단 OpenRouter가 2026-03 "Auto Exacto"(품질 라우팅) 출시 등 품질투자를 계속 늘리고 있어 자체흡수 위험으로 하향 반영</td></tr>
+    <tr><td>1인개발적합성(구조적모트)</td><td class="num">15%</td><td class="num">8</td><td>Token-DiFR/Activation-DiFR류 기법(활성화값 분포·발산통계)은 양자화/추론 내부구조 전문가만 "하드웨어 노이즈"와 "실제 양자화 저하"를 구분해낼 수 있음 — 범용 LLM관측성 기업(LangSmith/Arize)은 이 통계기법이 핵심역량에 없음</td></tr>
+    <tr><td>타이밍/MRS(desk proxy)</td><td class="num">10%</td><td class="num">3</td><td>7신호 가중평균 ≈3.2/10 — too-early 확정. 미디어관심(5.5/10)은 낮지 않으나 펀딩속도·경쟁밀도·인프라성숙도가 전부 바닥권(1.5~3/10)</td></tr>
+    <tr><td>페인빈도×강도</td><td class="num">10%</td><td class="num">7</td><td>독립DP 7개 확보(당초 예상보다 많음): r/LocalLLaMA 792표·Google개발자포럼·OpenAI다운그레이드 보도·CISPA연구·PLOS One논문·Karvonen블로그+arXiv 4편·Kaspersky블로그 — Sweet Spot 재확인</td></tr>
+  </table>
+
+  <div class="final-calc">가중합 = (6×.25)+(7×.20)+(6×.20)+(8×.15)+(3×.10)+(7×.10) = 6.3/10 × 10 = 63.0/100 — 감점 −10(인프라·운영복잡도: 신규 모델·프로바이더마다 참조구현 갱신 + 발산탐지 캘리브레이션 + 참조추론 COGS, 1인개발자 상시 운영부담) → 최종 53/100 → HOLD(50-70 밴드)</div>
+
+  <details class="item-detail">
+    <summary>구체적 경쟁사·근거 자세히 보기</summary>
+    <div class="detail-body">
+      <p><strong>원 페인포인트</strong>: r/LocalLLaMA "How am I supposed to know which third party provider can be trusted not to completely lobotomize a model?" — 792표/114댓글(2025-10), "Fast, Cheap, Accurate. You only can pick two", "Providers can make silent changes at any point" 등 다수 독립 계정의 자발적 불만.</p>
+      <ul>
+        <li><strong>OpenRouter</strong> — 누적 펀딩 <strong>$173M</strong>(Seed $12.5M a16z, Series A $28M Menlo Ventures 2025-04, Series B $113M CapitalG 2026), <strong>밸류에이션 $1.3B</strong>(2026-05 유니콘 달성). <code>provider.quantizations</code> 필드로 프로바이더가 스스로 신고(self-reported)하는 양자화 레벨만 제공 — 독립 검증은 아님. 2026-03 "Auto Exacto"(품질 라우팅) 출시로 품질 관련 투자를 늘리는 중.</li>
+        <li>Giskard/HiddenLayer/Robust Intelligence(AI 레드팀·보안 플랫폼) — 전부 적대적 공격/유해출력 탐지가 핵심이며 "벤더가 광고와 다른 양자화로 서빙하는지" 검증 기능은 제품 설명에 없음.</li>
+        <li>학술 연구 단계뿐: Adam Karvonen DiFR 블로그(2025-11-28)+arXiv 4편(2511.20621/2504.04715/2506.06975/2410.20247) — 전부 상용 회사·펀딩 없음.</li>
+        <li>Trustpilot: OpenRouter TrustScore <strong>1.7/5</strong>(41리뷰, 79% 1성) — 단 주된 불만은 고객지원 응답지연이지 양자화 검증 요구가 아님(신호 톤다운 필요).</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="item-detail">
+    <summary>남은 갭 (1차 조사 필요)</summary>
+    <div class="detail-body">
+      <ul>
+        <li>r/LocalLLaMA 원본 792표 스레드 — 이번 딥다이브의 WebSearch 재조사에서는 2회 0건이었으나, 최초 소싱 단계(browsermcp 직접 방문)에서 이미 원문 URL을 확보해둔 상태(아래 출처 참조) — 추가 재조사는 규칙2 대기 상태.</li>
+        <li>이 좁은 각도에 실제 지불한 사례(1차 WTP 실측) — 데스크 리서치로 원천 불가한 비가역 갭.</li>
+        <li>바텀업TAM의 ICP 규모(5,000~20,000팀)는 ⚠️가정 — OpenRouter 자체 트래픽 통계가 비공개라 화이트리스트 출처 대조 불가.</li>
+        <li>OpenRouter Auto Exacto의 향후 확장범위(독립검증까지 흡수할지) — 현재 로드맵 문서로 확인 불가, 지속 모니터링 필요.</li>
+      </ul>
+    </div>
+  </details>
+
+  <div class="src-list">
+    <span class="src-label">출처</span>
+    <a href="https://www.reddit.com/r/LocalLLaMA/comments/1nr3n2r/" target="_blank">r/LocalLLaMA 원 스레드(792표)</a> ·
+    <a href="https://adamkarvonen.github.io/machine_learning/2025/11/28/difr.html" target="_blank">Karvonen DiFR 블로그</a> ·
+    <a href="https://arxiv.org/pdf/2504.04715" target="_blank">arXiv 2504.04715</a> ·
+    <a href="https://arxiv.org/pdf/2410.20247" target="_blank">arXiv 2410.20247</a> ·
+    <a href="https://openrouter.ai/docs/guides/routing/provider-selection" target="_blank">OpenRouter Docs(self-report 필드)</a> ·
+    <a href="https://openrouter.ai/blog/announcements/auto-exacto/" target="_blank">OpenRouter Auto Exacto 발표</a> ·
+    <a href="https://news.ycombinator.com/item?id=46156999" target="_blank">HN(1점/0댓글)</a> ·
+    <a href="https://www.trustpilot.com/review/openrouter.ai" target="_blank">Trustpilot(OpenRouter)</a> ·
+    <a href="https://www.g2.com/products/openrouter/reviews" target="_blank">G2(OpenRouter 리뷰)</a> ·
+    <a href="https://www.giskard.ai/" target="_blank">giskard.ai</a> ·
+    <a href="https://subredditstats.com/r/LocalLLaMA" target="_blank">subredditstats.com(766K명)</a> ·
+    <a href="https://www.digitalocean.com/community/tutorials/model-silent-versioning-problem" target="_blank">DigitalOcean 튜토리얼</a> ·
+    <a href="https://www.kucoin.com/news/flash/openai-users-report-gpt-5-5-performance-drop-model-downgraded-silently" target="_blank">KuCoin(GPT 다운그레이드 보도)</a> ·
+    <span class="no-url">출처: TechCrunch, OpenRouter $173M 누적펀딩·$1.3B 밸류 보도, 2026-05-26 (URL 미확보)</span>
+  </div>
+</div>
+
+<div class="finalist-card">
+  <div class="finalist-top">
+    <span class="finalist-title">소형 법률사무소·1인 변호사 전용 — 자체 서버에 설치하는 AI 법률검색 + 어떤 근거로 답했는지 기록 남기는 도구</span>
+    <span class="score-badge mono">50 / 100</span>
+  </div>
+  <p>미국·영국 법원이 최근 "변호사가 클라우드 AI에 기밀문서를 올리면 법적 보호를 잃는다"고 실제로 판결해서, 자체설치형 AI가 필요해질 수밖에 없는 압박이 진짜로 있습니다. 대형 법률AI 회사들은 전부 대형 로펌만 노리고 있어 이 틈새가 비어 있습니다.</p>
+  <p class="caution">경계선 점수 — 근거는 있지만 확신하기엔 아슬아슬한 위치입니다.</p>
+
+  <table class="score-table">
+    <tr><th>항목</th><th class="num">가중치</th><th class="num">점수</th><th>근거</th></tr>
+    <tr><td>WTP</td><td class="num">25%</td><td class="num">6</td><td>소형펌 legal AI 가격대 $49~299/월이 일반적(Alexi 솔로 $299, Paxton $199/299). Paxton AI 누적 $28M·9개월간 MRR 14배 성장으로 소형펌 legal AI에 실제 자본·관심이 몰리는 중임을 확인. 단 "온프레미스+감사로그" 결합 자체에 대한 직접 관측 WTP는 없음(갭)</td></tr>
+    <tr><td>Distribution</td><td class="num">20%</td><td class="num">5</td><td>ABA GPSolo 월간 뉴스레터 도달수 20,000+명(ABA 공식 미디어파트너 마케팅자료 기준, 공식 1차 회원통계는 WebFetch 403으로 미확인). 채널은 존재하나 파편화(주 변호사협회 50개주). PLG 자가확산 약함 — 법률 메모/문서는 기밀산출물이라 비사용자에 노출되지 않음</td></tr>
+    <tr><td>경쟁공백</td><td class="num">20%</td><td class="num">7</td><td>Harvey($11B)·Legora($5.6B)는 클라우드 SaaS, Alexi($15M)·LEGALFLY(€15M+)는 온프레미스이나 명시적으로 대형펌 전용. 단 신규발견 Lean Command(펀딩 미상 소경쟁사)가 정확히 동일 니치를 이미 표방 중이라 "완전 빈 시장"에서 "무명 소경쟁사 존재"로 하향</td></tr>
+    <tr><td>1인개발적합성(구조적모트)</td><td class="num">15%</td><td class="num">8</td><td>온프레미스·경량서빙(양자화) 스킬은 클라우드 SaaS가 사업모델 구조상 못 따라오는 축. 대형펌向 온프레미스는 이미 Alexi/LEGALFLY가 커버 — "소형펌 예산에 맞는 경량 온프레미스"가 실제 좁은 틈새이고 이걸 가능케 하는 스킬이 진짜 모트</td></tr>
+    <tr><td>타이밍/MRS</td><td class="num">10%</td><td class="num">6</td><td>가중MRS ≈6.3/10(borderline~strong 경계) — ABA Opinion 512(2024-07)+최근 판례로 고객 인지도 급상승, 규제 프레임워크(EU AI Act Annex III)도 성숙. 단 법률AI 카테고리 전체의 펀딩속도는 니치 신호가 아니라 카테고리 신호일 뿐</td></tr>
+    <tr><td>페인빈도×강도</td><td class="num">10%</td><td class="num">8</td><td>빈도 높음(매 신규 매터마다 반복)×강도 매우 높음(특권상실=소송패소·징계 리스크) — Sweet Spot 사분면</td></tr>
+  </table>
+
+  <div class="final-calc">가중합 = (6×.25)+(5×.20)+(7×.20)+(8×.15)+(6×.10)+(8×.10) = 6.5/10 × 10 = 65.0/100 — 감점 −15.0(인프라복잡도: 고객마다 상이한 로컬환경 배포·패치·지원이 1인개발자에 실질적 운영부담) → 최종 50.0/100 → HOLD(50-70 밴드, 정확히 하단 경계)</div>
+
+  <details class="item-detail">
+    <summary>구체적 경쟁사·근거 자세히 보기</summary>
+    <div class="detail-body">
+      <ul>
+        <li><strong>Harvey AI</strong> — 누적 $1B+, 밸류 <strong>$11B</strong>. 클라우드 SaaS, 대형로펌 전용(25~50석 미니멈+$1,200/월/석으로 소형·솔로 배제).</li>
+        <li><strong>Legora</strong> — 누적 $816M, 밸류 <strong>$5.55B</strong>. 마찬가지로 대형/클라우드 중심.</li>
+        <li><strong>Alexi</strong> — 누적 $15M($11M Series A, 2024-06, Draper Associates/Drive Capital 리드). 클라우드 가격 $299/월(1인 솔로용)~$949/월(10인, 10메모/100논거). 온프레미스 제품 "Alexi Containers"는 2025-01-14 BusinessWire 발표에서 명시적으로 <strong>"Private, Self-Hosted AI Solution for Large Law Firms"</strong>로 포지셔닝 — 소형펌은 온프레미스 옵션에서 배제됨. 단 클라우드 티어에서는 실제 솔로 유료고객 확인(Mongillo Law, 오너 1인 운영 부티크 가사법 펌).</li>
+        <li><strong>LEGALFLY</strong> — €15M+ Series A(2024-07, Notion Capital 리드). 로펌이 아닌 대기업 사내법무팀(Lufthansa/SAP/AXA/Bosch) 전용, 로펌 고객 자체가 없음.</li>
+        <li><strong>Lean Command</strong>(신규 발견) — "Sovereign Deployment"(로펌 부지 내 완전 온프레미스, zero cloud dependency, ABA Opinion 512 대응을 마케팅 포인트로 명시). 창업자 Jason Lease(재향군인), SDVOSB, 와이오밍 소재. Crunchbase 프로필 자체가 검색에 안 잡혀 펀딩 확인 불가(부트스트랩/극소규모로 추정) — 펀딩 $10M+ 킬조건 미충족.</li>
+        <li><strong>Paxton AI</strong> — 누적 $28M($22M Series A, Unusual Ventures 리드). 9개월간 MRR 14배·활성고객 8배 성장, 솔로/single-GP 로펌에는 무료 제공(PLG 전략).</li>
+        <li><strong>법원 판례(핵심 타이밍 근거)</strong>: <em>US v. Heppner</em>(No. 25-cr-00503, SDNY, Judge Rakoff) — 구두판결 2026-02-10/서면의견 2026-02-17, 공개형 Claude로 작성한 방어전략 문서의 변호사·의뢰인 특권을 불인정. 영국 <em>R (Munir) v Secretary of State for the Home Department</em> [2026] UKUT 81 (IAC), Upper Tribunal, 판결확정 2025-11-17 — "오픈소스 AI에 기밀문서 업로드 = 특권상실" 판시.</li>
+        <li>미국 로펌 규모 통계: 총 463,590개(2025), 솔로 약 40%(185,000개), 6인 미만 75%+. 단 기술예산을 실제로 편성하는 솔로 변호사는 41%뿐(10-49인 펌 68%, 100+인 펌 90%와 대비).</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="item-detail">
+    <summary>남은 갭 (1차 조사 필요)</summary>
+    <div class="detail-body">
+      <ul>
+        <li>Lean Command 정확한 펀딩액·매출·고객수 — 웹 공개정보 부재, 직접 접촉 전에는 확인 불가.</li>
+        <li>"온프레미스+감사로그" 결합의 직접 관측 WTP — 유사 결합 판매사례 자체가 없어 데스크로 확인 불가, 랜딩페이지/컨시어지 테스트 필요(사용자가 별도 진행 예정).</li>
+        <li>주 변호사협회 리스트서브 등 다크퍼널의 실제 수요 논의 — WebSearch 구조적 한계로 확인 불가, browsermcp로 특정 포럼 직접 방문이 필요할 수 있음.</li>
+        <li>Top-down 시장규모 화이트리스트 출처 없음 — 니치가 너무 좁아 Statista/IBISWorld/Gartner급 기존 리포트가 존재하지 않음.</li>
+        <li>ABA GPSolo 공식 1차 회원수 — americanbar.org 페이지 2건 모두 WebFetch HTTP 403으로 접근 실패, 마케팅자료 수치(20,000+)로만 대체.</li>
+      </ul>
+    </div>
+  </details>
+
+  <div class="src-list">
+    <span class="src-label">출처</span>
+    <a href="https://harvardlawreview.org/blog/2026/03/united-states-v-heppner/" target="_blank">Harvard Law Review Blog(Heppner 해설)</a> ·
+    <a href="https://www.debevoisedatablog.com/2026/02/17/update-judge-rakoff-issues-written-opinion-that-ai-generated-documents-are-not-protected-by-privilege/" target="_blank">Debevoise Data Blog(서면의견)</a> ·
+    <a href="https://www.gibsondunn.com/ai-privilege-waivers-sdny-rules-against-privilege-protection-for-consumer-ai-outputs/" target="_blank">Gibson Dunn(client alert)</a> ·
+    <a href="https://www.whitecase.com/insight-alert/attorney-client-privilege-and-work-product-age-generative-ai" target="_blank">White & Case(client alert)</a> ·
+    <a href="https://www.nortonrosefulbright.com/en/inside-disputes/blog/202604-court-guidance-that-use-of-open-source-ai-waives-confidentiality-and-legal-professional" target="_blank">Norton Rose Fulbright(영국판례 해설)</a> ·
+    <a href="https://www.hsfkramer.com/notes/litigation/2026-03/upper-tribunal-observes-that-uploading-confidential-documents-into-open-source-ai-tools-waives-client-confidentiality-and-legal-privilege" target="_blank">Herbert Smith Freehills Kramer</a> ·
+    <a href="https://tribunalsdecisions.service.gov.uk/utiac/2026-ukut-00081" target="_blank">영국 Tribunal 공식 판결 DB</a> ·
+    <a href="https://www.casemine.com/judgement/uk/699b4be160cb4f502f3c9148" target="_blank">Casemine(판결문 기록)</a> ·
+    <a href="https://abamedia-events.com/aba-gp-solo-product-enews" target="_blank">ABA GPSolo 미디어킷(뉴스레터 도달 20,000+)</a> ·
+    <a href="https://abamedia-events.com/solo-small-firm-and-general-practice-division" target="_blank">ABA GPSolo 스폰서십 페이지</a> ·
+    <a href="https://artificialintelligenceact.eu/article/50/" target="_blank">EU AI Act 제50조</a> ·
+    <span class="no-url">출처: Alexi 가격티어·고객사례(alexi.com/customer-stories, $299~949/월), 2026 (URL 미확보)</span> ·
+    <span class="no-url">출처: LEGALFLY €15M+ Series A(2024-07, Notion Capital) (URL 미확보)</span> ·
+    <span class="no-url">출처: Paxton AI $28M 누적펀딩(Series A $22M, Unusual Ventures) (URL 미확보)</span> ·
+    <span class="no-url">출처: Lean Command "Sovereign Deployment" 마케팅 (leancommand.com, URL 미확보)</span> ·
+    <span class="no-url">출처: Harvey AI $11B 밸류·Legora $5.6B 밸류 보도, 2026 (URL 미확보)</span> ·
+    <span class="no-url">출처: 미국 로펌 규모 통계(ABA/Embroker, 463,590개사) (URL 미확보)</span>
+  </div>
+</div>

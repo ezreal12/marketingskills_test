@@ -1,0 +1,365 @@
+- generic [active] [ref=f775e1]:
+  - generic [ref=f775e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f775e4]
+    - generic [ref=f775e5]:
+      - main [ref=f775e6]:
+        - generic [ref=f775e8]:
+          - generic [ref=f775e10]:
+            - generic [ref=f775e11]:
+              - link "Go to Semrush home" [ref=f775e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f775e13]
+              - navigation [ref=f775e15]:
+                - link "My apps" [ref=f775e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f775e18]: My apps
+                - link "Store" [ref=f775e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f775e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f775e22]:
+              - link "Exploding Topics" [ref=f775e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f775e25]: Exploding Topics
+            - generic [ref=f775e26]:
+              - link "User manual" [ref=f775e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f775e28]:
+                  - img
+                  - generic [ref=f775e29]: User manual
+              - button "Send feedback" [ref=f775e30] [cursor=pointer]:
+                - generic [ref=f775e31]:
+                  - img
+                  - generic [ref=f775e32]: Send feedback
+              - button "Open the app settings menu" [ref=f775e33] [cursor=pointer]:
+                - img [ref=f775e35]
+          - iframe [ref=f775e38]:
+            - generic [ref=f776e81]:
+              - generic [ref=f776e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f776e83]:
+                  - link [ref=f776e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f776e85]
+                  - link "Dashboard" [ref=f776e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f776e105]
+                    - generic [ref=f776e109]: Dashboard
+                  - link "Trend Tracking" [ref=f776e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f776e112]
+                    - generic [ref=f776e120]: Trend Tracking
+                  - link "Trends Database" [ref=f776e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f776e123]
+                    - generic [ref=f776e128]: Trends Database
+                  - link "TikTok Insights BETA" [ref=f776e129] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f776e131]
+                    - generic [ref=f776e135]: TikTok Insights
+                    - generic [ref=f776e136]: BETA
+                  - link "Trend Analysis" [ref=f776e137] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f776e139]
+                    - generic [ref=f776e143]: Trend Analysis
+                  - link "Trending Startups" [ref=f776e144] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f776e146]
+                    - generic [ref=f776e149]: Trending Startups
+                  - link "Trending Products" [ref=f776e150] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f776e152]
+                    - generic [ref=f776e159]: Trending Products
+                  - link "Meta Trends" [ref=f776e160] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f776e162]
+                    - generic [ref=f776e166]: Meta Trends
+                    - img [ref=f776e167]
+                  - link "Reports Library" [ref=f776e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f776e171]
+                    - generic [ref=f776e178]: Reports Library
+                  - link "API Access" [ref=f776e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f776e181]
+                    - generic [ref=f776e185]: API Access
+              - generic [ref=f776e186]:
+                - generic [ref=f776e187]:
+                  - link "All Meta Trends" [ref=f776e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                  - generic [ref=f776e189]: /
+                  - generic [ref=f776e190]: Futuristic Home Products
+                - generic [ref=f776e191]:
+                  - text: Futuristic Home Products
+                  - generic [ref=f776e192]:
+                    - generic [ref=f776e197]:
+                      - generic [ref=f776e198]: Inner Ring
+                      - img [ref=f776e200]
+                    - generic [ref=f776e203]:
+                      - generic [ref=f776e204]: Outer Ring
+                      - img [ref=f776e206]
+                - generic [ref=f776e208]:
+                  - generic [ref=f776e209]:
+                    - generic [ref=f776e210]:
+                      - generic [ref=f776e212]: Background & Analysis
+                      - generic [ref=f776e213]:
+                        - paragraph [ref=f776e214]:
+                          - text: In 2025, the smart home market is valued at
+                          - strong [ref=f776e215]: $182 billion globally
+                          - text: ", with a projected CAGR of"
+                          - strong [ref=f776e216]: 12.3% through 2028
+                          - text: .
+                        - paragraph [ref=f776e217]:
+                          - text: Key drivers include AI-powered appliances, ambient computing, and sustainable smart tech. Products like
+                          - strong [ref=f776e218]: voice-controlled kitchen robots
+                          - text: ","
+                          - strong [ref=f776e219]: self-cleaning surfaces
+                          - text: ","
+                          - strong [ref=f776e220]: AI home assistants
+                          - text: ", and"
+                          - strong [ref=f776e221]: smart mirrors with health monitoring
+                          - text: are gaining popularity across tech-forward households.
+                        - paragraph [ref=f776e222]:
+                          - text: For example, shipments of smart refrigerators with food recognition and automated inventory tracking grew
+                          - strong [ref=f776e223]: 41% year-over-year
+                          - text: in Q2 2025. Energy-efficient innovations are also surging—
+                          - strong [ref=f776e224]: solar-integrated roofing
+                          - text: and
+                          - strong [ref=f776e225]: smart thermostats
+                          - text: are now standard in new builds across major U.S. cities.
+                        - paragraph [ref=f776e226]: Meanwhile, companies like LG, Samsung, and Dyson are heavily investing in home robotics, with autonomous cleaning and security bots leading in adoption. As consumers increasingly seek convenience and personalization, futuristic home products are transitioning from novelty to necessity.
+                      - button "Read More" [ref=f776e227] [cursor=pointer]:
+                        - generic [ref=f776e228]: Read More
+                        - img [ref=f776e230]
+                    - generic [ref=f776e233]:
+                      - generic [ref=f776e235]: Related Meta Trends
+                      - generic [ref=f776e236]:
+                        - generic [ref=f776e237]:
+                          - link "Remote Work Tech" [ref=f776e238] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/remote-work-tech
+                            - heading "Remote Work Tech" [level=4] [ref=f776e239]
+                          - link "View Trend" [ref=f776e240] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/remote-work-tech
+                            - generic [ref=f776e241]: View Trend
+                            - img [ref=f776e242]
+                        - generic [ref=f776e244]:
+                          - link "AI Protection" [ref=f776e245] [cursor=pointer]:
+                            - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/ai-protection "
+                            - heading "AI Protection" [level=4] [ref=f776e246]
+                          - link "View Trend" [ref=f776e247] [cursor=pointer]:
+                            - /url: "https://semrush.com/app/exploding-topics/pro/meta-trends/ai-protection "
+                            - generic [ref=f776e248]: View Trend
+                            - img [ref=f776e249]
+                        - generic [ref=f776e251]:
+                          - link "Beauty Supplements" [ref=f776e252] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/beauty-supplements
+                            - heading "Beauty Supplements" [level=4] [ref=f776e253]
+                          - link "View Trend" [ref=f776e254] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/beauty-supplements
+                            - generic [ref=f776e255]: View Trend
+                            - img [ref=f776e256]
+                        - generic [ref=f776e258]:
+                          - link "Compact Home Gym Gear" [ref=f776e259] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/compact-home-gym-gear
+                            - heading "Compact Home Gym Gear" [level=4] [ref=f776e260]
+                          - link "View Trend" [ref=f776e261] [cursor=pointer]:
+                            - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/compact-home-gym-gear
+                            - generic [ref=f776e262]: View Trend
+                            - img [ref=f776e263]
+                  - generic [ref=f776e267]:
+                    - img
+                    - generic [ref=f776e268]:
+                      - generic [ref=f776e269]: Futuristic Home Products
+                      - generic [ref=f776e270]:
+                        - generic [ref=f776e272] [cursor=pointer]: AI microwave
+                        - generic [ref=f776e274] [cursor=pointer]: AI planter
+                        - generic [ref=f776e276] [cursor=pointer]: AI Air Fryer
+                        - generic [ref=f776e278] [cursor=pointer]: AI dishwasher
+                        - generic [ref=f776e280] [cursor=pointer]: Ai grill
+                        - generic [ref=f776e282] [cursor=pointer]: AI Air Purifier
+                        - generic [ref=f776e284] [cursor=pointer]: Ai thermostat
+                        - generic [ref=f776e286] [cursor=pointer]: AI Robot vacuum
+                        - generic [ref=f776e288] [cursor=pointer]: Ai Mirror
+                        - generic [ref=f776e290] [cursor=pointer]: AI Oven
+                        - generic [ref=f776e292] [cursor=pointer]: Japandi furniture
+                      - generic [ref=f776e293]:
+                        - generic [ref=f776e295] [cursor=pointer]: AI Pet camera
+                        - generic [ref=f776e297] [cursor=pointer]: Smokeless Tabletop Fire Pit
+                        - generic [ref=f776e299] [cursor=pointer]: Ai doorbell
+                        - generic [ref=f776e301] [cursor=pointer]: Smart Milk Frother
+                        - generic [ref=f776e303] [cursor=pointer]: Skylight Calendar
+                        - generic [ref=f776e305] [cursor=pointer]: Portable cold plunge
+                        - generic [ref=f776e307] [cursor=pointer]: Electric body scrubber
+                        - generic [ref=f776e309] [cursor=pointer]: AI Bird Feeder
+                        - generic [ref=f776e311] [cursor=pointer]: Connected air fryer
+              - contentinfo [ref=f776e312]:
+                - paragraph [ref=f776e313]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f775e39]:
+          - list "유용한 링크" [ref=f775e41]:
+            - listitem [ref=f775e42]:
+              - link "쿠키 설정" [ref=f775e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f775e44]:
+              - link "법률 정보" [ref=f775e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f775e46]:
+              - link "문의하기" [ref=f775e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f775e48] [cursor=pointer]
+        - contentinfo [ref=f775e53]:
+          - generic [ref=f775e54]:
+            - generic [ref=f775e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f775e56]
+              - paragraph [ref=f775e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f775e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f775e59]:
+              - generic [ref=f775e60]:
+                - paragraph [ref=f775e61]: Semrush
+                - list [ref=f775e62]:
+                  - listitem [ref=f775e63]:
+                    - link "Semrush One" [ref=f775e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f775e65]:
+                    - link "기능" [ref=f775e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f775e67]:
+                    - link "가격" [ref=f775e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f775e69]:
+                    - link "Semrush 비교" [ref=f775e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f775e71]:
+                    - link "성공사례" [ref=f775e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f775e73]:
+                    - link "통계 자료 및 수치" [ref=f775e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f775e75]:
+                    - link "제휴 프로그램" [ref=f775e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f775e77]:
+                - paragraph [ref=f775e78]: 추가 도구
+                - list [ref=f775e79]:
+                  - listitem [ref=f775e80]:
+                    - link "엔터프라이즈 SEO" [ref=f775e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f775e82]:
+                    - link "엔터프라이즈 AIO" [ref=f775e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f775e84]:
+                    - link "엔터프라이즈 SI" [ref=f775e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f775e86]:
+                    - link "Insights24" [ref=f775e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f775e88]:
+                    - link "Mfour" [ref=f775e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f775e90]:
+                    - link "App Center" [ref=f775e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f775e92]:
+                    - link "상위 웹사이트" [ref=f775e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f775e94]:
+                    - link "무료 도구" [ref=f775e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f775e96]:
+                    - link "Sensor" [ref=f775e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f775e98]:
+                - paragraph [ref=f775e99]: 회사
+                - list [ref=f775e100]:
+                  - listitem [ref=f775e101]:
+                    - link "회사 정보" [ref=f775e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f775e103]:
+                    - link "뉴스" [ref=f775e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f775e105]:
+                    - link "지원 가능 직무" [ref=f775e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f775e107]:
+                    - link "파트너" [ref=f775e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f775e109]:
+                    - link "Semrush Select" [ref=f775e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f775e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f775e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f775e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f775e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f775e115]:
+                    - link "문의하기" [ref=f775e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f775e117]:
+                - generic [ref=f775e118]:
+                  - paragraph [ref=f775e119]: 지원
+                  - list [ref=f775e120]:
+                    - listitem [ref=f775e121]:
+                      - link "지식 베이스" [ref=f775e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f775e123]:
+                      - link "아카데미" [ref=f775e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f775e125]:
+                      - link "Semrush API" [ref=f775e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f775e127]:
+                  - paragraph [ref=f775e128]: 업계 뉴스
+                  - list [ref=f775e129]:
+                    - listitem [ref=f775e130]:
+                      - link "Semrush 블로그" [ref=f775e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f775e132]:
+                      - link "웨비나" [ref=f775e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f775e134]:
+                      - link "앰배서더 프로그램" [ref=f775e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f775e136]:
+              - list [ref=f775e137]:
+                - listitem [ref=f775e138]:
+                  - link "Semrush linkedin" [ref=f775e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f775e140]:
+                  - link "Semrush instagram" [ref=f775e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f775e142]:
+                  - link "Semrush tiktok" [ref=f775e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f775e144]:
+                  - link "Semrush youtube" [ref=f775e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f775e146]:
+                  - link "Semrush facebook" [ref=f775e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f775e148]:
+                  - link "Semrush twitter" [ref=f775e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f775e150]:
+                - link "Adobe" [ref=f775e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f775e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f775e154]:
+              - listitem [ref=f775e155]:
+                - link "개인정보처리방침" [ref=f775e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f775e157]:
+                - link "서비스 약관" [ref=f775e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f775e159]:
+                - link "쿠키 설정" [ref=f775e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f775e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f775e164]:
+    
+  - button "Open Intercom Messenger" [ref=f775e165] [cursor=pointer]:
+    - img [ref=f775e167]
+    - generic:
+      - img

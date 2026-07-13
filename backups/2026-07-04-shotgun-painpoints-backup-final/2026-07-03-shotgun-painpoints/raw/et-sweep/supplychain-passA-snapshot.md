@@ -1,0 +1,813 @@
+- generic [active] [ref=f313e1]:
+  - generic [ref=f313e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f313e4]
+    - generic [ref=f313e5]:
+      - main [ref=f313e6]:
+        - generic [ref=f313e8]:
+          - generic [ref=f313e10]:
+            - generic [ref=f313e11]:
+              - link "Go to Semrush home" [ref=f313e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f313e13]
+              - navigation [ref=f313e15]:
+                - link "My apps" [ref=f313e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f313e18]: My apps
+                - link "Store" [ref=f313e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f313e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f313e22]:
+              - link "Exploding Topics" [ref=f313e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f313e25]: Exploding Topics
+            - generic [ref=f313e26]:
+              - link "User manual" [ref=f313e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f313e28]:
+                  - img
+                  - generic [ref=f313e29]: User manual
+              - button "Send feedback" [ref=f313e30] [cursor=pointer]:
+                - generic [ref=f313e31]:
+                  - img
+                  - generic [ref=f313e32]: Send feedback
+              - button "Open the app settings menu" [ref=f313e33] [cursor=pointer]:
+                - img [ref=f313e35]
+          - iframe [ref=f313e38]:
+            - generic [ref=f314e81]:
+              - generic [ref=f314e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f314e83]:
+                  - link [ref=f314e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f314e85]
+                  - link "Dashboard" [ref=f314e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f314e105]
+                    - generic [ref=f314e109]: Dashboard
+                  - link "Trend Tracking" [ref=f314e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f314e112]
+                    - generic [ref=f314e120]: Trend Tracking
+                  - link "Trends Database" [ref=f314e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f314e123]
+                    - generic [ref=f314e128]: Trends Database
+                    - img [ref=f314e129]
+                  - link "TikTok Insights BETA" [ref=f314e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f314e133]
+                    - generic [ref=f314e137]: TikTok Insights
+                    - generic [ref=f314e138]: BETA
+                  - link "Trend Analysis" [ref=f314e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f314e141]
+                    - generic [ref=f314e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f314e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f314e148]
+                    - generic [ref=f314e151]: Trending Startups
+                  - link "Trending Products" [ref=f314e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f314e154]
+                    - generic [ref=f314e161]: Trending Products
+                  - link "Meta Trends" [ref=f314e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f314e164]
+                    - generic [ref=f314e168]: Meta Trends
+                  - link "Reports Library" [ref=f314e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f314e171]
+                    - generic [ref=f314e178]: Reports Library
+                  - link "API Access" [ref=f314e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f314e181]
+                    - generic [ref=f314e185]: API Access
+              - generic [ref=f314e186]:
+                - generic [ref=f314e187]:
+                  - link "Database" [ref=f314e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f314e189]: /
+                  - generic [ref=f314e190]: Supply Chain & Logistics
+                - generic [ref=f314e191]:
+                  - generic [ref=f314e192]: Supply Chain & Logistics Topics
+                  - button "Export Trend Data to CSV" [ref=f314e194] [cursor=pointer]:
+                    - img [ref=f314e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f314e199]:
+                  - generic [ref=f314e200]:
+                    - generic [ref=f314e201]: Sort By
+                    - generic [ref=f314e206] [cursor=pointer]:
+                      - generic [ref=f314e207]: Growth
+                      - img [ref=f314e208]
+                  - generic [ref=f314e210]:
+                    - generic [ref=f314e211]: Timeframe
+                    - generic [ref=f314e216] [cursor=pointer]:
+                      - generic [ref=f314e217]: 5 years
+                      - img [ref=f314e218]
+                  - generic [ref=f314e220]:
+                    - generic [ref=f314e221]: Growth
+                    - generic [ref=f314e226] [cursor=pointer]:
+                      - generic [ref=f314e227]: exploding
+                      - img [ref=f314e228]
+                  - generic [ref=f314e230]:
+                    - generic [ref=f314e231]: Type
+                    - generic [ref=f314e236] [cursor=pointer]:
+                      - generic [ref=f314e237]: brands
+                      - img [ref=f314e238]
+                  - generic [ref=f314e240]:
+                    - generic [ref=f314e241]: Volatility
+                    - generic [ref=f314e246] [cursor=pointer]:
+                      - generic [ref=f314e247]: Volatile + Stable
+                      - img [ref=f314e248]
+                - generic [ref=f314e251]:
+                  - link "Grubtech 1.9K Volume +9800% Growth A company that focuses on streamlining restaurant operations within the food service industry. It provides a dashboard for managing orders, payments, and operations, integrating with various sales channels, POS systems, and third-party applications, which differentiates it from competitors by offering a comprehensive solution for operational efficiency. The primary target demographic includes restaurant owners and managers seeking to optimize their operational workflows and enhance customer service. Track Topic" [ref=f314e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grubtech
+                    - link "Grubtech 1.9K Volume +9800% Growth A company that focuses on streamlining restaurant operations within the food service industry. It provides a dashboard for managing orders, payments, and operations, integrating with various sales channels, POS systems, and third-party applications, which differentiates it from competitors by offering a comprehensive solution for operational efficiency. The primary target demographic includes restaurant owners and managers seeking to optimize their operational workflows and enhance customer service. Track Topic" [ref=f314e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grubtech
+                      - generic [ref=f314e255]:
+                        - generic [ref=f314e256]:
+                          - generic [ref=f314e258]: Grubtech
+                          - generic [ref=f314e261]:
+                            - generic [ref=f314e262]:
+                              - generic [ref=f314e263]: 1.9K
+                              - generic [ref=f314e264]: Volume
+                            - generic [ref=f314e265]:
+                              - generic [ref=f314e266]: +9800%
+                              - generic [ref=f314e267]: Growth
+                        - generic [ref=f314e271]:
+                          - generic [ref=f314e272]: A company that focuses on streamlining restaurant operations within the food service industry. It provides a dashboard for managing orders, payments, and operations, integrating with various sales channels, POS systems, and third-party applications, which differentiates it from competitors by offering a comprehensive solution for operational efficiency. The primary target demographic includes restaurant owners and managers seeking to optimize their operational workflows and enhance customer service.
+                          - generic [ref=f314e276]: Track Topic
+                  - link "GoodVision 2.9K Volume +7900% Growth Software company located in Prague, Czechia, specializing in combining AI and big data analytics to create intelligent solutions for adaptive traffic control and urban planning. GoodVision differentiates itself by offering advanced analytics and real-time data processing to optimize traffic flow and improve urban infrastructure planning. The primary target demographic includes city planners, traffic management authorities, and urban developers seeking innovative solutions for efficient traffic and urban management. Track Topic" [ref=f314e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/goodvision
+                    - link "GoodVision 2.9K Volume +7900% Growth Software company located in Prague, Czechia, specializing in combining AI and big data analytics to create intelligent solutions for adaptive traffic control and urban planning. GoodVision differentiates itself by offering advanced analytics and real-time data processing to optimize traffic flow and improve urban infrastructure planning. The primary target demographic includes city planners, traffic management authorities, and urban developers seeking innovative solutions for efficient traffic and urban management. Track Topic" [ref=f314e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/goodvision
+                      - generic [ref=f314e280]:
+                        - generic [ref=f314e281]:
+                          - generic [ref=f314e283]: GoodVision
+                          - generic [ref=f314e286]:
+                            - generic [ref=f314e287]:
+                              - generic [ref=f314e288]: 2.9K
+                              - generic [ref=f314e289]: Volume
+                            - generic [ref=f314e290]:
+                              - generic [ref=f314e291]: +7900%
+                              - generic [ref=f314e292]: Growth
+                        - generic [ref=f314e296]:
+                          - generic [ref=f314e297]: Software company located in Prague, Czechia, specializing in combining AI and big data analytics to create intelligent solutions for adaptive traffic control and urban planning. GoodVision differentiates itself by offering advanced analytics and real-time data processing to optimize traffic flow and improve urban infrastructure planning. The primary target demographic includes city planners, traffic management authorities, and urban developers seeking innovative solutions for efficient traffic and urban management.
+                          - generic [ref=f314e301]: Track Topic
+                  - link "Air Premia 90.5K Volume +7300% Growth South Korean airline that focuses on both international and domestic services, with a particular emphasis on long-haul routes. Air Premia differentiates itself by offering a hybrid service model that combines low-cost carrier pricing with full-service amenities, aiming to provide a comfortable and affordable travel experience. The airline primarily targets budget-conscious travelers and business passengers seeking cost-effective yet comfortable long-haul flight options. Track Topic" [ref=f314e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/air-premia
+                    - link "Air Premia 90.5K Volume +7300% Growth South Korean airline that focuses on both international and domestic services, with a particular emphasis on long-haul routes. Air Premia differentiates itself by offering a hybrid service model that combines low-cost carrier pricing with full-service amenities, aiming to provide a comfortable and affordable travel experience. The airline primarily targets budget-conscious travelers and business passengers seeking cost-effective yet comfortable long-haul flight options. Track Topic" [ref=f314e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/air-premia
+                      - generic [ref=f314e305]:
+                        - generic [ref=f314e306]:
+                          - generic [ref=f314e308]: Air Premia
+                          - generic [ref=f314e311]:
+                            - generic [ref=f314e312]:
+                              - generic [ref=f314e313]: 90.5K
+                              - generic [ref=f314e314]: Volume
+                            - generic [ref=f314e315]:
+                              - generic [ref=f314e316]: +7300%
+                              - generic [ref=f314e317]: Growth
+                        - generic [ref=f314e321]:
+                          - generic [ref=f314e322]: South Korean airline that focuses on both international and domestic services, with a particular emphasis on long-haul routes. Air Premia differentiates itself by offering a hybrid service model that combines low-cost carrier pricing with full-service amenities, aiming to provide a comfortable and affordable travel experience. The airline primarily targets budget-conscious travelers and business passengers seeking cost-effective yet comfortable long-haul flight options.
+                          - generic [ref=f314e326]: Track Topic
+                  - link "Spendflo 2.4K Volume +5000% Growth Spendflo is a company that assists fast-growing businesses in procuring, managing, and saving on their SaaS (Software as a Service) expenditures. It differentiates itself by offering a guaranteed return on investment (ROI) and aims to empower modern finance leaders by reinventing the way businesses buy and manage SaaS. Spendflo primarily targets finance leaders and businesses looking to optimize their SaaS spending and improve financial efficiency. Track Topic" [ref=f314e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/spendflo
+                    - link "Spendflo 2.4K Volume +5000% Growth Spendflo is a company that assists fast-growing businesses in procuring, managing, and saving on their SaaS (Software as a Service) expenditures. It differentiates itself by offering a guaranteed return on investment (ROI) and aims to empower modern finance leaders by reinventing the way businesses buy and manage SaaS. Spendflo primarily targets finance leaders and businesses looking to optimize their SaaS spending and improve financial efficiency. Track Topic" [ref=f314e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/spendflo
+                      - generic [ref=f314e330]:
+                        - generic [ref=f314e331]:
+                          - generic [ref=f314e333]: Spendflo
+                          - generic [ref=f314e336]:
+                            - generic [ref=f314e337]:
+                              - generic [ref=f314e338]: 2.4K
+                              - generic [ref=f314e339]: Volume
+                            - generic [ref=f314e340]:
+                              - generic [ref=f314e341]: +5000%
+                              - generic [ref=f314e342]: Growth
+                        - generic [ref=f314e346]:
+                          - generic [ref=f314e347]: Spendflo is a company that assists fast-growing businesses in procuring, managing, and saving on their SaaS (Software as a Service) expenditures. It differentiates itself by offering a guaranteed return on investment (ROI) and aims to empower modern finance leaders by reinventing the way businesses buy and manage SaaS. Spendflo primarily targets finance leaders and businesses looking to optimize their SaaS spending and improve financial efficiency.
+                          - generic [ref=f314e351]: Track Topic
+                  - link "Yunzii 27.1K Volume +3000% Growth A company founded in 2018 by keyboard enthusiasts with professional experience in industrial design and keyboards. Specializing in mechanical keyboards, Yunzii offers a variety of products including wireless, hot-swappable, and RGB gaming keyboards, with popular models like the YUNZII X75 PRO, YUNZII YZ87, and YUNZII X71. Their products are targeted at gamers, tech enthusiasts, and professionals seeking high-quality, customizable keyboard options. Track Topic" [ref=f314e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/yunzii
+                    - link "Yunzii 27.1K Volume +3000% Growth A company founded in 2018 by keyboard enthusiasts with professional experience in industrial design and keyboards. Specializing in mechanical keyboards, Yunzii offers a variety of products including wireless, hot-swappable, and RGB gaming keyboards, with popular models like the YUNZII X75 PRO, YUNZII YZ87, and YUNZII X71. Their products are targeted at gamers, tech enthusiasts, and professionals seeking high-quality, customizable keyboard options. Track Topic" [ref=f314e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/yunzii
+                      - generic [ref=f314e355]:
+                        - generic [ref=f314e356]:
+                          - generic [ref=f314e358]: Yunzii
+                          - generic [ref=f314e361]:
+                            - generic [ref=f314e362]:
+                              - generic [ref=f314e363]: 27.1K
+                              - generic [ref=f314e364]: Volume
+                            - generic [ref=f314e365]:
+                              - generic [ref=f314e366]: +3000%
+                              - generic [ref=f314e367]: Growth
+                        - generic [ref=f314e371]:
+                          - generic [ref=f314e372]: A company founded in 2018 by keyboard enthusiasts with professional experience in industrial design and keyboards. Specializing in mechanical keyboards, Yunzii offers a variety of products including wireless, hot-swappable, and RGB gaming keyboards, with popular models like the YUNZII X75 PRO, YUNZII YZ87, and YUNZII X71. Their products are targeted at gamers, tech enthusiasts, and professionals seeking high-quality, customizable keyboard options.
+                          - generic [ref=f314e376]: Track Topic
+                  - link "Agility robotics 14.8K Volume +2500% Growth A company specializing in the development of bipedal robots designed to assist in tasks such as package delivery and warehouse logistics. Agility Robotics differentiates itself by creating robots like 'Digit' that are capable of working alongside humans in diverse environments, enhancing operational efficiency and flexibility. The company's innovations primarily benefit industries seeking automation solutions for logistics and delivery tasks, including e-commerce and warehousing sectors. Track Topic" [ref=f314e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/agility-robotics
+                    - link "Agility robotics 14.8K Volume +2500% Growth A company specializing in the development of bipedal robots designed to assist in tasks such as package delivery and warehouse logistics. Agility Robotics differentiates itself by creating robots like 'Digit' that are capable of working alongside humans in diverse environments, enhancing operational efficiency and flexibility. The company's innovations primarily benefit industries seeking automation solutions for logistics and delivery tasks, including e-commerce and warehousing sectors. Track Topic" [ref=f314e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/agility-robotics
+                      - generic [ref=f314e380]:
+                        - generic [ref=f314e381]:
+                          - generic [ref=f314e383]: Agility robotics
+                          - generic [ref=f314e386]:
+                            - generic [ref=f314e387]:
+                              - generic [ref=f314e388]: 14.8K
+                              - generic [ref=f314e389]: Volume
+                            - generic [ref=f314e390]:
+                              - generic [ref=f314e391]: +2500%
+                              - generic [ref=f314e392]: Growth
+                        - generic [ref=f314e396]:
+                          - generic [ref=f314e397]: A company specializing in the development of bipedal robots designed to assist in tasks such as package delivery and warehouse logistics. Agility Robotics differentiates itself by creating robots like 'Digit' that are capable of working alongside humans in diverse environments, enhancing operational efficiency and flexibility. The company's innovations primarily benefit industries seeking automation solutions for logistics and delivery tasks, including e-commerce and warehousing sectors.
+                          - generic [ref=f314e401]: Track Topic
+                  - link "Bounce storage 3.6K Volume +1933% Growth Luggage storage service providing 24/7 storage solutions at various locations globally, accessible through a mobile app. Bounce differentiates itself by offering a convenient and secure way to store luggage, allowing users to book and manage storage easily via their app. This service is particularly beneficial for travelers and tourists who need temporary storage for their belongings while exploring a city or waiting for accommodations. Track Topic" [ref=f314e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bounce-storage
+                    - link "Bounce storage 3.6K Volume +1933% Growth Luggage storage service providing 24/7 storage solutions at various locations globally, accessible through a mobile app. Bounce differentiates itself by offering a convenient and secure way to store luggage, allowing users to book and manage storage easily via their app. This service is particularly beneficial for travelers and tourists who need temporary storage for their belongings while exploring a city or waiting for accommodations. Track Topic" [ref=f314e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bounce-storage
+                      - generic [ref=f314e405]:
+                        - generic [ref=f314e406]:
+                          - generic [ref=f314e408]: Bounce storage
+                          - generic [ref=f314e411]:
+                            - generic [ref=f314e412]:
+                              - generic [ref=f314e413]: 3.6K
+                              - generic [ref=f314e414]: Volume
+                            - generic [ref=f314e415]:
+                              - generic [ref=f314e416]: +1933%
+                              - generic [ref=f314e417]: Growth
+                        - generic [ref=f314e421]:
+                          - generic [ref=f314e422]: Luggage storage service providing 24/7 storage solutions at various locations globally, accessible through a mobile app. Bounce differentiates itself by offering a convenient and secure way to store luggage, allowing users to book and manage storage easily via their app. This service is particularly beneficial for travelers and tourists who need temporary storage for their belongings while exploring a city or waiting for accommodations.
+                          - generic [ref=f314e426]: Track Topic
+                  - link "Seller amp 14.8K Volume +1933% Growth Tool designed to assist users in sourcing products to sell on Amazon by providing key indicators for profitable sourcing. Seller Amp offers features such as profit calculations, sales estimations, and competitor analysis, which help users make informed decisions about product selection. This tool is primarily targeted at Amazon sellers looking to optimize their product sourcing strategies and increase profitability. Track Topic" [ref=f314e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/seller-amp
+                    - link "Seller amp 14.8K Volume +1933% Growth Tool designed to assist users in sourcing products to sell on Amazon by providing key indicators for profitable sourcing. Seller Amp offers features such as profit calculations, sales estimations, and competitor analysis, which help users make informed decisions about product selection. This tool is primarily targeted at Amazon sellers looking to optimize their product sourcing strategies and increase profitability. Track Topic" [ref=f314e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/seller-amp
+                      - generic [ref=f314e430]:
+                        - generic [ref=f314e431]:
+                          - generic [ref=f314e433]: Seller amp
+                          - generic [ref=f314e436]:
+                            - generic [ref=f314e437]:
+                              - generic [ref=f314e438]: 14.8K
+                              - generic [ref=f314e439]: Volume
+                            - generic [ref=f314e440]:
+                              - generic [ref=f314e441]: +1933%
+                              - generic [ref=f314e442]: Growth
+                        - generic [ref=f314e446]:
+                          - generic [ref=f314e447]: Tool designed to assist users in sourcing products to sell on Amazon by providing key indicators for profitable sourcing. Seller Amp offers features such as profit calculations, sales estimations, and competitor analysis, which help users make informed decisions about product selection. This tool is primarily targeted at Amazon sellers looking to optimize their product sourcing strategies and increase profitability.
+                          - generic [ref=f314e451]: Track Topic
+                  - link "Planet labs 74K Volume +1800% Growth A company that operates a fleet of small satellites to capture images of the Earth for applications such as environmental monitoring, agriculture, and disaster response. Founded in 2010 by former NASA scientists, it aims to provide frequent and detailed Earth imagery, distinguishing itself with its ability to offer daily global coverage. The primary beneficiaries of Planet Labs' services include environmental researchers, agricultural businesses, and organizations involved in disaster management and response. Track Topic" [ref=f314e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/planet-labs
+                    - link "Planet labs 74K Volume +1800% Growth A company that operates a fleet of small satellites to capture images of the Earth for applications such as environmental monitoring, agriculture, and disaster response. Founded in 2010 by former NASA scientists, it aims to provide frequent and detailed Earth imagery, distinguishing itself with its ability to offer daily global coverage. The primary beneficiaries of Planet Labs' services include environmental researchers, agricultural businesses, and organizations involved in disaster management and response. Track Topic" [ref=f314e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/planet-labs
+                      - generic [ref=f314e455]:
+                        - generic [ref=f314e456]:
+                          - generic [ref=f314e458]: Planet labs
+                          - generic [ref=f314e461]:
+                            - generic [ref=f314e462]:
+                              - generic [ref=f314e463]: 74K
+                              - generic [ref=f314e464]: Volume
+                            - generic [ref=f314e465]:
+                              - generic [ref=f314e466]: +1800%
+                              - generic [ref=f314e467]: Growth
+                        - generic [ref=f314e471]:
+                          - generic [ref=f314e472]: A company that operates a fleet of small satellites to capture images of the Earth for applications such as environmental monitoring, agriculture, and disaster response. Founded in 2010 by former NASA scientists, it aims to provide frequent and detailed Earth imagery, distinguishing itself with its ability to offer daily global coverage. The primary beneficiaries of Planet Labs' services include environmental researchers, agricultural businesses, and organizations involved in disaster management and response.
+                          - generic [ref=f314e476]: Track Topic
+                  - link "Thermalright 60.5K Volume +1767% Growth Taiwan-based electronics company established in 2001, specializing in producing cooling products such as heat sinks and other components designed for cooling desktop computers. Known for their high-performance cooling solutions, Thermalright products are popular among computer enthusiasts and are often used in high-end systems due to their efficiency and reliability. The primary target demographic includes gamers, overclockers, and professionals seeking advanced cooling solutions for their desktop computers. Track Topic" [ref=f314e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/thermalright
+                    - link "Thermalright 60.5K Volume +1767% Growth Taiwan-based electronics company established in 2001, specializing in producing cooling products such as heat sinks and other components designed for cooling desktop computers. Known for their high-performance cooling solutions, Thermalright products are popular among computer enthusiasts and are often used in high-end systems due to their efficiency and reliability. The primary target demographic includes gamers, overclockers, and professionals seeking advanced cooling solutions for their desktop computers. Track Topic" [ref=f314e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/thermalright
+                      - generic [ref=f314e480]:
+                        - generic [ref=f314e481]:
+                          - generic [ref=f314e483]: Thermalright
+                          - generic [ref=f314e486]:
+                            - generic [ref=f314e487]:
+                              - generic [ref=f314e488]: 60.5K
+                              - generic [ref=f314e489]: Volume
+                            - generic [ref=f314e490]:
+                              - generic [ref=f314e491]: +1767%
+                              - generic [ref=f314e492]: Growth
+                        - generic [ref=f314e496]:
+                          - generic [ref=f314e497]: Taiwan-based electronics company established in 2001, specializing in producing cooling products such as heat sinks and other components designed for cooling desktop computers. Known for their high-performance cooling solutions, Thermalright products are popular among computer enthusiasts and are often used in high-end systems due to their efficiency and reliability. The primary target demographic includes gamers, overclockers, and professionals seeking advanced cooling solutions for their desktop computers.
+                          - generic [ref=f314e501]: Track Topic
+                  - link "Tdengine 1.9K Volume +1733% Growth Open-source, cloud-native time-series database designed for the Internet of Things (IoT), Connected Cars, and Industrial IoT. It is optimized for handling large volumes of time-series data, providing high performance, scalability, and efficient data storage, and supports various data ingestion methods, real-time data processing, and features like data compression, caching, and clustering. TDengine is particularly beneficial for developers and organizations working with large-scale IoT applications and industrial data management. Track Topic" [ref=f314e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tdengine
+                    - link "Tdengine 1.9K Volume +1733% Growth Open-source, cloud-native time-series database designed for the Internet of Things (IoT), Connected Cars, and Industrial IoT. It is optimized for handling large volumes of time-series data, providing high performance, scalability, and efficient data storage, and supports various data ingestion methods, real-time data processing, and features like data compression, caching, and clustering. TDengine is particularly beneficial for developers and organizations working with large-scale IoT applications and industrial data management. Track Topic" [ref=f314e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tdengine
+                      - generic [ref=f314e505]:
+                        - generic [ref=f314e506]:
+                          - generic [ref=f314e508]: Tdengine
+                          - generic [ref=f314e511]:
+                            - generic [ref=f314e512]:
+                              - generic [ref=f314e513]: 1.9K
+                              - generic [ref=f314e514]: Volume
+                            - generic [ref=f314e515]:
+                              - generic [ref=f314e516]: +1733%
+                              - generic [ref=f314e517]: Growth
+                        - generic [ref=f314e521]:
+                          - generic [ref=f314e522]: Open-source, cloud-native time-series database designed for the Internet of Things (IoT), Connected Cars, and Industrial IoT. It is optimized for handling large volumes of time-series data, providing high performance, scalability, and efficient data storage, and supports various data ingestion methods, real-time data processing, and features like data compression, caching, and clustering. TDengine is particularly beneficial for developers and organizations working with large-scale IoT applications and industrial data management.
+                          - generic [ref=f314e526]: Track Topic
+                  - link "lilygo 49.5K Volume +1675% Growth Company specializing in electronic modules and development boards, particularly for IoT projects. It offers a range of products including ESP32-based boards, e-paper displays, and other components popular among hobbyists and developers, differentiating itself with a focus on versatile and affordable solutions. The primary target demographic includes electronics enthusiasts, hobbyists, and developers working on IoT and embedded systems projects. Track Topic" [ref=f314e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/lilygo
+                    - link "lilygo 49.5K Volume +1675% Growth Company specializing in electronic modules and development boards, particularly for IoT projects. It offers a range of products including ESP32-based boards, e-paper displays, and other components popular among hobbyists and developers, differentiating itself with a focus on versatile and affordable solutions. The primary target demographic includes electronics enthusiasts, hobbyists, and developers working on IoT and embedded systems projects. Track Topic" [ref=f314e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/lilygo
+                      - generic [ref=f314e530]:
+                        - generic [ref=f314e531]:
+                          - generic [ref=f314e533]: lilygo
+                          - generic [ref=f314e536]:
+                            - generic [ref=f314e537]:
+                              - generic [ref=f314e538]: 49.5K
+                              - generic [ref=f314e539]: Volume
+                            - generic [ref=f314e540]:
+                              - generic [ref=f314e541]: +1675%
+                              - generic [ref=f314e542]: Growth
+                        - generic [ref=f314e546]:
+                          - generic [ref=f314e547]: Company specializing in electronic modules and development boards, particularly for IoT projects. It offers a range of products including ESP32-based boards, e-paper displays, and other components popular among hobbyists and developers, differentiating itself with a focus on versatile and affordable solutions. The primary target demographic includes electronics enthusiasts, hobbyists, and developers working on IoT and embedded systems projects.
+                          - generic [ref=f314e551]: Track Topic
+                  - link "Nivoda 18.1K Volume +1525% Growth Company focused on addressing inefficiencies in diamond trading by streamlining the sourcing process. Nivoda differentiates itself by helping businesses increase sales and margins while removing the operational burden of sourcing diamonds, regardless of the business's size or location. The primary target demographic includes jewelry retailers and diamond traders seeking to optimize their supply chain and improve profitability. Track Topic" [ref=f314e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/nivoda
+                    - link "Nivoda 18.1K Volume +1525% Growth Company focused on addressing inefficiencies in diamond trading by streamlining the sourcing process. Nivoda differentiates itself by helping businesses increase sales and margins while removing the operational burden of sourcing diamonds, regardless of the business's size or location. The primary target demographic includes jewelry retailers and diamond traders seeking to optimize their supply chain and improve profitability. Track Topic" [ref=f314e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/nivoda
+                      - generic [ref=f314e555]:
+                        - generic [ref=f314e556]:
+                          - generic [ref=f314e558]: Nivoda
+                          - generic [ref=f314e561]:
+                            - generic [ref=f314e562]:
+                              - generic [ref=f314e563]: 18.1K
+                              - generic [ref=f314e564]: Volume
+                            - generic [ref=f314e565]:
+                              - generic [ref=f314e566]: +1525%
+                              - generic [ref=f314e567]: Growth
+                        - generic [ref=f314e571]:
+                          - generic [ref=f314e572]: Company focused on addressing inefficiencies in diamond trading by streamlining the sourcing process. Nivoda differentiates itself by helping businesses increase sales and margins while removing the operational burden of sourcing diamonds, regardless of the business's size or location. The primary target demographic includes jewelry retailers and diamond traders seeking to optimize their supply chain and improve profitability.
+                          - generic [ref=f314e576]: Track Topic
+                  - link "sipeed 2.9K Volume +1475% Growth Company specializing in AI modules, AIoT modeling platforms, face recognition terminals, and AI open-source hardware. Sipeed provides one-stop customization services for hardware, software, cloud platforms, and mass production, enabling customers to develop their products quickly, economically, and reliably. The company's offerings are particularly beneficial for developers and businesses looking to integrate advanced AI and IoT technologies into their products. Track Topic" [ref=f314e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sipeed
+                    - link "sipeed 2.9K Volume +1475% Growth Company specializing in AI modules, AIoT modeling platforms, face recognition terminals, and AI open-source hardware. Sipeed provides one-stop customization services for hardware, software, cloud platforms, and mass production, enabling customers to develop their products quickly, economically, and reliably. The company's offerings are particularly beneficial for developers and businesses looking to integrate advanced AI and IoT technologies into their products. Track Topic" [ref=f314e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sipeed
+                      - generic [ref=f314e580]:
+                        - generic [ref=f314e581]:
+                          - generic [ref=f314e583]: sipeed
+                          - generic [ref=f314e586]:
+                            - generic [ref=f314e587]:
+                              - generic [ref=f314e588]: 2.9K
+                              - generic [ref=f314e589]: Volume
+                            - generic [ref=f314e590]:
+                              - generic [ref=f314e591]: +1475%
+                              - generic [ref=f314e592]: Growth
+                        - generic [ref=f314e596]:
+                          - generic [ref=f314e597]: Company specializing in AI modules, AIoT modeling platforms, face recognition terminals, and AI open-source hardware. Sipeed provides one-stop customization services for hardware, software, cloud platforms, and mass production, enabling customers to develop their products quickly, economically, and reliably. The company's offerings are particularly beneficial for developers and businesses looking to integrate advanced AI and IoT technologies into their products.
+                          - generic [ref=f314e601]: Track Topic
+                  - link "Packing pro 1.6K Volume +1400% Growth Mobile application designed to help users create and manage packing lists for trips. It allows for the creation of multi-person lists, setting alarms for last-minute additions, and adding weight to each item to help avoid overweight luggage fees, differentiating it from other packing apps. Packing Pro is ideal for family vacations, couple trips, and individuals who want to ensure they pack efficiently and avoid extra luggage fees. Track Topic" [ref=f314e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/packing-pro
+                    - link "Packing pro 1.6K Volume +1400% Growth Mobile application designed to help users create and manage packing lists for trips. It allows for the creation of multi-person lists, setting alarms for last-minute additions, and adding weight to each item to help avoid overweight luggage fees, differentiating it from other packing apps. Packing Pro is ideal for family vacations, couple trips, and individuals who want to ensure they pack efficiently and avoid extra luggage fees. Track Topic" [ref=f314e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/packing-pro
+                      - generic [ref=f314e605]:
+                        - generic [ref=f314e606]:
+                          - generic [ref=f314e608]: Packing pro
+                          - generic [ref=f314e611]:
+                            - generic [ref=f314e612]:
+                              - generic [ref=f314e613]: 1.6K
+                              - generic [ref=f314e614]: Volume
+                            - generic [ref=f314e615]:
+                              - generic [ref=f314e616]: +1400%
+                              - generic [ref=f314e617]: Growth
+                        - generic [ref=f314e621]:
+                          - generic [ref=f314e622]: Mobile application designed to help users create and manage packing lists for trips. It allows for the creation of multi-person lists, setting alarms for last-minute additions, and adding weight to each item to help avoid overweight luggage fees, differentiating it from other packing apps. Packing Pro is ideal for family vacations, couple trips, and individuals who want to ensure they pack efficiently and avoid extra luggage fees.
+                          - generic [ref=f314e626]: Track Topic
+                  - link "Keyfactor 5.4K Volume +1333% Growth Software company specializing in open-source based Public Key Infrastructure (PKI) solutions for issuing and managing digital identities. Founded in 2001, it supports a wide range of use cases and is part of Certified Only, Inc., differentiating itself with robust security features and scalability. Keyfactor primarily serves enterprises and organizations that require secure and efficient digital identity management solutions. Track Topic" [ref=f314e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/keyfactor
+                    - link "Keyfactor 5.4K Volume +1333% Growth Software company specializing in open-source based Public Key Infrastructure (PKI) solutions for issuing and managing digital identities. Founded in 2001, it supports a wide range of use cases and is part of Certified Only, Inc., differentiating itself with robust security features and scalability. Keyfactor primarily serves enterprises and organizations that require secure and efficient digital identity management solutions. Track Topic" [ref=f314e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/keyfactor
+                      - generic [ref=f314e630]:
+                        - generic [ref=f314e631]:
+                          - generic [ref=f314e633]: Keyfactor
+                          - generic [ref=f314e636]:
+                            - generic [ref=f314e637]:
+                              - generic [ref=f314e638]: 5.4K
+                              - generic [ref=f314e639]: Volume
+                            - generic [ref=f314e640]:
+                              - generic [ref=f314e641]: +1333%
+                              - generic [ref=f314e642]: Growth
+                        - generic [ref=f314e646]:
+                          - generic [ref=f314e647]: Software company specializing in open-source based Public Key Infrastructure (PKI) solutions for issuing and managing digital identities. Founded in 2001, it supports a wide range of use cases and is part of Certified Only, Inc., differentiating itself with robust security features and scalability. Keyfactor primarily serves enterprises and organizations that require secure and efficient digital identity management solutions.
+                          - generic [ref=f314e651]: Track Topic
+                  - link "Polymaker 49.5K Volume +1200% Growth A company dedicated to producing high-quality materials for the 3D printing industry, focusing on innovation, quality, and sustainability. Polymaker differentiates itself by offering a wide range of advanced 3D printing filaments and materials that cater to various industrial and consumer needs, ensuring reliable and consistent performance. The company's products are primarily targeted at professionals, hobbyists, and industries that require dependable and innovative 3D printing solutions. Track Topic" [ref=f314e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/polymaker
+                    - link "Polymaker 49.5K Volume +1200% Growth A company dedicated to producing high-quality materials for the 3D printing industry, focusing on innovation, quality, and sustainability. Polymaker differentiates itself by offering a wide range of advanced 3D printing filaments and materials that cater to various industrial and consumer needs, ensuring reliable and consistent performance. The company's products are primarily targeted at professionals, hobbyists, and industries that require dependable and innovative 3D printing solutions. Track Topic" [ref=f314e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/polymaker
+                      - generic [ref=f314e655]:
+                        - generic [ref=f314e656]:
+                          - generic [ref=f314e658]: Polymaker
+                          - generic [ref=f314e661]:
+                            - generic [ref=f314e662]:
+                              - generic [ref=f314e663]: 49.5K
+                              - generic [ref=f314e664]: Volume
+                            - generic [ref=f314e665]:
+                              - generic [ref=f314e666]: +1200%
+                              - generic [ref=f314e667]: Growth
+                        - generic [ref=f314e671]:
+                          - generic [ref=f314e672]: A company dedicated to producing high-quality materials for the 3D printing industry, focusing on innovation, quality, and sustainability. Polymaker differentiates itself by offering a wide range of advanced 3D printing filaments and materials that cater to various industrial and consumer needs, ensuring reliable and consistent performance. The company's products are primarily targeted at professionals, hobbyists, and industries that require dependable and innovative 3D printing solutions.
+                          - generic [ref=f314e676]: Track Topic
+                  - link "Boston Materials 1K Volume +1100% Growth Advanced materials manufacturing company specializing in developing composites for consumer electronics, automotive, and aerospace applications. The company addresses challenges such as thermal management, light-weighting, and resource efficiency through proprietary manufacturing processes and intellectual property, notably their Z-axis fiber technology. Boston Materials primarily serves industries requiring high-performance materials to enhance product efficiency and performance. Track Topic" [ref=f314e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boston-materials
+                    - link "Boston Materials 1K Volume +1100% Growth Advanced materials manufacturing company specializing in developing composites for consumer electronics, automotive, and aerospace applications. The company addresses challenges such as thermal management, light-weighting, and resource efficiency through proprietary manufacturing processes and intellectual property, notably their Z-axis fiber technology. Boston Materials primarily serves industries requiring high-performance materials to enhance product efficiency and performance. Track Topic" [ref=f314e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boston-materials
+                      - generic [ref=f314e680]:
+                        - generic [ref=f314e681]:
+                          - generic [ref=f314e683]: Boston Materials
+                          - generic [ref=f314e686]:
+                            - generic [ref=f314e687]:
+                              - generic [ref=f314e688]: 1K
+                              - generic [ref=f314e689]: Volume
+                            - generic [ref=f314e690]:
+                              - generic [ref=f314e691]: +1100%
+                              - generic [ref=f314e692]: Growth
+                        - generic [ref=f314e696]:
+                          - generic [ref=f314e697]: Advanced materials manufacturing company specializing in developing composites for consumer electronics, automotive, and aerospace applications. The company addresses challenges such as thermal management, light-weighting, and resource efficiency through proprietary manufacturing processes and intellectual property, notably their Z-axis fiber technology. Boston Materials primarily serves industries requiring high-performance materials to enhance product efficiency and performance.
+                          - generic [ref=f314e701]: Track Topic
+                  - link "Cssbuy 165K Volume +1075% Growth E-commerce platform that caters to overseas customers who wish to purchase products from China. It acts as a purchasing agent, helping users buy items from Chinese online stores and then shipping them internationally, providing a convenient solution for accessing Chinese markets. Cssbuy primarily targets international shoppers looking for a reliable way to purchase and receive products from China. Track Topic" [ref=f314e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cssbuy
+                    - link "Cssbuy 165K Volume +1075% Growth E-commerce platform that caters to overseas customers who wish to purchase products from China. It acts as a purchasing agent, helping users buy items from Chinese online stores and then shipping them internationally, providing a convenient solution for accessing Chinese markets. Cssbuy primarily targets international shoppers looking for a reliable way to purchase and receive products from China. Track Topic" [ref=f314e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cssbuy
+                      - generic [ref=f314e705]:
+                        - generic [ref=f314e706]:
+                          - generic [ref=f314e708]: Cssbuy
+                          - generic [ref=f314e711]:
+                            - generic [ref=f314e712]:
+                              - generic [ref=f314e713]: 165K
+                              - generic [ref=f314e714]: Volume
+                            - generic [ref=f314e715]:
+                              - generic [ref=f314e716]: +1075%
+                              - generic [ref=f314e717]: Growth
+                        - generic [ref=f314e721]:
+                          - generic [ref=f314e722]: E-commerce platform that caters to overseas customers who wish to purchase products from China. It acts as a purchasing agent, helping users buy items from Chinese online stores and then shipping them internationally, providing a convenient solution for accessing Chinese markets. Cssbuy primarily targets international shoppers looking for a reliable way to purchase and receive products from China.
+                          - generic [ref=f314e726]: Track Topic
+                  - link "kpler 49.5K Volume +1000% Growth Kpler is a company that specializes in providing real-time data and analytics for global trade intelligence. Founded in 2014, Kpler offers comprehensive insights into commodities, energy, maritime, and financial markets, enabling businesses to make informed decisions through robust and granular data sourced from physical and financial markets. Their platform is particularly useful for physical and financial traders, charterers, vessel operators, fleet managers, and logistics professionals seeking to optimize their operations and enhance strategic planning. Track Topic" [ref=f314e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/kpler
+                    - link "kpler 49.5K Volume +1000% Growth Kpler is a company that specializes in providing real-time data and analytics for global trade intelligence. Founded in 2014, Kpler offers comprehensive insights into commodities, energy, maritime, and financial markets, enabling businesses to make informed decisions through robust and granular data sourced from physical and financial markets. Their platform is particularly useful for physical and financial traders, charterers, vessel operators, fleet managers, and logistics professionals seeking to optimize their operations and enhance strategic planning. Track Topic" [ref=f314e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/kpler
+                      - generic [ref=f314e730]:
+                        - generic [ref=f314e731]:
+                          - generic [ref=f314e733]: kpler
+                          - generic [ref=f314e736]:
+                            - generic [ref=f314e737]:
+                              - generic [ref=f314e738]: 49.5K
+                              - generic [ref=f314e739]: Volume
+                            - generic [ref=f314e740]:
+                              - generic [ref=f314e741]: +1000%
+                              - generic [ref=f314e742]: Growth
+                        - generic [ref=f314e746]:
+                          - generic [ref=f314e747]: Kpler is a company that specializes in providing real-time data and analytics for global trade intelligence. Founded in 2014, Kpler offers comprehensive insights into commodities, energy, maritime, and financial markets, enabling businesses to make informed decisions through robust and granular data sourced from physical and financial markets. Their platform is particularly useful for physical and financial traders, charterers, vessel operators, fleet managers, and logistics professionals seeking to optimize their operations and enhance strategic planning.
+                          - generic [ref=f314e751]: Track Topic
+                  - link "Stoke space 14.8K Volume +988% Growth Stoke Space Technologies is a company focused on developing fully and rapidly reusable medium-lift launch vehicles, contributing to advancements in the aerospace industry. Their innovative approach aims to reduce the cost and increase the frequency of space travel by creating vehicles that can be reused multiple times without extensive refurbishment. The primary target demographic includes commercial space enterprises and government agencies seeking cost-effective and efficient launch solutions. Track Topic" [ref=f314e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/stoke-space-9RmgzvAY
+                    - link "Stoke space 14.8K Volume +988% Growth Stoke Space Technologies is a company focused on developing fully and rapidly reusable medium-lift launch vehicles, contributing to advancements in the aerospace industry. Their innovative approach aims to reduce the cost and increase the frequency of space travel by creating vehicles that can be reused multiple times without extensive refurbishment. The primary target demographic includes commercial space enterprises and government agencies seeking cost-effective and efficient launch solutions. Track Topic" [ref=f314e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/stoke-space-9RmgzvAY
+                      - generic [ref=f314e755]:
+                        - generic [ref=f314e756]:
+                          - generic [ref=f314e758]: Stoke space
+                          - generic [ref=f314e761]:
+                            - generic [ref=f314e762]:
+                              - generic [ref=f314e763]: 14.8K
+                              - generic [ref=f314e764]: Volume
+                            - generic [ref=f314e765]:
+                              - generic [ref=f314e766]: +988%
+                              - generic [ref=f314e767]: Growth
+                        - generic [ref=f314e771]:
+                          - generic [ref=f314e772]: Stoke Space Technologies is a company focused on developing fully and rapidly reusable medium-lift launch vehicles, contributing to advancements in the aerospace industry. Their innovative approach aims to reduce the cost and increase the frequency of space travel by creating vehicles that can be reused multiple times without extensive refurbishment. The primary target demographic includes commercial space enterprises and government agencies seeking cost-effective and efficient launch solutions.
+                          - generic [ref=f314e776]: Track Topic
+                  - link "Sourcewell 18.1K Volume +950% Growth Self-funded government organization based in Staples, Minnesota, partnering with education, government, and nonprofit entities to enhance student and community success. It offers a cooperative purchasing program that manages solicitation and contracts for its members, providing efficient and cost-effective solutions. The primary beneficiaries are government, education, and nonprofit organizations seeking streamlined procurement processes. Track Topic" [ref=f314e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sourcewell
+                    - link "Sourcewell 18.1K Volume +950% Growth Self-funded government organization based in Staples, Minnesota, partnering with education, government, and nonprofit entities to enhance student and community success. It offers a cooperative purchasing program that manages solicitation and contracts for its members, providing efficient and cost-effective solutions. The primary beneficiaries are government, education, and nonprofit organizations seeking streamlined procurement processes. Track Topic" [ref=f314e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sourcewell
+                      - generic [ref=f314e780]:
+                        - generic [ref=f314e781]:
+                          - generic [ref=f314e783]: Sourcewell
+                          - generic [ref=f314e786]:
+                            - generic [ref=f314e787]:
+                              - generic [ref=f314e788]: 18.1K
+                              - generic [ref=f314e789]: Volume
+                            - generic [ref=f314e790]:
+                              - generic [ref=f314e791]: +950%
+                              - generic [ref=f314e792]: Growth
+                        - generic [ref=f314e796]:
+                          - generic [ref=f314e797]: Self-funded government organization based in Staples, Minnesota, partnering with education, government, and nonprofit entities to enhance student and community success. It offers a cooperative purchasing program that manages solicitation and contracts for its members, providing efficient and cost-effective solutions. The primary beneficiaries are government, education, and nonprofit organizations seeking streamlined procurement processes.
+                          - generic [ref=f314e801]: Track Topic
+                  - link "CleanCloud 6.6K Volume +900% Growth Cloud-based software company that specializes in providing software solutions for dry cleaners and laundromats. CleanCloud offers point of sales software, apps, and online ordering services, differentiating itself by streamlining operations and enhancing customer convenience through its comprehensive digital platform. The primary target demographic includes dry cleaning and laundry businesses seeking to modernize their operations and improve customer service. Track Topic" [ref=f314e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cleancloud
+                    - link "CleanCloud 6.6K Volume +900% Growth Cloud-based software company that specializes in providing software solutions for dry cleaners and laundromats. CleanCloud offers point of sales software, apps, and online ordering services, differentiating itself by streamlining operations and enhancing customer convenience through its comprehensive digital platform. The primary target demographic includes dry cleaning and laundry businesses seeking to modernize their operations and improve customer service. Track Topic" [ref=f314e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cleancloud
+                      - generic [ref=f314e805]:
+                        - generic [ref=f314e806]:
+                          - generic [ref=f314e808]: CleanCloud
+                          - generic [ref=f314e811]:
+                            - generic [ref=f314e812]:
+                              - generic [ref=f314e813]: 6.6K
+                              - generic [ref=f314e814]: Volume
+                            - generic [ref=f314e815]:
+                              - generic [ref=f314e816]: +900%
+                              - generic [ref=f314e817]: Growth
+                        - generic [ref=f314e821]:
+                          - generic [ref=f314e822]: Cloud-based software company that specializes in providing software solutions for dry cleaners and laundromats. CleanCloud offers point of sales software, apps, and online ordering services, differentiating itself by streamlining operations and enhancing customer convenience through its comprehensive digital platform. The primary target demographic includes dry cleaning and laundry businesses seeking to modernize their operations and improve customer service.
+                          - generic [ref=f314e826]: Track Topic
+                  - link "bloombergnef 6.6K Volume +900% Growth BloombergNEF is a research organization that provides in-depth analysis and insights on the transition to a lower-carbon economy. It offers data-driven research on various sectors including renewable energy, electric vehicles, and sustainable finance, helping stakeholders make informed decisions. The primary audience for BloombergNEF includes policymakers, investors, and businesses focused on sustainability and clean energy solutions. Track Topic" [ref=f314e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bloombergnef
+                    - link "bloombergnef 6.6K Volume +900% Growth BloombergNEF is a research organization that provides in-depth analysis and insights on the transition to a lower-carbon economy. It offers data-driven research on various sectors including renewable energy, electric vehicles, and sustainable finance, helping stakeholders make informed decisions. The primary audience for BloombergNEF includes policymakers, investors, and businesses focused on sustainability and clean energy solutions. Track Topic" [ref=f314e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bloombergnef
+                      - generic [ref=f314e830]:
+                        - generic [ref=f314e831]:
+                          - generic [ref=f314e833]: bloombergnef
+                          - generic [ref=f314e836]:
+                            - generic [ref=f314e837]:
+                              - generic [ref=f314e838]: 6.6K
+                              - generic [ref=f314e839]: Volume
+                            - generic [ref=f314e840]:
+                              - generic [ref=f314e841]: +900%
+                              - generic [ref=f314e842]: Growth
+                        - generic [ref=f314e846]:
+                          - generic [ref=f314e847]: BloombergNEF is a research organization that provides in-depth analysis and insights on the transition to a lower-carbon economy. It offers data-driven research on various sectors including renewable energy, electric vehicles, and sustainable finance, helping stakeholders make informed decisions. The primary audience for BloombergNEF includes policymakers, investors, and businesses focused on sustainability and clean energy solutions.
+                          - generic [ref=f314e851]: Track Topic
+                  - link "Matrixify 6.6K Volume +850% Growth Matrixify is an application designed to assist in managing Shopify store data. It enables users to import, export, update, migrate, and manage various types of data such as products, collections, customers, discounts, and orders, supporting multiple file formats and integrating with other systems. The app is particularly beneficial for Shopify store owners and administrators looking to streamline their data management processes and facilitate migrations from other e-commerce platforms. Track Topic" [ref=f314e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/matrixify
+                    - link "Matrixify 6.6K Volume +850% Growth Matrixify is an application designed to assist in managing Shopify store data. It enables users to import, export, update, migrate, and manage various types of data such as products, collections, customers, discounts, and orders, supporting multiple file formats and integrating with other systems. The app is particularly beneficial for Shopify store owners and administrators looking to streamline their data management processes and facilitate migrations from other e-commerce platforms. Track Topic" [ref=f314e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/matrixify
+                      - generic [ref=f314e855]:
+                        - generic [ref=f314e856]:
+                          - generic [ref=f314e858]: Matrixify
+                          - generic [ref=f314e861]:
+                            - generic [ref=f314e862]:
+                              - generic [ref=f314e863]: 6.6K
+                              - generic [ref=f314e864]: Volume
+                            - generic [ref=f314e865]:
+                              - generic [ref=f314e866]: +850%
+                              - generic [ref=f314e867]: Growth
+                        - generic [ref=f314e871]:
+                          - generic [ref=f314e872]: Matrixify is an application designed to assist in managing Shopify store data. It enables users to import, export, update, migrate, and manage various types of data such as products, collections, customers, discounts, and orders, supporting multiple file formats and integrating with other systems. The app is particularly beneficial for Shopify store owners and administrators looking to streamline their data management processes and facilitate migrations from other e-commerce platforms.
+                          - generic [ref=f314e876]: Track Topic
+                  - link "Astroscale 6.6K Volume +800% Growth A company specializing in aviation technology development, particularly in orbital maintenance and space debris removal. It offers services to ensure sustainable space operations, distinguishing itself by addressing the growing issue of space debris through innovative solutions. The primary beneficiaries of Astroscale's services are satellite operators, space agencies, and other entities involved in space missions and operations. Track Topic" [ref=f314e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/astroscale
+                    - link "Astroscale 6.6K Volume +800% Growth A company specializing in aviation technology development, particularly in orbital maintenance and space debris removal. It offers services to ensure sustainable space operations, distinguishing itself by addressing the growing issue of space debris through innovative solutions. The primary beneficiaries of Astroscale's services are satellite operators, space agencies, and other entities involved in space missions and operations. Track Topic" [ref=f314e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/astroscale
+                      - generic [ref=f314e880]:
+                        - generic [ref=f314e881]:
+                          - generic [ref=f314e883]: Astroscale
+                          - generic [ref=f314e886]:
+                            - generic [ref=f314e887]:
+                              - generic [ref=f314e888]: 6.6K
+                              - generic [ref=f314e889]: Volume
+                            - generic [ref=f314e890]:
+                              - generic [ref=f314e891]: +800%
+                              - generic [ref=f314e892]: Growth
+                        - generic [ref=f314e896]:
+                          - generic [ref=f314e897]: A company specializing in aviation technology development, particularly in orbital maintenance and space debris removal. It offers services to ensure sustainable space operations, distinguishing itself by addressing the growing issue of space debris through innovative solutions. The primary beneficiaries of Astroscale's services are satellite operators, space agencies, and other entities involved in space missions and operations.
+                          - generic [ref=f314e901]: Track Topic
+                  - link "Welcome pickups 40.5K Volume +763% Growth A service that allows travelers to book trusted local drivers for pickups and introductions to their destinations, along with the option to pre-order travel essentials. Founded in 2015 and headquartered in Coventry, United Kingdom, it differentiates itself by offering a comprehensive travel experience that includes local insights and convenience. The service primarily targets travelers seeking reliable and personalized transportation solutions in unfamiliar destinations. Track Topic" [ref=f314e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/welcome-pickups
+                    - link "Welcome pickups 40.5K Volume +763% Growth A service that allows travelers to book trusted local drivers for pickups and introductions to their destinations, along with the option to pre-order travel essentials. Founded in 2015 and headquartered in Coventry, United Kingdom, it differentiates itself by offering a comprehensive travel experience that includes local insights and convenience. The service primarily targets travelers seeking reliable and personalized transportation solutions in unfamiliar destinations. Track Topic" [ref=f314e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/welcome-pickups
+                      - generic [ref=f314e905]:
+                        - generic [ref=f314e906]:
+                          - generic [ref=f314e908]: Welcome pickups
+                          - generic [ref=f314e911]:
+                            - generic [ref=f314e912]:
+                              - generic [ref=f314e913]: 40.5K
+                              - generic [ref=f314e914]: Volume
+                            - generic [ref=f314e915]:
+                              - generic [ref=f314e916]: +763%
+                              - generic [ref=f314e917]: Growth
+                        - generic [ref=f314e921]:
+                          - generic [ref=f314e922]: A service that allows travelers to book trusted local drivers for pickups and introductions to their destinations, along with the option to pre-order travel essentials. Founded in 2015 and headquartered in Coventry, United Kingdom, it differentiates itself by offering a comprehensive travel experience that includes local insights and convenience. The service primarily targets travelers seeking reliable and personalized transportation solutions in unfamiliar destinations.
+                          - generic [ref=f314e926]: Track Topic
+                  - link "Verse cannabis 0-100 Volume +757% Growth A subsidiary of The Valens Company Inc., founded in 2020, that specializes in innovative cannabis products. Verse Cannabis offers a range of products including universal vape cartridges, aiming to provide high-quality and accessible cannabis experiences. The brand primarily targets adult consumers seeking reliable and innovative cannabis solutions. Track Topic" [ref=f314e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/verse-cannabis
+                    - link "Verse cannabis 0-100 Volume +757% Growth A subsidiary of The Valens Company Inc., founded in 2020, that specializes in innovative cannabis products. Verse Cannabis offers a range of products including universal vape cartridges, aiming to provide high-quality and accessible cannabis experiences. The brand primarily targets adult consumers seeking reliable and innovative cannabis solutions. Track Topic" [ref=f314e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/verse-cannabis
+                      - generic [ref=f314e930]:
+                        - generic [ref=f314e931]:
+                          - generic [ref=f314e933]: Verse cannabis
+                          - generic [ref=f314e936]:
+                            - generic [ref=f314e937]:
+                              - generic [ref=f314e938]: 0-100
+                              - generic [ref=f314e939]: Volume
+                            - generic [ref=f314e940]:
+                              - generic [ref=f314e941]: +757%
+                              - generic [ref=f314e942]: Growth
+                        - generic [ref=f314e946]:
+                          - generic [ref=f314e947]: A subsidiary of The Valens Company Inc., founded in 2020, that specializes in innovative cannabis products. Verse Cannabis offers a range of products including universal vape cartridges, aiming to provide high-quality and accessible cannabis experiences. The brand primarily targets adult consumers seeking reliable and innovative cannabis solutions.
+                          - generic [ref=f314e951]: Track Topic
+                  - link "Impulse space 18.1K Volume +733% Growth Commercial space company based in California, specializing in in-space transportation services. Impulse Space differentiates itself with its flagship product, Helios, which is designed to facilitate efficient and reliable transportation in space. The company's services are primarily targeted at satellite operators and other space industry stakeholders seeking advanced transportation solutions. Track Topic" [ref=f314e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/impulse-space
+                    - link "Impulse space 18.1K Volume +733% Growth Commercial space company based in California, specializing in in-space transportation services. Impulse Space differentiates itself with its flagship product, Helios, which is designed to facilitate efficient and reliable transportation in space. The company's services are primarily targeted at satellite operators and other space industry stakeholders seeking advanced transportation solutions. Track Topic" [ref=f314e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/impulse-space
+                      - generic [ref=f314e955]:
+                        - generic [ref=f314e956]:
+                          - generic [ref=f314e958]: Impulse space
+                          - generic [ref=f314e961]:
+                            - generic [ref=f314e962]:
+                              - generic [ref=f314e963]: 18.1K
+                              - generic [ref=f314e964]: Volume
+                            - generic [ref=f314e965]:
+                              - generic [ref=f314e966]: +733%
+                              - generic [ref=f314e967]: Growth
+                        - generic [ref=f314e971]:
+                          - generic [ref=f314e972]: Commercial space company based in California, specializing in in-space transportation services. Impulse Space differentiates itself with its flagship product, Helios, which is designed to facilitate efficient and reliable transportation in space. The company's services are primarily targeted at satellite operators and other space industry stakeholders seeking advanced transportation solutions.
+                          - generic [ref=f314e976]: Track Topic
+                  - link "Forge Nano 2.4K Volume +725% Growth Materials science company based in Colorado specializing in Atomic Layer Deposition (ALD) technology. Forge Nano enhances the performance of materials, especially in batteries, by applying atomic-scale coatings, offering both R&D and commercial manufacturing solutions with proprietary equipment. The company primarily serves industries requiring advanced material performance, such as energy storage, electronics, and aerospace. Track Topic" [ref=f314e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/forge-nano-inc
+                    - link "Forge Nano 2.4K Volume +725% Growth Materials science company based in Colorado specializing in Atomic Layer Deposition (ALD) technology. Forge Nano enhances the performance of materials, especially in batteries, by applying atomic-scale coatings, offering both R&D and commercial manufacturing solutions with proprietary equipment. The company primarily serves industries requiring advanced material performance, such as energy storage, electronics, and aerospace. Track Topic" [ref=f314e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/forge-nano-inc
+                      - generic [ref=f314e980]:
+                        - generic [ref=f314e981]:
+                          - generic [ref=f314e983]: Forge Nano
+                          - generic [ref=f314e986]:
+                            - generic [ref=f314e987]:
+                              - generic [ref=f314e988]: 2.4K
+                              - generic [ref=f314e989]: Volume
+                            - generic [ref=f314e990]:
+                              - generic [ref=f314e991]: +725%
+                              - generic [ref=f314e992]: Growth
+                        - generic [ref=f314e996]:
+                          - generic [ref=f314e997]: Materials science company based in Colorado specializing in Atomic Layer Deposition (ALD) technology. Forge Nano enhances the performance of materials, especially in batteries, by applying atomic-scale coatings, offering both R&D and commercial manufacturing solutions with proprietary equipment. The company primarily serves industries requiring advanced material performance, such as energy storage, electronics, and aerospace.
+                          - generic [ref=f314e1001]: Track Topic
+                - generic [ref=f314e1003]:
+                  - generic [ref=f314e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f314e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f314e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f314e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/supply-chain-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f314e1008]
+              - contentinfo [ref=f314e1010]:
+                - paragraph [ref=f314e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f313e39]:
+          - list "유용한 링크" [ref=f313e41]:
+            - listitem [ref=f313e42]:
+              - link "쿠키 설정" [ref=f313e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f313e44]:
+              - link "법률 정보" [ref=f313e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f313e46]:
+              - link "문의하기" [ref=f313e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f313e48] [cursor=pointer]
+        - contentinfo [ref=f313e53]:
+          - generic [ref=f313e54]:
+            - generic [ref=f313e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f313e56]
+              - paragraph [ref=f313e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f313e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f313e59]:
+              - generic [ref=f313e60]:
+                - paragraph [ref=f313e61]: Semrush
+                - list [ref=f313e62]:
+                  - listitem [ref=f313e63]:
+                    - link "Semrush One" [ref=f313e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f313e65]:
+                    - link "기능" [ref=f313e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f313e67]:
+                    - link "가격" [ref=f313e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f313e69]:
+                    - link "Semrush 비교" [ref=f313e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f313e71]:
+                    - link "성공사례" [ref=f313e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f313e73]:
+                    - link "통계 자료 및 수치" [ref=f313e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f313e75]:
+                    - link "제휴 프로그램" [ref=f313e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f313e77]:
+                - paragraph [ref=f313e78]: 추가 도구
+                - list [ref=f313e79]:
+                  - listitem [ref=f313e80]:
+                    - link "엔터프라이즈 SEO" [ref=f313e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f313e82]:
+                    - link "엔터프라이즈 AIO" [ref=f313e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f313e84]:
+                    - link "엔터프라이즈 SI" [ref=f313e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f313e86]:
+                    - link "Insights24" [ref=f313e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f313e88]:
+                    - link "Mfour" [ref=f313e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f313e90]:
+                    - link "App Center" [ref=f313e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f313e92]:
+                    - link "상위 웹사이트" [ref=f313e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f313e94]:
+                    - link "무료 도구" [ref=f313e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f313e96]:
+                    - link "Sensor" [ref=f313e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f313e98]:
+                - paragraph [ref=f313e99]: 회사
+                - list [ref=f313e100]:
+                  - listitem [ref=f313e101]:
+                    - link "회사 정보" [ref=f313e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f313e103]:
+                    - link "뉴스" [ref=f313e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f313e105]:
+                    - link "지원 가능 직무" [ref=f313e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f313e107]:
+                    - link "파트너" [ref=f313e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f313e109]:
+                    - link "Semrush Select" [ref=f313e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f313e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f313e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f313e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f313e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f313e115]:
+                    - link "문의하기" [ref=f313e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f313e117]:
+                - generic [ref=f313e118]:
+                  - paragraph [ref=f313e119]: 지원
+                  - list [ref=f313e120]:
+                    - listitem [ref=f313e121]:
+                      - link "지식 베이스" [ref=f313e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f313e123]:
+                      - link "아카데미" [ref=f313e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f313e125]:
+                      - link "Semrush API" [ref=f313e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f313e127]:
+                  - paragraph [ref=f313e128]: 업계 뉴스
+                  - list [ref=f313e129]:
+                    - listitem [ref=f313e130]:
+                      - link "Semrush 블로그" [ref=f313e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f313e132]:
+                      - link "웨비나" [ref=f313e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f313e134]:
+                      - link "앰배서더 프로그램" [ref=f313e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f313e136]:
+              - list [ref=f313e137]:
+                - listitem [ref=f313e138]:
+                  - link "Semrush linkedin" [ref=f313e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f313e140]:
+                  - link "Semrush instagram" [ref=f313e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f313e142]:
+                  - link "Semrush tiktok" [ref=f313e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f313e144]:
+                  - link "Semrush youtube" [ref=f313e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f313e146]:
+                  - link "Semrush facebook" [ref=f313e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f313e148]:
+                  - link "Semrush twitter" [ref=f313e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f313e150]:
+                - link "Adobe" [ref=f313e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f313e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f313e154]:
+              - listitem [ref=f313e155]:
+                - link "개인정보처리방침" [ref=f313e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f313e157]:
+                - link "서비스 약관" [ref=f313e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f313e159]:
+                - link "쿠키 설정" [ref=f313e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f313e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f313e164]:
+    
+  - button "Open Intercom Messenger" [ref=f313e165] [cursor=pointer]:
+    - img [ref=f313e167]
+    - generic:
+      - img

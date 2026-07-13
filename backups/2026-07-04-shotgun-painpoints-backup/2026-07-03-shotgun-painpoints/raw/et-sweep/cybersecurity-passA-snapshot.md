@@ -1,0 +1,813 @@
+- generic [active] [ref=f357e1]:
+  - generic [ref=f357e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f357e4]
+    - generic [ref=f357e5]:
+      - main [ref=f357e6]:
+        - generic [ref=f357e8]:
+          - generic [ref=f357e10]:
+            - generic [ref=f357e11]:
+              - link "Go to Semrush home" [ref=f357e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f357e13]
+              - navigation [ref=f357e15]:
+                - link "My apps" [ref=f357e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f357e18]: My apps
+                - link "Store" [ref=f357e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f357e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f357e22]:
+              - link "Exploding Topics" [ref=f357e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f357e25]: Exploding Topics
+            - generic [ref=f357e26]:
+              - link "User manual" [ref=f357e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f357e28]:
+                  - img
+                  - generic [ref=f357e29]: User manual
+              - button "Send feedback" [ref=f357e30] [cursor=pointer]:
+                - generic [ref=f357e31]:
+                  - img
+                  - generic [ref=f357e32]: Send feedback
+              - button "Open the app settings menu" [ref=f357e33] [cursor=pointer]:
+                - img [ref=f357e35]
+          - iframe [ref=f357e38]:
+            - generic [ref=f358e81]:
+              - generic [ref=f358e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f358e83]:
+                  - link [ref=f358e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f358e85]
+                  - link "Dashboard" [ref=f358e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f358e105]
+                    - generic [ref=f358e109]: Dashboard
+                  - link "Trend Tracking" [ref=f358e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f358e112]
+                    - generic [ref=f358e120]: Trend Tracking
+                  - link "Trends Database" [ref=f358e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f358e123]
+                    - generic [ref=f358e128]: Trends Database
+                    - img [ref=f358e129]
+                  - link "TikTok Insights BETA" [ref=f358e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f358e133]
+                    - generic [ref=f358e137]: TikTok Insights
+                    - generic [ref=f358e138]: BETA
+                  - link "Trend Analysis" [ref=f358e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f358e141]
+                    - generic [ref=f358e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f358e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f358e148]
+                    - generic [ref=f358e151]: Trending Startups
+                  - link "Trending Products" [ref=f358e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f358e154]
+                    - generic [ref=f358e161]: Trending Products
+                  - link "Meta Trends" [ref=f358e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f358e164]
+                    - generic [ref=f358e168]: Meta Trends
+                  - link "Reports Library" [ref=f358e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f358e171]
+                    - generic [ref=f358e178]: Reports Library
+                  - link "API Access" [ref=f358e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f358e181]
+                    - generic [ref=f358e185]: API Access
+              - generic [ref=f358e186]:
+                - generic [ref=f358e187]:
+                  - link "Database" [ref=f358e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f358e189]: /
+                  - generic [ref=f358e190]: Cybersecurity
+                - generic [ref=f358e191]:
+                  - generic [ref=f358e192]: Cybersecurity Topics
+                  - button "Export Trend Data to CSV" [ref=f358e194] [cursor=pointer]:
+                    - img [ref=f358e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f358e199]:
+                  - generic [ref=f358e200]:
+                    - generic [ref=f358e201]: Sort By
+                    - generic [ref=f358e206] [cursor=pointer]:
+                      - generic [ref=f358e207]: Growth
+                      - img [ref=f358e208]
+                  - generic [ref=f358e210]:
+                    - generic [ref=f358e211]: Timeframe
+                    - generic [ref=f358e216] [cursor=pointer]:
+                      - generic [ref=f358e217]: 5 years
+                      - img [ref=f358e218]
+                  - generic [ref=f358e220]:
+                    - generic [ref=f358e221]: Growth
+                    - generic [ref=f358e226] [cursor=pointer]:
+                      - generic [ref=f358e227]: exploding
+                      - img [ref=f358e228]
+                  - generic [ref=f358e230]:
+                    - generic [ref=f358e231]: Type
+                    - generic [ref=f358e236] [cursor=pointer]:
+                      - generic [ref=f358e237]: brands
+                      - img [ref=f358e238]
+                  - generic [ref=f358e240]:
+                    - generic [ref=f358e241]: Volatility
+                    - generic [ref=f358e246] [cursor=pointer]:
+                      - generic [ref=f358e247]: Volatile + Stable
+                      - img [ref=f358e248]
+                - generic [ref=f358e251]:
+                  - link "Cloaked app 12.1K Volume +99X+ Growth Privacy-focused tool designed to help users manage and control the sharing of their personal information. It provides protection against spammers and scammers by allowing users to create and use temporary, disposable contact information. The app is particularly beneficial for individuals concerned about privacy and security in digital communications. Track Topic" [ref=f358e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cloaked-app
+                    - link "Cloaked app 12.1K Volume +99X+ Growth Privacy-focused tool designed to help users manage and control the sharing of their personal information. It provides protection against spammers and scammers by allowing users to create and use temporary, disposable contact information. The app is particularly beneficial for individuals concerned about privacy and security in digital communications. Track Topic" [ref=f358e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cloaked-app
+                      - generic [ref=f358e255]:
+                        - generic [ref=f358e256]:
+                          - generic [ref=f358e258]: Cloaked app
+                          - generic [ref=f358e261]:
+                            - generic [ref=f358e262]:
+                              - generic [ref=f358e263]: 12.1K
+                              - generic [ref=f358e264]: Volume
+                            - generic [ref=f358e265]:
+                              - generic [ref=f358e266]: +99X+
+                              - generic [ref=f358e267]: Growth
+                        - generic [ref=f358e271]:
+                          - generic [ref=f358e272]: Privacy-focused tool designed to help users manage and control the sharing of their personal information. It provides protection against spammers and scammers by allowing users to create and use temporary, disposable contact information. The app is particularly beneficial for individuals concerned about privacy and security in digital communications.
+                          - generic [ref=f358e276]: Track Topic
+                  - link "Coralogix Ltd. 9.9K Volume +99X+ Growth SaaS platform that analyzes log, metric, and security data in real-time using machine learning to streamline delivery and maintenance processes for software providers. The company offers a unique data streaming pipeline that analyzes operational and security events in real-time, providing long-term trend analysis and insights. Coralogix Ltd. primarily serves software providers and IT teams looking to enhance their operational efficiency and security monitoring capabilities. Track Topic" [ref=f358e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/coralogix-ltd
+                    - link "Coralogix Ltd. 9.9K Volume +99X+ Growth SaaS platform that analyzes log, metric, and security data in real-time using machine learning to streamline delivery and maintenance processes for software providers. The company offers a unique data streaming pipeline that analyzes operational and security events in real-time, providing long-term trend analysis and insights. Coralogix Ltd. primarily serves software providers and IT teams looking to enhance their operational efficiency and security monitoring capabilities. Track Topic" [ref=f358e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/coralogix-ltd
+                      - generic [ref=f358e280]:
+                        - generic [ref=f358e281]:
+                          - generic [ref=f358e283]: Coralogix Ltd.
+                          - generic [ref=f358e286]:
+                            - generic [ref=f358e287]:
+                              - generic [ref=f358e288]: 9.9K
+                              - generic [ref=f358e289]: Volume
+                            - generic [ref=f358e290]:
+                              - generic [ref=f358e291]: +99X+
+                              - generic [ref=f358e292]: Growth
+                        - generic [ref=f358e296]:
+                          - generic [ref=f358e297]: SaaS platform that analyzes log, metric, and security data in real-time using machine learning to streamline delivery and maintenance processes for software providers. The company offers a unique data streaming pipeline that analyzes operational and security events in real-time, providing long-term trend analysis and insights. Coralogix Ltd. primarily serves software providers and IT teams looking to enhance their operational efficiency and security monitoring capabilities.
+                          - generic [ref=f358e301]: Track Topic
+                  - link "Detectify AB 170 Volume +99X+ Growth Detectify AB is a computer security service based in Stockholm, Sweden, specializing in External Attack Surface Management (EASM). The company provides highly accurate vulnerability assessments by automating continuous real-world, payload-based attacks, crowdsourced through a global community of elite ethical hackers, which helps ProdSec and AppSec teams identify and address critical weaknesses in their Internet-facing applications. Detectify AB primarily serves cybersecurity professionals and organizations looking to enhance their security posture against external threats. Track Topic" [ref=f358e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/detectify-ab
+                    - link "Detectify AB 170 Volume +99X+ Growth Detectify AB is a computer security service based in Stockholm, Sweden, specializing in External Attack Surface Management (EASM). The company provides highly accurate vulnerability assessments by automating continuous real-world, payload-based attacks, crowdsourced through a global community of elite ethical hackers, which helps ProdSec and AppSec teams identify and address critical weaknesses in their Internet-facing applications. Detectify AB primarily serves cybersecurity professionals and organizations looking to enhance their security posture against external threats. Track Topic" [ref=f358e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/detectify-ab
+                      - generic [ref=f358e305]:
+                        - generic [ref=f358e306]:
+                          - generic [ref=f358e308]: Detectify AB
+                          - generic [ref=f358e311]:
+                            - generic [ref=f358e312]:
+                              - generic [ref=f358e313]: "170"
+                              - generic [ref=f358e314]: Volume
+                            - generic [ref=f358e315]:
+                              - generic [ref=f358e316]: +99X+
+                              - generic [ref=f358e317]: Growth
+                        - generic [ref=f358e321]:
+                          - generic [ref=f358e322]: Detectify AB is a computer security service based in Stockholm, Sweden, specializing in External Attack Surface Management (EASM). The company provides highly accurate vulnerability assessments by automating continuous real-world, payload-based attacks, crowdsourced through a global community of elite ethical hackers, which helps ProdSec and AppSec teams identify and address critical weaknesses in their Internet-facing applications. Detectify AB primarily serves cybersecurity professionals and organizations looking to enhance their security posture against external threats.
+                          - generic [ref=f358e326]: Track Topic
+                  - link "Morelogin 40.5K Volume +99X+ Growth Anti-detection browser designed to help users stay anonymous on the internet and manage multiple online accounts with ease. It supports both Chrome and Firefox and allows users to create customized fingerprints that appear as real and native devices to third parties, differentiating it from standard browsers. This tool is particularly useful for individuals and businesses that require maintaining multiple online identities without being detected. Track Topic" [ref=f358e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/morelogin
+                    - link "Morelogin 40.5K Volume +99X+ Growth Anti-detection browser designed to help users stay anonymous on the internet and manage multiple online accounts with ease. It supports both Chrome and Firefox and allows users to create customized fingerprints that appear as real and native devices to third parties, differentiating it from standard browsers. This tool is particularly useful for individuals and businesses that require maintaining multiple online identities without being detected. Track Topic" [ref=f358e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/morelogin
+                      - generic [ref=f358e330]:
+                        - generic [ref=f358e331]:
+                          - generic [ref=f358e333]: Morelogin
+                          - generic [ref=f358e336]:
+                            - generic [ref=f358e337]:
+                              - generic [ref=f358e338]: 40.5K
+                              - generic [ref=f358e339]: Volume
+                            - generic [ref=f358e340]:
+                              - generic [ref=f358e341]: +99X+
+                              - generic [ref=f358e342]: Growth
+                        - generic [ref=f358e346]:
+                          - generic [ref=f358e347]: Anti-detection browser designed to help users stay anonymous on the internet and manage multiple online accounts with ease. It supports both Chrome and Firefox and allows users to create customized fingerprints that appear as real and native devices to third parties, differentiating it from standard browsers. This tool is particularly useful for individuals and businesses that require maintaining multiple online identities without being detected.
+                          - generic [ref=f358e351]: Track Topic
+                  - link "Sardine ai 2.4K Volume +99X+ Growth Platform designed to enhance enterprise risk and fraud workflows, helping organizations consolidate vendors and improve operational efficiency through the use of artificial intelligence. It differentiates itself by integrating AI to streamline processes, reduce fraud, and optimize vendor management, thereby increasing overall efficiency and security. The primary target demographic includes enterprises seeking to improve their risk management and fraud detection capabilities through advanced technological solutions. Track Topic" [ref=f358e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sardine-ai
+                    - link "Sardine ai 2.4K Volume +99X+ Growth Platform designed to enhance enterprise risk and fraud workflows, helping organizations consolidate vendors and improve operational efficiency through the use of artificial intelligence. It differentiates itself by integrating AI to streamline processes, reduce fraud, and optimize vendor management, thereby increasing overall efficiency and security. The primary target demographic includes enterprises seeking to improve their risk management and fraud detection capabilities through advanced technological solutions. Track Topic" [ref=f358e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sardine-ai
+                      - generic [ref=f358e355]:
+                        - generic [ref=f358e356]:
+                          - generic [ref=f358e358]: Sardine ai
+                          - generic [ref=f358e361]:
+                            - generic [ref=f358e362]:
+                              - generic [ref=f358e363]: 2.4K
+                              - generic [ref=f358e364]: Volume
+                            - generic [ref=f358e365]:
+                              - generic [ref=f358e366]: +99X+
+                              - generic [ref=f358e367]: Growth
+                        - generic [ref=f358e371]:
+                          - generic [ref=f358e372]: Platform designed to enhance enterprise risk and fraud workflows, helping organizations consolidate vendors and improve operational efficiency through the use of artificial intelligence. It differentiates itself by integrating AI to streamline processes, reduce fraud, and optimize vendor management, thereby increasing overall efficiency and security. The primary target demographic includes enterprises seeking to improve their risk management and fraud detection capabilities through advanced technological solutions.
+                          - generic [ref=f358e376]: Track Topic
+                  - link "Cyera 22.2K Volume +9700% Growth Data security company that enables businesses to discover and classify their data, protect it from exposure, and maintain resilience. Cyera provides deep context on data and applies continuous controls to ensure cyber-resilience and compliance, differentiating itself with its comprehensive approach to data security. The primary target demographic includes enterprises and organizations seeking robust data protection and compliance solutions. Track Topic" [ref=f358e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cyera
+                    - link "Cyera 22.2K Volume +9700% Growth Data security company that enables businesses to discover and classify their data, protect it from exposure, and maintain resilience. Cyera provides deep context on data and applies continuous controls to ensure cyber-resilience and compliance, differentiating itself with its comprehensive approach to data security. The primary target demographic includes enterprises and organizations seeking robust data protection and compliance solutions. Track Topic" [ref=f358e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cyera
+                      - generic [ref=f358e380]:
+                        - generic [ref=f358e381]:
+                          - generic [ref=f358e383]: Cyera
+                          - generic [ref=f358e386]:
+                            - generic [ref=f358e387]:
+                              - generic [ref=f358e388]: 22.2K
+                              - generic [ref=f358e389]: Volume
+                            - generic [ref=f358e390]:
+                              - generic [ref=f358e391]: +9700%
+                              - generic [ref=f358e392]: Growth
+                        - generic [ref=f358e396]:
+                          - generic [ref=f358e397]: Data security company that enables businesses to discover and classify their data, protect it from exposure, and maintain resilience. Cyera provides deep context on data and applies continuous controls to ensure cyber-resilience and compliance, differentiating itself with its comprehensive approach to data security. The primary target demographic includes enterprises and organizations seeking robust data protection and compliance solutions.
+                          - generic [ref=f358e401]: Track Topic
+                  - link "Ninjaone 60.5K Volume +8900% Growth A company that provides IT management solutions, particularly focusing on remote monitoring and management (RMM) and endpoint management. Their platform is designed to help IT professionals manage and support their IT infrastructure more efficiently. NinjaOne's solutions are often used by managed service providers (MSPs) and internal IT teams to streamline operations, improve service delivery, and enhance security. Track Topic" [ref=f358e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/ninjaone
+                    - link "Ninjaone 60.5K Volume +8900% Growth A company that provides IT management solutions, particularly focusing on remote monitoring and management (RMM) and endpoint management. Their platform is designed to help IT professionals manage and support their IT infrastructure more efficiently. NinjaOne's solutions are often used by managed service providers (MSPs) and internal IT teams to streamline operations, improve service delivery, and enhance security. Track Topic" [ref=f358e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/ninjaone
+                      - generic [ref=f358e405]:
+                        - generic [ref=f358e406]:
+                          - generic [ref=f358e408]: Ninjaone
+                          - generic [ref=f358e411]:
+                            - generic [ref=f358e412]:
+                              - generic [ref=f358e413]: 60.5K
+                              - generic [ref=f358e414]: Volume
+                            - generic [ref=f358e415]:
+                              - generic [ref=f358e416]: +8900%
+                              - generic [ref=f358e417]: Growth
+                        - generic [ref=f358e421]:
+                          - generic [ref=f358e422]: A company that provides IT management solutions, particularly focusing on remote monitoring and management (RMM) and endpoint management. Their platform is designed to help IT professionals manage and support their IT infrastructure more efficiently. NinjaOne's solutions are often used by managed service providers (MSPs) and internal IT teams to streamline operations, improve service delivery, and enhance security.
+                          - generic [ref=f358e426]: Track Topic
+                  - link "Cyberhaven 6.6K Volume +8200% Growth Cyberhaven is a data security platform that protects sensitive information by tracing how data moves across applications, devices, and users in real time. It differentiates itself through its data lineage–based approach, which allows it to detect insider threats, data exfiltration, and policy violations with far greater context than traditional DLP tools. Its target audience includes enterprises, security teams, and regulated organizations that require high-visibility, behavior-aware protection for critical data. Track Topic" [ref=f358e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cyberhaven
+                    - link "Cyberhaven 6.6K Volume +8200% Growth Cyberhaven is a data security platform that protects sensitive information by tracing how data moves across applications, devices, and users in real time. It differentiates itself through its data lineage–based approach, which allows it to detect insider threats, data exfiltration, and policy violations with far greater context than traditional DLP tools. Its target audience includes enterprises, security teams, and regulated organizations that require high-visibility, behavior-aware protection for critical data. Track Topic" [ref=f358e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cyberhaven
+                      - generic [ref=f358e430]:
+                        - generic [ref=f358e431]:
+                          - generic [ref=f358e433]: Cyberhaven
+                          - generic [ref=f358e436]:
+                            - generic [ref=f358e437]:
+                              - generic [ref=f358e438]: 6.6K
+                              - generic [ref=f358e439]: Volume
+                            - generic [ref=f358e440]:
+                              - generic [ref=f358e441]: +8200%
+                              - generic [ref=f358e442]: Growth
+                        - generic [ref=f358e446]:
+                          - generic [ref=f358e447]: Cyberhaven is a data security platform that protects sensitive information by tracing how data moves across applications, devices, and users in real time. It differentiates itself through its data lineage–based approach, which allows it to detect insider threats, data exfiltration, and policy violations with far greater context than traditional DLP tools. Its target audience includes enterprises, security teams, and regulated organizations that require high-visibility, behavior-aware protection for critical data.
+                          - generic [ref=f358e451]: Track Topic
+                  - link "Gologin browser 5.4K Volume +8100% Growth Anti-detect browser designed to hide and control digital fingerprints by spoofing various detectable parameters. It helps mask the user's identity and online activities, making it useful for managing multiple online identities and accessing restricted content. The Gologin browser is particularly beneficial for individuals and businesses needing to manage multiple social media accounts or engage in commercial activities requiring anonymity. Track Topic" [ref=f358e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/gologin-browser
+                    - link "Gologin browser 5.4K Volume +8100% Growth Anti-detect browser designed to hide and control digital fingerprints by spoofing various detectable parameters. It helps mask the user's identity and online activities, making it useful for managing multiple online identities and accessing restricted content. The Gologin browser is particularly beneficial for individuals and businesses needing to manage multiple social media accounts or engage in commercial activities requiring anonymity. Track Topic" [ref=f358e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/gologin-browser
+                      - generic [ref=f358e455]:
+                        - generic [ref=f358e456]:
+                          - generic [ref=f358e458]: Gologin browser
+                          - generic [ref=f358e461]:
+                            - generic [ref=f358e462]:
+                              - generic [ref=f358e463]: 5.4K
+                              - generic [ref=f358e464]: Volume
+                            - generic [ref=f358e465]:
+                              - generic [ref=f358e466]: +8100%
+                              - generic [ref=f358e467]: Growth
+                        - generic [ref=f358e471]:
+                          - generic [ref=f358e472]: Anti-detect browser designed to hide and control digital fingerprints by spoofing various detectable parameters. It helps mask the user's identity and online activities, making it useful for managing multiple online identities and accessing restricted content. The Gologin browser is particularly beneficial for individuals and businesses needing to manage multiple social media accounts or engage in commercial activities requiring anonymity.
+                          - generic [ref=f358e476]: Track Topic
+                  - link "Zitadel 14.8K Volume +7700% Growth Software company based in St. Gallen, Switzerland, specializing in identity infrastructure and secure authentication management for applications. The company offers customizable solutions with easy APIs and programmable workflows, focusing on simplifying identity management for developers. Zitadel primarily targets developers and businesses seeking robust and flexible identity management solutions. Track Topic" [ref=f358e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/zitadel
+                    - link "Zitadel 14.8K Volume +7700% Growth Software company based in St. Gallen, Switzerland, specializing in identity infrastructure and secure authentication management for applications. The company offers customizable solutions with easy APIs and programmable workflows, focusing on simplifying identity management for developers. Zitadel primarily targets developers and businesses seeking robust and flexible identity management solutions. Track Topic" [ref=f358e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/zitadel
+                      - generic [ref=f358e480]:
+                        - generic [ref=f358e481]:
+                          - generic [ref=f358e483]: Zitadel
+                          - generic [ref=f358e486]:
+                            - generic [ref=f358e487]:
+                              - generic [ref=f358e488]: 14.8K
+                              - generic [ref=f358e489]: Volume
+                            - generic [ref=f358e490]:
+                              - generic [ref=f358e491]: +7700%
+                              - generic [ref=f358e492]: Growth
+                        - generic [ref=f358e496]:
+                          - generic [ref=f358e497]: Software company based in St. Gallen, Switzerland, specializing in identity infrastructure and secure authentication management for applications. The company offers customizable solutions with easy APIs and programmable workflows, focusing on simplifying identity management for developers. Zitadel primarily targets developers and businesses seeking robust and flexible identity management solutions.
+                          - generic [ref=f358e501]: Track Topic
+                  - link "Tonic ai 2.9K Volume +7500% Growth A company that provides tools for generating synthetic data, which can be used for software testing, machine learning model training, and data privacy compliance. The platform allows users to create realistic, privacy-preserving data that mimics the characteristics of their production data without exposing sensitive information, helping organizations to safely and efficiently develop and test their applications. Tonic.ai primarily serves businesses and developers who require secure and compliant data solutions for testing and development purposes. Track Topic" [ref=f358e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tonic-ai-cghkwDTu
+                    - link "Tonic ai 2.9K Volume +7500% Growth A company that provides tools for generating synthetic data, which can be used for software testing, machine learning model training, and data privacy compliance. The platform allows users to create realistic, privacy-preserving data that mimics the characteristics of their production data without exposing sensitive information, helping organizations to safely and efficiently develop and test their applications. Tonic.ai primarily serves businesses and developers who require secure and compliant data solutions for testing and development purposes. Track Topic" [ref=f358e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tonic-ai-cghkwDTu
+                      - generic [ref=f358e505]:
+                        - generic [ref=f358e506]:
+                          - generic [ref=f358e508]: Tonic ai
+                          - generic [ref=f358e511]:
+                            - generic [ref=f358e512]:
+                              - generic [ref=f358e513]: 2.9K
+                              - generic [ref=f358e514]: Volume
+                            - generic [ref=f358e515]:
+                              - generic [ref=f358e516]: +7500%
+                              - generic [ref=f358e517]: Growth
+                        - generic [ref=f358e521]:
+                          - generic [ref=f358e522]: A company that provides tools for generating synthetic data, which can be used for software testing, machine learning model training, and data privacy compliance. The platform allows users to create realistic, privacy-preserving data that mimics the characteristics of their production data without exposing sensitive information, helping organizations to safely and efficiently develop and test their applications. Tonic.ai primarily serves businesses and developers who require secure and compliant data solutions for testing and development purposes.
+                          - generic [ref=f358e526]: Track Topic
+                  - link "tailscale 1M Volume +7200% Growth Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups. Track Topic" [ref=f358e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/tailscale
+                    - link "tailscale 1M Volume +7200% Growth Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups. Track Topic" [ref=f358e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/tailscale
+                      - generic [ref=f358e530]:
+                        - generic [ref=f358e531]:
+                          - generic [ref=f358e533]: tailscale
+                          - generic [ref=f358e536]:
+                            - generic [ref=f358e537]:
+                              - generic [ref=f358e538]: 1M
+                              - generic [ref=f358e539]: Volume
+                            - generic [ref=f358e540]:
+                              - generic [ref=f358e541]: +7200%
+                              - generic [ref=f358e542]: Growth
+                        - generic [ref=f358e546]:
+                          - generic [ref=f358e547]: Service that provides secure network connectivity using WireGuard technology. It allows users to create a virtual private network (VPN) that connects devices across different networks as if they were on the same local network, simplifying the process of setting up and managing VPNs by handling network configuration, firewall rules, and NAT traversal. Tailscale is particularly useful for remote teams, developers, and IT professionals who need to securely connect to resources across different locations without the hassle of traditional VPN setups.
+                          - generic [ref=f358e551]: Track Topic
+                  - link "patronus ai 2.4K Volume +6900% Growth Company specializing in multilingual AI evaluation, providing technology to help manage and mitigate risks associated with generative AI. It differentiates itself by focusing on risk management in AI applications, offering tools to ensure safe and effective use of AI technologies across different languages. The target demographic includes businesses and organizations seeking to implement AI solutions while minimizing potential risks and ensuring compliance with safety standards. Track Topic" [ref=f358e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/patronus-ai-MKTCc9Lw
+                    - link "patronus ai 2.4K Volume +6900% Growth Company specializing in multilingual AI evaluation, providing technology to help manage and mitigate risks associated with generative AI. It differentiates itself by focusing on risk management in AI applications, offering tools to ensure safe and effective use of AI technologies across different languages. The target demographic includes businesses and organizations seeking to implement AI solutions while minimizing potential risks and ensuring compliance with safety standards. Track Topic" [ref=f358e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/patronus-ai-MKTCc9Lw
+                      - generic [ref=f358e555]:
+                        - generic [ref=f358e556]:
+                          - generic [ref=f358e558]: patronus ai
+                          - generic [ref=f358e561]:
+                            - generic [ref=f358e562]:
+                              - generic [ref=f358e563]: 2.4K
+                              - generic [ref=f358e564]: Volume
+                            - generic [ref=f358e565]:
+                              - generic [ref=f358e566]: +6900%
+                              - generic [ref=f358e567]: Growth
+                        - generic [ref=f358e571]:
+                          - generic [ref=f358e572]: Company specializing in multilingual AI evaluation, providing technology to help manage and mitigate risks associated with generative AI. It differentiates itself by focusing on risk management in AI applications, offering tools to ensure safe and effective use of AI technologies across different languages. The target demographic includes businesses and organizations seeking to implement AI solutions while minimizing potential risks and ensuring compliance with safety standards.
+                          - generic [ref=f358e576]: Track Topic
+                  - link "Projectdiscovery 4.4K Volume +6900% Growth Cloud-hosted security platform designed to provide continuous visibility across an organization's external attack surface. It focuses on detecting exploitable vulnerabilities and misconfigurations using automation, integration, and continuous scanning, helping organizations quickly resolve vulnerabilities at scale. The platform is primarily targeted at businesses and security teams seeking to enhance their cybersecurity posture and mitigate risks effectively. Track Topic" [ref=f358e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/projectdiscovery
+                    - link "Projectdiscovery 4.4K Volume +6900% Growth Cloud-hosted security platform designed to provide continuous visibility across an organization's external attack surface. It focuses on detecting exploitable vulnerabilities and misconfigurations using automation, integration, and continuous scanning, helping organizations quickly resolve vulnerabilities at scale. The platform is primarily targeted at businesses and security teams seeking to enhance their cybersecurity posture and mitigate risks effectively. Track Topic" [ref=f358e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/projectdiscovery
+                      - generic [ref=f358e580]:
+                        - generic [ref=f358e581]:
+                          - generic [ref=f358e583]: Projectdiscovery
+                          - generic [ref=f358e586]:
+                            - generic [ref=f358e587]:
+                              - generic [ref=f358e588]: 4.4K
+                              - generic [ref=f358e589]: Volume
+                            - generic [ref=f358e590]:
+                              - generic [ref=f358e591]: +6900%
+                              - generic [ref=f358e592]: Growth
+                        - generic [ref=f358e596]:
+                          - generic [ref=f358e597]: Cloud-hosted security platform designed to provide continuous visibility across an organization's external attack surface. It focuses on detecting exploitable vulnerabilities and misconfigurations using automation, integration, and continuous scanning, helping organizations quickly resolve vulnerabilities at scale. The platform is primarily targeted at businesses and security teams seeking to enhance their cybersecurity posture and mitigate risks effectively.
+                          - generic [ref=f358e601]: Track Topic
+                  - link "Picogrid 2.9K Volume +6400% Growth A defense technology company focused on developing products that integrate sensors, platforms, and operators across various domains including land, sea, air, and space. The company differentiates itself by providing comprehensive integration solutions that enhance situational awareness and operational efficiency in defense operations. Its primary target demographic includes military and defense organizations seeking advanced technological solutions for multi-domain operations. Track Topic" [ref=f358e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/picogrid-GB3bemwb
+                    - link "Picogrid 2.9K Volume +6400% Growth A defense technology company focused on developing products that integrate sensors, platforms, and operators across various domains including land, sea, air, and space. The company differentiates itself by providing comprehensive integration solutions that enhance situational awareness and operational efficiency in defense operations. Its primary target demographic includes military and defense organizations seeking advanced technological solutions for multi-domain operations. Track Topic" [ref=f358e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/picogrid-GB3bemwb
+                      - generic [ref=f358e605]:
+                        - generic [ref=f358e606]:
+                          - generic [ref=f358e608]: Picogrid
+                          - generic [ref=f358e611]:
+                            - generic [ref=f358e612]:
+                              - generic [ref=f358e613]: 2.9K
+                              - generic [ref=f358e614]: Volume
+                            - generic [ref=f358e615]:
+                              - generic [ref=f358e616]: +6400%
+                              - generic [ref=f358e617]: Growth
+                        - generic [ref=f358e621]:
+                          - generic [ref=f358e622]: A defense technology company focused on developing products that integrate sensors, platforms, and operators across various domains including land, sea, air, and space. The company differentiates itself by providing comprehensive integration solutions that enhance situational awareness and operational efficiency in defense operations. Its primary target demographic includes military and defense organizations seeking advanced technological solutions for multi-domain operations.
+                          - generic [ref=f358e626]: Track Topic
+                  - link "HiddenLayer 6.6K Volume +5900% Growth Software platform designed to provide real-time monitoring and awareness of a machine learning model's health and attack surface. It is lightweight and operates without needing access to the model or its training data, ensuring the security and operational integrity of AI models. HiddenLayer is particularly beneficial for organizations and data scientists who prioritize the security and robustness of their machine learning deployments. Track Topic" [ref=f358e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hiddenlayer
+                    - link "HiddenLayer 6.6K Volume +5900% Growth Software platform designed to provide real-time monitoring and awareness of a machine learning model's health and attack surface. It is lightweight and operates without needing access to the model or its training data, ensuring the security and operational integrity of AI models. HiddenLayer is particularly beneficial for organizations and data scientists who prioritize the security and robustness of their machine learning deployments. Track Topic" [ref=f358e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/hiddenlayer
+                      - generic [ref=f358e630]:
+                        - generic [ref=f358e631]:
+                          - generic [ref=f358e633]: HiddenLayer
+                          - generic [ref=f358e636]:
+                            - generic [ref=f358e637]:
+                              - generic [ref=f358e638]: 6.6K
+                              - generic [ref=f358e639]: Volume
+                            - generic [ref=f358e640]:
+                              - generic [ref=f358e641]: +5900%
+                              - generic [ref=f358e642]: Growth
+                        - generic [ref=f358e646]:
+                          - generic [ref=f358e647]: Software platform designed to provide real-time monitoring and awareness of a machine learning model's health and attack surface. It is lightweight and operates without needing access to the model or its training data, ensuring the security and operational integrity of AI models. HiddenLayer is particularly beneficial for organizations and data scientists who prioritize the security and robustness of their machine learning deployments.
+                          - generic [ref=f358e651]: Track Topic
+                  - link "Mostly ai 1.9K Volume +5900% Growth Company based in Vienna, Austria, specializing in creating synthetic data for AI model development and software testing. Their synthetic data sets mimic real customer data in detail but do not contain original personal data points, helping companies comply with privacy regulations like GDPR and ensuring fairness and unbiasedness in models. Mostly AI primarily serves Fortune 100 banks and insurers in North America and Europe, promoting a privacy-safe, ethical, and data-driven future. Track Topic" [ref=f358e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/mostly-ai
+                    - link "Mostly ai 1.9K Volume +5900% Growth Company based in Vienna, Austria, specializing in creating synthetic data for AI model development and software testing. Their synthetic data sets mimic real customer data in detail but do not contain original personal data points, helping companies comply with privacy regulations like GDPR and ensuring fairness and unbiasedness in models. Mostly AI primarily serves Fortune 100 banks and insurers in North America and Europe, promoting a privacy-safe, ethical, and data-driven future. Track Topic" [ref=f358e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/mostly-ai
+                      - generic [ref=f358e655]:
+                        - generic [ref=f358e656]:
+                          - generic [ref=f358e658]: Mostly ai
+                          - generic [ref=f358e661]:
+                            - generic [ref=f358e662]:
+                              - generic [ref=f358e663]: 1.9K
+                              - generic [ref=f358e664]: Volume
+                            - generic [ref=f358e665]:
+                              - generic [ref=f358e666]: +5900%
+                              - generic [ref=f358e667]: Growth
+                        - generic [ref=f358e671]:
+                          - generic [ref=f358e672]: Company based in Vienna, Austria, specializing in creating synthetic data for AI model development and software testing. Their synthetic data sets mimic real customer data in detail but do not contain original personal data points, helping companies comply with privacy regulations like GDPR and ensuring fairness and unbiasedness in models. Mostly AI primarily serves Fortune 100 banks and insurers in North America and Europe, promoting a privacy-safe, ethical, and data-driven future.
+                          - generic [ref=f358e676]: Track Topic
+                  - link "Quantinuum 22.2K Volume +5600% Growth A company focused on advancing quantum computing technology, Quantinuum announced a significant milestone in October 2023, marking the start of the 'Fully Fault Tolerant Age of Quantum Computers.' This development highlights their progress in creating more reliable quantum computing systems, which are expected to enhance computational capabilities and solve complex problems more efficiently than classical computers. The advancements made by Quantinuum are particularly relevant to industries and researchers seeking to leverage quantum computing for scientific, financial, and technological innovations. Track Topic" [ref=f358e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/quantinuum-yK6AgPr6
+                    - link "Quantinuum 22.2K Volume +5600% Growth A company focused on advancing quantum computing technology, Quantinuum announced a significant milestone in October 2023, marking the start of the 'Fully Fault Tolerant Age of Quantum Computers.' This development highlights their progress in creating more reliable quantum computing systems, which are expected to enhance computational capabilities and solve complex problems more efficiently than classical computers. The advancements made by Quantinuum are particularly relevant to industries and researchers seeking to leverage quantum computing for scientific, financial, and technological innovations. Track Topic" [ref=f358e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/quantinuum-yK6AgPr6
+                      - generic [ref=f358e680]:
+                        - generic [ref=f358e681]:
+                          - generic [ref=f358e683]: Quantinuum
+                          - generic [ref=f358e686]:
+                            - generic [ref=f358e687]:
+                              - generic [ref=f358e688]: 22.2K
+                              - generic [ref=f358e689]: Volume
+                            - generic [ref=f358e690]:
+                              - generic [ref=f358e691]: +5600%
+                              - generic [ref=f358e692]: Growth
+                        - generic [ref=f358e696]:
+                          - generic [ref=f358e697]: A company focused on advancing quantum computing technology, Quantinuum announced a significant milestone in October 2023, marking the start of the 'Fully Fault Tolerant Age of Quantum Computers.' This development highlights their progress in creating more reliable quantum computing systems, which are expected to enhance computational capabilities and solve complex problems more efficiently than classical computers. The advancements made by Quantinuum are particularly relevant to industries and researchers seeking to leverage quantum computing for scientific, financial, and technological innovations.
+                          - generic [ref=f358e701]: Track Topic
+                  - link "Infisical 27.1K Volume +5300% Growth Open-source, end-to-end encrypted platform designed for developers to manage their application secrets and synchronize them across their team and software development lifecycle. Infisical differentiates itself by providing robust security features and seamless integration capabilities, ensuring that sensitive information remains protected while being easily accessible to authorized team members. This platform is particularly beneficial for software development teams and organizations that prioritize security and efficient secret management in their development processes. Track Topic" [ref=f358e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/infisical
+                    - link "Infisical 27.1K Volume +5300% Growth Open-source, end-to-end encrypted platform designed for developers to manage their application secrets and synchronize them across their team and software development lifecycle. Infisical differentiates itself by providing robust security features and seamless integration capabilities, ensuring that sensitive information remains protected while being easily accessible to authorized team members. This platform is particularly beneficial for software development teams and organizations that prioritize security and efficient secret management in their development processes. Track Topic" [ref=f358e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/infisical
+                      - generic [ref=f358e705]:
+                        - generic [ref=f358e706]:
+                          - generic [ref=f358e708]: Infisical
+                          - generic [ref=f358e711]:
+                            - generic [ref=f358e712]:
+                              - generic [ref=f358e713]: 27.1K
+                              - generic [ref=f358e714]: Volume
+                            - generic [ref=f358e715]:
+                              - generic [ref=f358e716]: +5300%
+                              - generic [ref=f358e717]: Growth
+                        - generic [ref=f358e721]:
+                          - generic [ref=f358e722]: Open-source, end-to-end encrypted platform designed for developers to manage their application secrets and synchronize them across their team and software development lifecycle. Infisical differentiates itself by providing robust security features and seamless integration capabilities, ensuring that sensitive information remains protected while being easily accessible to authorized team members. This platform is particularly beneficial for software development teams and organizations that prioritize security and efficient secret management in their development processes.
+                          - generic [ref=f358e726]: Track Topic
+                  - link "Arthur ai 1.3K Volume +4900% Growth Industry-leading MLOps platform that simplifies the deployment, monitoring, and management of traditional and generative AI models. Arthur AI ensures scalability, security, compliance, and efficient enterprise use, differentiating itself with robust monitoring and governance features. The platform is primarily targeted at enterprises and organizations seeking to streamline their AI operations and ensure compliance and security in their AI deployments. Track Topic" [ref=f358e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arthur-ai
+                    - link "Arthur ai 1.3K Volume +4900% Growth Industry-leading MLOps platform that simplifies the deployment, monitoring, and management of traditional and generative AI models. Arthur AI ensures scalability, security, compliance, and efficient enterprise use, differentiating itself with robust monitoring and governance features. The platform is primarily targeted at enterprises and organizations seeking to streamline their AI operations and ensure compliance and security in their AI deployments. Track Topic" [ref=f358e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arthur-ai
+                      - generic [ref=f358e730]:
+                        - generic [ref=f358e731]:
+                          - generic [ref=f358e733]: Arthur ai
+                          - generic [ref=f358e736]:
+                            - generic [ref=f358e737]:
+                              - generic [ref=f358e738]: 1.3K
+                              - generic [ref=f358e739]: Volume
+                            - generic [ref=f358e740]:
+                              - generic [ref=f358e741]: +4900%
+                              - generic [ref=f358e742]: Growth
+                        - generic [ref=f358e746]:
+                          - generic [ref=f358e747]: Industry-leading MLOps platform that simplifies the deployment, monitoring, and management of traditional and generative AI models. Arthur AI ensures scalability, security, compliance, and efficient enterprise use, differentiating itself with robust monitoring and governance features. The platform is primarily targeted at enterprises and organizations seeking to streamline their AI operations and ensure compliance and security in their AI deployments.
+                          - generic [ref=f358e751]: Track Topic
+                  - link "Privacy Bee 5.4K Volume +4400% Growth Privacy Bee is a software company that provides proactive privacy protection services to reduce the risk of identity theft and hacking. The company differentiates itself by focusing on de-risking privacy issues before they occur, rather than just addressing them after they arise. Privacy Bee primarily targets individuals and businesses seeking comprehensive privacy protection and risk mitigation solutions. Track Topic" [ref=f358e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/privacy-bee
+                    - link "Privacy Bee 5.4K Volume +4400% Growth Privacy Bee is a software company that provides proactive privacy protection services to reduce the risk of identity theft and hacking. The company differentiates itself by focusing on de-risking privacy issues before they occur, rather than just addressing them after they arise. Privacy Bee primarily targets individuals and businesses seeking comprehensive privacy protection and risk mitigation solutions. Track Topic" [ref=f358e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/privacy-bee
+                      - generic [ref=f358e755]:
+                        - generic [ref=f358e756]:
+                          - generic [ref=f358e758]: Privacy Bee
+                          - generic [ref=f358e761]:
+                            - generic [ref=f358e762]:
+                              - generic [ref=f358e763]: 5.4K
+                              - generic [ref=f358e764]: Volume
+                            - generic [ref=f358e765]:
+                              - generic [ref=f358e766]: +4400%
+                              - generic [ref=f358e767]: Growth
+                        - generic [ref=f358e771]:
+                          - generic [ref=f358e772]: Privacy Bee is a software company that provides proactive privacy protection services to reduce the risk of identity theft and hacking. The company differentiates itself by focusing on de-risking privacy issues before they occur, rather than just addressing them after they arise. Privacy Bee primarily targets individuals and businesses seeking comprehensive privacy protection and risk mitigation solutions.
+                          - generic [ref=f358e776]: Track Topic
+                  - link "Green House Data 170 Volume +3200% Growth A data center and managed services provider headquartered in Cheyenne, Wyoming, United States. The company, now known as Lunavi, operates a campus with 45,000 square feet of data center space, offering a range of IT services including cloud hosting, colocation, and disaster recovery. Green House Data primarily serves businesses seeking reliable and scalable IT infrastructure solutions. Track Topic" [ref=f358e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/green-house-data
+                    - link "Green House Data 170 Volume +3200% Growth A data center and managed services provider headquartered in Cheyenne, Wyoming, United States. The company, now known as Lunavi, operates a campus with 45,000 square feet of data center space, offering a range of IT services including cloud hosting, colocation, and disaster recovery. Green House Data primarily serves businesses seeking reliable and scalable IT infrastructure solutions. Track Topic" [ref=f358e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/green-house-data
+                      - generic [ref=f358e780]:
+                        - generic [ref=f358e781]:
+                          - generic [ref=f358e783]: Green House Data
+                          - generic [ref=f358e786]:
+                            - generic [ref=f358e787]:
+                              - generic [ref=f358e788]: "170"
+                              - generic [ref=f358e789]: Volume
+                            - generic [ref=f358e790]:
+                              - generic [ref=f358e791]: +3200%
+                              - generic [ref=f358e792]: Growth
+                        - generic [ref=f358e796]:
+                          - generic [ref=f358e797]: A data center and managed services provider headquartered in Cheyenne, Wyoming, United States. The company, now known as Lunavi, operates a campus with 45,000 square feet of data center space, offering a range of IT services including cloud hosting, colocation, and disaster recovery. Green House Data primarily serves businesses seeking reliable and scalable IT infrastructure solutions.
+                          - generic [ref=f358e801]: Track Topic
+                  - link "Semgrep 33.1K Volume +3200% Growth Semgrep is an open-source static analysis tool designed to detect bugs and enforce coding standards across various programming languages. It offers features such as customizable rule sets, rapid code scanning, and integration into development workflows, enabling early detection of security vulnerabilities and code inconsistencies. Semgrep primarily serves developers and security teams seeking to enhance code quality and maintain robust security practices. en.wikipedia.org +5 info.juliahub.com +5 M Track Topic" [ref=f358e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/semgrep
+                    - link "Semgrep 33.1K Volume +3200% Growth Semgrep is an open-source static analysis tool designed to detect bugs and enforce coding standards across various programming languages. It offers features such as customizable rule sets, rapid code scanning, and integration into development workflows, enabling early detection of security vulnerabilities and code inconsistencies. Semgrep primarily serves developers and security teams seeking to enhance code quality and maintain robust security practices. en.wikipedia.org +5 info.juliahub.com +5 M Track Topic" [ref=f358e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/semgrep
+                      - generic [ref=f358e805]:
+                        - generic [ref=f358e806]:
+                          - generic [ref=f358e808]: Semgrep
+                          - generic [ref=f358e811]:
+                            - generic [ref=f358e812]:
+                              - generic [ref=f358e813]: 33.1K
+                              - generic [ref=f358e814]: Volume
+                            - generic [ref=f358e815]:
+                              - generic [ref=f358e816]: +3200%
+                              - generic [ref=f358e817]: Growth
+                        - generic [ref=f358e821]:
+                          - generic [ref=f358e822]: Semgrep is an open-source static analysis tool designed to detect bugs and enforce coding standards across various programming languages. It offers features such as customizable rule sets, rapid code scanning, and integration into development workflows, enabling early detection of security vulnerabilities and code inconsistencies. Semgrep primarily serves developers and security teams seeking to enhance code quality and maintain robust security practices. en.wikipedia.org +5 info.juliahub.com +5 M
+                          - generic [ref=f358e826]: Track Topic
+                  - link "Proton drive 165K Volume +3000% Growth Proton is a privacy-focused technology company offering secure online services including email, cloud storage, VPN, and calendar solutions. Its products are distinguished by end-to-end encryption, zero-access architecture, and open-source transparency, aimed at maximizing user privacy and data protection. Proton primarily targets individuals, professionals, and organizations concerned with digital security, privacy rights, and secure communication. Track Topic" [ref=f358e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/proton-drive-MgA6uCY7
+                    - link "Proton drive 165K Volume +3000% Growth Proton is a privacy-focused technology company offering secure online services including email, cloud storage, VPN, and calendar solutions. Its products are distinguished by end-to-end encryption, zero-access architecture, and open-source transparency, aimed at maximizing user privacy and data protection. Proton primarily targets individuals, professionals, and organizations concerned with digital security, privacy rights, and secure communication. Track Topic" [ref=f358e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/proton-drive-MgA6uCY7
+                      - generic [ref=f358e830]:
+                        - generic [ref=f358e831]:
+                          - generic [ref=f358e833]: Proton drive
+                          - generic [ref=f358e836]:
+                            - generic [ref=f358e837]:
+                              - generic [ref=f358e838]: 165K
+                              - generic [ref=f358e839]: Volume
+                            - generic [ref=f358e840]:
+                              - generic [ref=f358e841]: +3000%
+                              - generic [ref=f358e842]: Growth
+                        - generic [ref=f358e846]:
+                          - generic [ref=f358e847]: Proton is a privacy-focused technology company offering secure online services including email, cloud storage, VPN, and calendar solutions. Its products are distinguished by end-to-end encryption, zero-access architecture, and open-source transparency, aimed at maximizing user privacy and data protection. Proton primarily targets individuals, professionals, and organizations concerned with digital security, privacy rights, and secure communication.
+                          - generic [ref=f358e851]: Track Topic
+                  - link "brightdata 27.1K Volume +2767% Growth Bright Data is a web data platform that provides tools for collecting, accessing, and analyzing large-scale online information through proxies, APIs, and datasets. It distinguishes itself with a global proxy network of over 150 million IPs, AI-ready data solutions, customizable scrapers, and enterprise-grade infrastructure designed for real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and AI developers who require reliable, large-scale data acquisition for business intelligence, market research, and model training. Track Topic" [ref=f358e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/brightdata
+                    - link "brightdata 27.1K Volume +2767% Growth Bright Data is a web data platform that provides tools for collecting, accessing, and analyzing large-scale online information through proxies, APIs, and datasets. It distinguishes itself with a global proxy network of over 150 million IPs, AI-ready data solutions, customizable scrapers, and enterprise-grade infrastructure designed for real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and AI developers who require reliable, large-scale data acquisition for business intelligence, market research, and model training. Track Topic" [ref=f358e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/brightdata
+                      - generic [ref=f358e855]:
+                        - generic [ref=f358e856]:
+                          - generic [ref=f358e858]: brightdata
+                          - generic [ref=f358e861]:
+                            - generic [ref=f358e862]:
+                              - generic [ref=f358e863]: 27.1K
+                              - generic [ref=f358e864]: Volume
+                            - generic [ref=f358e865]:
+                              - generic [ref=f358e866]: +2767%
+                              - generic [ref=f358e867]: Growth
+                        - generic [ref=f358e871]:
+                          - generic [ref=f358e872]: Bright Data is a web data platform that provides tools for collecting, accessing, and analyzing large-scale online information through proxies, APIs, and datasets. It distinguishes itself with a global proxy network of over 150 million IPs, AI-ready data solutions, customizable scrapers, and enterprise-grade infrastructure designed for real-time, structured web data extraction. Bright Data is primarily targeted at enterprises, researchers, and AI developers who require reliable, large-scale data acquisition for business intelligence, market research, and model training.
+                          - generic [ref=f358e876]: Track Topic
+                  - link "Palantir Gotham 18.1K Volume +2750% Growth Software platform developed by Palantir Technologies for integrating, managing, and analyzing large volumes of data. It is widely used by government agencies, law enforcement, and commercial organizations for intelligence analysis, investigations, and operations, allowing users to visualize complex data sets and uncover hidden patterns. The platform primarily benefits analysts and decision-makers who require comprehensive data insights for strategic and operational purposes. Track Topic" [ref=f358e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/palantir-gotham
+                    - link "Palantir Gotham 18.1K Volume +2750% Growth Software platform developed by Palantir Technologies for integrating, managing, and analyzing large volumes of data. It is widely used by government agencies, law enforcement, and commercial organizations for intelligence analysis, investigations, and operations, allowing users to visualize complex data sets and uncover hidden patterns. The platform primarily benefits analysts and decision-makers who require comprehensive data insights for strategic and operational purposes. Track Topic" [ref=f358e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/palantir-gotham
+                      - generic [ref=f358e880]:
+                        - generic [ref=f358e881]:
+                          - generic [ref=f358e883]: Palantir Gotham
+                          - generic [ref=f358e886]:
+                            - generic [ref=f358e887]:
+                              - generic [ref=f358e888]: 18.1K
+                              - generic [ref=f358e889]: Volume
+                            - generic [ref=f358e890]:
+                              - generic [ref=f358e891]: +2750%
+                              - generic [ref=f358e892]: Growth
+                        - generic [ref=f358e896]:
+                          - generic [ref=f358e897]: Software platform developed by Palantir Technologies for integrating, managing, and analyzing large volumes of data. It is widely used by government agencies, law enforcement, and commercial organizations for intelligence analysis, investigations, and operations, allowing users to visualize complex data sets and uncover hidden patterns. The platform primarily benefits analysts and decision-makers who require comprehensive data insights for strategic and operational purposes.
+                          - generic [ref=f358e901]: Track Topic
+                  - link "Matrix ai 2.9K Volume +2700% Growth Software company based in North Sydney, Australia, specializing in machine learning and cybersecurity consultancy. Matrix AI offers solutions in areas such as Blockchain, Metaverse, Web3, NFTs, Industry 4.0, Smart cities, and Decentralized Identifiers, differentiating itself with a focus on advanced technological integration and security. The company's services are primarily targeted at businesses and organizations seeking cutting-edge technology solutions and robust cybersecurity measures. Track Topic" [ref=f358e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/matrix-ai
+                    - link "Matrix ai 2.9K Volume +2700% Growth Software company based in North Sydney, Australia, specializing in machine learning and cybersecurity consultancy. Matrix AI offers solutions in areas such as Blockchain, Metaverse, Web3, NFTs, Industry 4.0, Smart cities, and Decentralized Identifiers, differentiating itself with a focus on advanced technological integration and security. The company's services are primarily targeted at businesses and organizations seeking cutting-edge technology solutions and robust cybersecurity measures. Track Topic" [ref=f358e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/matrix-ai
+                      - generic [ref=f358e905]:
+                        - generic [ref=f358e906]:
+                          - generic [ref=f358e908]: Matrix ai
+                          - generic [ref=f358e911]:
+                            - generic [ref=f358e912]:
+                              - generic [ref=f358e913]: 2.9K
+                              - generic [ref=f358e914]: Volume
+                            - generic [ref=f358e915]:
+                              - generic [ref=f358e916]: +2700%
+                              - generic [ref=f358e917]: Growth
+                        - generic [ref=f358e921]:
+                          - generic [ref=f358e922]: Software company based in North Sydney, Australia, specializing in machine learning and cybersecurity consultancy. Matrix AI offers solutions in areas such as Blockchain, Metaverse, Web3, NFTs, Industry 4.0, Smart cities, and Decentralized Identifiers, differentiating itself with a focus on advanced technological integration and security. The company's services are primarily targeted at businesses and organizations seeking cutting-edge technology solutions and robust cybersecurity measures.
+                          - generic [ref=f358e926]: Track Topic
+                  - link "Copyleaks 368K Volume +2500% Growth Plagiarism detection software and platform that integrates directly into the Canvas SpeedGrader. Copyleaks identifies instances of copied or plagiarized content to ensure the originality of students' work, providing detailed reports and insights to educators. It is primarily used by educational institutions and instructors to maintain academic integrity and uphold high standards of student work. Track Topic" [ref=f358e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/copyleaks
+                    - link "Copyleaks 368K Volume +2500% Growth Plagiarism detection software and platform that integrates directly into the Canvas SpeedGrader. Copyleaks identifies instances of copied or plagiarized content to ensure the originality of students' work, providing detailed reports and insights to educators. It is primarily used by educational institutions and instructors to maintain academic integrity and uphold high standards of student work. Track Topic" [ref=f358e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/copyleaks
+                      - generic [ref=f358e930]:
+                        - generic [ref=f358e931]:
+                          - generic [ref=f358e933]: Copyleaks
+                          - generic [ref=f358e936]:
+                            - generic [ref=f358e937]:
+                              - generic [ref=f358e938]: 368K
+                              - generic [ref=f358e939]: Volume
+                            - generic [ref=f358e940]:
+                              - generic [ref=f358e941]: +2500%
+                              - generic [ref=f358e942]: Growth
+                        - generic [ref=f358e946]:
+                          - generic [ref=f358e947]: Plagiarism detection software and platform that integrates directly into the Canvas SpeedGrader. Copyleaks identifies instances of copied or plagiarized content to ensure the originality of students' work, providing detailed reports and insights to educators. It is primarily used by educational institutions and instructors to maintain academic integrity and uphold high standards of student work.
+                          - generic [ref=f358e951]: Track Topic
+                  - link "Plausible analytics 9.9K Volume +2500% Growth Web analytics tool designed to provide essential insights into website traffic while prioritizing user privacy. It offers a straightforward interface that presents all necessary information on a single page, eliminating the need for custom reports or complex menus, making it accessible and easy to use. Plausible Analytics is ideal for website owners and digital marketers who seek a simple, privacy-focused solution for tracking and understanding their web traffic. Track Topic" [ref=f358e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plausible-analytics
+                    - link "Plausible analytics 9.9K Volume +2500% Growth Web analytics tool designed to provide essential insights into website traffic while prioritizing user privacy. It offers a straightforward interface that presents all necessary information on a single page, eliminating the need for custom reports or complex menus, making it accessible and easy to use. Plausible Analytics is ideal for website owners and digital marketers who seek a simple, privacy-focused solution for tracking and understanding their web traffic. Track Topic" [ref=f358e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plausible-analytics
+                      - generic [ref=f358e955]:
+                        - generic [ref=f358e956]:
+                          - generic [ref=f358e958]: Plausible analytics
+                          - generic [ref=f358e961]:
+                            - generic [ref=f358e962]:
+                              - generic [ref=f358e963]: 9.9K
+                              - generic [ref=f358e964]: Volume
+                            - generic [ref=f358e965]:
+                              - generic [ref=f358e966]: +2500%
+                              - generic [ref=f358e967]: Growth
+                        - generic [ref=f358e971]:
+                          - generic [ref=f358e972]: Web analytics tool designed to provide essential insights into website traffic while prioritizing user privacy. It offers a straightforward interface that presents all necessary information on a single page, eliminating the need for custom reports or complex menus, making it accessible and easy to use. Plausible Analytics is ideal for website owners and digital marketers who seek a simple, privacy-focused solution for tracking and understanding their web traffic.
+                          - generic [ref=f358e976]: Track Topic
+                  - link "SumSub 49.5K Volume +2467% Growth Verification platform that assists businesses in monitoring and preventing fraud on a global scale. It provides solutions for identity verification, compliance, and anti-fraud measures, helping companies ensure secure and compliant customer interactions. SumSub primarily targets businesses that require robust verification processes to mitigate fraud and adhere to regulatory standards. Track Topic" [ref=f358e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sumsub
+                    - link "SumSub 49.5K Volume +2467% Growth Verification platform that assists businesses in monitoring and preventing fraud on a global scale. It provides solutions for identity verification, compliance, and anti-fraud measures, helping companies ensure secure and compliant customer interactions. SumSub primarily targets businesses that require robust verification processes to mitigate fraud and adhere to regulatory standards. Track Topic" [ref=f358e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sumsub
+                      - generic [ref=f358e980]:
+                        - generic [ref=f358e981]:
+                          - generic [ref=f358e983]: SumSub
+                          - generic [ref=f358e986]:
+                            - generic [ref=f358e987]:
+                              - generic [ref=f358e988]: 49.5K
+                              - generic [ref=f358e989]: Volume
+                            - generic [ref=f358e990]:
+                              - generic [ref=f358e991]: +2467%
+                              - generic [ref=f358e992]: Growth
+                        - generic [ref=f358e996]:
+                          - generic [ref=f358e997]: Verification platform that assists businesses in monitoring and preventing fraud on a global scale. It provides solutions for identity verification, compliance, and anti-fraud measures, helping companies ensure secure and compliant customer interactions. SumSub primarily targets businesses that require robust verification processes to mitigate fraud and adhere to regulatory standards.
+                          - generic [ref=f358e1001]: Track Topic
+                - generic [ref=f358e1003]:
+                  - generic [ref=f358e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f358e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-exploding-topics-by-growth?page=2&brands=true
+                  - link "3" [ref=f358e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-exploding-topics-by-growth?page=3&brands=true
+                  - link [ref=f358e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/cybersecurity-exploding-topics-by-growth?page=2&brands=true
+                    - img [ref=f358e1008]
+              - contentinfo [ref=f358e1010]:
+                - paragraph [ref=f358e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f357e39]:
+          - list "유용한 링크" [ref=f357e41]:
+            - listitem [ref=f357e42]:
+              - link "쿠키 설정" [ref=f357e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f357e44]:
+              - link "법률 정보" [ref=f357e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f357e46]:
+              - link "문의하기" [ref=f357e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f357e48] [cursor=pointer]
+        - contentinfo [ref=f357e53]:
+          - generic [ref=f357e54]:
+            - generic [ref=f357e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f357e56]
+              - paragraph [ref=f357e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f357e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f357e59]:
+              - generic [ref=f357e60]:
+                - paragraph [ref=f357e61]: Semrush
+                - list [ref=f357e62]:
+                  - listitem [ref=f357e63]:
+                    - link "Semrush One" [ref=f357e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f357e65]:
+                    - link "기능" [ref=f357e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f357e67]:
+                    - link "가격" [ref=f357e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f357e69]:
+                    - link "Semrush 비교" [ref=f357e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f357e71]:
+                    - link "성공사례" [ref=f357e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f357e73]:
+                    - link "통계 자료 및 수치" [ref=f357e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f357e75]:
+                    - link "제휴 프로그램" [ref=f357e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f357e77]:
+                - paragraph [ref=f357e78]: 추가 도구
+                - list [ref=f357e79]:
+                  - listitem [ref=f357e80]:
+                    - link "엔터프라이즈 SEO" [ref=f357e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f357e82]:
+                    - link "엔터프라이즈 AIO" [ref=f357e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f357e84]:
+                    - link "엔터프라이즈 SI" [ref=f357e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f357e86]:
+                    - link "Insights24" [ref=f357e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f357e88]:
+                    - link "Mfour" [ref=f357e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f357e90]:
+                    - link "App Center" [ref=f357e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f357e92]:
+                    - link "상위 웹사이트" [ref=f357e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f357e94]:
+                    - link "무료 도구" [ref=f357e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f357e96]:
+                    - link "Sensor" [ref=f357e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f357e98]:
+                - paragraph [ref=f357e99]: 회사
+                - list [ref=f357e100]:
+                  - listitem [ref=f357e101]:
+                    - link "회사 정보" [ref=f357e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f357e103]:
+                    - link "뉴스" [ref=f357e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f357e105]:
+                    - link "지원 가능 직무" [ref=f357e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f357e107]:
+                    - link "파트너" [ref=f357e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f357e109]:
+                    - link "Semrush Select" [ref=f357e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f357e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f357e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f357e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f357e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f357e115]:
+                    - link "문의하기" [ref=f357e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f357e117]:
+                - generic [ref=f357e118]:
+                  - paragraph [ref=f357e119]: 지원
+                  - list [ref=f357e120]:
+                    - listitem [ref=f357e121]:
+                      - link "지식 베이스" [ref=f357e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f357e123]:
+                      - link "아카데미" [ref=f357e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f357e125]:
+                      - link "Semrush API" [ref=f357e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f357e127]:
+                  - paragraph [ref=f357e128]: 업계 뉴스
+                  - list [ref=f357e129]:
+                    - listitem [ref=f357e130]:
+                      - link "Semrush 블로그" [ref=f357e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f357e132]:
+                      - link "웨비나" [ref=f357e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f357e134]:
+                      - link "앰배서더 프로그램" [ref=f357e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f357e136]:
+              - list [ref=f357e137]:
+                - listitem [ref=f357e138]:
+                  - link "Semrush linkedin" [ref=f357e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f357e140]:
+                  - link "Semrush instagram" [ref=f357e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f357e142]:
+                  - link "Semrush tiktok" [ref=f357e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f357e144]:
+                  - link "Semrush youtube" [ref=f357e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f357e146]:
+                  - link "Semrush facebook" [ref=f357e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f357e148]:
+                  - link "Semrush twitter" [ref=f357e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f357e150]:
+                - link "Adobe" [ref=f357e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f357e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f357e154]:
+              - listitem [ref=f357e155]:
+                - link "개인정보처리방침" [ref=f357e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f357e157]:
+                - link "서비스 약관" [ref=f357e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f357e159]:
+                - link "쿠키 설정" [ref=f357e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f357e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f357e164]:
+    
+  - button "Open Intercom Messenger" [ref=f357e165] [cursor=pointer]:
+    - img [ref=f357e167]
+    - generic:
+      - img

@@ -1,0 +1,167 @@
+<div class="item">
+  <span class="item-id mono">C01</span>
+  <div>
+    <p class="item-title">서드파티 AI API가 광고한 모델 품질을 실제로 지키는지 감시하는 도구</p>
+    <p class="item-reason">경쟁사(OpenRouter)가 이미 비슷한 기능을 자체 제공 — 조기탈락. <span class="followup">→ 더 좁힌 "독립검증" 버전은 최종 생존 후보로 부활 (위 참조)</span></p>
+    <details class="item-detail">
+      <summary>근거·출처 자세히 보기</summary>
+      <div class="detail-body">
+        <p><strong>원본 각도 — Method D 킬 사유(2026-07-04 조사):</strong> OpenRouter가 이미 <code>provider.quantizations</code> 필드로 프로바이더별 양자화 레벨(int4/int8/fp4/fp6/fp8/fp16/bf16/fp32) 필터링 기능을 라우팅 API에 내장 제공 중이었다 — C01의 핵심 가치제안(서드파티 프로바이더의 양자화 감시)과 정면으로 겹친다. OpenRouter는 누적 펀딩 $173M(Seed $12.5M a16z 리드, Series A $28M Menlo Ventures 2025-04, Series B $113M CapitalG 2026), 밸류 $1.3B(2026-05 유니콘 달성)로 Method D 킬 기준(펀딩 $10M+ 경쟁사)을 충족했다.</p>
+        <p><strong>카브아웃(독립검증) 재검증 — 왜 이 각도만 살아남았나:</strong> 다만 OpenRouter의 이 필드는 프로바이더가 스스로 신고(self-reported)한 값일 뿐, 실제 서빙 중인 가중치를 참조모델과 독립적으로 비교·검증하는 기능은 아니다(OpenRouter 공식 문서 어디에도 "우리가 검증한다"는 서술이 없음을 확인). 이 좁은 틈(실서빙 출력↔참조모델 비교 기반 독립 검증)에서 상용 경쟁사를 다시 찾아본 결과, 발견된 것은 전부 학술 연구 단계뿐이었다 — Adam Karvonen 개인 블로그의 Token-DiFR/Activation-DiFR 기법, arXiv 논문 4편(2511.20621 등). 펀딩받은 상용 스타트업은 확인되지 않아 Method D 재검증을 통과(PASS)했다. 이후 Stage3 딥다이브에서 독립DP 7개(r/LocalLLaMA 792표, Google개발자포럼, OpenAI 다운그레이드 보도, CISPA 연구 등)로 페인 신호를 재확인하고 최종 <strong>53/100(HOLD)</strong>으로 최종 생존 후보 목록에 부활시켰다 — 6개 차원 상세 점수표는 위 "최종까지 살아남은 3개" 카드(53/100, "다른 회사가 광고한 AI모델이 실제로는 몰래 성능을 낮춘 건 아닌지…")를 참조. 남은 갭: 학술 관심 자체가 타이밍상 "너무 이르다"는 반대신호(MRS 데스크프록시 ≈3.2/10)이자, OpenRouter가 2026-03 출시한 "Auto Exacto"(품질 라우팅) 기능이 향후 이 틈을 스스로 흡수할 위험이 문서화됨.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <a href="https://openrouter.ai/docs/guides/routing/provider-selection" target="_blank">OpenRouter Docs — Provider Routing</a>,
+          <span class="no-url">출처: TechCrunch/Sacra/Tracxn, OpenRouter 펀딩·밸류($173M/$1.3B) 보도, 2026-05(URL 미확보)</span>,
+          <a href="https://adamkarvonen.github.io/machine_learning/2025/11/28/difr.html" target="_blank">Adam Karvonen — DiFR 블로그</a>,
+          <a href="https://arxiv.org/pdf/2511.20621" target="_blank">arXiv 2511.20621</a>,
+          <a href="https://arxiv.org/pdf/2504.04715" target="_blank">arXiv 2504.04715</a>,
+          <a href="https://arxiv.org/pdf/2506.06975" target="_blank">arXiv 2506.06975</a>,
+          <a href="https://www.reddit.com/r/LocalLLaMA/comments/1nr3n2r/" target="_blank">r/LocalLLaMA — "third party provider… lobotomize a model" (792표, 2025-10)</a>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill kill">조기탈락</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C02</span>
+  <div>
+    <p class="item-title">내 컴퓨터 사양에 맞는 AI모델 압축 설정을 추천해주는 도구</p>
+    <p class="item-reason">경쟁사는 없었지만 이유가 있었습니다 — 무료 계산기가 이미 10개 이상 있어서 아무도 돈 낼 이유가 없었습니다.</p>
+    <details class="item-detail">
+      <summary>근거·출처 자세히 보기</summary>
+      <div class="detail-body">
+        <p><strong>Method D — PASS 사유(2026-07-04):</strong> "하드웨어별 VRAM/양자화 레벨 자동 프로파일링+추천" 각도에서 펀딩 $10M+ 경쟁사를 찾지 못했다. 검색에서 나온 것은 전부 개인/소규모 블로그성 무료 계산기(법인격·펀딩 근거 전무)뿐이었다. 원 페인포인트는 ollama#13677(AMD GPU VRAM 오탐지, 2026-01, BIOS 16GB 할당인데 8GB만 인식)과 ollama#14674(72B+ 모델에서 양자화 세밀조정 불가·사전 메모리 요구량 확인 불가, 2026-03)로 확인됨.</p>
+        <p><strong>Stage3 딥다이브 6개 차원 점수 — 규칙4 결함시정 재구성판(2026-07-04):</strong> 최초 기재값(가중합 59.0 / 최종 39.0)은 6개 차원 개별 점수의 근거가 raw 어디에도 남아있지 않아 계산을 재현할 수 없다는 결함(§4-2-9 위반)이 검증 라운드1에서 지적됐다. 아래는 raw(<code>raw/stage3-c02/research-notes.md</code>)의 서술을 <code>raw/phase7-fix/c02-score-reconstruction.md</code>에서 투명하게 재구성한 표다. <strong>⚠️</strong> 표시는 raw에 명시적 숫자가 없어 정성 서술로부터 사후 추정한 차원, 타이밍(MRS) 한 줄만 raw 원문에 이미 있던 계산식 그대로다.</p>
+        <table class="score-table">
+          <tr><th>차원</th><th class="num">가중치</th><th class="num">점수</th><th>근거</th></tr>
+          <tr><td>WTP(ODI 포함)</td><td class="num">25%</td><td class="num">3 ⚠️</td><td>유료 VRAM/양자화 계산기 0건(무료 8개+ 확인) + WhichLLM(가장 근접한 "제품")도 완전 무료 MIT 오픈소스. 검색의도는 정보성(informational) 우세, 트랜잭셔널 키워드 미확인. ODI=9(언더서비스)는 지불의사와는 별개 신호</td></tr>
+          <tr><td>유통+PLG</td><td class="num">20%</td><td class="num">8 ⚠️</td><td>r/LocalLLaMA(766k 또는 266.5k, 소스 상충하나 둘 다 기준 압도적 충족)·Ollama Discord 197,239명·GitHub 165k+ stars/52M 월간 다운로드로 §4A "1만명+ 커뮤니티" 기준을 다중 채널로 충족. PLG 자가확산은 정성 추정만(정량 미확보)</td></tr>
+          <tr><td>경쟁공백</td><td class="num">20%</td><td class="num">4 ⚠️</td><td>펀딩경쟁사는 없으나(Method D 확인) 무료 대체재 10개+가 이미 니치를 커머디티화 — raw 원문이 "경쟁공백이자 동시에 반대신호"라고 직접 명시</td></tr>
+          <tr><td>1인개발적합성(구조적모트)</td><td class="num">15%</td><td class="num">3</td><td>raw 자기부정: "클라우드 대기업이 구조적으로 못 따라오는 모트 아님" — VRAM/양자화 계산은 공식·벤치마크 데이터 기반이라 Nvidia/Google/Meta가 원하면 즉시 더 정확한 버전을 무료로 낼 수 있음. opportunity-evaluation.md §1의 "broad AI/LLM skill match ≠ structural moat" 경고에 정확히 해당</td></tr>
+          <tr><td>타이밍/MRS 데스크프록시</td><td class="num">10%</td><td class="num">5.8</td><td>raw §5에 이미 있던 7개 신호 가중평균 계산식 그대로: 검색트렌드6·펀딩속도2·경쟁밀도5·고객성숙도8·인프라성숙도7·미디어관심4·규제명확성8 (재구성 아님, raw 원문 수치)</td></tr>
+          <tr><td>페인빈도×강도</td><td class="num">10%</td><td class="num">4 ⚠️</td><td>빈도 HIGH(신규 모델/하드웨어 시도할 때마다 반복)×강도 LOW~MODERATE(크래시·OOM은 우회 가능, 업무중단급 아님) → Vitamin Zone("있으면 좋지만 돈은 잘 안 냄")</td></tr>
+        </table>
+        <div class="final-calc">
+          가중합 = 3×.25 + 8×.20 + 4×.20 + 3×.15 + 5.8×.10 + 4×.10<br>
+          &nbsp;&nbsp;= 0.75 + 1.60 + 0.80 + 0.45 + 0.58 + 0.40 = <strong>4.58 → 45.8/100</strong>(감점 전)<br>
+          감점: 니치협소(무료대체재 과다·바텀업TAM 소규모) + 인프라복잡도(신규 아키텍처마다 계산 로직 갱신 필요) 2개 랜드마인 → <strong>−20</strong><br>
+          <strong>최종 45.8 − 20 = 25.8/100 → REJECT(&lt;50 밴드)</strong><br>
+          <span style="opacity:.75">기존 기재값(59.0/39.0)에서 규칙4 결함시정으로 −13.2p 하향 — 판정 방향(REJECT)은 동일</span>
+        </div>
+        <p><strong>무료 경쟁 계산기(WTP 근거, 전부 무료로 확인·2026-07-04 조사):</strong></p>
+        <ul>
+          <li><span class="no-url">NyxKrage LLM Model VRAM Calculator (Hugging Face Space, URL 미확보)</span></li>
+          <li><a href="https://apxml.com/tools/vram-calculator" target="_blank">apxml.com — VRAM Calculator</a></li>
+          <li><a href="https://smcleod.net/vram-estimator" target="_blank">smcleod.net — VRAM Estimator</a></li>
+          <li><a href="https://devtk.ai/tools/vram-calculator" target="_blank">devtk.ai — Free LLM VRAM Calculator</a></li>
+          <li><a href="https://tokencalculator.com/tools/llm-ram-calculator" target="_blank">tokencalculator.com — LLM RAM Calculator</a></li>
+          <li><a href="https://localllm.in/blog/interactive-vram-calculator" target="_blank">localllm.in — Interactive VRAM Calculator</a></li>
+          <li><a href="https://cal2.calculator.city/llm-calculator" target="_blank">cal2.calculator.city — LLM Calculator</a></li>
+          <li><a href="https://github.com/Andyyyy64/whichllm" target="_blank">WhichLLM (GitHub, Andyyyy64)</a> — CLI, 완전 무료·MIT 오픈소스, LiveBench/Artificial Analysis 실벤치마크 기반 하드웨어별 추천</li>
+        </ul>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <a href="https://github.com/ollama/ollama/issues/13677" target="_blank">ollama#13677</a>,
+          <a href="https://github.com/ollama/ollama/issues/14674" target="_blank">ollama#14674</a>,
+          <a href="https://github.com/Andyyyy64/whichllm" target="_blank">WhichLLM(GitHub)</a>,
+          <span class="no-url">출처: raw/stage3-c02/research-notes.md, raw/phase7-fix/c02-score-reconstruction.md(내부 조사 문서, URL 없음)</span>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill reject">탈락 · 26점</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C03</span>
+  <div>
+    <p class="item-title">llama.cpp 성능회귀 자동 감지·알림 도구</p>
+    <p class="item-reason">최종 생존 3개 중 1개입니다 (위 참조).</p>
+  </div>
+  <span class="pill hold">최종 생존 · 54점</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C04</span>
+  <div>
+    <p class="item-title">모바일에서 AI모델 압축이 실제로 빨라졌는지 검증하는 도구</p>
+    <p class="item-reason">이 문제를 겪는 사람의 목소리 자체가 적고, 여러 기종으로 직접 실험하려면 장비 비용이 큽니다.</p>
+    <details class="item-detail">
+      <summary>근거·출처 자세히 보기</summary>
+      <div class="detail-body">
+        <p><strong>Method D — PASS 사유(2026-07-04):</strong> MLPerf Mobile은 MLCommons(비영리 컨소시엄, 125+ 회원사)가 운영하는 표준 벤치마크로 "펀딩받은 경쟁사"에 해당하지 않는다. Antutu AI 벤치마크 관련 펀딩 정보는 확인되지 않았고, Qualcomm/Google의 LiteRT+QNN 블로그는 벤더 자사 하드웨어 홍보용 성능 발표일 뿐 서드파티 독립 검증 도구가 아니다 — 오히려 "벤더 주장 vs 실측 괴리"라는 C04의 문제의식을 강화하는 신호로 해석됨. 빅테크 로드맵 겹침 직접 증거도 없어 Method D 킬 조건 미성립.</p>
+        <p><strong>근거 재확인(Stage3, 인위적 상향 없음):</strong> 원 DP인 executorch#13502(2025-08, "오래됨" 태그, MobileNet_v2 INT8이 Android에서 FP32보다 느림 — FP32 5.234ms vs INT8 5.639ms)에 더해 PyTorch Forums의 별도 스레드(다른 발언자·다른 맥락, "INT8 quantized model is much slower than fp32 model on CPU")를 신규 확보해 <strong>독립DP 2개</strong>로 소폭 보강했다. §4-2-4 기준(5개)에는 여전히 크게 미달해 "약함" 태그를 그대로 유지했다.</p>
+        <table class="score-table">
+          <tr><th>차원</th><th class="num">가중치</th><th class="num">점수</th><th>근거</th></tr>
+          <tr><td>WTP</td><td class="num">25%</td><td class="num">3</td><td>Geekbench AI Pro $99 일회성으로 표준 벤치마크 WTP는 존재하나, "내 커스텀 양자화 모델 검증"이라는 정확한 워크플로우에 대한 지불의사 증거는 없음. 페인 빈도 낮아 구독보다 일회성 툴 성격</td></tr>
+          <tr><td>경쟁공백</td><td class="num">20%</td><td class="num">5</td><td>정확히 이 워크플로우(자기모델 양자화 전후 자동검증+CI연동)를 파는 $10M+ 경쟁사는 없음(Method D PASS 유지)이나, Geekbench AI/AI-Benchmark.com이 인접 기능으로 언제든 확장 가능한 낮은 진입장벽</td></tr>
+          <tr><td>유통</td><td class="num">20%</td><td class="num">5</td><td>r/LocalLLaMA(766k) 존재하나 이 페인(MobileNet_v2 등 비전모델 CNN 양자화)은 LLM 특화 커뮤니티와 스코프 부분 불일치 — XDA/TFLite포럼 등 실제 청중 규모는 미검증</td></tr>
+          <tr><td>1인개발적합성(구조적모트)</td><td class="num">15%</td><td class="num">5</td><td>양자화 스킬이 직접 활용되나, 다기기 하드웨어 실측에는 물리 디바이스랩(또는 클라우드 디바이스팜 비용)이 필요 — 인프라 부담이 모트를 상쇄</td></tr>
+          <tr><td>타이밍/MRS</td><td class="num">10%</td><td class="num">4</td><td>인접 툴체인(Neural Magic/OctoML)이 이미 인수·정리된 단계 — 시장이 "초기"보다 "일부 소화·재편" 국면일 가능성</td></tr>
+          <tr><td>페인빈도×강도</td><td class="num">10%</td><td class="num">3</td><td>Vitamin Zone(가끔 확인, 급하지 않음) — Sweet Spot 아님, 구독모델 부적합</td></tr>
+        </table>
+        <div class="final-calc">
+          가중합 = 3×.25 + 5×.20 + 5×.20 + 5×.15 + 4×.10 + 3×.10 = <strong>4.20 → 42/100</strong><br>
+          감점: 니치협소(바텀업 TAM 얇음) −10, 인프라복잡도(디바이스랩 필요) −10<br>
+          <strong>최종 22/100 — REJECT</strong>
+        </div>
+        <p>수요크로스체크: Qualcomm/Sarvam 등 양자화 전문인력 채용공고 확인되나 ⚠️인력수요≠제품수요. 바텀업TAM은 화이트리스트 출처로 정밀 산정 불가(Coherent Market Insights 수치는 report-mill류라 참고치로만 사용) — 니치 세그먼트 유료전환 500~2,000명×$29~49 1회성 ≈ $15K~$100K 수준으로 얇음.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <a href="https://github.com/pytorch/executorch/issues/13502" target="_blank">executorch#13502</a>,
+          <a href="https://discuss.pytorch.org/t/int8-quantized-model-is-much-slower-than-fp32-model-on-cpu/87004" target="_blank">PyTorch Forums — INT8 quantized model much slower than fp32</a>,
+          <a href="https://www.geekbench.com/ai/" target="_blank">Geekbench AI</a>,
+          <a href="https://ai-benchmark.com/tests.html" target="_blank">AI-Benchmark.com</a>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill reject">탈락 · 22점</span>
+</div>
+
+<div class="item">
+  <span class="item-id mono">C05</span>
+  <div>
+    <p class="item-title">새 AI모델이 나오자마자 압축 버전을 자동으로 만들어주는 도구</p>
+    <p class="item-reason">자원봉사자 커뮤니티가 이미 무료로 해주고 있어서, 돈을 낼 이유가 별로 없습니다.</p>
+    <details class="item-detail">
+      <summary>근거·출처 자세히 보기</summary>
+      <div class="detail-body">
+        <p><strong>Method D — PASS(갭 있음) 사유:</strong> 최초 조사(2026-07-04)에서 Unsloth AI는 누적 펀딩 $500K(2024-09 YC 리드 시드)로 $10M 미달 확인됐으나, Ollama는 검색 결과상 $125K~$500K 수준으로만 확인돼 <strong>"WebSearch가 최신 대형 라운드를 놓쳤을 가능성"</strong>이 갭으로 남아 있었다.</p>
+        <p><strong>Ollama/Unsloth 펀딩 재확인(Stage3, 갭 해소):</strong> Crunchbase·Signalbase 교차확인 결과 Ollama 누적 펀딩은 <strong>$500K~$625K</strong>(Crunchbase: $500K 컨버터블노트 2021-01 / Signalbase: $125K 프리시드 2025-04)로, Series A급 대규모 라운드는 확인되지 않았다 — $10M+ 기준 미달 재확인, Method D PASS 유지. Unsloth도 $500K(YC+Brightwing Capital+M12+Orange Collective)로 재확인됨.</p>
+        <p><strong>🚨 Fireworks AI 신규 발견(이번 딥다이브에서 처음 확인):</strong> Fireworks AI가 "day-zero model support"(신규 모델 출시 당일 지원)를 핵심 마케팅 차별화로 내세우며 누적 <strong>$327M+</strong> 펀딩을 확보(Seed+Series A $25M 2024초 → Series B $52M 2024-07 @밸류$552M → Series C $250M 2025-10 @밸류$4B, 2026-05 기준 $15B 밸류 신규라운드 협상 중, ARR $315M/+416%YoY, 일일 10조+ 토큰 처리, 고객 10,000+). C05와 동일한 페인포인트("신규모델 빨리 쓰고싶다")를 겨냥하나 세그먼트가 다르다(Fireworks=클라우드 호스팅 API, C05=로컬 셀프호스팅 GGUF) — §5A 기준 <strong>부분히트</strong>로 분류돼 로컬/셀프호스팅 서브세그먼트로 명확히 좁혀야 하는 카브아웃이 확정됐다.</p>
+        <p><strong>WTP 핵심 리스크(신규 확인):</strong> 신규 아키텍처 GGUF 변환은 현재 Bartowski·mradermacher·Unsloth 등 <strong>무료 자원봉사 커뮤니티</strong>가 평판 인센티브로 수행 중이고, HuggingFace 공식 무료 툴(<code>gguf-my-repo</code>)도 존재해 개인/취미 세그먼트 WTP가 구조적으로 낮다. B2B(온프레미스 규제산업의 "빠른 신규모델 지원 SLA" 니즈)로 좁히면 가능성은 있으나 지불의사 데스크 근거는 확보하지 못함(⚠️가정 유지).</p>
+        <table class="score-table">
+          <tr><th>차원</th><th class="num">가중치</th><th class="num">점수</th><th>근거</th></tr>
+          <tr><td>WTP</td><td class="num">25%</td><td class="num">4</td><td>무료커뮤니티 대체재가 이미 강력 — 개인세그먼트 WTP 약함, B2B SLA 각도는 미검증 가정</td></tr>
+          <tr><td>경쟁공백</td><td class="num">20%</td><td class="num">4</td><td>로컬 셀프호스팅 자동화 자체엔 직접경쟁 없으나 Fireworks AI(부분히트)로 인접 페인이 크라우디드해지는 중 + llama.cpp 자체가 신규아키텍처 추가절차를 이미 문서화/표준화(discussions#16770) 중이라 자동화 여지 축소 추세</td></tr>
+          <tr><td>유통</td><td class="num">20%</td><td class="num">6</td><td>r/LocalLLaMA(766k)가 원 소싱 채널과 정확히 일치 — C04보다 스코프 일치도 높음</td></tr>
+          <tr><td>1인개발적합성(구조적모트)</td><td class="num">15%</td><td class="num">5</td><td>양자화+파인튜닝 스킬 직접 활용되나 무료 자원봉사 대체재가 이미 품질 좋아 유료화 차별점이 "속도/SLA"뿐 — 모트 얇음</td></tr>
+          <tr><td>타이밍/MRS</td><td class="num">10%</td><td class="num">6</td><td>SSM/하이브리드 신규 아키텍처 출시 빈도 증가 추세(미디어관심 중간이상), 단 인프라성숙도(추가절차 표준화)가 진입장벽을 낮추는 동시에 차별화도 낮춤</td></tr>
+          <tr><td>페인빈도×강도</td><td class="num">10%</td><td class="num">4</td><td>Hair-on-Fire 패턴(신규모델 출시 시 급함, 평소엔 조용) — 원 DP(442표)가 강한 공명을 보여주나 개인 세그먼트 예산권한 약함</td></tr>
+        </table>
+        <div class="final-calc">
+          가중합 = 4×.25 + 4×.20 + 6×.20 + 5×.15 + 6×.10 + 4×.10 = <strong>4.75 → 47.5/100</strong><br>
+          감점: 니치협소/구독모델 부적합(일회성·서비스형이 더 맞음, 구독 프레임 자체가 TAM 축소) −10<br>
+          <strong>최종 37.5(반올림 38) — REJECT(hold 임계치 50 바로 아래)</strong>
+        </div>
+        <p>바텀업TAM(B2B SLA 가정 시): 온프레미스 배포 규제산업 조직 수백 곳 × $500~2,000/월 리테이너 ≈ 연 $150K~$2.4M(⚠️가정, 지불의사 미검증). 개인세그먼트는 무료대체재 때문에 사실상 TAM 거의 없음.</p>
+        <div class="src-list">
+          <span class="src-label">출처</span>
+          <a href="https://www.crunchbase.com/organization/ollama" target="_blank">Crunchbase — Ollama</a>,
+          <a href="https://www.trysignalbase.com/news/funding/ollama-lands-125k-in-pre-seed-funding-to-accelerate-large-language-model-integration" target="_blank">Signalbase — Ollama 펀딩</a>,
+          <a href="https://www.crunchbase.com/organization/unsloth-ai" target="_blank">Crunchbase — Unsloth AI</a>,
+          <a href="https://fireworks.ai/blog/series-c" target="_blank">Fireworks AI — Series C 발표</a>,
+          <a href="https://sacra.com/c/fireworks-ai/" target="_blank">Sacra — Fireworks AI</a>,
+          <a href="https://chatforest.com/reviews/fireworks-ai-15-billion-valuation-inference-infrastructure-2026/" target="_blank">chatforest.com — Fireworks AI $15B 밸류 보도</a>,
+          <a href="https://www.reddit.com/r/LocalLLaMA/comments/1nfktdg/" target="_blank">r/LocalLLaMA — "Qwen3-Next GGUF Support" (442표, 2025-09)</a>,
+          <a href="https://github.com/ggml-org/llama.cpp/discussions/16770" target="_blank">llama.cpp discussions#16770</a>,
+          <a href="https://github.com/ollama/ollama/issues/16664" target="_blank">ollama#16664</a>
+        </div>
+      </div>
+    </details>
+  </div>
+  <span class="pill reject">탈락 · 38점</span>
+</div>

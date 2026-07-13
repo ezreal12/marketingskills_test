@@ -1,0 +1,256 @@
+- generic [active] [ref=f544e1]:
+  - generic [ref=f544e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f544e4]
+    - generic [ref=f544e5]:
+      - main [ref=f544e6]:
+        - generic [ref=f544e8]:
+          - generic [ref=f544e10]:
+            - generic [ref=f544e11]:
+              - link "Go to Semrush home" [ref=f544e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f544e13]
+              - navigation [ref=f544e15]:
+                - link "My apps" [ref=f544e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f544e18]: My apps
+                - link "Store" [ref=f544e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f544e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f544e22]:
+              - link "Exploding Topics" [ref=f544e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f544e25]: Exploding Topics
+            - generic [ref=f544e26]:
+              - link "User manual" [ref=f544e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f544e28]:
+                  - img
+                  - generic [ref=f544e29]: User manual
+              - button "Send feedback" [ref=f544e30] [cursor=pointer]:
+                - generic [ref=f544e31]:
+                  - img
+                  - generic [ref=f544e32]: Send feedback
+              - button "Open the app settings menu" [ref=f544e33] [cursor=pointer]:
+                - img [ref=f544e35]
+          - iframe [ref=f544e38]:
+            - generic [ref=f545e81]:
+              - generic:
+                - img "grid-line"
+              - banner [ref=f545e82]:
+                - link [ref=f545e86] [cursor=pointer]:
+                  - /url: https://semrush.com/app/exploding-topics/
+                  - img [ref=f545e87]
+              - generic [ref=f545e105]:
+                - generic [ref=f545e106]:
+                  - heading "This Page Does Not Exist." [level=2] [ref=f545e107]
+                  - paragraph [ref=f545e108]: "No worries: here’s a random trend from our database to check out."
+                - generic [ref=f545e109]:
+                  - generic [ref=f545e110]:
+                    - generic [ref=f545e111] [cursor=pointer]:
+                      - img [ref=f545e112]
+                      - generic [ref=f545e114]: see another random trend
+                    - link "browse all topics" [ref=f545e115] [cursor=pointer]:
+                      - /url: https://semrush.com/app/exploding-topics/
+                      - generic [ref=f545e116]: browse all topics
+                  - link "Hepa air purifier A HEPA air purifier is a device designed to improve indoor air quality by using a High-Efficiency Particulate Air (HEPA) filter to capture airborne particles. HEPA filters are capable of trapping at least 99.97% of particles as small as 0.3 microns, including dust, pollen, pet dander, mold spores, and some bacteria, making them effective for reducing common indoor pollutants. HEPA air purifiers are primarily targeted at households, allergy sufferers, and individuals seeking cleaner indoor air in homes, offices, or other enclosed environments. 165K Volume Growth exploding" [ref=f545e119] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/hepa-air-purifier
+                    - generic [ref=f545e120]:
+                      - generic [ref=f545e122]:
+                        - generic [ref=f545e123]:
+                          - generic [ref=f545e125]: Hepa air purifier
+                          - generic [ref=f545e126]: A HEPA air purifier is a device designed to improve indoor air quality by using a High-Efficiency Particulate Air (HEPA) filter to capture airborne particles. HEPA filters are capable of trapping at least 99.97% of particles as small as 0.3 microns, including dust, pollen, pet dander, mold spores, and some bacteria, making them effective for reducing common indoor pollutants. HEPA air purifiers are primarily targeted at households, allergy sufferers, and individuals seeking cleaner indoor air in homes, offices, or other enclosed environments.
+                        - generic [ref=f545e129]:
+                          - generic [ref=f545e130]:
+                            - generic [ref=f545e131]: 165K
+                            - generic [ref=f545e132]:
+                              - text: Volume
+                              - img [ref=f545e133]
+                          - generic [ref=f545e136]:
+                            - text: Growth
+                            - img [ref=f545e137]
+                      - generic [ref=f545e145]: exploding
+              - contentinfo [ref=f545e146]:
+                - generic [ref=f545e148]:
+                  - link [ref=f545e150] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/
+                    - img [ref=f545e151]
+                  - generic [ref=f545e168]:
+                    - heading "Company" [level=6] [ref=f545e169]
+                    - list [ref=f545e170]:
+                      - listitem [ref=f545e171]:
+                        - link "Home" [ref=f545e172] [cursor=pointer]:
+                          - /url: https://semrush.com/app/exploding-topics/
+                  - generic [ref=f545e173]:
+                    - heading "Connect" [level=6] [ref=f545e174]
+                    - paragraph [ref=f545e175]:
+                      - text: 548 Market St. Suite 95149
+                      - text: San Francisco, California
+      - generic:
+        - generic [ref=f544e39]:
+          - list "유용한 링크" [ref=f544e41]:
+            - listitem [ref=f544e42]:
+              - link "쿠키 설정" [ref=f544e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f544e44]:
+              - link "법률 정보" [ref=f544e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f544e46]:
+              - link "문의하기" [ref=f544e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f544e48] [cursor=pointer]
+        - contentinfo [ref=f544e53]:
+          - generic [ref=f544e54]:
+            - generic [ref=f544e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f544e56]
+              - paragraph [ref=f544e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f544e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f544e59]:
+              - generic [ref=f544e60]:
+                - paragraph [ref=f544e61]: Semrush
+                - list [ref=f544e62]:
+                  - listitem [ref=f544e63]:
+                    - link "Semrush One" [ref=f544e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f544e65]:
+                    - link "기능" [ref=f544e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f544e67]:
+                    - link "가격" [ref=f544e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f544e69]:
+                    - link "Semrush 비교" [ref=f544e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f544e71]:
+                    - link "성공사례" [ref=f544e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f544e73]:
+                    - link "통계 자료 및 수치" [ref=f544e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f544e75]:
+                    - link "제휴 프로그램" [ref=f544e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f544e77]:
+                - paragraph [ref=f544e78]: 추가 도구
+                - list [ref=f544e79]:
+                  - listitem [ref=f544e80]:
+                    - link "엔터프라이즈 SEO" [ref=f544e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f544e82]:
+                    - link "엔터프라이즈 AIO" [ref=f544e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f544e84]:
+                    - link "엔터프라이즈 SI" [ref=f544e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f544e86]:
+                    - link "Insights24" [ref=f544e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f544e88]:
+                    - link "Mfour" [ref=f544e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f544e90]:
+                    - link "App Center" [ref=f544e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f544e92]:
+                    - link "상위 웹사이트" [ref=f544e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f544e94]:
+                    - link "무료 도구" [ref=f544e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f544e96]:
+                    - link "Sensor" [ref=f544e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f544e98]:
+                - paragraph [ref=f544e99]: 회사
+                - list [ref=f544e100]:
+                  - listitem [ref=f544e101]:
+                    - link "회사 정보" [ref=f544e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f544e103]:
+                    - link "뉴스" [ref=f544e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f544e105]:
+                    - link "지원 가능 직무" [ref=f544e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f544e107]:
+                    - link "파트너" [ref=f544e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f544e109]:
+                    - link "Semrush Select" [ref=f544e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f544e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f544e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f544e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f544e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f544e115]:
+                    - link "문의하기" [ref=f544e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f544e117]:
+                - generic [ref=f544e118]:
+                  - paragraph [ref=f544e119]: 지원
+                  - list [ref=f544e120]:
+                    - listitem [ref=f544e121]:
+                      - link "지식 베이스" [ref=f544e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f544e123]:
+                      - link "아카데미" [ref=f544e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f544e125]:
+                      - link "Semrush API" [ref=f544e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f544e127]:
+                  - paragraph [ref=f544e128]: 업계 뉴스
+                  - list [ref=f544e129]:
+                    - listitem [ref=f544e130]:
+                      - link "Semrush 블로그" [ref=f544e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f544e132]:
+                      - link "웨비나" [ref=f544e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f544e134]:
+                      - link "앰배서더 프로그램" [ref=f544e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f544e136]:
+              - list [ref=f544e137]:
+                - listitem [ref=f544e138]:
+                  - link "Semrush linkedin" [ref=f544e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f544e140]:
+                  - link "Semrush instagram" [ref=f544e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f544e142]:
+                  - link "Semrush tiktok" [ref=f544e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f544e144]:
+                  - link "Semrush youtube" [ref=f544e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f544e146]:
+                  - link "Semrush facebook" [ref=f544e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f544e148]:
+                  - link "Semrush twitter" [ref=f544e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f544e150]:
+                - link "Adobe" [ref=f544e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f544e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f544e154]:
+              - listitem [ref=f544e155]:
+                - link "개인정보처리방침" [ref=f544e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f544e157]:
+                - link "서비스 약관" [ref=f544e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f544e159]:
+                - link "쿠키 설정" [ref=f544e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f544e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f544e164]:
+    
+  - button "Open Intercom Messenger" [ref=f544e165] [cursor=pointer]:
+    - img [ref=f544e167]
+    - generic:
+      - img

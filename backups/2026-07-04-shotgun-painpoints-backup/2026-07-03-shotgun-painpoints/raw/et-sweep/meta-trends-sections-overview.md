@@ -1,0 +1,310 @@
+# Meta Trends Library — section breakdown (2026-07-03 14:25)
+Source: https://ko.semrush.com/app/exploding-topics/pro/meta-trends/library
+Raw snapshot: raw/et-sweep/meta-trends-library.md
+
+## Trending (6 meta-trend cards)
+- Futuristic Home Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/futuristic-home-products
+- Next Gen Face Care -> https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-face-care
+- Everything is AI -> https://semrush.com/app/exploding-topics/pro/meta-trends/everything-is-ai
+- AI Marketing Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-marketing-tools
+- AI Infused Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-infused-products
+- Travel eSIM -> https://semrush.com/app/exploding-topics/pro/meta-trends/travel-esim
+
+## Technology (7 meta-trend cards)
+- DevOps Spinoffs -> https://semrush.com/app/exploding-topics/pro/meta-trends/DevOps-Spinoffs
+- Climate FinTech -> https://semrush.com/app/exploding-topics/pro/meta-trends/climate-fintech
+- Accessible Martech -> https://semrush.com/app/exploding-topics/pro/meta-trends/Accessible-Martech
+- Workflow Automation Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/Workflow-Automation-Tools
+- Content Monetization Platforms -> https://semrush.com/app/exploding-topics/pro/meta-trends/content-monetization-platforms
+- Headless CMS -> https://semrush.com/app/exploding-topics/pro/meta-trends/headless-cms
+- Solar Integration -> https://semrush.com/app/exploding-topics/pro/meta-trends/solar-integration
+
+## Wellness (6 meta-trend cards)
+- Electrolyte Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/electrolyte-supplements
+- ADHD Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/adhd-products
+- Focus Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/focus-supplements
+- Breastfeeding Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/Breastfeeding-tech
+- Cold Exposure Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/cold-exposure-products
+- Sleep Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/sleep-tech
+
+## AI (15 meta-trend cards)
+- AI Transcription -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-transcription
+- Blog Post To Video -> https://semrush.com/app/exploding-topics/pro/meta-trends/blog-post-to-video
+- AI Presentation Makers -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-presentation-makers
+- AI-Assisted Coding -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-assisted-coding
+- AI-Enhanced Learning -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-enhanced-learning
+- Short-Form Video Editors -> https://semrush.com/app/exploding-topics/pro/meta-trends/short-form-video-editors
+- Enterprise Generative AI -> https://semrush.com/app/exploding-topics/pro/meta-trends/enterprise-generative-ai
+- MLOps Toolchain -> https://semrush.com/app/exploding-topics/pro/meta-trends/MLOps-Toolchain
+- AI Attorneys -> https://semrush.com/app/exploding-topics/pro/meta-trends/AI-Attorneys
+- AI-Powered Content Generating Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/AI-Powered-Content-Generating-Tools
+- AI-Powered Customer Support -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-powered-customer-support
+- AI Sales Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-sales-tools
+- AI Video Enhancers -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-video-enhancers
+- AI Partners -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-partners
+- Generative Music -> https://semrush.com/app/exploding-topics/pro/meta-trends/generative-music
+
+## Beauty (13 meta-trend cards)
+- Specialty Lotions -> https://semrush.com/app/exploding-topics/pro/meta-trends/specialty-lotions
+- TikTok Hair Care -> https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-hair-care
+- Snail Mucin Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/snail-mucin-skincare
+- Rice Water Beauty Routine -> https://semrush.com/app/exploding-topics/pro/meta-trends/rice-water-beauty-routine
+- Ceramide Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/ceramide-skincare
+- Ingredient-Led Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/Ingredient-Led-Skincare
+- Acid Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/Acid-Skincare
+- TikTok Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-skincare
+- Hair Wellness -> https://semrush.com/app/exploding-topics/pro/meta-trends/Hair-Wellness
+- Antioxidant Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/Antioxidant-Skincare
+- Social Media-First Nails -> https://semrush.com/app/exploding-topics/pro/meta-trends/social-media-first-nails
+- Face Care Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/face-care-tech
+- Gen Alpha Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/gen-alpha-skincare
+
+## B2B (5 meta-trend cards)
+- Construction Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/Construction-Tech
+- SaaS Management Platforms -> https://semrush.com/app/exploding-topics/pro/meta-trends/saas-management-platforms
+- Expertise as a Service -> https://semrush.com/app/exploding-topics/pro/meta-trends/expertise-as-a-service
+- Restaurant Management Software -> https://semrush.com/app/exploding-topics/pro/meta-trends/restaurant-management-software
+- Cybersecurity Stack -> https://semrush.com/app/exploding-topics/pro/meta-trends/cybersecurity-stack
+
+## Food and Beverage (5 meta-trend cards)
+- Functional Beverages -> https://semrush.com/app/exploding-topics/pro/meta-trends/functional-beverages
+- Premium Snacks -> https://semrush.com/app/exploding-topics/pro/meta-trends/premium-snacks
+- Coffee Alternatives -> https://semrush.com/app/exploding-topics/pro/meta-trends/coffee-alternatives
+- TikTok Tastes -> https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-tastes
+- Mushrooms Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/mushrooms-everywhere
+
+## DTC (11 meta-trend cards)
+- Social Media-First Jewelry -> https://semrush.com/app/exploding-topics/pro/meta-trends/social-media-first-jewelry
+- Physical Product Long Tail -> https://semrush.com/app/exploding-topics/pro/meta-trends/physical-product-long-tail
+- DTC Self-Care Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-Self-Care-Products
+- Secondhand Ecommerce Platforms -> https://semrush.com/app/exploding-topics/pro/meta-trends/Secondhand-Ecommerce-Platforms
+- TikTok-First Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-Products
+- Talent-Led DTC Brands -> https://semrush.com/app/exploding-topics/pro/meta-trends/talent-led-dtc-brands
+- Premium Deodorant -> https://semrush.com/app/exploding-topics/pro/meta-trends/premium-deodorant
+- Comfort-Focused Bras -> https://semrush.com/app/exploding-topics/pro/meta-trends/comfort-focused-bras
+- Sustainable Feminine Care -> https://semrush.com/app/exploding-topics/pro/meta-trends/Sustainable-Feminine-Care
+- Digital Nomad Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-products
+- Digital Nomad Services -> https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-services
+
+## All Meta Trends (superset, 221 cards total, 218 unique) — 대다수 위 8개 섹션과 중복(스킬 노트 참조)
+- Trending Car Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/trending-car-accessories
+- Bike Accessories Trending in 2026 -> https://semrush.com/app/exploding-topics/pro/meta-trends/bike-accessories-2026
+- The Smart Kitchen Revolution -> https://semrush.com/app/exploding-topics/pro/meta-trends/smart-kitchen-revolutiom
+- Pet Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/pet-products
+- Barrier Repair Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/barrier-repair-skincare
+- Doomsday Preparation -> https://semrush.com/app/exploding-topics/pro/meta-trends/doomsday-prep
+- Next Gen Beauty -> https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-beauty
+- Beauty Devices & Hardware -> https://semrush.com/app/exploding-topics/pro/meta-trends/beauty-devices-hardware
+- AI Marketing Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-marketing-tools
+- AI Infused Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-infused-products
+- Trending Beverages -> https://semrush.com/app/exploding-topics/pro/meta-trends/trending-beverages
+- Batteries Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/batteries-everywhere
+- Natural Anti Inflammatories -> https://semrush.com/app/exploding-topics/pro/meta-trends/natural-anti-inflammatories
+- Docking and Charging -> https://semrush.com/app/exploding-topics/pro/meta-trends/docking-charging
+- Travel Gadgets -> https://semrush.com/app/exploding-topics/pro/meta-trends/travel-gadgets
+- Longevity Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/longevity-skincare
+- Longevity Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/longevity-supplements
+- Collagen Craze -> https://semrush.com/app/exploding-topics/pro/meta-trends/collagen-craze
+- Natural Ozempic Alternatives -> https://semrush.com/app/exploding-topics/pro/meta-trends/natural-ozempic-alternatives
+- Protein Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/protein-everywhere
+- Man's Best Friend -> https://semrush.com/app/exploding-topics/pro/meta-trends/mans-best-friend
+- Furniture Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/furniture-essentials
+- Hydration Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/hydration-essentials
+- Peptides Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/peptides-everywhere
+- Sleep Tight -> https://semrush.com/app/exploding-topics/pro/meta-trends/sleep-tight
+- Meditation Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/meditation-essentials
+- Travel Friendly Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/travel-friendly-skincare
+- Next Gen Haircare -> https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-haircare
+- Game Night -> https://semrush.com/app/exploding-topics/pro/meta-trends/game-night
+- Geek Gifts and Gadgets -> https://semrush.com/app/exploding-topics/pro/meta-trends/geek-gifts-gadgets
+- Pet Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/pet-accessories
+- New Fitness and Nutrition Trends -> https://semrush.com/app/exploding-topics/pro/meta-trends/new-fitness-nutrition-trends
+- Apartment-Friendly Fitness -> https://semrush.com/app/exploding-topics/pro/meta-trends/apartment-friendly-fitness
+- Backyard Micro-Escapes -> https://semrush.com/app/exploding-topics/pro/meta-trends/backyard-micro-escapes
+- DIY Content Creator Audio -> https://semrush.com/app/exploding-topics/pro/meta-trends/diy-content-creator-audio
+- ADHD-Friendly Productivity Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/adhd-friendly-productivity-tools
+- Holiday Tech Gifts -> https://semrush.com/app/exploding-topics/pro/meta-trends/holiday-tech-gifts
+- Home Scent & Mood -> https://semrush.com/app/exploding-topics/pro/meta-trends/home-scent-mood
+- Cozy Reading Nooks -> https://semrush.com/app/exploding-topics/pro/meta-trends/cozy-reading-nooks
+- Travel-Friendly Wellness -> https://semrush.com/app/exploding-topics/pro/meta-trends/travel-friendly-wellness
+- Vanlife Power & Water -> https://semrush.com/app/exploding-topics/pro/meta-trends/vanlife-power-water
+- Smart Sleep Upgrades -> https://semrush.com/app/exploding-topics/pro/meta-trends/smart-sleep-upgrades
+- Skin Barrier Strengthener -> https://semrush.com/app/exploding-topics/pro/meta-trends/skin-barrier-strengthener
+- Next Gen Face Care -> https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-face-care
+- Focus Enhancement -> https://semrush.com/app/exploding-topics/pro/meta-trends/focus-enhancement
+- Scent Upgrades -> https://semrush.com/app/exploding-topics/pro/meta-trends/scent-upgrades
+- E-Readers and Digital Notepads -> https://semrush.com/app/exploding-topics/pro/meta-trends/e-readers-and-digital-notepads
+- Next Gen Video Creation -> https://semrush.com/app/exploding-topics/pro/meta-trends/next-gen-video-creation
+- Remote Work Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/remote-work-tech
+- Futuristic Home Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/futuristic-home-products
+- DIY Home Improvement Finds -> https://semrush.com/app/exploding-topics/pro/meta-trends/diy-home-improvement-finds
+- Compact Home Gym Gear -> https://semrush.com/app/exploding-topics/pro/meta-trends/compact-home-gym-gear
+- Beauty Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/beauty-supplements
+- AI Protection -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-protection
+- Home Office Upgrades -> https://semrush.com/app/exploding-topics/pro/meta-trends/home-office-upgrades
+- Home Decor -> https://semrush.com/app/exploding-topics/pro/meta-trends/home-decor
+- Everything is AI -> https://semrush.com/app/exploding-topics/pro/meta-trends/everything-is-ai
+- Mindfulness & Meditation Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/mindfulness-meditation-tools
+- Smart Kitchen Upgrades -> https://semrush.com/app/exploding-topics/pro/meta-trends/smart-kitche-upgrades
+- Face Masks -> https://semrush.com/app/exploding-topics/pro/meta-trends/face-masks
+- Hydration Hacks -> https://semrush.com/app/exploding-topics/pro/meta-trends/hydration-hacks
+- Outdoor Entertainment Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/outdoor-entertainment-essentials
+- At-Home Spa Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/at-home-spa-essentials
+- Pet Travel Must-Haves -> https://semrush.com/app/exploding-topics/pro/meta-trends/Pet-Travel-Must-Haves
+- Healthy Snacks -> https://semrush.com/app/exploding-topics/pro/meta-trends/healthy-snacks
+- Gen Alpha Gaming -> https://semrush.com/app/exploding-topics/pro/meta-trends/gen-alpha-gaming
+- Trending Mobile Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/mobile-accessories
+- Trending Gifts for Her -> https://semrush.com/app/exploding-topics/pro/meta-trends/trending-gifts-for-her
+- Wrinkle Removers -> https://semrush.com/app/exploding-topics/pro/meta-trends/wrinkle-removers
+- High Tech Fashion -> https://semrush.com/app/exploding-topics/pro/meta-trends/high-tech-fashion
+- Viral Hair Protection -> https://semrush.com/app/exploding-topics/pro/meta-trends/viral-hair-protection
+- Physical Therapy -> https://semrush.com/app/exploding-topics/pro/meta-trends/physical-therapy
+- Movie Night -> https://semrush.com/app/exploding-topics/pro/meta-trends/movie-night
+- Interior Design -> https://semrush.com/app/exploding-topics/pro/meta-trends/interior-design
+- Let's Go Hiking -> https://semrush.com/app/exploding-topics/pro/meta-trends/lets-go-hiking
+- Eco-Friendly Gadgets -> https://semrush.com/app/exploding-topics/pro/meta-trends/eco-friendly-gadgets
+- Home Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/home-accessories
+- Camping Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/camping-essentials
+- Road Trip Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/road-trip-accessories
+- Cooking Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/cooking-accessories
+- Collagen Boosters -> https://semrush.com/app/exploding-topics/pro/meta-trends/collagen-boosters
+- Gummies Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/gummies-everywhere
+- Healthy Hearts -> https://semrush.com/app/exploding-topics/pro/meta-trends/healthy-hearts
+- Fitness Recovery -> https://semrush.com/app/exploding-topics/pro/meta-trends/fitness-recovery
+- Work Gadgets -> https://semrush.com/app/exploding-topics/pro/meta-trends/work-gadgets
+- Pet Supplies -> https://semrush.com/app/exploding-topics/pro/meta-trends/pet-supplies
+- Trending Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/trending-supplements
+- Sleep Tight -> https://semrush.com/app/exploding-topics/pro/meta-trends/sleep-tight
+- Summer Vacation -> https://semrush.com/app/exploding-topics/pro/meta-trends/summer-vacation
+- Sunscreen Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/sunscreen-everywhere
+- Smart Living -> https://semrush.com/app/exploding-topics/pro/meta-trends/smart-living
+- Geek Gifts -> https://semrush.com/app/exploding-topics/pro/meta-trends/geek-gifts
+- Biking Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/biking-accessories
+- Anti Inflammatory Solutions -> https://semrush.com/app/exploding-topics/pro/meta-trends/anti-inflammatory-solutions
+- Maternity Trends -> https://semrush.com/app/exploding-topics/pro/meta-trends/maternity-trends
+- DTC Sports -> https://semrush.com/app/exploding-topics/pro/meta-trends/dtc-sports
+- Education Devices -> https://semrush.com/app/exploding-topics/pro/meta-trends/education-devices
+- Flavortown -> https://semrush.com/app/exploding-topics/pro/meta-trends/flavortown
+- Baby on board -> https://semrush.com/app/exploding-topics/pro/meta-trends/baby-on-board
+- Rejuvination Beauty Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/rejuvination-beauty-essentials
+- Gadgets for Men -> https://semrush.com/app/exploding-topics/pro/meta-trends/gadgets-for-men
+- Content Creator Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/content-creator-essentials
+- Car Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/car-accessories
+- Coffee Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/coffee-accessories
+- Tween Gifts -> https://semrush.com/app/exploding-topics/pro/meta-trends/tween-gifts
+- Kitchen Gadgets -> https://semrush.com/app/exploding-topics/pro/meta-trends/kitchen-gadgets
+- Futuristic Cleaning -> https://semrush.com/app/exploding-topics/pro/meta-trends/futuristic-cleaning
+- Hair Growth Treatments -> https://semrush.com/app/exploding-topics/pro/meta-trends/hair-growth-treatments
+- Legal AI Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/legal-ai-tools
+- Non-alcoholic alcohol -> https://semrush.com/app/exploding-topics/pro/meta-trends/Non-alcoholic-alcohol
+- Odor Control -> https://semrush.com/app/exploding-topics/pro/meta-trends/odor-control
+- Trending Furniture -> https://semrush.com/app/exploding-topics/pro/meta-trends/trending-furniture
+- Sustainable Home Finds -> https://semrush.com/app/exploding-topics/pro/meta-trends/sustainable-home-finds
+- AR and VR Experiences -> https://semrush.com/app/exploding-topics/pro/meta-trends/ar-vr-experiences
+- Mental Health Day -> https://semrush.com/app/exploding-topics/pro/meta-trends/mental-health-day
+- Playful Learning -> https://semrush.com/app/exploding-topics/pro/meta-trends/playful-learning
+- Men's Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/mens-essentials
+- Post-Workout Snacks -> https://semrush.com/app/exploding-topics/pro/meta-trends/post-workout-snacks
+- THC Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/thc-everywhere
+- Serenity Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/serenity-essentials
+- All-In-One Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/all-in-one-products
+- AI Artist Toolkit -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-artist-toolkit
+- Pet Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/pet-supplements
+- DTC Pet Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/dtc-pet-accessories
+- Plant Based Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/plant-based-supplements
+- Renter Friendly Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/renter-friendly-essentials
+- Bathroom Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/bathroom-essentials
+- Bedroom Essentials -> https://semrush.com/app/exploding-topics/pro/meta-trends/bedroom-essentials
+- Home Workouts -> https://semrush.com/app/exploding-topics/pro/meta-trends/home-workouts
+- Home Office Perfection -> https://semrush.com/app/exploding-topics/pro/meta-trends/home-office-perfection
+- AI Chatbots -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-chatbots
+- Robots Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/robots-everywhere
+- Smart Products Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/smart-products-everywhere
+- Caffeine Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/caffeine-everywhere
+- Video Marketing -> https://semrush.com/app/exploding-topics/pro/meta-trends/video-marketing
+- Education Platforms -> https://semrush.com/app/exploding-topics/pro/meta-trends/education-platforms
+- Gaming Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/gaming-tech
+- Gaming Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/gaming-supplements
+- Crypto Management -> https://semrush.com/app/exploding-topics/pro/meta-trends/crypto-management
+- Mobile Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/mobile-accessories
+- Property Management Platforms -> https://semrush.com/app/exploding-topics/pro/meta-trends/property-management-platforms
+- Travel Gadgets -> https://semrush.com/app/exploding-topics/pro/meta-trends/travel-gadgets
+- Everything Automotive -> https://semrush.com/app/exploding-topics/pro/meta-trends/everything-automotive
+- AI-Powered Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-powered-products
+- Portable Everything -> https://semrush.com/app/exploding-topics/pro/meta-trends/Portable-Everything
+- Cleantech -> https://semrush.com/app/exploding-topics/pro/meta-trends/cleantech
+- Wearable Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/wearable-tech
+- Immunity Boosters -> https://semrush.com/app/exploding-topics/pro/meta-trends/immunity-boosters
+- Collagen Care -> https://semrush.com/app/exploding-topics/pro/meta-trends/collagen-care
+- Fitness Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/fitness-supplements
+- AI Meeting Assistants -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-meeting-assistants
+- Korean Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/korean-skincare
+- Skin Barrier Boosters -> https://semrush.com/app/exploding-topics/pro/meta-trends/skin-barrier-boosters
+- AI Marketing Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-marketing-tools
+- TikTok-First Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-Products
+- Premium Snacks -> https://semrush.com/app/exploding-topics/pro/meta-trends/premium-snacks
+- AI-Assisted Coding -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-assisted-coding
+- Gummy Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/gummy-supplements
+- Climate FinTech -> https://semrush.com/app/exploding-topics/pro/meta-trends/climate-fintech
+- TikTok Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/TikTok-skincare
+- Acid Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/Acid-Skincare
+- Breastfeeding Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/Breastfeeding-tech
+- Antioxidant Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/Antioxidant-Skincare
+- Hair Wellness -> https://semrush.com/app/exploding-topics/pro/meta-trends/Hair-Wellness
+- DTC Pet Food -> https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-pet-food
+- Gen Alpha Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/gen-alpha-skincare
+- Generative Music -> https://semrush.com/app/exploding-topics/pro/meta-trends/generative-music
+- Face Care Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/face-care-tech
+- AI Video Enhancers -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-video-enhancers
+- Digital Nomad Services -> https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-services
+- Digital Nomad Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/digital-nomad-products
+- AI Presentation Makers -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-presentation-makers
+- Cold Exposure Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/cold-exposure-products
+- Boucle Fabric -> https://semrush.com/app/exploding-topics/pro/meta-trends/boucle-fabric
+- Sleep Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/sleep-tech
+- Coffee Alternatives -> https://semrush.com/app/exploding-topics/pro/meta-trends/coffee-alternatives
+- Restaurant Management Software -> https://semrush.com/app/exploding-topics/pro/meta-trends/restaurant-management-software
+- Cybersecurity Stack -> https://semrush.com/app/exploding-topics/pro/meta-trends/cybersecurity-stack
+- Headless CMS -> https://semrush.com/app/exploding-topics/pro/meta-trends/headless-cms
+- TikTok Tastes -> https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-tastes
+- Mushrooms Everywhere -> https://semrush.com/app/exploding-topics/pro/meta-trends/mushrooms-everywhere
+- AI Sales Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-sales-tools
+- Social Media Manicure Inspiration -> https://semrush.com/app/exploding-topics/pro/meta-trends/social-media-first-nails
+- Premium Deodorant -> https://semrush.com/app/exploding-topics/pro/meta-trends/premium-deodorant
+- Comfort-Focused Bras -> https://semrush.com/app/exploding-topics/pro/meta-trends/comfort-focused-bras
+- Content Monetization Platforms -> https://semrush.com/app/exploding-topics/pro/meta-trends/content-monetization-platforms
+- TikTok Fashion -> https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-fashion
+- SaaS Management Platforms -> https://semrush.com/app/exploding-topics/pro/meta-trends/saas-management-platforms
+- Talent-Led DTC Brands -> https://semrush.com/app/exploding-topics/pro/meta-trends/talent-led-dtc-brands
+- AI-Powered Customer Support -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-powered-customer-support
+- Travel eSIM -> https://semrush.com/app/exploding-topics/pro/meta-trends/travel-esim
+- Short-Term Rental Software -> https://semrush.com/app/exploding-topics/pro/meta-trends/short-term-rental-software
+- TikTok Hair Care -> https://semrush.com/app/exploding-topics/pro/meta-trends/tiktok-hair-care
+- Specialty Lotions -> https://semrush.com/app/exploding-topics/pro/meta-trends/specialty-lotions
+- AI Transcription -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-transcription
+- Text-to-Video Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/blog-post-to-video
+- Snail Mucin Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/snail-mucin-skincare
+- Rice Water Beauty Routine -> https://semrush.com/app/exploding-topics/pro/meta-trends/rice-water-beauty-routine
+- ADHD Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/adhd-products
+- Ceramide Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/ceramide-skincare
+- AI in Education -> https://semrush.com/app/exploding-topics/pro/meta-trends/ai-enhanced-learning
+- Electrolyte Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/electrolyte-supplements
+- Enterprise Generative AI -> https://semrush.com/app/exploding-topics/pro/meta-trends/enterprise-generative-ai
+- Functional Beverages -> https://semrush.com/app/exploding-topics/pro/meta-trends/functional-beverages
+- Pickleball Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/pickleball-accessories
+- Short-Form Video Editors -> https://semrush.com/app/exploding-topics/pro/meta-trends/short-form-video-editors
+- Focus Supplements -> https://semrush.com/app/exploding-topics/pro/meta-trends/focus-supplements
+- MLOps Toolchain -> https://semrush.com/app/exploding-topics/pro/meta-trends/MLOps-Toolchain
+- Physical Product Long Tail -> https://semrush.com/app/exploding-topics/pro/meta-trends/physical-product-long-tail
+- Accessible Martech -> https://semrush.com/app/exploding-topics/pro/meta-trends/Accessible-Martech
+- DTC Self-Care Products -> https://semrush.com/app/exploding-topics/pro/meta-trends/DTC-Self-Care-Products
+- API-first Software -> https://semrush.com/app/exploding-topics/pro/meta-trends/API-first-Software
+- AI for Attorneys -> https://semrush.com/app/exploding-topics/pro/meta-trends/AI-Attorneys
+- eSports Training and Accessories -> https://semrush.com/app/exploding-topics/pro/meta-trends/eSports-training-and-accessories
+- Construction Tech -> https://semrush.com/app/exploding-topics/pro/meta-trends/Construction-Tech
+- DevOps Spinoffs -> https://semrush.com/app/exploding-topics/pro/meta-trends/DevOps-Spinoffs
+- Workflow Automation Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/Workflow-Automation-Tools
+- Ingredient-Led Skincare -> https://semrush.com/app/exploding-topics/pro/meta-trends/Ingredient-Led-Skincare
+- AI-Powered Content Generating Tools -> https://semrush.com/app/exploding-topics/pro/meta-trends/AI-Powered-Content-Generating-Tools
+- Sustainable Feminine Care -> https://semrush.com/app/exploding-topics/pro/meta-trends/Sustainable-Feminine-Care
+- Secondhand Ecommerce Platforms -> https://semrush.com/app/exploding-topics/pro/meta-trends/Secondhand-Ecommerce-Platforms

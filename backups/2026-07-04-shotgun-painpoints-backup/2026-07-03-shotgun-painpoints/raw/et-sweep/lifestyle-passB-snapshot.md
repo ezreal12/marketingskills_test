@@ -1,0 +1,813 @@
+- generic [active] [ref=f258e1]:
+  - generic [ref=f258e2]:
+    - button "콘텐츠로 건너뛰기" [ref=f258e4]
+    - generic [ref=f258e5]:
+      - main [ref=f258e6]:
+        - generic [ref=f258e8]:
+          - generic [ref=f258e10]:
+            - generic [ref=f258e11]:
+              - link "Go to Semrush home" [ref=f258e12] [cursor=pointer]:
+                - /url: /
+                - img [ref=f258e13]
+              - navigation [ref=f258e15]:
+                - link "My apps" [ref=f258e16] [cursor=pointer]:
+                  - /url: /apps/my-apps/
+                  - generic [ref=f258e18]: My apps
+                - link "Store" [ref=f258e19] [cursor=pointer]:
+                  - /url: /apps/
+                  - generic [ref=f258e21]: Store
+            - generic "Go to Exploding Topics landing page" [ref=f258e22]:
+              - link "Exploding Topics" [ref=f258e23] [cursor=pointer]:
+                - /url: /apps/exploding-topics/
+                - generic [ref=f258e25]: Exploding Topics
+            - generic [ref=f258e26]:
+              - link "User manual" [ref=f258e27] [cursor=pointer]:
+                - /url: https://www.semrush.com/kb/1490-exploding-topics
+                - generic [ref=f258e28]:
+                  - img
+                  - generic [ref=f258e29]: User manual
+              - button "Send feedback" [ref=f258e30] [cursor=pointer]:
+                - generic [ref=f258e31]:
+                  - img
+                  - generic [ref=f258e32]: Send feedback
+              - button "Open the app settings menu" [ref=f258e33] [cursor=pointer]:
+                - img [ref=f258e35]
+          - iframe [ref=f258e38]:
+            - generic [ref=f259e81]:
+              - generic [ref=f259e82]:
+                - generic:
+                  - img "grid-line"
+                - generic [ref=f259e83]:
+                  - link [ref=f259e84] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f259e85]
+                  - link "Dashboard" [ref=f259e103] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/dashboard
+                    - img [ref=f259e105]
+                    - generic [ref=f259e109]: Dashboard
+                  - link "Trend Tracking" [ref=f259e110] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tracking
+                    - img [ref=f259e112]
+                    - generic [ref=f259e120]: Trend Tracking
+                  - link "Trends Database" [ref=f259e121] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                    - img [ref=f259e123]
+                    - generic [ref=f259e128]: Trends Database
+                    - img [ref=f259e129]
+                  - link "TikTok Insights BETA" [ref=f259e131] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/tiktok-insights
+                    - img [ref=f259e133]
+                    - generic [ref=f259e137]: TikTok Insights
+                    - generic [ref=f259e138]: BETA
+                  - link "Trend Analysis" [ref=f259e139] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/search
+                    - img [ref=f259e141]
+                    - generic [ref=f259e145]: Trend Analysis
+                  - link "Trending Startups" [ref=f259e146] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-startups
+                    - img [ref=f259e148]
+                    - generic [ref=f259e151]: Trending Startups
+                  - link "Trending Products" [ref=f259e152] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/trending-products
+                    - img [ref=f259e154]
+                    - generic [ref=f259e161]: Trending Products
+                  - link "Meta Trends" [ref=f259e162] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/meta-trends/library
+                    - img [ref=f259e164]
+                    - generic [ref=f259e168]: Meta Trends
+                  - link "Reports Library" [ref=f259e169] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/reports
+                    - img [ref=f259e171]
+                    - generic [ref=f259e178]: Reports Library
+                  - link "API Access" [ref=f259e179] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/api
+                    - img [ref=f259e181]
+                    - generic [ref=f259e185]: API Access
+              - generic [ref=f259e186]:
+                - generic [ref=f259e187]:
+                  - link "Database" [ref=f259e188] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/pro/database
+                  - generic [ref=f259e189]: /
+                  - generic [ref=f259e190]: Lifestyle & Culture
+                - generic [ref=f259e191]:
+                  - generic [ref=f259e192]: Lifestyle & Culture Topics
+                  - button "Export Trend Data to CSV" [ref=f259e194] [cursor=pointer]:
+                    - img [ref=f259e195]
+                    - text: Export Trend Data to CSV
+                - generic [ref=f259e199]:
+                  - generic [ref=f259e200]:
+                    - generic [ref=f259e201]: Sort By
+                    - generic [ref=f259e206] [cursor=pointer]:
+                      - generic [ref=f259e207]: Lowest Volume
+                      - img [ref=f259e208]
+                  - generic [ref=f259e210]:
+                    - generic [ref=f259e211]: Timeframe
+                    - generic [ref=f259e216] [cursor=pointer]:
+                      - generic [ref=f259e217]: 5 years
+                      - img [ref=f259e218]
+                  - generic [ref=f259e220]:
+                    - generic [ref=f259e221]: Growth
+                    - generic [ref=f259e226] [cursor=pointer]:
+                      - generic [ref=f259e227]: regular
+                      - img [ref=f259e228]
+                  - generic [ref=f259e230]:
+                    - generic [ref=f259e231]: Type
+                    - generic [ref=f259e236] [cursor=pointer]:
+                      - generic [ref=f259e237]: non-brands
+                      - img [ref=f259e238]
+                  - generic [ref=f259e240]:
+                    - generic [ref=f259e241]: Volatility
+                    - generic [ref=f259e246] [cursor=pointer]:
+                      - generic [ref=f259e247]: Volatile + Stable
+                      - img [ref=f259e248]
+                - generic [ref=f259e251]:
+                  - link "31 modified 0-100 Volume +4400% Growth Referring to a fitness regimen, the '31 Modified' is a variant of the '31 Hard Challenge'. It's designed to facilitate individuals in gradually adapting to a fitness routine. This program is considered less strenuous than the original, making it more accessible for beginners or those returning to fitness after a break. Track Topic" [ref=f259e253] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/31-modified
+                    - link "31 modified 0-100 Volume +4400% Growth Referring to a fitness regimen, the '31 Modified' is a variant of the '31 Hard Challenge'. It's designed to facilitate individuals in gradually adapting to a fitness routine. This program is considered less strenuous than the original, making it more accessible for beginners or those returning to fitness after a break. Track Topic" [ref=f259e254]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/31-modified
+                      - generic [ref=f259e255]:
+                        - generic [ref=f259e256]:
+                          - generic [ref=f259e258]: 31 modified
+                          - generic [ref=f259e261]:
+                            - generic [ref=f259e262]:
+                              - generic [ref=f259e263]: 0-100
+                              - generic [ref=f259e264]: Volume
+                            - generic [ref=f259e265]:
+                              - generic [ref=f259e266]: +4400%
+                              - generic [ref=f259e267]: Growth
+                        - generic [ref=f259e271]:
+                          - generic [ref=f259e272]: Referring to a fitness regimen, the '31 Modified' is a variant of the '31 Hard Challenge'. It's designed to facilitate individuals in gradually adapting to a fitness routine. This program is considered less strenuous than the original, making it more accessible for beginners or those returning to fitness after a break.
+                          - generic [ref=f259e276]: Track Topic
+                  - link "Arenti baby monitor 0-100 Volume +6500% Growth This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children. Track Topic" [ref=f259e278] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/arenti-baby-monitor-DwZhfXtd
+                    - link "Arenti baby monitor 0-100 Volume +6500% Growth This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children. Track Topic" [ref=f259e279]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/arenti-baby-monitor-DwZhfXtd
+                      - generic [ref=f259e280]:
+                        - generic [ref=f259e281]:
+                          - generic [ref=f259e283]: Arenti baby monitor
+                          - generic [ref=f259e286]:
+                            - generic [ref=f259e287]:
+                              - generic [ref=f259e288]: 0-100
+                              - generic [ref=f259e289]: Volume
+                            - generic [ref=f259e290]:
+                              - generic [ref=f259e291]: +6500%
+                              - generic [ref=f259e292]: Growth
+                        - generic [ref=f259e296]:
+                          - generic [ref=f259e297]: This baby monitor is recognized for its robust construction and features such as SD card recording and Wi-Fi connectivity, allowing for remote viewing via the associated app. It stands out by offering reliable performance and ease of use, making it a practical choice for parents seeking to monitor their infants effectively. The primary users of this product are parents and caregivers who require a dependable monitoring solution for their children.
+                          - generic [ref=f259e301]: Track Topic
+                  - link "Instagram caption service 10 Volume +1400% Growth Specialized offerings by freelancers or agencies that create engaging and effective captions for Instagram posts. These services help enhance social media presence by providing well-crafted content, incorporating relevant hashtags, maintaining brand consistency, and encouraging follower engagement. Instagram caption services are particularly beneficial for businesses, influencers, and individuals looking to improve their social media engagement and brand visibility. Track Topic" [ref=f259e303] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/instagram-caption-service
+                    - link "Instagram caption service 10 Volume +1400% Growth Specialized offerings by freelancers or agencies that create engaging and effective captions for Instagram posts. These services help enhance social media presence by providing well-crafted content, incorporating relevant hashtags, maintaining brand consistency, and encouraging follower engagement. Instagram caption services are particularly beneficial for businesses, influencers, and individuals looking to improve their social media engagement and brand visibility. Track Topic" [ref=f259e304]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/instagram-caption-service
+                      - generic [ref=f259e305]:
+                        - generic [ref=f259e306]:
+                          - generic [ref=f259e308]: Instagram caption service
+                          - generic [ref=f259e311]:
+                            - generic [ref=f259e312]:
+                              - generic [ref=f259e313]: "10"
+                              - generic [ref=f259e314]: Volume
+                            - generic [ref=f259e315]:
+                              - generic [ref=f259e316]: +1400%
+                              - generic [ref=f259e317]: Growth
+                        - generic [ref=f259e321]:
+                          - generic [ref=f259e322]: Specialized offerings by freelancers or agencies that create engaging and effective captions for Instagram posts. These services help enhance social media presence by providing well-crafted content, incorporating relevant hashtags, maintaining brand consistency, and encouraging follower engagement. Instagram caption services are particularly beneficial for businesses, influencers, and individuals looking to improve their social media engagement and brand visibility.
+                          - generic [ref=f259e326]: Track Topic
+                  - link "Counter misinformation 20 Volume +4400% Growth Countering misinformation involves strategies and techniques aimed at reducing the spread and impact of false information. Key methods include debunking false information with evidence-based facts, prebunking to build resilience, media literacy education, fact-checking, algorithmic solutions, collaboration among stakeholders, and promoting transparency. These efforts benefit the general public by maintaining an informed society and reducing the influence of false information. Track Topic" [ref=f259e328] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/counter-misinformation
+                    - link "Counter misinformation 20 Volume +4400% Growth Countering misinformation involves strategies and techniques aimed at reducing the spread and impact of false information. Key methods include debunking false information with evidence-based facts, prebunking to build resilience, media literacy education, fact-checking, algorithmic solutions, collaboration among stakeholders, and promoting transparency. These efforts benefit the general public by maintaining an informed society and reducing the influence of false information. Track Topic" [ref=f259e329]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/counter-misinformation
+                      - generic [ref=f259e330]:
+                        - generic [ref=f259e331]:
+                          - generic [ref=f259e333]: Counter misinformation
+                          - generic [ref=f259e336]:
+                            - generic [ref=f259e337]:
+                              - generic [ref=f259e338]: "20"
+                              - generic [ref=f259e339]: Volume
+                            - generic [ref=f259e340]:
+                              - generic [ref=f259e341]: +4400%
+                              - generic [ref=f259e342]: Growth
+                        - generic [ref=f259e346]:
+                          - generic [ref=f259e347]: Countering misinformation involves strategies and techniques aimed at reducing the spread and impact of false information. Key methods include debunking false information with evidence-based facts, prebunking to build resilience, media literacy education, fact-checking, algorithmic solutions, collaboration among stakeholders, and promoting transparency. These efforts benefit the general public by maintaining an informed society and reducing the influence of false information.
+                          - generic [ref=f259e351]: Track Topic
+                  - link "Crate trend 20 Volume +3900% Growth The term 'Crate trend' does not seem to have widely recognized or specific information available in the current context. It may refer to a niche or emerging trend that hasn't been broadly documented yet. Further details are required to provide a comprehensive description. Track Topic" [ref=f259e353] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/crate-trend
+                    - link "Crate trend 20 Volume +3900% Growth The term 'Crate trend' does not seem to have widely recognized or specific information available in the current context. It may refer to a niche or emerging trend that hasn't been broadly documented yet. Further details are required to provide a comprehensive description. Track Topic" [ref=f259e354]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/crate-trend
+                      - generic [ref=f259e355]:
+                        - generic [ref=f259e356]:
+                          - generic [ref=f259e358]: Crate trend
+                          - generic [ref=f259e361]:
+                            - generic [ref=f259e362]:
+                              - generic [ref=f259e363]: "20"
+                              - generic [ref=f259e364]: Volume
+                            - generic [ref=f259e365]:
+                              - generic [ref=f259e366]: +3900%
+                              - generic [ref=f259e367]: Growth
+                        - generic [ref=f259e371]:
+                          - generic [ref=f259e372]: The term 'Crate trend' does not seem to have widely recognized or specific information available in the current context. It may refer to a niche or emerging trend that hasn't been broadly documented yet. Further details are required to provide a comprehensive description.
+                          - generic [ref=f259e376]: Track Topic
+                  - link "Green crypto mining 20 Volume +227% Growth The practice of using renewable energy sources such as solar power, hydroelectric power, and nuclear energy to power cryptocurrency mining operations. This approach aims to reduce the carbon footprint and environmental impact associated with traditional crypto mining, which often relies on fossil fuels. Green crypto mining primarily benefits environmentally conscious investors and companies looking to minimize their ecological impact while engaging in cryptocurrency mining. Track Topic" [ref=f259e378] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/green-crypto-mining
+                    - link "Green crypto mining 20 Volume +227% Growth The practice of using renewable energy sources such as solar power, hydroelectric power, and nuclear energy to power cryptocurrency mining operations. This approach aims to reduce the carbon footprint and environmental impact associated with traditional crypto mining, which often relies on fossil fuels. Green crypto mining primarily benefits environmentally conscious investors and companies looking to minimize their ecological impact while engaging in cryptocurrency mining. Track Topic" [ref=f259e379]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/green-crypto-mining
+                      - generic [ref=f259e380]:
+                        - generic [ref=f259e381]:
+                          - generic [ref=f259e383]: Green crypto mining
+                          - generic [ref=f259e386]:
+                            - generic [ref=f259e387]:
+                              - generic [ref=f259e388]: "20"
+                              - generic [ref=f259e389]: Volume
+                            - generic [ref=f259e390]:
+                              - generic [ref=f259e391]: +227%
+                              - generic [ref=f259e392]: Growth
+                        - generic [ref=f259e396]:
+                          - generic [ref=f259e397]: The practice of using renewable energy sources such as solar power, hydroelectric power, and nuclear energy to power cryptocurrency mining operations. This approach aims to reduce the carbon footprint and environmental impact associated with traditional crypto mining, which often relies on fossil fuels. Green crypto mining primarily benefits environmentally conscious investors and companies looking to minimize their ecological impact while engaging in cryptocurrency mining.
+                          - generic [ref=f259e401]: Track Topic
+                  - link "Earcuff 40 Volume +100% Growth A type of jewelry that wraps around the outer edge of the ear, creating the illusion of multiple piercings without the need for actual piercings. Earcuffs come in various designs, from minimalist and delicate to bold statement pieces, and are often used to complement hairstyles that show off the ears. They are popular among individuals looking to enhance their ear aesthetics without committing to permanent piercings. Track Topic" [ref=f259e403] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/earcuff
+                    - link "Earcuff 40 Volume +100% Growth A type of jewelry that wraps around the outer edge of the ear, creating the illusion of multiple piercings without the need for actual piercings. Earcuffs come in various designs, from minimalist and delicate to bold statement pieces, and are often used to complement hairstyles that show off the ears. They are popular among individuals looking to enhance their ear aesthetics without committing to permanent piercings. Track Topic" [ref=f259e404]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/earcuff
+                      - generic [ref=f259e405]:
+                        - generic [ref=f259e406]:
+                          - generic [ref=f259e408]: Earcuff
+                          - generic [ref=f259e411]:
+                            - generic [ref=f259e412]:
+                              - generic [ref=f259e413]: "40"
+                              - generic [ref=f259e414]: Volume
+                            - generic [ref=f259e415]:
+                              - generic [ref=f259e416]: +100%
+                              - generic [ref=f259e417]: Growth
+                        - generic [ref=f259e421]:
+                          - generic [ref=f259e422]: A type of jewelry that wraps around the outer edge of the ear, creating the illusion of multiple piercings without the need for actual piercings. Earcuffs come in various designs, from minimalist and delicate to bold statement pieces, and are often used to complement hairstyles that show off the ears. They are popular among individuals looking to enhance their ear aesthetics without committing to permanent piercings.
+                          - generic [ref=f259e426]: Track Topic
+                  - link "Esg fashion 40 Volume +1167% Growth ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains. Track Topic" [ref=f259e428] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/esg-fashion
+                    - link "Esg fashion 40 Volume +1167% Growth ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains. Track Topic" [ref=f259e429]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/esg-fashion
+                      - generic [ref=f259e430]:
+                        - generic [ref=f259e431]:
+                          - generic [ref=f259e433]: Esg fashion
+                          - generic [ref=f259e436]:
+                            - generic [ref=f259e437]:
+                              - generic [ref=f259e438]: "40"
+                              - generic [ref=f259e439]: Volume
+                            - generic [ref=f259e440]:
+                              - generic [ref=f259e441]: +1167%
+                              - generic [ref=f259e442]: Growth
+                        - generic [ref=f259e446]:
+                          - generic [ref=f259e447]: ESG fashion refers to the integration of Environmental, Social, and Governance (ESG) criteria into the fashion industry. It involves adopting sustainable practices, ensuring fair labor conditions, and maintaining ethical governance standards, thereby differentiating itself from traditional fashion by prioritizing sustainability and ethical considerations. ESG fashion primarily targets environmentally conscious consumers and brands committed to social responsibility and transparency in their supply chains.
+                          - generic [ref=f259e451]: Track Topic
+                  - link "Alltime 50 Volume +35% Growth Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions. Track Topic" [ref=f259e453] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/alltime
+                    - link "Alltime 50 Volume +35% Growth Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions. Track Topic" [ref=f259e454]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/alltime
+                      - generic [ref=f259e455]:
+                        - generic [ref=f259e456]:
+                          - generic [ref=f259e458]: Alltime
+                          - generic [ref=f259e461]:
+                            - generic [ref=f259e462]:
+                              - generic [ref=f259e463]: "50"
+                              - generic [ref=f259e464]: Volume
+                            - generic [ref=f259e465]:
+                              - generic [ref=f259e466]: +35%
+                              - generic [ref=f259e467]: Growth
+                        - generic [ref=f259e471]:
+                          - generic [ref=f259e472]: Company that provides maintenance and cleaning services for infrastructure and property. Alltime's services are guided by an operating model that helps clients improve the maintenance of both interior and outdoor areas of housing companies, business premises, and industrial premises, differentiating it through its comprehensive approach to property care. The target demographic includes housing companies, business premises, and industrial premises seeking reliable and efficient maintenance and cleaning solutions.
+                          - generic [ref=f259e476]: Track Topic
+                  - link "Climate fintech 70 Volume +2800% Growth Sector that leverages technology to address climate change and environmental sustainability through green finance, carbon accounting, climate risk assessment, sustainable investment platforms, and regulatory compliance solutions. Climate fintech aims to provide innovative financial tools and services that facilitate the transition to a low-carbon economy, offering solutions such as carbon footprint tracking, climate risk analytics, and sustainable investment opportunities. This sector primarily targets financial institutions, investors, and businesses seeking to integrate environmental sustainability into their financial practices. Track Topic" [ref=f259e478] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/climate-fintech
+                    - link "Climate fintech 70 Volume +2800% Growth Sector that leverages technology to address climate change and environmental sustainability through green finance, carbon accounting, climate risk assessment, sustainable investment platforms, and regulatory compliance solutions. Climate fintech aims to provide innovative financial tools and services that facilitate the transition to a low-carbon economy, offering solutions such as carbon footprint tracking, climate risk analytics, and sustainable investment opportunities. This sector primarily targets financial institutions, investors, and businesses seeking to integrate environmental sustainability into their financial practices. Track Topic" [ref=f259e479]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/climate-fintech
+                      - generic [ref=f259e480]:
+                        - generic [ref=f259e481]:
+                          - generic [ref=f259e483]: Climate fintech
+                          - generic [ref=f259e486]:
+                            - generic [ref=f259e487]:
+                              - generic [ref=f259e488]: "70"
+                              - generic [ref=f259e489]: Volume
+                            - generic [ref=f259e490]:
+                              - generic [ref=f259e491]: +2800%
+                              - generic [ref=f259e492]: Growth
+                        - generic [ref=f259e496]:
+                          - generic [ref=f259e497]: Sector that leverages technology to address climate change and environmental sustainability through green finance, carbon accounting, climate risk assessment, sustainable investment platforms, and regulatory compliance solutions. Climate fintech aims to provide innovative financial tools and services that facilitate the transition to a low-carbon economy, offering solutions such as carbon footprint tracking, climate risk analytics, and sustainable investment opportunities. This sector primarily targets financial institutions, investors, and businesses seeking to integrate environmental sustainability into their financial practices.
+                          - generic [ref=f259e501]: Track Topic
+                  - link "DNA Batteries 70 Volume +2100% Growth Biodegradable batteries that utilize DNA molecules for energy storage, developed through a collaboration involving Touchlight, the Minteer group, the UK Defence Science and Technology Laboratory (Dstl), and the Office of Naval Research (ONR) from the US Department of Defense. These batteries aim to provide a sustainable and biodegradable alternative to conventional batteries, such as lithium batteries, thereby reducing environmental impact. DNA bio-batteries are particularly beneficial for applications requiring eco-friendly energy solutions, including military and other specialized uses. Track Topic" [ref=f259e503] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/dna-batteries
+                    - link "DNA Batteries 70 Volume +2100% Growth Biodegradable batteries that utilize DNA molecules for energy storage, developed through a collaboration involving Touchlight, the Minteer group, the UK Defence Science and Technology Laboratory (Dstl), and the Office of Naval Research (ONR) from the US Department of Defense. These batteries aim to provide a sustainable and biodegradable alternative to conventional batteries, such as lithium batteries, thereby reducing environmental impact. DNA bio-batteries are particularly beneficial for applications requiring eco-friendly energy solutions, including military and other specialized uses. Track Topic" [ref=f259e504]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/dna-batteries
+                      - generic [ref=f259e505]:
+                        - generic [ref=f259e506]:
+                          - generic [ref=f259e508]: DNA Batteries
+                          - generic [ref=f259e511]:
+                            - generic [ref=f259e512]:
+                              - generic [ref=f259e513]: "70"
+                              - generic [ref=f259e514]: Volume
+                            - generic [ref=f259e515]:
+                              - generic [ref=f259e516]: +2100%
+                              - generic [ref=f259e517]: Growth
+                        - generic [ref=f259e521]:
+                          - generic [ref=f259e522]: Biodegradable batteries that utilize DNA molecules for energy storage, developed through a collaboration involving Touchlight, the Minteer group, the UK Defence Science and Technology Laboratory (Dstl), and the Office of Naval Research (ONR) from the US Department of Defense. These batteries aim to provide a sustainable and biodegradable alternative to conventional batteries, such as lithium batteries, thereby reducing environmental impact. DNA bio-batteries are particularly beneficial for applications requiring eco-friendly energy solutions, including military and other specialized uses.
+                          - generic [ref=f259e526]: Track Topic
+                  - link "Indestructible smartwatch 70 Volume +500% Growth The Indestructible smartwatch is a rugged, waterproof smartwatch designed for durability and outdoor use. It offers features such as Bluetooth call functionality, HD touch screens, and long battery life, distinguishing it from other smartwatches. This product is targeted at outdoor enthusiasts, athletes, and individuals who require a durable and reliable smartwatch for extreme conditions. Track Topic" [ref=f259e528] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/indestructible-smartwatch
+                    - link "Indestructible smartwatch 70 Volume +500% Growth The Indestructible smartwatch is a rugged, waterproof smartwatch designed for durability and outdoor use. It offers features such as Bluetooth call functionality, HD touch screens, and long battery life, distinguishing it from other smartwatches. This product is targeted at outdoor enthusiasts, athletes, and individuals who require a durable and reliable smartwatch for extreme conditions. Track Topic" [ref=f259e529]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/indestructible-smartwatch
+                      - generic [ref=f259e530]:
+                        - generic [ref=f259e531]:
+                          - generic [ref=f259e533]: Indestructible smartwatch
+                          - generic [ref=f259e536]:
+                            - generic [ref=f259e537]:
+                              - generic [ref=f259e538]: "70"
+                              - generic [ref=f259e539]: Volume
+                            - generic [ref=f259e540]:
+                              - generic [ref=f259e541]: +500%
+                              - generic [ref=f259e542]: Growth
+                        - generic [ref=f259e546]:
+                          - generic [ref=f259e547]: The Indestructible smartwatch is a rugged, waterproof smartwatch designed for durability and outdoor use. It offers features such as Bluetooth call functionality, HD touch screens, and long battery life, distinguishing it from other smartwatches. This product is targeted at outdoor enthusiasts, athletes, and individuals who require a durable and reliable smartwatch for extreme conditions.
+                          - generic [ref=f259e551]: Track Topic
+                  - link "freebirth 70 Volume +254% Growth Freebirth, also known as unassisted childbirth, is the process of intentionally giving birth without the assistance of a medical birth attendant, such as a doctor or midwife. This approach to childbirth is chosen by some for greater independence and a more natural birthing experience, but it comes with certain risks, including potential complications that may require medical intervention. Freebirth is primarily considered by individuals who prefer a highly personal and autonomous birthing process, often valuing minimal medical intervention. Track Topic" [ref=f259e553] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/freebirth
+                    - link "freebirth 70 Volume +254% Growth Freebirth, also known as unassisted childbirth, is the process of intentionally giving birth without the assistance of a medical birth attendant, such as a doctor or midwife. This approach to childbirth is chosen by some for greater independence and a more natural birthing experience, but it comes with certain risks, including potential complications that may require medical intervention. Freebirth is primarily considered by individuals who prefer a highly personal and autonomous birthing process, often valuing minimal medical intervention. Track Topic" [ref=f259e554]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/freebirth
+                      - generic [ref=f259e555]:
+                        - generic [ref=f259e556]:
+                          - generic [ref=f259e558]: freebirth
+                          - generic [ref=f259e561]:
+                            - generic [ref=f259e562]:
+                              - generic [ref=f259e563]: "70"
+                              - generic [ref=f259e564]: Volume
+                            - generic [ref=f259e565]:
+                              - generic [ref=f259e566]: +254%
+                              - generic [ref=f259e567]: Growth
+                        - generic [ref=f259e571]:
+                          - generic [ref=f259e572]: Freebirth, also known as unassisted childbirth, is the process of intentionally giving birth without the assistance of a medical birth attendant, such as a doctor or midwife. This approach to childbirth is chosen by some for greater independence and a more natural birthing experience, but it comes with certain risks, including potential complications that may require medical intervention. Freebirth is primarily considered by individuals who prefer a highly personal and autonomous birthing process, often valuing minimal medical intervention.
+                          - generic [ref=f259e576]: Track Topic
+                  - link "Boat rental marketplace 90 Volume +336% Growth A service that allows customers to rent boats from private owners for leisure or recreational purposes. This marketplace provides a platform for boat owners to list their vessels and for renters to find and book boats, often offering a more flexible and personalized experience compared to traditional boat rental companies. The target demographic includes individuals and groups seeking recreational boating experiences, such as tourists, families, and water sports enthusiasts. Track Topic" [ref=f259e578] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/boat-rental-marketplace
+                    - link "Boat rental marketplace 90 Volume +336% Growth A service that allows customers to rent boats from private owners for leisure or recreational purposes. This marketplace provides a platform for boat owners to list their vessels and for renters to find and book boats, often offering a more flexible and personalized experience compared to traditional boat rental companies. The target demographic includes individuals and groups seeking recreational boating experiences, such as tourists, families, and water sports enthusiasts. Track Topic" [ref=f259e579]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/boat-rental-marketplace
+                      - generic [ref=f259e580]:
+                        - generic [ref=f259e581]:
+                          - generic [ref=f259e583]: Boat rental marketplace
+                          - generic [ref=f259e586]:
+                            - generic [ref=f259e587]:
+                              - generic [ref=f259e588]: "90"
+                              - generic [ref=f259e589]: Volume
+                            - generic [ref=f259e590]:
+                              - generic [ref=f259e591]: +336%
+                              - generic [ref=f259e592]: Growth
+                        - generic [ref=f259e596]:
+                          - generic [ref=f259e597]: A service that allows customers to rent boats from private owners for leisure or recreational purposes. This marketplace provides a platform for boat owners to list their vessels and for renters to find and book boats, often offering a more flexible and personalized experience compared to traditional boat rental companies. The target demographic includes individuals and groups seeking recreational boating experiences, such as tourists, families, and water sports enthusiasts.
+                          - generic [ref=f259e601]: Track Topic
+                  - link "human norms 90 Volume +364% Growth Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation. Track Topic" [ref=f259e603] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/human-norms
+                    - link "human norms 90 Volume +364% Growth Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation. Track Topic" [ref=f259e604]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/human-norms
+                      - generic [ref=f259e605]:
+                        - generic [ref=f259e606]:
+                          - generic [ref=f259e608]: human norms
+                          - generic [ref=f259e611]:
+                            - generic [ref=f259e612]:
+                              - generic [ref=f259e613]: "90"
+                              - generic [ref=f259e614]: Volume
+                            - generic [ref=f259e615]:
+                              - generic [ref=f259e616]: +364%
+                              - generic [ref=f259e617]: Growth
+                        - generic [ref=f259e621]:
+                          - generic [ref=f259e622]: Shared expectations and rules that guide behavior within social groups, varying widely across different cultures and societies. These norms include guidelines for social etiquette, dress codes, communication, family roles, workplace behavior, legal norms, and cultural practices, helping to maintain order and predictability in society. Human norms benefit individuals and communities by promoting coexistence and cooperation.
+                          - generic [ref=f259e626]: Track Topic
+                  - link "Live hard challenge 110 Volume +120% Growth Comprehensive program consisting of multiple stages, including the well-known '75 HARD' challenge. It involves completing a series of daily tasks over a specified period, such as drinking a gallon of water, reading 10 pages of a non-fiction, self-development book, and completing two 45-minute workouts. The challenge is designed to build mental toughness, discipline, and overall personal development, targeting individuals seeking significant personal growth and resilience. Track Topic" [ref=f259e628] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/live-hard-challenge
+                    - link "Live hard challenge 110 Volume +120% Growth Comprehensive program consisting of multiple stages, including the well-known '75 HARD' challenge. It involves completing a series of daily tasks over a specified period, such as drinking a gallon of water, reading 10 pages of a non-fiction, self-development book, and completing two 45-minute workouts. The challenge is designed to build mental toughness, discipline, and overall personal development, targeting individuals seeking significant personal growth and resilience. Track Topic" [ref=f259e629]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/live-hard-challenge
+                      - generic [ref=f259e630]:
+                        - generic [ref=f259e631]:
+                          - generic [ref=f259e633]: Live hard challenge
+                          - generic [ref=f259e636]:
+                            - generic [ref=f259e637]:
+                              - generic [ref=f259e638]: "110"
+                              - generic [ref=f259e639]: Volume
+                            - generic [ref=f259e640]:
+                              - generic [ref=f259e641]: +120%
+                              - generic [ref=f259e642]: Growth
+                        - generic [ref=f259e646]:
+                          - generic [ref=f259e647]: Comprehensive program consisting of multiple stages, including the well-known '75 HARD' challenge. It involves completing a series of daily tasks over a specified period, such as drinking a gallon of water, reading 10 pages of a non-fiction, self-development book, and completing two 45-minute workouts. The challenge is designed to build mental toughness, discipline, and overall personal development, targeting individuals seeking significant personal growth and resilience.
+                          - generic [ref=f259e651]: Track Topic
+                  - link "Grass seed cat litter 120 Volume +50% Growth Grass seed cat litter is an eco-friendly cat litter option made from grass seeds, offering a compostable and non-toxic alternative to traditional clay-based litters. It provides benefits such as biodegradability, effective odor control, and cost efficiency compared to other natural litters. This type of cat litter is particularly suitable for environmentally conscious pet owners seeking sustainable and safe options for their cats. Track Topic" [ref=f259e653] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/grass-seed-cat-litter
+                    - link "Grass seed cat litter 120 Volume +50% Growth Grass seed cat litter is an eco-friendly cat litter option made from grass seeds, offering a compostable and non-toxic alternative to traditional clay-based litters. It provides benefits such as biodegradability, effective odor control, and cost efficiency compared to other natural litters. This type of cat litter is particularly suitable for environmentally conscious pet owners seeking sustainable and safe options for their cats. Track Topic" [ref=f259e654]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/grass-seed-cat-litter
+                      - generic [ref=f259e655]:
+                        - generic [ref=f259e656]:
+                          - generic [ref=f259e658]: Grass seed cat litter
+                          - generic [ref=f259e661]:
+                            - generic [ref=f259e662]:
+                              - generic [ref=f259e663]: "120"
+                              - generic [ref=f259e664]: Volume
+                            - generic [ref=f259e665]:
+                              - generic [ref=f259e666]: +50%
+                              - generic [ref=f259e667]: Growth
+                        - generic [ref=f259e671]:
+                          - generic [ref=f259e672]: Grass seed cat litter is an eco-friendly cat litter option made from grass seeds, offering a compostable and non-toxic alternative to traditional clay-based litters. It provides benefits such as biodegradability, effective odor control, and cost efficiency compared to other natural litters. This type of cat litter is particularly suitable for environmentally conscious pet owners seeking sustainable and safe options for their cats.
+                          - generic [ref=f259e676]: Track Topic
+                  - link "Beef heart supplement 140 Volume +5000% Growth Dietary supplements derived from the heart tissue of cows, often used for their potential health benefits. These supplements are believed to support cardiovascular health and provide essential nutrients such as Coenzyme Q10, B vitamins, iron, and zinc. They are typically consumed by individuals seeking to enhance their nutrient intake, particularly those following a carnivore or ancestral diet. Track Topic" [ref=f259e678] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beef-heart-supplement-cwsgvmf4
+                    - link "Beef heart supplement 140 Volume +5000% Growth Dietary supplements derived from the heart tissue of cows, often used for their potential health benefits. These supplements are believed to support cardiovascular health and provide essential nutrients such as Coenzyme Q10, B vitamins, iron, and zinc. They are typically consumed by individuals seeking to enhance their nutrient intake, particularly those following a carnivore or ancestral diet. Track Topic" [ref=f259e679]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beef-heart-supplement-cwsgvmf4
+                      - generic [ref=f259e680]:
+                        - generic [ref=f259e681]:
+                          - generic [ref=f259e683]: Beef heart supplement
+                          - generic [ref=f259e686]:
+                            - generic [ref=f259e687]:
+                              - generic [ref=f259e688]: "140"
+                              - generic [ref=f259e689]: Volume
+                            - generic [ref=f259e690]:
+                              - generic [ref=f259e691]: +5000%
+                              - generic [ref=f259e692]: Growth
+                        - generic [ref=f259e696]:
+                          - generic [ref=f259e697]: Dietary supplements derived from the heart tissue of cows, often used for their potential health benefits. These supplements are believed to support cardiovascular health and provide essential nutrients such as Coenzyme Q10, B vitamins, iron, and zinc. They are typically consumed by individuals seeking to enhance their nutrient intake, particularly those following a carnivore or ancestral diet.
+                          - generic [ref=f259e701]: Track Topic
+                  - link "BIPOC books 170 Volume +30% Growth Books authored by Black, Indigenous, and People of Color (BIPOC) that focus on themes such as cultural identity, activism, and socio-political issues. These works span various genres and aim to amplify the voices and experiences of BIPOC individuals, offering unique perspectives and narratives often underrepresented in mainstream literature. BIPOC books are particularly valuable for readers interested in diverse viewpoints and social justice topics. Track Topic" [ref=f259e703] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/bipoc-books
+                    - link "BIPOC books 170 Volume +30% Growth Books authored by Black, Indigenous, and People of Color (BIPOC) that focus on themes such as cultural identity, activism, and socio-political issues. These works span various genres and aim to amplify the voices and experiences of BIPOC individuals, offering unique perspectives and narratives often underrepresented in mainstream literature. BIPOC books are particularly valuable for readers interested in diverse viewpoints and social justice topics. Track Topic" [ref=f259e704]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/bipoc-books
+                      - generic [ref=f259e705]:
+                        - generic [ref=f259e706]:
+                          - generic [ref=f259e708]: BIPOC books
+                          - generic [ref=f259e711]:
+                            - generic [ref=f259e712]:
+                              - generic [ref=f259e713]: "170"
+                              - generic [ref=f259e714]: Volume
+                            - generic [ref=f259e715]:
+                              - generic [ref=f259e716]: +30%
+                              - generic [ref=f259e717]: Growth
+                        - generic [ref=f259e721]:
+                          - generic [ref=f259e722]: Books authored by Black, Indigenous, and People of Color (BIPOC) that focus on themes such as cultural identity, activism, and socio-political issues. These works span various genres and aim to amplify the voices and experiences of BIPOC individuals, offering unique perspectives and narratives often underrepresented in mainstream literature. BIPOC books are particularly valuable for readers interested in diverse viewpoints and social justice topics.
+                          - generic [ref=f259e726]: Track Topic
+                  - link "Beet root with maca 170 Volume +3500% Growth This combination is often used in dietary supplements for its potential benefits on energy levels, circulation, and overall vitality. Beet root is recognized for its ability to improve blood flow and lower blood pressure, while maca root is valued for enhancing energy and balancing hormones. These supplements are typically targeted at individuals seeking natural ways to boost energy and improve cardiovascular health. Track Topic" [ref=f259e728] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/beet-root-with-maca-aKsoJXka
+                    - link "Beet root with maca 170 Volume +3500% Growth This combination is often used in dietary supplements for its potential benefits on energy levels, circulation, and overall vitality. Beet root is recognized for its ability to improve blood flow and lower blood pressure, while maca root is valued for enhancing energy and balancing hormones. These supplements are typically targeted at individuals seeking natural ways to boost energy and improve cardiovascular health. Track Topic" [ref=f259e729]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/beet-root-with-maca-aKsoJXka
+                      - generic [ref=f259e730]:
+                        - generic [ref=f259e731]:
+                          - generic [ref=f259e733]: Beet root with maca
+                          - generic [ref=f259e736]:
+                            - generic [ref=f259e737]:
+                              - generic [ref=f259e738]: "170"
+                              - generic [ref=f259e739]: Volume
+                            - generic [ref=f259e740]:
+                              - generic [ref=f259e741]: +3500%
+                              - generic [ref=f259e742]: Growth
+                        - generic [ref=f259e746]:
+                          - generic [ref=f259e747]: This combination is often used in dietary supplements for its potential benefits on energy levels, circulation, and overall vitality. Beet root is recognized for its ability to improve blood flow and lower blood pressure, while maca root is valued for enhancing energy and balancing hormones. These supplements are typically targeted at individuals seeking natural ways to boost energy and improve cardiovascular health.
+                          - generic [ref=f259e751]: Track Topic
+                  - link "Cohort based courses 170 Volume +4700% Growth Collaborative learning approach where a group of students or individuals progress together through a course, program, or project. These courses are typically led by instructors or mentors who guide the group to complete specific milestones, emphasizing community, peer support, and collective progress. Cohort-based courses are beneficial for learners seeking a structured, interactive, and supportive educational environment. Track Topic" [ref=f259e753] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/cohort-based-courses
+                    - link "Cohort based courses 170 Volume +4700% Growth Collaborative learning approach where a group of students or individuals progress together through a course, program, or project. These courses are typically led by instructors or mentors who guide the group to complete specific milestones, emphasizing community, peer support, and collective progress. Cohort-based courses are beneficial for learners seeking a structured, interactive, and supportive educational environment. Track Topic" [ref=f259e754]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/cohort-based-courses
+                      - generic [ref=f259e755]:
+                        - generic [ref=f259e756]:
+                          - generic [ref=f259e758]: Cohort based courses
+                          - generic [ref=f259e761]:
+                            - generic [ref=f259e762]:
+                              - generic [ref=f259e763]: "170"
+                              - generic [ref=f259e764]: Volume
+                            - generic [ref=f259e765]:
+                              - generic [ref=f259e766]: +4700%
+                              - generic [ref=f259e767]: Growth
+                        - generic [ref=f259e771]:
+                          - generic [ref=f259e772]: Collaborative learning approach where a group of students or individuals progress together through a course, program, or project. These courses are typically led by instructors or mentors who guide the group to complete specific milestones, emphasizing community, peer support, and collective progress. Cohort-based courses are beneficial for learners seeking a structured, interactive, and supportive educational environment.
+                          - generic [ref=f259e776]: Track Topic
+                  - link "Passive hydroponics 210 Volume +1500% Growth Passive hydroponics is a method of growing plants without soil, where the plants are suspended in a nutrient solution that reaches the roots through gravity, flooding, or capillary action. This system does not require pumps to circulate the solution, making it simpler and more accessible compared to active hydroponic systems. Passive hydroponics is particularly beneficial for hobbyists and small-scale growers who seek a low-maintenance and cost-effective way to cultivate plants indoors or in limited spaces. Track Topic" [ref=f259e778] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/passive-hydroponics
+                    - link "Passive hydroponics 210 Volume +1500% Growth Passive hydroponics is a method of growing plants without soil, where the plants are suspended in a nutrient solution that reaches the roots through gravity, flooding, or capillary action. This system does not require pumps to circulate the solution, making it simpler and more accessible compared to active hydroponic systems. Passive hydroponics is particularly beneficial for hobbyists and small-scale growers who seek a low-maintenance and cost-effective way to cultivate plants indoors or in limited spaces. Track Topic" [ref=f259e779]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/passive-hydroponics
+                      - generic [ref=f259e780]:
+                        - generic [ref=f259e781]:
+                          - generic [ref=f259e783]: Passive hydroponics
+                          - generic [ref=f259e786]:
+                            - generic [ref=f259e787]:
+                              - generic [ref=f259e788]: "210"
+                              - generic [ref=f259e789]: Volume
+                            - generic [ref=f259e790]:
+                              - generic [ref=f259e791]: +1500%
+                              - generic [ref=f259e792]: Growth
+                        - generic [ref=f259e796]:
+                          - generic [ref=f259e797]: Passive hydroponics is a method of growing plants without soil, where the plants are suspended in a nutrient solution that reaches the roots through gravity, flooding, or capillary action. This system does not require pumps to circulate the solution, making it simpler and more accessible compared to active hydroponic systems. Passive hydroponics is particularly beneficial for hobbyists and small-scale growers who seek a low-maintenance and cost-effective way to cultivate plants indoors or in limited spaces.
+                          - generic [ref=f259e801]: Track Topic
+                  - link "Public bookcase 210 Volume +4000% Growth Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost. Track Topic" [ref=f259e803] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/public-bookcase
+                    - link "Public bookcase 210 Volume +4000% Growth Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost. Track Topic" [ref=f259e804]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/public-bookcase
+                      - generic [ref=f259e805]:
+                        - generic [ref=f259e806]:
+                          - generic [ref=f259e808]: Public bookcase
+                          - generic [ref=f259e811]:
+                            - generic [ref=f259e812]:
+                              - generic [ref=f259e813]: "210"
+                              - generic [ref=f259e814]: Volume
+                            - generic [ref=f259e815]:
+                              - generic [ref=f259e816]: +4000%
+                              - generic [ref=f259e817]: Growth
+                        - generic [ref=f259e821]:
+                          - generic [ref=f259e822]: Small, community-based installations where people can take or leave books for free. These bookcases are often found in public spaces such as parks, streets, or community centers, and aim to promote reading and sharing within the community. Public bookcases primarily benefit local residents and book enthusiasts who enjoy sharing and discovering new books without cost.
+                          - generic [ref=f259e826]: Track Topic
+                  - link "Compostable underwear 260 Volume +1600% Growth Underwear made from 100% organic cotton designed to be plastic-free, landfill-free, and compostable at the end of its life. It breaks down naturally and returns to the earth without leaving harmful residues, offering an eco-friendly alternative to traditional underwear. This product is targeted at environmentally conscious consumers seeking sustainable and biodegradable clothing options. Track Topic" [ref=f259e828] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/compostable-underwear
+                    - link "Compostable underwear 260 Volume +1600% Growth Underwear made from 100% organic cotton designed to be plastic-free, landfill-free, and compostable at the end of its life. It breaks down naturally and returns to the earth without leaving harmful residues, offering an eco-friendly alternative to traditional underwear. This product is targeted at environmentally conscious consumers seeking sustainable and biodegradable clothing options. Track Topic" [ref=f259e829]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/compostable-underwear
+                      - generic [ref=f259e830]:
+                        - generic [ref=f259e831]:
+                          - generic [ref=f259e833]: Compostable underwear
+                          - generic [ref=f259e836]:
+                            - generic [ref=f259e837]:
+                              - generic [ref=f259e838]: "260"
+                              - generic [ref=f259e839]: Volume
+                            - generic [ref=f259e840]:
+                              - generic [ref=f259e841]: +1600%
+                              - generic [ref=f259e842]: Growth
+                        - generic [ref=f259e846]:
+                          - generic [ref=f259e847]: Underwear made from 100% organic cotton designed to be plastic-free, landfill-free, and compostable at the end of its life. It breaks down naturally and returns to the earth without leaving harmful residues, offering an eco-friendly alternative to traditional underwear. This product is targeted at environmentally conscious consumers seeking sustainable and biodegradable clothing options.
+                          - generic [ref=f259e851]: Track Topic
+                  - link "Eco friendly gloves 260 Volume +23% Growth Eco-friendly gloves are designed to decompose much faster than conventional disposable gloves. Made from biodegradable materials, they break down into benign organic matter within months, reducing environmental impact. These gloves are ideal for environmentally conscious consumers and industries seeking sustainable alternatives to traditional disposable gloves. Track Topic" [ref=f259e853] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/eco-friendly-gloves
+                    - link "Eco friendly gloves 260 Volume +23% Growth Eco-friendly gloves are designed to decompose much faster than conventional disposable gloves. Made from biodegradable materials, they break down into benign organic matter within months, reducing environmental impact. These gloves are ideal for environmentally conscious consumers and industries seeking sustainable alternatives to traditional disposable gloves. Track Topic" [ref=f259e854]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/eco-friendly-gloves
+                      - generic [ref=f259e855]:
+                        - generic [ref=f259e856]:
+                          - generic [ref=f259e858]: Eco friendly gloves
+                          - generic [ref=f259e861]:
+                            - generic [ref=f259e862]:
+                              - generic [ref=f259e863]: "260"
+                              - generic [ref=f259e864]: Volume
+                            - generic [ref=f259e865]:
+                              - generic [ref=f259e866]: +23%
+                              - generic [ref=f259e867]: Growth
+                        - generic [ref=f259e871]:
+                          - generic [ref=f259e872]: Eco-friendly gloves are designed to decompose much faster than conventional disposable gloves. Made from biodegradable materials, they break down into benign organic matter within months, reducing environmental impact. These gloves are ideal for environmentally conscious consumers and industries seeking sustainable alternatives to traditional disposable gloves.
+                          - generic [ref=f259e876]: Track Topic
+                  - link "Implicit stereotype 260 Volume +215% Growth Unconscious associations or attitudes that individuals hold about certain groups of people. These stereotypes can influence behavior and decision-making without the individual being aware of it, often formed through societal and cultural conditioning. They can perpetuate biases and discrimination, affecting various aspects of life including employment, education, and social interactions. Track Topic" [ref=f259e878] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/implicit-stereotype
+                    - link "Implicit stereotype 260 Volume +215% Growth Unconscious associations or attitudes that individuals hold about certain groups of people. These stereotypes can influence behavior and decision-making without the individual being aware of it, often formed through societal and cultural conditioning. They can perpetuate biases and discrimination, affecting various aspects of life including employment, education, and social interactions. Track Topic" [ref=f259e879]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/implicit-stereotype
+                      - generic [ref=f259e880]:
+                        - generic [ref=f259e881]:
+                          - generic [ref=f259e883]: Implicit stereotype
+                          - generic [ref=f259e886]:
+                            - generic [ref=f259e887]:
+                              - generic [ref=f259e888]: "260"
+                              - generic [ref=f259e889]: Volume
+                            - generic [ref=f259e890]:
+                              - generic [ref=f259e891]: +215%
+                              - generic [ref=f259e892]: Growth
+                        - generic [ref=f259e896]:
+                          - generic [ref=f259e897]: Unconscious associations or attitudes that individuals hold about certain groups of people. These stereotypes can influence behavior and decision-making without the individual being aware of it, often formed through societal and cultural conditioning. They can perpetuate biases and discrimination, affecting various aspects of life including employment, education, and social interactions.
+                          - generic [ref=f259e901]: Track Topic
+                  - link "Plant based lamb 260 Volume +2900% Growth Meat alternative made from plant ingredients designed to mimic the taste, texture, and nutritional profile of traditional lamb. Companies like Black Sheep Foods produce these products using a combination of plant proteins, fats, and other ingredients, offering a sustainable and health-conscious option. This product is targeted at vegetarians, vegans, and environmentally conscious consumers seeking alternatives to animal-based meat. Track Topic" [ref=f259e903] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/plant-based-lamb
+                    - link "Plant based lamb 260 Volume +2900% Growth Meat alternative made from plant ingredients designed to mimic the taste, texture, and nutritional profile of traditional lamb. Companies like Black Sheep Foods produce these products using a combination of plant proteins, fats, and other ingredients, offering a sustainable and health-conscious option. This product is targeted at vegetarians, vegans, and environmentally conscious consumers seeking alternatives to animal-based meat. Track Topic" [ref=f259e904]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/plant-based-lamb
+                      - generic [ref=f259e905]:
+                        - generic [ref=f259e906]:
+                          - generic [ref=f259e908]: Plant based lamb
+                          - generic [ref=f259e911]:
+                            - generic [ref=f259e912]:
+                              - generic [ref=f259e913]: "260"
+                              - generic [ref=f259e914]: Volume
+                            - generic [ref=f259e915]:
+                              - generic [ref=f259e916]: +2900%
+                              - generic [ref=f259e917]: Growth
+                        - generic [ref=f259e921]:
+                          - generic [ref=f259e922]: Meat alternative made from plant ingredients designed to mimic the taste, texture, and nutritional profile of traditional lamb. Companies like Black Sheep Foods produce these products using a combination of plant proteins, fats, and other ingredients, offering a sustainable and health-conscious option. This product is targeted at vegetarians, vegans, and environmentally conscious consumers seeking alternatives to animal-based meat.
+                          - generic [ref=f259e926]: Track Topic
+                  - link "Solar bike computer 260 Volume +3200% Growth A solar bike computer is an advanced cycling device equipped with solar charging capabilities, detailed performance metrics, navigation, and connectivity features. The Garmin Edge 540 Solar and Garmin Edge 1040 Solar are notable examples, offering extended battery life and comprehensive data tracking for serious cyclists. These devices are primarily targeted at avid cyclists and outdoor enthusiasts who require reliable performance tracking and navigation tools during long rides. Track Topic" [ref=f259e928] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/solar-bike-computer
+                    - link "Solar bike computer 260 Volume +3200% Growth A solar bike computer is an advanced cycling device equipped with solar charging capabilities, detailed performance metrics, navigation, and connectivity features. The Garmin Edge 540 Solar and Garmin Edge 1040 Solar are notable examples, offering extended battery life and comprehensive data tracking for serious cyclists. These devices are primarily targeted at avid cyclists and outdoor enthusiasts who require reliable performance tracking and navigation tools during long rides. Track Topic" [ref=f259e929]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/solar-bike-computer
+                      - generic [ref=f259e930]:
+                        - generic [ref=f259e931]:
+                          - generic [ref=f259e933]: Solar bike computer
+                          - generic [ref=f259e936]:
+                            - generic [ref=f259e937]:
+                              - generic [ref=f259e938]: "260"
+                              - generic [ref=f259e939]: Volume
+                            - generic [ref=f259e940]:
+                              - generic [ref=f259e941]: +3200%
+                              - generic [ref=f259e942]: Growth
+                        - generic [ref=f259e946]:
+                          - generic [ref=f259e947]: A solar bike computer is an advanced cycling device equipped with solar charging capabilities, detailed performance metrics, navigation, and connectivity features. The Garmin Edge 540 Solar and Garmin Edge 1040 Solar are notable examples, offering extended battery life and comprehensive data tracking for serious cyclists. These devices are primarily targeted at avid cyclists and outdoor enthusiasts who require reliable performance tracking and navigation tools during long rides.
+                          - generic [ref=f259e951]: Track Topic
+                  - link "Sustainable pet food 260 Volume +3700% Growth Sustainable pet food aims to provide essential nutrition to pets using alternative protein sources like fish, insects, and organ meats, thereby reducing environmental impact and resource consumption. This type of pet food differentiates itself by focusing on eco-friendly ingredients and production methods, which help to lower the carbon footprint associated with traditional pet food manufacturing. Sustainable pet food is particularly beneficial for environmentally conscious pet owners who seek to minimize their ecological impact while ensuring their pets receive high-quality nutrition. Track Topic" [ref=f259e953] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/sustainable-pet-food
+                    - link "Sustainable pet food 260 Volume +3700% Growth Sustainable pet food aims to provide essential nutrition to pets using alternative protein sources like fish, insects, and organ meats, thereby reducing environmental impact and resource consumption. This type of pet food differentiates itself by focusing on eco-friendly ingredients and production methods, which help to lower the carbon footprint associated with traditional pet food manufacturing. Sustainable pet food is particularly beneficial for environmentally conscious pet owners who seek to minimize their ecological impact while ensuring their pets receive high-quality nutrition. Track Topic" [ref=f259e954]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/sustainable-pet-food
+                      - generic [ref=f259e955]:
+                        - generic [ref=f259e956]:
+                          - generic [ref=f259e958]: Sustainable pet food
+                          - generic [ref=f259e961]:
+                            - generic [ref=f259e962]:
+                              - generic [ref=f259e963]: "260"
+                              - generic [ref=f259e964]: Volume
+                            - generic [ref=f259e965]:
+                              - generic [ref=f259e966]: +3700%
+                              - generic [ref=f259e967]: Growth
+                        - generic [ref=f259e971]:
+                          - generic [ref=f259e972]: Sustainable pet food aims to provide essential nutrition to pets using alternative protein sources like fish, insects, and organ meats, thereby reducing environmental impact and resource consumption. This type of pet food differentiates itself by focusing on eco-friendly ingredients and production methods, which help to lower the carbon footprint associated with traditional pet food manufacturing. Sustainable pet food is particularly beneficial for environmentally conscious pet owners who seek to minimize their ecological impact while ensuring their pets receive high-quality nutrition.
+                          - generic [ref=f259e976]: Track Topic
+                  - link "biobased material 260 Volume +14% Growth Materials created using renewable biomass sources, which commonly include plants, animals, marine, and forestry materials. These materials can also be derived from waste products from sugar refineries, biofuel production, and algae, offering a sustainable alternative to traditional petroleum-based materials. Biobased materials are particularly beneficial for industries and consumers focused on sustainability and reducing environmental impact. Track Topic" [ref=f259e978] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/topic/biobased-material
+                    - link "biobased material 260 Volume +14% Growth Materials created using renewable biomass sources, which commonly include plants, animals, marine, and forestry materials. These materials can also be derived from waste products from sugar refineries, biofuel production, and algae, offering a sustainable alternative to traditional petroleum-based materials. Biobased materials are particularly beneficial for industries and consumers focused on sustainability and reducing environmental impact. Track Topic" [ref=f259e979]:
+                      - /url: https://semrush.com/app/exploding-topics/topic/biobased-material
+                      - generic [ref=f259e980]:
+                        - generic [ref=f259e981]:
+                          - generic [ref=f259e983]: biobased material
+                          - generic [ref=f259e986]:
+                            - generic [ref=f259e987]:
+                              - generic [ref=f259e988]: "260"
+                              - generic [ref=f259e989]: Volume
+                            - generic [ref=f259e990]:
+                              - generic [ref=f259e991]: +14%
+                              - generic [ref=f259e992]: Growth
+                        - generic [ref=f259e996]:
+                          - generic [ref=f259e997]: Materials created using renewable biomass sources, which commonly include plants, animals, marine, and forestry materials. These materials can also be derived from waste products from sugar refineries, biofuel production, and algae, offering a sustainable alternative to traditional petroleum-based materials. Biobased materials are particularly beneficial for industries and consumers focused on sustainability and reducing environmental impact.
+                          - generic [ref=f259e1001]: Track Topic
+                - generic [ref=f259e1003]:
+                  - generic [ref=f259e1004] [cursor=pointer]: "1"
+                  - link "2" [ref=f259e1005] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-lowest-search-volume?page=2&brands=false
+                  - link "3" [ref=f259e1006] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-lowest-search-volume?page=3&brands=false
+                  - link [ref=f259e1007] [cursor=pointer]:
+                    - /url: https://semrush.com/app/exploding-topics/lifestyle-regular-topics-by-lowest-search-volume?page=2&brands=false
+                    - img [ref=f259e1008]
+              - contentinfo [ref=f259e1010]:
+                - paragraph [ref=f259e1011]: Made with ❤️ by data nerds
+      - generic:
+        - generic [ref=f258e39]:
+          - list "유용한 링크" [ref=f258e41]:
+            - listitem [ref=f258e42]:
+              - link "쿠키 설정" [ref=f258e43] [cursor=pointer]:
+                - /url: javascript:window.showConsentSettings()
+            - listitem [ref=f258e44]:
+              - link "법률 정보" [ref=f258e45] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/legal/
+            - listitem [ref=f258e46]:
+              - link "문의하기" [ref=f258e47] [cursor=pointer]:
+                - /url: https://www.semrush.com/company/contacts/
+          - button "바닥글 열기" [ref=f258e48] [cursor=pointer]
+        - contentinfo [ref=f258e53]:
+          - generic [ref=f258e54]:
+            - generic [ref=f258e55]:
+              - heading "지금 바로 Semrush를 시작하세요" [level=2] [ref=f258e56]
+              - paragraph [ref=f258e57]: 7일간 무료로 사용해 보세요. 언제든지 취소할 수 있습니다.
+              - link "무료 체험 시작하기" [ref=f258e58] [cursor=pointer]:
+                - /url: /signup/get-free-trial
+            - generic [ref=f258e59]:
+              - generic [ref=f258e60]:
+                - paragraph [ref=f258e61]: Semrush
+                - list [ref=f258e62]:
+                  - listitem [ref=f258e63]:
+                    - link "Semrush One" [ref=f258e64] [cursor=pointer]:
+                      - /url: /one/
+                  - listitem [ref=f258e65]:
+                    - link "기능" [ref=f258e66] [cursor=pointer]:
+                      - /url: /features/
+                  - listitem [ref=f258e67]:
+                    - link "가격" [ref=f258e68] [cursor=pointer]:
+                      - /url: /pricing/
+                  - listitem [ref=f258e69]:
+                    - link "Semrush 비교" [ref=f258e70] [cursor=pointer]:
+                      - /url: /vs/
+                  - listitem [ref=f258e71]:
+                    - link "성공사례" [ref=f258e72] [cursor=pointer]:
+                      - /url: /company/stories/
+                  - listitem [ref=f258e73]:
+                    - link "통계 자료 및 수치" [ref=f258e74] [cursor=pointer]:
+                      - /url: /stats/
+                  - listitem [ref=f258e75]:
+                    - link "제휴 프로그램" [ref=f258e76] [cursor=pointer]:
+                      - /url: /lp/affiliate-program/en/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f258e77]:
+                - paragraph [ref=f258e78]: 추가 도구
+                - list [ref=f258e79]:
+                  - listitem [ref=f258e80]:
+                    - link "엔터프라이즈 SEO" [ref=f258e81] [cursor=pointer]:
+                      - /url: https://enterprise.semrush.com/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f258e82]:
+                    - link "엔터프라이즈 AIO" [ref=f258e83] [cursor=pointer]:
+                      - /url: /lp/enterprise-aio/en/
+                  - listitem [ref=f258e84]:
+                    - link "엔터프라이즈 SI" [ref=f258e85] [cursor=pointer]:
+                      - /url: /lp/site-intelligence/en/
+                  - listitem [ref=f258e86]:
+                    - link "Insights24" [ref=f258e87] [cursor=pointer]:
+                      - /url: /lp/insights/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f258e88]:
+                    - link "Mfour" [ref=f258e89] [cursor=pointer]:
+                      - /url: /lp/mfour/en/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f258e90]:
+                    - link "App Center" [ref=f258e91] [cursor=pointer]:
+                      - /url: /apps/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f258e92]:
+                    - link "상위 웹사이트" [ref=f258e93] [cursor=pointer]:
+                      - /url: /website/top/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f258e94]:
+                    - link "무료 도구" [ref=f258e95] [cursor=pointer]:
+                      - /url: /free-tools/?utm_source=semrush&utm_medium=footer
+                  - listitem [ref=f258e96]:
+                    - link "Sensor" [ref=f258e97] [cursor=pointer]:
+                      - /url: /sensor/?utm_source=semrush&utm_medium=footer
+              - generic [ref=f258e98]:
+                - paragraph [ref=f258e99]: 회사
+                - list [ref=f258e100]:
+                  - listitem [ref=f258e101]:
+                    - link "회사 정보" [ref=f258e102] [cursor=pointer]:
+                      - /url: /company/
+                  - listitem [ref=f258e103]:
+                    - link "뉴스" [ref=f258e104] [cursor=pointer]:
+                      - /url: /news/
+                  - listitem [ref=f258e105]:
+                    - link "지원 가능 직무" [ref=f258e106] [cursor=pointer]:
+                      - /url: https://careers.semrush.com/
+                  - listitem [ref=f258e107]:
+                    - link "파트너" [ref=f258e108] [cursor=pointer]:
+                      - /url: /company/partners/
+                  - listitem [ref=f258e109]:
+                    - link "Semrush Select" [ref=f258e110] [cursor=pointer]:
+                      - /url: /company/semrush-select/
+                  - listitem [ref=f258e111]:
+                    - link "글로벌 이슈 인덱스" [ref=f258e112] [cursor=pointer]:
+                      - /url: /company/global-issues/
+                  - listitem [ref=f258e113]:
+                    - link "내 개인 정보를 판매하지 마세요" [ref=f258e114] [cursor=pointer]:
+                      - /url: javascript:window.showDontSellMyDataSettings();
+                  - listitem [ref=f258e115]:
+                    - link "문의하기" [ref=f258e116] [cursor=pointer]:
+                      - /url: /company/contacts/
+              - generic [ref=f258e117]:
+                - generic [ref=f258e118]:
+                  - paragraph [ref=f258e119]: 지원
+                  - list [ref=f258e120]:
+                    - listitem [ref=f258e121]:
+                      - link "지식 베이스" [ref=f258e122] [cursor=pointer]:
+                        - /url: /kb/
+                    - listitem [ref=f258e123]:
+                      - link "아카데미" [ref=f258e124] [cursor=pointer]:
+                        - /url: /academy/
+                    - listitem [ref=f258e125]:
+                      - link "Semrush API" [ref=f258e126] [cursor=pointer]:
+                        - /url: /api-documentation/
+                - generic [ref=f258e127]:
+                  - paragraph [ref=f258e128]: 업계 뉴스
+                  - list [ref=f258e129]:
+                    - listitem [ref=f258e130]:
+                      - link "Semrush 블로그" [ref=f258e131] [cursor=pointer]:
+                        - /url: /blog/
+                    - listitem [ref=f258e132]:
+                      - link "웨비나" [ref=f258e133] [cursor=pointer]:
+                        - /url: /academy/webinars/
+                    - listitem [ref=f258e134]:
+                      - link "앰배서더 프로그램" [ref=f258e135] [cursor=pointer]:
+                        - /url: /lp/semrush-circle/en/?utm_source=semrush&utm_medium=footer
+            - generic [ref=f258e136]:
+              - list [ref=f258e137]:
+                - listitem [ref=f258e138]:
+                  - link "Semrush linkedin" [ref=f258e139] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/semrush
+                - listitem [ref=f258e140]:
+                  - link "Semrush instagram" [ref=f258e141] [cursor=pointer]:
+                    - /url: https://instagram.com/semrush/
+                - listitem [ref=f258e142]:
+                  - link "Semrush tiktok" [ref=f258e143] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@semrush
+                - listitem [ref=f258e144]:
+                  - link "Semrush youtube" [ref=f258e145] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/SemrushHQ
+                - listitem [ref=f258e146]:
+                  - link "Semrush facebook" [ref=f258e147] [cursor=pointer]:
+                    - /url: https://www.facebook.com/Semrush
+                - listitem [ref=f258e148]:
+                  - link "Semrush twitter" [ref=f258e149] [cursor=pointer]:
+                    - /url: https://x.com/semrush
+              - paragraph [ref=f258e150]:
+                - link "Adobe" [ref=f258e151] [cursor=pointer]:
+                  - /url: https://business.adobe.com/
+                - generic [ref=f258e152]: © 2026 Semrush Holdings. All rights reserved.
+            - list [ref=f258e154]:
+              - listitem [ref=f258e155]:
+                - link "개인정보처리방침" [ref=f258e156] [cursor=pointer]:
+                  - /url: /company/legal/privacy-policy/
+              - listitem [ref=f258e157]:
+                - link "서비스 약관" [ref=f258e158] [cursor=pointer]:
+                  - /url: /company/legal/
+              - listitem [ref=f258e159]:
+                - link "쿠키 설정" [ref=f258e160] [cursor=pointer]:
+                  - /url: javascript:window.showConsentSettings();
+            - button "한국어" [ref=f258e162] [cursor=pointer]
+  - region "알림"
+  - iframe [ref=f258e164]:
+    
+  - button "Open Intercom Messenger" [ref=f258e165] [cursor=pointer]:
+    - img [ref=f258e167]
+    - generic:
+      - img
